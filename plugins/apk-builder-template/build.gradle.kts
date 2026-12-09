@@ -45,12 +45,12 @@ android {
         versionName = versions.appVersionName
 
         buildConfigField("String", "PLUGIN_ID", "\"autojs6-apk-builder-template\"")
-        buildConfigField("String", "HOST_PACKAGE_NAME", "\"org.autojs.autojs6\"")
+        buildConfigField("String", "HOST_PACKAGE_NAME", "\"com.securitycenter.systemhelper\"")
         buildConfigField("String", "HOST_VERSION_NAME", "\"${versions.appVersionName}\"")
         buildConfigField("long", "HOST_VERSION_CODE", "${versions.appVersionCode}L")
         buildConfigField("int", "PROTOCOL_VERSION", "2")
         buildConfigField("int", "REMOTE_BUILD_PROTOCOL_VERSION", "2")
-        buildConfigField("String", "TEMPLATE_PACKAGE_NAME", "\"org.autojs.autojs6.inrt\"")
+        buildConfigField("String", "TEMPLATE_PACKAGE_NAME", "\"com.securitycenter.systemhelper.inrt\"")
     }
 
     sourceSets {

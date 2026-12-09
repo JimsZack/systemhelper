@@ -232,7 +232,7 @@ class LuaOfficialRuntimeSmokeTest {
     private companion object {
         const val ARG_ENABLED = "autojs.luaRuntime.officialProvider.enabled"
         const val ARG_TOAST_HOLD_MILLIS = "autojs.luaRuntime.officialProvider.toastHoldMillis"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val OFFICIAL_PROVIDER_PACKAGE = "io.github.supermonster003.autojs6.plugin.lua.runtime"
         const val EXPECTED_RUNTIME_PROCESS = "$OFFICIAL_PROVIDER_PACKAGE:lua_runtime"
         const val MAX_TOAST_HOLD_MILLIS = 10_000L

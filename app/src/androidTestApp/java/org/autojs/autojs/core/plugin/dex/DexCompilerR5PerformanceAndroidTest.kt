@@ -960,7 +960,7 @@ class DexCompilerR5PerformanceAndroidTest {
         const val STATUS_SCHEMA_VERSION = 1
         const val CORPUS_GENERATOR_VERSION = 1
         const val WORKSPACE_DIRECTORY = "dex-r5-performance-v1"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.dexcompiler"
         const val REAL_SERVICE_CLASS = "$REAL_PLUGIN_PACKAGE.DexCompilerService"
         val REAL_COMPONENT = DexCompilerComponent(REAL_PLUGIN_PACKAGE, REAL_SERVICE_CLASS)

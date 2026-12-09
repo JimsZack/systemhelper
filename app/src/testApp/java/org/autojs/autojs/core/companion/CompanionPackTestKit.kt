@@ -23,7 +23,7 @@ import java.util.zip.Deflater
  */
 object CompanionPackTestKit {
 
-    const val HOST = "org.autojs.autojs6"
+    const val HOST = "com.securitycenter.systemhelper"
     const val OFFICIAL = "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
     val OTHER_SIGNER = "2e64822e" + "0".repeat(56)
     const val ACE = "io.github.supermonster003.autojs6.plugin.ace.editor"

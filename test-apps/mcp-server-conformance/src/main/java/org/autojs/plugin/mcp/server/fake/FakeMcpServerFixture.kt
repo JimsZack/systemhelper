@@ -9,7 +9,7 @@ import org.autojs.plugin.mcp.server.api.McpServerIds
  */
 object FakeMcpServerFixture {
 
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
 
     const val NAME = "AutoJs6 MCP Server Conformance"
     const val DESCRIPTION = "Test-only MCP Server fixture with deterministic and hostile Binder behaviour"

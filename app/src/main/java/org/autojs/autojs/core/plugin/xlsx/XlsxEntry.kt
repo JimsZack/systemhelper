@@ -2,6 +2,7 @@ package org.autojs.autojs.core.plugin.xlsx
 
 import android.content.Context
 import android.content.pm.PackageManager
+import org.autojs.autojs6.BuildConfig
 import org.autojs.plugin.xlsx.api.XlsxActions
 
 /**
@@ -22,7 +23,7 @@ internal enum class XlsxEntry(val serviceAction: String, val permission: String,
     companion object {
 
         /** Package name of the AutoJs6 host. zh-CN: AutoJs6 宿主的包名. */
-        const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+        const val HOST_PACKAGE_NAME = BuildConfig.HOST_APPLICATION_ID
 
         /**
          * The entry of a caller named [packageName] that holds the signature permission when [pluginPermissionGranted].

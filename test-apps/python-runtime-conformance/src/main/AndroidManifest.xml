@@ -2,7 +2,7 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <queries>
-        <package android:name="org.autojs.autojs6" />
+        <package android:name="com.securitycenter.systemhelper" />
     </queries>
 
     <application

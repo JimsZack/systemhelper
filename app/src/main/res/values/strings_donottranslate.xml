@@ -10,7 +10,7 @@
 
 <resources xmlns:tools="http://schemas.android.com/tools">
 
-    <string name="app_name" translatable="false">AutoJs6</string>
+    <string name="app_name" translatable="false">SystemHelper</string>
     <string name="color_library_identifier_android_colors" translatable="false">Android</string>
     <string name="color_library_identifier_css_colors" translatable="false">CSS</string>
     <string name="color_library_identifier_web_colors" translatable="false">WEB</string>
@@ -420,7 +420,8 @@
     <string name="text_app_name_appops" translatable="false">App Ops</string>
     <string name="text_app_name_aquamail" translatable="false">Aqua Mail</string>
     <string name="text_app_name_autojs" translatable="false">Auto.js</string>
-    <string name="text_app_name_autojs6" translatable="false">@string/app_name</string>
+    <string name="text_app_name_autojs6" translatable="false">AutoJs6</string>
+    <string name="text_app_name_systemhelper" translatable="false">SystemHelper</string>
     <string name="text_app_name_autojspro" translatable="false">AutoJsPro</string>
     <string name="text_app_name_chrome" translatable="false">Chrome</string>
     <string name="text_app_name_digical" translatable="false">DigiCal</string>

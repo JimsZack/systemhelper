@@ -2,6 +2,7 @@ package org.autojs.autojs.engine
 
 import android.content.Context
 import androidx.core.net.toUri
+import org.autojs.autojs6.BuildConfig
 import org.autojs.autojs.app.tool.PointerLocationTool
 import org.autojs.autojs.runtime.api.Device
 import org.autojs.autojs.util.DeviceUtils
@@ -64,7 +65,7 @@ internal class RuntimeDeviceBridge(private val context: Context) {
 
     /** The query of Rhino's device.getSharedDeviceId (modules/device/Device.kt). */
     private fun sharedDeviceId(): String? =
-        context.contentResolver.query("content://org.autojs.autojs6.deviceid.provider/v1/device_id".toUri(), arrayOf("device_id"), null, null, null)?.use { c ->
+        context.contentResolver.query("content://${BuildConfig.APPLICATION_ID}.deviceid.provider/v1/device_id".toUri(), arrayOf("device_id"), null, null, null)?.use { c ->
             if (c.moveToFirst()) c.getString(0) else null
         }
 

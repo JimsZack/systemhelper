@@ -4,9 +4,10 @@ import android.content.Context
 import android.net.Uri
 import android.os.Binder
 import android.os.Bundle
+import org.autojs.autojs6.BuildConfig
 import java.io.Closeable
 
-/** Generated applications use the installed AutoJs6 host, which owns the Agent's device brokers. */
+/** Generated applications use the installed SystemHelper host, which owns the Agent's device brokers. */
 internal class RuntimeAgentRemote(private val context: Context) : Closeable {
     private val lifetime = Binder()
     private var closed = false
@@ -18,7 +19,7 @@ internal class RuntimeAgentRemote(private val context: Context) : Closeable {
 
     fun dispatch(request: NodeBridgeRequest, reply: (NodeBridgeResponse) -> Unit) {
         check(!closed)
-        require(trustedHost()) { "Install the official AutoJs6 host to use ai.agent" }
+        require(trustedHost()) { "Install the SystemHelper host to use ai.agent" }
         val result = requireNotNull(call("dispatch", request.toJson())) { "AutoJs6 Agent service is unavailable" }
         reply(NodeBridgeResponse.fromJson(requireNotNull(result.getString("response"))))
     }
@@ -49,7 +50,7 @@ internal class RuntimeAgentRemote(private val context: Context) : Closeable {
         .resolveTrustInfo(context, RuntimeAgentBridge.HOST).isOfficial
 
     companion object {
-        const val AUTHORITY = "org.autojs.autojs6.agent.runtime"
+        const val AUTHORITY = "${BuildConfig.HOST_APPLICATION_ID}.agent.runtime"
         const val PERMISSION = "org.autojs.permission.AGENT_RUNTIME"
         const val ACCESS_ACTIVITY = "org.autojs.autojs.engine.RuntimeAgentAccessActivity"
     }

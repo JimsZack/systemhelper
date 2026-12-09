@@ -755,7 +755,7 @@ class YoloRealProviderR5DescriptorAndroidTest {
 
     companion object {
         private const val ARG_ENABLED = "yoloR5DescriptorEnabled"
-        private const val HOST_PACKAGE = "org.autojs.autojs6"
+        private const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         private const val PROVIDER_PACKAGE = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
         private const val FIXTURE_DIRECTORY_NAME = "yolo-r5-fixture"
         private const val RESULT_FILE_NAME = "yolo-r5-descriptor-result.json"

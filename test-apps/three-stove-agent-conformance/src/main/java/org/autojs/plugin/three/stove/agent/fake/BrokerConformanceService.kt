@@ -131,5 +131,5 @@ class BrokerConformanceService : Service() {
     override fun onBind(intent: Intent): IBinder = binder
     override fun onDestroy() { fakeAgent.close(); worker.shutdownNow(); super.onDestroy() }
 
-    companion object { private const val HOST = "org.autojs.autojs6" }
+    companion object { private     const val HOST = "com.securitycenter.systemhelper" }
 }

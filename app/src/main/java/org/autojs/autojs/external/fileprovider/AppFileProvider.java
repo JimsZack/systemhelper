@@ -14,8 +14,9 @@ public class AppFileProvider extends FileProvider {
 
     /**
      * Authority of the FileProvider this build declares. Gradle writes the same value into the manifest
-     * placeholder "authorities" and into BuildConfig: org.autojs.autojs6.fileprovider for the app,
-     * org.autojs.autojs6.inrt.fileprovider for inrt and org.autojs.autojs6.compose.spike.fileprovider for the
+     * placeholder "authorities" and into BuildConfig: com.securitycenter.systemhelper.fileprovider for the app,
+     * com.securitycenter.systemhelper.inrt.fileprovider for inrt and
+     * com.securitycenter.systemhelper.compose.spike.fileprovider for the
      * isolated Compose spike host, so a Uri always names a provider owned by the running application.
      * <p>
      * Read through a method on purpose: a compile-time constant would be inlined into every Java and Kotlin

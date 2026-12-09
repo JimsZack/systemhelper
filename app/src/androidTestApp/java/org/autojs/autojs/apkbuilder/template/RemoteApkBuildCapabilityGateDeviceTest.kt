@@ -221,7 +221,7 @@ class RemoteApkBuildCapabilityGateDeviceTest {
         const val ARG_DEVICE_SERIAL = "autojs.apkBuilder.capabilityGate.serial"
         const val ARG_PLUGIN_PACKAGE = "autojs.apkBuilder.capabilityGate.pluginPackage"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val OUTPUT_APK_NAME = "m3-g6-capability-gate-existing-output.apk"
         const val OUTPUT_PACKAGE_NAME = "org.autojs.autojs6.m3g6capabilitygate"

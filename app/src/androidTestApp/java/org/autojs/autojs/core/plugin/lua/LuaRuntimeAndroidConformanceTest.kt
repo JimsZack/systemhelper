@@ -822,7 +822,7 @@ class LuaRuntimeAndroidConformanceTest {
         const val ARG_RUNNER_CLASS = "class"
         const val TEST_CLASS_NAME = "org.autojs.autojs.core.plugin.lua.LuaRuntimeAndroidConformanceTest"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val FAKE_PACKAGE = FakeLuaConformanceControlClient.FAKE_PACKAGE
         const val EXPECTED_RESULT = "lua-conformance-ok"
 

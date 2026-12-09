@@ -27,7 +27,7 @@ package org.autojs.plugin.common.api
  */
 object AutoJs6PluginSettingsPageContract {
 
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
 
     const val ACTION_PLUGIN_SETTINGS = "org.autojs.autojs6.action.PLUGIN_SETTINGS"
 

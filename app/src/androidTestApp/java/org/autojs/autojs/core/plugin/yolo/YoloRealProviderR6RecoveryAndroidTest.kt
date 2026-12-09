@@ -324,7 +324,7 @@ class YoloRealProviderR6RecoveryAndroidTest {
         private const val ARG_ENABLED = "yoloR6RecoveryEnabled"
         private const val ARG_FIXTURE_ROOT = "yoloR6FixtureRoot"
         private const val STATUS_RESULT_KEY = "yoloR6RecoveryResult"
-        private const val HOST_PACKAGE = "org.autojs.autojs6"
+        private const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         private const val PROVIDER_PACKAGE = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
         private const val ENABLE_SP_NAME = "plugin_center_enable_state"
         private const val AUTHORIZATION_SP_NAME = "plugin_center_authorization"

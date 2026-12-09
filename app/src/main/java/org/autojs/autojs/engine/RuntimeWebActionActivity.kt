@@ -109,7 +109,7 @@ class RuntimeWebActionActivity : Activity() {
 
         internal fun agentAccess(context: Context, complete: (Boolean) -> Unit): Action {
             require(org.autojs.autojs.core.plugin.center.PluginTrustManager.resolveTrustInfo(context, RuntimeAgentBridge.HOST).isOfficial) {
-                "Install or update the official AutoJs6 host to authorize Agent tasks"
+                "Install or update the SystemHelper host to authorize Agent tasks"
             }
             return object : Action(context) {
                 private var requested = false

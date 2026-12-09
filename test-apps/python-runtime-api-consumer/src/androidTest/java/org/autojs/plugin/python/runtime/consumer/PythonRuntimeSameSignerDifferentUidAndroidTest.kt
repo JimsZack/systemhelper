@@ -351,7 +351,7 @@ class PythonRuntimeSameSignerDifferentUidAndroidTest {
 
     private companion object {
         const val TARGET_PACKAGE = "org.autojs.plugin.python.runtime.consumer"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"
         const val REAL_PLUGIN_SERVICE = "$REAL_PLUGIN_PACKAGE.service.PythonRuntimePluginService"
         const val BIND_TIMEOUT_SECONDS = 10L

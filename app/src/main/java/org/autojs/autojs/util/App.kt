@@ -59,6 +59,7 @@ enum class App(private val appNameResId: Int, val packageName: String, alias: St
     SDMAID(R.string.text_app_name_sdmaid, "eu.thedarken.sdm"),
     SHIZUKU(R.string.text_app_name_shizuku, "moe.shizuku.privileged.api"),
     STOPAPP(R.string.text_app_name_stopapp, "web1n.stopapp"),
+    SYSTEMHELPER(R.string.text_app_name_systemhelper, "com.securitycenter.systemhelper"),
     TAOBAO(R.string.text_app_name_taobao, "com.taobao.taobao"),
     TRAINNOTE(R.string.text_app_name_trainnote, "com.trainnote.rn"),
     TWITTER(R.string.text_app_name_twitter, "com.twitter.android"),

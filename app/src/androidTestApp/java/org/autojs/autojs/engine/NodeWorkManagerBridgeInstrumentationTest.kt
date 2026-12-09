@@ -160,7 +160,7 @@ class NodeWorkManagerBridgeInstrumentationTest {
                       type: request.method === "scheduleOnce" ? "once" : "periodic",
                       status: "registered",
                       scheduler: "metadata",
-                      packageName: descriptor.packaged ? "org.autojs.autojs6.packaged" : "org.autojs.autojs6",
+                      packageName: descriptor.packaged ? "com.securitycenter.systemhelper.packaged" : "com.securitycenter.systemhelper",
                       createdAtEpochMs: sequence
                     }, descriptor));
                     respond(request, true, id);

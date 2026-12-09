@@ -6,6 +6,7 @@ import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.app.tool.PointerLocationTool
 import org.autojs.autojs.core.plugin.nativealign.NativePageSize
+import org.autojs.autojs6.BuildConfig
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
@@ -183,9 +184,9 @@ class Device(scriptRuntime: ScriptRuntime) : ArgumentGuards() {
         @JvmStatic
         @RhinoRuntimeFunctionInterface
         fun getSharedDeviceId(scriptRuntime: ScriptRuntime, args: Array<out Any?>): String? = ensureArgumentsIsEmpty(args) {
-            // val b = globalContext.contentResolver.call("content://org.autojs.autojs6.deviceid.provider".toUri(), "getDeviceId", null, null)
+            // val b = globalContext.contentResolver.call("content://${BuildConfig.APPLICATION_ID}.deviceid.provider".toUri(), "getDeviceId", null, null)
             // b?.getString("device_id")
-            val uri = "content://org.autojs.autojs6.deviceid.provider/v1/device_id".toUri()
+            val uri = "content://${BuildConfig.APPLICATION_ID}.deviceid.provider/v1/device_id".toUri()
             GlobalAppContext.get().contentResolver.query(uri, arrayOf("device_id"), null, null, null)?.use { c ->
                 if (c.moveToFirst()) c.getString(0) else null
             }

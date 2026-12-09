@@ -19,7 +19,7 @@ package org.autojs.plugin.common.api
  */
 object AutoJs6CreateScriptContract {
 
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
 
     const val ACTION_CREATE_SCRIPT = "org.autojs.autojs.action.CREATE_SCRIPT"
 

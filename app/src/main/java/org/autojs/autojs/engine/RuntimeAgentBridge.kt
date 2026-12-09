@@ -4,6 +4,7 @@ import android.content.Context
 import com.google.gson.JsonElement
 import com.google.gson.JsonNull
 import com.google.gson.JsonParser
+import org.autojs.autojs6.BuildConfig
 import org.autojs.autojs.execution.AgentScriptExecutionState
 import org.json.JSONArray
 import org.json.JSONObject
@@ -83,7 +84,7 @@ internal class RuntimeAgentBridge(
     }
 
     companion object {
-        const val HOST = "org.autojs.autojs6"
+        const val HOST = BuildConfig.HOST_APPLICATION_ID
         val methods = setOf("open", "start", "poll", "ack", "cancel", "release", "close", "context", "result", "hasAccess", "requestAccess")
         val operations = setOf("run", "get", "list", "catalog", "presets", "status", "run.respond", "run.confirm", "run.cancel", "run.release")
         internal fun string(value: JsonElement): String { require(value.isJsonPrimitive && value.asJsonPrimitive.isString); return value.asString }

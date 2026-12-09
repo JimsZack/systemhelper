@@ -8,6 +8,7 @@ import android.util.Base64
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
+import org.autojs.autojs6.BuildConfig
 import org.autojs.autojs.core.plugin.ai.*
 import org.autojs.autojs.runtime.api.ai.*
 import org.json.JSONArray
@@ -337,7 +338,7 @@ internal class RuntimeAiBridge(private val context: Context) : Closeable {
         val methods = setOf("open", "start", "poll", "ack", "cancel", "close")
         val operations = setOf("ask", "chat", "stream", "session", "catalog", "session.ask", "session.chat",
             "session.stream", "session.close", "hasAccess", "requestAccess")
-        private const val HOST_PACKAGE = "org.autojs.autojs6"
+        private const val HOST_PACKAGE = BuildConfig.HOST_APPLICATION_ID
         private const val DEFAULT_TIMEOUT = 120_000L
         private const val MAX_QUEUE_BYTES = 8 * 1024 * 1024
         private fun failure(code: String, message: String = "AI plugin request failed ($code)") = AiPluginRouteException(code, message)

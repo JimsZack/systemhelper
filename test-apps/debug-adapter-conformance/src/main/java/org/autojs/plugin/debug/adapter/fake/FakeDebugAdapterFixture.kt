@@ -20,7 +20,7 @@ enum class FakeDebugAdapterScenario(val key: String) {
 /** Pure values of the fixture (no Android types, unit-tested on the JVM). */
 object FakeDebugAdapterFixture {
 
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
 
     const val NAME = "AutoJs6 Debug Adapter Conformance"
     const val DESCRIPTION = "Test-only Binder conformance fixture of the debug adapter contract"

@@ -287,7 +287,7 @@ class RemoteApkBuildBinderDeathDeviceTest {
         const val ARG_DEVICE_SERIAL = "autojs.apkBuilder.binderDeath.serial"
         const val ARG_FORCE_STOP_PACKAGE = "autojs.apkBuilder.binderDeath.forceStopPackage"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val OUTPUT_APK_NAME = "m3-g6-existing-output.apk"
         const val OUTPUT_PACKAGE_NAME = "org.autojs.autojs6.m3g6binderdeath"

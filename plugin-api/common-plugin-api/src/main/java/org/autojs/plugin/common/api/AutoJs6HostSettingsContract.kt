@@ -8,7 +8,7 @@ package org.autojs.plugin.common.api
  * by [PLUGIN_PERMISSION]. Consumers must reject protocol versions they do not understand.
  */
 object AutoJs6HostSettingsContract {
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
     const val AUTHORITY = "$HOST_PACKAGE_NAME.plugin.settings"
     const val CONTENT_URI = "content://$AUTHORITY"
     const val PLUGIN_PERMISSION = "org.autojs.permission.PLUGIN"

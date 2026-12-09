@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="org.autojs.permission.PLUGIN" />
     <queries>
-        <package android:name="org.autojs.autojs6" />
+        <package android:name="com.securitycenter.systemhelper" />
     </queries>
     <application
         android:allowBackup="false"

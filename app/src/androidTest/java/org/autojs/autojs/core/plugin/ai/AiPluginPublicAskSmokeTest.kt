@@ -435,7 +435,7 @@ class AiPluginPublicAskSmokeTest {
         const val ARG_TIMEOUT_MILLIS = "autojs.aiProvider.publicAskSmoke.timeoutMillis"
         const val ARG_BACKEND = "autojs.aiProvider.publicAskSmoke.backend"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.threestoneai"
         const val REAL_SERVICE_CLASS =
             "io.github.supermonster003.autojs6.plugin.threestoneai.provider.ThreeStoneAiProviderService"

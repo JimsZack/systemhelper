@@ -22,7 +22,7 @@
     <string name="entry_timed_task_backend_alarm" translatable="false">AlarmManager</string>
     <string name="entry_timed_task_backend_job" translatable="false">JobScheduler</string>
     <string name="entry_timed_task_backend_work" translatable="false">WorkManager</string>
-    <string name="format_default_package_name" formatted="true" translatable="false">org.autojs.autojs6.%s</string>
+    <string name="format_default_package_name" formatted="true" translatable="false">com.securitycenter.systemhelper.%s</string>
     <string name="id_launcher_shortcut_docs" translatable="false">shortcut_$_docs</string>
     <string name="id_launcher_shortcut_log" translatable="false">shortcut_$_log</string>
     <string name="id_launcher_shortcut_plugin_center" translatable="false">shortcut_$_plugin_center</string>

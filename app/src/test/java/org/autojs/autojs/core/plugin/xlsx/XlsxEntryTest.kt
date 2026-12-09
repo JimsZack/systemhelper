@@ -41,7 +41,7 @@ class XlsxEntryTest {
 
     @Test
     fun entriesNeverShareActionsOrPermissions() {
-        assertEquals("org.autojs.autojs6", XlsxEntry.HOST_PACKAGE_NAME)
+        assertEquals("com.securitycenter.systemhelper", XlsxEntry.HOST_PACKAGE_NAME)
         assertNotEquals(XlsxEntry.SIGNED.serviceAction, XlsxEntry.PACKAGED.serviceAction)
         assertNotEquals(XlsxEntry.SIGNED.permission, XlsxEntry.PACKAGED.permission)
         assertNotEquals(XlsxEntry.SIGNED.viewerAction, XlsxEntry.PACKAGED.viewerAction)

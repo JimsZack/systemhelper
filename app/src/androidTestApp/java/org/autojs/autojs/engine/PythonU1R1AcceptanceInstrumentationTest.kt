@@ -446,7 +446,7 @@ class PythonU1R1AcceptanceInstrumentationTest {
 
     private companion object {
         const val ARG_ENABLED = "autojs.python.u1r1.acceptance.enabled"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"
         const val STDIN_SNAPSHOT_ARGUMENT = "autojs6.python.stdinSnapshot"
 

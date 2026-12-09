@@ -30,7 +30,7 @@ class CreateScriptUriRequestTest {
 
     private val scripts = File("/storage/emulated/0/Scripts")
 
-    private val hostAuthority = "org.autojs.autojs6.fileprovider"
+    private val hostAuthority = "com.securitycenter.systemhelper.fileprovider"
 
     private class Stream(bytes: ByteArray, private val failAfter: Int = -1) : InputStream() {
         private val input = ByteArrayInputStream(bytes)

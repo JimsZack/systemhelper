@@ -458,7 +458,7 @@ class RemoteG3AdvancedParityProducerDeviceTest {
         const val ARG_TYPESCRIPT_PLUGIN_PACKAGE = "autojs.apkBuilder.g3.remoteAdvanced.typescriptPackage"
         const val ARG_IMAGE_QUANT_PLUGIN_PACKAGE = "autojs.apkBuilder.g3.remoteAdvanced.imageQuantPackage"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val APK_BUILDER_PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val TYPESCRIPT_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.typescript"
         const val IMAGE_QUANT_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.imagequant"

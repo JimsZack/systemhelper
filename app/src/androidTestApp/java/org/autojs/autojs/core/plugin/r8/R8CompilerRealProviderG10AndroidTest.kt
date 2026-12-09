@@ -626,7 +626,7 @@ class R8CompilerRealProviderG10AndroidTest {
         const val ARG_DEVICE_IDENTITY = "autojs.r8Compiler.g10.deviceIdentity"
         const val ARG_DEVICE_SDK = "autojs.r8Compiler.g10.sdk"
         const val STATUS_RESULT_KEY = "autojs.r8Compiler.g10.result"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.r8compiler"
         const val REAL_SERVICE_CLASS = "$REAL_PLUGIN_PACKAGE.R8CompilerService"
         val REAL_COMPONENT = R8CompilerComponent(REAL_PLUGIN_PACKAGE, REAL_SERVICE_CLASS)

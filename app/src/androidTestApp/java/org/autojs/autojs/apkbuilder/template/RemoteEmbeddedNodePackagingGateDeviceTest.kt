@@ -250,7 +250,7 @@ class RemoteEmbeddedNodePackagingGateDeviceTest {
         const val TAG = "RemoteEmbeddedNodeGate"
         const val ARG_ENABLED = "autojs.apkBuilder.g3NodeGate.enabled"
         const val ARG_DEVICE_SERIAL = "autojs.apkBuilder.g3NodeGate.serial"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val SOURCE_DIRECTORY = "m3-g3-node-gate-source"
         const val REQUEST_STAGING_DIRECTORY = "apk-remote-build-input"
     }

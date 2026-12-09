@@ -84,6 +84,6 @@ class PythonRuntimeR6ProviderAvailabilityInstrumentationTest {
 
     private companion object {
         const val ARG_EXPECTED = "autojs.python.r6.providerAvailability.expected"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
     }
 }

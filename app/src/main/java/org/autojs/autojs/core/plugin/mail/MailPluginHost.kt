@@ -43,7 +43,7 @@ object MailPluginHost {
     private val packagedHost = createHost(MailActions.PACKAGED_SERVICE_ACTION, MailActions.PACKAGED_PERMISSION)
 
     internal fun isPackaged(context: Context): Boolean =
-        context.packageName != "org.autojs.autojs6" ||
+        context.packageName != BuildConfig.HOST_APPLICATION_ID ||
             context.checkSelfPermission(MailActions.PLUGIN_PERMISSION) != PackageManager.PERMISSION_GRANTED
 
     private fun hostFor(context: Context) = if (isPackaged(context)) packagedHost else signedHost

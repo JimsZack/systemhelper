@@ -216,6 +216,6 @@ internal class FakeYoloCallerVerifier(context: Context) {
     }
 
     private companion object {
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
     }
 }

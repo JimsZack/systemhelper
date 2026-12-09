@@ -391,7 +391,7 @@ class AiPluginPublicStreamSmokeTest {
         const val ARG_DEVICE_SERIAL = "autojs.aiProvider.publicStreamSmoke.serial"
         const val ARG_TIMEOUT_MILLIS = "autojs.aiProvider.publicStreamSmoke.timeoutMillis"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val FAKE_PLUGIN_PACKAGE = "org.autojs.plugin.ai.provider.fake"
         const val FAKE_SERVICE_CLASS =
             "org.autojs.plugin.ai.provider.fake.service.FakeAiProviderService"

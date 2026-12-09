@@ -753,7 +753,7 @@ class RemoteApkBuildStabilityBatchDeviceTest {
         const val ARG_SIGN_CANCELLATIONS = "autojs.apkBuilder.stability.signCancellations"
         const val ARG_EXTERNAL_PLUGIN_PROBES = "autojs.apkBuilder.stability.externalPluginProbes"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val HOST_STAGING_DIRECTORY = "apk-remote-build-input"
         const val PLUGIN_WORKSPACE_DIRECTORY = "remote-apk-build"

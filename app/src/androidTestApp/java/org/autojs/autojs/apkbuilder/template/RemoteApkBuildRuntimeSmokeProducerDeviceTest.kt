@@ -305,7 +305,7 @@ class RemoteApkBuildRuntimeSmokeProducerDeviceTest {
         const val ARG_DEVICE_SERIAL = "autojs.apkBuilder.runtimeSmoke.serial"
         const val ARG_PLUGIN_PACKAGE = "autojs.apkBuilder.runtimeSmoke.pluginPackage"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val DIRECTORY_PACKAGE = "org.autojs.autojs6.m3g1directorysmoke"
         const val SINGLE_FILE_PACKAGE = "org.autojs.autojs6.m3g1singlefilesmoke"

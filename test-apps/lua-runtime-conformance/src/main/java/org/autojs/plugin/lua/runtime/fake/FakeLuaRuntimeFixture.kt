@@ -23,7 +23,7 @@ import org.autojs.plugin.lua.runtime.api.LuaRuntimeLimits
 import org.autojs.plugin.lua.runtime.api.LuaValue
 
 internal object FakeLuaRuntimeFixture {
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
     const val VERSION_CODE = 1L
     const val VERSION_NAME = "1.0.0"
     const val LANGUAGE_VERSION = "5.4.8"

@@ -672,7 +672,7 @@ class PythonRuntimeAndroidConformanceTest {
 
     private companion object {
         const val ARG_ENABLED = "autojs.python.r1.conformance.enabled"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val FAKE_PACKAGE = "org.autojs.plugin.python.runtime.fake"
         const val FAKE_SERVICE = "$FAKE_PACKAGE.service.FakePythonRuntimeService"
         const val FAKE_PROVIDER_ID = "org.autojs.python.runtime.fake"

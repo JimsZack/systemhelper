@@ -932,7 +932,7 @@ class YoloRealProviderR5ResourceAndroidTest {
 
     companion object {
         private const val ARG_ENABLED = "yoloR5ResourceEnabled"
-        private const val HOST_PACKAGE = "org.autojs.autojs6"
+        private const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         private const val PROVIDER_PACKAGE = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
         private const val PROVIDER_PROCESS_NAME = "$PROVIDER_PACKAGE:provider"
         private const val TEST_PACKAGE = "$HOST_PACKAGE.test"

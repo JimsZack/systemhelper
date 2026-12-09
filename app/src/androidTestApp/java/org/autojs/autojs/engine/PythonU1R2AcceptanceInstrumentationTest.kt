@@ -2879,7 +2879,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
         const val ARG_ENABLED = "autojs.python.u1r2.public.enabled"
         const val ARG_NETWORK_URL = "autojs.python.m1.networkUrl"
         const val ARG_PROJECT_LOCAL_PACKAGE_ARCHIVE = "autojs.python.m4.packageArchive"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"
         const val OCR_PLUGIN_ACTION = "org.autojs.plugin.PADDLE_OCR"
         const val AUTOJS_ACCESSIBILITY_SERVICE =

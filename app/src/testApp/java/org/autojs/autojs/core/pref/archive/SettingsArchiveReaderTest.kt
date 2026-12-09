@@ -201,6 +201,6 @@ class SettingsArchiveReaderTest {
     }.toByteArray()
 
     private companion object {
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
     }
 }

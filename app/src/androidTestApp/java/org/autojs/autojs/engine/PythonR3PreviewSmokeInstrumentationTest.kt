@@ -437,7 +437,7 @@ class PythonR3PreviewSmokeInstrumentationTest {
 
     private companion object {
         const val ARG_ENABLED = "autojs.python.r3p.smoke.enabled"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"
 
         const val START_TIMEOUT_SECONDS = 20L

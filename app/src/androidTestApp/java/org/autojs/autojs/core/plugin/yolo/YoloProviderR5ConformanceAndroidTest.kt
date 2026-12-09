@@ -331,7 +331,7 @@ class YoloProviderR5ConformanceAndroidTest {
 
     private companion object {
         const val ARG_ENABLED = "yoloR5ConformanceEnabled"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val FAKE_PACKAGE = "org.autojs.plugin.yolo.fake"
         const val FAKE_SERVICE = "$FAKE_PACKAGE.service.FakeYoloProviderService"
         const val MANIFEST_KIND = "autojs6-yolo-hostile-conformance-v1"

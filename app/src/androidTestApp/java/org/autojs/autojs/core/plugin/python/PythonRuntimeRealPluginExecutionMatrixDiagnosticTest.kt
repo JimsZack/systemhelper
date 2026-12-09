@@ -613,7 +613,7 @@ class PythonRuntimeRealPluginExecutionMatrixDiagnosticTest {
 
     private companion object {
         const val ARG_ENABLED = "autojs.python.r2.execution.matrix.enabled"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"
         const val REAL_PLUGIN_SERVICE =
             "$REAL_PLUGIN_PACKAGE.service.PythonRuntimePluginService"

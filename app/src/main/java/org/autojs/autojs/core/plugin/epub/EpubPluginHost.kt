@@ -7,6 +7,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.Bundle
+import org.autojs.autojs6.BuildConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -51,7 +52,7 @@ object EpubPluginHost {
     private val packagedHost = createHost(EpubActions.PACKAGED_SERVICE_ACTION, EpubActions.PACKAGED_PERMISSION)
 
     internal fun isPackaged(context: Context): Boolean =
-        context.packageName != "org.autojs.autojs6" || context.checkSelfPermission(EpubActions.PLUGIN_PERMISSION) != PackageManager.PERMISSION_GRANTED
+        context.packageName != BuildConfig.HOST_APPLICATION_ID || context.checkSelfPermission(EpubActions.PLUGIN_PERMISSION) != PackageManager.PERMISSION_GRANTED
 
     private fun hostFor(context: Context) = if (isPackaged(context)) packagedHost else signedHost
 

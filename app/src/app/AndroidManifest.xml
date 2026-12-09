@@ -70,7 +70,7 @@
     </queries>
     <application>
         <provider android:name="org.autojs.autojs.engine.RuntimeAgentProvider"
-            android:authorities="org.autojs.autojs6.agent.runtime" android:exported="true"
+            android:authorities="com.securitycenter.systemhelper.agent.runtime" android:exported="true"
             android:permission="org.autojs.permission.AGENT_RUNTIME" />
         <activity android:name="org.autojs.autojs.engine.RuntimeAgentAccessActivity"
             android:exported="true" android:permission="org.autojs.permission.AGENT_RUNTIME" />

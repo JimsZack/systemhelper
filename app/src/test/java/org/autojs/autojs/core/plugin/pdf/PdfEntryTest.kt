@@ -41,7 +41,7 @@ class PdfEntryTest {
 
     @Test
     fun entriesNeverShareActionsOrPermissions() {
-        assertEquals("org.autojs.autojs6", PdfEntry.HOST_PACKAGE_NAME)
+        assertEquals("com.securitycenter.systemhelper", PdfEntry.HOST_PACKAGE_NAME)
         assertNotEquals(PdfEntry.SIGNED.serviceAction, PdfEntry.PACKAGED.serviceAction)
         assertNotEquals(PdfEntry.SIGNED.permission, PdfEntry.PACKAGED.permission)
         assertNotEquals(PdfEntry.SIGNED.viewerAction, PdfEntry.PACKAGED.viewerAction)

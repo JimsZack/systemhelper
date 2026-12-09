@@ -309,7 +309,7 @@ class RemoteApkBuildEquivalenceMatrixDeviceTest {
         const val ARG_DEVICE_SERIAL = "autojs.apkBuilder.g3.remoteMatrix.serial"
         const val ARG_PLUGIN_PACKAGE = "autojs.apkBuilder.g3.remoteMatrix.pluginPackage"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val PRIVATE_ROOT = "m3-g3-remote-matrix"
         const val HOST_STAGING_DIRECTORY = "apk-remote-build-input"

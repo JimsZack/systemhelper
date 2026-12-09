@@ -1155,7 +1155,7 @@ class DexCompilerR1MatrixAndroidTest {
         const val STATUS_SCHEMA_VERSION = "autojs6.dex.r1.matrix-instrumentation-evidence/v2"
         const val CORPUS_ID = "r1-real-d8-load-v1"
 
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.dexcompiler"
         const val REAL_SERVICE_CLASS = "$REAL_PLUGIN_PACKAGE.DexCompilerService"
         val REAL_COMPONENT = DexCompilerComponent(REAL_PLUGIN_PACKAGE, REAL_SERVICE_CLASS)

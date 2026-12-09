@@ -16,7 +16,7 @@ public final class AgentCallbackDeathService extends Service {
             if (code == INTERFACE_TRANSACTION) { if (reply != null) reply.writeString(descriptor); return true; }
             if (code == KILL_PROCESS) {
                 try {
-                    if (Binder.getCallingUid() != getPackageManager().getApplicationInfo("org.autojs.autojs6", 0).uid)
+                    if (Binder.getCallingUid() != getPackageManager().getApplicationInfo("com.securitycenter.systemhelper", 0).uid)
                         throw new SecurityException("Test host only");
                     Process.killProcess(Process.myPid());
                 } catch (android.content.pm.PackageManager.NameNotFoundException e) { throw new SecurityException("Test host absent"); }

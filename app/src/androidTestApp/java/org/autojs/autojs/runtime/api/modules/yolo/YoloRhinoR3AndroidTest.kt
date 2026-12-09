@@ -586,7 +586,7 @@ class YoloRhinoR3AndroidTest {
 
     companion object {
         private const val ARG_ENABLED = "yoloR3Enabled"
-        private const val HOST_PACKAGE = "org.autojs.autojs6"
+        private const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         private const val PROVIDER_PACKAGE = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
         private const val TEST_PACKAGE = "$HOST_PACKAGE.test"
         private const val FIXTURE_DIRECTORY_NAME = "yolo-r3-fixture"

@@ -317,7 +317,7 @@ class PythonRuntimeR6SessionRelayInstrumentationTest {
 
     private companion object {
         const val ARG_ENABLED = "autojs.python.r6.sessionRelay.enabled"
-        const val HOST_PACKAGE = "org.autojs.autojs6"
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"
         const val RELAY_PACKAGE = "org.autojs.plugin.python.runtime.consumer"
         const val RELAY_SERVICE = "$RELAY_PACKAGE.SessionRelayProbeService"

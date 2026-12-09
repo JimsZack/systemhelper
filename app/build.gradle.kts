@@ -23,7 +23,8 @@ plugins {
     id("idea")
 }
 
-val globalApplicationId = "org.autojs.autojs6"
+val globalNamespace = "org.autojs.autojs6"
+val globalApplicationId = "com.securitycenter.systemhelper"
 
 // The FileProvider authority of each build goes into the manifest placeholder "authorities" and into this
 // BuildConfig field from the same value, so AppFileProvider builds Uris for the provider the app declares.
@@ -32,7 +33,7 @@ val buildConfigFieldNameFileProviderAuthority = "FILE_PROVIDER_AUTHORITY"
 apply(from = "compose-shared-classpath.gradle.kts")
 if (providers.gradleProperty("composeUiSpike").orNull == "true") {
     android.buildTypes.named("debug") {
-        val authorities = "org.autojs.autojs6.compose.spike.fileprovider"
+        val authorities = "$globalApplicationId.compose.spike.fileprovider"
         applicationIdSuffix = ".compose.spike"
         manifestPlaceholders["authorities"] = authorities
         // AppFileProvider.AUTHORITY reads this field; a build type field overrides the flavor's one.
@@ -1137,7 +1138,7 @@ dependencies /* Reserved for auto append by IDE */ {
 
 android {
 
-    namespace = globalApplicationId
+    namespace = globalNamespace
     compileSdk = versions.sdkVersionCompile
     ndkVersion = "28.2.13676358"
 
@@ -1149,13 +1150,14 @@ android {
     }
 
     defaultConfig {
-        applicationId = applicationId
+        applicationId = globalApplicationId
 
         minSdk = versions.sdkVersionMin
         targetSdk = versions.sdkVersionTarget
 
         versionCode = versions.appVersionCode
         versionName = versions.appVersionName
+        buildConfigField("String", "HOST_APPLICATION_ID", "\"$globalApplicationId\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -1226,7 +1228,7 @@ android {
             versionName = versions.appVersionName
             buildConfigField("String", "CHANNEL", "\"$flavorNameApp\"")
             buildConfigField("boolean", buildConfigFieldNameIsInrt, "false")
-            val authorities = "org.autojs.autojs6.fileprovider"
+            val authorities = "$globalApplicationId.fileprovider"
             buildConfigField("String", buildConfigFieldNameFileProviderAuthority, "\"$authorities\"")
             manifestPlaceholders.putAll(
                 mapOf(
@@ -1251,13 +1253,13 @@ android {
 
             buildConfigField("String", "CHANNEL", "\"$flavorNameInrt\"")
             buildConfigField("boolean", buildConfigFieldNameIsInrt, "true")
-            val authorities = "org.autojs.autojs6.$flavorNameInrt.fileprovider"
+            val authorities = "$globalApplicationId.$flavorNameInrt.fileprovider"
             buildConfigField("String", buildConfigFieldNameFileProviderAuthority, "\"$authorities\"")
 
             manifestPlaceholders.putAll(
                 mapOf(
                     "CHANNEL" to flavorNameInrt,
-                    "appName" to "AutoJs6.$flavorNameInrt",
+                    "appName" to "SystemHelper.$flavorNameInrt",
                     "intentCategory" to "android.intent.category.DEFAULT",
                     "intentCategoryInrt" to "android.intent.category.LAUNCHER",
                     "authorities" to authorities,
