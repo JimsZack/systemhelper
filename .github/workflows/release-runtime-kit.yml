@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: AutoJs6 release tag, for example v6.7.1
+        description: SystemHelper version tag, for example v6.8.2
         required: true
         type: string
       compatibility_min_host_version_code:
@@ -91,6 +91,8 @@ jobs:
           path: app/build/runtime-kit/autojs6-runtime-kit-*.zip
 
       - name: Publish Runtime Kit to the Runtime Kit repository
+        # A downstream SystemHelper release must not publish build inputs into upstream AutoJs6 repositories.
+        if: github.repository == 'SuperMonster003/AutoJs6'
         env:
           GH_TOKEN: ${{ secrets.AUTOJS6_RUNTIME_KIT_REPO_TOKEN || secrets.AUTOJS6_PLUGIN_REPO_TOKEN }}
           TARGET_TAG: ${{ inputs.tag || github.ref_name }}
@@ -133,6 +135,7 @@ jobs:
           done < <(gh release view "$tag" --repo "$RUNTIME_KIT_REPO" --json assets --jq '.assets[].name')
 
       - name: Trigger APK Builder plugin repository
+        if: github.repository == 'SuperMonster003/AutoJs6'
         env:
           GH_TOKEN: ${{ secrets.AUTOJS6_PLUGIN_REPO_TOKEN }}
           PLUGIN_REPO: SuperMonster003/AutoJs6-Plugin-APK-Builder-Template
