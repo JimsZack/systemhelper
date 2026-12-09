@@ -52,19 +52,26 @@ Generate a kit locally:
 .\gradlew.bat --console=plain :app:generateRuntimeKit
 ```
 
-Build the current monorepo distribution without embedding `template.apk` in the main app APK:
+The APK Builder service implementation is shared by the host and the standalone distribution from
+`:plugins:apk-builder-template-impl`. Both declare the service in the dedicated `:apkBuilderTemplate`
+process. The host includes the matching INRT `template.apk` by default; set
+`autojs.apkBuilder.includeBuiltInTemplate=false` to omit that payload.
+
+The host's Plugin Center settings include an opt-in **Use the built-in source** switch (off by default).
+When on, the host prefers its own APK Builder service and falls back to the standalone plugin if the
+built-in service is unavailable. When off, the existing standalone-plugin route is unchanged.
+
+Build the host and standalone plugin distribution:
 
 ```powershell
 .\gradlew.bat --console=plain assembleApkBuilderTemplateDistribution
 ```
 
-The app APK does not include the built-in template by default:
+The host APK includes the built-in template and its default signing keystore by default, including in the distribution task above. To omit both from a host build:
 
 ```properties
 autojs.apkBuilder.includeBuiltInTemplate=false
 ```
-
-Set it to `true` only for local compatibility debugging.
 
 ## Release Flow
 

@@ -57,6 +57,19 @@
 
     <org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory
         app:layout="@layout/preference_category_custom"
+        app:title="@string/text_apk_builder_template_source">
+
+        <org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
+            app:layout="@layout/preference_custom"
+            app:key="apk_builder_template_use_built_in_source"
+            app:defaultValue="false"
+            app:title="@string/text_apk_builder_template_use_built_in_source"
+            app:summary="@string/summary_apk_builder_template_use_built_in_source" />
+
+    </org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory>
+
+    <org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory
+        app:layout="@layout/preference_category_custom"
         app:title="@string/text_show">
 
         <org.autojs.autojs.theme.preference.MaterialPreference

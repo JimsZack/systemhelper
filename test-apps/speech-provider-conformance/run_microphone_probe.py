@@ -27,7 +27,7 @@ import sys
 import tempfile
 import time
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 FAKE = "org.autojs.plugin.speech.fake"
 REMOTE_DIR = "/sdcard/Download/autojs6-speech-probe"
 PHASE_SECONDS = 8

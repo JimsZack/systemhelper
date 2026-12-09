@@ -34,7 +34,7 @@ fun resolveSigningStoreFile(path: String): File {
 }
 
 android {
-    namespace = "org.autojs.plugin.apkbuilder.template.impl"
+    namespace = "org.autojs.plugin.apkbuilder.template.app"
     compileSdk = versions.sdkVersionCompile
 
     defaultConfig {
@@ -103,15 +103,7 @@ androidComponents {
 }
 
 dependencies {
-    implementation(project(":plugin-api:apk-builder-template"))
-    implementation(project(":plugin-api:common-plugin-api"))
-    implementation(project(":modules:android-axml"))
-    implementation(project(":modules:android-arsc-editor"))
-    implementation(project(":modules:apk-signer"))
-    implementation(libs.arsclib)
-    implementation(libs.prov)
-
-    testImplementation(libs.junit)
+    implementation(project(":plugins:apk-builder-template-impl"))
 }
 
 fun File.sha256String(): String {

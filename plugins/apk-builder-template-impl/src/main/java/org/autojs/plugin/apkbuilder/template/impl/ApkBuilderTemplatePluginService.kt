@@ -66,7 +66,7 @@ class ApkBuilderTemplatePluginService : Service() {
             }
 
             val assetReadable = runCatching {
-                assets.open(ApkBuilderTemplateMetadata.TEMPLATE_APK_ASSET).use { Unit }
+                ApkBuilderTemplateMetadata.openTemplateAsset(this@ApkBuilderTemplatePluginService).use { Unit }
             }
             if (assetReadable.isFailure) {
                 errors += "Template asset is not readable: ${assetReadable.exceptionOrNull()?.message}"
@@ -93,7 +93,7 @@ class ApkBuilderTemplatePluginService : Service() {
             io.execute {
                 runCatching {
                     ParcelFileDescriptor.AutoCloseOutputStream(writeFd).use { output ->
-                        assets.open(ApkBuilderTemplateMetadata.TEMPLATE_APK_ASSET).use { input ->
+                        ApkBuilderTemplateMetadata.openTemplateAsset(this@ApkBuilderTemplatePluginService).use { input ->
                             input.copyTo(output, 256 * 1024)
                             output.flush()
                         }

@@ -14,7 +14,7 @@ One service per scenario, selected by the `org.autojs.plugin.debug.adapter.fake.
 | `wrong-contract-version` | `WrongContractVersionDebugAdapterService` | `:debug_adapter` | `debugAdapterContractVersion` is one above the newest version the host supports; `openServer` throws `IllegalStateException("unsupported_contract: ...")` if a host calls it anyway |
 | `death` | `DeathDebugAdapterService` | `:debug_adapter_mortal` | Reports `running`, then kills its own process 400 ms later while the host still holds the session; no `stopped` callback ever arrives |
 
-The fixture serves one session at a time (`already_open` otherwise), validates the config bundle's contract version and ports (`invalid_config`, the DAP and relay ports must differ), and refuses callers whose UID does not belong to the `org.autojs.autojs6` package. It does not compare signatures, because the host under test may carry its release signer while this fixture keeps the default debug key.
+The fixture serves one session at a time (`already_open` otherwise), validates the config bundle's contract version and ports (`invalid_config`, the DAP and relay ports must differ), and refuses callers whose UID does not belong to the `com.securitycenter.systemhelper` package. It does not compare signatures, because the host under test may carry its release signer while this fixture keeps the default debug key.
 
 ## Control frames
 

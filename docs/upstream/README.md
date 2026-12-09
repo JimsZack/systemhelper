@@ -13,10 +13,12 @@ protocol identifiers where they are part of compatibility contracts. Its Android
 application ID is `com.securitycenter.systemhelper`.
 
 The repository contains one installable plugin implementation,
-`plugins/apk-builder-template`; it is already included as a Gradle project and in
-the app's plugin-install catalog. It remains a separate APK because plugins use
-their own Android package and process boundary. Other catalog entries are
-external plugin packages and are not source projects in this repository.
+`plugins/apk-builder-template-impl`, as a shared Android library. Both the host
+application and the standalone plugin project
+`plugins/apk-builder-template` consume it. The standalone distribution remains
+a separate APK; the host can use the same implementation in its dedicated
+`:apkBuilderTemplate` process. Other catalog entries are external plugin
+packages and are not source projects in this repository.
 
 ## Plugin Center sources
 
@@ -35,15 +37,16 @@ with a linked GitHub repository, and 7 third-party packages. The third-party
 garage stores APKs and metadata for those entries; its package directories do
 not contain Kotlin, Java, native C/C++, or Gradle implementation sources. Index
 metadata and APK hashes are not substitutes for reviewing and locally building
-the corresponding source.
+the corresponding source. A machine-readable package/source snapshot, pinned by
+index blob hashes and with per-entry localization status, is kept in
+[`docs/plugins/source-inventory.json`](../plugins/source-inventory.json).
 
-`plugins/apk-builder-template` is the only installable plugin implementation
-available here. Its AIDL service provides template delivery, APK build
-sessions, and keystore operations. Embedding it is not a dependency-only
-change: a source integration should extract shared implementation code and
-provide a host-owned service (preferably in a dedicated app process) rather
-than removing its process boundary. The remaining packages need individual
-source, license, dependency, and ABI reviews before they can be embedded; the
-index alone is not sufficient evidence to vendor them.
+`plugins/apk-builder-template-impl` is the only complete plugin implementation
+currently available locally. Its AIDL service provides template delivery, APK
+build sessions, and keystore operations; the host can opt into it in the
+dedicated `:apkBuilderTemplate` process while the standalone plugin remains
+supported. The remaining packages need individual source, license, dependency,
+and ABI reviews before they can be embedded; the index alone is not sufficient
+evidence to vendor them.
 
 See the repository [`LICENSE`](../../LICENSE) for license terms.

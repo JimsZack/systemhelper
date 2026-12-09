@@ -24,7 +24,7 @@ def main():
         raise SystemExit("This matrix requires a disposable emulator")
     if not adb("emu", "avd", "name").splitlines()[0].startswith("AI_Agent_Conformance_"):
         raise SystemExit("Use an AI_Agent_Conformance_* AVD with its own data directory")
-    host = adb("shell", "dumpsys", "package", "org.autojs.autojs6")
+    host = adb("shell", "dumpsys", "package", "com.securitycenter.systemhelper")
     if "versionName=" not in host or "versionName=conformance" in host:
         raise SystemExit("Install the real host, not the fake-host fixture")
     args.output.mkdir(parents=True, exist_ok=False)

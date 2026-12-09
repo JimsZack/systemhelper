@@ -37,7 +37,13 @@ object ApkBuilderTemplatePluginHost {
         proxyFactory = { binder -> IApkBuilderTemplatePlugin.Stub.asInterface(binder) },
         infoReader = { proxy -> proxy.getInfo() },
         preBindValidator = { context, serviceInfo ->
-            ApkBuilderPluginTrustPolicy.requireAccepted(context, serviceInfo.packageName)
+            if (serviceInfo.packageName != context.packageName) {
+                ApkBuilderPluginTrustPolicy.requireAccepted(context, serviceInfo.packageName)
+            } else {
+                check(ApkBuilderTemplateSourceStore.isBuiltInEnabled(context)) {
+                    "The built-in APK Builder Template source is disabled."
+                }
+            }
         },
         // The plugin process does the whole build without any incoming binder call (zipping the unsigned APK takes the
         // longest); bound as important it shares the build page's foreground importance, so vendor freezers that stop
@@ -77,6 +83,7 @@ object ApkBuilderTemplatePluginHost {
             .filter { supportsTemplateProtocol(it.pluginInfo, request.requiredProtocolVersion) }
             .sortedWith(
                 compareByDescending<AidlPluginHost.Discovered> { isExactHostVersionMatch(it.pluginInfo) }
+                    .thenBy { sourcePriority(appContext, it) }
                     .thenByDescending { it.pluginInfo?.versionCode ?: 0L }
                     .thenBy { it.serviceInfo.packageName }
             )
@@ -111,7 +118,7 @@ object ApkBuilderTemplatePluginHost {
     ): ResolvedRemoteBuilder? {
         val appContext = context.applicationContext
         val target = remoteBuildCandidates(appContext, requiredProtocolVersion)
-            .firstOrNull { preferredPackageName == null || it.serviceInfo.packageName == preferredPackageName }
+            .firstOrNull { matchesPreferredPackage(appContext, it, preferredPackageName) }
             ?: return null
         return ResolvedRemoteBuilder(
             target = target,
@@ -130,7 +137,7 @@ object ApkBuilderTemplatePluginHost {
             ?: ApkBuilderTemplateProtocol.REMOTE_BUILD_VERSION
         val candidates = remoteBuildCandidates(appContext, requiredProtocolVersion)
             .asSequence()
-            .filter { preferredPackageName == null || it.serviceInfo.packageName == preferredPackageName }
+            .filter { matchesPreferredPackage(appContext, it, preferredPackageName) }
             .toList()
 
         val target = candidates.firstOrNull() ?: return@openingApkBuildSession null
@@ -161,7 +168,7 @@ object ApkBuilderTemplatePluginHost {
         val appContext = context.applicationContext
         val target = remoteBuildCandidates(appContext, ApkBuilderTemplateProtocol.REMOTE_BUILD_VERSION)
             .firstOrNull { candidate ->
-                (preferredPackageName == null || candidate.serviceInfo.packageName == preferredPackageName) &&
+                matchesPreferredPackage(appContext, candidate, preferredPackageName) &&
                         supportsKeyStoreOperations(candidate.pluginInfo)
             }
             ?: return null
@@ -189,6 +196,7 @@ object ApkBuilderTemplatePluginHost {
             .filter { supportsRemoteBuild(it.pluginInfo, requiredProtocolVersion) }
             .sortedWith(
                 compareByDescending<AidlPluginHost.Discovered> { isExactHostVersionMatch(it.pluginInfo) }
+                    .thenBy { sourcePriority(context, it) }
                     .thenByDescending { remoteBuildProtocolVersion(it.pluginInfo) }
                     .thenByDescending { it.pluginInfo?.versionCode ?: 0L }
                     .thenBy { it.serviceInfo.packageName }
@@ -336,11 +344,40 @@ object ApkBuilderTemplatePluginHost {
         candidate: AidlPluginHost.Discovered,
     ): Boolean {
         val packageName = candidate.serviceInfo.packageName
-        return packageName == ApkBuilderTemplatePluginIds.PACKAGE_NAME &&
-                matchesTemplatePlugin(candidate.pluginInfo) &&
-                PluginEnableStore.isEnabled(context, packageName, true) &&
-                ApkBuilderPluginTrustPolicy.isAccepted(context, packageName)
+        val builtInEnabled = ApkBuilderTemplateSourceStore.isBuiltInEnabled(context)
+        val acceptedPackage = ApkBuilderTemplateSourcePolicy.acceptsPackage(
+            candidatePackageName = packageName,
+            hostPackageName = context.packageName,
+            externalPluginPackageName = ApkBuilderTemplatePluginIds.PACKAGE_NAME,
+            builtInEnabled = builtInEnabled,
+        )
+        val authorizedPackage = if (packageName == context.packageName) {
+            builtInEnabled
+        } else {
+            PluginEnableStore.isEnabled(context, packageName, true) &&
+                    ApkBuilderPluginTrustPolicy.isAccepted(context, packageName)
+        }
+        return acceptedPackage && matchesTemplatePlugin(candidate.pluginInfo) && authorizedPackage
     }
+
+    private fun matchesPreferredPackage(
+        context: Context,
+        candidate: AidlPluginHost.Discovered,
+        preferredPackageName: String?,
+    ): Boolean = ApkBuilderTemplateSourcePolicy.matchesPreferredPackage(
+        candidatePackageName = candidate.serviceInfo.packageName,
+        preferredPackageName = preferredPackageName,
+        hostPackageName = context.packageName,
+        externalPluginPackageName = ApkBuilderTemplatePluginIds.PACKAGE_NAME,
+        builtInEnabled = ApkBuilderTemplateSourceStore.isBuiltInEnabled(context),
+    )
+
+    private fun sourcePriority(context: Context, candidate: AidlPluginHost.Discovered): Int =
+        ApkBuilderTemplateSourcePolicy.sourcePriority(
+            candidatePackageName = candidate.serviceInfo.packageName,
+            hostPackageName = context.packageName,
+            builtInEnabled = ApkBuilderTemplateSourceStore.isBuiltInEnabled(context),
+        )
 
     private fun ensureStrictTarget(
         context: Context,

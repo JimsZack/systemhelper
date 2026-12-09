@@ -11,15 +11,18 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import org.autojs.autojs.apkbuilder.template.ApkBuilderTemplateSourceStore
 import org.autojs.autojs.core.plugin.center.download.PluginDownloads
 import org.autojs.autojs.core.plugin.center.download.PluginPackageStores
 import org.autojs.autojs.core.plugin.center.update.PluginUpdatePrefetchWorker
 import org.autojs.autojs.theme.preference.MaterialPreference
+import org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.toggleContentViewByItems
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import org.autojs.autojs6.BuildConfig
 import org.autojs.autojs6.R
 
 class PluginCenterSettingsFragment : PreferenceFragmentCompat() {
@@ -27,6 +30,7 @@ class PluginCenterSettingsFragment : PreferenceFragmentCompat() {
     private var autoMountManagePreference: MaterialPreference? = null
     private var hiddenPluginManagePreference: MaterialPreference? = null
     private var packageCachePreference: MaterialPreference? = null
+    private var builtInApkBuilderPreference: ThemeColorSwitchPreference? = null
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         setPreferencesFromResource(R.xml.fragment_plugin_center_preferences, rootKey)
@@ -52,6 +56,12 @@ class PluginCenterSettingsFragment : PreferenceFragmentCompat() {
                 true
             }
         packageCachePreference = findPreference(KEY_PLUGIN_CENTER_PACKAGE_CACHE)
+        builtInApkBuilderPreference = findPreference(ApkBuilderTemplateSourceStore.PREFERENCE_KEY)
+        if (!BuildConfig.APK_BUILDER_BUILT_IN_TEMPLATE_INCLUDED) {
+            builtInApkBuilderPreference?.let { preference ->
+                preference.parent?.removePreference(preference)
+            }
+        }
         packageCachePreference?.onPreferenceClickListener = Preference.OnPreferenceClickListener {
             onPackageCacheClicked()
             true

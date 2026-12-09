@@ -88,6 +88,7 @@ val supportedResourceLocales = setOf(
 )
 val apkFileExtension = utils.FILE_EXTENSION_APK
 val apkBuilderBuiltInTemplateAsset = "template.apk"
+val apkBuilderDefaultKeyStoreAsset = "default_key_store.bks"
 val apkBuilderTemplateDistributionTaskName = "assembleApkBuilderTemplateDistribution"
 val imageQuantNativeLibraryFileName = "libpngquant_bridge.so"
 val openCvNativeLibraryFileName = "libopencv_java4.so"
@@ -98,18 +99,11 @@ val apkBuilderTemplateDistributionRequested = providers.provider {
         taskName.substringAfterLast(':').equals(apkBuilderTemplateDistributionTaskName, ignoreCase = true)
     }
 }
-val apkBuilderIncludeBuiltInTemplateByProperty = providers.gradleProperty(apkBuilderIncludeBuiltInTemplateProperty)
+val apkBuilderIncludeBuiltInTemplate = providers.gradleProperty(apkBuilderIncludeBuiltInTemplateProperty)
     .map { value ->
         value.trim().lowercase().let { it !in setOf("false", "0", "no", "off") }
     }
-    .orElse(false)
-val apkBuilderIncludeBuiltInTemplate = providers.provider {
-    if (apkBuilderTemplateDistributionRequested.get()) {
-        false
-    } else {
-        apkBuilderIncludeBuiltInTemplateByProperty.get()
-    }
-}
+    .orElse(true)
 // LeakCanary is included in debug builds by default (docs/memory/ROADMAP.md D5 / T5); release builds never include it.
 // zh-CN: debug 构建默认包含 LeakCanary (docs/memory/ROADMAP.md D5 / T5); release 构建从不包含.
 val leakCanaryEnabled = providers.gradleProperty("autojs.leakcanary.enabled").orElse("true").get()
@@ -272,7 +266,6 @@ val prunedChangelogAssets = listOf("ar", "es", "fr", "ja", "ko", "ru", "zh-Hans"
 
 val appMergedAssetPruneIncludes = listOf(
     "declarations/**/*",
-    "default_key_store.bks",
     "docs/**/*",
     "sample/declarations/**/*",
 ) + prunedChangelogAssets
@@ -1511,6 +1504,7 @@ dependencies /* Flavored (after the android block, which creates the flavor conf
     // 签名器, CertCreator 与 SpongyCastle 留在 modules/apk-signer 供插件使用). main 源集中的 ApkBuilder 脚本门面在打包应用中抛出异常
     // (PackagedAppFeature.APK_BUILDER).
     "appImplementation"(project(":plugin-api:apk-builder-template"))
+    "appImplementation"(project(":plugins:apk-builder-template-impl"))
     "appImplementation"(project(":modules:apk-verifier"))
 
     // The compilation support (D39, P6.13): the clients of the TypeScript compiler, DEX compiler and R8 compiler plugins.
@@ -1592,6 +1586,9 @@ androidComponents {
         tasks.matching { it.name == mergeAssetsTaskName }.configureEach {
             val includeBuiltInTemplate = apkBuilderIncludeBuiltInTemplate.get()
             inputs.property(apkBuilderIncludeBuiltInTemplateProperty, includeBuiltInTemplate)
+            if (!isInrtVariant && includeBuiltInTemplate) {
+                dependsOn("assembleInrtRelease")
+            }
 
             doLast {
                 val includes = if (isInrtVariant) {
@@ -1600,7 +1597,7 @@ androidComponents {
                     appMergedAssetPruneIncludes + if (includeBuiltInTemplate) {
                         emptyList()
                     } else {
-                        listOf(apkBuilderBuiltInTemplateAsset)
+                        listOf(apkBuilderBuiltInTemplateAsset, apkBuilderDefaultKeyStoreAsset)
                     }
                 }
 
@@ -2143,6 +2140,38 @@ tasks {
         )
     }.configureEach {
         onlyIf { sdkLintVerification || !apkBuilderTemplateDistributionRequested.get() }
+    }
+
+    register("verifyAppReleaseApkBuilderAssets") {
+        group = "verification"
+        description = "Verifies the app release contains the configured built-in APK Builder assets."
+        dependsOn("packageAppRelease")
+        doLast {
+            val apkDirectory = layout.buildDirectory.dir("outputs/apk/app/release").get().asFile
+            val apks = apkDirectory.walkTopDown()
+                .filter { it.isFile && it.extension.equals(apkFileExtension, ignoreCase = true) }
+                .toList()
+            check(apks.isNotEmpty()) { "No app release APKs were found below $apkDirectory" }
+
+            apks.forEach { apk ->
+                ZipFile(apk).use { zip ->
+                    val template = zip.getEntry("assets/$apkBuilderBuiltInTemplateAsset")
+                    val defaultKeyStore = zip.getEntry("assets/$apkBuilderDefaultKeyStoreAsset")
+                    if (apkBuilderIncludeBuiltInTemplate.get()) {
+                        check(template != null && template.size > 0L) {
+                            "${apk.name} is missing the built-in APK Builder template asset"
+                        }
+                        check(defaultKeyStore != null && defaultKeyStore.size > 0L) {
+                            "${apk.name} is missing the built-in APK Builder default keystore asset"
+                        }
+                    } else {
+                        check(template == null && defaultKeyStore == null) {
+                            "${apk.name} contains built-in APK Builder assets despite the opt-out property"
+                        }
+                    }
+                }
+            }
+        }
     }
 
     val openCvSeparationTasks = listOf(

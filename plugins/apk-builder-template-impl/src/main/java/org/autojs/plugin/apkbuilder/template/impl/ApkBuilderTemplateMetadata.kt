@@ -16,6 +16,8 @@ object ApkBuilderTemplateMetadata {
     const val TEMPLATE_APK_ASSET = "runtime-kit/template.apk"
     const val DEFAULT_KEY_STORE_ASSET = "runtime-kit/default_key_store.bks"
     private const val TEMPLATE_SHA256_ASSET = "runtime-kit/template.apk.sha256"
+    private const val HOST_TEMPLATE_APK_ASSET = "template.apk"
+    private const val HOST_DEFAULT_KEY_STORE_ASSET = "default_key_store.bks"
 
     fun pluginInfo(context: Context): PluginInfo {
         val templateInfo = templateInfo(context)
@@ -104,6 +106,17 @@ object ApkBuilderTemplateMetadata {
         )
     }
 
+    fun openTemplateAsset(context: Context) =
+        runCatching { context.assets.open(TEMPLATE_APK_ASSET) }
+            .getOrElse { context.assets.open(HOST_TEMPLATE_APK_ASSET) }
+
+    fun openDefaultKeyStoreAsset(context: Context) =
+        runCatching { context.assets.open(DEFAULT_KEY_STORE_ASSET) }
+            .getOrElse { context.assets.open(HOST_DEFAULT_KEY_STORE_ASSET) }
+
+    fun hasTemplateAsset(context: Context): Boolean =
+        runCatching { openTemplateAsset(context).use { Unit } }.isSuccess
+
     private fun loadRuntimeKitOrNull(context: Context): JSONObject? {
         return runCatching {
             JSONObject(readTextAssetOrNull(context, RUNTIME_KIT_JSON_ASSET).orEmpty())
@@ -140,7 +153,7 @@ object ApkBuilderTemplateMetadata {
 
     private fun templateSizeBytes(context: Context): Long {
         return runCatching {
-            context.assets.open(TEMPLATE_APK_ASSET).use { input ->
+            openTemplateAsset(context).use { input ->
                 val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
                 var total = 0L
                 while (true) {

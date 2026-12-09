@@ -156,7 +156,7 @@ class RemoteApkLightweightBuilder(
         if (!targetDir.mkdirs()) {
             throw IOException("Failed to create APK build directory: ${targetDir.path}")
         }
-        ZipInputStream(appContext.assets.open(TEMPLATE_APK_ASSET).buffered(BUFFER_SIZE)).use { zip ->
+        ZipInputStream(ApkBuilderTemplateMetadata.openTemplateAsset(appContext).buffered(BUFFER_SIZE)).use { zip ->
             val canonicalRoot = targetDir.canonicalFile
             while (true) {
                 val entry = zip.nextEntry ?: break
@@ -539,7 +539,7 @@ class RemoteApkLightweightBuilder(
             )
         }
         val defaultKeyStore = File(workspace.root, "default_key_store.bks")
-        appContext.assets.open(DEFAULT_KEY_STORE_ASSET).use { input ->
+        ApkBuilderTemplateMetadata.openDefaultKeyStoreAsset(appContext).use { input ->
             FileOutputStream(defaultKeyStore, false).use { output ->
                 input.copyTo(output, BUFFER_SIZE)
                 output.flush()
@@ -616,8 +616,6 @@ class RemoteApkLightweightBuilder(
 
     companion object {
         private const val BUFFER_SIZE = 256 * 1024
-        private const val TEMPLATE_APK_ASSET = ApkBuilderTemplateMetadata.TEMPLATE_APK_ASSET
-        private const val DEFAULT_KEY_STORE_ASSET = ApkBuilderTemplateMetadata.DEFAULT_KEY_STORE_ASSET
         private const val CONFIG_FILE_NAME = "project.json"
         private const val DEFAULT_MAIN_SCRIPT = "main.js"
         private const val DEFAULT_OUTPUT_APK = "remote-build.apk"
