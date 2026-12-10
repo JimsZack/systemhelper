@@ -63,7 +63,7 @@ fun interface BatchRenameScriptProgress {
 
 /**
  * The `files.batchRename` script API without Rhino (plugin roadmap P3.2, appendix B): `plan` enumerates the targets
- * and asks the plugin, `apply` executes a plan through the shared host executor, `undo` and `history` work on the shared
+ * and asks the selected planner, `apply` executes a plan through the shared host executor, `undo` and `history` work on the shared
  * journal. Values come back as maps and lists the Rhino layer turns into script objects. A script keeps its last
  * [MAX_PLANS] plans; `apply` finds a plan by its ID, plans again when the script changed `excluded` flags or the conflict
  * policy, and runs each plan at most once.

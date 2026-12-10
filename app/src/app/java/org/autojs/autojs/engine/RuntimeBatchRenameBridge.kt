@@ -28,8 +28,8 @@ internal class RuntimeBatchRenameBridge(private val context: Context, private va
     private val service by lazy {
         BatchRenameScriptService(
             executor = { BatchRenameHostServices.executor(context) },
-            planner = { request -> BatchRenamePluginHost.planForScript(context, request) },
-            presets = { BatchRenamePluginHost.presetsForScript(context) },
+            planner = { request -> BatchRenamePlannerSource.plan(context, request) },
+            presets = { BatchRenamePlannerSource.presets(context) },
         )
     }
 
@@ -40,7 +40,7 @@ internal class RuntimeBatchRenameBridge(private val context: Context, private va
     override fun errorOf(error: Throwable): Pair<String, String> = PackagedAppBatchRenameBridge.errorOfBatchRename(error)
 
     override suspend fun invoke(client: Client, id: String, method: String, args: JSONArray): Any? = when (method) {
-        "isAvailable" -> BatchRenamePluginHost.isAvailable(context)
+        "isAvailable" -> BatchRenamePlannerSource.isAvailable(context)
         "plan" -> {
             val files = BatchRenameScriptArguments.paths(args.json(0)).map(::file)
             service.plan(files, options(args))
@@ -60,10 +60,10 @@ internal class RuntimeBatchRenameBridge(private val context: Context, private va
         }
         "undo" -> service.undo(BatchRenameScriptArguments.batchId(args.json(0)))
         "history" -> service.history(BatchRenameScriptArguments.historyLimit(args.json(0), Int.MAX_VALUE))
-        "presets" -> BatchRenamePluginHost.presetsForScript(context).map { linkedMapOf("name" to it.name, "options" to LinkedHashMap(it.options)) }
+        "presets" -> BatchRenamePlannerSource.presets(context).map { linkedMapOf("name" to it.name, "options" to LinkedHashMap(it.options)) }
         "importPresets" -> {
             val onConflict = BatchRenameScriptArguments.presetConflict(args.json(1))
-            val result = BatchRenamePluginHost.importPresetsForScript(context, args.getString(0), onConflict)
+            val result = BatchRenamePlannerSource.importPresets(context, args.getString(0), onConflict)
             linkedMapOf("imported" to result.imported, "skipped" to result.skipped, "rejected" to result.rejected)
         }
         "deleteHistory" -> service.deleteHistory(BatchRenameScriptArguments.historyBatchId(args.json(0)))

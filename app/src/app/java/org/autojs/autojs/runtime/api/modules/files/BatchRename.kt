@@ -48,7 +48,7 @@ import kotlin.coroutines.ContinuationInterceptor
  * zh-CN: `files.batchRename` (插件路线图 P3.2, D2, D9, 附录 B): 可调用的 `files.batchRename(paths, options)` (一步完成方案与执行),
  * 以及 `plan`, `apply`, `undo`, `history`, `isAvailable`, `presets`, `importPresets` (插件路线图 D36), `preview` (D37), `plan` /
  * `apply` / `undo` / `presets` / `importPresets` / `preview` 的 `Async` 形态与 `BatchRenameError` 构造器.
- * `$files.batchRename` 为同一对象. 名称由 Batch Rename 插件计算; 宿主负责枚举目标, 执行, 记录与撤销改名 ([BatchRenameScriptService]).
+ * `$files.batchRename` 为同一对象. 名称由所选的内置或插件方案器计算; 宿主负责枚举目标, 执行, 记录与撤销改名 ([BatchRenameScriptService]).
  * 这里只做 Rhino 转换, 是 AutoJs6 中的 [BatchRenameBackend]; 打包应用使用 [PackagedAppBatchRename] (docs/inrt-slim/ROADMAP.md P6.26, D55).
  * 同步形态以脚本的 Job 阻塞脚本线程 (停止脚本即取消等待), 改名与 `onProgress` 回调都在该线程上运行. `Async`
  * 形态在脚本的协程作用域里运行, 进度与结果在脚本线程上送达. 抛出异常的 `onProgress` 不会中断批次: 批次完成并记入日志后, 调用再抛出
@@ -63,8 +63,8 @@ class BatchRename(private val scriptRuntime: ScriptRuntime) : ArgumentGuards(), 
         val context = ScriptRuntime.applicationContext
         BatchRenameScriptService(
             executor = { BatchRenameHostServices.executor(context) },
-            planner = { request -> BatchRenamePluginHost.planForScript(context, request) },
-            presets = { BatchRenamePluginHost.presetsForScript(context) },
+            planner = { request -> BatchRenamePlannerSource.plan(context, request) },
+            presets = { BatchRenamePlannerSource.presets(context) },
         )
     }
 
@@ -231,7 +231,7 @@ class BatchRename(private val scriptRuntime: ScriptRuntime) : ArgumentGuards(), 
     @RhinoRuntimeFunctionInterface
     override fun isAvailable(runtime: ScriptRuntime, args: Array<out Any?>): Any? = guarded {
         ensureArgumentsIsEmpty(args) {
-            sync { BatchRenamePluginHost.isAvailable(ScriptRuntime.applicationContext) }
+            sync { BatchRenamePlannerSource.isAvailable(ScriptRuntime.applicationContext) }
         }
     }
 
@@ -276,7 +276,7 @@ class BatchRename(private val scriptRuntime: ScriptRuntime) : ArgumentGuards(), 
     }
 
     private suspend fun presetsView(): List<Map<String, Any?>> =
-        BatchRenamePluginHost.presetsForScript(ScriptRuntime.applicationContext).map { linkedMapOf("name" to it.name, "options" to LinkedHashMap(it.options)) }
+        BatchRenamePlannerSource.presets(ScriptRuntime.applicationContext).map { linkedMapOf("name" to it.name, "options" to LinkedHashMap(it.options)) }
 
     /** Checks the arguments of `importPresets` on the script thread and returns the work that asks the plugin. */
     private fun importWork(document: Any?, options: Any?): suspend () -> Map<String, Any?> {
@@ -290,7 +290,7 @@ class BatchRename(private val scriptRuntime: ScriptRuntime) : ArgumentGuards(), 
         }
         val onConflict = BatchRenameScriptArguments.presetConflict(json(options))
         return {
-            val result = BatchRenamePluginHost.importPresetsForScript(ScriptRuntime.applicationContext, text, onConflict)
+            val result = BatchRenamePlannerSource.importPresets(ScriptRuntime.applicationContext, text, onConflict)
             linkedMapOf("imported" to result.imported, "skipped" to result.skipped, "rejected" to result.rejected)
         }
     }

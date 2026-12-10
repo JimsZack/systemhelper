@@ -70,6 +70,19 @@
 
     <org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory
         app:layout="@layout/preference_category_custom"
+        app:title="@string/text_batch_rename_planner_source">
+
+        <org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
+            app:layout="@layout/preference_custom"
+            app:key="batch_rename_use_built_in_planner"
+            app:defaultValue="false"
+            app:title="@string/text_batch_rename_use_built_in_planner"
+            app:summary="@string/summary_batch_rename_use_built_in_planner" />
+
+    </org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory>
+
+    <org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory
+        app:layout="@layout/preference_category_custom"
         app:title="@string/text_file_inspector_source">
 
         <org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
