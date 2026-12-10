@@ -1,23 +1,20 @@
 <!--suppress HtmlDeprecatedAttribute, HttpUrlsUsage -->
 
 <div align="center">
+  <h1>SystemHelper</h1>
   <p>
-    <img src="https://s1.imagehub.cc/images/2023/03/07/af8ed087c9d354b9ab6142aae7bbafb6.png" alt="autojs6-banner_800×224" border="0" width="704" />
+    تطبيق Android للمساعدة في مهام النظام والأتمتة
   </p>
 
-  <p>أداة أتمتة JavaScript لنظام Android مدعومة بخدمة الوصول</p>
+  <p><code>com.securitycenter.systemhelper</code></p>
 
   <p>
-    <a href="https://github.com/SuperMonster003/AutoJs6/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/SuperMonster003/AutoJs6?label=Release"/></a>
-    <a href="https://github.com/SuperMonster003/AutoJs6/issues"><img alt="GitHub closed issues" src="https://img.shields.io/github/issues/SuperMonster003/AutoJs6?color=A24232&label=Issues"/></a>
-    <a href="https://github.com/SuperMonster003/AutoJs6/commit/99a1d8490fac5b6d55f6f183db59ad833a2064ed"><img alt="Created" src="https://img.shields.io/date/1636632233?color=2e7d32&label=Created"/></a>
+    <a href="https://github.com/JimsZack/systemhelper/releases"><img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/JimsZack/systemhelper?label=Release"/></a>
+    <a href="https://github.com/JimsZack/systemhelper/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/JimsZack/systemhelper?color=A24232&label=Issues"/></a>
+    <a href="https://github.com/JimsZack/systemhelper/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/JimsZack/systemhelper?color=534BAE&label=License"/></a>
     <br>
     <a href="https://developer.android.com/studio/archive"><img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-2023.3+-B64FC8"/></a>
     <a href="https://www.jetbrains.com/idea/download/other.html"><img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ%20IDEA-2023.3+-EE4677"/></a>
-    <br>
-    <a href="https://github.com/mozilla/rhino"><img alt="Rhino" src="https://img.shields.io/badge/Rhino-2.0.0--SNAPSHOT-795548"/></a>
-    <a href="https://www.jetbrains.com/?from=AutoJs6"><img alt="JetBrains supporter" src="https://img.shields.io/badge/Supporter-JetBrains-AA2786"/></a>
-    <a href="https://github.com/SuperMonster003/AutoJs6/blob/master/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/SuperMonster003/AutoJs6?color=534BAE&label=License"/></a>
   </p>
 </div>
 
@@ -46,62 +43,12 @@
 
 ******
 
-[Auto.js](https://github.com/hyb1996/Auto.js) هو برنامج أتمتة JavaScript مدعوم على منصة Android مع [خدمة الوصول](https://developer.android.com/guide/topics/ui/accessibility/service?hl=zh-cn).
+SystemHelper تطبيق Android مستقل للمساعدة في مهام النظام والأتمتة.
 
-تم إصدار Auto.js لأول مرة بواسطة [hyb1996](https://github.com/hyb1996) في `2017/01/27`، وتوقف الصيانة في `2020/03/13`، وكان الإصدار الأخير هو `4.1.1 Alpha2` ورقم البنية `461`.
+هذا المستودع مشروع مستقل مشتق من AutoJs6، وليس مشروعًا أو إصدارًا رسميًا له. نحتفظ بالتراخيص وإشعارات حقوق النشر ومعلومات المصدر المنطبقة، مع فصل هوية التطبيق وحدود الوحدات وتطبيقات الإضافات التي خضعت لمراجعة محلية تدريجيًا.
 
-تم تطوير AutoJs6 استنادًا إلى المشروع النهائي لـ Auto.js في `2021/12/01`، ويستمر في أن يكون مفتوح المصدر ومجاني.
-
-أعلن AutoJs6 في `2026/12/02` التوقف الدائم عن الصيانة ([#603](https://github.com/SuperMonster003/AutoJs6/issues/603)), والإصدار الأخير هو `6.8.1`. تبقى الشيفرة المصدرية والوثائق والنقاشات السابقة على GitHub, وستُؤرشف المستودعات للقراءة فقط في `2026/12`. لن يعود النطاق autojs6.com ملكا لهذا المشروع بعد انتهاء صلاحيته في `2027/03/23`, وستتوقف الوثائق على الإنترنت والروابط المختصرة في الإصدارات القديمة عن العمل حينها, لذا اعتمد على العناوين على GitHub (الوثائق: [supermonster003.github.io/AutoJs6-Documentation](https://supermonster003.github.io/AutoJs6-Documentation/)). يمكنك إنشاء نسخة متفرعة (fork) من هذا المشروع ضمن ما تسمح به رخصة MPL-2.0.
-
-الجدول أدناه يضم بعض المشاريع ذات الصلة بـ Auto.js:
-
-| <span style="word-break:keep-all;white-space:nowrap">المشروع</span> | <span style="word-break:keep-all;white-space:nowrap">اسم التطبيق</span> | <span style="word-break:keep-all;white-space:nowrap">المطورون الرئيسيون</span> | <span style="word-break:keep-all;white-space:nowrap">تاريخ الإنشاء</span> | <span style="word-break:keep-all;white-space:nowrap">آخر نشاط</span> | <span style="word-break:keep-all;white-space:nowrap">فترة الصيانة النشطة (سنة)</span> |
-|:------:|:------:|:------:|:------:|:------:|:------:|
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs6](https://github.com/SuperMonster003/AutoJs6)</span> | <span style="word-break:keep-all;white-space:nowrap">[AutoJs6](https://github.com/SuperMonster003/AutoJs6/blob/a8ce1b9acb541e9736c33134be3194c3148a15a3/common/src/main/res/values/strings.xml#L27)</span> | <span style="word-break:keep-all;white-space:nowrap">[SuperMonster003](https://github.com/SuperMonster003)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2021/12/01`](https://github.com/SuperMonster003/AutoJs6/commit/99a1d8490fac5b6d55f6f183db59ad833a2064ed)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2026/12/05`](https://github.com/SuperMonster003/AutoJs6/releases/tag/v6.8.1)</span> | <span style="word-break:keep-all;white-space:nowrap">5.01</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoX](https://github.com/aiselp/AutoX)</span> | <span style="white-space:pre">[Autox.js&#160;v7](https://github.com/aiselp/AutoX/blob/484491fd5fe12b8203d0b09c181eb0f471c0ea9f/app/build.gradle.kts#L124)</span> | <span style="word-break:keep-all;white-space:nowrap">[aiselp](https://github.com/aiselp)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2024/04/21`](https://github.com/aiselp/AutoX/commit/c76e80b0d049947b0f3ac49ada2d16d0b10c2800)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2026/10/09`](https://github.com/aiselp/AutoX/commit/54d2638fec07c0bd79663e286e8e426a6e28511e)</span> | <span style="word-break:keep-all;white-space:nowrap">2.47</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[Autoxjs_v6_ozobi](https://github.com/ozobiozobi/Autoxjs_v6_ozobi)</span> | <span style="white-space:pre">[Autox.js&#160;v6_ozobi](https://github.com/ozobiozobi/Autoxjs_v6_ozobi/blob/a651d02246e09cfbbfa87e6eaccf900fab/app/build.gradle.kts#L143)</span> | <span style="word-break:keep-all;white-space:nowrap">[ozobiozobi](https://github.com/ozobiozobi)</span> | <span style="word-break:keep-all;white-space:nowrap">`2024/10/01`</span> | <span style="word-break:keep-all;white-space:nowrap">[`2026/04/16`](https://github.com/ozobiozobi/Autoxjs_v6_ozobi/commit/e8563000af8068f07f821a4a8b23d4457167c1ab)</span> | <span style="word-break:keep-all;white-space:nowrap">1.54</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs4](https://github.com/SuperMonster003/AutoJs4)</span> | <span style="word-break:keep-all;white-space:nowrap">[AutoJs4](https://github.com/SuperMonster003/AutoJs4/blob/a6b952704b8305aed1bb6265f40acb3598ac80df/app/src/main/res/values/strings.xml#L2)</span> | <span style="word-break:keep-all;white-space:nowrap">[SuperMonster003](https://github.com/SuperMonster003)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2023/04/11`](https://github.com/SuperMonster003/AutoJs4/commit/8de11699b608be1c1f49f0f10e2e2826f8c77978)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2026/03/15`](https://github.com/SuperMonster003/AutoJs4/commit/3fb08269198ebd49a880ab3ca2621383eaa10443)</span> | <span style="word-break:keep-all;white-space:nowrap">2.93</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoX](https://github.com/autox-community/AutoX)</span> | <span style="white-space:pre">[Autox.js&#160;v6](https://github.com/autox-community/AutoX/blob/8b6776cff8b0fca4be4a52719b7d7d07c0a058f3/app/build.gradle#L130)</span> | <span style="word-break:keep-all;white-space:nowrap">[autox-community](https://github.com/autox-community)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2025/03/30`](https://github.com/autox-community/AutoX/commit/696181012293d6fc6c6d6333b80bc5be6c2b442d)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2025/11/29`](https://github.com/autox-community/AutoX/commit/4dca21b4af5e17e3f6c372d8b74d9700a3c8fa5a)</span> | <span style="word-break:keep-all;white-space:nowrap">0.67</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[Auto.js](https://github.com/TonyJiangWJ/Auto.js)</span> | <span style="word-break:keep-all;white-space:nowrap">[Auto.js&#160;M](https://github.com/TonyJiangWJ/Auto.js/blob/268ec8895bbfa28fc7715154eb15b1c1eaaefd14/app/src/main/res/values/strings.xml#L2)</span> | <span style="word-break:keep-all;white-space:nowrap">[TonyJiangWJ](https://github.com/TonyJiangWJ)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2019/11/21`](https://github.com/TonyJiangWJ/Auto.js/commit/dbd71b8c0ab0737b2666f2cc1dc5ecd3c82f83fd)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2025/08/22`](https://github.com/TonyJiangWJ/Auto.js/commit/2fd2cd000e5d9dff2f584ecbb3bf6980bbcba64b)</span> | <span style="word-break:keep-all;white-space:nowrap">5.76</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoX](https://github.com/kkevsekk1/AutoX)</span> | <span style="white-space:pre">[Autox.js](https://github.com/kkevsekk1/AutoX/blob/8143e4ed893d4af05d22aa791b83a962f9959873/app/src/main/res/values/strings.xml#L2)</span> | <span style="word-break:keep-all;white-space:nowrap">[kkevsekk1](https://github.com/kkevsekk1)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2020/07/24`](https://github.com/aiselp/AutoX/commit/3f99d7a3457aaa7eb733a30a0c8ba487d352ebf1)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2024/11/14`](https://github.com/aiselp/AutoX/commit/e71906d87e33f7ae932bb81622bbce84d6372b7a)</span> | <span style="word-break:keep-all;white-space:nowrap">4.31</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoX](https://github.com/kkevsekk1/AutoX)</span> | <span style="white-space:pre">[Autox.js&#160;v6](https://github.com/kkevsekk1/AutoX/blob/8b6776cff8b0fca4be4a52719b7d7d07c0a058f3/app/build.gradle#L130)</span> | <span style="word-break:keep-all;white-space:nowrap">[wilinz](https://github.com/wilinz) / [aiselp](https://github.com/aiselp)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2022/05/26`](https://github.com/aiselp/AutoX/commit/a8c3ebf26d1c5bf0f912b10889efce24261c52ac)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2024/06/27`](https://github.com/aiselp/AutoX/commit/015f4f3278ebcb7da6604b41ec0dc69505423e75)</span> | <span style="word-break:keep-all;white-space:nowrap">2.09</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[autojs4](https://github.com/blackcd318/autojs4)</span> | <span style="word-break:keep-all;white-space:nowrap">Auto.js</span> | <span style="word-break:keep-all;white-space:nowrap">[blackcd318](https://github.com/blackcd318)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2021/12/15`](https://github.com/blackcd318/autojs4/commit/64828428dac44f66360b107be177e177b7e449fa)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2023/07/31`](https://github.com/blackcd318/autojs4/commit/fabfb0bab6c95166afabe9ed56cf7912b34b3a68)</span> | <span style="word-break:keep-all;white-space:nowrap">1.62</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[openautojs](https://github.com/openautojs/openautojs)</span> | <span style="white-space:pre">[OpenAuto.js](https://github.com/openautojs/openautojs/blob/a11feaad025154de9b453ba70b49e94a6ca8b48a/app/src/main/res-i18n/values/strings.xml#L2)</span> | <span style="word-break:keep-all;white-space:nowrap">[openautojs](https://github.com/openautojs)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2023/02/17`](https://github.com/openautojs/openautojs/commit/29adb5d1953a56c825decff30fc20de831092f38)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2023/04/16`](https://github.com/openautojs/openautojs/commit/f23289d25edbcb1b1b73248006a46462d437f826)</span> | <span style="word-break:keep-all;white-space:nowrap">0.16</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[Auto.js Pro 9](https://pro.autojs.org/)</span> | <span style="word-break:keep-all;white-space:nowrap">AutoJsPro</span> | <span style="word-break:keep-all;white-space:nowrap">[hyb1996](https://github.com/hyb1996)</span> | <span style="word-break:keep-all;white-space:nowrap">`2021/03/28`</span> | <span style="word-break:keep-all;white-space:nowrap">`2023/02/09`</span> | <span style="word-break:keep-all;white-space:nowrap">1.87</span> |
-| <span style="word-break:keep-all;white-space:nowrap">Auto.js Pro 8</span> | <span style="word-break:keep-all;white-space:nowrap">AutoJsPro</span> | <span style="word-break:keep-all;white-space:nowrap">[hyb1996](https://github.com/hyb1996)</span> | <span style="word-break:keep-all;white-space:nowrap">`2019/10/13`</span> | <span style="word-break:keep-all;white-space:nowrap">`2021/07/24`</span> | <span style="word-break:keep-all;white-space:nowrap">1.78</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[Auto.js](https://github.com/hyb1996/Auto.js)</span> | <span style="word-break:keep-all;white-space:nowrap">[Auto.js](https://github.com/SuperMonster003/AutoJs6/blob/ab2ad906e767f188c70c33e22224104b5c2c0135/app/src/main/res/values/strings.xml#L2)</span> | <span style="word-break:keep-all;white-space:nowrap">[hyb1996](https://github.com/hyb1996)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2017/01/27`](https://github.com/SuperMonster003/AutoJs6/commit/307dbe8859692c48f1d3594d99077c0a2638bb39)</span> | <span style="word-break:keep-all;white-space:nowrap">[`2020/03/13`](https://github.com/SuperMonster003/AutoJs6/commit/483c6492b7fa8aaf3f29544fbb9b55c46c3dc9e0)</span> | <span style="word-break:keep-all;white-space:nowrap">3.13</span> |
-| <span style="word-break:keep-all;white-space:nowrap">Auto.js Pro 7</span> | <span style="word-break:keep-all;white-space:nowrap">Auto.js</span> | <span style="word-break:keep-all;white-space:nowrap">[hyb1996](https://github.com/hyb1996)</span> | <span style="word-break:keep-all;white-space:nowrap">`2019/03/13`</span> | <span style="word-break:keep-all;white-space:nowrap">`2019/07/08`</span> | <span style="word-break:keep-all;white-space:nowrap">0.32</span> |
-
-تم تحديث البيانات في 9 October 2026.
-
-تم تصنيف سجلات البيانات بترتيب تنازلي حسب `آخر نشاط`.
-
-التواريخ في الجدول هي تقديرات وقد تختلف عن الواقع.
-
-في الجدول، تعد إصدارات Auto.js Pro 7/8/9 مدفوعة، والبقية مفتوحة المصدر ومجانية.
-
-******
-
-### المشاريع ذات الصلة
-
-******
-
-[AutoJs4](https://github.com/SuperMonster003/AutoJs4) هو نسخة مستنسخة من آخر إصدار مفتوح المصدر من Auto.js `4.1.1 Alpha2`, يحتفظ بالشيفرة المصدرية الأصلية ولا يتلقى سوى التحديثات اللازمة لإبقائه قابلا للبناء والتشغيل على إصدارات Android الحديثة.
-
-يعد AutoJs4 أيضا المرجع السلوكي لـ AutoJs6: باستثناء بعض الحالات الخاصة, يجب أن يعمل أي سكربت يعمل بشكل صحيح على AutoJs4 بشكل صحيح أيضا على AutoJs6 وبنفس التأثير والنتيجة تماما.
-
-العلاقة بين [AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation) و [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) مشابهة: يحتفظ الأول بالمصدر النهائي لوثائق Auto.js `4.1.0` ويعد المرجع للثاني.
-
-يسرد الجدول أدناه هذه المشاريع والعلاقة بينها مع روابط مباشرة:
-
-| <span style="word-break:keep-all;white-space:nowrap">المشروع</span> | <span style="word-break:keep-all;white-space:nowrap">الوصف</span> | <span style="word-break:keep-all;white-space:nowrap">روابط</span> |
-|:------:|:------|:------:|
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs6](https://github.com/SuperMonster003/AutoJs6)</span> | أداة أتمتة JavaScript لمنصة Android, تطوير ثانوي لـ Auto.js (المشروع الحالي) | <span style="word-break:keep-all;white-space:nowrap">[مشروع الوثائق](https://github.com/SuperMonster003/AutoJs6-Documentation) / [القراءة عبر الإنترنت](https://supermonster003.github.io/AutoJs6-Documentation)</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs4](https://github.com/SuperMonster003/AutoJs4)</span> | نسخة مستنسخة من Auto.js `4.1.1 Alpha2`, تحتفظ بالشيفرة المصدرية الأصلية وتعد المرجع السلوكي لـ AutoJs6 | <span style="word-break:keep-all;white-space:nowrap">[مشروع الوثائق](https://github.com/SuperMonster003/AutoJs4-Documentation)</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation)</span> | وثائق تطبيق AutoJs6, يشترك الموقع الإلكتروني وملحق الوثائق دون اتصال في نفس مصدر المحتوى | <span style="word-break:keep-all;white-space:nowrap">[مشروع التطبيق](https://github.com/SuperMonster003/AutoJs6) / [القراءة عبر الإنترنت](https://supermonster003.github.io/AutoJs6-Documentation)</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs4-Documentation](https://github.com/SuperMonster003/AutoJs4-Documentation)</span> | نسخة مستنسخة من وثائق Auto.js `4.1.0`, تحتفظ بالوثائق الأصلية وتعد المرجع لوثائق AutoJs6 | <span style="word-break:keep-all;white-space:nowrap">[مشروع التطبيق](https://github.com/SuperMonster003/AutoJs4)</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[AutoJs6-Plugin-AutoJs4-Runtime](https://github.com/SuperMonster003/AutoJs6-Plugin-AutoJs4-Runtime)</span> | إضافة لـ AutoJs6 تضم محرك AutoJs4 لتشغيل السكربتات بالمحرك الأصلي ومقارنة النتائج مع AutoJs6 | <span style="word-break:keep-all;white-space:nowrap">[مشروع التطبيق](https://github.com/SuperMonster003/AutoJs6) / [AutoJs4](https://github.com/SuperMonster003/AutoJs4)</span> |
+* [تاريخ المشروع الأصلي ومعلومات المصدر](https://github.com/JimsZack/systemhelper/blob/master/docs/upstream/README.md)
+* [مواصفات البروتوكول المؤرشفة](https://github.com/JimsZack/systemhelper/tree/master/docs/upstream-protocol)
 
 ******
 
@@ -120,9 +67,11 @@
 * دعم تجميع ملفات أو مشاريع السكربت إلى ملفات APK
 * دعم توسيع الميزات باستخدام صلاحيات الروت (النقر, السحب, التسجيل, أوامر shell)
 * دعم الاستخدام كمكون إضافي لـ Tasker
-* دعم الاتصال بـ VSCode وتطوير سطح المكتب (تحتاج إلى المكون الإضافي [AutoJs6-VSCode-Extension](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension))
+* يدعم الاتصال بـ VSCode للتطوير على الحاسوب (يتطلب الامتداد الأصلي [AutoJs6-VSCode-Extension](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension) الذي تتم صيانته بشكل منفصل)
 
-يقرأ مركز الملحقات محاذاة الصفحات من الفهرس الرسمي و manifest المثبت, ويحذر قبل تثبيت أو تفعيل إصدارات غير متوافقة على أجهزة 16 KB. [16 KB roadmap](https://github.com/SuperMonster003/AutoJs6/blob/master/docs/dev/page-size-16kb-roadmap.md)
+يقرأ مركز الملحقات محاذاة الصفحات من الفهرس الرسمي و manifest المثبت، ويحذر قبل تثبيت أو تفعيل إصدارات غير متوافقة على أجهزة 16 KB. [دليل Android لأحجام الصفحات 16 KB](https://developer.android.com/guide/practices/page-sizes)
+
+إدخالات مركز الملحقات هي بيانات فهرس تشير إلى حزم موزعة بشكل مستقل، وليست تطبيقات مضمّنة. لا يثبت إدخال الفهرس أو تجزئة APK مراجعة الشيفرة المصدرية؛ راجع [جرد المصادر وملاحظات المراجعة](https://github.com/JimsZack/systemhelper/blob/master/docs/upstream/README.md#plugin-center-sources).
 
 ******
 
@@ -133,11 +82,10 @@
 - نظام تشغيل Android
 - [API](https://developer.android.com/guide/topics/manifest/uses-sdk-element#ApiLevels) [24](https://developer.android.com/reference/android/os/Build.VERSION_CODES#N) ([7.0](https://zh.wikipedia.org/wiki/Android_Nougat)) [[N](https://developer.android.com/reference/android/os/Build.VERSION_CODES#N)] وما بعده
 
-يوفر كل إصدار في [صفحة الإصدارات](https://github.com/SuperMonster003/AutoJs6/releases) 5 ملفات APK بالميزات نفسها, ولا تختلف إلا في ABI الموجودة في اسم الملف (معمارية المعالج للمكتبات الأصلية المضمنة):
+توفر [صفحة إصدارات SystemHelper](https://github.com/JimsZack/systemhelper/releases) حاليًا ثلاثة ملفات APK: arm64-v8a وarmeabi-v7a وuniversal، وفق معمارية المعالج للمكتبات الأصلية المضمنة:
 
 - `arm64-v8a`: أجهزة ARM بنظام 64 بت, أي معظم الهواتف والأجهزة اللوحية الحديثة
 - `armeabi-v7a`: أجهزة ARM بنظام 32 بت, غالبًا الهواتف الأقدم, أو الأنظمة التي لا تشغل إلا تطبيقات 32 بت
-- `x86_64` / `x86`: أجهزة x86, وأغلبها محاكيات Android على الحاسوب (x86_64 بنظام 64 بت, و x86 بنظام 32 بت)
 - `universal`: يحتوي على جميع ABI السابقة ويُثبَّت على أي جهاز, وحجمه أكبر قليلًا فقط من إصدار ABI واحد (نحو 1.2 MB إضافية في 6.8.0)
 
 إذا لم تكن متأكدًا, فنزّل ملف APK الذي يحتوي اسمه على `universal`; جميع ملفات APK لها التوقيع ورمز الإصدار نفسيهما, لذا يمكن لاحقًا تثبيت أحدها فوق الآخر.
@@ -148,49 +96,11 @@
 
 ******
 
+لا يزال الدليل الحالي يشير إلى وثائق AutoJs6 الأصلية كمرجع للتوافق؛ وستُنشأ وثائق خاصة بـ SystemHelper تدريجيًا.
+
 * [وثائق التطبيق](https://supermonster003.github.io/AutoJs6-Documentation)
 * [استكشاف الأخطاء وإصلاحها](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
 * [تجميع وبناء المشروع](#project-compilation-and-build)
-* [مساعدة تطوير السكريبت](#script-development-assistance)
-
-******
-
-### التغييرات الرئيسية
-
-******
-
-مقارنةً بالإصدار النهائي المفتوح المصدر لـ Auto.js `4.1.1 Alpha2`، فإن AutoJs6 قد أجرت التحديثات أو التغييرات الرئيسية التالية:
-
-* دعم امتيازات ADB باستخدام [Shizuku](https://shizuku.rikka.app/introduction/) واستخدام واجهة برمجة التطبيقات للنظام
-* دعم بناء مثيلات [WebSocket](https://supermonster003.github.io/AutoJs6-Documentation/#/webSocketType) لإرسال طلبات الشبكة استنادًا إلى [بروتوكول WebSocket](https://zh.wikipedia.org/wiki/WebSocket)
-* وحدات جديدة [ [base64](https://supermonster003.github.io/AutoJs6-Documentation/#/base64) / [crypto](https://supermonster003.github.io/AutoJs6-Documentation/#/crypto) / [sqlite](https://supermonster003.github.io/AutoJs6-Documentation/#/sqlite) / [i18n](https://supermonster003.github.io/AutoJs6-Documentation/#/i18n) / [notice](https://supermonster003.github.io/AutoJs6-Documentation/#/notice) / [ocr](https://supermonster003.github.io/AutoJs6-Documentation/#/ocr) / [opencc](https://supermonster003.github.io/AutoJs6-Documentation/#/opencc) / [qrcode](https://supermonster003.github.io/AutoJs6-Documentation/#/qrcode) / [shizuku](https://supermonster003.github.io/AutoJs6-Documentation/#/shizuku) / ... ]
-* دعم التكيف متعدد اللغات [ الإسبانية / الفرنسية / الروسية / العربية / اليابانية / الكورية / الإنجليزية / الصينية المبسطة / الصينية التقليدية / ... ]
-* تكييف ألوان الموضوع [ التجميع / الموقع / البحث / السجل / التكييف التلقائي للسطوع والتباين / ... ]
-* دعم وضع الليل [ صفحة الإعدادات / صفحة الوثائق / صفحة تحليل التخطيط / النافذة العائمة / ... ]
-* دعم الاتصال بـ [المكون الإضافي لـ VSCode](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension) بطرق الاتصال عبر الشبكة المحلية (LAN) و ADB
-* تم ترقية محرك [Rhino](https://github.com/mozilla/rhino/) من [v1.7.7.2](https://github.com/mozilla/rhino/releases/tag/Rhino1_7_7_2_Release) إلى [v2.0.0-SNAPSHOT](https://github.com/SuperMonster003/Rhino-For-AutoJs6/blob/master/gradle.properties#L3) (تم التحديث في 3 December 2026)
-    * دعم هروب نقطة الرمز Unicode [للأحرف متعددة المستويات](https://zh.wikipedia.org/wiki/Unicode%E5%AD%97%E7%AC%A6%E5%B9%B3%E9%9D%A2%E6%98%A0%E5%B0%84#%E7%AC%AC%E4%B8%80%E8%BC%94%E5%8A%A9%E5%B9%B3%E9%9D%A2)
-       ```js
-       '\u{1D160}'; /* تمثل "𝅘𝅥𝅮", طريقة تقليدية: '\uD834\uDD60'. */
-       ```
-    * دعم [Object.values()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/values)
-       ```js
-       Object.values({name: 'Max', age: 4}); // ['max', 4]
-       ```
-    * دعم [Array.prototype.includes()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
-       ```js
-       [10, 20, NaN].includes(20); // true
-       ```
-    * دعم [BigInt](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/BigInt)
-       ```ts
-       typeof 567n === 'bigint'; // true
-       ```
-    * دعم [القوالب النصية](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Template_literals)
-       ```js
-       `Lucky number: ${(Math.random() * 100).toFixed(0)}`
-       ```
-    * عرض [المزيد من الميزات الجديدة](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/RHINO.md) لمحرك Rhino
-    * عرض [قائمة التوافق](https://mozilla.github.io/rhino/compat/engines.html) لمحرك Rhino
 
 ******
 
@@ -377,215 +287,19 @@
 
 ******
 
-لتصحيح أو تطوير مشروع AutoJs6، يمكنك استخدام [Android Studio](https://pro.autojs.org/) (منتج من [Google](https://www.google.com/)) أو [IntelliJ IDEA](https://www.jetbrains.com/idea/) (منتج من [Jetbrains](https://www.jetbrains.com/)).
+افتح هذا المستودع في Android Studio وثبّت إصدارات Android SDK/NDK المحددة في version.properties. يستخدم GitHub Actions الإصدار JDK 21.
 
-يتناول هذا القسم طرق بناء وتجميع مشروع AutoJs6 المفتوح المصدر مستخدمًا Android Studio كمثال، يمكن استخدام IntelliJ IDEA بنفس الطريقة.
-
-#### تحضير Android Studio
-
-قم بتنزيل إصدار `Android Studio Rabbit 2 | 2026.2.2 Patch 3` (حدد أحدها حسب الحاجة):
-
-- [android-studio-rabbit2-patch3-windows.exe](https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-windows.exe) (1.43 GiB)
-- [android-studio-rabbit2-patch3-windows.zip](https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.2.2.11/android-studio-rabbit2-patch3-windows.zip) (1.44 GiB)
-- [android-studio-rabbit2-patch3-linux.tar.gz](https://edgedl.me.gvt1.com/android/studio/ide-zips/2026.2.2.11/android-studio-rabbit2-patch3-linux.tar.gz) (1.48 GiB)
-
-> ملاحظة: تاريخ الإصدار بالنسخة المذكورة أعلاه هو 25 November 2026. إذا كنت بحاجة إلى تنزيل إصدار آخر، أو إذا كان الرابط المذكور غير صالح، يمكنك زيارة [أرشيف إصدارات Android Studio](https://developer.android.com/studio/archive?hl=en).
-
-قم بتثبيت أو فك ضغط الملف المذكور سابقًا، ثم قم بتشغيل برنامج Android Studio (مثل `"D:\android-studio\bin\studio64.exe"`).
-
-#### تحضير Android SDK
-
-> ملاحظة: إذا كان نظام الكمبيوتر يحتوي بالفعل على Android SDK (مجموعة تطوير البرمجيات لنظام أندرويد)، فيمكنك تخطي هذا القسم.
-
-افتح صفحة إعدادات `Android SDK (مجموعة تطوير برمجيات أندرويد)` (بأيٍّ من الطرق التالية):
-
-```text
-Help (مساعدة) | Find action (بحث عن إجراء) # إدخال "Android SDK"
-[ أو ]
-File (ملف) | Settings (إعدادات) # بحث "Android SDK"
-[ أو ]
-File (ملف) | Settings (إعدادات) | Language & Frameworks (اللغات وأُطر العمل) | Android SDK (مجموعة تطوير البرامج لنظام Android)
-[ أو ]
-File (ملف) | Settings (إعدادات) | Appearance & Behavior (المظهر والسلوك) | System Settings (إعدادات النظام) | Android SDK (مجموعة تطوير البرامج لنظام Android)
+```sh
+git clone https://github.com/JimsZack/systemhelper.git
+cd systemhelper
+./gradlew :app:assembleAppDebug
+./gradlew :app:installAppDebug
+./gradlew :app:testAppDebugUnitTest
 ```
 
-إذا كان حقل `موقع Android SDK (Android SDK Location)` فارغًا، يمكنك النقر على زر `تحرير (Edit)` على اليمين، والنقر على `التالي (Next)` عدة مرات في النافذة المنبثقة.
+توقيع إصدار Release محليًا اختياري، ويُضبط في ملف sign.properties بجذر المستودع وهو مستثنى من Git. من دون هذا الملف تكون إصدارات Release المحلية غير موقعة. لا تضع مفاتيح التوقيع أو كلمات المرور في المستودع.
 
-> ملاحظة: قد يتطلب الأمر الموافقة على اتفاقية واحدة أو أكثر للاستمرار في العملية.
-
-عندما يتم تنزيل وتثبيت الموارد ذات الصلة، انقر على زر `إنهاء (Finish)`.  
-سيتم تلقائيًا ملء المسار في حقل `موقع Android SDK (Android SDK Location)` المشار إليه أعلاه، وسيتم إنجاز أعمال التحضير للـ SDK.
-
-#### تحضير أدوات Android SDK
-
-AutoJs6 يتطلب استخدام بعض أدوات SDK (مثل NDK وCMake).
-
-> ملاحظة: إذا كان النظام يحتوي بالفعل على جميع أدوات Android SDK المطلوبة لمشروع AutoJs6، فيمكنك تخطي هذا القسم.
-
-افتح صفحة إعدادات `SDK Tools (أدوات SDK)` (بأيٍّ من الطرق التالية):
-
-```text
-Help (مساعدة) | Find action (بحث عن إجراء) # إدخال "SDK Tools"
-[ أو ]
-File (ملف) | Settings (إعدادات) # بحث "SDK Tools"
-[ أو ]
-File (ملف) | Settings (إعدادات) | Language & Frameworks (اللغات وأُطر العمل) | Android SDK (مجموعة تطوير البرامج لنظام Android) | SDK Tools  (أدوات SDK) (في النافذة اليمنى)
-[ أو ]
-File (ملف) | Settings (إعدادات) | Appearance & Behavior (المظهر والسلوك) | System Settings (إعدادات النظام) | Android SDK (مجموعة تطوير البرامج لنظام Android) | SDK Tools  (أدوات SDK) (في النافذة اليمنى) 
-```
-
-حدد `إظهار تفاصيل الحزمة (Show Package Details)`، وقم بالنقر على NDK و CMake، وتأكد من تحديد الأدوات الخاصة بها ,تقع معلومات إصدار أدوات SDK في ملف `version.properties` في جذر مشروع AutoJs6.
-
-#### تحضير JDK
-
-يعتمد مشروع AutoJs6 على إصدار `JDK (مجموعة تطوير جافا)` بإصدار لا يقل عن `17`، ولكن يفضل الإصدار الذي لا يقل عن `21`.
-
-اعتبارًا من 2 October 2026، الإصدار الأقصى المدعوم من JDK لمشروع AutoJs6 هو `26`.
-
-> ملاحظة: إذا كان نظام الكمبيوتر يحتوي على JDK والإصدار يفي بالمتطلبات المذكورة أعلاه، فيمكنك تخطي هذا القسم.
-
-يمكن تنزيل JDK مباشرةً باستخدام IDE، أو زيارة [موقع Oracle](https://www.oracle.com/java/technologies/downloads/) لتنزيله.
-
-افتح صفحة إعدادات `Gradle JDK` (بأيٍّ من الطرق التالية):
-
-```text
-Help (مساعدة) | Find action (بحث عن إجراء) # إدخال "Gradle JDK"
-[ أو ]
-File (ملف) | Settings (إعدادات) # بحث "Gradle"
-[ أو ]
-File (ملف) | Settings (إعدادات) | Build, Execution, Deployment (البناء، التنفيذ، النشر) | Build Tools (أدوات البناء) | Gradle
-```
-
-يمكنك اختيار أو إضافة إصدار JDK مختلف في حقل `Gradle JDK`.
-
-إذا كان الإصدار المناسب للـ JDK (>= `17`) موجوداً بالفعل في القائمة، فيمكنك تحديده مباشرةً.  
-يمكنك اختيار `Download JDK (تنزيل JDK)` لتنزيل JDK المناسب، انقر على زر `Download (تنزيل)` وانتظر حتى يكتمل التنزيل.  
-يمكنك أيضًا اختيار `Add JDK (إضافة JDK)` لإضافة JDK موجود محليًا، وتحديد مساره وإكمال الإضافة.
-
-#### استنساخ موارد AutoJs6
-
-في شاشة Android Studio الرئيسية، انقر على زر `Get from VCS (الحصول من نظام التحكم في الإصدارات)`.  
-أدخل العنوان `https://github.com/SuperMonster003/AutoJs6.git` في حقل `URL (عنوان الموارد الموحدة)`,  
-يمكن تعديل المسار في حقل `Directory (المجلد)` حسب الحاجة.  
-انقر على زر `Clone (استنساخ)`، وانتظر حتى يكتمل استنساخ موارد مشروع AutoJs6 محليًا.
-
-> ملاحظة: قد تتطلب العملية المذكورة أعلاه تثبيت [Git (نظام التحكم في الإصدار الموزع)](https://git-scm.com/download).
-
-#### بناء مشروع AutoJs6
-
-عند اكتمال الاستنساخ، سيفتح Android Studio نافذة مشروع AutoJs6، ويكمل تلقائيًا تنزيل `Dependencies (التبعيات)` الأساسية وبناء Gradle.
-
-> ملاحظة: قد تستغرق العملية المذكورة أعلاه وقتًا طويلًا. إذا كانت حالة الشبكة غير جيدة، قد تحتاج إلى المحاولة عدة مرات (بالنقر على زر Retry).
-
-إذا لم يتمكن البناء من المتابعة تلقائيًا أو إذا كنت بحاجة إلى إعادة بناء المشروع، فاتبع الخطوات التالية:
-
-- من قائمة `Run/Debug Configurations` في شريط الأدوات، اختر `app`، وهو التطبيق الرئيسي لـ AutoJs6
-- انقر على زر `Build Project` (رمز المطرقة) على اليسار لبدء بناء المشروع. الاختصار الافتراضي هو CTRL + F9
-- انتظر انتهاء البناء. ستظهر رسالة في تبويب `Builder Output` مثل "BUILD SUCCESSFUL in 1h 17m 34s"
-
-إذا فشل البناء, راجع رسالة الخطأ في علامة التبويب `Build`, وتحقق من إعداد JDK و Android SDK وفق الخطوات السابقة; يمكنك أيضا البحث في النقاشات السابقة في صفحة [Issues](https://github.com/SuperMonster003/AutoJs6/issues) لمشروع AutoJs6.
-
-> ملحوظة: لمزيد من التفاصيل حول كيفية بناء وتشغيل التطبيق، يرجى الرجوع إلى [Android Docs](https://developer.android.com/studio/run?hl=en)
-
-#### نشر مشروع AutoJs6 (تشغيل التطبيق)
-
-بمجرد بناء المشروع بنجاح، يمكن نشره كتطبيق (App) على جهاز فعلي (مثل الهاتف/اللوحي) أو جهاز افتراضي (مثل محاكي Android).
-
-- في شريط الأدوات، اختر `app` من قائمة `Run/Debug Configurations`، وهو التطبيق الرئيسي لـ AutoJs6
-- في القائمة المنسدلة `Available Devices` على اليمين، اختر الجهاز الذي يجب تشغيل تطبيق المشروع عليه (جهاز فعلي أو افتراضي)
-- انقر على زر `Run` (رمز المثلث) على اليمين لتشغيل التطبيق. الاختصار الافتراضي هو `F10`
-- انتظر انتهاء النشر؛ سيقوم الجهاز المحدد بتثبيت وتشغيل التطبيق تلقائيًا
-
-#### نشر مشروع AutoJs6 (إنشاء APK)
-
-حزم المشروع وإنشاء ملف APK يمكن تثبيته على أجهزة Android:
-
-- نسخة تجريبية (Debug Version)
-    - `Build (بناء)` | `Build Bundle(s) / APK(s)` | `Build APK(s)`
-    - توليد حزمة تثبيت الإصدار التجريبي مع التوقيع الافتراضي
-    - مثال على المسار: `"D:\AutoJs6\app\build\outputs\apk\debug\"`
-- نسخة مطروحة (Release Version)
-    - `Build (بناء)` | `Generate Signed Bundle / APK`
-    - اختيار خيار `APK`
-    - قم بإعداد ملف التوقيع (تكوين جديد أو اختيار موجود)، وتوليد حزمة تثبيت الإصدار المطروح
-    - مثال على المسار: `"D:\AutoJs6\app\release\"`
-
-> ملحوظة: لمزيد من المعلومات حول كيفية بناء التطبيق لإصداره للمستخدمين، يرجى الرجوع إلى [Android Docs](https://developer.android.com/build/build-for-release?hl=en)
-
-#### مهام بناء Gradle المحددة مسبقًا لـ AutoJs6
-
-بالإضافة إلى بناء التطبيق، يدعم AutoJs6 عدة مهام بناء Gradle المحددة مسبقًا التي تساعد المطورين في تنفيذ العمليات المتعلقة بالمشروع بسهولة.
-
-ضمن قائمة `Run/Debug Configurations` في شريط الأدوات، يمكنك العثور على المهام المحددة مسبقًا لـ Gradle، حيث تظهر أيقونة الفيل على اليسار لكل مهمة.
-
-- AutoJs6 [inrt:assemble]
-
-تجميع نسخة البناء "inrt" (تشغيل المهمة `app:assembleInrtRelease`) لإنشاء حزمة APK القالب للتطبيقات المعبأة.
-
-تتولى إضافة APK Builder Template ميزة تغليف نصوص AutoJs6, ويأتي القالب المضمن فيها من AutoJs6 Runtime Kit (تُنشئه المهمة `app:generateRuntimeKit` انطلاقا من النسخة "inrt"); ولا تتضمن حزمة التطبيق قالبا مدمجا افتراضيا.
-
-> ملحوظة: قيمة `autojs.apkBuilder.includeBuiltInTemplate` في `gradle.properties` هي `false` افتراضيا. لا تضبطها على `true` إلا لتصحيح مشكلات التوافق محليا; عندها تنسخ المهمة القالب إلى `app/src/main/assets-app/template.apk` ويُضمَّن في التطبيق
-
-- AutoJs6 [app:bundle]
-
-حزم مخرجات عملية البناء بوضع التصحيح، وتستخدم بشكل رئيسي لمشروع [تعريفات AutoJs6](https://github.com/SuperMonster003/AutoJs6-TypeScript-Declarations).
-
-بعد تشغيل المهمة، يتم إنتاج أحدث ملف JAR لمشروع AutoJs6. باستخدام أداة [Android d.ts Generator](https://github.com/NativeScript/android-dts-generator) (من [NativeScript](https://github.com/NativeScript)) يمكنك إنشاء تعريفات الأنواع (بتنسيق d.ts) للتطبيق الرئيسي لـ AutoJs6.
-
-- AutoJs6 [app:digest]
-
-إلحاق معلومات الملخص بملف APK الذي تم إنتاجه من بناء الإصدار، وذلك لتحديد الاسم النهائي للملف قبل نشر أحدث نسخة من AutoJs6 على GitHub.
-
-فيما يلي مقارنة بين أسماء الملفات قبل وبعد إلحاق معلومات الملخص:
-
-```text
-قبل:
-autojs6-v6.8.0-arm64-v8a.apk
-بعد:
-autojs6-v6.8.0-arm64-v8a-818d75bb.apk
-```
-
-> مرجع: [Android Docs](https://developer.android.com/studio/run?hl=zh-cn)
-
-#### ملاحظات للنسخ المتفرعة من AutoJs6
-
-لا يتطلب البناء إعداد التوقيع: عند عدم وجود ملف `sign.properties` في جذر المشروع, يستخدم الإصدار التجريبي التوقيع الافتراضي للتصحيح, ويُنتج إصدار النشر حزمة تثبيت غير موقعة.
-
-الاعتماديات المنشورة على JitPack فقط (CircularReveal, Toaster, EasyWindow, commonmark-java) مرفقة مع المستودع بتخطيط مستودع Maven في المجلد `libs/jitpack-mirror/`, لذلك لا يحتاج البناء إلى الوصول إلى JitPack.
-
-يتعرف AutoJs6 على الإضافات الرسمية من خلال شهادة التوقيع, وبصمة SHA-256 للموقّع الرسمي مثبتة في `PluginTrustManager.OFFICIAL_SHA_256`: يظل التطبيق المبني من نسخة متفرعة يعامل الإضافات الموقعة بالشهادة الرسمية كإضافات رسمية, بينما لا تُعامل الإضافات الموقعة بشهادات أخرى (بما فيها الإضافات التي تبنيها النسخة المتفرعة) كإضافات رسمية.
-
-توجد الشيفرة المصدرية لمكتبات عقود الإضافات في المجلد `plugin-api/`, وتُنشر المكتبات التي تعتمد عليها الإضافات من جهات خارجية على Maven Central بالإحداثيات `io.github.supermonster003:autojs6-<library-name>` (common-plugin-api, plugin-tool-api, media-studio-api, pdf-api, xlsx-api), راجع [plugin-api-maven-central.md](https://github.com/SuperMonster003/AutoJs6/blob/master/docs/dev/plugin-api-maven-central.md).
-
-******
-
-### <a id="script-development-assistance"></a>مساعدة تطوير السكريبت
-
-******
-
-لتطوير سكربتات يمكن تشغيلها بواسطة AutoJs6، تحتاج إلى استخدام أدوات تطوير مناسبة:
-
-- [VSCode](https://code.visualstudio.com/download) / [WebStorm](https://www.jetbrains.com/webstorm/download/) / [HBuilderX](https://www.dcloud.io/hbuilderx.html) ...
-
-إذا كنت بحاجة إلى كتابة وتصحيح السكربتات على الكمبيوتر الشخصي، يمكن لمكون VSCode الإضافي تحقيق الاتصال بين الكمبيوتر والهاتف:
-
-- [AutoJs6-VSCode-Extension](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension) - مصحح الأخطاء لـ AutoJs6 (مكون إضافي لـ VSCode)
-
-أثناء كتابة الكود باستخدام أدوات التطوير، يمكن أن تساعد ميزة الإكمال التلقائي الذكية في إكمال الكود:
-
-- [AutoJs6-TypeScript-Declarations](https://github.com/SuperMonster003/AutoJs6-TypeScript-Declarations) - ملفات تعريف AutoJs6 (إكمال الكود الذكي)
-
-أثناء كتابة الكود، يمكن الرجوع إلى الوثائق التطبيقية لـ AutoJs6 والمعلومات حول استخدام API ذات الصلة:
-
-- [AutoJs6-Documentation](https://github.com/SuperMonster003/AutoJs6-Documentation) - وثائق تطبيق AutoJs6
-
-مشاريع تطوير السكربتات الموجودة يمكن أن تكون مرجعًا وإلهامًا لإنشاء المشاريع الشخصية:
-
-- [Ant-Forest](https://github.com/TonyJiangWJ/Ant-Forest) - سكربت لجمع الطاقة تلقائيًا في غابة النمل بواسطة [TonyJiangWJ](https://github.com/TonyJiangWJ)
-- [Ant-Forest](https://github.com/SuperMonster003/Ant-Forest) - سكربت لجمع الطاقة تلقائيًا في غابة النمل بواسطة [SuperMonster003](https://github.com/SuperMonster003)
-- [autojs](https://github.com/e1399579/autojs) - سكربتات مفيدة لـ Auto.js بواسطة [e1399579](https://github.com/e1399579)
-- [autojsDemo](https://github.com/snailuncle/autojsDemo) - أمثلة تجريبية لـ Auto.js بواسطة [snailuncle](https://github.com/snailuncle)
-- [المستودعات ذات الصلة بـ autojs](https://github.com/topics/autojs) - جميع المستودعات المتعلقة بـ autojs على GitHub
+تشغّل CI الخاصة بـ Android اختبارات التطبيق والوحدات وفحوصات الحزم واختبارات URI/Intent على محاكي API 35. تأكد من نجاح [GitHub Actions](https://github.com/JimsZack/systemhelper/actions) قبل النشر.
 
 ******
 
@@ -593,76 +307,4 @@ autojs6-v6.8.0-arm64-v8a-818d75bb.apk
 
 ******
 
-شكرًا لكل من ساهم في تطوير مشروع AutoJs6.
-
-| <span style="word-break:keep-all;white-space:nowrap">المساهمون</span> | <span style="word-break:keep-all;white-space:nowrap">عدد الإرساليات</span> | <span style="word-break:keep-all;white-space:nowrap">أحدث الإرساليات</span> |
-|:------:|:------:|:------:|
-| <span style="word-break:keep-all;white-space:nowrap">[X&#x2011;SCI&#x2011;TECH](https://github.com/X-SCI-TECH) `(X.Tech)`</span> | <span style="word-break:keep-all;white-space:nowrap">[1](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+author%3AX-SCI-TECH)</span> | <span style="word-break:keep-all;white-space:nowrap">`2026/11/14`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[DeanTMaxim](https://github.com/DeanTMaxim) `(DeanT.Maxim)`</span> | <span style="word-break:keep-all;white-space:nowrap">[2](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+author%3ADeanTMaxim)</span> | <span style="word-break:keep-all;white-space:nowrap">`2026/08/21`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[djbclark](https://github.com/djbclark) `(Daniel JB Clark)`</span> | <span style="word-break:keep-all;white-space:nowrap">[5](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+author%3Adjbclark)</span> | <span style="word-break:keep-all;white-space:nowrap">`2026/07/14`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[M17764017422](https://github.com/M17764017422)</span> | <span style="word-break:keep-all;white-space:nowrap">[1](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3AM17764017422)</span> | <span style="word-break:keep-all;white-space:nowrap">`2026/03/16`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[iamsanjaymalakar](https://github.com/iamsanjaymalakar) `(Sanjay Malakar)`</span> | <span style="word-break:keep-all;white-space:nowrap">[1](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Aiamsanjaymalakar)</span> | <span style="word-break:keep-all;white-space:nowrap">`2026/03/09`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[Willie169](https://github.com/Willie169)</span> | <span style="word-break:keep-all;white-space:nowrap">[1](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3AWillie169)</span> | <span style="word-break:keep-all;white-space:nowrap">`2026/03/03`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[LYS86](https://github.com/LYS86) `(Lin)`</span> | <span style="word-break:keep-all;white-space:nowrap">[4](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3ALYS86)</span> | <span style="word-break:keep-all;white-space:nowrap">`2025/12/26`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[wirsnow](https://github.com/wirsnow)</span> | <span style="word-break:keep-all;white-space:nowrap">[1](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Awirsnow)</span> | <span style="word-break:keep-all;white-space:nowrap">`2025/05/19`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[TonyJiangWJ](https://github.com/TonyJiangWJ)</span> | <span style="word-break:keep-all;white-space:nowrap">[4](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3ATonyJiangWJ)</span> | <span style="word-break:keep-all;white-space:nowrap">`2025/04/24`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[luckyloogn](https://github.com/luckyloogn)</span> | <span style="word-break:keep-all;white-space:nowrap">[3](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Aluckyloogn)</span> | <span style="word-break:keep-all;white-space:nowrap">`2024/12/31`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[kvii](https://github.com/kvii)</span> | <span style="word-break:keep-all;white-space:nowrap">[1](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Akvii)</span> | <span style="word-break:keep-all;white-space:nowrap">`2024/10/16`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[chenguangming](https://github.com/chenguangming) `(Tom)`</span> | <span style="word-break:keep-all;white-space:nowrap">[2](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Achenguangming)</span> | <span style="word-break:keep-all;white-space:nowrap">`2024/05/14`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[LZX284](https://github.com/LZX284) `(AI)`</span> | <span style="word-break:keep-all;white-space:nowrap">[7](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3ALZX284)</span> | <span style="word-break:keep-all;white-space:nowrap">`2023/11/15`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[kojoe&#x2011;code](https://github.com/kojoe-code) `(抠脚本人)`</span> | <span style="word-break:keep-all;white-space:nowrap">[12](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Akojoe-code)</span> | <span style="word-break:keep-all;white-space:nowrap">`2023/07/12`</span> |
-| <span style="word-break:keep-all;white-space:nowrap">[aiselp](https://github.com/aiselp)</span> | <span style="word-break:keep-all;white-space:nowrap">[6](https://github.com/SuperMonster003/AutoJs6/pulls?q=is%3Apr+is%3Amerged+author%3Aaiselp)</span> | <span style="word-break:keep-all;white-space:nowrap">`2023/06/14`</span> |
-
-تم تحديث البيانات في 15 November 2026.
-
-تم تصنيف سجلات البيانات بترتيب تنازلي حسب `أحدث الإرساليات`.
-
-بعض المساهمين قد لا يظهرون بشكل صحيح في [GitHub Contributors](https://github.com/SuperMonster003/AutoJs6/graphs/contributors)، سجلات إسهاماتهم قد تكون فارغة، لكن يمكن مراجعة سجلات الإسهامات عبر [Pull Request](https://github.com/SuperMonster003/AutoJs6/pulls).
-
-[//]: # (
-    # --------------------------------------------------------------#
-    # Before committing and pushing to the remote GitHub repository #
-    # --------------------------------------------------------------#
-    - $projectDir/version.properties
-        - Remove the part like [ alpha / beta / ... ] of VERSION_NAME
-        - Builds no longer update VERSION_BUILD or BUILD_TIME [ gradle.properties: autojs.gradle.build.*.enabled=false ], so set both by hand in the release commit:
-          VERSION_BUILD = versionCode = commit count of the release commit plus 1652 [ git rev-list --count HEAD, plus 1, plus the commits removed by the 2026-10 history cleanup ],
-          BUILD_TIME = build time in milliseconds
-    - $projectDir/.changelog/lang_zh-Hans.json
-        - Update version name and released date [ the "Last Active" cell of the AutoJs6 row in the related projects table follows this date ]
-        - Translate into other languages, then run .python/check_translations.py --record-sync after the review
-        - Credit ported or superseded pull requests with "by" and "pr #" references
-    - $projectDir/.utils [ link: aj6scrapers ]
-        - Run single scripts with node instead of run-scrapers.bat when only README data is needed; npm ci first, GITHUB_TOKEN goes in .utils/.env
-        - scrape-and-update-readme-template-contributors-table.mjs: contribution table and var_date_contribution_table_data_updated;
-          pull requests credited without a GitHub merge go into CREDITED_PULL_REQUESTS of fetch-and-parse-autojs6-merged-pr-commits-statistics.mjs
-        - sync-platform-version-data.mjs: Android Studio download links and version names [ reads ../AutoJs6-Gradle-Platform-Versions, run its scrapers first if stale ]
-        - scrape-and-inject-rhino-engine-data.mjs: Rhino badge and var_date_rhino_engine_latest_committed
-        - Skip the Gradle wrapper, foojay resolver and Android version code scrapers at release time, they change build inputs
-        - The scrapers drop the trailing newline of .readme/common.json, restore it
-    - $projectDir/.python/generate_markdown.py
-        - Re-generate markdown [ link: aj6mdgen ], then run it with --check and run py -m unittest discover -s .python -p "test_markdown*.py"
-        - Android Studio and IntelliJ IDEA badges follow MIN_SUPPORTED_*_IDE_VERSION in version.properties when present
-    - Related repositories
-        - Documentation: re-generate only when its sources changed after the last generation [ link: aj6docgen ];
-          push AutoJs6-Documentation and AutoJs6-Plugin-Offline-Docs after the host release is public
-        - VSCode extension: check the two-way versions, VSCODE_EXT_REQUIRED_VERSION in version.properties against the Marketplace version
-          and requiredClientVersionCode of the extension against the host versionCode; publish the extension to Microsoft only if needed
-    - Build
-        - Skip app:assembleInrtRelease: app APKs do not bundle the inrt template [ autojs.apkBuilder.includeBuiltInTemplate=false ],
-          the Release Runtime Kit workflow builds it from the pushed tag
-        - Build signed APKs from a clean checkout of the release commit with app:assembleAppRelease and sign.properties
-          [ arm64-v8a, armeabi-v7a, x86, x86_64, universal ]
-        - Copy app/build/outputs/apk/app/release/*.apk to app/app/release, then run app:appendDigestToReleasedFiles [ output: app/app/releases ]
-        - Check versionName, versionCode [ VERSION_BUILD ] and the signing certificate of the APKs against the previous release
-    - Publish
-        - Run prepush_check.py, push master, then check Android CI and Markdown integrity
-        - Create the GitHub release with tag vX.Y.Z on the release commit: title "X.Y.Z @ YYYY/MM/DD", notes from the zh-Hans changelog of that version
-          with the dependency entries folded into one CHANGELOG.md link [ same as the latest release history in README ], assets from app/app/releases
-        - The tag runs .github/workflows/release-runtime-kit.yml, which uploads autojs6-runtime-kit-*.zip to the same tag release
-          of SuperMonster003/AutoJs6-Runtime-Kits [ never to the AutoJs6 release, users mistook the zip files for the app ]
-          and dispatches the APK Builder Template plugin repository; check both runs and that the AutoJs6 release holds only APKs
-        - The upload token is AUTOJS6_RUNTIME_KIT_REPO_TOKEN, else AUTOJS6_PLUGIN_REPO_TOKEN [ Contents: write on AutoJs6-Runtime-Kits ];
-          to republish the template for an older tag, run its build-from-runtime-kit.yml instead of rerunning this tag workflow
-        - Close the issues that the release notes or comments promised to close after the release
-)
+تعرض قائمة المساهمين هذا المستودع فقط. راجع [GitHub Contributors](https://github.com/JimsZack/systemhelper/graphs/contributors) أو [Pull Requests](https://github.com/JimsZack/systemhelper/pulls).

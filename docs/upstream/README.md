@@ -3,10 +3,26 @@
 This directory keeps reference snapshots from the upstream-based project separate
 from the downstream application identity and ongoing work.
 
-The protocol specifications are copied unchanged from `docs/dev/` into
-[`protocols/`](protocols/). Keep their original notices and attribution intact.
-The copies are archival; update the working specifications under `docs/dev/`
-when maintaining protocol behavior.
+## Project lineage
+
+SystemHelper is an independently maintained downstream application derived from
+[AutoJs6](https://github.com/SuperMonster003/AutoJs6), which in turn builds on
+[Auto.js](https://github.com/hyb1996/Auto.js). This records source lineage only;
+SystemHelper is not the AutoJs6 project or an official AutoJs6 release.
+Applicable source notices and the repository's MPL-2.0 license remain in place.
+
+## Upstream documentation and tools
+
+The existing [AutoJs6 application manual](https://github.com/SuperMonster003/AutoJs6-Documentation)
+and [VSCode extension](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension)
+are upstream projects, not SystemHelper-maintained products. They may help with
+legacy-compatible workflows while SystemHelper documentation and integrations
+are developed independently.
+
+Versioned protocol specifications are archived separately in
+[`docs/upstream-protocol/`](../upstream-protocol/). Keep their original notices
+and attribution intact. These snapshots are archival; update the working
+specifications under `docs/dev/` when maintaining protocol behavior.
 
 The application continues to use the original internal Java/Kotlin namespace and
 protocol identifiers where they are part of compatibility contracts. Its Android
