@@ -1,5 +1,19 @@
 {
   "$data": {
+    "v6.9.2": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.2",
+      "feature": [
+        "Replaced the inherited Android robot launcher artwork with an original SystemHelper shield-and-plus icon."
+      ],
+      "improvement": [
+        "Generated localized READMEs now distinguish upstream manuals and the separately maintained VSCode extension, explain that Plugin Center listings point to external packages, and provide SystemHelper build steps.",
+        "Versioned protocol snapshots now live in docs/upstream-protocol/ with source and license notices retained."
+      ],
+      "dependency": [
+        "No new external dependencies."
+      ]
+    },
     "v6.9.1": {
       "released_date": "2026/12/10",
       "released_hint": "SystemHelper 6.9.1",

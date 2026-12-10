@@ -1,5 +1,19 @@
 {
   "$data": {
+    "v6.9.2": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.2",
+      "feature": [
+        "継承していた Android ロボットのアイコンを,SystemHelper 独自の盾とプラス記号のアイコンに置き換えました."
+      ],
+      "improvement": [
+        "翻訳版 README で上流マニュアルと別途保守される VSCode 拡張機能を区別し,Plugin Center の一覧が外部パッケージを指すことを説明し,SystemHelper のビルド手順を追加しました.",
+        "バージョン付きプロトコルのスナップショットを docs/upstream-protocol/ に移し,出典とライセンス表記を保持しました."
+      ],
+      "dependency": [
+        "新しい外部依存関係はありません."
+      ]
+    },
     "v6.9.1": {
       "released_date": "2026/12/10",
       "released_hint": "SystemHelper 6.9.1",

@@ -4,6 +4,15 @@
 
 ******
 
+# v6.9.2
+
+###### 2026/12/10 - SystemHelper 6.9.2
+
+* `Feature` Replaced the inherited Android robot launcher artwork with an original SystemHelper shield-and-plus icon.
+* `Improvement` Generated localized READMEs now distinguish upstream manuals and the separately maintained VSCode extension, explain that Plugin Center listings point to external packages, and provide SystemHelper build steps.
+* `Improvement` Versioned protocol snapshots now live in docs/upstream-protocol/ with source and license notices retained.
+* `Dependency` No new external dependencies.
+
 # v6.9.1
 
 ###### 2026/12/10 - SystemHelper 6.9.1

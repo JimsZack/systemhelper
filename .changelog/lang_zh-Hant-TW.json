@@ -1,5 +1,19 @@
 {
   "$data": {
+    "v6.9.2": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.2",
+      "feature": [
+        "更換為 SystemHelper 原創的盾牌與加號啟動器圖示."
+      ],
+      "improvement": [
+        "產生的多語言 README 現區分上游手冊與獨立維護的 VSCode 擴充功能, 說明外掛程式中心清單指向外部分發套件, 並提供 SystemHelper 建置步驟.",
+        "版本化協定快照現封存於 docs/upstream-protocol/, 並保留來源與授權聲明."
+      ],
+      "dependency": [
+        "未新增外部相依套件."
+      ]
+    },
     "v6.9.1": {
       "released_date": "2026/12/10",
       "released_hint": "SystemHelper 6.9.1",

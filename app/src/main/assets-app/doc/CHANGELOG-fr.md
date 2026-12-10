@@ -4,6 +4,15 @@
 
 ******
 
+# v6.9.2
+
+###### 2026/12/10 - SystemHelper 6.9.2
+
+* `Fonctionnalité` Remplacement de l'icône Android héritée par une icône SystemHelper originale en forme de bouclier avec un signe plus.
+* `Amélioration` Les README traduits distinguent désormais les manuels amont et l'extension VSCode maintenue séparément, expliquent que le Centre de plugins référence des paquets externes et fournissent les étapes de compilation de SystemHelper.
+* `Amélioration` Les instantanés de protocoles versionnés sont maintenant archivés dans docs/upstream-protocol/ avec leurs notices de provenance et de licence.
+* `Dépendance` Aucune nouvelle dépendance externe.
+
 # v6.9.1
 
 ###### 2026/12/10 - SystemHelper 6.9.1
