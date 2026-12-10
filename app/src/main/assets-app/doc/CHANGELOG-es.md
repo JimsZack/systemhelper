@@ -4,6 +4,16 @@
 
 ******
 
+# v6.9.0
+
+###### 2026/12/10 - SystemHelper 6.9.0
+
+* `Sugerencia` SystemHelper 6.9.0 continúa desde el código fuente de AutoJs6 6.8.1 con su propia identidad de aplicación.
+* `Nuevo` La configuración de Plugin Center añade una opción para usar la fuente integrada de APK Builder Template. Está desactivada de forma predeterminada; al activarla, el host usa la implementación incluida en SystemHelper, y al desactivarla, la ruta del plugin independiente no cambia.
+* `Corrección` Los APK de publicación del host ahora incluyen la plantilla integrada y el almacén de claves de firma predeterminado, y CI verifica ambos recursos.
+* `Mejora` La implementación de APK Builder se comparte entre el host y el proyecto del plugin independiente; el inventario registra el origen de los índices y el estado de revisión de cada entrada.
+* `Dependencia` La ruta integrada de APK Builder no añade APK de plugins descargados ni nuevas dependencias Maven externas.
+
 # v6.8.1
 
 ###### 2026/12/05 - Versión final; el proyecto ya no se mantiene

@@ -792,9 +792,9 @@
       "packageName": "org.autojs.plugin.apkbuilder.template",
       "index": "official",
       "sourceRepository": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template",
-      "localSourceStatus": "local-source-present-review-pending",
+      "localSourceStatus": "local-source-integrated-build-verified",
       "localPath": "plugins/apk-builder-template-impl",
-      "sourceReviewStatus": "integration-and-review-in-progress",
+      "sourceReviewStatus": "source-reviewed-build-verified",
       "licenseReviewStatus": "pending"
     },
     {

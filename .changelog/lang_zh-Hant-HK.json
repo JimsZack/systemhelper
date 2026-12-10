@@ -1,5 +1,24 @@
 {
   "$data": {
+    "v6.9.0": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.0",
+      "hint": [
+        "SystemHelper 6.9.0 延續 AutoJs6 6.8.1 源碼, 並使用獨立的應用身份."
+      ],
+      "feature": [
+        "Plugin Center 設定新增 APK Builder Template 的內置源碼開關. 預設關閉; 啟用後使用 SystemHelper 隨包提供的實作, 關閉時繼續使用獨立插件."
+      ],
+      "fix": [
+        "宿主發行 APK 現在會同時打包內置模板和預設簽署金鑰庫, CI 亦會檢查這兩項資源."
+      ],
+      "improvement": [
+        "APK Builder 實作由宿主和獨立插件專案共用; 插件來源清單記錄索引來源和逐項審核狀態."
+      ],
+      "dependency": [
+        "內置 APK Builder 路徑不增加下載的插件 APK 或新的外部 Maven 依賴."
+      ]
+    },
     "v6.8.1": {
       "released_date": "2026/12/05",
       "released_hint": "最終版本, 項目已停止維護",

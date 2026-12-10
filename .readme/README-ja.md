@@ -198,6 +198,16 @@ Auto.js の最終オープンソースバージョン `4.1.1 Alpha2` と比較�
 
 ******
 
+# v6.9.0
+
+###### 2026/12/10 - SystemHelper 6.9.0
+
+* `ヒント` SystemHelper 6.9.0 は独自のアプリ識別子で AutoJs6 6.8.1 のソースを引き継ぎます.
+* `新機能` Plugin Center の設定に APK Builder Template の組み込みソースを使うスイッチを追加しました. 既定ではオフです; オンにすると SystemHelper に同梱された実装を使い, オフの場合は独立プラグインを引き続き使います.
+* `修正` ホストのリリース APK に組み込みテンプレートと既定の署名キーストアを一緒に格納し, CI で両方のアセットを検証します.
+* `改善` APK Builder の実装をホストと独立プラグインプロジェクトで共有します; ソース一覧にインデックスの出所と各項目のレビュー状態を記録します.
+* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
+
 # v6.8.1
 
 ###### 2026/12/05 - 最終バージョン, プロジェクトはメンテナンス終了
@@ -546,198 +556,6 @@ Auto.js の最終オープンソースバージョン `4.1.1 Alpha2` と比較�
 * `改善` サンプルコードに 3-Block Compose, 音声, 自動化フロー, コンソール操作, 電子書籍操作の例を追加
 * `改善` Gradle ビルドで Kotlin/KSP/AGP/R8 の互換バージョンを動的に照合し, プラットフォームの互換データを AutoJs6-Gradle-Platform-Versions プロジェクトに移行
 * `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v680)_
-
-# v6.7.0
-
-###### 2026/03/14
-
-* `新機能` プラグインセンター機能, プラグインのインストール/アンインストール/更新などの操作に対応 (入口: ホームドロワーボタン/ホームタブ)
-* `新機能` 設定ページのランチャーショートカットに "プラグイン" オプションを追加, ショートカットからプラグインセンターページへ移動可能
-* `新機能` バージョン履歴機能, 編集可能なファイルの履歴バージョンの表示/復元に対応 (入口: ホームドロワーボタン/ファイルマネージャーメニュー/コードエディタメニュー)
-* `新機能` コードエディターに "多機能キーボード" > "記号設定" メニュー, 記号編集と構成単位の作成/インポート/エクスポートに対応
-* `新機能` ゴミ箱機能, 削除済みファイル/フォルダーの表示/復元に対応 (入口: ホームドロワーボタン)
-* `新機能` Paddle OCR (PP-OCRv5) プラグイン, 光学文字認識用
-* `新機能` cvt モジュール, データ単位変換用 (プロジェクトドキュメント > [単位変換](https://supermonster003.github.io/AutoJs6-Documentation/#/cvt) を参照)
-* `新機能` cvt.bytes メソッド, バイトデータ単位変換用 (プロジェクトドキュメント > [単位変換](https://supermonster003.github.io/AutoJs6-Documentation/#/cvt) を参照)
-* `新機能` fmt モジュール, データ整形用 (プロジェクトドキュメント > [フォーマット](https://supermonster003.github.io/AutoJs6-Documentation/#/fmt) を参照)
-* `新機能` fmt.bytes メソッド, バイトデータ整形用 (プロジェクトドキュメント > [フォーマット](https://supermonster003.github.io/AutoJs6-Documentation/#/fmt) を参照)
-* `新機能` zip モジュール, ファイルの圧縮/展開操作用 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (プロジェクトドキュメント > [Zip](https://supermonster003.github.io/AutoJs6-Documentation/#/zip) を参照)
-* `新機能` mediainfo モジュール, メディアファイルの詳細情報表示用 (プロジェクトドキュメント > [メディア情報](https://supermonster003.github.io/AutoJs6-Documentation/#/mediainfo) を参照)
-* `新機能` s13n.bytes メソッド, バイトデータ標準化用 (プロジェクトドキュメント > [標準化](https://supermonster003.github.io/AutoJs6-Documentation/#/s13n) を参照)
-* `新機能` app.isDualInstalled メソッド, デュアルアプリがインストールされているかの検出用 (Shizuku または Root 権限が必要) _[`issue #450`](https://github.com/SuperMonster003/AutoJs6/issues/450)_
-* `新機能` device.getSharedDeviceId メソッド, アプリ間で共有される統一デバイス ID の取得用 _[`issue #455`](https://github.com/SuperMonster003/AutoJs6/issues/455)_
-* `新機能` device.setPointerLocation などの Toggleable 系メソッド, ポインター位置システム設定項目の設定または取得用 _[`issue #381`](https://github.com/SuperMonster003/AutoJs6/issues/381)_
-* `新機能` dialogs.build メソッドが textAllCaps/(positive/negative/neutral)TextAllCaps オプション引数に対応, ボタンテキストを全て大文字にするかどうかを制御可能
-* `新機能` images.loadAsync メソッド, ネットワーク画像リソースの非同期取得用 _[`issue #327`](https://github.com/SuperMonster003/AutoJs6/issues/327)_
-* `新機能` ui.getNavigationBarHeight メソッド/navigationBarHeight プロパティ (getter), ナビゲーションバーの高さ取得用 _[`issue #456`](https://github.com/SuperMonster003/AutoJs6/issues/456)_
-* `新機能` ui.getVisible(Status/Navigation)BarHeight メソッド/visible(Status/Navigation)BarHeight プロパティ (getter), ステータスバー/ナビゲーションバーの可視高さを取得 _[`issue #456`](https://github.com/SuperMonster003/AutoJs6/issues/456)_
-* `新機能` http.put/del(ete)/head メソッド, 異なる種類の HTTP リクエストを送信
-* `新機能` http.getAsync/postAsync/requestAsync などのメソッド, ネットワークリクエストの非同期送信用 _[`issue #423`](https://github.com/SuperMonster003/AutoJs6/issues/423)_
-* `新機能` http モジュールのリクエスト関連メソッドで取得される body オブジェクトに stream/saveToFile/close などのメソッドを追加 _[`issue #452`](https://github.com/SuperMonster003/AutoJs6/issues/452)_
-* `新機能` http モジュールのリクエスト関連メソッドがキャッシュ制御オプション引数 (cacheBody/bodyCacheThresholdBytes) に対応
-* `新機能` http モジュールのリクエスト関連メソッドが安全でないオプション引数 (isInsecure/insecure) に対応, 証明書関連例外の無視に利用可能 _[`issue #417`](https://github.com/SuperMonster003/AutoJs6/issues/417)_
-* `新機能` http モジュールのリクエスト関連メソッドが options.client オプションに対応, OkHttpClient.Builder (followRedirects など) の設定に利用可能 _[`issue #454`](https://github.com/SuperMonster003/AutoJs6/issues/454)_
-* `新機能` auto.state プロパティ (getter) および shizuku.state プロパティ (getter), アクセシビリティサービス状態および Shizuku サービス状態取得用
-* `新機能` UiObject#isShifted メソッド, コントロール位置変化の検出用 _[`issue #469`](https://github.com/SuperMonster003/AutoJs6/issues/469)_
-* `新機能` UiObject#snapshot メソッド, コントロールの現在状態の取得用 _[`issue #469`](https://github.com/SuperMonster003/AutoJs6/issues/469)_
-* `新機能` 等価系セレクター (UiSelector#id/text/...) および包含系セレクター (UiSelector#xxxContains) が正規表現引数に対応
-* `新機能` セレクターの正規表現引数がフラグ (i, m, s, u) に対応
-* `新機能` runtime.(set/is)JavaPrimitiveWrap メソッド, Java プリミティブ型ラップ戦略の設定または取得用 _[`issue #435`](https://github.com/SuperMonster003/AutoJs6/issues/435)_
-* `新機能` autojs.restart/exit メソッド, AutoJs6 の再起動/終了に使用し, 再起動後の指定スクリプト実行に対応 _[`issue #460`](https://github.com/SuperMonster003/AutoJs6/issues/460)_
-* `新機能` engines.myEngine().getStartTime() メソッド, スクリプトエンジン起動タイムスタンプ取得用 _[`issue #449`](https://github.com/SuperMonster003/AutoJs6/issues/449)_
-* `新機能` crash グローバルメソッド, クラッシュレポートページのテスト用
-* `新機能` structuredClone グローバルメソッド, JavaScript オブジェクトのディープコピー用 ( [MDN](https://developer.mozilla.org/zh-CN/docs/Web/API/Window/structuredClone) を参照)
-* `新機能` 正規表現が lookbehind 構文に対応 _[`issue #464`](https://github.com/SuperMonster003/AutoJs6/issues/464)_
-* `新機能` ファイルマネージャーに "移動先" および "コピー先" メニュー項目を追加, 操作中止および進捗状態表示に対応
-* `新機能` ホームドロワーに "ポインター位置" ツールを追加
-* `新機能` ホームドロワーに "すべてのファイル管理権限" スイッチを追加
-* `新機能` ホームドロワーの "バックグラウンドから画面を表示" スイッチ (Xiaomi/Vivo デバイス向け)
-* `新機能` 設定ページに "Java プリミティブ型ラップ" 設定オプションを追加 _[`issue #435`](https://github.com/SuperMonster003/AutoJs6/issues/435)_
-* `新機能` 設定ページに "定時タスクスケジューリングエンジン" 設定オプションを追加, AlarmManager/WorkManager/JobScheduler に対応 _[`issue #457`](https://github.com/SuperMonster003/AutoJs6/issues/457)_ _[`issue #434`](https://github.com/SuperMonster003/AutoJs6/issues/434)_ _[`issue #449`](https://github.com/SuperMonster003/AutoJs6/issues/449)_ _[`issue #388`](https://github.com/SuperMonster003/AutoJs6/issues/388)_ _[`issue #378`](https://github.com/SuperMonster003/AutoJs6/issues/378)_ _[`issue #163`](https://github.com/SuperMonster003/AutoJs6/issues/163)_ _[`issue #53`](https://github.com/SuperMonster003/AutoJs6/issues/53)_ _[`issue #21`](https://github.com/SuperMonster003/AutoJs6/issues/21)_
-* `新機能` 設定ページに "アプリランチャーアイコン" 設定オプションを追加, 適応アイコン/透明背景アイコンに対応 _[`issue #405`](https://github.com/SuperMonster003/AutoJs6/issues/405)_
-* `新機能` 設定ページの "再起動方針", ホームドロワーの再起動ボタンで高速再起動を使うか設定
-* `新機能` 設定ページに "画面キャプチャ権限申請遅延" 設定オプションを追加, 権限申請ウィンドウによる画面遮蔽を回避
-* `新機能` パッケージ化アプリが起動時自動実行に対応し, 設定ページにスイッチを追加
-* `新機能` パッケージ化アプリがアプリショートカット (ログページ/設定ページ) に対応
-* `新機能` アプリパッケージ設定ページに取り消し/やり直し/保存ボタンを追加
-* `新機能` パッケージ設定ページで構成の作成/変更/削除/インポート/エクスポートに対応 _[`issue #483`](https://github.com/SuperMonster003/AutoJs6/issues/483)_
-* `新機能` Scrapers ツール (run-scrapers.mjs), Gradle ビルドデータと README 共通データ/テンプレートを自動更新
-* `新機能` Gradle Wrapper 切り替えツール (gradle-wrapper-switcher), ローカル Gradle メジャーバージョン (Gradle 8.x と Gradle 9.x など) の切り替え用
-* `修正` notice メソッドの引数個数および型制限の誤り _[`issue #462`](https://github.com/SuperMonster003/AutoJs6/issues/462)_
-* `修正` ui.R プロパティ (getter) が正常に使用できない問題
-* `修正` ui.post メソッドのコールバック引数内で例外が発生した際にサイレントに失敗する可能性がある問題
-* `修正` isJavaClass/isJavaPackage などのグローバルメソッドが無効な問題
-* `修正` timers.keepAlive メソッドの timeout 引数機能が無効な問題
-* `修正` floaty.window/rawWindow メソッドが文字列引数を受け取れない問題 _[`issue #467`](https://github.com/SuperMonster003/AutoJs6/issues/467)_
-* `修正` floaty.rawWindow に誤ったコンテキストが渡されることで一部コントロール表示が異常になる問題
-* `修正` util.isString メソッドが無効な問題
-* `修正` util.class[Name]/getClass[Name] が誤った結果を返す可能性がある問題
-* `修正` util.java.array が Boolean などの型引数を正常に使用できない問題
-* `修正` threads.disposable() が返すオブジェクトでデータアクセス時に予期せずボクシングされる可能性がある問題 _[`issue #435`](https://github.com/SuperMonster003/AutoJs6/issues/435)_
-* `修正` console.build メソッドを複数回呼び出した際にログフローティングウィンドウのスタイルオプションが正常にリセットされない問題
-* `修正` console.build メソッドの (title/content)BackgroundColor オプションが透明度または着色オプションを上書きする問題 _[`issue #458`](https://github.com/SuperMonster003/AutoJs6/issues/458)_
-* `修正` サーバーモード接続時に画面回転や言語切替などの Activity 再生成で VSCode コンソールへログを出力できなくなる問題 _[`issue #385`](https://github.com/SuperMonster003/AutoJs6/issues/385)_
-* `修正` console/toast などのメソッドで Java Double を表示した際に末尾の 0 が失われる可能性がある問題
-* `修正` console/toast などのメソッドで BigInt データ型を表示できない問題
-* `修正` toast が Toast インスタンスへの強参照によりメモリリークを起こす場合がある問題
-* `修正` 一部グローバルオブジェクトが JavaScript のプロトタイプ属性およびメソッドを失う可能性がある問題
-* `修正` XML 構文で JavaScript 式を属性値として使用した際に this オブジェクトの参照先が誤る可能性がある問題
-* `修正` dialogs.build メソッドの linkify オプション引数機能が無効な問題
-* `修正` dialogs.build メソッドがオブジェクト引数の元データを破壊する可能性がある問題
-* `修正` canvas 要素コントロールの setMaxFps メソッド内部フレームレート計算の誤り
-* `修正` images.concat メソッドで縦方向連結時に幅の計算値が誤る問題
-* `修正` images.requestScreenCapture メソッド呼び出し時にユーザーが認可をキャンセルするとアプリがクラッシュする可能性がある問題
-* `修正` images.captureScreen メソッドで取得したスクリーンショットに向きの誤りや黒い余白が入る可能性がある問題 _[`issue #337`](https://github.com/SuperMonster003/AutoJs6/issues/337)_
-* `修正` images 関連の一部メソッドで領域引数使用時に 1 が誤ってパーセントとして解釈される問題
-* `修正` images 関連の一部メソッドで例外発生時に oneShot フラグ機能が無効になる問題 _[`issue #372`](https://github.com/SuperMonster003/AutoJs6/issues/372)_
-* `修正` images 関連の一部メソッドでメモリリークが起きる場合がある問題 _[`issue #372`](https://github.com/SuperMonster003/AutoJs6/issues/372)_
-* `修正` images.save および ImageWrapper#saveTo メソッドで指定パスが存在しない場合に正常にファイル書き込みできない問題
-* `修正` ImageWrapper#recycle メソッドの画像リソース回収機能が無効な問題
-* `修正` ocr の一部オーバーロードメソッドが正常に使用できない可能性がある問題
-* `修正` ocr.detect メソッドで得られる結果が ocr.mode と一致しない可能性がある問題 _[`issue #468`](https://github.com/SuperMonster003/AutoJs6/issues/468)_
-* `修正` 一部デバイスで ML Kit OCR を正常に初期化できない問題 (試験的修正) _[`issue #8`](https://github.com/SuperMonster003/AutoJs6/issues/8#issuecomment-3117061768)_
-* `修正` auto.registerEvent で登録されたアクセシビリティサービスイベントが他のスクリプトに誤ってクリアされる問題 _[`issue #466`](https://github.com/SuperMonster003/AutoJs6/issues/466)_ _[`issue #343`](https://github.com/SuperMonster003/AutoJs6/issues/343#issuecomment-3263953918)_
-* `修正` Android 10 において UiObject#child メソッドが ArrayIndexOutOfBoundsException を発生させる可能性がある問題 _[`issue #416`](https://github.com/SuperMonster003/AutoJs6/issues/416)_
-* `修正` 組み込みモジュールの呼び出し時に Rhino コンテキストが不一致になる場合がある問題
-* `修正` スクリプトで大量のフローティングウィンドウを作成した後, スクリプト終了時にウィンドウが残留する可能性がある問題
-* `修正` プロジェクト実行時に project.json の設定引数が正常に解析されない可能性がある問題
-* `修正` プロジェクトパッケージ時に project.json の excludedDirs 設定引数が設定ファイル解析失敗を引き起こす問題 _[`issue #428`](https://github.com/SuperMonster003/AutoJs6/issues/428)_
-* `修正` パッケージ化アプリで Paddle OCR と Rapid OCR 機能が正常に使用できない問題
-* `修正` パッケージ化アプリ設定ファイル project.json の key 値が予期せず変更される可能性がある問題
-* `修正` アプリパッケージ設定ページで "必要な権限" リストをスクロールした際にチェックボックスアイコンが点滅する可能性がある問題
-* `修正` Android 7.x でパッケージ機能が正常に使用できない可能性がある問題
-* `修正` スクリプトプロジェクト設定ファイル保存時に元のキー名が変更される可能性がある問題
-* `修正` スクリプトプロジェクト設定ファイル内のビルドバージョン番号またはビルド時刻に大きな数値が含まれるとアプリがクラッシュする可能性がある問題
-* `修正` ImageReader の頻繁な取得または再構築時に, バッファに使用可能フレームが一時的に存在しないことでアプリがクラッシュする可能性がある問題
-* `修正` 入力イベントオブザーバー InputEventObserver がアプリ起動時に顕著なカクつきを引き起こす可能性がある問題
-* `修正` Shizuku ユーザーサービスプロセスが正常に終了せず, プロセスが蓄積する問題 _[`issue #474`](https://github.com/SuperMonster003/AutoJs6/issues/474)_
-* `修正` リリース履歴ページで一部システムにおいてフォント差異により統計データが不完全に表示される問題
-* `修正` 一部デバイスでファイルマネージャーの機能ボタンのクリックイベントが正常に発火しない問題 (試修) _[`issue #465`](https://github.com/SuperMonster003/AutoJs6/issues/465)_
-* `修正` ファイルマネージャーの検索結果表示後に戻るボタンを押す, またはタブ切り替えを行うとアプリがクラッシュする可能性がある問題
-* `修正` ファイルマネージャーでプロジェクトフォルダー削除後に UI が自動更新されない問題
-* `修正` 一部デバイスでコードエディタの空行が四角記号で表示される問題 (試修)
-* `修正` コードエディタでソフトキーボードがテキスト内容を遮る可能性がある問題
-* `修正` コードエディタが読み取り専用モードでも内容を編集できてしまう問題
-* `修正` コードエディタが読み取り専用モードでタイトル領域および一部メニュー項目をクリックするとアプリがクラッシュする問題
-* `修正` コードエディタで大きなファイルを読み込むとアプリがクラッシュする可能性がある問題 (試修)
-* `修正` コードエディタが新規ファイルを自動で開いた際に機能ボタン状態の初期化が異常になる問題
-* `修正` コードエディタでファイル編集中にバックグラウンドへ移行するとアプリがクラッシュする可能性がある問題
-* `修正` Android 15+ においてコードエディタの fx ボタンを押してもモジュール関数ショートカットパネルが表示されない問題 (試修)
-* `修正` ErrorDialogActivity が正常に起動できない, または短時間で自動的に消える可能性がある問題 _[`issue #479`](https://github.com/SuperMonster003/AutoJs6/issues/479)_ _[`issue #471`](https://github.com/SuperMonster003/AutoJs6/issues/471)_ _[`issue #414`](https://github.com/SuperMonster003/AutoJs6/issues/414)_ _[`issue #340`](https://github.com/SuperMonster003/AutoJs6/issues/340#issuecomment-2973485826)_
-* `修正` Canvas コンストラクターが受け入れる引数型の誤り _[`issue #402`](https://github.com/SuperMonster003/AutoJs6/issues/402)_
-* `修正` クラッシュレポートページで詳細情報コピー機能が無効な問題
-* `修正` Android 16+ でカスタム戻るロジックが無効になり戻る動作が異常になる問題
-* `修正` タスクパネルのリスト項目が頻繁に変化するとアプリがクラッシュする可能性がある問題
-* `修正` "3ボタン" ジェスチャーナビゲーション使用時にナビゲーションバー前景色がナイトモードと異常に関連付く問題
-* `修正` APK ファイルタイプ情報ダイアログでアプリ名および SDK 情報を取得できない可能性がある問題
-* `修正` クライアントモード接続時, 短時間で切断後に再接続するとハンドシェイクタイムアウトが発生し再接続しにくくなる問題
-* `修正` クライアントモード接続時, 画面回転や言語切り替えなど Activity 再生成を伴う操作で AutoJs6 が常に接続を再構築してしまう問題
-* `修正` VSCode プラグイン接続時に複数の方法で同時接続するとログ出力量が倍増する問題
-* `修正` レイアウト解析ページのコード生成でコレクション系コントロールに対して生成失敗する可能性がある問題 (試修) _[`issue #328`](https://github.com/SuperMonster003/AutoJs6/issues/328)_
-* `修正` 設定ページの "'音量小' キーで録画を制御" スイッチ機能が無効な問題 _[`issue #480`](https://github.com/SuperMonster003/AutoJs6/issues/480)_
-* `修正` Xiaomi デバイスで "他のアプリの上に表示" スイッチが誤った設定ページへ遷移する問題
-* `修正` 録画スクリプトの生成コードで座標値が実際の画面画素値と一致しない場合がある問題 _[`issue #480`](https://github.com/SuperMonster003/AutoJs6/issues/480)_
-* `修正` スクリプト録画で生成されたコードファイルの最初の動作 (タップやスワイプなど) が常に無視される問題
-* `修正` フローティングボタンの "スクリプト実行" ダイアログでバックグラウンドからファイル操作するとアプリがクラッシュする可能性がある問題
-* `修正` ホーム Activity のライフサイクル終了後にホームへ再入するとフローティングボタン状態がリセットされる可能性がある問題
-* `修正` 更新確認でダウンロードを中止した後もネットワークパケット取得がバックグラウンドで継続する問題 (試修)
-* `修正` ビルドツールで isCleanup[Paddle/Rapid]Ocr オプションを有効にした際に Rebuild Project タスクが正常完了できない問題
-* `改善` Paddle OCR (PP-OCRv3) 関連機能のプラグイン化 _[`issue #334`](https://github.com/SuperMonster003/AutoJs6/issues/334)_ _[`issue #331`](https://github.com/SuperMonster003/AutoJs6/issues/331)_ _[`issue #325`](https://github.com/SuperMonster003/AutoJs6/issues/325)_
-* `改善` runtime.loadJar メソッドの互換性向上 (by [LYS86](https://github.com/LYS86)) _[`pr #475`](https://github.com/SuperMonster003/AutoJs6/pull/475)_
-* `改善` ui.getStatusBarHeight メソッド/statusBarHeight プロパティ (getter) の互換性を一定程度向上
-* `改善` console.log などのメソッドでグローバルオブジェクト (images, app, ocr など) を出力する際に詳細情報表示をサポート
-* `改善` コンソールで巨大なデータを出力する際に上限に応じて一部を省略し, 出力時間を短縮
-* `改善` 浮動コンソールのカウントダウン開始値を 6 秒から 9 秒へ変更
-* `改善` 浮動コンソールの内部をロックレス化/キュー化し, 設定の効率と成功率を向上
-* `改善` 浮動コンソールの背景色 API (透明度/着色/基色) を Android の設計規則に適合 _[`issue #458`](https://github.com/SuperMonster003/AutoJs6/issues/458)_
-* `改善` dialogs.build メソッドが MaterialDialog.Builder のネイティブオプション引数に対応
-* `改善` dialogs.build メソッドの animation/linkify オプション引数が文字列の緩やかな一致に対応
-* `改善` device.rotation/orientation/width/height プロパティによる画面方向と幅/高さ取得の安定性と一貫性を改善
-* `改善` app.launchDual/startDualActivity などのメソッドの実行効率向上および互換性強化
-* `改善` android.graphics.Paint#setColor が ColorInt/ColorHex/ColorName などの色引数を正常に解析可能
-* `改善` 組み込みモジュール関連メソッドの実引数型例外メッセージに型要約情報を追加
-* `改善` 組み込みモジュール (dayjs/cheerio/i18n) をスクリプト実行方式からグローバル遅延読込へ移行
-* `改善` ファイルマネージャーのフローティングボタン展開後にメニュー項目を押した際のメニュー格納タイミングを最適化
-* `改善` ファイルマネージャー/タスクパネルがファイル/タスク数統計情報の表示に対応
-* `改善` コードエディタでファイル保存失敗時に自動で下書き保存し, 新規ファイルとして別名保存に対応
-* `改善` コードエディタで大容量ファイル読み込み時の滑らかさを一定程度向上
-* `改善` コードエディタの "検索/置換" が状態保持および検索件数のリアルタイム表示に対応
-* `改善` コードエディタで保存を促す際, 退出前に保存成功を保証することで保存失敗率を低減
-* `改善` コードエディタの保存ボタン状態がユーザーの主観ロジックにより一致するよう改善
-* `改善` コードエディタが "-", "=", "(", "[", "{", "<" などのキー長押し機能に対応
-* `改善` アプリパッケージ処理ダイアログに "中止" ボタンを追加
-* `改善` アプリパッケージ処理ダイアログの表示方式を改善し, 所要時間統計を追加
-* `改善` 新しい設定でパッケージ化アプリをインストールする際に旧アプリ関連設定を上書きするよう改善
-* `改善` アプリパッケージ設定ページで必要権限 (WAKE_LOCK/INTERNET/WRITE_EXTERNAL_STORAGE/...) を既定で選択 _[`issue #397`](https://github.com/SuperMonster003/AutoJs6/issues/397)_
-* `改善` アプリパッケージ設定ページでより多くのオプションの読み取りおよび設定に対応 (起動時にログ表示/起動時にスプラッシュ表示/スプラッシュ標語テキスト/...)
-* `改善` アプリパッケージ設定ページにフォアグラウンドサービススイッチを追加 _[`issue #406`](https://github.com/SuperMonster003/AutoJs6/issues/406)_
-* `改善` スクリプトプロジェクト設定ファイル保存時にキー名衝突検出機構を追加し, キー名の曖昧性を防止
-* `改善` クラッシュレポートページが 2 本指ズームによる文字サイズ調整および主要機能ボタン追加に対応
-* `改善` アプリランチャーアイコンが適応アイコン特性に対応 _[`issue #405`](https://github.com/SuperMonster003/AutoJs6/issues/405)_
-* `改善` Rhino エンジンでジェネリックシグネチャ解析失敗時に生のリフレクション型へフォールバックし, 低バージョン Android システムでのリフレクションメソッド利用性を強化
-* `改善` ホームドロワーのスイッチ類項目に区切り線を追加, タイトル文字領域クリックで詳細ダイアログ表示に対応し, 必要に応じてシステム設定へのクイックジャンプをサポート
-* `改善` AutoJs6 起動または再起動時に, ホームドロワーの "クライアントモード" タイトル文字領域を押して接続試行中の処理を中止可能
-* `改善` クライアントモード接続が IPv6 アドレスおよびドメイン名アドレスでの接続に対応
-* `改善` クライアントモード接続が特殊用途 IPv4 アドレス (loopback/broadcast/multicast/reserved/...) の検出案内に対応
-* `改善` クライアントモード接続が接続状態の表示および管理 (アドレス修正/接続中止) に対応
-* `改善` サーバーモード接続が接続済みクライアント数表示に対応
-* `改善` 通知権限読み取りが自動再接続機構 ([requestRebind](https://developer.android.com/reference/android/service/notification/NotificationListenerService#requestRebind(android.content.ComponentName))) に対応し, 通知監視関連機能の安定性を向上
-* `改善` フローティングボタンがバックグラウンドからの Activity 起動安全性を強化し, アプリクラッシュを回避
-* `改善` フローティングボタンの "その他" ダイアログが非同期データ読み込み方式を使用し, 表示の滑らかさを向上
-* `改善` フローティングボタンの "スクリプト実行" ダイアログに "ホーム" メニュー項目を追加
-* `改善` フローティングボタンの "スクリプト実行" ダイアログが最小化および状態復元に対応し, 可能な限りウィンドウ常駐または自動復元を維持
-* `改善` Shizuku 権限を利用したスクリプト録画および録画再生に対応 (再生の滑らかさは一部影響を受ける可能性あり) _[`issue #320`](https://github.com/SuperMonster003/AutoJs6/issues/320)_
-* `改善` テーマカラー設定ページでテーマカラー位置特定に高速位置決め方式を使用し, 効率を向上
-* `改善` 廃止済みの [LocalBroadcastManager](https://developer.android.com/jetpack/androidx/releases/localbroadcastmanager) を [LiveData](https://developer.android.com/topic/libraries/architecture/livedata) および [SharedFlow](https://developer.android.com/kotlin/flow/stateflow-and-sharedflow) へ置き換え
-* `改善` Gradle ビルドスクリプトで 7z 形式ファイルの展開効率を向上
-* `改善` Gradle ビルドスクリプトが詳細な Android Studio IDE バージョン (例: "2025.1.4.7") の取得に対応
-* `改善` Gradle ビルドスクリプトが VersionCodesList クラスに必要なデータの自動生成に対応し, スクリプト起動遅延を低減
-* `改善` [Version Catalogs](https://developer.android.com/build/migrate-to-catalogs) を使用して Gradle 依存関係およびプラグインバージョンを集中管理
-* `改善` Gradle ビルドスクリプトをモジュール化し, 共有ビルドロジックを build-logic へ移行して convention plugin として抽象化
-* `改善` Gradle convention plugin を使用してローカル AAR ライブラリ読み込みロジックを簡素化
-* `改善` Gradle 9 への適応のため "android.enableJetifier=true" Gradle 設定オプションを削除
-* `改善` ビルド環境差異低減のため sourceCompatibility/targetCompatibility の代わりに [Toolchain](https://docs.gradle.org/current/userguide/toolchains.html) を使用
-* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v670)_
 
 ##### より詳細なリリース履歴については, こちらを参照してください
 

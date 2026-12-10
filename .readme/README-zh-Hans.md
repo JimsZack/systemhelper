@@ -198,6 +198,16 @@ AutoJs4 同时是 AutoJs6 的行为基准: 除少数特定情况外, 能在 Auto
 
 ******
 
+# v6.9.0
+
+###### 2026/12/10 - SystemHelper 6.9.0
+
+* `提示` SystemHelper 6.9.0 延续 AutoJs6 6.8.1 源码, 并使用独立的应用身份.
+* `新增` Plugin Center 设置新增 APK Builder Template 的内置源码开关. 默认关闭; 启用后使用 SystemHelper 随包提供的实现, 关闭时继续使用独立插件.
+* `修复` 宿主发布 APK 现在会同时打包内置模板和默认签名密钥库, CI 也会检查这两个资源.
+* `优化` APK Builder 实现由宿主和独立插件项目共用; 插件来源清单记录索引来源和逐项审核状态.
+* `优化` 部分依赖或本地库版本调整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
+
 # v6.8.1
 
 ###### 2026/12/05 - 最终版本, 项目已停止维护
@@ -546,198 +556,6 @@ AutoJs4 同时是 AutoJs6 的行为基准: 除少数特定情况外, 能在 Auto
 * `优化` 示例代码增加 3-Block Compose, 语音, 自动化流程, 控制台交互及电子书操作示例
 * `优化` Gradle 构建支持动态匹配 Kotlin/KSP/AGP/R8 兼容版本, 平台兼容数据迁移至 AutoJs6-Gradle-Platform-Versions 项目
 * `优化` 部分依赖或本地库版本调整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v680)_
-
-# v6.7.0
-
-###### 2026/03/14
-
-* `新增` 插件中心功能, 支持插件的安装/卸载/更新等操作 (入口: 主页抽屉按钮/主页标签页)
-* `新增` 设置页面启动器快捷方式增加 "插件" 选项, 用于通过快捷方式跳转到插件中心页面
-* `新增` 版本历史功能, 支持查看/恢复可编辑文件的历史版本 (入口: 主页抽屉按钮/文件管理器菜单/代码编辑器菜单)
-* `新增` 代码编辑器增加 "多功能键盘" > "符号设置" 菜单项, 支持符号编辑及按配置级别创建/导入/导出符号
-* `新增` 回收站功能, 支持查看/恢复已删除的文件/文件夹 (入口: 主页抽屉按钮)
-* `新增` Paddle OCR (PP-OCRv5) 插件, 用于光学字符识别
-* `新增` cvt 模块, 用于数据单位转换 (参阅 项目文档 > [单位转换](https://supermonster003.github.io/AutoJs6-Documentation/#/cvt))
-* `新增` cvt.bytes 方法, 用于字节数据单位转换 (参阅 项目文档 > [单位转换](https://supermonster003.github.io/AutoJs6-Documentation/#/cvt))
-* `新增` fmt 模块, 用于数据格式化 (参阅 项目文档 > [格式化](https://supermonster003.github.io/AutoJs6-Documentation/#/fmt))
-* `新增` fmt.bytes 方法, 用于字节数据格式化 (参阅 项目文档 > [格式化](https://supermonster003.github.io/AutoJs6-Documentation/#/fmt))
-* `新增` zip 模块, 用于文件压缩与解压缩操作 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (参阅 项目文档 > [Zip](https://supermonster003.github.io/AutoJs6-Documentation/#/zip))
-* `新增` mediainfo 模块, 用于查看媒体文件的详细信息 (参阅 项目文档 > [媒体信息](https://supermonster003.github.io/AutoJs6-Documentation/#/mediainfo))
-* `新增` s13n.bytes 方法, 用于标准化字节数据 (参阅 项目文档 > [标准化](https://supermonster003.github.io/AutoJs6-Documentation/#/s13n))
-* `新增` app.isDualInstalled 方法, 用于检测双开应用是否已安装 (需要 Shizuku 或 Root 权限) _[`issue #450`](https://github.com/SuperMonster003/AutoJs6/issues/450)_
-* `新增` device.getSharedDeviceId 方法, 用于跨应用获取统一共享设备 ID _[`issue #455`](https://github.com/SuperMonster003/AutoJs6/issues/455)_
-* `新增` device.setPointerLocation 等 Toggleable 系列方法, 用于设置或获取指针位置系统设置项 _[`issue #381`](https://github.com/SuperMonster003/AutoJs6/issues/381)_
-* `新增` dialogs.build 方法支持 textAllCaps/(positive/negative/neutral)TextAllCaps 选项参数, 用于控制按钮文本是否全部大写
-* `新增` images.loadAsync 方法, 用于异步获取网络图像资源 _[`issue #327`](https://github.com/SuperMonster003/AutoJs6/issues/327)_
-* `新增` ui.getNavigationBarHeight 方法/navigationBarHeight 属性 (getter), 用于获取导航栏高度 _[`issue #456`](https://github.com/SuperMonster003/AutoJs6/issues/456)_
-* `新增` ui.getVisible(Status/Navigation)BarHeight 方法/visible(Status/Navigation)BarHeight 属性 (getter), 用于获取状态栏或导航栏的可见高度 _[`issue #456`](https://github.com/SuperMonster003/AutoJs6/issues/456)_
-* `新增` http.put/del(ete)/head 方法, 用于发送不同类型的 HTTP 请求
-* `新增` http.getAsync/postAsync/requestAsync 等方法, 用于异步发送网络请求 _[`issue #423`](https://github.com/SuperMonster003/AutoJs6/issues/423)_
-* `新增` http 模块请求相关方法获取的 body 对象增加 stream/saveToFile/close 等方法 _[`issue #452`](https://github.com/SuperMonster003/AutoJs6/issues/452)_
-* `新增` http 模块请求相关方法支持缓存控制选项参数 (cacheBody/bodyCacheThresholdBytes)
-* `新增` http 模块请求相关方法支持不安全选项参数 (isInsecure/insecure), 用于忽略证书相关异常 _[`issue #417`](https://github.com/SuperMonster003/AutoJs6/issues/417)_
-* `新增` http 模块请求相关方法支持 options.client 选项, 用于配置 OkHttpClient.Builder (如 followRedirects 等) _[`issue #454`](https://github.com/SuperMonster003/AutoJs6/issues/454)_
-* `新增` auto.state 属性 (getter) 及 shizuku.state 属性 (getter), 用于获取无障碍服务状态及 Shizuku 服务状态
-* `新增` UiObject#isShifted 方法, 用于检测控件位置变化 _[`issue #469`](https://github.com/SuperMonster003/AutoJs6/issues/469)_
-* `新增` UiObject#snapshot 方法, 用于捕获控件当前状态 _[`issue #469`](https://github.com/SuperMonster003/AutoJs6/issues/469)_
-* `新增` 等价系列选择器 (UiSelector#id/text/...) 及包含系列选择器 (UiSelector#xxxContains) 支持正则表达式参数
-* `新增` 选择器的正则表达式参数支持使用标志 (i, m, s, u)
-* `新增` runtime.(set/is)JavaPrimitiveWrap 方法, 用于设置或获取 Java 原始类型包装策略 _[`issue #435`](https://github.com/SuperMonster003/AutoJs6/issues/435)_
-* `新增` autojs.restart/exit 方法, 用于重启或退出 AutoJs6, 并支持重启后运行指定脚本 _[`issue #460`](https://github.com/SuperMonster003/AutoJs6/issues/460)_
-* `新增` engines.myEngine().getStartTime() 方法, 用于获取脚本引擎启动时间戳 _[`issue #449`](https://github.com/SuperMonster003/AutoJs6/issues/449)_
-* `新增` crash 全局方法, 用于测试崩溃报告页面
-* `新增` structuredClone 全局方法, 用于深拷贝 JavaScript 对象 (参阅 [MDN](https://developer.mozilla.org/zh-CN/docs/Web/API/Window/structuredClone))
-* `新增` 正则表达式支持后瞻断言语法 _[`issue #464`](https://github.com/SuperMonster003/AutoJs6/issues/464)_
-* `新增` 文件管理器增加 "移动到" 及 "复制到" 菜单项, 支持操作中止及进度状态显示
-* `新增` 主页抽屉增加 "指针位置" 工具
-* `新增` 主页抽屉增加 "所有文件管理权限" 开关
-* `新增` 主页抽屉增加 "后台弹出界面" 开关 (针对小米/Vivo 设备)
-* `新增` 设置页面增加 "Java 原始类型包装" 设置选项 _[`issue #435`](https://github.com/SuperMonster003/AutoJs6/issues/435)_
-* `新增` 设置页面增加 "定时任务调度引擎" 设置选项, 支持 AlarmManager/WorkManager/JobScheduler _[`issue #457`](https://github.com/SuperMonster003/AutoJs6/issues/457)_ _[`issue #434`](https://github.com/SuperMonster003/AutoJs6/issues/434)_ _[`issue #449`](https://github.com/SuperMonster003/AutoJs6/issues/449)_ _[`issue #388`](https://github.com/SuperMonster003/AutoJs6/issues/388)_ _[`issue #378`](https://github.com/SuperMonster003/AutoJs6/issues/378)_ _[`issue #163`](https://github.com/SuperMonster003/AutoJs6/issues/163)_ _[`issue #53`](https://github.com/SuperMonster003/AutoJs6/issues/53)_ _[`issue #21`](https://github.com/SuperMonster003/AutoJs6/issues/21)_
-* `新增` 设置页面增加 "应用启动器图标" 设置选项, 支持自适应图标/透明背景图标 _[`issue #405`](https://github.com/SuperMonster003/AutoJs6/issues/405)_
-* `新增` 设置页面增加 "重启策略" 设置选项, 用于配置主页抽屉重启按钮是否使用快速重启
-* `新增` 设置页面增加 "屏幕捕获权限申请延迟" 设置选项, 用于避免权限申请窗口遮挡屏幕
-* `新增` 打包应用支持开机自启动并在配置页面增加开关配置
-* `新增` 打包应用支持应用快捷方式 (日志页面/设置页面)
-* `新增` 打包应用配置页面增加撤销/重做/保存按钮
-* `新增` 打包应用配置页面支持配置的创建/修改/删除/导入/导出 _[`issue #483`](https://github.com/SuperMonster003/AutoJs6/issues/483)_
-* `新增` Scrapers 工具 (run-scrapers.mjs), 用于自动更新 Gradle 构建数据及 README 通用数据与模板
-* `新增` Gradle Wrapper 切换工具 (gradle-wrapper-switcher), 用于切换本地 Gradle 主版本 (如 Gradle 8.x 与 Gradle 9.x)
-* `修复` notice 方法参数数量及类型限制错误 _[`issue #462`](https://github.com/SuperMonster003/AutoJs6/issues/462)_
-* `修复` ui.R 属性 (getter) 无法正常使用的问题
-* `修复` ui.post 方法回调参数中产生异常时可能静默失败的问题
-* `修复` isJavaClass/isJavaPackage 等全局方法无效的问题
-* `修复` timers.keepAlive 方法 timeout 参数功能无效的问题
-* `修复` floaty.window/rawWindow 方法无法接受字符串参数的问题 _[`issue #467`](https://github.com/SuperMonster003/AutoJs6/issues/467)_
-* `修复` floaty.rawWindow 因传入错误的上下文导致部分控件显示异常的问题
-* `修复` util.isString 方法无效的问题
-* `修复` util.class[Name]/getClass[Name] 可能返回错误结果的问题
-* `修复` util.java.array 无法正常使用 Boolean 等类型参数的问题
-* `修复` threads.disposable() 返回的对象在存取数据时可能被意外装箱的问题 _[`issue #435`](https://github.com/SuperMonster003/AutoJs6/issues/435)_
-* `修复` console.build 方法多次调用时, 日志浮动窗口样式选项未能正常重置的问题
-* `修复` console.build 方法的 (title/content)BackgroundColor 选项导致透明度或着色选项被覆盖的问题 _[`issue #458`](https://github.com/SuperMonster003/AutoJs6/issues/458)_
-* `修复` 服务端模式连接时, 旋转屏幕及切换语言等触发 Activity 重建的操作导致 VSCode 控制台无法输出日志的问题 _[`issue #385`](https://github.com/SuperMonster003/AutoJs6/issues/385)_
-* `修复` console/toast 等方法显示 Java Double 时可能丢失末尾零的问题
-* `修复` 无法使用 console/toast 等方法显示 BigInt 数据类型的问题
-* `修复` toast 方法因持有 Toast 实例强引用而可能导致内存泄漏的问题
-* `修复` 部分全局对象可能丢失 JavaScript 原型属性及方法的问题
-* `修复` 使用 XML 语法将 JavaScript 表达式作为属性值时, this 对象可能出现指向错误的问题
-* `修复` dialogs.build 方法 linkify 选项参数功能失效的问题
-* `修复` dialogs.build 方法可能破坏对象参数原有数据的问题
-* `修复` canvas 元素控件 setMaxFps 方法内部帧率计算错误
-* `修复` images.concat 方法纵向拼接时宽度值计算错误
-* `修复` images.requestScreenCapture 方法调用时用户取消授权可能导致应用崩溃的问题
-* `修复` images.captureScreen 方法获取的截图可能存在方向错误或黑边填充的问题 _[`issue #337`](https://github.com/SuperMonster003/AutoJs6/issues/337)_
-* `修复` images 部分方法使用区域参数时 1 被误解析为百分比的问题
-* `修复` images 部分相关方法出现异常时 oneShot 标记功能失效的问题 _[`issue #372`](https://github.com/SuperMonster003/AutoJs6/issues/372)_
-* `修复` images 部分相关方法可能引发内存泄漏的问题 _[`issue #372`](https://github.com/SuperMonster003/AutoJs6/issues/372)_
-* `修复` images.save 及 ImageWrapper#saveTo 方法传入路径不存在时无法正常写入文件的问题
-* `修复` ImageWrapper#recycle 方法回收图像资源功能失效的问题
-* `修复` ocr 部分重载方法可能无法正常使用的问题
-* `修复` ocr.detect 方法获得的结果可能与 ocr.mode 不匹配的问题 _[`issue #468`](https://github.com/SuperMonster003/AutoJs6/issues/468)_
-* `修复` 部分设备无法正常初始化 ML Kit OCR 的问题 (试修) _[`issue #8`](https://github.com/SuperMonster003/AutoJs6/issues/8#issuecomment-3117061768)_
-* `修复` auto.registerEvent 注册的无障碍服务事件会被其他脚本误清理的问题 _[`issue #466`](https://github.com/SuperMonster003/AutoJs6/issues/466)_ _[`issue #343`](https://github.com/SuperMonster003/AutoJs6/issues/343#issuecomment-3263953918)_
-* `修复` Android 10 UiObject#child 方法可能出现 ArrayIndexOutOfBoundsException 异常的问题 _[`issue #416`](https://github.com/SuperMonster003/AutoJs6/issues/416)_
-* `修复` 内置模块方法调用时 Rhino 上下文可能不一致的问题
-* `修复` 脚本创建大量浮动窗口后, 脚本退出时可能出现窗口残留的问题
-* `修复` 运行项目时 project.json 配置参数可能无法正常解析的问题
-* `修复` 项目打包时 project.json 的 excludedDirs 配置参数将导致配置文件解析失败的问题 _[`issue #428`](https://github.com/SuperMonster003/AutoJs6/issues/428)_
-* `修复` 打包应用无法正常使用 Paddle OCR 与 Rapid OCR 功能的问题
-* `修复` 打包应用配置文件 project.json 中的 key 值可能被意外修改的问题
-* `修复` 打包应用配置页面滑动 "需要的权限" 列表时可能出现复选框图标闪烁的问题
-* `修复` Android 7.x 可能无法正常使用打包功能的问题
-* `修复` 脚本项目配置文件保存时原始键名可能会被修改的问题
-* `修复` 脚本项目配置文件中构建版本号或构建时间出现较大数字时可能导致应用崩溃的问题
-* `修复` 频繁获取或重建 ImageReader 时可能因缓冲区暂无可用帧导致应用崩溃的问题
-* `修复` 输入事件观察器 InputEventObserver 可能导致应用启动时明显卡顿的问题
-* `修复` Shizuku 用户服务进程未能正常结束导致进程堆积的问题 _[`issue #474`](https://github.com/SuperMonster003/AutoJs6/issues/474)_
-* `修复` 发行历史页面部分系统因字体差别导致统计数据显示不完整的问题
-* `修复` 部分设备无法正常触发文件管理器功能按钮点击事件的问题 (试修) _[`issue #465`](https://github.com/SuperMonster003/AutoJs6/issues/465)_
-* `修复` 文件管理器搜索结果展示后点击返回按钮或切换标签页面时可能导致应用崩溃的问题
-* `修复` 文件管理器删除项目文件夹后 UI 未能自动刷新的问题
-* `修复` 部分设备代码编辑器空行显示方框字符的问题 (试修)
-* `修复` 代码编辑器软键盘可能遮挡文本内容的问题
-* `修复` 代码编辑器在只读模式下依然可以编辑代码内容的问题
-* `修复` 代码编辑器在只读模式下点击标题区域及部分菜单项导致应用崩溃的问题
-* `修复` 代码编辑器加载大文件可能导致应用崩溃的问题 (试修)
-* `修复` 代码编辑器自动打开新建文件时功能按钮状态初始化异常
-* `修复` 代码编辑器编辑文件时置于后台可能导致应用崩溃的问题
-* `修复` Android 15+ 代码编辑器点击 fx 按钮无法显示模块函数快捷面板的问题 (试修)
-* `修复` ErrorDialogActivity 可能无法正常启动或短时间自动消失的问题 _[`issue #479`](https://github.com/SuperMonster003/AutoJs6/issues/479)_ _[`issue #471`](https://github.com/SuperMonster003/AutoJs6/issues/471)_ _[`issue #414`](https://github.com/SuperMonster003/AutoJs6/issues/414)_ _[`issue #340`](https://github.com/SuperMonster003/AutoJs6/issues/340#issuecomment-2973485826)_
-* `修复` Canvas 构造函数可接受的参数类型错误 _[`issue #402`](https://github.com/SuperMonster003/AutoJs6/issues/402)_
-* `修复` 崩溃报告页面复制详细信息功能失效的问题
-* `修复` Android 16+ 自定义返回逻辑失效导致返回功能异常的问题
-* `修复` 任务面板列表项频繁变动时可能导致应用崩溃的问题
-* `修复` 使用 "三按钮" 手势导航时导航栏前景色可能与夜间模式关联异常的问题
-* `修复` APK 文件类型信息对话框可能无法获取应用名称及 SDK 信息的问题
-* `修复` 客户端模式连接后, 短时间断开连接并再次连接时, 出现握手超时且难以再次建立连接的问题
-* `修复` 客户端模式连接时, 旋转屏幕及切换语言等触发 Activity 重建的操作导致 AutoJs6 总是重建连接的问题
-* `修复` 连接 VSCode 插件时, 多种方式同时连接可能导致日志打印数量成倍增加的问题
-* `修复` 布局分析页面生成代码时对于集合控件可能生成失败的问题 (试修) _[`issue #328`](https://github.com/SuperMonster003/AutoJs6/issues/328)_
-* `修复` 设置页面 "使用 '音量减' 键控制录制" 开关功能失效的问题 _[`issue #480`](https://github.com/SuperMonster003/AutoJs6/issues/480)_
-* `修复` 小米设备 "显示在其他应用上层" 开关可能跳转到错误设置页面的问题
-* `修复` 录制脚本生成的代码文件可能出现坐标数值与屏幕实际像素值不匹配的问题 _[`issue #480`](https://github.com/SuperMonster003/AutoJs6/issues/480)_
-* `修复` 录制脚本生成的代码文件首个行为 (如点击或滑动等) 总是被忽略的问题
-* `修复` 浮动按钮 "运行脚本" 对话框后台操作文件时可能导致应用崩溃的问题
-* `修复` 主页活动页面生命周期结束后重新进入主页时, 浮动按钮状态可能被重置的问题
-* `修复` 检查更新中止下载过程后, 网络数据包依然持续后台获取的问题 (试修)
-* `修复` 构建工具启用 isCleanup[Paddle/Rapid]Ocr 配置选项时无法正常完成 Rebuild Project 任务的问题
-* `优化` 插件化 Paddle OCR (PP-OCRv3) 相关功能 _[`issue #334`](https://github.com/SuperMonster003/AutoJs6/issues/334)_ _[`issue #331`](https://github.com/SuperMonster003/AutoJs6/issues/331)_ _[`issue #325`](https://github.com/SuperMonster003/AutoJs6/issues/325)_
-* `优化` runtime.loadJar 方法增强兼容性 (by [LYS86](https://github.com/LYS86)) _[`pr #475`](https://github.com/SuperMonster003/AutoJs6/pull/475)_
-* `优化` ui.getStatusBarHeight 方法/statusBarHeight 属性 (getter) 增强一定程度的兼容性
-* `优化` console.log 等方法打印全局对象 (images, app, ocr 等) 时支持显示详细信息
-* `优化` 控制台相关方法打印巨型数据时根据上限适当省略部分内容以降低打印耗时
-* `优化` 控制台浮动窗口倒计时起始值由 6 秒增加到 9 秒
-* `优化` 控制台浮动窗口内部实现进行无锁化及队列化处理以提升其参数设置效率与成功率
-* `优化` 控制台浮动窗口背景色彩行为相关 API (透明度/着色/基色) 更符合安卓设计规范 _[`issue #458`](https://github.com/SuperMonster003/AutoJs6/issues/458)_
-* `优化` dialogs.build 方法支持使用 MaterialDialog.Builder 原生选项参数
-* `优化` dialogs.build 方法 animation/linkify 选项参数支持字符串宽松匹配
-* `优化` device.rotation/orientation/width/height 属性获取屏幕方向及宽高数据的稳定性与一致性
-* `优化` app.launchDual/startDualActivity 等方法提升执行效率并增强兼容性
-* `优化` android.graphics.Paint#setColor 支持正常解析 ColorInt/ColorHex/ColorName 等颜色参数
-* `优化` 内置模块相关方法实参类型的异常消息增加类型摘要信息
-* `优化` 内置模块 (dayjs/cheerio/i18n) 改用全局懒加载以替代脚本执行模式
-* `优化` 文件管理器浮动按钮展开后点击菜单项时优化菜单收起时机
-* `优化` 文件管理器/任务面板支持显示文件/任务数量统计信息
-* `优化` 代码编辑器保存文件失败时自动存为草稿并支持另存为新文件
-* `优化` 代码编辑器加载大文件时提升一定程度的流畅度
-* `优化` 代码编辑器 "查找/替换" 支持状态持久化及实时显示搜索计数信息
-* `优化` 代码编辑器提示保存时确保保存成功后再退出编辑器以降低保存失败率
-* `优化` 代码编辑器保存按钮的状态更符合用户主观逻辑
-* `优化` 代码编辑器支持 "-", "=", "(", "[", "{", "<" 等按键长按功能
-* `优化` 打包应用打包过程对话框增加 "中止" 按钮
-* `优化` 打包应用打包过程对话框的显示方式并增加耗时统计
-* `优化` 打包应用使用新配置安装时将覆盖旧应用的相关配置
-* `优化` 打包应用配置页面默认勾选必要权限 (WAKE_LOCK/INTERNET/WRITE_EXTERNAL_STORAGE/...) _[`issue #397`](https://github.com/SuperMonster003/AutoJs6/issues/397)_
-* `优化` 打包应用配置页面支持更多选项的读取及配置 (启动时显示日志/启动时显示启动页/启动页标语文本/...)
-* `优化` 打包应用设置页面增加前台服务开关 _[`issue #406`](https://github.com/SuperMonster003/AutoJs6/issues/406)_
-* `优化` 脚本项目配置文件保存时增加键名冲突检测机制防止键名歧义
-* `优化` 崩溃报告页面支持双指缩放调整字体大小并添加常用功能按钮
-* `优化` 应用启动器图标支持自适应图标特性 _[`issue #405`](https://github.com/SuperMonster003/AutoJs6/issues/405)_
-* `优化` Rhino 引擎在泛型签名解析失败时回退为原始反射类型以增强低版本安卓系统的反射方法可用性
-* `优化` 主页抽屉开关类条目添加分隔线, 支持点击标题文字区域显示详情对话框并按需支持快捷跳转系统设置
-* `优化` 启动或重启 AutoJs6 时支持点击主页抽屉 "客户端模式" 标题文字区域中止正在尝试建立的连接
-* `优化` 客户端模式连接时支持使用 IPv6 地址及域名地址建立连接
-* `优化` 客户端模式连接时支持特殊用途 IPv4 地址 (回环/广播/多播/保留/...) 检测提示
-* `优化` 客户端模式连接时支持连接状态显示及管理 (修正地址/中止连接)
-* `优化` 服务端模式连接时支持显示已建立连接的客户端数量
-* `优化` 读取通知权限支持自动重连机制 ([requestRebind](https://developer.android.com/reference/android/service/notification/NotificationListenerService#requestRebind(android.content.ComponentName))) 以增强通知监听相关功能的稳定性
-* `优化` 浮动按钮增强后台启动 Activity 的安全性以避免应用崩溃
-* `优化` 浮动按钮 "更多" 对话框使用异步加载数据方式提升显示流畅度
-* `优化` 浮动按钮 "运行脚本" 对话框增加 "主页" 菜单项
-* `优化` 浮动按钮 "运行脚本" 对话框支持最小化及状态恢复并尽最大努力保持窗口常驻或自动恢复
-* `优化` 支持使用 Shizuku 权限录制脚本及录制回放 (回放流畅度受一定影响) _[`issue #320`](https://github.com/SuperMonster003/AutoJs6/issues/320)_
-* `优化` 主题色设置页面定位主题色时使用快速定位方式以提升定位效率
-* `优化` 使用 [LiveData](https://developer.android.com/topic/libraries/architecture/livedata) 及 [SharedFlow](https://developer.android.com/kotlin/flow/stateflow-and-sharedflow) 替代已弃用的 [LocalBroadcastManager](https://developer.android.com/jetpack/androidx/releases/localbroadcastmanager)
-* `优化` Gradle 构建脚本提升 7z 格式文件的解压效率
-* `优化` Gradle 构建脚本支持获取详细的 Android Studio IDE 版本 (如 "2025.1.4.7")
-* `优化` Gradle 构建脚本支持自动生成 VersionCodesList 类所需数据以降低脚本启动延迟
-* `优化` 使用 [版本目录 (Version Catalogs)](https://developer.android.com/build/migrate-to-catalogs) 集中管理 Gradle 依赖和插件版本
-* `优化` 模块化 Gradle 构建脚本, 将共享构建逻辑迁移至 build-logic 并抽象为约定插件
-* `优化` 使用 Gradle 约定插件简化本地 AAR 库加载逻辑
-* `优化` 移除 "android.enableJetifier=true" Gradle 配置选项以适配 Gradle 9
-* `优化` 使用 [Toolchain](https://docs.gradle.org/current/userguide/toolchains.html) 替代 sourceCompatibility/targetCompatibility 以降低构建环境差异
-* `优化` 部分依赖或本地库版本调整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v670)_
 
 ##### 更多发行历史可参阅
 
