@@ -51,6 +51,14 @@ class ExplorerActionSnapshotPolicyTest {
     }
 
     @Test
+    fun changingTheBuiltInFileInspectorPreferenceRebuildsTheSnapshot() {
+        val disabled = ExplorerActionRefreshKey("en", listOf(stamp()), builtInFileInspectorEnabled = false)
+        val enabled = ExplorerActionRefreshKey("en", listOf(stamp()), builtInFileInspectorEnabled = true)
+        assertTrue(ExplorerActionSnapshotPolicy.needsRefresh(disabled, enabled))
+        assertFalse(ExplorerActionSnapshotPolicy.needsRefresh(enabled, enabled.copy()))
+    }
+
+    @Test
     fun anActionWithOtherTitlesAndAnotherDiscoveryHandleIsTheSameAction() {
         val held = action(title = "Compress PDF", group = "3-Paper PDF")
         val current = action(title = "压缩 PDF", group = "3-Paper PDF (zh)", labelFallback = "压缩 PDF")

@@ -12,13 +12,23 @@ The application continues to use the original internal Java/Kotlin namespace and
 protocol identifiers where they are part of compatibility contracts. Its Android
 application ID is `com.securitycenter.systemhelper`.
 
-The repository contains one installable plugin implementation,
-`plugins/apk-builder-template-impl`, as a shared Android library. Both the host
-application and the standalone plugin project
-`plugins/apk-builder-template` consume it. The standalone distribution remains
-a separate APK; the host can use the same implementation in its dedicated
-`:apkBuilderTemplate` process. Other catalog entries are external plugin
-packages and are not source projects in this repository.
+The repository contains two locally available plugin implementations.
+`plugins/apk-builder-template-impl` is a shared Android library consumed by the
+host application and the standalone project `plugins/apk-builder-template`.
+The standalone APK remains supported; the host can use the same implementation
+in its dedicated `:apkBuilderTemplate` process.
+
+`plugins/file-inspector` is an adapted host library from
+`SuperMonster003/AutoJs6-Plugin-File-Inspector`, source revision
+`7164dd7ea728ba4cedbdba9da6c33eb75d8f49de`, under MPL-2.0. Its built-in source
+is optional and off by default; the standalone plugin remains supported as a
+fallback. The upstream Application, Compose release-history page, and
+packaging-only resources were omitted. The host integration uses source-
+validated project APIs rather than upstream binary AARs. The integration build
+has not been verified.
+
+Other catalog entries are external plugin packages and are not source projects
+in this repository.
 
 ## Plugin Center sources
 
@@ -41,12 +51,11 @@ the corresponding source. A machine-readable package/source snapshot, pinned by
 index blob hashes and with per-entry localization status, is kept in
 [`docs/plugins/source-inventory.json`](../plugins/source-inventory.json).
 
-`plugins/apk-builder-template-impl` is the only complete plugin implementation
-currently available locally. Its AIDL service provides template delivery, APK
-build sessions, and keystore operations; the host can opt into it in the
-dedicated `:apkBuilderTemplate` process while the standalone plugin remains
-supported. The remaining packages need individual source, license, dependency,
-and ABI reviews before they can be embedded; the index alone is not sufficient
+`plugins/apk-builder-template-impl` provides the APK Builder AIDL service for
+template delivery, APK build sessions, and keystore operations.
+`plugins/file-inspector` provides the optional File Inspector Explorer Action.
+The remaining packages need individual source, license, dependency, and ABI
+reviews before they can be embedded; the index alone is not sufficient
 evidence to vendor them.
 
 See the repository [`LICENSE`](../../LICENSE) for license terms.

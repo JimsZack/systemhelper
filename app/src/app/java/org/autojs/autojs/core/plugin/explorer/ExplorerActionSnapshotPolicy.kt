@@ -22,12 +22,14 @@ internal data class ExplorerActionRefreshStamp(
 
 /**
  * The fingerprint of a whole snapshot: the language its titles were resolved in (a language tag, see
- * `PluginResourceResolver.currentLocale`) and the stamps of the services.
- * zh-CN: 整个快照的指纹: 解析标题所用的语言 (语言标签, 见 `PluginResourceResolver.currentLocale`) 与各服务的指纹.
+ * `PluginResourceResolver.currentLocale`), the stamps of the services, and whether the built-in File Inspector source
+ * is enabled.
+ * zh-CN: 整个快照的指纹: 解析标题所用的语言 (语言标签, 见 `PluginResourceResolver.currentLocale`)、各服务的指纹与内置文件检查器源码是否启用.
  */
 internal data class ExplorerActionRefreshKey(
     val language: String,
     val services: List<ExplorerActionRefreshStamp>,
+    val builtInFileInspectorEnabled: Boolean = false,
 )
 
 internal object ExplorerActionSnapshotPolicy {

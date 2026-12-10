@@ -1505,6 +1505,8 @@ dependencies /* Flavored (after the android block, which creates the flavor conf
     // (PackagedAppFeature.APK_BUILDER).
     "appImplementation"(project(":plugin-api:apk-builder-template"))
     "appImplementation"(project(":plugins:apk-builder-template-impl"))
+    // The optional in-app File Inspector source is app-flavor-only; its Explorer Action API is built from host source.
+    "appImplementation"(project(":plugins:file-inspector"))
     "appImplementation"(project(":modules:apk-verifier"))
 
     // The compilation support (D39, P6.13): the clients of the TypeScript compiler, DEX compiler and R8 compiler plugins.

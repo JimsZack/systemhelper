@@ -152,6 +152,7 @@ private val pluginApi = listOf(
 private val plugins = listOf(
     "apk-builder-template",
     "apk-builder-template-impl",
+    "file-inspector",
 )
 
 private val pluginConformanceTestApps = listOf(

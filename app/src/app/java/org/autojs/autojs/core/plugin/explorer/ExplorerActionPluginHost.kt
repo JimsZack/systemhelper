@@ -35,7 +35,10 @@ object ExplorerActionPluginHost {
     suspend fun getActionCatalog(
         context: Context,
         target: AidlPluginHost.Discovered,
-    ): Bundle = host.call(context, target) { proxy -> proxy.getActionCatalog() }
+        enforceAuthorization: Boolean = true,
+    ): Bundle = host.call(context, target, enforceAuthorization = enforceAuthorization) { proxy ->
+        proxy.getActionCatalog()
+    }
 
     suspend fun getHostFileInfo(
         context: Context,

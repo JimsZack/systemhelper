@@ -72,6 +72,8 @@ jobs:
             ./gradlew \
             :app:testAppDebugUnitTest \
             --tests org.autojs.autojs.core.plugin.editor.AceEditorPluginPolicyTest \
+            --tests org.autojs.autojs.core.plugin.explorer.ExplorerActionSnapshotPolicyTest \
+            --tests org.autojs.autojs.core.plugin.explorer.FileInspectorSourcePolicyTest \
             --tests org.autojs.autojs.runtime.api.modules.global.CoordinateScaleTest \
             --tests org.autojs.autojs.runtime.api.modules.global.GlobalCompatibilityTest \
             --tests org.autojs.autojs.runtime.api.modules.global.GlobalSleepCompatibilityTest \
@@ -100,6 +102,7 @@ jobs:
             :plugin-api:dex-compiler-api:testDebugUnitTest \
             :plugin-api:lua-runtime-api:testDebugUnitTest \
             :plugin-api:ui-preview-api:testDebugUnitTest \
+            :plugins:file-inspector:testDebugUnitTest \
             :plugin-api:lua-runtime-api:assembleDebug \
             :test-apps:ai-provider-conformance:testDebugUnitTest \
             :test-apps:dex-compiler-conformance:testDebugUnitTest \
@@ -116,6 +119,7 @@ jobs:
           bash .github/scripts/run-gradle-ci.sh \
             ./gradlew \
             :app:compileAppDebugAndroidTestKotlin \
+            :plugins:file-inspector:compileDebugAndroidTestKotlin \
             assembleApkBuilderTemplateDistribution \
             -x :app:lintVitalAnalyzeInrtRelease \
             --no-daemon \

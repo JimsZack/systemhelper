@@ -64,8 +64,8 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
     /**
      * Rebuilds the action snapshot and reports whether consumers must rebind their action
      * references. Discovery and catalog IPC run only when the installed/enabled/authorized
-     * plugin set or the host language changed since the last clean refresh; otherwise the
-     * existing snapshot stays valid because launches re-validate components and re-bind
+     * plugin set, the built-in File Inspector source preference or the host language changed since the last clean refresh.
+     * Otherwise, the existing snapshot stays valid because launches re-validate components and re-bind
      * services on demand.
      *
      * A completed refresh always replaces the backing action objects and may change their
@@ -89,8 +89,25 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
         // The package that may declare host engine actions (P8.2, Q52 (b)): the one providing the AutoJs4 engine.
         // zh-CN: 可以声明宿主引擎动作的包 (P8.2, Q52 (b)): 提供 AutoJs4 引擎的包.
         val engineProviderPackage = runCatching { AutoJs4RuntimePluginUi.installedPackage(appContext) }.getOrNull()
+        val builtInFileInspectorEnabled = FileInspectorSourceStore.isBuiltInEnabled(appContext)
         ExplorerActionPluginHost.discover(appContext)
-            .sortedWith(compareBy({ it.serviceInfo.packageName }, { it.serviceInfo.name }))
+            .sortedWith(
+                compareBy<AidlPluginHost.Discovered> {
+                    if (
+                        builtInFileInspectorEnabled &&
+                        FileInspectorSourcePolicy.isBuiltInCandidate(
+                            it.serviceInfo.packageName,
+                            appContext.packageName,
+                            it.pluginInfo?.id,
+                        )
+                    ) {
+                        0
+                    } else {
+                        1
+                    }
+                }.thenBy { it.serviceInfo.packageName }
+                    .thenBy { it.serviceInfo.name },
+            )
             .forEach candidateLoop@{ candidate ->
                 val packageName = candidate.serviceInfo.packageName
                 // Bindings are woken on demand (PluginAutoWake); a failure of a disabled or unauthorized plugin cannot
@@ -104,7 +121,15 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
                 }
 
                 runCatching {
-                    val catalog = ExplorerActionPluginHost.getActionCatalog(appContext, candidate)
+                    val catalog = ExplorerActionPluginHost.getActionCatalog(
+                        context = appContext,
+                        target = candidate,
+                        enforceAuthorization = FileInspectorSourcePolicy.shouldEnforceAuthorization(
+                            candidatePackageName = packageName,
+                            hostPackageName = appContext.packageName,
+                            pluginId = pluginInfo.id,
+                        ),
+                    )
                     val descriptors = ExplorerActionCatalogParser.parse(
                         packageName,
                         catalog,
@@ -124,6 +149,19 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
                         packageName,
                     )
                     descriptors.forEach actionLoop@{ descriptor ->
+                        if (
+                            !FileInspectorSourcePolicy.shouldKeepExternalAction(
+                                candidatePackageName = packageName,
+                                hostPackageName = appContext.packageName,
+                                pluginId = pluginInfo.id,
+                                builtInEnabled = builtInFileInspectorEnabled,
+                                builtInActionResolved = resolved.containsKey(
+                                    "${appContext.packageName}:${descriptor.id}",
+                                ),
+                            )
+                        ) {
+                            return@actionLoop
+                        }
                         val component = if (ExplorerHostEngineActionPolicy.isHostEngine(descriptor)) {
                             // A host engine action has no Activity; each command is accepted only from its own package
                             // (AutoJs4: the engine's package; 3-Paper PDF D67: the official PDF package).
@@ -220,7 +258,13 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
                 )
             }
             .sortedWith(compareBy({ it.packageName }, { it.serviceName }))
-            .let { stamps -> ExplorerActionRefreshKey(language, stamps) }
+            .let { stamps ->
+                ExplorerActionRefreshKey(
+                    language = language,
+                    services = stamps,
+                    builtInFileInspectorEnabled = FileInspectorSourceStore.isBuiltInEnabled(context),
+                )
+            }
     }.getOrNull()
 
     override fun actionsFor(
@@ -353,12 +397,18 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
             ?: return Result.failure(
                 ExplorerActionStateException(ACTION_OUTDATED, "Explorer Action no longer matches the target: ${action.descriptor.id}"),
             )
-        if (!PluginEnableStore.isEnabled(context, current.packageName, true)) {
+        val isBuiltInFileInspector = isBuiltInFileInspector(context, current)
+        if (isBuiltInFileInspector && !FileInspectorSourceStore.isBuiltInEnabled(context)) {
+            return Result.failure(
+                ExplorerActionStateException(PLUGIN_DISABLED, "Built-in File Inspector is disabled"),
+            )
+        }
+        if (!isBuiltInFileInspector && !PluginEnableStore.isEnabled(context, current.packageName, true)) {
             return Result.failure(
                 ExplorerActionStateException(PLUGIN_DISABLED, "Explorer Action plugin is disabled: ${current.packageName}"),
             )
         }
-        if (!PluginTrustManager.isAuthorized(context, current.packageName)) {
+        if (!isBuiltInFileInspector && !PluginTrustManager.isAuthorized(context, current.packageName)) {
             return Result.failure(
                 ExplorerActionStateException(PLUGIN_NOT_AUTHORIZED, "Explorer Action plugin is not authorized: ${current.packageName}"),
             )
@@ -493,8 +543,17 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
         advertisedProtocolVersion: Long?,
     ): Boolean {
         if (pluginInfo.engine != ExplorerActionPluginIds.ENGINE) return false
-        if (!PluginEnableStore.isEnabled(context, packageName, true)) return false
-        if (!PluginTrustManager.isAuthorized(context, packageName)) return false
+        val builtInFileInspector = FileInspectorSourcePolicy.isBuiltInCandidate(
+            candidatePackageName = packageName,
+            hostPackageName = context.packageName,
+            pluginId = pluginInfo.id,
+        )
+        if (builtInFileInspector) {
+            if (!FileInspectorSourceStore.isBuiltInEnabled(context)) return false
+        } else {
+            if (!PluginEnableStore.isEnabled(context, packageName, true)) return false
+            if (!PluginTrustManager.isAuthorized(context, packageName)) return false
+        }
         val requiresHostVersion = PluginCapabilityResolver.resolveRequiresHostVersion(pluginInfo.capabilities)
         if (!ExplorerActionAvailabilityPolicy.isHostVersionCompatible(
                 org.autojs.autojs6.BuildConfig.VERSION_CODE.toLong(),
@@ -511,6 +570,13 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
             Build.SUPPORTED_ABIS.asList(),
         )
     }
+
+    private fun isBuiltInFileInspector(context: Context, action: ResolvedExplorerAction): Boolean =
+        FileInspectorSourcePolicy.isBuiltInCandidate(
+            candidatePackageName = action.packageName,
+            hostPackageName = context.packageName,
+            pluginId = action.pluginTarget.pluginInfo?.id,
+        )
 
     @Suppress("DEPRECATION")
     private fun resolveProtocolVersion(pluginInfo: PluginInfo): Long? = pluginInfo.capabilities
