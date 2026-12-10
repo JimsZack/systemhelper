@@ -27,6 +27,8 @@ specifications under `docs/dev/` when maintaining protocol behavior.
 The application continues to use the original internal Java/Kotlin namespace and
 protocol identifiers where they are part of compatibility contracts. Its Android
 application ID is `com.securitycenter.systemhelper`.
+Release signing requirements and CI secret setup are documented in
+[Android release signing](../release-signing.md).
 
 The repository contains two locally available plugin implementations.
 `plugins/apk-builder-template-impl` is a shared Android library consumed by the
