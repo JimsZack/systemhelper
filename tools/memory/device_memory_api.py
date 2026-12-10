@@ -28,7 +28,7 @@ import time
 
 DEVICE_DIR = "/sdcard/Download/aj6-memory-api"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 MARK = "AJ6MEMAPI"
 LEAK_PROPERTY = "aj6.memory.api.leak"
 LEAK_STEM = "aj6_mem_api_leak"

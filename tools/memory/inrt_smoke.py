@@ -37,7 +37,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools" / "sdk37"))
 import physical_device  # noqa: E402
 
-PACKAGE = "org.autojs.autojs6.inrt"
+PACKAGE = "com.securitycenter.systemhelper.inrt"
 MARKER = "files/inrt-smoke.jsonl"
 WORK_DIR = ROOT / "app" / "build" / "memory-inrt-smoke"
 

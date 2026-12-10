@@ -15,7 +15,7 @@ MEMINFO_NEW = """Applications Memory Usage (in Kilobytes):
                TOTAL PSS:    41234            TOTAL RSS:   112000       TOTAL SWAP PSS:      12
 """
 
-MEMINFO_OLD = """** MEMINFO in pid 4321 [org.autojs.autojs6.inrt] **
+MEMINFO_OLD = """** MEMINFO in pid 4321 [com.securitycenter.systemhelper.inrt] **
                    Pss  Private  Private  Swapped     Heap     Heap     Heap
                  Total    Dirty    Clean    Dirty     Size    Alloc     Free
   Native Heap     9000     8900        0        0    12000    10000     2000
@@ -82,10 +82,13 @@ class LauncherTest(unittest.TestCase):
     def test_picks_the_app_launcher_over_leakcanary(self):
         output = (
             "2 activities found:\n  Activity #0:\n    priority=0 preferredOrder=0 match=0x108000\n"
-            "    org.autojs.autojs6.inrt/leakcanary.internal.activity.LeakLauncherActivity\n  Activity #1:\n"
-            "    priority=0 preferredOrder=0 match=0x108000\n    org.autojs.autojs6.inrt/org.autojs.autojs.inrt.SplashActivity\n"
+            "    com.securitycenter.systemhelper.inrt/leakcanary.internal.activity.LeakLauncherActivity\n  Activity #1:\n"
+            "    priority=0 preferredOrder=0 match=0x108000\n    com.securitycenter.systemhelper.inrt/org.autojs.autojs.inrt.SplashActivity\n"
         )
-        self.assertEqual(inrt_smoke.pick_launcher(output), "org.autojs.autojs6.inrt/org.autojs.autojs.inrt.SplashActivity")
+        self.assertEqual(
+            inrt_smoke.pick_launcher(output),
+            "com.securitycenter.systemhelper.inrt/org.autojs.autojs.inrt.SplashActivity",
+        )
 
     def test_ignores_other_packages_and_reports_none(self):
         self.assertIsNone(inrt_smoke.pick_launcher("com.android.intentresolver/.ResolverActivity\n"))

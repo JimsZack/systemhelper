@@ -42,7 +42,7 @@ sys.path.remove(HERE)
 
 DEVICE_DIR = "/sdcard/Download/aj6-bridge-sessions"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 PLUGIN_PREFIX = "io.github.supermonster003.autojs6.plugin."
 STEM = "aj6_bs_"
 ENGINES = {

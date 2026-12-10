@@ -29,7 +29,7 @@ import time
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-memory-diag"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 DEVELOPER_OPTIONS = "org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
 DIAGNOSTICS = "org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsActivity"
 WARNING_KEY = "key_$_memory_unreclaimed_warning"
