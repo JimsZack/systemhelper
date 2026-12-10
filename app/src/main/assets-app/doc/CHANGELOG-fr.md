@@ -4,6 +4,14 @@
 
 ******
 
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `Fonctionnalité` Les paramètres du Plugin Center ajoutent une option pour activer la source intégrée de File Inspector. Elle est désactivée par défaut; son activation utilise l'implémentation incluse dans SystemHelper, tandis que sa désactivation conserve le recours au plugin autonome.
+* `Amélioration` File Inspector accède uniquement en lecture au content URI choisi par l'utilisateur et utilise une lecture en flux bornée. Le code source est intégré sous licence MPL-2.0, avec la provenance amont et les mentions conservées dans NOTICE.
+* `Dépendance` L'intégration intégrée n'embarque ni APK de plugin ni AAR binaire amont; elle utilise les API de projet validées de l'hôte.
+
 # v6.9.0
 
 ###### 2026/12/10 - SystemHelper 6.9.0

@@ -99,13 +99,14 @@
       "packageName": "io.github.supermonster003.autojs6.plugin.fileinspector",
       "index": "official",
       "sourceRepository": "https://github.com/SuperMonster003/AutoJs6-Plugin-File-Inspector",
-      "localSourceStatus": "local-source-integrated-build-unverified",
+      "localSourceStatus": "local-source-integrated-build-verified",
       "localPath": "plugins/file-inspector",
       "sourceRevision": "7164dd7ea728ba4cedbdba9da6c33eb75d8f49de",
       "sourceReviewStatus": "read-only-intent-uri-policy-reviewed",
       "licenseReviewStatus": "MPL-2.0-preserved",
       "reviewedScope": "Read-only content-URI access, no network/exec/storage permissions, bounded streaming; host Explorer Action integration uses source-validated project APIs.",
-      "buildStatus": "not-verified"
+      "buildStatus": "android-ci-and-instrumentation-verified",
+      "verificationRun": "48449532047"
     },
     {
       "packageName": "io.github.supermonster003.autojs6.plugin.htmlpreviewer",

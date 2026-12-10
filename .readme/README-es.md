@@ -29,16 +29,16 @@
 
 El archivo actual `README.md` admite los siguientes idiomas:
 
- - [简体中文 [zh-Hans]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hans.md)
- - [繁體中文 (香港) [zh-Hant-HK]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hant-HK.md)
- - [繁體中文 (台灣) [zh-Hant-TW]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hant-TW.md)
- - [English [en]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-en.md)
- - [Français [fr]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-fr.md)
+ - [简体中文 [zh-Hans]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hans.md)
+ - [繁體中文 (香港) [zh-Hant-HK]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hant-HK.md)
+ - [繁體中文 (台灣) [zh-Hant-TW]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hant-TW.md)
+ - [English [en]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-en.md)
+ - [Français [fr]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-fr.md)
  - Español [es] # actualmente
- - [日本語 [ja]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ja.md)
- - [한국어 [ko]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ko.md)
- - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ru.md)
- - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ar.md)
+ - [日本語 [ja]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ja.md)
+ - [한국어 [ko]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ko.md)
+ - [Русский [ru]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ru.md)
+ - [العربية [ar]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ar.md)
 
 ******
 
@@ -198,6 +198,14 @@ En comparación con la versión final de Auto.js `4.1.1 Alpha2`, AutoJs6 ha real
 
 ******
 
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `Nuevo` Los ajustes del Plugin Center añaden una opción para activar la fuente integrada de File Inspector. Está desactivada de forma predeterminada; al activarla se usa la implementación incluida en SystemHelper y, al desactivarla, se conserva la alternativa del plugin independiente.
+* `Mejora` File Inspector solo accede en modo de solo lectura al content URI elegido por el usuario y usa lectura por flujo acotada. El código fuente se integra bajo la licencia MPL-2.0, y la procedencia y los avisos originales se conservan en NOTICE.
+* `Mejora` Ajustes en algunas dependencias o versiones de bibliotecas locales _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v691)_
+
 # v6.9.0
 
 ###### 2026/12/10 - SystemHelper 6.9.0
@@ -206,7 +214,7 @@ En comparación con la versión final de Auto.js `4.1.1 Alpha2`, AutoJs6 ha real
 * `Nuevo` La configuración de Plugin Center añade una opción para usar la fuente integrada de APK Builder Template. Está desactivada de forma predeterminada; al activarla, el host usa la implementación incluida en SystemHelper, y al desactivarla, la ruta del plugin independiente no cambia.
 * `Corrección` Los APK de publicación del host ahora incluyen la plantilla integrada y el almacén de claves de firma predeterminado, y CI verifica ambos recursos.
 * `Mejora` La implementación de APK Builder se comparte entre el host y el proyecto del plugin independiente; el inventario registra el origen de los índices y el estado de revisión de cada entrada.
-* `Mejora` Ajustes en algunas dependencias o versiones de bibliotecas locales _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
+* `Mejora` Ajustes en algunas dependencias o versiones de bibliotecas locales _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
 
 # v6.8.1
 
@@ -357,209 +365,11 @@ En comparación con la versión final de Auto.js `4.1.1 Alpha2`, AutoJs6 ha real
 * `Mejora` "Copias de edición" del gestor de archivos pasa a llamarse "Copias de edición privilegiada" y explica su función (copias guardadas automáticamente antes de editar con Shizuku / Root), y el elemento aparece atenuado con el motivo cuando no hay autorización
 * `Mejora` Cambios en los botones de las filas del gestor de archivos: al tocar un paquete de instalación, una imagen o un archivo de audio o vídeo se muestra su información, y para verlo o reproducirlo se usan los botones de la fila; las filas de imagen añaden "Editar", las filas de carpeta de proyecto añaden "Ejecutar" y "Editar", y las filas de archivo ya no muestran el icono del plugin
 * `Mejora` Cuando una acción de plugin o una operación con archivos comprimidos falla en el gestor de archivos, el mensaje se muestra en el idioma de la interfaz y explica el motivo y qué hacer, en lugar de un error interno en inglés; si una carpeta de un archivo comprimido no se puede leer, el archivo comprimido se puede volver a abrir directamente
-* `Mejora` Ajustes en algunas dependencias o versiones de bibliotecas locales _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v681)_
-
-# v6.8.0
-
-###### 2026/11/03 - Algunas funciones pasan a complementos; actualiza con precaución
-
-* `Sugerencia` Algunas funciones integradas pasan a complementos independientes (como OCR, reconocimiento de códigos de barras, OpenCV, OpenCC, Pinyin, MediaInfo, terminal y documentación del proyecto sin conexión); instala y activa los complementos correspondientes en el Centro de complementos antes de usarlas
-* `Sugerencia` Promise y parte de la sintaxis del motor Rhino siguen ahora la especificación ECMAScript (por ejemplo, las devoluciones de llamada de Promise se ejecutan como microtareas y reasignar una variable const lanza TypeError); los scripts que dependen del comportamiento anterior pueden requerir ajustes
-* `Sugerencia` El control console y la consola flotante muestran los registros del script actual; los registros globales se consultan mediante globalconsole o la página de registros
-* `Sugerencia` El SDK de destino de las aplicaciones empaquetadas cambia de 29 a 37; el acceso al almacenamiento compartido y a la red local requiere los permisos exigidos por el sistema
-* `Sugerencia` Al usar images u otras funciones que dependen de OpenCV en aplicaciones empaquetadas, selecciona el complemento OpenCV al empaquetar
-* `Nuevo` Asistente de configuración para completar sucesivamente la solicitud de permisos y la instalación de complementos en el primer uso, accesible desde el mensaje de bienvenida de la página principal tras el primer inicio (acceso: Ajustes > Configuración > Asistente de configuración)
-* `Nuevo` Asistente de instalación de complementos para seleccionar complementos oficiales por categoría e instalarlos por lotes, con instalación silenciosa mediante 3-Setup Installer cuando hay autorización de Shizuku/Root/Dhizuku (acceso: Asistente de configuración/menú del botón flotante de la pestaña Complementos/menú "+" del Centro de complementos)
-* `Nuevo` Asistente de permisos para seleccionar los permisos necesarios y solicitarlos sucesivamente, con perfiles integrados "Estándar"/"Mínimo"/"Todos" y perfiles personalizados (acceso: Asistente de configuración/botón del título del grupo "Permisos" en el panel lateral)
-* `Nuevo` El motor Rhino admite la sintaxis class, incluidos campos, bloques estáticos, miembros privados, herencia de tipos integrados como Error/Array/Map y extensión de clases e interfaces de Java (consulta Documentación del proyecto > [Sintaxis de clases](https://supermonster003.github.io/AutoJs6-Documentation/#/classSyntax))
-* `Nuevo` El motor Rhino admite async/await, incluidas funciones async, funciones flecha async, métodos async, generadores async y for await (consulta Documentación del proyecto > [async/await y continuaciones](https://supermonster003.github.io/AutoJs6-Documentation/#/asyncAwait))
-* `Nuevo` Complementos Node.js Runtime y Bun Runtime para ejecutar scripts y proyectos de Node.js y Bun, con acceso a la mayoría de las capacidades de scripting de AutoJs6, como automatización, imágenes, interfaz y archivos
-* `Nuevo` Complementos Python Runtime, Lua Runtime y QuickJS Runtime para ejecutar scripts de Python, Lua y QuickJS (JavaScript)
-* `Nuevo` Complementos Java Runtime y Kotlin Runtime para compilar y ejecutar código Java/Kotlin (Java requiere Android 7+, Kotlin requiere Android 8+)
-* `Nuevo` Complemento TypeScript Engine para compilar y ejecutar archivos y proyectos TypeScript, con comprobación de tipos y diseños TSX en modo UI; las tareas programadas, los accesos directos y la página de registros también pueden ejecutar TypeScript
-* `Nuevo` Módulo ai para llamar a modelos locales o en línea mediante complementos proveedores de IA (como 3-Stone AI), con salida en streaming, sesiones persistentes y resultados JSON estructurados (consulta: Ejemplos > ai)
-* `Nuevo` API de scripts ai.agent para iniciar y controlar tareas de 3-Stove Agent (incluidos el modo de planificación y las tareas en segundo plano); los scripts también pueden registrarse para que el agente los llame (requiere 3-Stove Agent) (consulta: Ejemplos > agent)
-* `Nuevo` Complemento MCP Server para acceder a scripts, archivos y operaciones del dispositivo de AutoJs6 mediante clientes MCP (acceso: panel lateral/Centro de complementos)
-* `Nuevo` Módulo compose para construir interfaces, ventanas flotantes y diálogos con Jetpack Compose; el editor de código puede abrir las interfaces en el diseñador visual de 3-Block Compose para editarlas (requiere 3-Block Compose) (consulta: Ejemplos > 3-Block Compose)
-* `Nuevo` Módulo speech para reconocimiento de voz sin conexión, detección de palabras de activación, síntesis de voz, reconocimiento de hablantes y análisis de audio (requiere 3-Macaw Speech) (consulta: Ejemplos > 3-Macaw Speech)
-* `Nuevo` Complemento 3-Shell Terminal para usar una terminal dentro de la aplicación; los scripts pueden gestionar sesiones de terminal mediante el objeto global terminal (acceso: panel lateral/barra de herramientas del proyecto/menú de carpetas del gestor de archivos) (consulta: Ejemplos > Terminal)
-* `Nuevo` Módulo installer para instalar, actualizar y desinstalar aplicaciones, con operaciones silenciosas mediante Shizuku/Root/Dhizuku (requiere 3-Setup Installer) (consulta Documentación del proyecto > [Instalador](https://supermonster003.github.io/AutoJs6-Documentation/#/installer))
-* `Nuevo` Módulo mail para enviar, recibir y buscar correos, descargar adjuntos y vigilar la llegada de correos nuevos (requiere 3-Stamp Mail) (consulta Documentación del proyecto > [Correo](https://supermonster003.github.io/AutoJs6-Documentation/#/mail))
-* `Nuevo` Módulo epub para leer el contenido de libros electrónicos y abrir el lector (requiere 3-Folio EPUB) (consulta Documentación del proyecto > [Libros electrónicos](https://supermonster003.github.io/AutoJs6-Documentation/#/epub))
-* `Nuevo` Módulo gallery para seleccionar, ver, editar y convertir imágenes (requiere 3-Maple Image) (consulta Documentación del proyecto > [Galería](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery))
-* `Nuevo` Objeto global imgui para construir ventanas flotantes e interfaces a pantalla completa con Dear ImGui (requiere el complemento ImGui)
-* `Nuevo` Módulo yolo para la detección de objetos mediante el complemento YOLO (consulta Documentación del proyecto > [YOLO](https://supermonster003.github.io/AutoJs6-Documentation/#/yolo))
-* `Nuevo` Método files.batchRename para renombrar archivos por lotes según reglas como buscar y reemplazar, expresiones regulares, contadores y fechas, con vista previa y deshacer (requiere Batch Rename) (consulta Documentación del proyecto > [Archivos](https://supermonster003.github.io/AutoJs6-Documentation/#/files))
-* `Nuevo` Módulo plugins.tools para listar y llamar a las herramientas que ofrecen los complementos (requiere un complemento que ofrezca herramientas) (consulta Documentación del proyecto > [Complementos](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins))
-* `Nuevo` Métodos images.quantize/quantizeToFile y opción de cuantización de images.save y métodos similares para comprimir imágenes PNG (requiere Image Quantization)
-* `Nuevo` Módulo flow y método global waitAsync para encadenar esperas y operaciones, con ramas, bucles, tiempos de espera, reintentos y cancelación (consulta Documentación del proyecto > [Flujo](https://supermonster003.github.io/AutoJs6-Documentation/#/flow))
-* `Nuevo` Métodos de automatización como smartClick/scrollUntil/typeInto/launchAndWait y métodos de espera como waitForIdle/waitForToast para pulsar controles, desplazarse hasta encontrar, introducir texto y cambiar de aplicación (con soporte para cadenas Flow)
-* `Nuevo` El método select admite sintaxis de selectores en cadena que combina atributos, expresiones regulares y condiciones booleanas
-* `Nuevo` Métodos como isStale/waitUntilGone/toJSON/first/last/clickEach para UiObject y colecciones de controles, para esperar estados de nodos, serializar y operar control por control
-* `Nuevo` Métodos auto.findWindows/explain/dump para obtener ventanas por condiciones, diagnosticar selectores y volcar árboles de nodos
-* `Nuevo` Métodos shell.spawn/shizuku.spawn para ejecutar comandos como procesos y leer su salida en tiempo real, con escritura de entrada, pseudoterminales y finalización de procesos (la opción adb y shizuku.spawn requieren Shizuku; la opción root requiere acceso Root)
-* `Nuevo` El constructor Shell admite el objeto de opciones { cmd, root, adb, pty, env, cwd } y añade métodos como $shell.setDefaultOptions/checkAccess (compatible con Auto.js Pro)
-* `Nuevo` Módulo settings para leer, modificar y exportar por categorías los ajustes de la aplicación (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (consulta Documentación del proyecto > [Ajustes](https://supermonster003.github.io/AutoJs6-Documentation/#/settings))
-* `Nuevo` Módulo work_manager para gestionar tareas programadas y tareas de difusión (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (consulta: Documentación del proyecto > [Work Manager](https://supermonster003.github.io/AutoJs6-Documentation/#/workManager))
-* `Nuevo` Módulo power_manager para consultar y solicitar la exclusión de la optimización de batería (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (consulta: Documentación del proyecto > [Power Manager](https://supermonster003.github.io/AutoJs6-Documentation/#/powerManager))
-* `Nuevo` Módulo memory para leer desde scripts los diagnósticos de memoria de AutoJs6, como instantáneas de memoria, entornos de ejecución de scripts no liberados y volcados de montón hprof (consulta Documentación del proyecto > [Memoria](https://supermonster003.github.io/AutoJs6-Documentation/#/memory)) _[`issue #452`](https://github.com/SuperMonster003/AutoJs6/issues/452)_
-* `Nuevo` Módulo tts para convertir texto en voz (consulta: Documentación del proyecto > [Texto a voz](https://supermonster003.github.io/AutoJs6-Documentation/#/tts))
-* `Nuevo` Objeto global pangu para ajustar y comprobar el espaciado entre texto chino y occidental (consulta: Documentación del proyecto > [Espaciado de texto](https://supermonster003.github.io/AutoJs6-Documentation/#/pangu))
-* `Nuevo` Métodos como distance/blend/contrast/harmony y objeto colors.theme en el módulo colors, para cálculos de color, generación de paletas, conversión a los espacios de color OKLab/OKLCH y cambio del color del tema de la aplicación (consulta: Ejemplos > Imágenes y colores)
-* `Nuevo` Métodos images.countPointsByColor/getMeanColor para contar píxeles del color indicado y obtener el color medio
-* `Nuevo` Método device.getMarketName y propiedad device.pageSize (getter) para obtener el nombre comercial del dispositivo y el tamaño de página de memoria del sistema _[`issue #513`](https://github.com/SuperMonster003/AutoJs6/issues/513)_
-* `Nuevo` Métodos console.setTimeVisible/setTimeFormat/setColorful/setAvoidStatusBar/setInputVisible y sus opciones correspondientes en console.build
-* `Nuevo` Métodos runtime.loadAar/loadJarWithR8 para cargar archivos AAR dinámicamente y cargar archivos JAR mediante el complemento R8 Compiler (este último es experimental)
-* `Nuevo` Los diseños de UI admiten recursos del directorio res del proyecto, como cadenas, colores, estilos e imágenes, y eligen directorios con calificadores según el modo nocturno, el idioma, la orientación de la pantalla y más (consulta Documentación del proyecto > [Interfaz de usuario](https://supermonster003.github.io/AutoJs6-Documentation/#/ui))
-* `Nuevo` Los diseños XML nativos de Android admiten más atributos de controles, diseños ConstraintLayout/CoordinatorLayout y componentes Material (consulta Documentación del proyecto > [Atributos XML de Android](https://supermonster003.github.io/AutoJs6-Documentation/#/uiAndroidAttributes))
-* `Nuevo` Método ui.useAndroidLayout para activar los controles de diseño nativos de Android
-* `Nuevo` Control globalconsole en modo UI para mostrar registros globales; los controles console admiten configuración de título, estilo y campo de entrada
-* `Nuevo` Los detectores de eventos del modo UI admiten la suspensión de corrutinas (como dialogs.confirm(...).await()), lo que requiere activar la función continuation en el proyecto de script (consulta Documentación del proyecto > [Continuaciones](https://supermonster003.github.io/AutoJs6-Documentation/#/continuation))
-* `Nuevo` Las devoluciones de llamada de base de datos del módulo sqlite admiten el método onDowngrade para gestionar la reducción de versión de la base de datos (consulta Documentación del proyecto > [SQLite](https://supermonster003.github.io/AutoJs6-Documentation/#/sqlite))
-* `Nuevo` Página "Gestionar ajustes de AutoJs6" para exportar/importar ajustes por categorías, restaurar los valores predeterminados y deshacer la última operación, con credenciales cifradas y copias de seguridad automáticas (acceso: Ajustes > Configuración > Gestionar ajustes de AutoJs6)
-* `Nuevo` Copia de seguridad de accesos directos para archivar automáticamente los accesos directos de la pantalla de inicio, con exportación/importación y restauración por lotes (acceso: Ajustes > Configuración > Copia de seguridad de accesos directos)
-* `Nuevo` Administrador del servicio de accesibilidad con inicio y parada, limpieza de caché, autodiagnóstico, supervisión de eventos y copia de diagnósticos (acceso: entrada del servicio de accesibilidad en el panel lateral)
-* `Nuevo` El gestor de archivos admite la selección múltiple y la copia/movimiento/eliminación por lotes, con una nueva barra de ruta para saltar a carpetas superiores, retroceder/avanzar y cambiar a la tarjeta SD
-* `Nuevo` El gestor de archivos permite explorar carpetas restringidas y editar sus archivos mediante Shizuku o Root (requiere la autorización correspondiente; las ubicaciones accesibles dependen del sistema)
-* `Nuevo` Opción "Ejecutar en ventana flotante" en el menú de scripts del administrador de archivos, con barra flotante para iniciar/detener scripts, editar archivos y consultar registros
-* `Nuevo` El gestor de archivos permite explorar archivos comprimidos, previsualizar archivos Markdown/HTML, ver imágenes, reproducir audio/vídeo y abrir libros electrónicos mediante los complementos correspondientes
-* `Nuevo` El gestor de archivos permite ver la información y el manifiesto de paquetes de instalación como APK/APKS/XAPK/AAB
-* `Nuevo` El gestor de archivos permite renombrar por lotes archivos y carpetas mediante el complemento Batch Rename, con vista previa de los nuevos nombres, deshacer e historial de cambios de nombre (acceso: barra de selección múltiple/menú de carpetas/menú "Más" del diálogo de cambio de nombre)
-* `Nuevo` Opciones "Ejecutar con AutoJs4" y "Ejecutar con AutoJs4 y comparar" en el menú de scripts del gestor de archivos, para ejecutar scripts con el motor AutoJs4 y comparar los resultados (requiere AutoJs4 Runtime)
-* `Nuevo` El editor de código admite el editor Ace mediante el complemento Ace Editor, con autocompletado, sugerencias de parámetros, documentación emergente, diagnósticos y panel de atajos, y el motor del editor se elige en los ajustes
-* `Nuevo` El editor de código permite previsualizar el diseño de los scripts en modo ui dentro del editor y saltar al código fuente al tocar un control en la vista previa (acceso: interruptor "Vista previa" de la barra de herramientas)
-* `Nuevo` El editor admite un panel inferior de registros, inicio/parada de scripts y salto al código fuente de marcos de pila (by [M17764017422](https://github.com/M17764017422)) _[`pr #502`](https://github.com/SuperMonster003/AutoJs6/pull/502)_
-* `Nuevo` El editor de código admite una página de ajustes propia, el modo inmersivo a pantalla completa y la conversión de codificación de archivos, con una barra de información que muestra la posición del cursor y la codificación
-* `Nuevo` El análisis de diseño añade una barra de búsqueda y "Copiar como selector", permite guardar árboles de nodos para analizarlos sin conexión, y "Generar código" admite más modos de espera, acciones y el estilo Flow
-* `Nuevo` Los colores del tema admiten bibliotecas de colores propias, que pueden crearse, clonarse, importarse/exportarse y editarse
-* `Nuevo` Bibliotecas de colores inteligentes que cambian el color del tema automáticamente según estados como el modo nocturno, la franja horaria, el amanecer/atardecer y el nivel de batería, con ajustes predefinidos como "Seguir el fondo de pantalla"
-* `Nuevo` El historial de versiones admite vistas previas, comparación de diferencias, instantáneas manuales y versiones fijadas, y la papelera admite restauración por lotes y vista previa del contenido, ambos con políticas de retención configurables
-* `Nuevo` Las tareas programadas admiten programación mensual/anual/cuenta atrás y condiciones de finalización de repeticiones _[`issue #294`](https://github.com/SuperMonster003/AutoJs6/issues/294)_ _[`issue #537`](https://github.com/SuperMonster003/AutoJs6/issues/537)_
-* `Nuevo` Las carpetas de proyecto permiten crear tareas programadas y tareas de difusión, y las tareas de difusión añaden el tipo "Al llegar un correo" (requiere 3-Stamp Mail)
-* `Nuevo` Herramienta "Selector de color de pantalla" en el panel lateral (requiere 3-Color Picker)
-* `Nuevo` Página "Diagnóstico de memoria" en las opciones de desarrollador para ver el uso de memoria y los scripts finalizados que no se han liberado, con exportación de volcados de montón hprof (acceso: Opciones de desarrollador > Diagnóstico de memoria)
-* `Nuevo` Las opciones de desarrollador permiten ver los registros de salida de procesos (Android 11+) y añaden el interruptor "Permitir que los scripts de Node.js usen Inspector" para depurar scripts de Node.js con puntos de interrupción
-* `Nuevo` Página de gestión de modelos de generación de código, con importación local, descarga bajo demanda, gestión de varias versiones y actualización de modelos oficiales (acceso: Ajustes > Servicio de accesibilidad > Modelos de generación de código)
-* `Nuevo` Las aplicaciones empaquetadas admiten proyectos y scripts de Node.js, que requieren el complemento Node.js Runtime en tiempo de ejecución
-* `Nuevo` Las aplicaciones empaquetadas admiten compilar proyectos TypeScript durante el empaquetado, con cifrado opcional del resultado compilado
-* `Nuevo` La configuración de aplicaciones empaquetadas permite mostrar u ocultar registros y configurar accesos directos del lanzador _[`issue #550`](https://github.com/SuperMonster003/AutoJs6/issues/550)_
-* `Nuevo` La conexión del complemento VSCode admite escaneo QR, confirmación de emparejamiento y detección en la red local (requiere el complemento VSCode 1.1.0+)
-* `Nuevo` Gestión remota de archivos y ejecución de scripts en el dispositivo desde la extensión de VSCode (requiere la extensión de VSCode 1.1.0+)
-* `Nuevo` Gestor de conexiones para los modos cliente y servidor, con reconexión automática tras desconexiones inesperadas en modo cliente
-* `Corrección` La memoria no se liberaba al terminar los scripts o cerrar algunas páginas, por lo que su uso crecía con cada ejecución (por ejemplo, en scripts que usan threads.start, temporizadores, WebSocket, controles webview o runtime.loadDex) _[`issue #548`](https://github.com/SuperMonster003/AutoJs6/issues/548)_
-* `Corrección` AutoJs6 y las aplicaciones empaquetadas se cerraban al iniciarse, o no podían abrir datos como el historial de versiones y la papelera, cuando encontraban datos escritos por una versión más reciente (por ejemplo, tras instalar una versión anterior)
-* `Corrección` En Android 14+, solicitar captura de pantalla podía bloquear la aplicación por errores al iniciar el servicio en primer plano _[`issue #516`](https://github.com/SuperMonster003/AutoJs6/issues/516)_
-* `Corrección` images.captureScreen lanzaba SecurityException en Android 14+ después de girar la pantalla o cuando la imagen permanecía estática
-* `Corrección` Las llamadas repetidas a OCR desde varios hilos o archivos podían solicitar repetidamente el permiso de captura de pantalla _[`issue #551`](https://github.com/SuperMonster003/AutoJs6/issues/551)_
-* `Corrección` El servicio del complemento Paddle OCR no se recuperaba tras una desconexión ni se activaba automáticamente cuando no estaba en ejecución _[`issue #515`](https://github.com/SuperMonster003/AutoJs6/issues/515)_ _[`issue #525`](https://github.com/SuperMonster003/AutoJs6/issues/525)_ _[`issue #517`](https://github.com/SuperMonster003/AutoJs6/issues/517)_
-* `Corrección` En algunos sistemas (como ColorOS) no era posible conectar con complementos que no estaban en ejecución y había que activarlos manualmente en el Centro de complementos
-* `Corrección` Las aplicaciones empaquetadas podían cerrarse al usar Paddle OCR y Rapid OCR sucesivamente, y OCR no estaba disponible al seleccionar varias versiones del complemento Paddle OCR
-* `Corrección` app.isInstalled/kill y otros métodos no podían utilizar correctamente parámetros de nombre de paquete _[`issue #495`](https://github.com/SuperMonster003/AutoJs6/issues/495)_
-* `Corrección` dialogs.multiChoice convertía incorrectamente los resultados de selección múltiple en cadenas _[`issue #518`](https://github.com/SuperMonster003/AutoJs6/issues/518)_
-* `Corrección` Las declaraciones const del cuerpo de un bucle no se reasignaban en cada iteración (por ejemplo, `const item = list[i]` en un bucle for/while conservaba siempre el primer valor)
-* `Corrección` Comportamientos incorrectos de los ámbitos, la conversión de argumentos y algunos métodos integrados (como Object.fromEntries y Object.defineProperty) del motor Rhino _[`Rhino #2518`](https://github.com/mozilla/rhino/issues/2518)_
-* `Corrección` Las expresiones regulares con escapes de propiedades Unicode lanzaban excepciones en Android 7.x
-* `Corrección` runtime.loadJar no podía cargar archivos class compilados con versiones más recientes de Java, y runtime.loadDex/loadJar podían fallar en Android 7.x
-* `Corrección` await dentro de corrutinas no lanzaba errores ante un rechazo, los scripts terminaban al volver a suspenderse tras reanudarse y el método wait de Promise bloqueaba indefinidamente el hilo del script
-* `Corrección` Las llamadas a métodos relacionados con shell podían bloquearse en dispositivos sin acceso Root
-* `Corrección` La aplicación podía cerrarse si un diálogo de script se cerraba al terminar su hilo o si se detenía un script mientras un hilo secundario procesaba imágenes
-* `Corrección` Ocasionalmente los scripts no terminaban automáticamente tras finalizar sus hilos secundarios o temporizadores, y aparecían errores ocasionales al detener scripts con temporizadores setInterval
-* `Corrección` ui.run, threads.disposable, los diálogos bloqueantes, los gestos y métodos similares a veces volvían antes de tiempo o se bloqueaban indefinidamente al esperar resultados de otros hilos
-* `Corrección` La posición y el tamaño de la consola flotante dependían del orden de las llamadas, y arrastrar su barra de título podía dejar de funcionar
-* `Corrección` console.log y métodos similares mostraban los valores de cadena dentro de objetos o arreglos sin comillas simples, a diferencia del formato de Auto.js 4
-* `Corrección` La opción insecure de las solicitudes http podía hacer que solicitudes posteriores omitieran la validación de certificados, y la configuración de seguridad de red podía bloquear inesperadamente las solicitudes HTTP en las versiones publicadas
-* `Corrección` Leer el cuerpo de la respuesta en las devoluciones then de las Promise devueltas por http.getAsync y métodos similares lanzaba NetworkOnMainThreadException
-* `Corrección` No se podía abrir el selector de archivos de los controles WebView en modo UI
-* `Corrección` Las expresiones de las plantillas de elementos de los controles list/grid en modo UI no podían acceder al elemento actual, por lo que los elementos de la lista aparecían vacíos
-* `Corrección` Atributos como la alineación de RelativeLayout, paddingHorizontal/paddingVertical y scrollbars no tenían efecto o impedían cargar el diseño, y los scripts de UI podían cerrarse inesperadamente en pantalla dividida
-* `Corrección` Los argumentos de expresión regular de los selectores, los selectores contains y los límites de número de resultados funcionaban mal, y las excepciones lanzadas por los métodos globales de selectores no podían capturarse con try/catch
-* `Corrección` UiObject#child/parent y métodos similares podían entrar en recursión infinita, UiObject#clickBounds podía finalizar inesperadamente el bucle de eventos del script y, con findOnUiThread activado, la búsqueda de controles podía esperar indefinidamente
-* `Corrección` Tras reiniciar el servicio de accesibilidad, las consultas de selectores devolvían resultados vacíos y las devoluciones de llamada de eventos dejaban de funcionar, y el estado y el inicio/parada del servicio no coincidían con el interruptor del panel lateral
-* `Corrección` El servicio de accesibilidad podía interrumpirse inesperadamente al realizar operaciones consecutivas como back _[`issue #527`](https://github.com/SuperMonster003/AutoJs6/issues/527)_
-* `Corrección` Las acciones globales de automator podían lanzar NullPointerException en la primera llamada, y las coordenadas verticales de los gestos se escalaban incorrectamente
-* `Corrección` El observador de notificaciones notificaba las notificaciones del sistema como mensajes emergentes y omitía eventos de notificación
-* `Corrección` currentPackage/currentActivity podían devolver el paquete y la Activity de una ventana ya cerrada (como la interfaz del sistema o el lanzador) (by [DeanTMaxim](https://github.com/DeanTMaxim)) _[`issue #570`](https://github.com/SuperMonster003/AutoJs6/issues/570)_ _[`pr #571`](https://github.com/SuperMonster003/AutoJs6/pull/571)_
-* `Corrección` Algunos métodos de images podían liberar imágenes antes de tiempo, perder memoria nativa o cerrar la aplicación con argumentos no válidos
-* `Corrección` Resultados de coincidencia, precisión de coordenadas y ordenación incorrectos en images.findImage/matchTemplate/matchFeatures, y resultados erróneos de images.invert/clip y métodos similares
-* `Corrección` El algoritmo hs de colors.isSimilar/images.detectColor devolvía resultados erróneos, y colors.rgb/rgba no procesaban correctamente componentes decimales o porcentuales
-* `Corrección` Al ejecutar scripts mediante URI externos, en segundo plano o desde Tasker se perdía la ruta o la extensión original, o el script no se ejecutaba _[`issue #545`](https://github.com/SuperMonster003/AutoJs6/issues/545)_ _[`issue #501`](https://github.com/SuperMonster003/AutoJs6/issues/501)_
-* `Corrección` Los scripts iniciados mediante intents con rutas /sdcard no se encontraban en dispositivos sin el enlace /sdcard (como Fire OS) (by [djbclark](https://github.com/djbclark)) _[`pr #558`](https://github.com/SuperMonster003/AutoJs6/pull/558)_
-* `Corrección` Los archivos auto ejecutados desde el gestor de archivos, tareas programadas o intents externos se ejecutaban como scripts de JavaScript
-* `Corrección` Los proyectos de script no se ejecutaban desde la entrada indicada en project.json, y los scripts con BOM no se leían con su codificación real
-* `Corrección` La importación desde URI externos podía escribir fuera de la carpeta de destino o sobrescribir archivos con el mismo nombre por un tratamiento incorrecto del nombre de archivo
-* `Corrección` El gestor de archivos mostraba los fallos de lectura como carpetas vacías, parpadeaba o restablecía la posición de desplazamiento al volver a una página y dejaba elementos con fondo gris
-* `Corrección` Al restaurar desde el historial de versiones o la papelera podía perderse el contenido existente, el historial de versiones no seguía a los archivos movidos y ninguno de los dos era accesible en entornos multiusuario
-* `Corrección` El editor de código podía perder el cursor, la selección o el contenido no guardado al recrearse la página, y el teclado en pantalla tapaba el área de contenido
-* `Corrección` Los controles del panel lateral se recortaban en pantallas estrechas, y la aplicación podía cerrarse al cerrar la página principal o con gestos de varios dedos
-* `Corrección` Un valor guardado no válido de "Mantener la pantalla encendida en primer plano" en el panel lateral podía cerrar la página principal (by [djbclark](https://github.com/djbclark)) _[`pr #557`](https://github.com/SuperMonster003/AutoJs6/pull/557)_
-* `Corrección` El menú del botón flotante mostraba un nombre de paquete y una información de Activity incorrectos para la aplicación reciente _[`issue #529`](https://github.com/SuperMonster003/AutoJs6/issues/529)_
-* `Corrección` El diálogo "Ejecutar script" del botón flotante podía no restaurarse después de minimizarlo (corrección tentativa) _[`issue #500`](https://github.com/SuperMonster003/AutoJs6/issues/500)_
-* `Corrección` Al actualizar, el Centro de complementos podía perder complementos instalados, mostrar una lista vacía o instalar una variante incorrecta (como elegir paquetes x86_64 en dispositivos x86)
-* `Corrección` Los complementos no podían activarse tras su autorización o un fallo temporal de conexión, y el complemento Offline Docs no podía volver a activarse después de desactivarlo
-* `Corrección` Las funciones relacionadas con Shizuku indicaban que el servicio Shizuku no estaba disponible en el primer uso tras actualizar AutoJs6
-* `Corrección` Los comandos iniciados mediante Shizuku (como la escucha de las teclas de volumen) seguían ejecutándose en segundo plano y se acumulaban después de forzar la detención de AutoJs6 _[`issue #474`](https://github.com/SuperMonster003/AutoJs6/issues/474)_
-* `Corrección` No se podía crear RootAutomator con solo el acceso de Shizuku, y el proceso de escucha de eventos de entrada no terminaba al acabar la grabación de un script
-* `Corrección` El interruptor "Controlar la ejecución de scripts con la tecla 'Subir volumen'" de los ajustes requería reiniciar la aplicación para aplicarse
-* `Corrección` Cancelar el empaquetado de un APK notificaba un fallo de compilación, y la verificación del certificado de firma y la detección de firmas en Android 9-11 funcionaban mal
-* `Corrección` Las aplicaciones empaquetadas sin componentes de ejecución podían cerrarse por la falta de bibliotecas nativas de shell, y los scripts de UI empaquetados mostraban ocasionalmente una página en blanco y se cerraban al iniciarse
-* `Corrección` No se podía continuar con la confirmación de la instalación al instalar APK en segundo plano
-* `Corrección` Los archivos eliminados permanecían en el dispositivo al guardar proyectos desde la extensión de VSCode _[`vscode-ext issue #29`](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension/issues/29)_
-* `Corrección` Recibir archivos de proyecto desde VSCode podía agotar la memoria por el tratamiento de registros _[`issue #523`](https://github.com/SuperMonster003/AutoJs6/issues/523)_
-* `Corrección` Las conexiones obsoletas de la extensión de VSCode bloqueaban el envío de registros, por lo que las conexiones nuevas no recibían registros _[`issue #385`](https://github.com/SuperMonster003/AutoJs6/issues/385)_
-* `Corrección` La búsqueda de actualizaciones no elegía los paquetes de instalación según la prioridad de ABI del dispositivo
-* `Corrección` La conversión de coordenadas de pantalla (cXy/cYx/setScaleBases) era incorrecta, y device.width/height aparecían intercambiados en dispositivos cuya orientación natural es horizontal
-* `Corrección` Los bloqueos de activación de device.keepAwake/keepScreenOn/keepScreenDim sin tiempo de espera no se liberaban al terminar el script
-* `Corrección` Las rutas de dependencias de módulos, del SDK y de las plantillas de empaquetado se resolvían mal al compilar el proyecto con IntelliJ IDEA/Gradle
-* `Mejora` Inicialización diferida de componentes no esenciales para acelerar el inicio
-* `Mejora` Al iniciar ya no se muestran automáticamente solicitudes de permisos; si falta el acceso a todos los archivos, aparece un aviso en la página principal con autorización directa
-* `Mejora` Adaptación de la aplicación y de las aplicaciones empaquetadas a Android 17 y a dispositivos con páginas de memoria de 16 KB
-* `Mejora` Reducción de dependencias, recursos de idioma y recursos de imagen en el paquete de instalación para disminuir su tamaño
-* `Mejora` Mejor visualización multilingüe de la interfaz, los mensajes de excepción y los mensajes de error del motor
-* `Mejora` La búsqueda de actualizaciones obtiene la información de versiones y paquetes de instalación mediante la API REST de GitHub
-* `Mejora` La aplicación incluye el historial de versiones en chino simplificado e inglés; los demás idiomas se obtienen en línea y se almacenan en caché
-* `Mejora` Documentación del proyecto sin conexión convertida en complemento (Offline Docs) para instalarla y actualizarla de forma independiente
-* `Mejora` Plantilla de empaquetado convertida en complemento (APK Builder Template), con verificación de compatibilidad de la plantilla al empaquetar
-* `Mejora` Funciones ML Kit OCR/ML Kit Barcode/Rapid OCR/OpenCV/Image Quantization convertidas en complementos
-* `Mejora` Funciones OpenCC/Pinyin/Pinyin4j/MediaInfo convertidas en complementos
-* `Mejora` La instalación de APK usa ahora el diálogo de instalación del complemento 3-Setup Installer y recurre al instalador del sistema si el complemento no está disponible; los contenedores de APK divididos como APKS/XAPK requieren el complemento
-* `Mejora` Mejoras en la instalación y actualización en línea, la selección de variantes, la ordenación, los ajustes de complementos y el historial de versiones del Centro de complementos, con una carga y actualización de la lista más fluidas
-* `Mejora` Los complementos oficiales se activan de forma predeterminada tras instalarse y siguen el color del tema, el modo nocturno y el idioma de AutoJs6
-* `Mejora` El Centro de complementos fija temporalmente arriba los complementos recién instalados y los marca como "Recién instalado" o "Error al activar"
-* `Mejora` El menú del botón flotante de la pestaña Complementos muestra primero el asistente de instalación y las bibliotecas de complementos, y una pulsación larga en el botón flotante abre el Centro de complementos
-* `Mejora` Sincronización del motor Rhino con el proyecto original, con nuevas funciones como new.target y la conversión Base64/Hex de Uint8Array, un inicio de scripts más rápido y mejor compatibilidad
-* `Mejora` La desestructuración, la propagación, el encadenamiento opcional, Proxy/Reflect, BigInt y las declaraciones de funciones de bloque del motor Rhino siguen ahora la especificación ECMAScript
-* `Mejora` La Promise global es ahora la implementación integrada de Rhino, con los nuevos métodos Promise.any/withResolvers/try, y los rechazos no gestionados se muestran como errores en la consola
-* `Mejora` Se eliminan las copias integradas de las clases de compatibilidad com.stardust; los nombres de clase con el prefijo com.stardust se asignan ahora a las implementaciones de AutoJs6 del mismo nombre (consulta Documentación del proyecto > [Entorno de ejecución AutoJs4](https://supermonster003.github.io/AutoJs6-Documentation/#/autojs4Runtime))
-* `Mejora` Los registros en archivos utilizan una implementación integrada que conserva las opciones documentadas y los formatos PatternLayout habituales; las demás API de Log4j dejan de estar disponibles
-* `Mejora` ocr elige automáticamente los motores instalados en el orden ML Kit/Paddle/Rapid de forma predeterminada, y el motor Paddle admite elegir complementos por idioma (profile) y la opción useCls para clasificar la dirección del texto
-* `Mejora` Los módulos pinyin/pinyin4j/opencc admiten diccionarios de pronunciación personalizados, varios sistemas de romanización, conversión por lotes y conversión encadenada
-* `Mejora` images.matchTemplate/matchFeatures y métodos relacionados admiten más argumentos, y la búsqueda de colores en varios puntos, la coincidencia de plantillas y la coincidencia de características son más rápidas y precisas
-* `Mejora` images.captureScreen actualiza los fotogramas a tiempo cuando la pantalla está estática, e images.requestScreenCapture solo solicita compartir la pantalla completa, para que en Android 14+ las capturas coincidan con las coordenadas de la pantalla
-* `Mejora` runtime.loadJar admite cargar archivos JAR mediante el complemento DEX Compiler (experimental, desactivado de forma predeterminada)
-* `Mejora` El método KeyCode mejora la compatibilidad de argumentos y permite enviar códigos de tecla con el acceso de Shizuku _[`issue #492`](https://github.com/SuperMonster003/AutoJs6/issues/492)_
-* `Mejora` La función shell admite la opción adb para ejecutar comandos mediante Shizuku (compatible con Auto.js Pro)
-* `Mejora` El servicio de accesibilidad puede activarse automáticamente mediante Shizuku
-* `Mejora` device.getAndroidId admite el argumento useSystemId para obtener el valor del sistema mediante Shizuku/Root en Android 8.0+
-* `Mejora` Se restauran los métodos console.rawInput/input para leer texto o evaluar expresiones mediante la barra de entrada de la consola
-* `Mejora` Menú de operaciones unificado en la consola flotante para tamaño, hora, colores, fuente y transparencia
-* `Mejora` media.playMusic admite reproducción en primer plano, foco de audio y controles en la barra de notificaciones
-* `Mejora` Los atributos que no pueden aplicarse en los diseños XML nativos de Android se omiten con una advertencia en la consola en lugar de impedir la carga de todo el diseño
-* `Mejora` Colores del tema y diseño de menús unificados en el editor de código, apertura de archivos más rápida, y el botón de ejecución pasa a ser un botón de detención tras ejecutar un script
-* `Mejora` Vista previa de archivos y accesos a acciones de complementos unificados en el gestor de archivos, conservando la posición de desplazamiento al actualizar la lista
-* `Mejora` El historial de versiones evita instantáneas duplicadas, y al restaurar desde la papelera a una ruta nueva el historial de versiones se traslada con el archivo
-* `Mejora` La vista de jerarquía del análisis de diseño admite resúmenes de atributos, resaltado del elemento superior y selección de controles superiores nivel a nivel
-* `Mejora` El grupo "Conectar al ordenador" del panel lateral pasa a llamarse "Conexión remota"
-* `Mejora` El botón flotante y las ventanas relacionadas siguen el idioma y el modo nocturno de la aplicación
-* `Mejora` Los fondos de ventana claro y oscuro de la biblioteca de colores predeterminada se combinan en un único elemento "Color de fondo" con opciones de seguimiento o inversión automáticos, conservando la elección hecha antes de la actualización
-* `Mejora` Comprobación de latido y validación de la longitud de los datos en las conexiones de la extensión de VSCode _[`issue #333`](https://github.com/SuperMonster003/AutoJs6/issues/333)_ _[`issue #523`](https://github.com/SuperMonster003/AutoJs6/issues/523)_
-* `Mejora` Los archivos guardados desde la extensión de VSCode pueden conservar su estructura de carpetas relativa en el directorio de trabajo _[`vscode-ext issue #37`](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension/issues/37)_
-* `Mejora` Nuevos ejemplos de código de 3-Block Compose, voz, flujos de automatización, interacción con la consola y operaciones con libros electrónicos
-* `Mejora` Las compilaciones de Gradle buscan dinámicamente versiones compatibles de Kotlin/KSP/AGP/R8, y los datos de compatibilidad de plataformas se trasladan al proyecto AutoJs6-Gradle-Platform-Versions
-* `Mejora` Ajustes en algunas dependencias o versiones de bibliotecas locales _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v680)_
+* `Mejora` Ajustes en algunas dependencias o versiones de bibliotecas locales _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v681)_
 
 ##### Para obtener más información sobre el historial de versiones, consulte
 
-* [CHANGELOG.md](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG-es.md)
+* [CHANGELOG.md](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG-es.md)
 
 ******
 

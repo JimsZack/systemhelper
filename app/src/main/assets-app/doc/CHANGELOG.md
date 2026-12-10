@@ -4,6 +4,14 @@
 
 ******
 
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `新增` Plugin Center 设置新增 File Inspector 内置源码开关. 默认关闭; 启用后使用随 SystemHelper 提供的内置实现, 关闭时保留独立插件回退路径.
+* `优化` File Inspector 仅以只读方式访问用户选择的内容 URI, 并使用有界流式读取; 其源码以 MPL-2.0 许可集成, 上游来源与通知保留在 NOTICE.
+* `依赖` 内置集成不打包插件 APK 或上游二进制 AAR, 而使用宿主中经验证的项目 API 实现.
+
 # v6.9.0
 
 ###### 2026/12/10 - SystemHelper 6.9.0

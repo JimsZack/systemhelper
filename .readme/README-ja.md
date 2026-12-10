@@ -29,16 +29,16 @@
 
 現在の README.md ファイルは以下の言語に対応しています:
 
- - [简体中文 [zh-Hans]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hans.md)
- - [繁體中文 (香港) [zh-Hant-HK]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hant-HK.md)
- - [繁體中文 (台灣) [zh-Hant-TW]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hant-TW.md)
- - [English [en]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-en.md)
- - [Français [fr]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-fr.md)
- - [Español [es]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-es.md)
+ - [简体中文 [zh-Hans]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hans.md)
+ - [繁體中文 (香港) [zh-Hant-HK]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hant-HK.md)
+ - [繁體中文 (台灣) [zh-Hant-TW]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hant-TW.md)
+ - [English [en]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-en.md)
+ - [Français [fr]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-fr.md)
+ - [Español [es]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-es.md)
  - 日本語 [ja] # 現在
- - [한국어 [ko]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ko.md)
- - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ru.md)
- - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ar.md)
+ - [한국어 [ko]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ko.md)
+ - [Русский [ru]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ru.md)
+ - [العربية [ar]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ar.md)
 
 ******
 
@@ -198,6 +198,14 @@ Auto.js の最終オープンソースバージョン `4.1.1 Alpha2` と比較�
 
 ******
 
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `新機能` Plugin Center の設定に File Inspector の組み込みソースを選ぶスイッチを追加. デフォルトではオフ; 有効にすると SystemHelper に同梱された実装を使い, 無効にするとスタンドアロンプラグインへのフォールバックを維持.
+* `改善` File Inspector はユーザーが選択した content URI のみを読み取り専用で扱い, 上限付きストリーミングで読み取る. ソースは MPL-2.0 の下で統合し, 上流の出所と通知を NOTICE に保持.
+* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v691)_
+
 # v6.9.0
 
 ###### 2026/12/10 - SystemHelper 6.9.0
@@ -206,7 +214,7 @@ Auto.js の最終オープンソースバージョン `4.1.1 Alpha2` と比較�
 * `新機能` Plugin Center の設定に APK Builder Template の組み込みソースを使うスイッチを追加しました. 既定ではオフです; オンにすると SystemHelper に同梱された実装を使い, オフの場合は独立プラグインを引き続き使います.
 * `修正` ホストのリリース APK に組み込みテンプレートと既定の署名キーストアを一緒に格納し, CI で両方のアセットを検証します.
 * `改善` APK Builder の実装をホストと独立プラグインプロジェクトで共有します; ソース一覧にインデックスの出所と各項目のレビュー状態を記録します.
-* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
+* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
 
 # v6.8.1
 
@@ -357,209 +365,11 @@ Auto.js の最終オープンソースバージョン `4.1.1 Alpha2` と比較�
 * `改善` ファイルマネージャーの "編集バックアップ" を "特権編集のバックアップ" に改名して用途 (Shizuku / Root で編集する前に自動保存されたコピー) を説明し, 許可されていない場合はその項目をグレー表示して理由を表示
 * `改善` ファイルマネージャーの行内ボタンを調整: インストールパッケージ, 画像, 音声 / 動画ファイルをタップすると情報を表示し, 表示と再生には行内のボタンを使用, 画像の行に "編集する" を, プロジェクトフォルダーの行に "実行" と "編集する" を追加し, ファイル行にプラグインアイコンを表示しないように変更
 * `改善` ファイルマネージャーでプラグインのアクションやアーカイブの操作に失敗したとき, 英語の内部エラーメッセージではなく表示言語で原因と対処方法を説明するように変更; アーカイブ内のフォルダーを読み取れないときはアーカイブを直接開き直せるように
-* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v681)_
-
-# v6.8.0
-
-###### 2026/11/03 - 一部機能をプラグイン化, 更新時は注意
-
-* `ヒント` 一部の組み込み機能 (OCR, バーコード認識, OpenCV, OpenCC, Pinyin, MediaInfo, ターミナル, オフライン文書など) を独立したプラグインで提供, 使用前にプラグインセンターで対応プラグインのインストールと有効化が必要
-* `ヒント` Rhino エンジンの Promise と一部の構文の動作を ECMAScript 仕様に準拠 (Promise コールバックをマイクロタスクで実行, const 変数への再代入で TypeError をスローなど), 旧動作に依存するスクリプトは調整が必要な場合あり
-* `ヒント` console 要素と浮動コンソールは現在のスクリプトのログを表示し, グローバルログは globalconsole 要素またはログページで確認
-* `ヒント` パッケージ化アプリの対象 SDK を 29 から 37 に変更, 共有ストレージとローカルネットワークへのアクセスにはシステム要件に従う許可が必要
-* `ヒント` パッケージ化アプリで images など OpenCV に依存する機能を使用する場合, パッケージ作成時に OpenCV プラグインの選択が必要
-* `新機能` 設定ウィザード, 初回使用時に権限申請とプラグインインストールを順に完了し, 初回起動後はホーム画面の歓迎メッセージから利用可能 (場所: 設定 > 構成 > 設定ウィザード)
-* `新機能` プラグインインストールウィザード, 公式プラグインをカテゴリ別に選択して一括インストールし, Shizuku/Root/Dhizuku の権限がある場合は 3-Setup Installer プラグインでサイレントインストール (場所: 設定ウィザード/ホームのプラグインタブの浮動ボタンメニュー/プラグインセンターの "+" メニュー)
-* `新機能` 権限申請ウィザード, 必要な権限を選択して順に申請し, "標準"/"最小"/"すべて" の組み込みプロファイルとカスタムプロファイルに対応 (場所: 設定ウィザード/ホームドロワーの "権限" グループ見出しボタン)
-* `新機能` Rhino エンジンが class 構文に対応し, フィールド, 静的ブロック, プライベートメンバー, Error/Array/Map などの組み込み型の継承, Java クラスとインターフェースの継承をサポート (参照: プロジェクト文書 > [クラス構文](https://supermonster003.github.io/AutoJs6-Documentation/#/classSyntax))
-* `新機能` Rhino エンジンが async/await に対応し, async 関数, async アロー関数, async メソッド, async ジェネレーター, for await をサポート (参照: プロジェクト文書 > [async/await と continuation](https://supermonster003.github.io/AutoJs6-Documentation/#/asyncAwait))
-* `新機能` Node.js Runtime と Bun Runtime プラグイン, Node.js と Bun のスクリプトやプロジェクトを実行し, 自動化, 画像, UI, ファイルなど AutoJs6 の大部分のスクリプト機能を利用可能
-* `新機能` Python Runtime, Lua Runtime, QuickJS Runtime プラグイン, Python, Lua, QuickJS (JavaScript) のスクリプトを実行
-* `新機能` Java Runtime と Kotlin Runtime プラグイン, Java/Kotlin ソースをコンパイルして実行 (Java は Android 7+, Kotlin は Android 8+ が必要)
-* `新機能` TypeScript Engine プラグイン, TypeScript ファイルとプロジェクトをコンパイルして実行し, 型チェックと UI モードの TSX レイアウトに対応, 定期タスク, ショートカット, ログページからも TypeScript を実行可能
-* `新機能` ai モジュール, AI プロバイダープラグイン (3-Stone AI など) を通じてローカルまたはオンラインのモデルを呼び出し, ストリーミング出力, 永続セッション, 構造化 JSON 結果に対応 (参照: サンプルコード > ai)
-* `新機能` ai.agent スクリプト API, 3-Stove Agent のタスク (プランモードとバックグラウンドタスクを含む) を開始, 制御し, スクリプトをエージェントから呼び出せるよう登録可能 (3-Stove Agent プラグインが必要) (参照: サンプルコード > agent)
-* `新機能` MCP Server プラグイン, MCP クライアントから AutoJs6 のスクリプト, ファイルとデバイス操作を利用 (場所: ホームドロワー/プラグインセンター)
-* `新機能` compose モジュール, Jetpack Compose で UI, 浮動ウィンドウ, ダイアログを構築し, コードエディターから 3-Block Compose ビジュアルデザイナーで UI を開いて編集可能 (3-Block Compose プラグインが必要) (参照: サンプルコード > 3-Block Compose)
-* `新機能` speech モジュール, オフライン音声認識, ウェイクワード検出, 音声合成, 話者認識, 音声分析を提供 (3-Macaw Speech プラグインが必要) (参照: サンプルコード > 3-Macaw Speech)
-* `新機能` 3-Shell Terminal プラグイン, アプリ内でターミナルを使用し, スクリプトから terminal グローバルオブジェクトでターミナルセッションを管理 (場所: ホームドロワー/プロジェクトツールバー/ファイルマネージャーのフォルダーメニュー) (参照: サンプルコード > ターミナル)
-* `新機能` installer モジュール, アプリのインストール, 更新, アンインストールを行い, Shizuku/Root/Dhizuku によるサイレント操作に対応 (3-Setup Installer プラグインが必要) (参照: プロジェクト文書 > [インストーラー](https://supermonster003.github.io/AutoJs6-Documentation/#/installer))
-* `新機能` mail モジュール, メールの送受信, 検索, 添付ファイルのダウンロード, 新着メールの監視に対応 (3-Stamp Mail プラグインが必要) (参照: プロジェクト文書 > [メール](https://supermonster003.github.io/AutoJs6-Documentation/#/mail))
-* `新機能` epub モジュール, 電子書籍の内容の読み取りとリーダーの起動に対応 (3-Folio EPUB プラグインが必要) (参照: プロジェクト文書 > [電子書籍](https://supermonster003.github.io/AutoJs6-Documentation/#/epub))
-* `新機能` gallery モジュール, 画像の選択, 表示, 編集, 変換に対応 (3-Maple Image プラグインが必要) (参照: プロジェクト文書 > [ギャラリー](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery))
-* `新機能` imgui グローバルオブジェクト, Dear ImGui で浮動ウィンドウと全画面 UI を構築 (ImGui プラグインが必要)
-* `新機能` yolo モジュール, YOLO プラグインによる物体検出 (参照: プロジェクト文書 > [YOLO](https://supermonster003.github.io/AutoJs6-Documentation/#/yolo))
-* `新機能` files.batchRename メソッド, 検索と置換, 正規表現, カウンター, 日付などのルールでファイルを一括リネームし, プレビューと元に戻すに対応 (Batch Rename プラグインが必要) (参照: プロジェクト文書 > [ファイル](https://supermonster003.github.io/AutoJs6-Documentation/#/files))
-* `新機能` plugins.tools モジュール, プラグインが提供するツールの一覧取得と呼び出し (ツールを提供するプラグインが必要) (参照: プロジェクト文書 > [プラグイン](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins))
-* `新機能` images.quantize/quantizeToFile メソッドと images.save などの量子化オプション, PNG 画像を圧縮 (Image Quantization プラグインが必要)
-* `新機能` flow モジュールと waitAsync グローバルメソッド, 待機と操作をチェーン形式で組み立て, 分岐, ループ, タイムアウト, 再試行, キャンセルに対応 (参照: プロジェクト文書 > [フロー](https://supermonster003.github.io/AutoJs6-Documentation/#/flow))
-* `新機能` smartClick/scrollUntil/typeInto/launchAndWait などの自動化メソッドと waitForIdle/waitForToast などの待機メソッド, ウィジェットのクリック, スクロール検索, テキスト入力, アプリ切り替えに対応 (Flow のチェーン呼び出しに対応)
-* `新機能` select メソッドが文字列セレクター構文に対応し, 属性, 正規表現, 真偽条件を組み合わせ可能
-* `新機能` UiObject とウィジェットコレクションに isStale/waitUntilGone/toJSON/first/last/clickEach などのメソッドを追加, ノード状態の待機, シリアライズ, ウィジェットごとの操作に対応
-* `新機能` auto.findWindows/explain/dump メソッド, 条件によるウィンドウの取得, セレクターの診断, ノードツリーのダンプに対応
-* `新機能` shell.spawn/shizuku.spawn メソッド, コマンドをプロセスとして実行して出力をリアルタイムに読み取り, 入力の書き込み, 疑似端末, プロセスの終了に対応 (adb オプションと shizuku.spawn は Shizuku, root オプションは Root 権限が必要)
-* `新機能` Shell コンストラクターが { cmd, root, adb, pty, env, cwd } オプションオブジェクトに対応し, $shell.setDefaultOptions/checkAccess などのメソッドを追加 (Auto.js Pro 互換)
-* `新機能` settings モジュール, アプリ設定の読み取り, 変更, カテゴリ別エクスポートに対応 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (参照: プロジェクト文書 > [設定](https://supermonster003.github.io/AutoJs6-Documentation/#/settings))
-* `新機能` work_manager モジュール, 定期タスクとブロードキャストタスクを管理 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (参照: プロジェクト文書 > [Work Manager](https://supermonster003.github.io/AutoJs6-Documentation/#/workManager))
-* `新機能` power_manager モジュール, バッテリー最適化除外の確認と申請に使用 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (参照: プロジェクト文書 > [Power Manager](https://supermonster003.github.io/AutoJs6-Documentation/#/powerManager))
-* `新機能` memory モジュール, スクリプトから AutoJs6 のメモリ診断データ (メモリスナップショット, 回収されていないスクリプトランタイム, hprof ヒープダンプなど) を読み取り (参照: プロジェクト文書 > [メモリ](https://supermonster003.github.io/AutoJs6-Documentation/#/memory)) _[`issue #452`](https://github.com/SuperMonster003/AutoJs6/issues/452)_
-* `新機能` tts モジュール, テキスト読み上げに使用 (参照: プロジェクト文書 > [テキスト読み上げ](https://supermonster003.github.io/AutoJs6-Documentation/#/tts))
-* `新機能` pangu グローバルオブジェクト, 中国語と欧文の混在時の空白処理と検査に使用 (参照: プロジェクト文書 > [テキスト間隔](https://supermonster003.github.io/AutoJs6-Documentation/#/pangu))
-* `新機能` colors モジュールに distance/blend/contrast/harmony などのメソッドと colors.theme オブジェクトを追加, 色の計算, 配色の生成, OKLab/OKLCH 色空間の変換, アプリのテーマカラーの変更に対応 (参照: サンプルコード > 画像と色)
-* `新機能` images.countPointsByColor/getMeanColor メソッド, 一致する色の画素数と平均色を取得
-* `新機能` device.getMarketName メソッドと device.pageSize プロパティ (getter), デバイスの市場名とシステムのメモリページサイズを取得 _[`issue #513`](https://github.com/SuperMonster003/AutoJs6/issues/513)_
-* `新機能` console.setTimeVisible/setTimeFormat/setColorful/setAvoidStatusBar/setInputVisible メソッドと対応する console.build オプション
-* `新機能` runtime.loadAar/loadJarWithR8 メソッド, AAR ファイルの動的読み込みと R8 Compiler プラグインによる JAR ファイルの読み込みに対応 (後者は実験的)
-* `新機能` UI レイアウトがプロジェクトの res ディレクトリの文字列, 色, スタイル, 画像などのリソースに対応し, ナイトモード, 言語, 画面の向きなどに応じた修飾子ディレクトリを選択 (参照: プロジェクト文書 > [ユーザーインターフェース](https://supermonster003.github.io/AutoJs6-Documentation/#/ui))
-* `新機能` ネイティブ Android XML レイアウトがより多くのウィジェット属性, ConstraintLayout/CoordinatorLayout レイアウト, Material コンポーネントに対応 (参照: プロジェクト文書 > [Android XML 属性](https://supermonster003.github.io/AutoJs6-Documentation/#/uiAndroidAttributes))
-* `新機能` ui.useAndroidLayout メソッド, Android ネイティブレイアウト要素の対応を有効化
-* `新機能` UI モードの globalconsole 要素でグローバルログを表示し, console 系要素でタイトル, スタイルと入力欄の設定に対応
-* `新機能` UI モードのイベントリスナーがコルーチンの中断 (dialogs.confirm(...).await() など) に対応し, スクリプトプロジェクトで continuation 機能の有効化が必要 (参照: プロジェクト文書 > [継続](https://supermonster003.github.io/AutoJs6-Documentation/#/continuation))
-* `新機能` sqlite モジュールのデータベースコールバックが onDowngrade メソッドに対応し, データベースのバージョンダウンを処理 (参照: プロジェクト文書 > [SQLite](https://supermonster003.github.io/AutoJs6-Documentation/#/sqlite))
-* `新機能` "AutoJs6 設定の管理" ページ, アプリ設定のカテゴリ別エクスポート/インポート, 既定値への復元, 直前の操作の取り消しに対応し, 認証情報の暗号化保存と自動バックアップをサポート (場所: 設定 > 構成 > AutoJs6 設定の管理)
-* `新機能` ショートカットバックアップ機能, ホーム画面のショートカットを自動保存し, エクスポート/インポートと一括復元に対応 (場所: 設定 > 構成 > ショートカットバックアップ)
-* `新機能` アクセシビリティサービスマネージャー, サービスの開始/停止, キャッシュ削除, 自己検査, イベント監視と診断情報のコピーに対応 (場所: ホームドロワーのアクセシビリティサービス項目)
-* `新機能` ファイルマネージャーが複数ファイルの選択と一括コピー/移動/削除に対応し, パスバーを追加して親フォルダーへの移動, 戻る/進む, SD カードへの切り替えに対応
-* `新機能` ファイルマネージャーが Shizuku または Root による制限付きフォルダーの閲覧とファイルの編集に対応 (対応する権限が必要, アクセス可能な範囲はシステムによる)
-* `新機能` ファイルマネージャーのスクリプトメニューに "浮動実行", 浮動ツールバーでスクリプトの実行/停止, 編集とログ確認に対応
-* `新機能` ファイルマネージャーが対応するプラグインを通じて, アーカイブの閲覧, Markdown/HTML ファイルのプレビュー, 画像の表示, 音声と動画の再生, 電子書籍の表示に対応
-* `新機能` ファイルマネージャーが APK/APKS/XAPK/AAB などのインストールパッケージの情報とマニフェストの表示に対応
-* `新機能` ファイルマネージャーが Batch Rename プラグインによるファイルとフォルダーの一括リネームに対応し, 新しい名前のプレビュー, 元に戻す, リネーム履歴をサポート (場所: 複数選択ツールバー/フォルダーメニュー/リネームダイアログの "その他" メニュー)
-* `新機能` ファイルマネージャーのスクリプトメニューに "AutoJs4 で実行" と "AutoJs4 で実行して比較" を追加, AutoJs4 エンジンでスクリプトを実行して結果を比較 (AutoJs4 Runtime プラグインが必要)
-* `新機能` コードエディターが Ace Editor プラグインによる Ace エディターに対応し, コード補完, 引数ヒント, ホバー文書, 診断, ショートカットパネルを提供, 設定でエディターエンジンを選択可能
-* `新機能` コードエディター内で ui モードスクリプトのレイアウトをプレビューでき, プレビュー内のウィジェットをタップすると対応するソースコードへ移動 (場所: ツールバーの "プレビュー" スイッチ)
-* `新機能` コードエディターの下部ログパネル, スクリプトの開始/停止とスタックフレームのソースへの移動に対応 (by [M17764017422](https://github.com/M17764017422)) _[`pr #502`](https://github.com/SuperMonster003/AutoJs6/pull/502)_
-* `新機能` コードエディターが専用の設定ページ, 没入型全画面モード, ファイルエンコーディングの変換に対応し, 情報バーにカーソル位置とエンコーディングを表示
-* `新機能` レイアウト分析に検索バーと "セレクターとしてコピー" を追加し, ノードツリーの保存とオフライン分析に対応, "コード生成" がより多くの待機方式, 操作, Flow スタイルに対応
-* `新機能` テーマカラーがカスタムカラーライブラリに対応し, 新規作成, 複製, インポート/エクスポートとライブラリ内の色の管理が可能
-* `新機能` スマートカラーライブラリ, ナイトモード, 時間帯, 日の出/日の入り, バッテリー残量などの状態に応じてテーマカラーを自動で切り替え, "壁紙に従う" などのプリセットを内蔵
-* `新機能` バージョン履歴がプレビュー, 差分比較, 手動スナップショット, バージョンの固定に対応し, ごみ箱が一括復元と内容のプレビューに対応, どちらも保持ポリシーを設定可能
-* `新機能` 定期タスクで月次/年次/カウントダウンと繰り返し終了条件に対応 _[`issue #294`](https://github.com/SuperMonster003/AutoJs6/issues/294)_ _[`issue #537`](https://github.com/SuperMonster003/AutoJs6/issues/537)_
-* `新機能` プロジェクトフォルダーで定期タスクとブロードキャストタスクを作成でき, ブロードキャストタスクに "メール受信時" タイプを追加 (3-Stamp Mail プラグインが必要)
-* `新機能` ホームドロワーの "画面の色を取得" ツール (3-Color Picker プラグインが必要)
-* `新機能` 開発者オプションに "メモリ診断" ページを追加, メモリ使用量と終了後も回収されていないスクリプトを表示し, hprof ヒープダンプのエクスポートに対応 (場所: 開発者オプション > メモリ診断)
-* `新機能` 開発者オプションでプロセス終了記録を表示可能 (Android 11+), また Node.js スクリプトをブレークポイントでデバッグするための "Node.js スクリプトで Inspector を許可" スイッチを追加
-* `新機能` コード生成モデルの管理ページ, ローカルからのインポート, 必要に応じたダウンロード, 複数バージョンの管理, 公式モデルの更新に対応 (場所: 設定 > アクセシビリティサービス > コード生成モデル)
-* `新機能` パッケージ化アプリが Node.js プロジェクトとスクリプトに対応, 実行時に Node.js Runtime プラグインが必要
-* `新機能` パッケージ化アプリがビルド時の TypeScript プロジェクトのコンパイルに対応し, コンパイル結果の暗号化も可能
-* `新機能` パッケージ設定でログの表示/非表示とランチャーショートカットの設定に対応 _[`issue #550`](https://github.com/SuperMonster003/AutoJs6/issues/550)_
-* `新機能` VSCode プラグイン接続で QR スキャン, ペアリング確認と LAN 検出に対応 (VSCode プラグイン 1.1.0+ が必要)
-* `新機能` VSCode プラグインからのリモートファイル管理とデバイス上でのスクリプト実行に対応 (VSCode プラグイン 1.1.0+ が必要)
-* `新機能` クライアントモードとサーバーモードに接続マネージャーを追加し, クライアントモードで予期しない切断後の自動再接続に対応
-* `修正` スクリプトの終了後や一部のページを閉じた後にメモリが解放されず, 繰り返し実行するとメモリ使用量が増え続ける問題 (threads.start, タイマー, WebSocket, webview ウィジェット, runtime.loadDex を使うスクリプトなど) _[`issue #548`](https://github.com/SuperMonster003/AutoJs6/issues/548)_
-* `修正` 新しいバージョンが書き込んだデータ (ダウングレードインストール後など) があると AutoJs6 とパッケージ化アプリが起動時にクラッシュする, またはバージョン履歴やごみ箱などのデータを開けない問題
-* `修正` Android 14+ で画面キャプチャ権限申請時にフォアグラウンドサービス起動の異常でアプリがクラッシュする場合がある問題 _[`issue #516`](https://github.com/SuperMonster003/AutoJs6/issues/516)_
-* `修正` Android 14+ で画面の回転後や画面が静止した後に images.captureScreen が SecurityException をスローする問題
-* `修正` 複数のスレッドやファイルから OCR を繰り返し呼び出すと画面キャプチャ権限を何度も申請する場合がある問題 _[`issue #551`](https://github.com/SuperMonster003/AutoJs6/issues/551)_
-* `修正` Paddle OCR プラグインのサービスが切断後に回復しない, または未実行時に自動で起動しない問題 _[`issue #515`](https://github.com/SuperMonster003/AutoJs6/issues/515)_ _[`issue #525`](https://github.com/SuperMonster003/AutoJs6/issues/525)_ _[`issue #517`](https://github.com/SuperMonster003/AutoJs6/issues/517)_
-* `修正` 一部のシステム (ColorOS など) で未実行のプラグインに接続できず, プラグインセンターで手動で有効化する必要があった問題
-* `修正` パッケージ化アプリで Paddle OCR と Rapid OCR を順に使うとクラッシュする場合がある問題, および複数バージョンの Paddle OCR プラグインを同時に選択すると OCR を使えない問題
-* `修正` app.isInstalled/kill などでパッケージ名引数を正常に使えない問題 _[`issue #495`](https://github.com/SuperMonster003/AutoJs6/issues/495)_
-* `修正` dialogs.multiChoice の複数選択結果が誤って文字列に変換される問題 _[`issue #518`](https://github.com/SuperMonster003/AutoJs6/issues/518)_
-* `修正` ループ本体の const 宣言が反復ごとに再代入されない問題 (for/while ループ本体の `const item = list[i]` が常に最初の値のままになるなど)
-* `修正` Rhino エンジンのスコープ, 引数変換, 一部の組み込みメソッド (Object.fromEntries, Object.defineProperty など) の動作が正しくない問題 _[`Rhino #2518`](https://github.com/mozilla/rhino/issues/2518)_
-* `修正` Android 7.x で Unicode プロパティエスケープを使う正規表現が例外をスローする問題
-* `修正` runtime.loadJar が新しい Java バージョンでコンパイルされた class ファイルを読み込めない問題, および Android 7.x で runtime.loadDex/loadJar が失敗する場合がある問題
-* `修正` コルーチン内の await が拒否時にエラーをスローしない, 再開後に再び中断するとスクリプトが終了する, Promise の wait メソッドがスクリプトスレッドでブロックし続ける問題
-* `修正` Root 権限のないデバイスで shell 関連のメソッドを呼び出すとフリーズする場合がある問題
-* `修正` スレッドの終了時にスクリプトのダイアログが閉じる場合や, スクリプトの停止時に子スレッドが画像を処理中の場合にアプリがクラッシュする場合がある問題
-* `修正` 子スレッドやタイマーの終了後にスクリプトがまれに自動終了しない問題, および setInterval タイマーを持つスクリプトの停止時にまれにエラーになる問題
-* `修正` ui.run, threads.disposable, ブロッキングダイアログ, ジェスチャーなどのメソッドが他のスレッドの結果を待つ際にまれに早く戻る, またはブロックし続ける問題
-* `修正` 浮動コンソールの位置とサイズの設定が呼び出し順の影響を受ける問題, およびタイトルバーのドラッグが効かなくなる場合がある問題
-* `修正` console.log などでオブジェクトや配列を出力すると文字列値が単一引用符で囲まれず, Auto.js 4 の形式と異なる問題
-* `修正` http リクエストの insecure オプションにより後続のリクエストが証明書の検証をスキップする場合がある問題, およびリリース版の HTTP リクエストがネットワークセキュリティ構成により予期せずブロックされる場合がある問題
-* `修正` http.getAsync などが返す Promise の then コールバックでレスポンス本文を読み取ると NetworkOnMainThreadException がスローされる問題
-* `修正` UI モードの WebView ウィジェットでファイル選択画面を開けない問題
-* `修正` UI モードの list/grid ウィジェットのアイテムテンプレート内の式が現在のアイテムにアクセスできず, リスト項目が空白になる問題
-* `修正` UI レイアウトで RelativeLayout の配置, paddingHorizontal/paddingVertical, scrollbars などの属性が効かない, またはレイアウトの読み込みに失敗する問題, および UI スクリプトが分割画面で予期せず終了する場合がある問題
-* `修正` セレクターの正規表現引数, contains 系セレクター, 結果数の上限が正しく動作しない問題, およびグローバルセレクターメソッドがスローした例外を try/catch で捕捉できない問題
-* `修正` UiObject#child/parent などのメソッドが無限に再帰する, UiObject#clickBounds がスクリプトのイベントループを予期せず終了させる, findOnUiThread 有効時にウィジェット検索が永久に待機する場合がある問題
-* `修正` アクセシビリティサービスの再起動後にセレクターのクエリが空の結果を返しイベントコールバックが動作しなくなる問題, およびサービスの状態と開始/停止がホームドロワーのスイッチと一致しない問題
-* `修正` back などの操作を連続して実行するとアクセシビリティサービスが予期せず中断される場合がある問題 _[`issue #527`](https://github.com/SuperMonster003/AutoJs6/issues/527)_
-* `修正` automator のグローバル操作の初回呼び出しで NullPointerException が発生する場合がある問題, およびジェスチャーの縦座標のスケーリングが正しくない問題
-* `修正` 通知オブザーバーがシステム通知をトーストとして報告し, 通知イベントを取りこぼす問題
-* `修正` currentPackage/currentActivity が既に閉じたウィンドウ (システム UI やランチャーなど) のパッケージ名と Activity を返す場合がある問題 (by [DeanTMaxim](https://github.com/DeanTMaxim)) _[`issue #570`](https://github.com/SuperMonster003/AutoJs6/issues/570)_ _[`pr #571`](https://github.com/SuperMonster003/AutoJs6/pull/571)_
-* `修正` images の一部のメソッドが画像を早期に回収する, ネイティブメモリをリークする, 不正な引数でアプリをクラッシュさせる場合がある問題
-* `修正` images.findImage/matchTemplate/matchFeatures の一致結果, 座標精度, 並び順が正しくない問題, および images.invert/clip などのメソッドの処理結果が誤っている問題
-* `修正` colors.isSimilar/images.detectColor の hs アルゴリズムの結果が誤っている問題, および colors.rgb/rgba が小数やパーセントの成分を正しく処理できない問題
-* `修正` 外部 URI, バックグラウンド, Tasker からスクリプトを実行すると元のパスや拡張子が失われる, または実行できない問題 _[`issue #545`](https://github.com/SuperMonster003/AutoJs6/issues/545)_ _[`issue #501`](https://github.com/SuperMonster003/AutoJs6/issues/501)_
-* `修正` /sdcard のリンクがないデバイス (Fire OS など) で, インテントから /sdcard パスで起動したスクリプトが見つからない問題 (by [djbclark](https://github.com/djbclark)) _[`pr #558`](https://github.com/SuperMonster003/AutoJs6/pull/558)_
-* `修正` ファイルマネージャー, 定期タスク, 外部インテントから実行した auto ファイルが JavaScript スクリプトとして実行される問題
-* `修正` スクリプトプロジェクトが project.json で指定したエントリーで実行されない問題, および BOM 付きのスクリプトが実際のエンコーディングで読み込まれない問題
-* `修正` 外部 URI からのインポートで, ファイル名の処理が不適切なため対象フォルダーの外に書き込む, または同名のファイルを上書きする場合がある問題
-* `修正` ファイルマネージャーが読み取りの失敗を空のフォルダーとして表示する, ページに戻るとちらつく, またはスクロール位置がリセットされる, 項目に灰色の背景が残り続ける問題
-* `修正` バージョン履歴やごみ箱からの復元で既存の内容が失われる場合がある, ファイルの移動後にバージョン履歴が追従しない, マルチユーザー環境でアクセスできない問題
-* `修正` ページの再作成後にコードエディターがカーソル, 選択範囲, 未保存の内容を失う場合がある問題, およびソフトキーボードがコンテンツ領域を覆う問題
-* `修正` 狭い画面でホームドロワーのコントロールが切れる問題, およびホーム画面を閉じたときやマルチタッチ時にアプリがクラッシュする場合がある問題
-* `修正` ホームドロワーの "フォアグラウンドの時に画面を表示し続ける" の保存値が無効な場合にホーム画面がクラッシュする場合がある問題 (by [djbclark](https://github.com/djbclark)) _[`pr #557`](https://github.com/SuperMonster003/AutoJs6/pull/557)_
-* `修正` 浮動ボタンメニューに表示される最近のアプリのパッケージ名と Activity 情報が正しくない問題 _[`issue #529`](https://github.com/SuperMonster003/AutoJs6/issues/529)_
-* `修正` 浮動ボタンの "スクリプト実行" ダイアログを最小化すると復元できない場合がある問題 (試験的修正) _[`issue #500`](https://github.com/SuperMonster003/AutoJs6/issues/500)_
-* `修正` プラグインセンターの更新時にインストール済みのプラグインが消える, 空のリストが表示される, 誤ったバリアントをインストールする (x86 デバイスで x86_64 パッケージを選ぶなど) 場合がある問題
-* `修正` 権限の付与後や一時的な接続失敗後にプラグインを有効化できない問題, および Offline Docs プラグインをオフにした後に再び有効化できない問題
-* `修正` AutoJs6 の更新後, 初めて Shizuku 関連の機能を使うと Shizuku サービスを使用できないと報告される問題
-* `修正` AutoJs6 の強制停止後も Shizuku で起動したコマンド (音量キーの監視など) がバックグラウンドで動作し続け, 蓄積していく問題 _[`issue #474`](https://github.com/SuperMonster003/AutoJs6/issues/474)_
-* `修正` Shizuku 権限のみの場合に RootAutomator を作成できない問題, およびスクリプトの記録終了後に入力イベント監視プロセスが終了しない問題
-* `修正` 設定の "'音量+' キーでスクリプトの実行を制御" スイッチがアプリを再起動しないと反映されない問題
-* `修正` APK のパッケージ化をキャンセルするとビルド失敗と報告される問題, および署名証明書の検証と Android 9-11 での署名の認識が正しくない問題
-* `修正` ランタイムコンポーネントのないパッケージ化アプリで shell のネイティブライブラリが見つからずクラッシュする場合がある問題, およびパッケージ化した UI スクリプトが起動時にまれに空白ページを表示して終了する問題
-* `修正` バックグラウンドで APK をインストールする際にインストールの確認を続行できない問題
-* `修正` VSCode プラグインからプロジェクトを保存すると削除済みのファイルがデバイスに残る問題 _[`vscode-ext issue #29`](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension/issues/29)_
-* `修正` VSCode プラグインでプロジェクトアーカイブ受信時にログ処理でメモリ不足になる場合がある問題 _[`issue #523`](https://github.com/SuperMonster003/AutoJs6/issues/523)_
-* `修正` 無効になった VSCode プラグイン接続がログの送信をブロックし, 新しい接続がログを受信できない問題 _[`issue #385`](https://github.com/SuperMonster003/AutoJs6/issues/385)_
-* `修正` 更新の確認時にデバイスの ABI の優先順位でインストールパッケージを選択しない問題
-* `修正` 画面座標の換算 (cXy/cYx/setScaleBases) が正しくない問題, および自然な向きが横向きのデバイスで device.width/height が入れ替わる問題
-* `修正` タイムアウトを指定しない device.keepAwake/keepScreenOn/keepScreenDim のウェイクロックがスクリプトの終了後も解放されない問題
-* `修正` IntelliJ IDEA/Gradle でプロジェクトをビルドする際にモジュールの依存関係, SDK, パッケージ化テンプレートのパスが正しく解決されない問題
-* `改善` 重要でない部品の初期化を遅延し, アプリ起動を高速化
-* `改善` アプリ起動時の自動権限ダイアログを廃止し, 全ファイル管理権限がない場合はホームに直接許可できる通知を表示
-* `改善` アプリとパッケージ化アプリを Android 17 と 16 KB メモリページのデバイスに対応
-* `改善` インストールパッケージ内の依存関係, 言語リソース, 画像リソースを削減してサイズを縮小
-* `改善` UI, 例外メッセージ, エンジンのエラーメッセージの多言語表示を改善
-* `改善` 更新の確認で GitHub REST API を通じてバージョンとインストールパッケージの情報を取得
-* `改善` アプリに簡体字中国語と英語のリリース履歴を内蔵し, その他の言語はオンラインで取得してキャッシュ
-* `改善` オフラインのプロジェクト文書をプラグイン化 (Offline Docs プラグイン), 個別のインストールと更新に対応
-* `改善` パッケージ化テンプレートをプラグイン化 (APK Builder Template プラグイン), パッケージ化時にテンプレートの互換性を検証
-* `改善` ML Kit OCR/ML Kit Barcode/Rapid OCR/OpenCV/Image Quantization 関連機能をプラグイン化
-* `改善` OpenCC/Pinyin/Pinyin4j/MediaInfo 関連機能をプラグイン化
-* `改善` APK のインストールは 3-Setup Installer プラグインのインストールダイアログを使用し, プラグインを使用できない場合はシステムのインストーラーを使用, APKS/XAPK などの分割 APK コンテナのインストールにはこのプラグインが必要
-* `改善` プラグインセンターのオンラインインストールと更新, バリアントの選択, 並べ替え, プラグイン設定, リリース履歴の表示を改善し, リストの読み込みと更新をよりスムーズに
-* `改善` 公式プラグインはインストール後に既定で有効になり, テーマカラー, ナイトモード, 言語は AutoJs6 の設定に従う
-* `改善` プラグインセンターで新しくインストールしたプラグインを一時的に上部に固定し, "新規インストール" または "有効化失敗" と表示
-* `改善` ホームのプラグインタブの浮動ボタンメニューでインストールウィザードとプラグインライブラリを優先表示し, 浮動ボタンの長押しでプラグインセンターを開く
-* `改善` Rhino エンジンを上流と同期し, new.target や Uint8Array の Base64/Hex 変換などの新機能に対応, スクリプトの起動効率と互換性を向上
-* `改善` Rhino エンジンの分割代入, スプレッド, オプショナルチェーン, Proxy/Reflect, BigInt, ブロックレベルの関数宣言などの動作を ECMAScript 仕様に準拠
-* `改善` グローバル Promise を Rhino の組み込み実装に統一し, Promise.any/withResolvers/try メソッドを追加, 未処理の拒否はコンソールにエラーとして出力
-* `改善` 組み込みの com.stardust 互換クラスのコピーを削除し, com.stardust プレフィックスで参照するクラス名は AutoJs6 の同名の実装にマップ (参照: プロジェクト文書 > [AutoJs4 ランタイム](https://supermonster003.github.io/AutoJs6-Documentation/#/autojs4Runtime))
-* `改善` ファイルログを組み込み実装に変更し, 文書化された設定と一般的な PatternLayout 書式を維持, その他の Log4j API は提供終了
-* `改善` ocr はインストール済みのエンジンを既定で ML Kit/Paddle/Rapid の順に自動選択し, Paddle エンジンは言語別 (profile) のプラグイン選択と文字方向分類の useCls オプションに対応
-* `改善` pinyin/pinyin4j/opencc モジュールがカスタム読み辞書, 複数のローマ字方式, 一括変換, チェーン変換に対応
-* `改善` images.matchTemplate/matchFeatures などのメソッドがより多くの引数に対応し, 複数点の色検索, テンプレートマッチング, 特徴マッチングの速度と精度を向上
-* `改善` images.captureScreen は画面が静止しているときもフレームを適時に更新し, images.requestScreenCapture は画面全体の共有のみを申請して, Android 14+ で単一のアプリを選択した際にスクリーンショットと座標が一致しない問題を回避
-* `改善` runtime.loadJar が DEX Compiler プラグインによる JAR ファイルの読み込みに対応 (実験的, 既定でオフ)
-* `改善` KeyCode メソッドの引数の互換性を向上し, Shizuku 権限でのキーコード送信に対応 _[`issue #492`](https://github.com/SuperMonster003/AutoJs6/issues/492)_
-* `改善` shell 関数が adb オプションに対応し, Shizuku 経由でコマンドを実行 (Auto.js Pro 互換)
-* `改善` アクセシビリティサービスが Shizuku による自動有効化に対応
-* `改善` device.getAndroidId が useSystemId 引数に対応し, Android 8.0+ で Shizuku/Root を通じてシステムの値を取得
-* `改善` console.rawInput/input メソッドを復活し, コンソールの入力バーからテキストの読み取りや式の評価が可能
-* `改善` 浮動コンソールの共通操作メニュー, サイズと時刻, 着色, 文字サイズ, 透明度の設定に対応
-* `改善` media.playMusic がフォアグラウンド再生, オーディオフォーカス, 通知バーでの操作に対応
-* `改善` ネイティブ Android XML レイアウトで適用できない属性はスキップしてコンソールに警告を出力し, レイアウト全体の読み込み失敗を回避
-* `改善` コードエディターのテーマ配色とメニューレイアウトを統一し, ファイルを開く際の表示を高速化, スクリプトの実行後は実行ボタンが停止ボタンに切り替わる
-* `改善` ファイルマネージャーのファイルプレビューとプラグイン操作の入口を統一し, リストの更新時にスクロール位置を保持
-* `改善` バージョン履歴の重複スナップショットを回避し, ごみ箱から新しいパスへ復元する際にバージョン履歴も移行
-* `改善` レイアウト分析の階層ビューが属性の概要, 親の強調表示, 親ウィジェットの段階的な選択に対応
-* `改善` ホームドロワーの "コンピューターに接続" グループを "リモート接続" に名称変更
-* `改善` 浮動ボタンと関連ウィンドウがアプリの言語とナイトモードに従う
-* `改善` 既定のカラーライブラリのライト用とダーク用のウィンドウ背景を "背景色" の 1 項目に統合し, 自動追従または自動反転を選択可能, アップグレード前の選択は維持
-* `改善` VSCode プラグイン接続にハートビート検出とデータ長の検証を追加 _[`issue #333`](https://github.com/SuperMonster003/AutoJs6/issues/333)_ _[`issue #523`](https://github.com/SuperMonster003/AutoJs6/issues/523)_
-* `改善` VSCode プラグインから保存するファイルを相対ディレクトリ構造のまま作業ディレクトリに保存可能 _[`vscode-ext issue #37`](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension/issues/37)_
-* `改善` サンプルコードに 3-Block Compose, 音声, 自動化フロー, コンソール操作, 電子書籍操作の例を追加
-* `改善` Gradle ビルドで Kotlin/KSP/AGP/R8 の互換バージョンを動的に照合し, プラットフォームの互換データを AutoJs6-Gradle-Platform-Versions プロジェクトに移行
-* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v680)_
+* `改善` 一部の依存関係またはローカルライブラリのバージョン調整 _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v681)_
 
 ##### より詳細なリリース履歴については, こちらを参照してください
 
-* [CHANGELOG.md](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG-ja.md)
+* [CHANGELOG.md](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG-ja.md)
 
 ******
 

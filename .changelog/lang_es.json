@@ -1,5 +1,18 @@
 {
   "$data": {
+    "v6.9.1": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.1",
+      "feature": [
+        "Los ajustes del Plugin Center añaden una opción para activar la fuente integrada de File Inspector. Está desactivada de forma predeterminada; al activarla se usa la implementación incluida en SystemHelper y, al desactivarla, se conserva la alternativa del plugin independiente."
+      ],
+      "improvement": [
+        "File Inspector solo accede en modo de solo lectura al content URI elegido por el usuario y usa lectura por flujo acotada. El código fuente se integra bajo la licencia MPL-2.0, y la procedencia y los avisos originales se conservan en NOTICE."
+      ],
+      "dependency": [
+        "La integracion integrada no incluye APK de plugin ni AAR binarios originales; utiliza las API de proyecto validadas del host."
+      ]
+    },
     "v6.9.0": {
       "released_date": "2026/12/10",
       "released_hint": "SystemHelper 6.9.0",

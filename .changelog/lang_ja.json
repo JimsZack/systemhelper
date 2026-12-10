@@ -1,5 +1,18 @@
 {
   "$data": {
+    "v6.9.1": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.1",
+      "feature": [
+        "Plugin Center の設定に File Inspector の組み込みソースを選ぶスイッチを追加. デフォルトではオフ; 有効にすると SystemHelper に同梱された実装を使い, 無効にするとスタンドアロンプラグインへのフォールバックを維持."
+      ],
+      "improvement": [
+        "File Inspector はユーザーが選択した content URI のみを読み取り専用で扱い, 上限付きストリーミングで読み取る. ソースは MPL-2.0 の下で統合し, 上流の出所と通知を NOTICE に保持."
+      ],
+      "dependency": [
+        "組み込み統合ではプラグイン APK と上流のバイナリ AAR を同梱せず, ホストで検証済みのプロジェクト API を使用."
+      ]
+    },
     "v6.9.0": {
       "released_date": "2026/12/10",
       "released_hint": "SystemHelper 6.9.0",

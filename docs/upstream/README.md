@@ -25,7 +25,10 @@ is optional and off by default; the standalone plugin remains supported as a
 fallback. The upstream Application, Compose release-history page, and
 packaging-only resources were omitted. The host integration uses source-
 validated project APIs rather than upstream binary AARs. The integration build
-has not been verified.
+passed Android CI run
+[48449532047](https://github.com/JimsZack/systemhelper/actions/runs/48449532047),
+including unit tests, Android test compilation, and API 35 intent/URI policy
+instrumentation.
 
 Other catalog entries are external plugin packages and are not source projects
 in this repository.

@@ -29,16 +29,16 @@
 
 현재 README.md 파일에서 지원하는 언어:
 
- - [简体中文 [zh-Hans]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hans.md)
- - [繁體中文 (香港) [zh-Hant-HK]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hant-HK.md)
- - [繁體中文 (台灣) [zh-Hant-TW]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-zh-Hant-TW.md)
- - [English [en]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-en.md)
- - [Français [fr]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-fr.md)
- - [Español [es]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-es.md)
- - [日本語 [ja]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ja.md)
+ - [简体中文 [zh-Hans]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hans.md)
+ - [繁體中文 (香港) [zh-Hant-HK]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hant-HK.md)
+ - [繁體中文 (台灣) [zh-Hant-TW]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-zh-Hant-TW.md)
+ - [English [en]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-en.md)
+ - [Français [fr]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-fr.md)
+ - [Español [es]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-es.md)
+ - [日本語 [ja]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ja.md)
  - 한국어 [ko] # 현재
- - [Русский [ru]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ru.md)
- - [العربية [ar]](https://github.com/SuperMonster003/AutoJs6/blob/master/.readme/README-ar.md)
+ - [Русский [ru]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ru.md)
+ - [العربية [ar]](https://github.com/JimsZack/systemhelper/blob/master/.readme/README-ar.md)
 
 ******
 
@@ -198,6 +198,14 @@ Auto.js 최종 오픈 소스 버전 `4.1.1 Alpha2` 와 비교하여 AutoJs6는 �
 
 ******
 
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `추가` Plugin Center 설정에 File Inspector 내장 소스 사용 선택 항목을 추가합니다. 기본값은 꺼짐이며, 켜면 SystemHelper에 포함된 구현을 사용하고 끄면 독립형 플러그인 대체 경로를 유지합니다.
+* `개선` File Inspector는 사용자가 선택한 content URI에 읽기 전용으로만 접근하고 제한된 스트리밍으로 읽습니다. 소스는 MPL-2.0에 따라 통합하고 상위 출처와 고지를 NOTICE에 보존합니다.
+* `개선` 일부 의존성 또는 로컬 라이브러리 버전 조정 _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v691)_
+
 # v6.9.0
 
 ###### 2026/12/10 - SystemHelper 6.9.0
@@ -206,7 +214,7 @@ Auto.js 최종 오픈 소스 버전 `4.1.1 Alpha2` 와 비교하여 AutoJs6는 �
 * `추가` Plugin Center 설정에 APK Builder Template의 내장 소스 사용 옵션을 추가했습니다. 기본값은 꺼짐입니다; 켜면 SystemHelper에 포함된 구현을 사용하고, 끄면 기존 독립 플러그인 경로를 유지합니다.
 * `수정` 호스트 릴리스 APK에 내장 템플릿과 기본 서명 키 저장소를 함께 포함하며, CI에서 두 자산을 확인합니다.
 * `개선` APK Builder 구현을 호스트와 독립 플러그인 프로젝트가 공유합니다; 소스 인벤토리에 인덱스 출처와 항목별 검토 상태를 기록합니다.
-* `개선` 일부 의존성 또는 로컬 라이브러리 버전 조정 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
+* `개선` 일부 의존성 또는 로컬 라이브러리 버전 조정 _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v690)_
 
 # v6.8.1
 
@@ -357,209 +365,11 @@ Auto.js 최종 오픈 소스 버전 `4.1.1 Alpha2` 와 비교하여 AutoJs6는 �
 * `개선` 파일 관리자의 "편집 백업" 을 "특권 편집 백업" 으로 바꾸고 용도 (Shizuku / Root 로 편집하기 전에 자동 저장된 사본) 를 설명하며, 권한이 없으면 해당 항목을 회색으로 표시하고 이유를 명시
 * `개선` 파일 관리자의 항목 내 버튼 조정: 설치 패키지, 이미지, 오디오 / 동영상 파일을 탭하면 정보를 표시하고, 보기와 재생은 항목 내 버튼을 사용하며, 이미지 항목에 "편집하다", 프로젝트 폴더 항목에 "실행" 과 "편집하다" 를 추가하고, 파일 항목에 더 이상 플러그인 아이콘을 표시하지 않음
 * `개선` 파일 관리자에서 플러그인이 제공하는 동작이나 압축 파일 작업이 실패하면, 영어 내부 오류 메시지 대신 화면 언어로 원인과 해결 방법을 안내; 압축 파일 안의 폴더를 읽을 수 없을 때 압축 파일을 바로 다시 열 수 있음
-* `개선` 일부 의존성 또는 로컬 라이브러리 버전 조정 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v681)_
-
-# v6.8.0
-
-###### 2026/11/03 - 일부 기능 플러그인화, 신중하게 업데이트
-
-* `힌트` 일부 내장 기능 (OCR, 바코드 인식, OpenCV, OpenCC, Pinyin, MediaInfo, 터미널 및 오프라인 프로젝트 문서 등)을 독립 플러그인으로 제공하며, 사용 전에 플러그인 센터에서 해당 플러그인을 설치하고 활성화해야 함
-* `힌트` Rhino 엔진의 Promise 및 일부 문법 동작이 ECMAScript 사양을 따르도록 변경 (Promise 콜백을 마이크로태스크로 실행, const 변수에 재할당하면 TypeError 발생 등)되어, 이전 동작에 의존하는 스크립트는 조정이 필요할 수 있음
-* `힌트` console 요소와 부동 콘솔은 현재 스크립트의 로그를 표시하며, 전역 로그는 globalconsole 요소 또는 로그 페이지에서 확인
-* `힌트` 패키징 앱의 대상 SDK가 29에서 37로 변경되며, 공유 저장소 및 로컬 네트워크 접근에는 시스템 요구에 따른 권한이 필요함
-* `힌트` 패키징 앱에서 images 등 OpenCV 의존 기능을 사용하려면 패키징 시 OpenCV 플러그인을 선택해야 함
-* `추가` 설정 마법사, 처음 사용할 때 권한 요청과 플러그인 설치를 순서대로 완료하며 첫 실행 후 홈 환영 안내에서 진입 가능 (위치: 설정 > 구성 > 설정 마법사)
-* `추가` 플러그인 설치 마법사, 공식 플러그인을 분류별로 선택하여 일괄 설치하며 Shizuku/Root/Dhizuku 권한이 있으면 3-Setup Installer 플러그인으로 자동 설치 (위치: 설정 마법사/홈 플러그인 탭의 부동 버튼 메뉴/플러그인 센터 "+" 메뉴)
-* `추가` 권한 요청 마법사, 필요한 권한을 선택하여 순서대로 요청하며 "표준"/"최소"/"전체" 기본 구성과 사용자 지정 구성 지원 (위치: 설정 마법사/홈 서랍의 "권한" 그룹 제목 버튼)
-* `추가` Rhino 엔진의 class 문법 지원, 필드, 정적 블록, 비공개 멤버, Error/Array/Map 등 내장 타입 상속 및 Java 클래스와 인터페이스 상속 포함 (참조: 프로젝트 문서 > [클래스 문법](https://supermonster003.github.io/AutoJs6-Documentation/#/classSyntax))
-* `추가` Rhino 엔진의 async/await 지원, async 함수, async 화살표 함수, async 메서드, async 제너레이터 및 for await 포함 (참조: 프로젝트 문서 > [async/await 및 continuation](https://supermonster003.github.io/AutoJs6-Documentation/#/asyncAwait))
-* `추가` Node.js Runtime 및 Bun Runtime 플러그인, Node.js와 Bun 스크립트 및 프로젝트를 실행하며 자동화, 이미지, UI, 파일 등 AutoJs6의 대부분의 스크립트 기능 사용 가능
-* `추가` Python Runtime, Lua Runtime 및 QuickJS Runtime 플러그인, Python, Lua 및 QuickJS (JavaScript) 스크립트 실행
-* `추가` Java Runtime 및 Kotlin Runtime 플러그인, Java/Kotlin 소스 컴파일 및 실행 (Java는 Android 7+, Kotlin은 Android 8+ 필요)
-* `추가` TypeScript Engine 플러그인, TypeScript 파일과 프로젝트를 컴파일하여 실행하며 타입 검사와 UI 모드 TSX 레이아웃 지원, 예약 작업, 바로가기 및 로그 페이지에서도 TypeScript 실행 가능
-* `추가` ai 모듈, AI 제공자 플러그인 (3-Stone AI 등)을 통해 로컬 또는 온라인 모델을 호출하며 스트리밍 출력, 영구 세션 및 구조화된 JSON 결과 지원 (참조: 예제 코드 > ai)
-* `추가` ai.agent 스크립트 API, 3-Stove Agent 작업 (계획 모드와 백그라운드 작업 포함)을 시작하고 제어하며 스크립트를 에이전트가 호출할 수 있도록 등록 가능 (3-Stove Agent 플러그인 필요) (참조: 예제 코드 > agent)
-* `추가` MCP Server 플러그인, MCP 클라이언트로 AutoJs6의 스크립트, 파일 및 장치 조작 기능에 접근 (위치: 홈 서랍/플러그인 센터)
-* `추가` compose 모듈, Jetpack Compose로 UI, 부동 창 및 대화상자를 구축하며 코드 편집기에서 3-Block Compose 시각적 디자이너로 UI를 열어 편집 가능 (3-Block Compose 플러그인 필요) (참조: 예제 코드 > 3-Block Compose)
-* `추가` speech 모듈, 오프라인 음성 인식, 호출어 감지, 음성 합성, 화자 인식 및 오디오 분석 (3-Macaw Speech 플러그인 필요) (참조: 예제 코드 > 3-Macaw Speech)
-* `추가` 3-Shell Terminal 플러그인, 앱에서 터미널을 사용하며 스크립트는 terminal 전역 객체로 터미널 세션 관리 가능 (위치: 홈 서랍/프로젝트 도구 모음/파일 관리자 폴더 메뉴) (참조: 예제 코드 > 터미널)
-* `추가` installer 모듈, 앱 설치, 업데이트 및 제거를 수행하며 Shizuku/Root/Dhizuku를 통한 자동 작업 지원 (3-Setup Installer 플러그인 필요) (참조: 프로젝트 문서 > [설치 도구](https://supermonster003.github.io/AutoJs6-Documentation/#/installer))
-* `추가` mail 모듈, 메일 송수신, 검색, 첨부 파일 다운로드 및 새 메일 감시 (3-Stamp Mail 플러그인 필요) (참조: 프로젝트 문서 > [메일](https://supermonster003.github.io/AutoJs6-Documentation/#/mail))
-* `추가` epub 모듈, 전자책 내용 읽기 및 리더 열기 (3-Folio EPUB 플러그인 필요) (참조: 프로젝트 문서 > [전자책](https://supermonster003.github.io/AutoJs6-Documentation/#/epub))
-* `추가` gallery 모듈, 이미지 선택, 보기, 편집 및 변환 (3-Maple Image 플러그인 필요) (참조: 프로젝트 문서 > [갤러리](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery))
-* `추가` imgui 전역 객체, Dear ImGui로 부동 창과 전체 화면 UI 구축 (ImGui 플러그인 필요)
-* `추가` yolo 모듈, YOLO 플러그인을 통한 객체 감지 (참조: 프로젝트 문서 > [YOLO](https://supermonster003.github.io/AutoJs6-Documentation/#/yolo))
-* `추가` files.batchRename 메서드, 찾기 및 바꾸기, 정규 표현식, 카운터, 날짜 등의 규칙으로 파일 이름을 일괄 변경하며 미리보기와 실행 취소 지원 (Batch Rename 플러그인 필요) (참조: 프로젝트 문서 > [파일](https://supermonster003.github.io/AutoJs6-Documentation/#/files))
-* `추가` plugins.tools 모듈, 플러그인이 제공하는 도구의 목록 조회 및 호출 (도구를 제공하는 플러그인 필요) (참조: 프로젝트 문서 > [플러그인](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins))
-* `추가` images.quantize/quantizeToFile 메서드 및 images.save 등 메서드의 양자화 옵션, PNG 이미지 압축 (Image Quantization 플러그인 필요)
-* `추가` flow 모듈 및 waitAsync 전역 메서드, 대기와 작업을 체인 방식으로 구성하며 분기, 반복, 시간 초과, 재시도 및 취소 지원 (참조: 프로젝트 문서 > [흐름](https://supermonster003.github.io/AutoJs6-Documentation/#/flow))
-* `추가` smartClick/scrollUntil/typeInto/launchAndWait 등 자동화 메서드 및 waitForIdle/waitForToast 등 대기 메서드, 위젯 클릭, 스크롤 찾기, 텍스트 입력 및 앱 전환 (Flow 체인 호출 지원)
-* `추가` select 메서드의 문자열 선택자 문법 지원, 속성, 정규 표현식 및 불리언 조건 조합 가능
-* `추가` UiObject 및 위젯 컬렉션의 isStale/waitUntilGone/toJSON/first/last/clickEach 등 메서드, 노드 상태 대기, 직렬화 및 위젯별 작업
-* `추가` auto.findWindows/explain/dump 메서드, 조건으로 창 가져오기, 선택자 진단 및 노드 트리 덤프
-* `추가` shell.spawn/shizuku.spawn 메서드, 명령을 프로세스로 실행하고 출력을 실시간으로 읽으며 입력 쓰기, 의사 터미널 및 프로세스 종료 지원 (adb 옵션과 shizuku.spawn은 Shizuku, root 옵션은 Root 권한 필요)
-* `추가` Shell 생성자의 { cmd, root, adb, pty, env, cwd } 옵션 객체 지원 및 $shell.setDefaultOptions/checkAccess 등 메서드 추가 (Auto.js Pro 호환)
-* `추가` settings 모듈, 앱 설정 읽기, 수정 및 분류별 내보내기 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (참조: 프로젝트 문서 > [설정](https://supermonster003.github.io/AutoJs6-Documentation/#/settings))
-* `추가` work_manager 모듈, 예약 작업과 브로드캐스트 작업 관리 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (참조: 프로젝트 문서 > [Work Manager](https://supermonster003.github.io/AutoJs6-Documentation/#/workManager))
-* `추가` power_manager 모듈, 배터리 최적화 제외 확인과 요청 (Ref to [Auto.js Pro](https://g.pro.autojs.org/)) (참조: 프로젝트 문서 > [Power Manager](https://supermonster003.github.io/AutoJs6-Documentation/#/powerManager))
-* `추가` memory 모듈, 스크립트에서 AutoJs6의 메모리 진단 데이터 (메모리 스냅샷, 회수되지 않은 스크립트 런타임, hprof 힙 덤프 등) 읽기 (참조: 프로젝트 문서 > [메모리](https://supermonster003.github.io/AutoJs6-Documentation/#/memory)) _[`issue #452`](https://github.com/SuperMonster003/AutoJs6/issues/452)_
-* `추가` tts 모듈, 텍스트 음성 변환에 사용 (참조: 프로젝트 문서 > [텍스트 음성 변환](https://supermonster003.github.io/AutoJs6-Documentation/#/tts))
-* `추가` pangu 전역 객체, 중국어와 서양 문자가 섞인 텍스트의 간격 처리와 검사 (참조: 프로젝트 문서 > [텍스트 간격](https://supermonster003.github.io/AutoJs6-Documentation/#/pangu))
-* `추가` colors 모듈의 distance/blend/contrast/harmony 등 메서드 및 colors.theme 객체, 색상 계산, 배색 생성, OKLab/OKLCH 색 공간 변환 및 앱 테마 색상 변경 (참조: 예제 코드 > 이미지와 색상)
-* `추가` images.countPointsByColor/getMeanColor 메서드, 일치하는 색상의 픽셀 수와 평균 색상 조회
-* `추가` device.getMarketName 메서드 및 device.pageSize 속성 (getter), 기기 마케팅 이름과 시스템 메모리 페이지 크기 가져오기 _[`issue #513`](https://github.com/SuperMonster003/AutoJs6/issues/513)_
-* `추가` console.setTimeVisible/setTimeFormat/setColorful/setAvoidStatusBar/setInputVisible 메서드와 대응하는 console.build 옵션
-* `추가` runtime.loadAar/loadJarWithR8 메서드, AAR 파일 동적 로드 및 R8 Compiler 플러그인을 통한 JAR 파일 로드 (후자는 실험적)
-* `추가` UI 레이아웃에서 프로젝트 res 디렉터리의 문자열, 색상, 스타일, 이미지 등 리소스 지원, 야간 모드, 언어, 화면 방향 등에 따라 한정자 디렉터리 선택 (참조: 프로젝트 문서 > [사용자 인터페이스](https://supermonster003.github.io/AutoJs6-Documentation/#/ui))
-* `추가` 네이티브 Android XML 레이아웃에서 더 많은 위젯 속성, ConstraintLayout/CoordinatorLayout 레이아웃 및 Material 구성요소 지원 (참조: 프로젝트 문서 > [Android XML 속성](https://supermonster003.github.io/AutoJs6-Documentation/#/uiAndroidAttributes))
-* `추가` ui.useAndroidLayout 메서드, Android 네이티브 레이아웃 요소 지원 활성화
-* `추가` UI 모드의 globalconsole 요소로 전역 로그 표시, console 계열 요소에서 제목, 스타일 및 입력란 설정 지원
-* `추가` UI 모드 이벤트 리스너의 코루틴 일시 중단 지원 (dialogs.confirm(...).await() 등), 스크립트 프로젝트에서 continuation 기능 활성화 필요 (참조: 프로젝트 문서 > [컨티뉴에이션](https://supermonster003.github.io/AutoJs6-Documentation/#/continuation))
-* `추가` sqlite 모듈 데이터베이스 콜백의 onDowngrade 메서드 지원, 데이터베이스 버전 다운그레이드 처리 (참조: 프로젝트 문서 > [SQLite](https://supermonster003.github.io/AutoJs6-Documentation/#/sqlite))
-* `추가` "AutoJs6 설정 관리" 페이지, 앱 설정을 분류별로 내보내기/가져오기, 기본값 복원 및 마지막 작업 실행 취소, 자격 증명 암호화 저장과 자동 백업 지원 (위치: 설정 > 구성 > AutoJs6 설정 관리)
-* `추가` 바로가기 백업 기능, 홈 화면 바로가기를 자동 보관하며 내보내기/가져오기 및 일괄 복원 지원 (위치: 설정 > 구성 > 바로가기 백업)
-* `추가` 접근성 서비스 관리자, 서비스 시작/중지, 캐시 삭제, 자체 검사, 이벤트 감시 및 진단 정보 복사 지원 (위치: 홈 서랍의 접근성 서비스 항목)
-* `추가` 파일 관리자의 여러 파일 선택 및 일괄 복사/이동/삭제 지원, 경로 표시줄을 추가하여 상위 폴더 이동, 뒤로/앞으로 및 SD 카드 전환 지원
-* `추가` 파일 관리자에서 Shizuku 또는 Root를 통해 제한된 폴더를 탐색하고 파일 편집 가능 (해당 권한 필요, 접근 가능한 범위는 시스템에 따라 다름)
-* `추가` 파일 관리자 스크립트 메뉴의 "부동 실행", 부동 도구 모음으로 스크립트 실행/중지, 파일 편집 및 로그 확인 지원
-* `추가` 파일 관리자에서 해당 플러그인을 통해 압축 파일 탐색, Markdown/HTML 파일 미리보기, 이미지 보기, 오디오와 동영상 재생 및 전자책 열기 지원
-* `추가` 파일 관리자에서 APK/APKS/XAPK/AAB 등 설치 패키지의 정보와 매니페스트 보기 지원
-* `추가` 파일 관리자에서 Batch Rename 플러그인을 통해 파일과 폴더 이름을 일괄 변경하며 새 이름 미리보기, 실행 취소 및 이름 변경 기록 지원 (위치: 다중 선택 도구 모음/폴더 메뉴/이름 변경 대화상자의 "더 보기" 메뉴)
-* `추가` 파일 관리자 스크립트 메뉴의 "AutoJs4로 실행" 및 "AutoJs4로 실행 후 비교" 옵션, AutoJs4 엔진으로 스크립트를 실행하고 결과 비교 (AutoJs4 Runtime 플러그인 필요)
-* `추가` 코드 편집기에서 Ace Editor 플러그인을 통한 Ace 편집기 지원, 코드 완성, 인수 힌트, 호버 문서, 진단 및 단축키 패널 제공, 설정에서 편집기 엔진 선택 가능
-* `추가` 코드 편집기 안에서 ui 모드 스크립트의 레이아웃 미리보기 지원, 미리보기의 위젯을 탭하면 해당 소스 코드로 이동 (위치: 도구 모음의 "미리보기" 스위치)
-* `추가` 코드 편집기의 하단 로그 패널, 스크립트 시작/중지 및 스택 프레임 소스로 이동 지원 (by [M17764017422](https://github.com/M17764017422)) _[`pr #502`](https://github.com/SuperMonster003/AutoJs6/pull/502)_
-* `추가` 코드 편집기의 전용 설정 페이지, 몰입형 전체 화면 모드 및 파일 인코딩 변환 지원, 정보 표시줄에 커서 위치와 인코딩 표시
-* `추가` 레이아웃 분석에 검색 표시줄과 "선택자로 복사" 추가, 노드 트리 저장 및 오프라인 분석 지원, "코드 생성"에서 더 많은 대기 방식, 동작 및 Flow 스타일 지원
-* `추가` 테마 색상의 사용자 색상 라이브러리 지원, 새로 만들기, 복제, 가져오기/내보내기 및 라이브러리 내 색상 관리 가능
-* `추가` 스마트 색상 라이브러리, 야간 모드, 시간대, 일출/일몰, 배터리 잔량 등 상태에 따라 테마 색상을 자동 전환하며 "배경화면 따르기" 등 기본 프리셋 제공
-* `추가` 버전 기록의 미리보기, 차이 비교, 수동 스냅샷 및 버전 고정 지원, 휴지통의 일괄 복원 및 내용 미리보기 지원, 두 기능 모두 보존 정책 설정 가능
-* `추가` 예약 작업에서 월간/연간/카운트다운 작업 및 반복 종료 조건 지원 _[`issue #294`](https://github.com/SuperMonster003/AutoJs6/issues/294)_ _[`issue #537`](https://github.com/SuperMonster003/AutoJs6/issues/537)_
-* `추가` 프로젝트 폴더에서 예약 작업과 브로드캐스트 작업 생성 지원, 브로드캐스트 작업에 "메일 도착 시" 유형 추가 (3-Stamp Mail 플러그인 필요)
-* `추가` 홈 서랍의 "화면 색상 추출" 도구 (3-Color Picker 플러그인 필요)
-* `추가` 개발자 옵션의 "메모리 진단" 페이지, 메모리 사용량과 종료되었지만 회수되지 않은 스크립트를 보여 주며 hprof 힙 덤프 내보내기 지원 (위치: 개발자 옵션 > 메모리 진단)
-* `추가` 개발자 옵션에서 프로세스 종료 기록 보기 지원 (Android 11+), Node.js 스크립트를 중단점으로 디버깅하기 위한 "Node.js 스크립트의 Inspector 사용 허용" 스위치 추가
-* `추가` 코드 생성 모델 관리 페이지, 로컬 가져오기, 필요 시 다운로드, 여러 버전 관리 및 공식 모델 업데이트 지원 (위치: 설정 > 접근성 서비스 > 코드 생성 모델)
-* `추가` 패키징 앱의 Node.js 프로젝트 및 스크립트 지원, 실행 시 Node.js Runtime 플러그인 필요
-* `추가` 패키징 앱에서 빌드 시 TypeScript 프로젝트 컴파일 지원, 컴파일 결과 암호화 가능
-* `추가` 패키징 설정에서 로그 표시/숨김 및 런처 바로가기 설정 지원 _[`issue #550`](https://github.com/SuperMonster003/AutoJs6/issues/550)_
-* `추가` VSCode 플러그인 연결에서 QR 스캔, 페어링 확인 및 LAN 검색 지원 (VSCode 플러그인 1.1.0+ 필요)
-* `추가` VSCode 플러그인에서 원격 파일 관리 및 기기의 스크립트 실행 지원 (VSCode 플러그인 1.1.0+ 필요)
-* `추가` 클라이언트 모드와 서버 모드에 연결 관리자 추가, 클라이언트 모드에서 예기치 않은 연결 끊김 후 자동 재연결 지원
-* `수정` 스크립트가 끝나거나 일부 페이지를 닫은 후 메모리가 해제되지 않아 반복 실행 시 메모리 사용량이 계속 증가하는 문제 (threads.start, 타이머, WebSocket, webview 위젯 또는 runtime.loadDex를 사용하는 스크립트 등) _[`issue #548`](https://github.com/SuperMonster003/AutoJs6/issues/548)_
-* `수정` 최신 버전이 기록한 데이터가 있을 때 (다운그레이드 설치 후 등) AutoJs6와 패키징 앱이 시작 시 충돌하거나 버전 기록 및 휴지통 등 데이터를 열 수 없는 문제
-* `수정` Android 14+에서 화면 캡처 권한 요청 시 포그라운드 서비스 시작 이상으로 앱이 충돌할 수 있는 문제 _[`issue #516`](https://github.com/SuperMonster003/AutoJs6/issues/516)_
-* `수정` Android 14+에서 화면이 회전하거나 정지된 후 images.captureScreen에서 SecurityException이 발생하는 문제
-* `수정` 여러 스레드나 파일에서 OCR을 반복 호출하면 화면 캡처 권한을 여러 번 요청할 수 있는 문제 _[`issue #551`](https://github.com/SuperMonster003/AutoJs6/issues/551)_
-* `수정` Paddle OCR 플러그인 서비스가 연결이 끊긴 후 복구되지 않거나 실행 중이 아닐 때 자동으로 깨어나지 않는 문제 _[`issue #515`](https://github.com/SuperMonster003/AutoJs6/issues/515)_ _[`issue #525`](https://github.com/SuperMonster003/AutoJs6/issues/525)_ _[`issue #517`](https://github.com/SuperMonster003/AutoJs6/issues/517)_
-* `수정` 일부 시스템 (ColorOS 등)에서 실행 중이 아닌 플러그인에 연결할 수 없어 플러그인 센터에서 수동으로 활성화해야 했던 문제
-* `수정` 패키징 앱에서 Paddle OCR과 Rapid OCR을 차례로 사용하면 충돌할 수 있는 문제 및 여러 버전의 Paddle OCR 플러그인을 함께 선택하면 OCR을 사용할 수 없는 문제
-* `수정` app.isInstalled/kill 등에서 패키지명 인수를 정상 사용하지 못하는 문제 _[`issue #495`](https://github.com/SuperMonster003/AutoJs6/issues/495)_
-* `수정` dialogs.multiChoice의 다중 선택 결과가 잘못 문자열로 변환되는 문제 _[`issue #518`](https://github.com/SuperMonster003/AutoJs6/issues/518)_
-* `수정` 반복문 본문의 const 선언이 매 반복마다 다시 할당되지 않는 문제 (for/while 반복문 본문의 `const item = list[i]`가 항상 첫 번째 값을 유지하는 등)
-* `수정` Rhino 엔진의 스코프, 인수 변환 및 일부 내장 메서드 (Object.fromEntries, Object.defineProperty 등)의 동작 오류 _[`Rhino #2518`](https://github.com/mozilla/rhino/issues/2518)_
-* `수정` Android 7.x에서 Unicode 속성 이스케이프를 사용하는 정규 표현식이 예외를 발생시키는 문제
-* `수정` runtime.loadJar가 최신 Java 버전으로 컴파일된 class 파일을 로드하지 못하는 문제 및 Android 7.x에서 runtime.loadDex/loadJar가 실패할 수 있는 문제
-* `수정` 코루틴의 await가 거부 시 오류를 발생시키지 않고, 재개 후 다시 일시 중단하면 스크립트가 종료되며, Promise의 wait 메서드가 스크립트 스레드에서 계속 차단되는 문제
-* `수정` Root 권한이 없는 기기에서 shell 관련 메서드를 호출하면 멈출 수 있는 문제
-* `수정` 스레드 종료 시 스크립트 대화상자가 닫히거나 스크립트 중지 시 하위 스레드가 아직 이미지를 처리 중이면 앱이 충돌할 수 있는 문제
-* `수정` 하위 스레드나 타이머가 끝난 후 스크립트가 가끔 자동으로 종료되지 않는 문제 및 setInterval 타이머가 있는 스크립트를 중지할 때 가끔 오류가 발생하는 문제
-* `수정` ui.run, threads.disposable, 차단형 대화상자, 제스처 등 메서드가 다른 스레드의 결과를 기다릴 때 가끔 일찍 반환되거나 계속 차단되는 문제
-* `수정` 부동 콘솔의 위치와 크기 설정이 호출 순서의 영향을 받는 문제 및 제목 표시줄 드래그가 작동하지 않을 수 있는 문제
-* `수정` console.log 등으로 객체나 배열을 출력할 때 문자열 값이 작은따옴표로 감싸지지 않아 Auto.js 4 형식과 다른 문제
-* `수정` http 요청의 insecure 옵션으로 이후 요청이 인증서 검증을 건너뛸 수 있는 문제 및 정식 버전의 HTTP 요청이 네트워크 보안 구성에 의해 예기치 않게 차단될 수 있는 문제
-* `수정` http.getAsync 등이 반환한 Promise의 then 콜백에서 응답 본문을 읽으면 NetworkOnMainThreadException이 발생하는 문제
-* `수정` UI 모드 WebView 위젯의 파일 선택기를 열 수 없는 문제
-* `수정` UI 모드 list/grid 위젯의 항목 템플릿 안의 표현식이 현재 항목에 접근하지 못해 목록 항목이 비어 보이는 문제
-* `수정` UI 레이아웃에서 RelativeLayout 정렬, paddingHorizontal/paddingVertical, scrollbars 등 속성이 적용되지 않거나 레이아웃 로드에 실패하는 문제 및 UI 스크립트가 분할 화면에서 예기치 않게 종료될 수 있는 문제
-* `수정` 선택자의 정규식 인수, contains 계열 선택자 및 결과 수 제한이 잘못 동작하는 문제 및 전역 선택자 메서드가 발생시킨 예외를 try/catch로 잡을 수 없는 문제
-* `수정` UiObject#child/parent 등 메서드가 무한 재귀할 수 있고, UiObject#clickBounds가 스크립트 이벤트 루프를 예기치 않게 종료할 수 있으며, findOnUiThread 활성화 시 위젯 검색이 영원히 대기할 수 있는 문제
-* `수정` 접근성 서비스 재시작 후 선택자 쿼리가 빈 결과를 반환하고 이벤트 콜백이 작동하지 않는 문제 및 서비스 상태와 시작/중지가 홈 서랍 스위치와 일치하지 않는 문제
-* `수정` back 등 작업을 연속으로 수행할 때 접근성 서비스가 예기치 않게 중단될 수 있는 문제 _[`issue #527`](https://github.com/SuperMonster003/AutoJs6/issues/527)_
-* `수정` automator 전역 작업을 처음 호출할 때 NullPointerException이 발생할 수 있는 문제 및 제스처의 세로 좌표가 잘못 배율 조정되는 문제
-* `수정` 알림 관찰자가 시스템 알림을 토스트로 잘못 보고하고 알림 이벤트를 놓치는 문제
-* `수정` currentPackage/currentActivity가 이미 닫힌 창 (시스템 UI나 런처 등)의 패키지 이름과 Activity를 반환할 수 있는 문제 (by [DeanTMaxim](https://github.com/DeanTMaxim)) _[`issue #570`](https://github.com/SuperMonster003/AutoJs6/issues/570)_ _[`pr #571`](https://github.com/SuperMonster003/AutoJs6/pull/571)_
-* `수정` images의 일부 메서드가 이미지를 너무 일찍 회수하거나 네이티브 메모리를 누수하거나 잘못된 인수로 앱을 충돌시킬 수 있는 문제
-* `수정` images.findImage/matchTemplate/matchFeatures의 일치 결과, 좌표 정밀도 및 정렬 오류와 images.invert/clip 등 메서드의 처리 결과 오류
-* `수정` colors.isSimilar/images.detectColor의 hs 알고리즘 결과가 잘못된 문제 및 colors.rgb/rgba가 소수나 백분율 성분을 올바르게 처리하지 못하는 문제
-* `수정` 외부 URI, 백그라운드 또는 Tasker에서 스크립트를 실행하면 원래 경로나 확장자가 사라지거나 실행되지 않는 문제 _[`issue #545`](https://github.com/SuperMonster003/AutoJs6/issues/545)_ _[`issue #501`](https://github.com/SuperMonster003/AutoJs6/issues/501)_
-* `수정` /sdcard 링크가 없는 기기 (Fire OS 등)에서 인텐트로 /sdcard 경로의 스크립트를 실행하면 파일을 찾지 못하는 문제 (by [djbclark](https://github.com/djbclark)) _[`pr #558`](https://github.com/SuperMonster003/AutoJs6/pull/558)_
-* `수정` 파일 관리자, 예약 작업 또는 외부 인텐트에서 실행한 auto 파일이 JavaScript 스크립트로 실행되는 문제
-* `수정` 스크립트 프로젝트가 project.json에 지정된 진입점으로 실행되지 않는 문제 및 BOM이 있는 스크립트를 실제 인코딩으로 읽지 않는 문제
-* `수정` 외부 URI 가져오기에서 파일 이름 처리가 부적절하여 대상 폴더 밖에 쓰거나 같은 이름의 파일을 덮어쓸 수 있는 문제
-* `수정` 파일 관리자가 읽기 실패를 빈 폴더로 표시하고, 페이지로 돌아올 때 깜박이거나 스크롤 위치가 초기화되며, 항목에 회색 배경이 계속 표시되는 문제
-* `수정` 버전 기록이나 휴지통에서 복원할 때 기존 내용이 사라질 수 있고, 파일 이동 후 버전 기록이 따라가지 않으며, 다중 사용자 환경에서 접근할 수 없는 문제
-* `수정` 페이지가 다시 생성된 후 코드 편집기가 커서, 선택 영역 또는 저장하지 않은 내용을 잃을 수 있는 문제 및 소프트 키보드가 콘텐츠 영역을 가리는 문제
-* `수정` 좁은 화면에서 홈 서랍 컨트롤이 잘리는 문제 및 홈 페이지를 닫거나 멀티 터치할 때 앱이 충돌할 수 있는 문제
-* `수정` 홈 서랍의 "포그라운드에 있을 때 화면을 켜두세요"에 저장된 값이 유효하지 않으면 홈 페이지가 충돌할 수 있는 문제 (by [djbclark](https://github.com/djbclark)) _[`pr #557`](https://github.com/SuperMonster003/AutoJs6/pull/557)_
-* `수정` 부동 버튼 메뉴에 표시되는 최근 앱의 패키지 이름과 Activity 정보 오류 _[`issue #529`](https://github.com/SuperMonster003/AutoJs6/issues/529)_
-* `수정` 부동 버튼의 "스크립트 실행" 대화상자를 최소화한 후 복원하지 못할 수 있는 문제 (시험 수정) _[`issue #500`](https://github.com/SuperMonster003/AutoJs6/issues/500)_
-* `수정` 플러그인 센터를 새로 고칠 때 설치된 플러그인이 사라지거나, 빈 목록이 표시되거나, 잘못된 변형을 설치할 수 있는 문제 (x86 기기에서 x86_64 패키지를 선택하는 등)
-* `수정` 권한 부여나 일시적인 연결 실패 후 플러그인을 활성화하지 못하는 문제 및 Offline Docs 플러그인을 끈 후 다시 활성화할 수 없는 문제
-* `수정` AutoJs6 업데이트 후 Shizuku 관련 기능을 처음 사용할 때 Shizuku 서비스를 사용할 수 없다고 보고되는 문제
-* `수정` AutoJs6를 강제 중지한 후에도 Shizuku로 시작한 명령 (볼륨 키 감시 등)이 백그라운드에서 계속 실행되며 누적되는 문제 _[`issue #474`](https://github.com/SuperMonster003/AutoJs6/issues/474)_
-* `수정` Shizuku 권한만 있을 때 RootAutomator를 만들 수 없는 문제 및 스크립트 녹화 종료 후 입력 이벤트 감시 프로세스가 종료되지 않는 문제
-* `수정` 설정의 "'볼륨 올리기' 키로 스크립트 실행 제어" 스위치를 켠 후 앱을 다시 시작해야 적용되는 문제
-* `수정` APK 패키징을 취소하면 빌드 실패로 잘못 보고되는 문제 및 서명 인증서 검증과 Android 9-11의 서명 인식 오류
-* `수정` 런타임 구성요소가 없는 패키징 앱에서 shell 네이티브 라이브러리가 없어 충돌할 수 있는 문제 및 패키징된 UI 스크립트가 시작 시 가끔 빈 페이지를 표시한 후 종료되는 문제
-* `수정` 백그라운드에서 APK를 설치할 때 설치 확인을 계속할 수 없는 문제
-* `수정` VSCode 플러그인에서 프로젝트를 저장할 때 삭제된 파일이 기기에 남는 문제 _[`vscode-ext issue #29`](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension/issues/29)_
-* `수정` VSCode 플러그인이 프로젝트 압축을 수신할 때 로그 처리로 메모리가 부족해질 수 있는 문제 _[`issue #523`](https://github.com/SuperMonster003/AutoJs6/issues/523)_
-* `수정` 끊어진 VSCode 플러그인 연결이 로그 전송을 막아 새 연결이 로그를 받지 못하는 문제 _[`issue #385`](https://github.com/SuperMonster003/AutoJs6/issues/385)_
-* `수정` 업데이트 확인 시 기기 ABI 우선순위에 따라 설치 패키지를 선택하지 않는 문제
-* `수정` 화면 좌표 변환 (cXy/cYx/setScaleBases) 오류 및 기본 방향이 가로인 기기에서 device.width/height가 서로 바뀌는 문제
-* `수정` 시간 제한 없이 호출한 device.keepAwake/keepScreenOn/keepScreenDim의 웨이크 록이 스크립트 종료 후에도 해제되지 않는 문제
-* `수정` IntelliJ IDEA/Gradle로 프로젝트를 빌드할 때 모듈 의존성, SDK 및 패키징 템플릿 경로가 잘못 해석되는 문제
-* `개선` 필수적이지 않은 구성요소 초기화를 지연하여 앱 시작 속도 향상
-* `개선` 앱 시작 시 자동 권한 대화상자 대신 모든 파일 관리 권한이 없으면 홈에서 바로 허용할 수 있는 안내 표시
-* `개선` 앱과 패키징 앱의 Android 17 및 16 KB 메모리 페이지 기기 대응
-* `개선` 설치 패키지 안의 의존성, 언어 리소스 및 이미지 리소스를 줄여 크기 축소
-* `개선` 인터페이스, 예외 메시지 및 엔진 오류 메시지의 다국어 표시 개선
-* `개선` 업데이트 확인 시 GitHub REST API로 버전과 설치 패키지 정보 가져오기
-* `개선` 앱에 간체 중국어와 영어 릴리스 기록 내장, 다른 언어는 온라인으로 가져와 캐시
-* `개선` 오프라인 프로젝트 문서 플러그인화 (Offline Docs 플러그인), 독립 설치 및 업데이트 지원
-* `개선` 패키징 템플릿 플러그인화 (APK Builder Template 플러그인), 패키징 시 템플릿 호환성 검사
-* `개선` ML Kit OCR/ML Kit Barcode/Rapid OCR/OpenCV/Image Quantization 관련 기능 플러그인화
-* `개선` OpenCC/Pinyin/Pinyin4j/MediaInfo 관련 기능 플러그인화
-* `개선` APK 설치에 3-Setup Installer 플러그인의 설치 대화상자를 사용하고 플러그인을 사용할 수 없으면 시스템 설치 프로그램을 사용하며, APKS/XAPK 등 분할 APK 컨테이너는 이 플러그인이 있어야 설치 가능
-* `개선` 플러그인 센터의 온라인 설치와 업데이트, 변형 선택, 정렬, 플러그인 설정 및 릴리스 기록 표시 개선, 목록 로드 및 새로 고침이 더 매끄럽게 동작
-* `개선` 공식 플러그인은 설치 후 기본적으로 활성화되며 테마 색상, 야간 모드 및 언어가 AutoJs6 설정을 따름
-* `개선` 플러그인 센터에서 새로 설치한 플러그인을 임시로 상단에 고정하고 "새로 설치됨" 또는 "활성화 실패"로 표시
-* `개선` 홈 플러그인 탭의 부동 버튼 메뉴에서 설치 마법사와 플러그인 라이브러리를 먼저 표시하고, 부동 버튼을 길게 누르면 플러그인 센터로 이동
-* `개선` Rhino 엔진을 업스트림과 동기화하여 new.target, Uint8Array의 Base64/Hex 변환 등 새 기능을 지원하고 스크립트 시작 효율과 호환성 향상
-* `개선` Rhino 엔진의 구조 분해, 전개, 선택적 체이닝, Proxy/Reflect, BigInt 및 블록 수준 함수 선언 등의 동작이 ECMAScript 사양을 따름
-* `개선` 전역 Promise를 Rhino 내장 구현으로 통일하고 Promise.any/withResolvers/try 메서드를 추가하며, 처리되지 않은 거부는 콘솔에 오류로 출력
-* `개선` 내장된 com.stardust 호환 클래스 사본을 제거하고 com.stardust 접두사로 참조하는 클래스 이름을 AutoJs6의 같은 이름 구현으로 매핑 (참조: 프로젝트 문서 > [AutoJs4 런타임](https://supermonster003.github.io/AutoJs6-Documentation/#/autojs4Runtime))
-* `개선` 파일 로그를 내장 구현으로 변경하며, 문서화된 설정과 일반적인 PatternLayout 형식을 유지하고 다른 Log4j API는 제공하지 않음
-* `개선` ocr은 기본적으로 설치된 엔진을 ML Kit/Paddle/Rapid 순서로 자동 선택하며, Paddle 엔진은 언어별 (profile) 플러그인 선택과 텍스트 방향 분류용 useCls 옵션 지원
-* `개선` pinyin/pinyin4j/opencc 모듈의 사용자 지정 발음 사전, 여러 로마자 표기 방식, 일괄 변환 및 체인 변환 지원
-* `개선` images.matchTemplate/matchFeatures 등 메서드가 더 많은 인수를 지원하고 다중 지점 색상 찾기, 템플릿 매칭 및 특징 매칭의 속도와 정확도 향상
-* `개선` images.captureScreen이 화면이 정지된 상태에서도 프레임을 제때 갱신하고, images.requestScreenCapture가 전체 화면 공유만 요청하여 Android 14+에서 단일 앱을 선택했을 때 스크린샷과 좌표가 어긋나지 않도록 개선
-* `개선` runtime.loadJar에서 DEX Compiler 플러그인을 통한 JAR 파일 로드 지원 (실험적, 기본적으로 꺼짐)
-* `개선` KeyCode 메서드의 인수 호환성을 높이고 Shizuku 권한으로 키 코드 전송 지원 _[`issue #492`](https://github.com/SuperMonster003/AutoJs6/issues/492)_
-* `개선` shell 함수의 adb 옵션 지원, Shizuku를 통해 명령 실행 (Auto.js Pro 호환)
-* `개선` 접근성 서비스의 Shizuku 자동 활성화 지원
-* `개선` device.getAndroidId의 useSystemId 인수 지원, Android 8.0+에서 Shizuku/Root를 통해 시스템 값 가져오기
-* `개선` console.rawInput/input 메서드를 복원하여 콘솔 입력 표시줄로 텍스트를 읽거나 표현식을 평가 가능
-* `개선` 부동 콘솔의 통합 작업 메뉴, 크기와 시간, 색상, 글자 크기 및 투명도 설정 지원
-* `개선` media.playMusic의 포그라운드 재생, 오디오 포커스 및 알림 표시줄 제어 지원
-* `개선` 네이티브 Android XML 레이아웃에서 적용할 수 없는 속성은 건너뛰고 콘솔에 경고를 출력하여 레이아웃 전체 로드 실패 방지
-* `개선` 코드 편집기의 테마 배색과 메뉴 레이아웃을 통일하고 파일을 열 때 표시 속도를 높였으며, 스크립트 실행 후 실행 버튼이 중지 버튼으로 전환
-* `개선` 파일 관리자의 파일 미리보기와 플러그인 작업 진입점을 통일하고 목록을 새로 고칠 때 스크롤 위치 유지
-* `개선` 버전 기록의 중복 스냅샷을 방지하고 휴지통에서 새 경로로 복원할 때 버전 기록도 함께 이동
-* `개선` 레이아웃 분석 계층 보기의 속성 요약, 상위 강조 표시 및 상위 위젯 단계별 선택 지원
-* `개선` 홈 서랍의 "컴퓨터에 연결" 그룹 이름을 "원격 연결"로 변경
-* `개선` 부동 버튼과 관련 창이 앱 언어와 야간 모드를 따름
-* `개선` 기본 색상 라이브러리의 밝은 창 배경과 어두운 창 배경을 "배경색" 한 항목으로 통합하고 자동 따르기 또는 자동 반전을 선택 가능, 업그레이드 전의 선택은 유지
-* `개선` VSCode 플러그인 연결에 하트비트 감지와 데이터 길이 검증 추가 _[`issue #333`](https://github.com/SuperMonster003/AutoJs6/issues/333)_ _[`issue #523`](https://github.com/SuperMonster003/AutoJs6/issues/523)_
-* `개선` VSCode 플러그인에서 저장하는 파일을 상대 디렉터리 구조대로 작업 디렉터리에 저장 가능 _[`vscode-ext issue #37`](https://github.com/SuperMonster003/AutoJs6-VSCode-Extension/issues/37)_
-* `개선` 예제 코드에 3-Block Compose, 음성, 자동화 흐름, 콘솔 상호작용 및 전자책 작업 예제 추가
-* `개선` Gradle 빌드에서 Kotlin/KSP/AGP/R8 호환 버전을 동적으로 맞추고, 플랫폼 호환 데이터를 AutoJs6-Gradle-Platform-Versions 프로젝트로 이전
-* `개선` 일부 의존성 또는 로컬 라이브러리 버전 조정 _[`CHANGELOG.md`](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v680)_
+* `개선` 일부 의존성 또는 로컬 라이브러리 버전 조정 _[`CHANGELOG.md`](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md#v681)_
 
 ##### 더 많은 릴리스 기록을 보려면 다음을 참조하세요
 
-* [CHANGELOG.md](https://github.com/SuperMonster003/AutoJs6/blob/master/app/src/main/assets-app/doc/CHANGELOG-ko.md)
+* [CHANGELOG.md](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG-ko.md)
 
 ******
 

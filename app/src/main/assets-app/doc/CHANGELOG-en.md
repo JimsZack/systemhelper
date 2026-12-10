@@ -4,6 +4,14 @@
 
 ******
 
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `Feature` Plugin Center settings add an opt-in switch for File Inspector's built-in source. It is off by default; enabling it uses the implementation bundled with SystemHelper, while disabling it preserves the standalone plugin fallback.
+* `Improvement` File Inspector accesses only the user-selected content URI in read-only mode and uses bounded streaming. The source is integrated under MPL-2.0, with upstream provenance and notices retained in NOTICE.
+* `Dependency` The built-in integration bundles neither a plugin APK nor upstream binary AARs; it uses the host's validated project APIs.
+
 # v6.9.0
 
 ###### 2026/12/10 - SystemHelper 6.9.0

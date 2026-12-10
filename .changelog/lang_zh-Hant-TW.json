@@ -1,5 +1,18 @@
 {
   "$data": {
+    "v6.9.1": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.1",
+      "feature": [
+        "Plugin Center 設定新增 File Inspector 內建來源開關. 預設關閉; 啟用後使用隨 SystemHelper 提供的內建實作, 關閉時保留獨立外掛回退路徑."
+      ],
+      "improvement": [
+        "File Inspector 僅以唯讀方式存取使用者選取的內容 URI, 並使用有界串流讀取; 其原始碼以 MPL-2.0 授權整合, 上游來源與通知保留於 NOTICE."
+      ],
+      "dependency": [
+        "內建整合不會打包外掛 APK 或上游二進位 AAR, 而是使用宿主中經驗證的專案 API."
+      ]
+    },
     "v6.9.0": {
       "released_date": "2026/12/10",
       "released_hint": "SystemHelper 6.9.0",
