@@ -78,13 +78,16 @@
           "app/src/main/AndroidManifest.xml",
           "app/build.gradle.kts",
           "app/src/main/java/io/github/supermonster003/autojs6/plugin/batch/rename/BatchRenamePluginService.kt",
-          "app/src/main/java/io/github/supermonster003/autojs6/plugin/batch/rename/engine/RenameEngine.kt"
+          "app/src/main/java/io/github/supermonster003/autojs6/plugin/batch/rename/engine/RenameEngine.kt",
+          "app/src/main/java/io/github/supermonster003/autojs6/plugin/batch/rename/ui/BatchRenameViewModel.kt"
         ],
         "findings": [
           "The upstream repository is archived and identifies itself as no longer maintained.",
           "The source is MPL-2.0; its notices list pinned host API AARs, a slim Rhino jar, and MIT/Apache-licensed pinyin data.",
           "The manifest declares only the host signature plugin permission; it has no storage or network permission.",
-          "The plugin service computes rename plans and presets; the host already enumerates files, revalidates changes, executes renames, and journals undo."
+          "The plugin service computes rename plans and presets; the host already enumerates files, revalidates changes, executes renames, and journals undo.",
+          "Targeted searches of app main sources and Gradle Kotlin scripts found no Java networking or process-launch API references.",
+          "Preset import/export uses ContentResolver streams for a user-selected URI; imports are capped at MAX_PRESET_DOCUMENT_CHARS plus one character and do not require broad storage access."
         ],
         "integrationStatus": "Not vendored. The engine is a candidate for an opt-in in-process planner, but the complete engine, UI, data, and dependency closure still need review and focused tests."
       }
