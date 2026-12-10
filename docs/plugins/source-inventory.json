@@ -65,8 +65,29 @@
       "sourceRepository": "https://github.com/SuperMonster003/AutoJs6-Plugin-Batch-Rename",
       "localSourceStatus": "linked-repository-not-vendored",
       "localPath": null,
+      "sourceRevision": "4b2d21966451216962eafb4a11ece4899df6f80a",
       "sourceReviewStatus": "pending",
-      "licenseReviewStatus": "pending"
+      "licenseReviewStatus": "pending",
+      "intakeReview": {
+        "status": "partial",
+        "repositoryArchived": true,
+        "reviewed": [
+          "README.md",
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.md",
+          "app/src/main/AndroidManifest.xml",
+          "app/build.gradle.kts",
+          "app/src/main/java/io/github/supermonster003/autojs6/plugin/batch/rename/BatchRenamePluginService.kt",
+          "app/src/main/java/io/github/supermonster003/autojs6/plugin/batch/rename/engine/RenameEngine.kt"
+        ],
+        "findings": [
+          "The upstream repository is archived and identifies itself as no longer maintained.",
+          "The source is MPL-2.0; its notices list pinned host API AARs, a slim Rhino jar, and MIT/Apache-licensed pinyin data.",
+          "The manifest declares only the host signature plugin permission; it has no storage or network permission.",
+          "The plugin service computes rename plans and presets; the host already enumerates files, revalidates changes, executes renames, and journals undo."
+        ],
+        "integrationStatus": "Not vendored. The engine is a candidate for an opt-in in-process planner, but the complete engine, UI, data, and dependency closure still need review and focused tests."
+      }
     },
     {
       "packageName": "io.github.supermonster003.autojs6.plugin.bun.runtime",

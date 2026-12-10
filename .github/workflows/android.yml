@@ -174,7 +174,7 @@ jobs:
             echo "::error::Android SDK build-tools directory was not found."
             exit 1
           fi
-          apksigner="$(find "$android_sdk/build-tools" -maxdepth 2 -type f -name apksigner -print -quit)"
+          apksigner="$(find "$android_sdk/build-tools" -maxdepth 2 -type f -name apksigner -print | sort -V | tail -n 1)"
           if [ -z "$apksigner" ]; then
             echo "::error::Android build-tools apksigner was not found."
             exit 1

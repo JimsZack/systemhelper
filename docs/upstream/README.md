@@ -51,6 +51,16 @@ instrumentation.
 Other catalog entries are external plugin packages and are not source projects
 in this repository.
 
+The official Batch Rename plugin is an archived MPL-2.0 source candidate. Its
+service computes rename plans, while SystemHelper already enumerates targets,
+revalidates and executes file changes, and records undo history. The host sends
+names and optional metadata to the separately installed planner over Binder;
+moving the planner in-process could remove that boundary. The source revision
+and limited intake findings are recorded in
+[`docs/plugins/source-inventory.json`](../plugins/source-inventory.json); the
+engine, UI, data, and dependency closure still require full review before
+integration.
+
 ## Plugin Center sources
 
 The Plugin Center gets official entries from the generated
