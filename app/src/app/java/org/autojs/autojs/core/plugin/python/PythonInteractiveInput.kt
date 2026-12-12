@@ -8,7 +8,7 @@ import android.os.Handler
 import android.os.Looper
 import android.text.InputType
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.PythonInputEcho

@@ -8,7 +8,7 @@ import android.view.WindowManager;
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService;
 import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow;
 
-import org.autojs.autojs.permission.DisplayOverOtherAppsPermission;
+import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission;
 
 /**
  * Created by Stardust on Sep 30, 2017.

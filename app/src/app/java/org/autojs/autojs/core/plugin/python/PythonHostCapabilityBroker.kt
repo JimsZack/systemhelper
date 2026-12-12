@@ -32,7 +32,7 @@ import org.autojs.autojs.core.automator.GlobalActionAutomator
 import org.autojs.autojs.core.automator.UiObject
 import org.autojs.autojs.core.console.GlobalConsole
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.api.AppUtils
 import org.autojs.autojs.runtime.api.ScriptToast
 import org.autojs.autojs.script.PythonFileSource

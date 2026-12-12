@@ -7,9 +7,9 @@ import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.plugin.python.PythonRuntimeExecutionResult
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.PythonProjectSource
 import org.autojs.autojs.script.PythonScriptSource
 import com.securitycenter.systemhelper.BuildConfig

@@ -3,7 +3,7 @@ package org.autojs.autojs.external.shortcut
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
 

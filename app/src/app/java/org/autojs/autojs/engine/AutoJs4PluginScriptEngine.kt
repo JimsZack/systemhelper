@@ -13,7 +13,7 @@ import kotlinx.coroutines.withTimeout
 import org.autojs.autojs.core.console.GlobalConsole
 import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.autojs4.AutoJs4RuntimePluginClient
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.AutoJs4ScriptSource
 import com.securitycenter.systemhelper.R

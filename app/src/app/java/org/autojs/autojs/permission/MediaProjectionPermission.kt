@@ -2,7 +2,7 @@ package org.autojs.autojs.permission
 
 import android.content.Context
 import org.autojs.autojs.app.AppOps.isProjectMediaAccessGranted
-import org.autojs.autojs.permission.Base.PROJECT_MEDIA_PERMISSION
+import com.securitycenter.systemhelper.permission.Base.PROJECT_MEDIA_PERMISSION
 import org.autojs.autojs.ui.main.drawer.CommandBasedPermissionItemHelper
 import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
 

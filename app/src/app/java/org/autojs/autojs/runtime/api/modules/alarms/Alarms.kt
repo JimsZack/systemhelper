@@ -5,7 +5,7 @@ import org.autojs.autojs.core.plugin.alarm.AlarmEventHub
 import org.autojs.autojs.core.plugin.alarm.AlarmListenerHandle
 import org.autojs.autojs.core.plugin.alarm.AlarmPluginHost
 import org.autojs.autojs.core.plugin.alarm.AlarmTriggerReceiver
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher

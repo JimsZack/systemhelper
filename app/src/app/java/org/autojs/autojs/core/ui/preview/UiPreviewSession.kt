@@ -33,9 +33,9 @@ import org.autojs.autojs.core.ui.inflater.AttributeOutcome
 import org.autojs.autojs.core.ui.inflater.ResourceConfiguration
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ui.UI
 import org.autojs.autojs.script.StringScriptSource

@@ -14,7 +14,7 @@ import io.reactivex.android.schedulers.AndroidSchedulers;
 import io.reactivex.schedulers.Schedulers;
 import org.autojs.autojs.AutoJs;
 import org.autojs.autojs.engine.ScriptEngine;
-import org.autojs.autojs.execution.ScriptExecution;
+import com.securitycenter.systemhelper.execution.ScriptExecution;
 import com.securitycenter.systemhelper.io.Zip;
 import org.autojs.autojs.model.explorer.ExplorerRefreshNotifier;
 import org.autojs.autojs.model.script.Scripts;

@@ -1,9 +1,9 @@
 package org.autojs.autojs.core.debug
 
 import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.script.JavaScriptSource
 import org.autojs.autojs.script.ScriptSource
 import org.junit.After

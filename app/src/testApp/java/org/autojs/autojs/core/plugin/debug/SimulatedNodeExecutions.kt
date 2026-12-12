@@ -4,8 +4,8 @@ import org.autojs.autojs.engine.NodeDebugLaunch
 import org.autojs.autojs.engine.NodeInspectorLaunchInfo
 import org.autojs.autojs.engine.NodePluginScriptResult
 import org.autojs.autojs.engine.NodeRuntimeErrorCodes
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import java.lang.reflect.Proxy
 import java.util.concurrent.ConcurrentHashMap

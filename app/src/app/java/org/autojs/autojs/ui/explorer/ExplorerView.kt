@@ -63,7 +63,7 @@ import org.autojs.autojs.model.explorer.PrivilegedExplorerAccess
 import org.autojs.autojs.model.explorer.PrivilegedExplorerItem
 import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.model.script.Scripts
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager

@@ -2,8 +2,8 @@ package org.autojs.autojs.runtime.api.modules.engines
 
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptFunction
 import org.autojs.autojs.runtime.api.modules.ScriptInstall

@@ -33,8 +33,8 @@ import org.autojs.autojs.core.accessibility.registry.A11yServiceRegistry.StateLi
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.keys.A11yKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.permission.WriteSecureSettingsPermission
-import org.autojs.autojs.permission.ShizukuPermission
+import com.securitycenter.systemhelper.permission.WriteSecureSettingsPermission
+import com.securitycenter.systemhelper.permission.ShizukuPermission
 import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
 import org.autojs.autojs.ui.common.ManagerSettingsSection
 import org.autojs.autojs.theme.dialog.DialogWidgetColors

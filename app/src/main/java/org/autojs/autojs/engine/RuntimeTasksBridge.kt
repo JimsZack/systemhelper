@@ -3,7 +3,7 @@ package org.autojs.autojs.engine
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.external.receiver.DynamicBroadcastReceivers
 import com.securitycenter.systemhelper.ipc.InAppEventBus
 import org.autojs.autojs.timing.IntentTask

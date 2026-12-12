@@ -16,7 +16,7 @@ import org.autojs.autojs.core.floaty.RawWindow
 import org.autojs.autojs.core.ui.JsViewHelper
 import org.autojs.autojs.core.ui.inflater.Exceptions
 import org.autojs.autojs.leakcanary.LeakCanarySetup
-import org.autojs.autojs.permission.DisplayOverOtherAppsPermission
+import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
 import org.autojs.autojs.runtime.api.modules.ui.UI

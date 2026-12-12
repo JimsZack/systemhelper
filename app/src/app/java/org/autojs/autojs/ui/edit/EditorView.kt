@@ -66,13 +66,13 @@ import org.autojs.autojs.core.pref.keys.EditorKeys
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
 import com.securitycenter.systemhelper.event.BackPressedHandler.HostActivity
-import org.autojs.autojs.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.autojs.autojs.model.autocomplete.AutoCompletion
 import org.autojs.autojs.model.autocomplete.CodeCompletion
 import org.autojs.autojs.model.autocomplete.CodeCompletions
 import org.autojs.autojs.model.explorer.PrivilegedAccessMode
 import org.autojs.autojs.model.explorer.PrivilegedEditSessions
-import org.autojs.autojs.permission.ShizukuAccessRequest
+import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import org.autojs.autojs.model.indices.AndroidClass
 import org.autojs.autojs.model.indices.ClassSearchingItem
 import org.autojs.autojs.model.indices.Module

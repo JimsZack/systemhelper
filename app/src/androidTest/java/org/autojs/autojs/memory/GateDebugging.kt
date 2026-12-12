@@ -1,6 +1,6 @@
 package org.autojs.autojs.memory
 
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 
 /**
  * The debugger of gate scenario S18 (3-Probe Debugger P7.2, "debugged once, then the debugging service closes"). The debug

@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.debug
 
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.runtime.api.modules.debugging.Debugging
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

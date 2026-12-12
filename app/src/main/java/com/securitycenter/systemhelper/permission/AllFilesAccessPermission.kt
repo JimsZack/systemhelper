@@ -10,7 +10,7 @@ import android.os.Environment
 import android.provider.Settings
 import androidx.annotation.RequiresApi
 import androidx.core.app.ActivityCompat
-import org.autojs.autojs.permission.Base.getPermissionsToRequest
+import com.securitycenter.systemhelper.permission.Base.getPermissionsToRequest
 import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely

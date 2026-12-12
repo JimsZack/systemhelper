@@ -2,7 +2,7 @@ package org.autojs.autojs.script
 
 import org.autojs.autojs.core.plugin.python.PythonExecutionArguments
 import org.autojs.autojs.engine.NodeProjectRunner
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.util.WorkingDirectoryUtils
 import org.autojs.plugin.python.runtime.api.PythonEntryMode

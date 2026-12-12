@@ -11,9 +11,9 @@ import org.autojs.autojs.core.debug.DebugFrontend
 import org.autojs.autojs.core.debug.DebugSession
 import org.autojs.autojs.core.debug.DebugSourceNames
 import org.autojs.autojs.core.debug.StepKind
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.script.ScriptSource
 import org.junit.Assert.assertEquals

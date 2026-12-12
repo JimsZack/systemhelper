@@ -19,7 +19,7 @@ import org.autojs.autojs.core.plugin.center.PluginIndexRepository
 import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.plugin.installer.InstallerPluginHost
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.ui.companion.export.CompanionExportSources
 import org.autojs.autojs.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig

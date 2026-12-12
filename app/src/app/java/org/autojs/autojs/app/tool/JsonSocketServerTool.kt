@@ -8,7 +8,7 @@ import io.reactivex.Observable
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.pref.keys.ConnectionKeys
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import org.autojs.autojs.pluginclient.DevPluginService
 import org.autojs.autojs.pluginclient.JsonSocketServer
 import org.autojs.autojs.pluginclient.ServerStartFailure

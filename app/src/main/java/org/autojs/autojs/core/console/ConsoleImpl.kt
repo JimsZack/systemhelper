@@ -20,7 +20,7 @@ import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.core.ui.inflater.util.Gravities
 import org.autojs.autojs.external.fileprovider.AppFileProvider
-import org.autojs.autojs.permission.DisplayOverOtherAppsPermission
+import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.AbstractConsole
 import org.autojs.autojs.runtime.api.Mime

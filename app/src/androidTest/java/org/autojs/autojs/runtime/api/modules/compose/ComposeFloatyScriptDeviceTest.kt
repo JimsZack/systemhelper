@@ -21,9 +21,9 @@ import org.autojs.autojs.core.floaty.BaseResizableFloatyWindow
 import org.autojs.autojs.core.floaty.RawWindow
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.StringScriptSource
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow

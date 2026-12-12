@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.debug
 
 import org.autojs.autojs.engine.NodeRuntimeCapabilities
 import org.autojs.autojs.engine.NodeRuntimeErrorCodes
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.engine.NodeDebugLaunch
 import org.autojs.autojs.runtime.exception.ScriptCompilationDiagnostic
 import org.autojs.autojs.runtime.exception.ScriptCompilationDiagnosticSeverity

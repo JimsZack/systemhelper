@@ -11,7 +11,7 @@ import org.autojs.autojs.core.plugin.jvm.JvmSourceUserFacingException
 import org.autojs.autojs.core.plugin.jvm.RemoteJvmScriptResult
 import org.autojs.autojs.core.plugin.jvm.RemoteJvmSourceException
 import org.autojs.autojs.core.plugin.jvm.RemoteJvmSourceHost
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.api.Console
 import org.autojs.autojs.script.JvmFileSource
 import org.autojs.plugin.jvmsource.api.JvmDiagnosticSeverity

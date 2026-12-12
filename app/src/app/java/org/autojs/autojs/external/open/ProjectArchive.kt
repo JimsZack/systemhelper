@@ -5,8 +5,8 @@ import android.net.Uri
 import android.os.Handler
 import android.os.Looper
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.util.IntentUtils
 import java.io.ByteArrayOutputStream
 import java.io.File

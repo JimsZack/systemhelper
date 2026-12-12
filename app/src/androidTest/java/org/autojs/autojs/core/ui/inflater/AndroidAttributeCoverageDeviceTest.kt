@@ -10,9 +10,9 @@ import org.autojs.autojs.core.ui.ViewExtras
 import org.autojs.autojs.core.ui.attribute.ViewAttributes
 import org.autojs.autojs.core.ui.inflater.inflaters.ViewInflater
 import org.autojs.autojs.engine.JavaScriptEngine
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.json.JSONArray

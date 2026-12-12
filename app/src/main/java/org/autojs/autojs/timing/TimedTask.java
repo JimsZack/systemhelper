@@ -8,7 +8,7 @@ import androidx.annotation.NonNull;
 
 import org.autojs.autojs.annotation.ScriptInterface;
 import org.autojs.autojs.app.GlobalAppContext;
-import org.autojs.autojs.execution.ExecutionConfig;
+import com.securitycenter.systemhelper.execution.ExecutionConfig;
 import org.autojs.autojs.external.ScriptIntents;
 import org.autojs.autojs.script.PersistedScriptLaunchContext;
 import org.autojs.autojs.script.ScriptLaunchSourceFactory;

@@ -5,7 +5,7 @@ import android.view.ViewGroup
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.ui.UiContentHost
 import org.autojs.autojs.core.ui.inflater.InflateContext
-import org.autojs.autojs.execution.ScriptExecuteActivity
+import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop

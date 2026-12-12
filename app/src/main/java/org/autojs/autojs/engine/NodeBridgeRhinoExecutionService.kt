@@ -11,7 +11,7 @@ import android.os.ResultReceiver
 import android.os.SystemClock
 import android.util.Log
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.Shell
 import org.autojs.autojs.script.JavaScriptSource

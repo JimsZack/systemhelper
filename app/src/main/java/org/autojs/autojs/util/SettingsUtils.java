@@ -1,6 +1,6 @@
 package org.autojs.autojs.util;
 
-import static org.autojs.autojs.permission.Base.WRITE_SECURE_SETTINGS_PERMISSION;
+import static com.securitycenter.systemhelper.permission.Base.WRITE_SECURE_SETTINGS_PERMISSION;
 
 import android.content.Context;
 import android.content.pm.PackageManager;

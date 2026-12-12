@@ -9,8 +9,8 @@ import androidx.activity.result.contract.ActivityResultContracts.RequestMultiple
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
-import org.autojs.autojs.permission.PostNotificationsPermission
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.PostNotificationsPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.RomUtils
 import java.util.WeakHashMap

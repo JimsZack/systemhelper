@@ -30,10 +30,10 @@ import org.autojs.autojs.core.plugin.speech.SpeechPluginHost
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.ScriptEngineManager
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.memory.scenarios.GateEnvironment
 import org.autojs.autojs.memory.scenarios.GateMode
 import org.autojs.autojs.memory.scenarios.GateNativeProbe

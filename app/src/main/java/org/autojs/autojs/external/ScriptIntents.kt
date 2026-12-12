@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.Intent
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.model.script.PathChecker
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.script.LuaScriptSource

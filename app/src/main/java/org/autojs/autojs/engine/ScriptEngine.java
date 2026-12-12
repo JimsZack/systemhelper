@@ -1,8 +1,8 @@
 package org.autojs.autojs.engine;
 
 import androidx.annotation.CallSuper;
-import org.autojs.autojs.execution.ScriptExecution;
-import org.autojs.autojs.execution.ScriptExecutionGlobalListener;
+import com.securitycenter.systemhelper.execution.ScriptExecution;
+import com.securitycenter.systemhelper.execution.ScriptExecutionGlobalListener;
 import org.autojs.autojs.script.ScriptSource;
 
 import java.lang.reflect.Field;

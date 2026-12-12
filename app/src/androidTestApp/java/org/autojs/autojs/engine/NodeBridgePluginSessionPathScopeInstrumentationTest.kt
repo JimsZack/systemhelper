@@ -5,7 +5,7 @@ import android.graphics.Color
 import android.os.Environment
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.mcp.McpHostCapabilityBroker
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.After

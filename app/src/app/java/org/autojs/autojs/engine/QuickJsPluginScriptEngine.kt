@@ -14,7 +14,7 @@ import org.autojs.autojs.core.plugin.quickjs.QuickJsRuntimeCleanupBinderCallLane
 import org.autojs.autojs.core.plugin.quickjs.QuickJsRuntimePluginClient
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
 import org.autojs.autojs.engine.encryption.ScriptEncryption
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.EncryptedScriptFileHeader
 import org.autojs.autojs.script.JavaScriptFileSource

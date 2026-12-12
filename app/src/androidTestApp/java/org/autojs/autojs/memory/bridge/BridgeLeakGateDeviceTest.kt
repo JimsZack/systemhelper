@@ -34,9 +34,9 @@ import org.autojs.autojs.core.plugin.quickjs.QuickJsRuntimePluginClient
 import org.autojs.autojs.core.pref.keys.CredentialKeys
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.NodeJsRuntimePluginHost
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.memory.GateHeapPathAnalyzer
 import org.autojs.autojs.memory.GateMetrics
 import org.autojs.autojs.memory.scenarios.GateMode

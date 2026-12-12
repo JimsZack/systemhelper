@@ -12,9 +12,9 @@ import org.autojs.autojs.core.plugin.python.PythonLongRunningExecutionAuthorizat
 import org.autojs.autojs.core.plugin.python.PythonLongRunningExecutionRegistry
 import org.autojs.autojs.core.plugin.python.PythonRuntimeExecutionCoordinator
 import org.autojs.autojs.core.plugin.quickjs.QuickJsRuntimePluginClient
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.script.AutoJs4ScriptSource
 import org.autojs.autojs.script.JavaScriptSource
 import org.autojs.autojs.script.JvmFileSource

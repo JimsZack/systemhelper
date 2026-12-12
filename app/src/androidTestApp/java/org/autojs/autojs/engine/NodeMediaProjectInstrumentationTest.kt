@@ -4,8 +4,8 @@ import android.content.Intent
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.console.ConsoleImpl
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.ui.main.task.Task
 import org.autojs.autojs.ui.log.LogActivity

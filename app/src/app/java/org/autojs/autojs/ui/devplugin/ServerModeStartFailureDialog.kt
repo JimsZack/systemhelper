@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.devplugin
 
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import org.autojs.autojs.pluginclient.ServerStartFailure
 import org.autojs.autojs.pluginclient.ServerStartFailure.Kind
 import org.autojs.autojs.util.ContextUtils.findActivity

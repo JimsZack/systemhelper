@@ -568,7 +568,7 @@ object GateScenarios {
             // The outer Activity is the root of the task the runner started, so a plain NEW_TASK start of the same Activity would only
             // bring that task to the front; MULTIPLE_TASK gives the inner script an Activity of its own (both still on the main
             // thread). No XML literal in the inner source: the XML preprocessing of the outer script would rewrite it inside the string.
-            var innerConfig = new org.autojs.autojs.execution.ExecutionConfig();
+            var innerConfig = new com.securitycenter.systemhelper.execution.ExecutionConfig();
             innerConfig.setIntentFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_MULTIPLE_TASK);
             var inner = runtime.engines.execScript('memory-gate-inner', '"ui";\nsetTimeout(function () { activity.finish(); }, 200);', innerConfig);
             threads.start(function () {

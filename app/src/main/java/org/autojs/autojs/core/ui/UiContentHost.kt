@@ -7,7 +7,7 @@ import android.view.Window
 import org.autojs.autojs.core.eventloop.EventEmitter
 import org.autojs.autojs.core.ui.inflater.AttributeOutcome
 import org.autojs.autojs.core.ui.inflater.ResourceConfiguration
-import org.autojs.autojs.execution.ScriptExecuteActivity
+import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop

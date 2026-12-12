@@ -13,7 +13,7 @@ import org.autojs.autojs.core.accessibility.Capture
 import org.autojs.autojs.core.accessibility.LayoutInspector.CaptureAvailableListener
 import org.autojs.autojs.core.accessibility.control.A11yServiceController.EnsureResult
 import org.autojs.autojs.core.console.GlobalConsole
-import org.autojs.autojs.execution.ScriptExecutionGlobalListener
+import com.securitycenter.systemhelper.execution.ScriptExecutionGlobalListener
 import org.autojs.autojs.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.ipc.LayoutInspectEvent
 import com.securitycenter.systemhelper.ipc.LayoutInspectEventBus

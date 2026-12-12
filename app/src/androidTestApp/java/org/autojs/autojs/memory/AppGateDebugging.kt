@@ -7,7 +7,7 @@ import org.autojs.autojs.core.debug.DebugFrontend
 import org.autojs.autojs.core.debug.DebugSession
 import org.autojs.autojs.core.debug.DebugStartRequest
 import org.autojs.autojs.core.debug.EvaluateContext
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import java.util.concurrent.atomic.AtomicInteger
 import java.util.concurrent.atomic.AtomicReference
 

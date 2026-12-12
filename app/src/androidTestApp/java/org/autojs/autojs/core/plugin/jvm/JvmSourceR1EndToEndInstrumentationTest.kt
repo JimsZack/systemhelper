@@ -10,9 +10,9 @@ import android.os.SystemClock
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.script.JvmFileSource
 import org.autojs.autojs.ui.log.LogActivity
 import com.securitycenter.systemhelper.BuildConfig

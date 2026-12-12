@@ -1,6 +1,6 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.timing.IntentTask
 import org.autojs.autojs.timing.TimedTask
 import org.joda.time.LocalTime

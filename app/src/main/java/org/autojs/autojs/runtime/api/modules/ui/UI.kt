@@ -22,7 +22,7 @@ import org.autojs.autojs.core.ui.inflater.inflaters.ViewInflater
 import org.autojs.autojs.core.ui.nativeview.NativeView
 import org.autojs.autojs.core.ui.widget.JsListView
 import org.autojs.autojs.core.ui.widget.JsWebView
-import org.autojs.autojs.execution.ScriptExecuteActivity
+import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2

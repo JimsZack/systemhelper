@@ -5,7 +5,7 @@ import com.google.gson.JsonElement
 import com.google.gson.JsonNull
 import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.BuildConfig
-import org.autojs.autojs.execution.AgentScriptExecutionState
+import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.Closeable

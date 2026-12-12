@@ -5,7 +5,7 @@ import android.os.Environment
 import com.google.gson.JsonParser
 import org.autojs.autojs.project.AgentScriptCatalog
 import org.autojs.autojs.project.AgentManifestException
-import org.autojs.autojs.execution.AgentScriptExecutionState
+import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.Closeable

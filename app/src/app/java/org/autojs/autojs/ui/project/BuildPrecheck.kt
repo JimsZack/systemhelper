@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.project
 
 import android.content.Context
 import android.os.Environment
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import java.io.File
 
 /**

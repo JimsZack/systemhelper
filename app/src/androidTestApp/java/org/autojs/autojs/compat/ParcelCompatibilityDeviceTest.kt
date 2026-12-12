@@ -13,7 +13,7 @@ import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.center.InstalledPluginRepository
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.external.shortcut.ScriptShortcutIntentFactory
 import org.autojs.plugin.common.api.PluginInfo

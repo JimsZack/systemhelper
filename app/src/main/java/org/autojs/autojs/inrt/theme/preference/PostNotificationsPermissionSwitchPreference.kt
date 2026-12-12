@@ -2,7 +2,7 @@ package org.autojs.autojs.inrt.theme.preference
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.permission.PostNotificationsPermission
+import com.securitycenter.systemhelper.permission.PostNotificationsPermission
 import org.autojs.autojs.theme.preference.ThemeColorPermissionSwitchPreference
 
 class PostNotificationsPermissionSwitchPreference : ThemeColorPermissionSwitchPreference {

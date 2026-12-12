@@ -3,7 +3,7 @@ package org.autojs.autojs.inrt.theme.preference
 import android.content.Context
 import android.util.AttributeSet
 import android.widget.Toast
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.inrt.InrtStorageAccess
 import org.autojs.autojs.theme.preference.ThemeColorPermissionSwitchPreference
 

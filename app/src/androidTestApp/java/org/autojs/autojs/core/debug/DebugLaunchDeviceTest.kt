@@ -3,7 +3,7 @@ package org.autojs.autojs.core.debug
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.StringScriptSource
 import org.autojs.autojs.timing.TimedTask

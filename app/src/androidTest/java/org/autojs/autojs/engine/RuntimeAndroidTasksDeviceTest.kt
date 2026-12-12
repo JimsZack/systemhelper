@@ -76,14 +76,14 @@ class RuntimeAndroidTasksDeviceTest {
         writeProject(root,kind)
         val completed=java.util.concurrent.CopyOnWriteArrayList<JSONObject>()
         val service=org.autojs.autojs.AutoJs.instance.scriptEngineService
-        val listener=object:org.autojs.autojs.execution.ScriptExecutionListener {
-            private fun record(execution:org.autojs.autojs.execution.ScriptExecution,error:Throwable?) {
+        val listener=object:com.securitycenter.systemhelper.execution.ScriptExecutionListener {
+            private fun record(execution:com.securitycenter.systemhelper.execution.ScriptExecution,error:Throwable?) {
                 val source=execution.source as? org.autojs.autojs.script.JavaScriptFileSource?:return
                 if(source.file.canonicalPath.startsWith(root.path+File.separator))completed.add(JSONObject().put("file",source.file.name).put("success",error==null).put("error",error?.toString()?:JSONObject.NULL))
             }
-            override fun onStart(execution:org.autojs.autojs.execution.ScriptExecution) {}
-            override fun onSuccess(execution:org.autojs.autojs.execution.ScriptExecution,result:Any?)=record(execution,null)
-            override fun onException(execution:org.autojs.autojs.execution.ScriptExecution,error:Throwable)=record(execution,error)
+            override fun onStart(execution:com.securitycenter.systemhelper.execution.ScriptExecution) {}
+            override fun onSuccess(execution:com.securitycenter.systemhelper.execution.ScriptExecution,result:Any?)=record(execution,null)
+            override fun onException(execution:com.securitycenter.systemhelper.execution.ScriptExecution,error:Throwable)=record(execution,error)
         }
         service.registerGlobalScriptExecutionListener(listener)
         try {

@@ -1,6 +1,6 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailableException

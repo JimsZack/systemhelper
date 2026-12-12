@@ -21,7 +21,7 @@ import org.autojs.autojs.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.shizuku.IUserService
 import org.autojs.autojs.core.shizuku.UserService
-import org.autojs.autojs.permission.ShizukuAccessRequest
+import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import org.autojs.autojs.runtime.api.shell.ShizukuShellProcess
 import org.autojs.autojs.util.App.SHIZUKU
 import org.autojs.autojs.util.IntentUtils.startSafely

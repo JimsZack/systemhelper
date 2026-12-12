@@ -5,7 +5,7 @@ import android.util.Log
 import org.autojs.autojs.core.plugin.lua.LuaRuntimeHostCapabilities
 import org.autojs.autojs.core.plugin.lua.LuaRuntimePluginHostFactory
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.LuaScriptSource
 import org.autojs.plugin.lua.runtime.api.LuaExecutionError

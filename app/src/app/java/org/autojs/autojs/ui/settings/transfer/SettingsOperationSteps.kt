@@ -13,7 +13,7 @@ import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import org.autojs.autojs.core.pref.deploy.DeploymentException
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.delay
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure

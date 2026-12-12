@@ -2,7 +2,7 @@ package org.autojs.autojs.engine;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import org.autojs.autojs.execution.ExecutionConfig;
+import com.securitycenter.systemhelper.execution.ExecutionConfig;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.script.JavaScriptFileSource;
 import org.autojs.autojs.script.JavaScriptSource;

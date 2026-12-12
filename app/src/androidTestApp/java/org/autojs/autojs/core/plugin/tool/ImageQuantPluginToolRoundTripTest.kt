@@ -14,9 +14,9 @@ import org.autojs.autojs.engine.NodeBridgePluginToolsBridge
 import org.autojs.autojs.engine.NodeBridgeRequest
 import org.autojs.autojs.engine.NodeBridgeResponse
 import org.autojs.autojs.engine.PluginToolPaths
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.StringScriptSource
 import org.json.JSONArray
 import org.json.JSONObject

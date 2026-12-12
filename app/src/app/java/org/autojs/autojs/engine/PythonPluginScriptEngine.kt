@@ -11,7 +11,7 @@ import org.autojs.autojs.core.plugin.python.PythonRuntimeExecutionCoordinator
 import org.autojs.autojs.core.plugin.python.PythonRuntimeHostError
 import org.autojs.autojs.core.plugin.python.PythonRuntimeHostException
 import org.autojs.autojs.core.plugin.python.PythonRuntimeResultPresenter
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.PythonFileSource
 import org.autojs.autojs.script.PythonProjectSource

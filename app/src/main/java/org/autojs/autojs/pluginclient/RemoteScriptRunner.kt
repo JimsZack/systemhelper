@@ -2,7 +2,7 @@ package org.autojs.autojs.pluginclient
 
 import android.content.Context
 import android.util.Log
-import org.autojs.autojs.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.pio.PFiles

@@ -16,7 +16,7 @@ import org.autojs.autojs.engine.NodeProjectRunner
 import org.autojs.autojs.engine.NodeProjectLaunchDiagnostics
 import org.autojs.autojs.engine.NodeExecutionModePolicy
 import org.autojs.autojs.engine.encryption.ScriptEncryption
-import org.autojs.autojs.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.autojs.autojs.inrt.LogActivity
 import org.autojs.autojs.inrt.InrtToastVisibilityGuard
 import org.autojs.autojs.inrt.Pref

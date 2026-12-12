@@ -3,7 +3,7 @@ package org.autojs.autojs.engine
 import android.annotation.SuppressLint
 import android.content.Context
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import org.autojs.autojs.pluginclient.DevPluginService
 import org.json.JSONArray
 import org.json.JSONObject

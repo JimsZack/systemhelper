@@ -5,7 +5,7 @@ import okhttp3.Interceptor
 import okhttp3.OkHttpClient
 import okhttp3.Response
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.R
 import java.io.IOException
 import java.io.InterruptedIOException

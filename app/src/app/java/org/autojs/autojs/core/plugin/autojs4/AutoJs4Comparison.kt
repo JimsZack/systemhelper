@@ -6,9 +6,9 @@ import android.os.Looper
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.console.ConsoleImpl
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.script.AutoJs4ScriptSource
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.ui.autojs4.AutoJs4ComparisonActivity

@@ -7,8 +7,8 @@ import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.engine.NodePluginJavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.assertEquals

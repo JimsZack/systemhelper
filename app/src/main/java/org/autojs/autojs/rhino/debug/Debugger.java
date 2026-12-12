@@ -8,7 +8,7 @@ import androidx.annotation.Nullable;
 
 import org.autojs.autojs.engine.RhinoJavaScriptEngine;
 import org.autojs.autojs.engine.ScriptEngineService;
-import org.autojs.autojs.execution.ScriptExecution;
+import com.securitycenter.systemhelper.execution.ScriptExecution;
 import org.mozilla.javascript.ContextFactory;
 
 import java.lang.ref.WeakReference;

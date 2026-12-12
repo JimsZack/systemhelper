@@ -22,7 +22,7 @@ import org.autojs.autojs.core.plugin.editor.AceEditorPluginHost
 import org.autojs.autojs.core.plugin.installer.PackageChangeObserver
 import org.autojs.autojs.core.pref.DeploymentKind
 import org.autojs.autojs.core.pref.archive.ImportEnvironment
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFont
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager
 import org.autojs.autojs.ui.edit.editor.ace.font.FontDownloadEvent

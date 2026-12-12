@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.python
 
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.plugin.python.runtime.api.PythonEntryMode
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract
 import org.junit.Assert.assertArrayEquals

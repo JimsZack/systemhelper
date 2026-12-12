@@ -3,9 +3,9 @@ package org.autojs.autojs.core.ui.inflater
 import android.os.Build
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.json.JSONObject
 import org.junit.Assert.assertEquals

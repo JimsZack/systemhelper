@@ -7,9 +7,9 @@ import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.LoopBasedJavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.ScriptEngineManager
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionTask
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionTask
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.script.JavaScriptSource
 import org.autojs.autojs.script.ScriptSource
@@ -18,7 +18,7 @@ import org.autojs.autojs.script.ScriptSource
  * The registered execution of a ui-mode preview runtime (3-Block Compose roadmap P10.2, Q20 option b):
  * it goes through `ScriptEngineService.execute` like every script, so it is listed among the running
  * tasks under its label and can be stopped from the host, but its engine lives on the main thread with a
- * [UiContentHost] instead of a [org.autojs.autojs.execution.ScriptExecuteActivity] and stays alive until
+ * [UiContentHost] instead of a [com.securitycenter.systemhelper.execution.ScriptExecuteActivity] and stays alive until
  * the preview session is released.
  *
  * zh-CN: ui 模式预览运行时的注册执行 (3-Block Compose 路线图 P10.2, Q20 方案 b): 与其它脚本一样经 `ScriptEngineService.execute`

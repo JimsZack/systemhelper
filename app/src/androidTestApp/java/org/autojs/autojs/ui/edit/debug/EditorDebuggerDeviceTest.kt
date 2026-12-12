@@ -12,7 +12,7 @@ import org.autojs.autojs.core.debug.DebugSourceNames
 import org.autojs.autojs.core.debug.DebugTargetState
 import org.autojs.autojs.core.debug.EvaluateContext
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
-import org.autojs.autojs.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.autojs.autojs.model.script.Scripts
 import org.junit.After
 import org.junit.Assert.assertEquals

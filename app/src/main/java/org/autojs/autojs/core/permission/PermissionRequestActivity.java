@@ -10,7 +10,7 @@ import android.os.Looper;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.permission.Base;
+import com.securitycenter.systemhelper.permission.Base;
 
 import java.lang.ref.WeakReference;
 import java.util.Map;

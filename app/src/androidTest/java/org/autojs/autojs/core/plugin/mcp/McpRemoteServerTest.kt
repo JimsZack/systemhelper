@@ -8,7 +8,7 @@ import org.autojs.autojs.core.plugin.hostbroker.HostCapabilityGrant
 import org.autojs.autojs.engine.NodeBridgeErrorCategory
 import org.autojs.autojs.engine.NodeBridgeRequest
 import org.autojs.autojs.engine.NodeBridgeResponse
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import org.autojs.autojs.pluginclient.DevPluginService
 import org.autojs.autojs.pluginclient.JsonSocketServer
 import org.autojs.plugin.host.capability.api.HostCapabilityContract

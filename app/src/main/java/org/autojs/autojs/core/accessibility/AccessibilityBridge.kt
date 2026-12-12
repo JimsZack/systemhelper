@@ -11,7 +11,7 @@ import org.autojs.autojs.core.accessibility.window.WindowRootProvider
 import org.autojs.autojs.core.activity.ActivityInfoProvider
 import org.autojs.autojs.core.automator.diagnostics.A11yStats
 import org.autojs.autojs.core.automator.search.FastPath
-import org.autojs.autojs.permission.UsageStatsPermission
+import com.securitycenter.systemhelper.permission.UsageStatsPermission
 import org.autojs.autojs.runtime.accessibility.AccessibilityConfig
 import org.autojs.autojs.tool.UiHandler
 import com.securitycenter.systemhelper.R

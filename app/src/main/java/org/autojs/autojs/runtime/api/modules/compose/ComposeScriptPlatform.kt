@@ -8,7 +8,7 @@ import androidx.core.graphics.drawable.toBitmap
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.image.ImageWrapper
 import org.autojs.autojs.core.plugin.compose.*
-import org.autojs.autojs.execution.ScriptExecuteActivity
+import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
 import org.autojs.autojs.runtime.ScriptRuntime

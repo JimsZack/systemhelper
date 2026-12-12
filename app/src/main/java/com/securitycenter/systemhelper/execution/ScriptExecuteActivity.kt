@@ -40,7 +40,7 @@ import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.compile.CompileSupport
 import org.autojs.autojs.engine.ScriptEngineManager
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ScriptExecution.AbstractScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecution.AbstractScriptExecution
 import org.autojs.autojs.inrt.autojs.LoopBasedJavaScriptEngineWithDecryption
 import com.securitycenter.systemhelper.lang.ThreadCompat
 import org.autojs.autojs.runtime.ScriptRuntime

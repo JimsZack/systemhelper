@@ -1,9 +1,9 @@
 package org.autojs.autojs.pluginclient
 
 import com.google.gson.JsonObject
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_RERUN
 import org.autojs.autojs.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_RUN

@@ -32,12 +32,12 @@ import org.autojs.autojs.core.plugin.mail.MailTriggerFilter
 import org.autojs.autojs.core.plugin.mail.MailTriggerTaskExtras
 import org.autojs.autojs.core.plugin.mail.MailTriggerWatchEntry
 import org.autojs.autojs.core.ui.BiMaps
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ExecutionConfig.CREATOR.default
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig.CREATOR.default
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.external.receiver.DynamicBroadcastReceivers
 import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.permission.IgnoreBatteryOptimizationsPermission
+import com.securitycenter.systemhelper.permission.IgnoreBatteryOptimizationsPermission
 import org.autojs.autojs.script.PersistedScriptLaunchContext
 import org.autojs.autojs.script.PythonProjectLaunchException
 import org.autojs.autojs.theme.ThemeColorHelper

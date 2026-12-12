@@ -2,7 +2,7 @@ package org.autojs.autojs.theme.preference
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.permission.LocalNetworkPermission
+import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 
 class LocalNetworkPermissionSwitchPreference @JvmOverloads constructor(
     context: Context,

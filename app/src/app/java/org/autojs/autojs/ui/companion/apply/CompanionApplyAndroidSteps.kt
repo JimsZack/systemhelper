@@ -44,7 +44,7 @@ import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardInstaller
 import org.autojs.autojs.core.plugin.installer.PackageChangeObserver
 import org.autojs.autojs.core.plugin.nativealign.NativePageSize
 import org.autojs.autojs.core.pref.SettingsRegistry
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.storage.history.TrashRepository
 import org.autojs.autojs.ui.settings.transfer.DeploymentConfirmStep
 import org.autojs.autojs.ui.settings.transfer.SettingsImporter

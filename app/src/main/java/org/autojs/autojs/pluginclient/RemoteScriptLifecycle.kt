@@ -2,8 +2,8 @@ package org.autojs.autojs.pluginclient
 
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.ScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import java.lang.ref.WeakReference
 

@@ -21,8 +21,8 @@ import org.autojs.autojs.core.accessibility.control.RestrictedSettings.UnlockRes
 import org.autojs.autojs.core.accessibility.control.RestrictedSettingsChannels
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.permission.ShizukuPermission
-import org.autojs.autojs.permission.WriteSecureSettingsPermission
+import com.securitycenter.systemhelper.permission.ShizukuPermission
+import com.securitycenter.systemhelper.permission.WriteSecureSettingsPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
 import org.autojs.autojs.util.DialogUtils.showAdaptive

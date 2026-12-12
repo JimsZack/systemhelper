@@ -7,7 +7,7 @@ import android.content.Context;
 import com.bignerdranch.expandablerecyclerview.model.Parent;
 
 import org.autojs.autojs.AutoJs;
-import org.autojs.autojs.execution.ScriptExecution;
+import com.securitycenter.systemhelper.execution.ScriptExecution;
 import org.autojs.autojs.timing.IntentTask;
 import org.autojs.autojs.timing.TimedTask;
 import org.autojs.autojs.timing.TimedTaskManager;

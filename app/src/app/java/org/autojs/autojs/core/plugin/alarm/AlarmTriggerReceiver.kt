@@ -11,8 +11,8 @@ import android.os.UserManager
 import android.util.Log
 import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.util.ViewUtils

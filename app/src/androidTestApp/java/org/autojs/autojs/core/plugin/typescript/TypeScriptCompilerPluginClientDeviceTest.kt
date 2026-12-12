@@ -38,9 +38,9 @@ import org.autojs.autojs.engine.LoopBasedJavaScriptEngine
 import org.autojs.autojs.engine.NodePluginJavaScriptEngine
 import org.autojs.autojs.engine.NodePluginScriptExecutionException
 import org.autojs.autojs.engine.NodeRuntimeErrorCodes
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.external.receiver.BaseBroadcastReceiver
 import org.autojs.autojs.external.shortcut.ScriptShortcutIntentFactory

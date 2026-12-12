@@ -5,7 +5,7 @@ import android.content.Context;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.execution.ScriptExecution;
+import com.securitycenter.systemhelper.execution.ScriptExecution;
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable;
 import org.autojs.autojs.script.ScriptSource;
 import org.autojs.autojs.tool.Supplier;

@@ -10,9 +10,9 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
-import org.autojs.autojs.execution.ExecutionConfig
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.rhino.AndroidClassLoader
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.script.JavaScriptSource

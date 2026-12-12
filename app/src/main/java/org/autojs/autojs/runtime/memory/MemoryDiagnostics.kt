@@ -13,8 +13,8 @@ import org.autojs.autojs.engine.NodePluginJavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.ScriptEngineManager
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.execution.ScriptExecution
-import org.autojs.autojs.execution.SimpleScriptExecutionListener
+import com.securitycenter.systemhelper.execution.ScriptExecution
+import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.leakcanary.LeakCanarySetup
 import org.autojs.autojs.rhino.AndroidContextFactory
 import org.autojs.autojs.runtime.ScriptRuntime

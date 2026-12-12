@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.execution.ExecutionConfig
+import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.api.Engines
 import org.autojs.autojs.timing.IntentTask
 import org.autojs.autojs.ui.main.task.Task

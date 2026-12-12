@@ -26,7 +26,7 @@ import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.plugin.installer.PackageChangeObserver
 import org.autojs.autojs.core.pref.DeploymentKind
 import org.autojs.autojs.core.pref.plugin.PluginSettingsDiscovery
-import org.autojs.autojs.permission.AllFilesAccessPermission
+import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.storage.history.TrashRepository
 import org.autojs.autojs.ui.settings.transfer.SettingsCategoryChoices
 import org.autojs.autojs.ui.settings.transfer.SettingsImporter

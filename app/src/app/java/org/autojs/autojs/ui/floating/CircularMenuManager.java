@@ -6,7 +6,7 @@ import android.content.Intent;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.permission.DisplayOverOtherAppsPermission;
+import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission;
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService;
 import org.autojs.autojs.util.ViewUtils;
 import com.securitycenter.systemhelper.R;

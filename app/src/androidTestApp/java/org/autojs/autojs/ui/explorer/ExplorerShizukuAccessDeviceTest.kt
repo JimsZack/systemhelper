@@ -25,8 +25,8 @@ import org.autojs.autojs.model.explorer.Explorer
 import org.autojs.autojs.model.explorer.ExplorerDirPage
 import org.autojs.autojs.model.explorer.ExplorerFileProvider
 import org.autojs.autojs.model.explorer.PrivilegedAccessMode
-import org.autojs.autojs.permission.ShizukuAccessRequest
-import org.autojs.autojs.permission.ShizukuPermission
+import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
+import com.securitycenter.systemhelper.permission.ShizukuPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.R
 import org.junit.After

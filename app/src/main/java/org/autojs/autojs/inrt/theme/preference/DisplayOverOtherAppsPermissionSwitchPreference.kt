@@ -2,7 +2,7 @@ package org.autojs.autojs.inrt.theme.preference
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.permission.DisplayOverOtherAppsPermission
+import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.theme.preference.ThemeColorPermissionSwitchPreference
 
 class DisplayOverOtherAppsPermissionSwitchPreference : ThemeColorPermissionSwitchPreference {
