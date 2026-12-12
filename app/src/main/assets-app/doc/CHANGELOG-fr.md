@@ -1384,7 +1384,7 @@
 
 ###### 2022/05/26 - Changement du nom du package, mise à niveau avec prudence
 
-* `Astuce` Modification du nom du package de l'application vers com.securitycenter.systemhelper pour éviter le conflit avec le nom du package de l'application open source Auto.js
+* `Astuce` Modification du nom du package de l'application vers org.autojs.autojs6 pour éviter le conflit avec le nom du package de l'application open source Auto.js
 * `Fonctionnalité` Option "Autorisation de projection multimédia" dans le tiroir d'accueil (via Root/ADB) (détection de l'état expérimentale)
 * `Fonctionnalité` Affichage des fichiers et dossiers cachés dans le gestionnaire de fichiers (voir Paramètres)
 * `Fonctionnalité` Vérification forcée de Root (voir Paramètres et exemples de code)

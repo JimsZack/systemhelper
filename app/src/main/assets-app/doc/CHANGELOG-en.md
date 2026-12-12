@@ -1384,7 +1384,7 @@
 
 ###### 2022/05/26 - Package name changed, proceed with caution
 
-* `Hint` Changed the application package name to com.securitycenter.systemhelper to avoid conflicts with the open-source Auto.js application package name
+* `Hint` Changed the application package name to org.autojs.autojs6 to avoid conflicts with the open-source Auto.js application package name
 * `Feature` Added 'Projection Media Permission' switch to the home drawer (Root / ADB method) (experimental switch status detection)
 * `Feature` File browser supports displaying hidden files and folders (refer to Settings page)
 * `Feature` Forced Root check function (refer to Settings page and example code)

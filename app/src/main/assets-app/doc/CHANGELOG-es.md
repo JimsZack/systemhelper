@@ -1384,7 +1384,7 @@
 
 ###### 2022/05/26 - Cambio de nombre de paquete, actualiza con precaución
 
-* `Sugerencia` Cambio del nombre del paquete de la aplicación a com.securitycenter.systemhelper para evitar conflictos con el nombre del paquete de la aplicación Auto.js de código abierto
+* `Sugerencia` Cambio del nombre del paquete de la aplicación a org.autojs.autojs6 para evitar conflictos con el nombre del paquete de la aplicación Auto.js de código abierto
 * `Nuevo` Interruptor "Permiso de proyección multimedia" en el panel lateral (Root/ADB) (detección de estado experimental)
 * `Nuevo` El administrador permite mostrar archivos y carpetas ocultos (consulta: Ajustes)
 * `Nuevo` Función de comprobación forzada de Root (consulta: Ajustes y ejemplos)
