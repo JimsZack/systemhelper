@@ -116,7 +116,7 @@ jobs:
             --tests org.autojs.autojs.core.plugin.dex.* \
             --tests org.autojs.autojs.core.plugin.lua.* \
             --tests org.autojs.autojs.engine.Lua* \
-            --tests org.autojs.autojs.external.shortcut.ScriptShortcutLaunchDescriptorTest \
+            --tests com.securitycenter.systemhelper.external.shortcut.ScriptShortcutLaunchDescriptorTest \
             --tests org.autojs.autojs.script.Lua* \
             --tests org.autojs.autojs.ui.edit.editor.service.EditorScriptRunPolicyTest \
             --tests org.autojs.autojs.util.Lua* \
