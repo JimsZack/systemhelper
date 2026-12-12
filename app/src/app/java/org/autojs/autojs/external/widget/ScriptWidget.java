@@ -11,7 +11,7 @@ import android.widget.RemoteViews;
 
 import org.autojs.autojs.external.ScriptIntents;
 import org.autojs.autojs.external.open.RunIntentActivity;
-import org.autojs.autojs.pio.PFiles;
+import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.R;
 
 import java.util.HashSet;

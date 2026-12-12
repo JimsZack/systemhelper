@@ -187,7 +187,7 @@ class DebugThreadsAdapter(
         fun bind(item: Item.Frame) {
             val context = itemView.context
             function.text = item.frame.functionName
-            location.text = "${org.autojs.autojs.pio.PFiles.getName(item.frame.sourceName)}:${item.frame.line}"
+            location.text = "${com.securitycenter.systemhelper.pio.PFiles.getName(item.frame.sourceName)}:${item.frame.line}"
             val dim = item.frame.internal
             function.alpha = if (dim) 0.45f else 1f
             location.alpha = if (dim) 0.45f else 1f

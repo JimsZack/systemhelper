@@ -58,7 +58,7 @@ import org.autojs.autojs.core.pref.keys.DialogStateKeys;
 import org.autojs.autojs.model.explorer.Explorers;
 import org.autojs.autojs.model.script.ScriptFile;
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission;
-import org.autojs.autojs.pio.PFiles;
+import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.project.LaunchConfig;
 import org.autojs.autojs.project.ProjectConfig;
 import org.autojs.autojs.project.ProjectJsonMerge;

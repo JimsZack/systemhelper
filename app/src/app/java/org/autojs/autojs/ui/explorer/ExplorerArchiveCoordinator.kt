@@ -38,7 +38,7 @@ import org.autojs.autojs.model.explorer.ExplorerDirPage
 import org.autojs.autojs.model.explorer.ExplorerItem
 import org.autojs.autojs.model.explorer.Explorers
 import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.ui.explorer.ExplorerActionFailureText.ArchiveOperation
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
 import org.autojs.autojs.util.DialogUtils

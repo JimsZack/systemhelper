@@ -1,6 +1,6 @@
 package org.autojs.autojs.model.script;
 
-import org.autojs.autojs.pio.PFile;
+import com.securitycenter.systemhelper.pio.PFile;
 import org.autojs.autojs.script.JavaScriptSource;
 import org.autojs.autojs.script.ScriptLaunchSourceFactory;
 import org.autojs.autojs.script.ScriptSource;

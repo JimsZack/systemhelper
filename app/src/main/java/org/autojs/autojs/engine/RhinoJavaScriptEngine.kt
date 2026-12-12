@@ -17,8 +17,8 @@ import org.autojs.autojs.engine.module.AssetAndUrlModuleSourceProvider
 import org.autojs.autojs.engine.module.PluginModuleScriptProvider
 import org.autojs.autojs.engine.module.ProcessWideAssetModuleScriptProvider
 import org.autojs.autojs.engine.module.ProcessWideRhinoAssetCache
-import org.autojs.autojs.pio.PFiles
-import org.autojs.autojs.pio.UncheckedIOException
+import com.securitycenter.systemhelper.pio.PFiles
+import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.project.ScriptConfig
 import org.autojs.autojs.rhino.AndroidContextFactory
 import org.autojs.autojs.rhino.AutoJsContext

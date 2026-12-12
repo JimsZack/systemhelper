@@ -6,7 +6,7 @@ import android.util.Log;
 
 import org.autojs.autojs.core.pref.store.SettingsStores;
 import org.autojs.autojs.core.pref.store.SharedPreferencesStore;
-import org.autojs.autojs.pio.UncheckedIOException;
+import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.api.shell.PipeShell;
 import org.autojs.autojs.runtime.api.shell.ShellLauncher;

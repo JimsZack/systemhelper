@@ -6,7 +6,7 @@ import android.util.Log
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.core.inputevent.InputDevices
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.runtime.api.AbstractShell
 import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.exception.ScriptException

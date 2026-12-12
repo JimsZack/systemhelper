@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.util.FileUtils
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4RuntimeContract

@@ -7,7 +7,7 @@ import java.nio.file.Files
 import java.nio.file.StandardCopyOption
 import java.nio.file.StandardOpenOption
 import java.util.Base64
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 
 /**
  * Host-side equivalents of Node's public files facade. Android decides path access.

@@ -33,7 +33,7 @@ import org.autojs.autojs.model.explorer.ExplorerDirPage
 import org.autojs.autojs.model.explorer.ExplorerProjectPage
 import org.autojs.autojs.model.explorer.Explorers
 import org.autojs.autojs.model.project.ProjectTemplate
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.project.ProjectJsonMerge
 import org.autojs.autojs.ui.BaseActivity

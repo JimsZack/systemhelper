@@ -15,7 +15,7 @@ import org.autojs.autojs.model.explorer.Explorers;
 import org.autojs.autojs.model.explorer.ExplorerPage;
 import org.autojs.autojs.model.explorer.PrivilegedAccessMode;
 import org.autojs.autojs.model.script.Scripts;
-import org.autojs.autojs.pio.PFile;
+import com.securitycenter.systemhelper.pio.PFile;
 import org.autojs.autojs.theme.ThemeColorHelper;
 import com.securitycenter.systemhelper.R;
 

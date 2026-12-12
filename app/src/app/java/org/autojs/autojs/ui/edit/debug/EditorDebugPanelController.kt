@@ -17,7 +17,7 @@ import org.autojs.autojs.core.debug.DebugThreadRole
 import org.autojs.autojs.core.debug.DebugThreadState
 import org.autojs.autojs.core.debug.EvaluateContext
 import org.autojs.autojs.core.debug.StopReason
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.util.ViewUtils

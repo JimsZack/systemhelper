@@ -3,7 +3,7 @@ package org.autojs.autojs.util;
 import android.app.Activity;
 import android.content.res.AssetManager;
 
-import org.autojs.autojs.pio.PFiles;
+import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.tool.SimpleCache;
 
 /**

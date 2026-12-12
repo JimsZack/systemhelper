@@ -1,6 +1,6 @@
-package org.autojs.autojs.pio;
+package com.securitycenter.systemhelper.pio;
 
-import static org.autojs.autojs.pio.PFiles.DEFAULT_BUFFER_SIZE;
+import static com.securitycenter.systemhelper.pio.PFiles.DEFAULT_BUFFER_SIZE;
 
 import java.io.BufferedWriter;
 import java.io.Closeable;

@@ -36,8 +36,8 @@ import org.autojs.autojs.model.explorer.WorkspaceFileProvider
 import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.script.AutoJs4ScriptSource
-import org.autojs.autojs.pio.PFile
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFile
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.theme.ThemeColorManagerCompat
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
 import org.autojs.autojs.ui.settings.ExplorerMenuCustomizationActivity

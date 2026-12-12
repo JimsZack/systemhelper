@@ -118,7 +118,7 @@ object GlobalJavaClasses : ScriptNameLookup {
         "ContinuationResult" -> org.autojs.autojs.rhino.continuation.Continuation.Result::class.java
         "ContinuationCreator" -> org.autojs.autojs.runtime.api.modules.continuation.Creator::class.java
         "JavaScriptEngine" -> org.autojs.autojs.engine.JavaScriptEngine::class.java
-        "PFile" -> org.autojs.autojs.pio.PFile::class.java
+        "PFile" -> com.securitycenter.systemhelper.pio.PFile::class.java
         "Pref" -> org.autojs.autojs.core.pref.Pref::class.java
         "ProxyJavaObject" -> org.autojs.autojs.rhino.ProxyJavaObject::class.java
         "ProxyObject" -> org.autojs.autojs.rhino.ProxyObject::class.java

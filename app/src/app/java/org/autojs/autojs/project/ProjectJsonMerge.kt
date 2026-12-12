@@ -6,7 +6,7 @@ import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.google.gson.annotations.SerializedName
 import org.autojs.autojs.annotation.SerializedNameCompatible
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import java.io.File
 import java.lang.reflect.Field
 import java.lang.reflect.Modifier

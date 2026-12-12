@@ -15,7 +15,7 @@ import org.autojs.autojs.core.plugin.terminal.TerminalLauncher;
 import org.autojs.autojs.model.explorer.ExplorerChangeEvent;
 import org.autojs.autojs.model.explorer.ExplorerItem;
 import org.autojs.autojs.model.explorer.Explorers;
-import org.autojs.autojs.pio.PFile;
+import com.securitycenter.systemhelper.pio.PFile;
 import org.autojs.autojs.project.ProjectConfig;
 import org.autojs.autojs.script.PythonProjectLaunchPolicy;
 import org.autojs.autojs.ui.project.BuildActivity;

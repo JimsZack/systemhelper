@@ -4,7 +4,7 @@ import android.content.Context
 import io.reactivex.Observable
 import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.plugin.jvm.JvmSourceR1Policy
-import org.autojs.autojs.pio.PFiles.write
+import com.securitycenter.systemhelper.pio.PFiles.write
 import org.autojs.autojs.script.JvmSourceKind
 import org.autojs.autojs.storage.file.TmpScriptFiles
 import java.io.File

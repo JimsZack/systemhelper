@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.files
 
-import org.autojs.autojs.pio.PFileInterface
+import com.securitycenter.systemhelper.pio.PFileInterface
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptFunction
 import org.autojs.autojs.runtime.api.modules.ScriptGlobal

@@ -4,7 +4,7 @@ import android.webkit.MimeTypeMap
 import okhttp3.MediaType
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.MediaType.Companion.toMediaTypeOrNull
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import eu.medsea.mimeutil.MimeUtil2
 
 @Suppress("MayBeConstant", "unused", "SpellCheckingInspection", "GrazieInspection")

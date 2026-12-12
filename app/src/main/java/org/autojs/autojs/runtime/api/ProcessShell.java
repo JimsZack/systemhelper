@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api;
 import android.util.Log;
 import kotlin.text.Regex;
 import kotlin.text.RegexOption;
-import org.autojs.autojs.pio.UncheckedIOException;
+import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.util.ProcessUtils;
 import com.securitycenter.systemhelper.R;
 

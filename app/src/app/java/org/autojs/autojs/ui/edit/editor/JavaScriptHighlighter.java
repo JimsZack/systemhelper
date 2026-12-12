@@ -6,7 +6,7 @@ import android.text.TextWatcher;
 import androidx.annotation.NonNull;
 
 import org.autojs.autojs.core.pref.keys.EditorKeys;
-import org.autojs.autojs.pio.UncheckedIOException;
+import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.rhino.TokenStream;
 import org.autojs.autojs.ui.edit.theme.Theme;
 import org.autojs.autojs.ui.widget.SimpleTextWatcher;

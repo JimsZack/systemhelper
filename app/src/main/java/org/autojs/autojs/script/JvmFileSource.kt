@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import java.io.File
 
 open class JvmFileSource(requestedFile: File) : ScriptSource(

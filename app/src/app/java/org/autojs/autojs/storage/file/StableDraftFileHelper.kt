@@ -1,7 +1,7 @@
 package org.autojs.autojs.storage.file
 
 import android.content.Context
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import java.io.File
 import java.security.MessageDigest
 import java.util.Locale

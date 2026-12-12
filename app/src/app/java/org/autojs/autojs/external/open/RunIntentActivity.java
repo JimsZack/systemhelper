@@ -9,7 +9,7 @@ import androidx.annotation.Nullable;
 
 import org.autojs.autojs.external.ScriptIntents;
 import org.autojs.autojs.model.script.Scripts;
-import org.autojs.autojs.pio.PFiles;
+import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.runtime.api.Engines;
 import org.autojs.autojs.script.JavaScriptSource;
 import org.autojs.autojs.script.JvmFileSource;

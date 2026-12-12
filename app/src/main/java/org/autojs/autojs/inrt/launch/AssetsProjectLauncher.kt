@@ -22,8 +22,8 @@ import org.autojs.autojs.inrt.InrtToastVisibilityGuard
 import org.autojs.autojs.inrt.Pref
 import org.autojs.autojs.inrt.InrtStorageAccess
 import org.autojs.autojs.inrt.autojs.AutoJs
-import org.autojs.autojs.pio.PFiles
-import org.autojs.autojs.pio.UncheckedIOException
+import com.securitycenter.systemhelper.pio.PFiles
+import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailableException

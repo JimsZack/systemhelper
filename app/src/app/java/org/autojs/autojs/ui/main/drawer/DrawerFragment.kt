@@ -62,7 +62,7 @@ import org.autojs.autojs.pluginclient.DevPluginService
 import org.autojs.autojs.pluginclient.ServerStartFailure
 import org.autojs.autojs.pluginclient.JsonSocketClient
 import org.autojs.autojs.pluginclient.JsonSocketServer
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.service.AccessibilityServiceItemHelper
 import com.securitycenter.systemhelper.service.ForegroundService

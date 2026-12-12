@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.storage
 import android.view.View
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.storage.history.TrashEntities
 import org.autojs.autojs.storage.history.TrashPreviewController
 import org.autojs.autojs.util.StringUtils.normalizeTrailingSlash

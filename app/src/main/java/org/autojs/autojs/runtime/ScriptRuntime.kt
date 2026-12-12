@@ -24,8 +24,8 @@ import org.autojs.autojs.core.pref.keys.ExtensibilityKeys
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import org.autojs.autojs.engine.compile.CompileSupport
 import com.securitycenter.systemhelper.lang.ThreadCompat
-import org.autojs.autojs.pio.PFiles
-import org.autojs.autojs.pio.UncheckedIOException
+import com.securitycenter.systemhelper.pio.PFiles
+import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.rhino.AndroidClassLoader
 import org.autojs.autojs.rhino.ProxyObject
 import org.autojs.autojs.rhino.ScriptEventLoop

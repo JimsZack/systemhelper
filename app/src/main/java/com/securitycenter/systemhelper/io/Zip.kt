@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.io
 
-import org.autojs.autojs.pio.PFiles.ensureDir
+import com.securitycenter.systemhelper.pio.PFiles.ensureDir
 import java.io.File
 import java.io.FileInputStream
 import java.io.IOException

@@ -34,8 +34,8 @@ import org.autojs.autojs.model.explorer.ExplorerPage
 import org.autojs.autojs.model.explorer.PrivilegedAccessMode
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
-import org.autojs.autojs.pio.PFile
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFile
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.explorer.DirectoryAccessOptionState.Kind
 import org.autojs.autojs.ui.explorer.DirectoryAccessOptionState.Label

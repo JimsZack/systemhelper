@@ -13,7 +13,7 @@ import org.autojs.autojs.core.opencv.Mat
 import org.autojs.autojs.core.opencv.OpenCVHelper
 import org.autojs.autojs.rhino.AutoJsContext
 import org.autojs.autojs.rhino.extension.AnyExtensions.toRuntimePath
-import org.autojs.autojs.pio.UncheckedIOException
+import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.Images
 import org.autojs.autojs.util.StringUtils.str

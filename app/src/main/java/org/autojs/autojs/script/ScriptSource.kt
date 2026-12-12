@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
 import java.io.Serializable

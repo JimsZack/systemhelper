@@ -1,6 +1,6 @@
 package org.autojs.autojs.script;
 
-import org.autojs.autojs.pio.UncheckedIOException;
+import com.securitycenter.systemhelper.pio.UncheckedIOException;
 
 import java.io.File;
 import java.io.FileInputStream;

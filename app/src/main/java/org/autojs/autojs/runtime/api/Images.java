@@ -42,7 +42,7 @@ import org.autojs.autojs.core.pref.Language;
 import org.autojs.autojs.core.pref.keys.RunningKeys;
 import org.autojs.autojs.core.ui.inflater.util.Drawables;
 import org.autojs.autojs.rhino.extension.AnyExtensions;
-import org.autojs.autojs.pio.UncheckedIOException;
+import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.api.ImageFeatureMatching.FeatureMatchingDescriptor;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;

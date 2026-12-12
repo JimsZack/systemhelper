@@ -31,7 +31,7 @@ import org.autojs.autojs.model.explorer.ExplorerSamplePage
 import org.autojs.autojs.model.explorer.Explorers
 import org.autojs.autojs.model.explorer.WorkspaceFileProvider
 import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.pio.PFile
+import com.securitycenter.systemhelper.pio.PFile
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi

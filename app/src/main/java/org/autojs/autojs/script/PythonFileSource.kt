@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import java.io.File
 
 /** A local `.py` file. The runtime receives its bytes through the plugin transport in R3-P2. */

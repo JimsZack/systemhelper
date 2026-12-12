@@ -83,8 +83,8 @@ import org.autojs.autojs.model.script.Scripts.EXTRA_EXCEPTION_LINE_NUMBER
 import org.autojs.autojs.model.script.Scripts.EXTRA_EXCEPTION_MESSAGE
 import org.autojs.autojs.model.script.Scripts.openByOtherApps
 import org.autojs.autojs.model.script.Scripts.runWithBroadcastSenderInteractive
-import org.autojs.autojs.pio.PFiles
-import org.autojs.autojs.pio.PFiles.getNameWithoutExtension
+import com.securitycenter.systemhelper.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles.getNameWithoutExtension
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.tool.Callback
 import org.autojs.autojs.ui.doc.ManualDialog

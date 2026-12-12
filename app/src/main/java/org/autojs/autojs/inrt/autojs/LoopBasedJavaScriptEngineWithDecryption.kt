@@ -3,7 +3,7 @@ package org.autojs.autojs.inrt.autojs
 import android.content.Context
 import org.autojs.autojs.engine.LoopBasedJavaScriptEngine
 import org.autojs.autojs.engine.encryption.ScriptEncryption
-import org.autojs.autojs.pio.PFiles
+import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.script.EncryptedScriptFileHeader
 import org.autojs.autojs.script.EncryptedScriptFileHeader.BLOCK_SIZE
 import org.autojs.autojs.script.JavaScriptFileSource

@@ -1,7 +1,7 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.pio.PFiles
-import org.autojs.autojs.pio.UncheckedIOException
+import com.securitycenter.systemhelper.pio.PFiles
+import com.securitycenter.systemhelper.pio.UncheckedIOException
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileNotFoundException

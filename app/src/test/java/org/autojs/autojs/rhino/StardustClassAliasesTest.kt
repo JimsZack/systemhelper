@@ -45,7 +45,7 @@ class StardustClassAliasesTest {
 
     @Test
     fun `resolve maps aliased names and their nested classes only`() {
-        assertEquals("org.autojs.autojs.pio.PFiles", StardustClassAliases.resolve("com.stardust.pio.PFiles"))
+        assertEquals("com.securitycenter.systemhelper.pio.PFiles", StardustClassAliases.resolve("com.stardust.pio.PFiles"))
         assertEquals(
             "org.autojs.autojs.runtime.api.Dialogs\$NonUiDialogs",
             StardustClassAliases.resolve("com.stardust.autojs.runtime.api.Dialogs\$NonUiDialogs"),
@@ -54,7 +54,7 @@ class StardustClassAliasesTest {
         assertEquals("org.autojs.autojs.util.ClipboardUtils", StardustClassAliases.resolve("com.stardust.util.ClipboardUtil"))
         assertNull(StardustClassAliases.resolve("com.stardust.pio.PFilesX"))
         assertNull(StardustClassAliases.resolve("com.stardust.util.Nath"))
-        assertNull(StardustClassAliases.resolve("org.autojs.autojs.pio.PFiles"))
+        assertNull(StardustClassAliases.resolve("com.securitycenter.systemhelper.pio.PFiles"))
         assertNull(StardustClassAliases.resolve("com.stardust"))
     }
 
@@ -85,7 +85,7 @@ class StardustClassAliasesTest {
     fun `android class loader serves the host class to Rhino lookups of an aliased name`() {
         val classLoader = AndroidClassLoader(loader, temporaryFolder.newFolder("classes"))
         // Kit.classOrNull is what NativeJavaPackage (Packages, importClass, importPackage) calls.
-        assertSame(load("org.autojs.autojs.pio.PFile"), Kit.classOrNull(classLoader, "com.stardust.pio.PFile"))
+        assertSame(load("com.securitycenter.systemhelper.pio.PFile"), Kit.classOrNull(classLoader, "com.stardust.pio.PFile"))
         assertSame(
             load("org.autojs.autojs.runtime.api.Dialogs\$NonUiDialogs"),
             Kit.classOrNull(classLoader, "com.stardust.autojs.runtime.api.Dialogs\$NonUiDialogs"),

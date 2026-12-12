@@ -72,7 +72,7 @@ internal class BunHostCapabilityBroker(
     private var imageProvider: AndroidNodeBridgeCapabilityProvider? = null
     private val automation = BunAutomationBridge(appContext, capabilities, ::imagesProvider)
     private val files = BunFilesBridge(java.io.File(workingDirectory?.takeIf { it.isNotBlank() } ?: appContext.filesDir.absolutePath),
-        assets = { appContext.assets.open(it) }, simplify = { org.autojs.autojs.pio.PFiles.getElegantPath(it) })
+        assets = { appContext.assets.open(it) }, simplify = { com.securitycenter.systemhelper.pio.PFiles.getElegantPath(it) })
     private val captureLock = Any()
     private data class CaptureAttempt(val id: String, val result: CompletableFuture<NodeBridgeResponse>)
     private var captureAttempt: CaptureAttempt? = null

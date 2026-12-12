@@ -7,7 +7,7 @@ import org.autojs.autojs.model.explorer.ExplorerItem
 import org.autojs.autojs.model.explorer.ExplorerPage
 import org.autojs.autojs.model.explorer.ExplorerProjectPage
 import org.autojs.autojs.model.explorer.ExplorerSamplePage
-import org.autojs.autojs.pio.PFiles.getNameWithoutExtension
+import com.securitycenter.systemhelper.pio.PFiles.getNameWithoutExtension
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.ViewUtils

@@ -8,7 +8,7 @@ import org.autojs.autojs.core.inputevent.InputEventObserver
 import org.autojs.autojs.core.inputevent.RootAutomator
 import org.autojs.autojs.engine.RootAutomatorEngine
 import org.autojs.autojs.engine.RootAutomatorEngine.Companion.setTouchDevice
-import org.autojs.autojs.pio.UncheckedIOException
+import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.runtime.api.ScreenMetrics
 import java.io.DataOutputStream
 import java.io.File

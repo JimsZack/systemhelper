@@ -6,7 +6,7 @@ import android.os.Bundle;
 import android.text.TextUtils;
 import androidx.annotation.Nullable;
 import org.autojs.autojs.external.ScriptIntents;
-import org.autojs.autojs.pio.PFiles;
+import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.script.ScriptLaunchSourceFactory;
 import org.autojs.autojs.ui.BaseActivity;
 import org.autojs.autojs.ui.common.ScriptOperations;

@@ -4,8 +4,8 @@ import android.content.res.AssetManager;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import org.autojs.autojs.model.script.ScriptFile;
-import org.autojs.autojs.pio.PFiles;
-import org.autojs.autojs.pio.UncheckedIOException;
+import com.securitycenter.systemhelper.pio.PFiles;
+import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.script.JavaScriptSource;
 import org.autojs.autojs.script.ScriptSource;
 

@@ -2,7 +2,7 @@ package org.autojs.autojs.script;
 
 import androidx.annotation.NonNull;
 
-import org.autojs.autojs.pio.PFiles;
+import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.util.FileUtils;
 
 import java.io.File;

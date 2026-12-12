@@ -14,8 +14,8 @@ import org.autojs.autojs.core.plugin.Plugin.PluginLoadException
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.pio.PFiles.copyAssetDir
-import org.autojs.autojs.pio.PFiles.deleteRecursively
+import com.securitycenter.systemhelper.pio.PFiles.copyAssetDir
+import com.securitycenter.systemhelper.pio.PFiles.deleteRecursively
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage

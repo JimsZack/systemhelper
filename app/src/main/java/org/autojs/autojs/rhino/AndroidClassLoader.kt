@@ -18,7 +18,7 @@ import org.autojs.autojs.core.plugin.dex.DexCompilerVerifiedArtifact
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageCatalog
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackages
 import org.autojs.autojs.engine.compile.CompileSupport
-import org.autojs.autojs.pio.PFiles.deleteFilesOfDir
+import com.securitycenter.systemhelper.pio.PFiles.deleteFilesOfDir
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.util.MD5Utils.md5
 import org.autojs.autojs.util.StringUtils.str
