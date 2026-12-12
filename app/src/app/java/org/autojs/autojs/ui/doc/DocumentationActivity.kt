@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.doc
 import android.os.Bundle
 import android.webkit.WebView
 import androidx.activity.OnBackPressedCallback
-import org.autojs.autojs.event.BackPressedHandler
+import com.securitycenter.systemhelper.event.BackPressedHandler
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.DocsUtils.INDEX_URL_SUFFIX
 import org.autojs.autojs.util.DocsUtils.getUrl

@@ -25,7 +25,7 @@ class ResultAdapterFunctionTest {
             var uiThread = false;
             var RhinoUtils = { isUiThread: function () { return uiThread; } };
             var ContinuationResult = org.autojs.autojs.rhino.continuation.Continuation.Result;
-            var runtime = { threads: { disposable: function () { return new org.autojs.autojs.concurrent.VolatileDispose(); } } };
+            var runtime = { threads: { disposable: function () { return new com.securitycenter.systemhelper.concurrent.VolatileDispose(); } } };
             var continuation = {
                 enabled: false,
                 create: function () {

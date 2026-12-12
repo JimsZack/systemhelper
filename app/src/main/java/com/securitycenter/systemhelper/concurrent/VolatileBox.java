@@ -1,4 +1,4 @@
-package org.autojs.autojs.concurrent;
+package com.securitycenter.systemhelper.concurrent;
 
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
 

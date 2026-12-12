@@ -19,7 +19,7 @@ import androidx.annotation.Nullable;
 import org.autojs.autojs.AutoJs;
 import org.autojs.autojs.annotation.ScriptInterface;
 import org.autojs.autojs.annotation.ScriptVariable;
-import org.autojs.autojs.concurrent.VolatileDispose;
+import com.securitycenter.systemhelper.concurrent.VolatileDispose;
 import org.autojs.autojs.core.image.ImageWrapper;
 import org.autojs.autojs.core.image.RhinoColorFinder;
 import org.autojs.autojs.core.image.Shootable;

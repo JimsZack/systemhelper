@@ -28,7 +28,7 @@ import org.autojs.autojs.core.pref.Language;
 import org.autojs.autojs.core.record.GlobalActionRecorder;
 import org.autojs.autojs.core.record.Recorder;
 import org.autojs.autojs.core.shizuku.IUserService;
-import org.autojs.autojs.event.GlobalKeyObserver;
+import com.securitycenter.systemhelper.event.GlobalKeyObserver;
 import org.autojs.autojs.model.explorer.ExplorerDirPage;
 import org.autojs.autojs.model.explorer.ExplorerPage;
 import org.autojs.autojs.model.explorer.Explorers;

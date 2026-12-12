@@ -14,7 +14,7 @@ import android.widget.LinearLayout;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
 import org.autojs.autojs.core.pref.keys.EditorKeyboardKeys;
-import org.autojs.autojs.event.BackPressedHandler;
+import com.securitycenter.systemhelper.event.BackPressedHandler;
 
 import java.lang.ref.WeakReference;
 

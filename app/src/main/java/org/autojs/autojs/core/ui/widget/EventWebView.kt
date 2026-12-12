@@ -40,10 +40,10 @@ import kotlinx.coroutines.cancel
 import org.autojs.autojs.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.app.OnActivityResultDelegate
-import org.autojs.autojs.event.CoroutineSyncEventHost
-import org.autojs.autojs.event.CoroutineSyncEventHost.Companion.Event
-import org.autojs.autojs.event.EventResult
-import org.autojs.autojs.event.IEventEmitter
+import com.securitycenter.systemhelper.event.CoroutineSyncEventHost
+import com.securitycenter.systemhelper.event.CoroutineSyncEventHost.Companion.Event
+import com.securitycenter.systemhelper.event.EventResult
+import com.securitycenter.systemhelper.event.IEventEmitter
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.runtime.api.Resolvable
 import org.autojs.autojs.util.ContextUtils.findActivity

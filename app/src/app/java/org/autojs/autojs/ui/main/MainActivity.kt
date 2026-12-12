@@ -28,9 +28,9 @@ import org.autojs.autojs.app.OnActivityResultDelegate.DelegateHost
 import org.autojs.autojs.core.accessibility.AccessibilityTool
 import org.autojs.autojs.core.permission.RequestPermissionCallbacks
 import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.event.BackPressedHandler
-import org.autojs.autojs.event.BackPressedHandler.DoublePressExit
-import org.autojs.autojs.event.BackPressedHandler.HostActivity
+import com.securitycenter.systemhelper.event.BackPressedHandler
+import com.securitycenter.systemhelper.event.BackPressedHandler.DoublePressExit
+import com.securitycenter.systemhelper.event.BackPressedHandler.HostActivity
 import org.autojs.autojs.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.Permissions
 import org.autojs.autojs.service.ForegroundService

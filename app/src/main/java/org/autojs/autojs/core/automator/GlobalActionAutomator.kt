@@ -12,7 +12,7 @@ import android.os.HandlerThread
 import android.util.Log
 import android.view.ViewConfiguration
 
-import org.autojs.autojs.concurrent.VolatileDispose
+import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import org.autojs.autojs.runtime.api.ScreenMetrics
 import com.securitycenter.systemhelper.R
 

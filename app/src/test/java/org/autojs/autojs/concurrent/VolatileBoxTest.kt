@@ -281,7 +281,7 @@ class VolatileBoxTest {
 
         private val DEVICE_CASES = listOf(
             // typeof of the bare name is "undefined" in both states (the name still resolves), that of global.VolatileBox "function".
-            "typeof global.VolatileBox + ':' + (new VolatileBox() instanceof Packages.org.autojs.autojs.concurrent.VolatileBox)" to "\"function:true\"",
+            "typeof global.VolatileBox + ':' + (new VolatileBox() instanceof Packages.com.securitycenter.systemhelper.concurrent.VolatileBox)" to "\"function:true\"",
             // A notification sent before the wait is kept for it, once.
             quick("b.setAndNotify('k');", "b.blockedGet(3000)") to "\"k:true\"",
             quick("b.unblock('u');", "b.blockedGetOrThrow(3000, java.lang.IllegalStateException)") to "\"u:true\"",

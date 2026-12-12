@@ -10,7 +10,7 @@ import android.view.ViewTreeObserver
 import android.widget.FrameLayout
 import kotlinx.coroutines.Runnable
 import org.autojs.autojs.annotation.ScriptInterface
-import org.autojs.autojs.concurrent.VolatileDispose
+import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import org.autojs.autojs.core.floaty.BaseResizableFloatyWindow
 import org.autojs.autojs.core.floaty.RawWindow
 import org.autojs.autojs.core.ui.JsViewHelper

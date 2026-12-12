@@ -7,7 +7,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.view.WindowManager
 import android.view.WindowManager.LayoutParams
-import org.autojs.autojs.concurrent.VolatileDispose
+import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import org.autojs.autojs.core.ui.inflater.Exceptions
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService

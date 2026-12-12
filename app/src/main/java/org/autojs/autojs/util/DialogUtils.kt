@@ -25,7 +25,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.annotation.ReservedForCompatibility
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.event.BackCompat
+import com.securitycenter.systemhelper.event.BackCompat
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.theme.preference.LongClickablePreferenceLike

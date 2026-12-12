@@ -29,7 +29,7 @@ import org.autojs.autojs.core.ui.inflater.ImageLoader
 import org.autojs.autojs.core.ui.inflater.util.Drawables
 import org.autojs.autojs.engine.NodeJsRuntimePluginHost
 import org.autojs.autojs.engine.compile.CompileSupport
-import org.autojs.autojs.event.GlobalKeyObserver
+import com.securitycenter.systemhelper.event.GlobalKeyObserver
 import org.autojs.autojs.external.receiver.DynamicBroadcastReceivers
 import org.autojs.autojs.inrt.InrtShortcuts
 import org.autojs.autojs.ipc.InAppEventBus

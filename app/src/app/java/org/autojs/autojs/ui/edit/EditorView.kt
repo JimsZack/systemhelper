@@ -65,7 +65,7 @@ import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.EditorKeys
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.event.BackPressedHandler.HostActivity
+import com.securitycenter.systemhelper.event.BackPressedHandler.HostActivity
 import org.autojs.autojs.execution.ScriptExecution
 import org.autojs.autojs.model.autocomplete.AutoCompletion
 import org.autojs.autojs.model.autocomplete.CodeCompletion

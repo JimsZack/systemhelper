@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api
 
 import android.os.Looper
-import org.autojs.autojs.concurrent.VolatileBox
+import com.securitycenter.systemhelper.concurrent.VolatileBox
 import org.autojs.autojs.core.looper.Timer
 import org.autojs.autojs.core.looper.Timer.Companion.getTimerId
 import org.autojs.autojs.core.looper.TimerThread

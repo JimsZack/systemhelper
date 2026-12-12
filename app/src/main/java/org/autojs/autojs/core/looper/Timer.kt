@@ -4,7 +4,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.util.SparseArray
-import org.autojs.autojs.concurrent.VolatileBox
+import com.securitycenter.systemhelper.concurrent.VolatileBox
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.mozilla.javascript.Callable

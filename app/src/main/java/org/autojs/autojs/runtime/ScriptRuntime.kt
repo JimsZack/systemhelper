@@ -10,7 +10,7 @@ import kotlinx.coroutines.SupervisorJob
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.annotation.ScriptInterface
 import org.autojs.autojs.annotation.ScriptVariable
-import org.autojs.autojs.concurrent.VolatileDispose
+import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import org.autojs.autojs.core.accessibility.AccessibilityBridge
 import org.autojs.autojs.core.accessibility.AccessibilityService
 import org.autojs.autojs.core.accessibility.SimpleActionAutomator

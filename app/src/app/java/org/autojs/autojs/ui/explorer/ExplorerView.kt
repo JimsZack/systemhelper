@@ -46,7 +46,7 @@ import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerProvider
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveSessionConnection
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.event.BackCompat
+import com.securitycenter.systemhelper.event.BackCompat
 import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.model.explorer.Explorer
 import org.autojs.autojs.model.explorer.ExplorerChangeEvent

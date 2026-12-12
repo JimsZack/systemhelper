@@ -8,7 +8,7 @@ import android.view.ViewGroup
 import android.webkit.WebView
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import com.google.android.material.tabs.TabLayout
-import org.autojs.autojs.event.BackPressedHandler
+import com.securitycenter.systemhelper.event.BackPressedHandler
 import org.autojs.autojs.ui.doc.DocumentationActivity.Companion.generateInjectCodeForBottomInsets
 import org.autojs.autojs.ui.fragment.BindingDelegates.viewBinding
 import org.autojs.autojs.ui.main.MainActivity

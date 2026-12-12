@@ -14,7 +14,7 @@ import android.util.Base64;
 import androidx.annotation.Nullable;
 
 import org.autojs.autojs.app.GlobalAppContext;
-import org.autojs.autojs.concurrent.UnderUseExecutors;
+import com.securitycenter.systemhelper.concurrent.UnderUseExecutors;
 
 import java.io.IOException;
 import java.lang.ref.WeakReference;
