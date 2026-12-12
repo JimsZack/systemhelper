@@ -1,4 +1,4 @@
-package org.autojs.autojs.net;
+package com.securitycenter.systemhelper.net;
 
 import org.autojs.autojs.pio.UncheckedIOException;
 

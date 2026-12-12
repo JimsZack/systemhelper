@@ -5,7 +5,7 @@ import android.os.Handler
 import android.os.Looper
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.lang.ThreadCompat
+import com.securitycenter.systemhelper.lang.ThreadCompat
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

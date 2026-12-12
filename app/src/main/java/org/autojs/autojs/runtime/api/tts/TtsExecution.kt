@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.tts
 
-import org.autojs.autojs.lang.ThreadCompat
+import com.securitycenter.systemhelper.lang.ThreadCompat
 import java.util.concurrent.ScheduledThreadPoolExecutor
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean

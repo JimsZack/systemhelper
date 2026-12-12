@@ -5,7 +5,7 @@ import android.os.Looper
 import androidx.annotation.CallSuper
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
-import org.autojs.autojs.lang.ThreadCompat
+import com.securitycenter.systemhelper.lang.ThreadCompat
 import org.autojs.autojs.leakcanary.LeakCanarySetup
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.Console

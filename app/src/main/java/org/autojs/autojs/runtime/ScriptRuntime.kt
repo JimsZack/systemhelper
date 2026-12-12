@@ -23,7 +23,7 @@ import org.autojs.autojs.core.plugin.center.PluginAutoMountManager
 import org.autojs.autojs.core.pref.keys.ExtensibilityKeys
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import org.autojs.autojs.engine.compile.CompileSupport
-import org.autojs.autojs.lang.ThreadCompat
+import com.securitycenter.systemhelper.lang.ThreadCompat
 import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.pio.UncheckedIOException
 import org.autojs.autojs.rhino.AndroidClassLoader

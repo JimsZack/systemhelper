@@ -4,7 +4,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.MessageQueue
 import android.util.Log
-import org.autojs.autojs.lang.ThreadCompat
+import com.securitycenter.systemhelper.lang.ThreadCompat
 import org.autojs.autojs.rhino.AutoJsContext
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptMessages

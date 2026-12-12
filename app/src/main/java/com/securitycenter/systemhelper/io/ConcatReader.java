@@ -1,4 +1,4 @@
-package org.autojs.autojs.io;
+package com.securitycenter.systemhelper.io;
 
 /*
  * Copyright (C) 2004 Stephen Ostermiller

@@ -20,7 +20,7 @@ import org.autojs.autojs.execution.ScriptExecutionObserver;
 import org.autojs.autojs.execution.ScriptExecutionTask;
 import org.autojs.autojs.execution.SimpleScriptExecutionListener;
 import org.autojs.autojs.core.ui.preview.UiPreviewScriptExecution;
-import org.autojs.autojs.lang.ThreadCompat;
+import com.securitycenter.systemhelper.lang.ThreadCompat;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.api.Console;
 import org.autojs.autojs.runtime.api.modules.engines.Engines;

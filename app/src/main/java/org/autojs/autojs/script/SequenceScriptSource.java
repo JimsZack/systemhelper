@@ -3,7 +3,7 @@ package org.autojs.autojs.script;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.io.ConcatReader;
+import com.securitycenter.systemhelper.io.ConcatReader;
 
 import java.io.Reader;
 import java.io.StringReader;

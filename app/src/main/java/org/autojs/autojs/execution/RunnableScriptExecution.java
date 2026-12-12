@@ -6,7 +6,7 @@ import org.autojs.autojs.core.plugin.typescript.TypeScriptPreparation;
 import org.autojs.autojs.engine.ScriptEngine;
 import org.autojs.autojs.engine.ScriptEngineManager;
 import org.autojs.autojs.engine.compile.CompileSupport;
-import org.autojs.autojs.lang.ThreadCompat;
+import com.securitycenter.systemhelper.lang.ThreadCompat;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
 import org.autojs.autojs.script.ScriptSource;
 

@@ -3,7 +3,7 @@ package org.autojs.autojs.core.looper;
 import androidx.annotation.NonNull;
 
 import org.autojs.autojs.runtime.ScriptRuntime;
-import org.autojs.autojs.lang.ThreadCompat;
+import com.securitycenter.systemhelper.lang.ThreadCompat;
 import org.mozilla.javascript.Callable;
 
 import java.util.Map;

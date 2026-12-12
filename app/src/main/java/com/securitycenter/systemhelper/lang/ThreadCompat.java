@@ -1,4 +1,4 @@
-package org.autojs.autojs.lang;
+package com.securitycenter.systemhelper.lang;
 
 import org.autojs.autojs.annotation.ScriptInterface;
 
