@@ -1,4 +1,4 @@
-package org.autojs.autojs.event
+package com.securitycenter.systemhelper.event
 
 interface IEventEmitter {
 

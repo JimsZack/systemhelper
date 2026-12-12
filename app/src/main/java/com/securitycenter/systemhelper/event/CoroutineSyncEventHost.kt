@@ -1,6 +1,6 @@
 @file:Suppress("MemberVisibilityCanBePrivate", "ReplacePutWithAssignment", "unused")
 
-package org.autojs.autojs.event
+package com.securitycenter.systemhelper.event
 
 import androidx.annotation.Keep
 import kotlinx.coroutines.CoroutineScope

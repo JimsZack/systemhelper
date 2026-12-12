@@ -1,4 +1,4 @@
-package org.autojs.autojs.event
+package com.securitycenter.systemhelper.event
 
 import org.autojs.autojs.core.pref.keys.RecordKeys
 import org.autojs.autojs.core.pref.keys.RunningKeys

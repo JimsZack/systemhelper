@@ -1,4 +1,4 @@
-package org.autojs.autojs.io
+package com.securitycenter.systemhelper.io
 
 import java.io.IOException
 import java.io.InputStream

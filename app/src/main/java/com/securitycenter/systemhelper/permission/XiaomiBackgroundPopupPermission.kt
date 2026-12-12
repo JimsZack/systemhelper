@@ -1,4 +1,4 @@
-package org.autojs.autojs.permission
+package com.securitycenter.systemhelper.permission
 
 import android.app.AppOpsManager
 import android.content.Context

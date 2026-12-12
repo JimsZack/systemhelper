@@ -1,4 +1,4 @@
-package org.autojs.autojs.ipc
+package com.securitycenter.systemhelper.ipc
 
 import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.MutableSharedFlow
