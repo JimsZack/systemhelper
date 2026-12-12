@@ -26,7 +26,7 @@ import org.autojs.autojs.core.pref.keys.A11yKeys
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.runtime.exception.ScriptException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.service.AccessibilityInteractionClient
+import com.securitycenter.systemhelper.service.AccessibilityInteractionClient
 import org.autojs.autojs.ui.accessibility.A11yRestrictedSettingsGuide
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.RootUtils

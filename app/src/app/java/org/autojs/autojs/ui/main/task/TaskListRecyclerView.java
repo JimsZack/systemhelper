@@ -24,7 +24,7 @@ import org.autojs.autojs.AutoJs;
 import org.autojs.autojs.execution.ScriptExecution;
 import org.autojs.autojs.execution.ScriptExecutionListener;
 import org.autojs.autojs.execution.SimpleScriptExecutionListener;
-import org.autojs.autojs.groundwork.WrapContentLinearLayoutManager;
+import com.securitycenter.systemhelper.groundwork.WrapContentLinearLayoutManager;
 import org.autojs.autojs.script.AutoFileSource;
 import org.autojs.autojs.script.AutoJs4ScriptSource;
 import org.autojs.autojs.script.JavaScriptFileSource;

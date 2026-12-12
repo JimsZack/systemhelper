@@ -19,8 +19,8 @@ import org.autojs.autojs.app.OnActivityResultDelegate;
 import org.autojs.autojs.app.SimpleActivityLifecycleCallbacks;
 import org.autojs.autojs.core.activity.StartForResultActivity;
 import org.autojs.autojs.core.pref.keys.RunningKeys;
-import org.autojs.autojs.service.ForegroundServiceManifest;
-import org.autojs.autojs.service.ForegroundServicePermissionGuard;
+import com.securitycenter.systemhelper.service.ForegroundServiceManifest;
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard;
 import org.autojs.autojs.util.ForegroundServiceUtils;
 
 import java.lang.ref.WeakReference;

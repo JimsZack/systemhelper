@@ -15,8 +15,8 @@ import org.autojs.autojs.core.accessibility.control.A11yServiceController.Ensure
 import org.autojs.autojs.core.console.GlobalConsole
 import org.autojs.autojs.execution.ScriptExecutionGlobalListener
 import org.autojs.autojs.external.fileprovider.AppFileProvider
-import org.autojs.autojs.ipc.LayoutInspectEvent
-import org.autojs.autojs.ipc.LayoutInspectEventBus
+import com.securitycenter.systemhelper.ipc.LayoutInspectEvent
+import com.securitycenter.systemhelper.ipc.LayoutInspectEventBus
 import org.autojs.autojs.pluginclient.DevPluginService
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.AppUtils

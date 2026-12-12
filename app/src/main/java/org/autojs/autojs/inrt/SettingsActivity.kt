@@ -11,7 +11,7 @@ import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.runtime.api.Permissions
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.project.RuntimeRequiredPermissions
-import org.autojs.autojs.service.ForegroundServiceManifest
+import com.securitycenter.systemhelper.service.ForegroundServiceManifest
 import org.autojs.autojs.theme.preference.Syncable
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R

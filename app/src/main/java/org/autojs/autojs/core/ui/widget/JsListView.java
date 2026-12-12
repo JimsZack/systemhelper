@@ -12,7 +12,7 @@ import org.autojs.autojs.core.ui.ViewExtras;
 import org.autojs.autojs.core.ui.inflater.DynamicLayoutInflater;
 import org.autojs.autojs.core.ui.nativeview.NativeView;
 import org.autojs.autojs.core.ui.nativeview.ViewPrototype;
-import org.autojs.autojs.groundwork.WrapContentLinearLayoutManager;
+import com.securitycenter.systemhelper.groundwork.WrapContentLinearLayoutManager;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.util.ViewUtils;
 import org.w3c.dom.Node;

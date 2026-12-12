@@ -8,8 +8,8 @@ import android.os.SystemClock
 import androidx.core.content.ContextCompat
 import org.autojs.autojs.execution.ExecutionConfig
 import org.autojs.autojs.external.foreground.PythonLongRunningForegroundService
-import org.autojs.autojs.service.ForegroundServiceManifest
-import org.autojs.autojs.service.ForegroundServicePermissionGuard
+import com.securitycenter.systemhelper.service.ForegroundServiceManifest
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract
 import java.lang.ref.WeakReference
 import java.util.UUID

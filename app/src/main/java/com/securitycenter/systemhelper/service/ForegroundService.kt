@@ -1,4 +1,4 @@
-package org.autojs.autojs.service
+package com.securitycenter.systemhelper.service
 
 import android.content.Context
 import android.content.Intent

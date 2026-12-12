@@ -134,7 +134,7 @@ class Issue594ForegroundServiceProducerDeviceTest {
                 }
             }
             function service() {
-                return new org.autojs.autojs.service.ForegroundService(context);
+                return new com.securitycenter.systemhelper.service.ForegroundService(context);
             }
             try {
                 result.start = String(service().start());

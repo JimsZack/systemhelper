@@ -33,7 +33,7 @@ import com.securitycenter.systemhelper.event.BackPressedHandler.DoublePressExit
 import com.securitycenter.systemhelper.event.BackPressedHandler.HostActivity
 import org.autojs.autojs.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.Permissions
-import org.autojs.autojs.service.ForegroundService
+import com.securitycenter.systemhelper.service.ForegroundService
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorManager.addViewBackground
 import org.autojs.autojs.theme.widget.ThemeColorFloatingActionButton

@@ -22,7 +22,7 @@ import org.autojs.autojs.permission.WriteSecureSettingsPermission
 import org.autojs.autojs.permission.WriteSystemSettingsPermission
 import org.autojs.autojs.permission.XiaomiBackgroundPopupPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.service.NotificationService
+import com.securitycenter.systemhelper.service.NotificationService
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.ui.wizard.WizardUi.ReturnResult
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait

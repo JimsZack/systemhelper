@@ -64,9 +64,9 @@ import org.autojs.autojs.pluginclient.JsonSocketClient
 import org.autojs.autojs.pluginclient.JsonSocketServer
 import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.service.AccessibilityServiceItemHelper
-import org.autojs.autojs.service.ForegroundService
-import org.autojs.autojs.service.NotificationService
+import com.securitycenter.systemhelper.service.AccessibilityServiceItemHelper
+import com.securitycenter.systemhelper.service.ForegroundService
+import com.securitycenter.systemhelper.service.NotificationService
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.HistoryRetentionPolicy
 import org.autojs.autojs.theme.ThemeChangeNotifier

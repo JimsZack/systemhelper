@@ -24,8 +24,8 @@ import org.autojs.autojs.core.record.AudioTrackOptions
 import org.autojs.autojs.core.record.RecordingAudioSource
 import org.autojs.autojs.core.record.RecordingForegroundLease
 import org.autojs.autojs.core.record.RecordingStopReasons
-import org.autojs.autojs.service.ForegroundServiceManifest
-import org.autojs.autojs.service.ForegroundServicePermissionGuard
+import com.securitycenter.systemhelper.service.ForegroundServiceManifest
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import java.io.File

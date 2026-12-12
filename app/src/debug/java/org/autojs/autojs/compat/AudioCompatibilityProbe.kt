@@ -22,7 +22,7 @@ import android.speech.tts.UtteranceProgressListener
 import android.util.Log
 import android.widget.TextView
 import org.autojs.autojs.runtime.api.Device
-import org.autojs.autojs.service.ForegroundService
+import com.securitycenter.systemhelper.service.ForegroundService
 import org.json.JSONObject
 import java.io.File
 import java.util.concurrent.CountDownLatch

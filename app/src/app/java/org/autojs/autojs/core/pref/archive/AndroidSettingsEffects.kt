@@ -10,7 +10,7 @@ import org.autojs.autojs.core.pref.archive.SettingsEffects.EffectException
 import org.autojs.autojs.core.pref.archive.SettingsEffects.Entry
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.core.pref.keys.GeneralKeys
-import org.autojs.autojs.service.ForegroundService
+import com.securitycenter.systemhelper.service.ForegroundService
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorCoordinator
 import org.autojs.autojs.theme.ThemeColorManager

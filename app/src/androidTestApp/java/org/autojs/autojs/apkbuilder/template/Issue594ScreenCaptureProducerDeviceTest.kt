@@ -7,7 +7,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.project.RuntimeRequiredPermissions
-import org.autojs.autojs.service.ForegroundServicePermissionGuard
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray

@@ -14,8 +14,8 @@ import android.os.IBinder
 import android.os.Looper
 import androidx.core.app.NotificationCompat
 import org.autojs.autojs.core.plugin.concurrentSnapshot
-import org.autojs.autojs.service.ForegroundServiceManifest
-import org.autojs.autojs.service.ForegroundServicePermissionGuard
+import com.securitycenter.systemhelper.service.ForegroundServiceManifest
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard
 import com.securitycenter.systemhelper.R
 import java.io.Closeable
 import java.util.UUID

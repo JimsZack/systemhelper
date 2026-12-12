@@ -2,7 +2,7 @@ package org.autojs.autojs.inrt.theme.preference
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.service.ForegroundService
+import com.securitycenter.systemhelper.service.ForegroundService
 import org.autojs.autojs.theme.preference.ThemeColorServiceSwitchPreference
 
 class ForegroundServiceSwitchPreference : ThemeColorServiceSwitchPreference {

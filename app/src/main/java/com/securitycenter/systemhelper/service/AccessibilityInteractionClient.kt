@@ -1,4 +1,4 @@
-package org.autojs.autojs.service
+package com.securitycenter.systemhelper.service
 
 import android.annotation.SuppressLint
 import java.lang.reflect.Method

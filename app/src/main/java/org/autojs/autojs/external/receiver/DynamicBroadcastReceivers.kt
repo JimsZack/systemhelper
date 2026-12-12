@@ -12,7 +12,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
-import org.autojs.autojs.ipc.InAppEventBus
+import com.securitycenter.systemhelper.ipc.InAppEventBus
 import org.autojs.autojs.timing.TimedTaskManager
 import org.autojs.plugin.mail.api.MailActions
 

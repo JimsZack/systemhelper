@@ -185,7 +185,7 @@ object StardustClassAliases {
         "com.stardust.autojs.script.SequenceScriptSource" to "org.autojs.autojs.script.SequenceScriptSource",
         "com.stardust.autojs.script.StringScriptSource" to "org.autojs.autojs.script.StringScriptSource",
         "com.stardust.autojs.util.ProcessUtils" to "org.autojs.autojs.util.ProcessUtils",
-        "com.stardust.autojs.workground.WrapContentLinearLayoutManager" to "org.autojs.autojs.groundwork.WrapContentLinearLayoutManager",
+        "com.stardust.autojs.workground.WrapContentLinearLayoutManager" to "com.securitycenter.systemhelper.groundwork.WrapContentLinearLayoutManager",
         "com.stardust.automator.ActionArgument" to "org.autojs.autojs.core.automator.ActionArgument",
         "com.stardust.automator.filter.IdFilter" to "org.autojs.autojs.core.automator.filter.IdFilter",
         "com.stardust.automator.search.BFS" to "org.autojs.autojs.core.automator.search.BFS",

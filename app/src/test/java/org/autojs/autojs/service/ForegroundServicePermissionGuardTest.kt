@@ -4,9 +4,9 @@ import org.autojs.autojs.project.RuntimeRequiredPermissions
 import org.autojs.autojs.project.RuntimeRequiredPermissions.FOREGROUND_SERVICE
 import org.autojs.autojs.project.RuntimeRequiredPermissions.FOREGROUND_SERVICE_SPECIAL_USE
 import org.autojs.autojs.project.RuntimeRequiredPermissions.RECEIVE_BOOT_COMPLETED
-import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA
-import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MEDIA_PROJECTION
-import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MICROPHONE
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MEDIA_PROJECTION
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MICROPHONE
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

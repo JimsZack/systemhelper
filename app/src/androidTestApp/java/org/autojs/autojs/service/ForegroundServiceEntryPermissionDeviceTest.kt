@@ -25,9 +25,9 @@ import org.autojs.autojs.engine.RuntimeWebMediaService
 import org.autojs.autojs.external.foreground.PythonLongRunningForegroundService
 import org.autojs.autojs.inrt.SettingsActivity
 import org.autojs.autojs.project.RuntimeRequiredPermissions
-import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA
-import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MEDIA_PROJECTION
-import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MICROPHONE
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MEDIA_PROJECTION
+import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MICROPHONE
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.After
