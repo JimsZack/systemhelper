@@ -9,8 +9,8 @@ import org.autojs.autojs.core.accessibility.codegen.store.ModelStore
 import org.autojs.autojs.core.pref.keys.LayoutInspectorKeys
 import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.SharedPreferencesStore
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.IOException
 
 /** Supplies device paths and durable preferences without adding Android dependencies to the store.

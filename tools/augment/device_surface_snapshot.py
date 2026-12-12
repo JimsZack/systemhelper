@@ -28,7 +28,7 @@ from device_bench import clear_log, console_lines, pref_value_js  # noqa: E402
 CLASSES_KT = HERE.parents[1] / "app/src/main/java/org/autojs/autojs/runtime/api/modules/global/GlobalJavaClasses.kt"
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 # The end line of a script run in the Chinese or the English app language.
 END_RE = re.compile(r"运行结束|finished in [\d.]+ seconds")
 SWITCH_MARK = "AJ6SWITCH"

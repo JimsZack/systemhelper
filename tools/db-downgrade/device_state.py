@@ -13,7 +13,7 @@ build under test replaces the installed one. On a device the maintainer keeps us
 
 The tar and the APKs stay on the PC (no database content is printed, R4); device files under /data/local/tmp are removed.
 
-Usage: py -3.12 -I tools/db-downgrade/device_state.py save|restore -s SERIAL --dir <folder> --package org.autojs.autojs6 [--package ...]
+Usage: py -3.12 -I tools/db-downgrade/device_state.py save|restore -s SERIAL --dir <folder> --package com.securitycenter.systemhelper [--package ...]
 """
 import argparse
 import hashlib

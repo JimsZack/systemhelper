@@ -34,7 +34,7 @@ body:
     attributes:
       label: Package identity
       options:
-        - org.autojs.autojs6
+        - com.securitycenter.systemhelper
         - packaged APK
         - other
     validations:

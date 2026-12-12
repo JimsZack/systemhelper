@@ -177,7 +177,7 @@ class LocalNetworkPermissionDeviceTest {
         val service = DevPluginService(context)
         if (!allowed) {
             val observer = service.enableLocalServer().test().awaitDone(4, TimeUnit.SECONDS)
-            observer.assertNoValues().assertError { it.message == context.getString(org.autojs.autojs6.R.string.error_local_network_permission_required) }
+            observer.assertNoValues().assertError { it.message == context.getString(com.securitycenter.systemhelper.R.string.error_local_network_permission_required) }
             assertFalse(service.isServerSocketConnected)
         }
     }
@@ -252,7 +252,7 @@ class LocalNetworkPermissionDeviceTest {
     @Test fun permissionRequestCanBeDeniedRetriedAndGranted() {
         requireFixture()
         assumeTrue(LocalNetworkPermission.isRequired(context) && !allowed)
-        val activityClass = if (org.autojs.autojs6.BuildConfig.isInrt) org.autojs.autojs.inrt.SettingsActivity::class.java else PreferencesActivity::class.java
+        val activityClass = if (com.securitycenter.systemhelper.BuildConfig.isInrt) org.autojs.autojs.inrt.SettingsActivity::class.java else PreferencesActivity::class.java
         val activity = instrumentation.startActivitySync(Intent(context, activityClass).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) as androidx.fragment.app.FragmentActivity
         try {
             val denied = CountDownLatch(1)

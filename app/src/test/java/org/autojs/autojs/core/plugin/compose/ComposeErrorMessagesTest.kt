@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.compose
 
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes as Codes
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

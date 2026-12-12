@@ -39,8 +39,8 @@ import org.autojs.autojs.tool.UiHandler
 import org.autojs.autojs.ui.accessibility.A11yRestrictedSettingsGuide
 import org.autojs.autojs.util.StringUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ContextFactory
 import java.io.File
 

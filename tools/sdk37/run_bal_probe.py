@@ -13,7 +13,7 @@ def main():
     parser.add_argument("--serial", required=True)
     parser.add_argument("--physical-device", action="store_true",
                         help="Use the selected lab phone; the probe and fixture are force-stopped, interrupting their work")
-    parser.add_argument("--package", choices=("org.autojs.autojs6", "org.autojs.autojs6.inrt"), default="org.autojs.autojs6")
+    parser.add_argument("--package", choices=("com.securitycenter.systemhelper", "com.securitycenter.systemhelper.inrt"), default="com.securitycenter.systemhelper")
     parser.add_argument("--route", choices=("result", "sender", "sender-legacy", "pending", "broadcast", "script-launch", "script-start", "asm", "install"), required=True)
     parser.add_argument("--sender-mode", choices=("none", "visible", "denied"), default="visible")
     parser.add_argument("--background", action="store_true")

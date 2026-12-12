@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.exception
 
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageCatalog
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame

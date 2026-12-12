@@ -13,7 +13,7 @@ import sys
 from physical_device import Device, package_name, parse_instrumentation, snapshot, utc_now, write_json
 
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 PREFIX = "org.autojs.autojs."
 CONTROL_CLASS = PREFIX + "compat.ParcelCompatibilityDeviceTest"
 PLUGIN_CLASS = PREFIX + "compat.ParcelPluginRoundTripDeviceTest"

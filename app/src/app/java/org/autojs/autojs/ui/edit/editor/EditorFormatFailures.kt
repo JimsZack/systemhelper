@@ -6,7 +6,7 @@ import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.script.JsBeautifier.FormatException
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Reports a failed "Format code" in either editor engine: a toast with a short reason, and the full error in the app

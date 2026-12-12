@@ -34,7 +34,7 @@ object SettingsTestResources {
     /** Resource names by id, from the generated R classes of the app. */
     private val names: Map<String, Map<Int, String>> by lazy {
         listOf("string", "bool", "integer").associateWith { type ->
-            Class.forName("org.autojs.autojs6.R\$$type").fields.associate { it.getInt(null) to it.name }
+            Class.forName("com.securitycenter.systemhelper.R\$$type").fields.associate { it.getInt(null) to it.name }
         }
     }
 
@@ -44,7 +44,7 @@ object SettingsTestResources {
     fun nameOf(type: String, id: Int): String = names.getValue(type)[id] ?: throw IllegalArgumentException("No R.$type resource with id $id")
 
     /** The id of `R.<type>.<name>`. */
-    fun idOf(type: String, name: String): Int = Class.forName("org.autojs.autojs6.R\$$type").getField(name).getInt(null)
+    fun idOf(type: String, name: String): Int = Class.forName("com.securitycenter.systemhelper.R\$$type").getField(name).getInt(null)
 
     /** The value of `R.<type>.<name>` with references followed. */
     fun value(type: String, name: String): String {

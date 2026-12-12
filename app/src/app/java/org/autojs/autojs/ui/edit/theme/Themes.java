@@ -9,7 +9,7 @@ import org.autojs.autojs.pio.UncheckedIOException;
 import org.autojs.autojs.app.GlobalAppContext;
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.io.File;
 import java.io.IOException;

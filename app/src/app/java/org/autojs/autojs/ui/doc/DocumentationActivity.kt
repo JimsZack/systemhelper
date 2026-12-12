@@ -9,8 +9,8 @@ import org.autojs.autojs.util.DocsUtils.INDEX_URL_SUFFIX
 import org.autojs.autojs.util.DocsUtils.getUrl
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WebViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityDocumentationBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityDocumentationBinding
 import org.intellij.lang.annotations.Language
 
 /**

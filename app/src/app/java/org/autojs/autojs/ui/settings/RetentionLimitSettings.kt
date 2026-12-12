@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.keys.HistoryKeys
 import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.storage.history.RetentionLimitUnits
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Registry of the retention limit preferences shown on the trash and version history settings page.

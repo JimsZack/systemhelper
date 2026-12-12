@@ -10,7 +10,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.util.RhinoUtils
 import org.autojs.autojs.util.StringUtils.str
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.mediastudio.api.MediaStudioErrorCodes
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Function

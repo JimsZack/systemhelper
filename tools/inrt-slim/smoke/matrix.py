@@ -65,8 +65,8 @@ COMBOS = {
     "dex": ['libs=["Runtime DEX Compilation"]'],
     "minimal": SERVICES_OFF + ['locales=["en"]'],
 }
-STORAGE_PACKAGE = "org.autojs.autojs6.inrtslim.storage"
-PACKAGES = {"smoke": "org.autojs.autojs6.inrtslim.smoke", "minimal": "org.autojs.autojs6.inrtslim.minimal"}
+STORAGE_PACKAGE = "com.securitycenter.systemhelper.inrtslim.storage"
+PACKAGES = {"smoke": "com.securitycenter.systemhelper.inrtslim.smoke", "minimal": "com.securitycenter.systemhelper.inrtslim.minimal"}
 STRICT = ["--packaged-short-forms", "--layout-inspection", "--compile-support", "--jvm-source", "--packaged-unavailable"]
 
 

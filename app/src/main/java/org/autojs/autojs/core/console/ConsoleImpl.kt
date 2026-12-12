@@ -37,7 +37,7 @@ import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.joda.time.format.DateTimeFormat
 import org.opencv.core.Point
 import org.opencv.core.Size

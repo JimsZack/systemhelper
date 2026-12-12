@@ -16,7 +16,7 @@ import org.autojs.autojs.core.accessibility.AccessibilityServiceCallback
 import org.autojs.autojs.core.accessibility.DeclaredServices
 import org.autojs.autojs.core.accessibility.OnKeyListener
 import org.autojs.autojs.core.notification.NotificationListenerService
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.ArrayDeque

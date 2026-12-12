@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.Intent
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 
 /** Opens the plugin's existing launcher; the task workbench grows there in roadmap P6. */

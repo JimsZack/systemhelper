@@ -19,8 +19,8 @@ import org.autojs.autojs.util.DocsUtils.INDEX_URL_SUFFIX
 import org.autojs.autojs.util.DocsUtils.getUrl
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WebViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FragmentOnlineDocsBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FragmentOnlineDocsBinding
 import org.greenrobot.eventbus.EventBus
 import org.greenrobot.eventbus.Subscribe
 

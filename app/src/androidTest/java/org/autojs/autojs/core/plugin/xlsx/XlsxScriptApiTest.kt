@@ -31,7 +31,7 @@ import java.util.concurrent.atomic.AtomicReference
  * (before plugin P2.3) a write fails without leaving the output behind. Skipped when the plugin is not installed.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.xlsx.XlsxScriptApiTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.xlsx.XlsxScriptApiTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 针对已安装的 3-Tally Sheet 插件端到端检查 `xlsx` 脚本模块 (3-Tally Sheet 路线图 P1.3): 由正式 Rhino 引擎运行的脚本经便捷层读取 CSV (行, 表头对象,

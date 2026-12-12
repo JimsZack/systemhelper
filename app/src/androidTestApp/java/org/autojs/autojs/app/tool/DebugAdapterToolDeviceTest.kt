@@ -25,7 +25,7 @@ import org.autojs.autojs.core.plugin.center.PluginWakeManager
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.drawer.DrawerMenuAdapter
 import org.autojs.autojs.ui.main.drawer.DrawerMenuDisposableItem
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.debug.adapter.api.DebugAdapterIds
 import org.autojs.plugin.debug.adapter.api.DebugAdapterContract as C
 import org.junit.After

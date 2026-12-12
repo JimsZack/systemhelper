@@ -19,8 +19,8 @@ import org.autojs.autojs.core.automator.diagnostics.SelectorExplainer
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyView
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.LayoutInspectorResultItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.LayoutInspectorResultItemBinding
 
 /**
  * The flat list of the current matches (roadmap P2.1, D1): one row per match with the node summary

@@ -10,7 +10,7 @@ import org.autojs.autojs.core.ui.widget.JsConsoleView
 import org.autojs.autojs.core.ui.widget.JsGlobalConsoleView
 import org.autojs.autojs.tool.UiHandler
 import org.autojs.autojs.ui.log.LogPageConsoleSettings
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Test
 import org.junit.runner.RunWith

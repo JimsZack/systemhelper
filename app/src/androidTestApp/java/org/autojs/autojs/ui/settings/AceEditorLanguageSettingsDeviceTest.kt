@@ -14,7 +14,7 @@ import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.editor.api.EditorPluginContract
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.After

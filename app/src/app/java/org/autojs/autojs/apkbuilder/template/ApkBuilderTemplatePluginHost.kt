@@ -8,8 +8,8 @@ import org.autojs.autojs.core.plugin.center.PluginAbiUtils
 import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.util.AndroidUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuildRequest
 import org.autojs.plugin.apkbuilder.template.ApkKeyStoreRequest
 import org.autojs.plugin.apkbuilder.template.ApkKeyStoreResult

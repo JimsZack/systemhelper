@@ -22,7 +22,7 @@ import java.io.File
  */
 class AppUpdateArchiveTest {
 
-    private val host = "org.autojs.autojs6"
+    private val host = "com.securitycenter.systemhelper"
     private val ours = setOf("31a681fc")
     private val theirs = setOf("ffee")
 

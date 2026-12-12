@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import org.autojs.autojs.core.plugin.terminal.ThreeShellTerminalOfficialPlugin
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.mcp.server.api.McpServerActions
 import org.autojs.plugin.mcp.server.api.McpServerIds
 import org.autojs.plugin.terminal.api.TerminalActions

@@ -7,7 +7,7 @@ import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingEffect.APPLY
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Configuration (docs/settings/ROADMAP.md P2.1, appendix A.1 `general`): documentation source, restart

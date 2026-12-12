@@ -30,7 +30,7 @@ import time
 import uuid
 
 HERE = pathlib.Path(__file__).resolve().parent
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-devopts-check"
 MARK = "AJ6DEVOPTS"
@@ -38,7 +38,7 @@ SCREENSHOT_STEPS = ("settings", "developer", "dialog", "plugin-settings", "plugi
 
 SCRIPT = r"""
 var MARK = '__MARK__', RUN = '__RUN__', DIR = '__DIR__';
-var R = Packages.org.autojs.autojs6.R;
+var R = Packages.com.securitycenter.systemhelper.R;
 var File = java.io.File;
 var TimeUnit = java.util.concurrent.TimeUnit;
 var app = context.getApplicationContext();

@@ -7,7 +7,7 @@ import android.os.Build
 import android.net.Uri
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.engine.NodeJsRuntimePluginHost
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import android.os.Handler
 import android.os.Looper
 import android.text.TextUtils
@@ -139,7 +139,7 @@ open class AssetsProjectLauncher(private val mAssetsProjectDir: String, private 
         AutoJs.instance.globalConsole.error(message)
         if (activity == null || activity.isFinishing || activity.isDestroyed) return
         MaterialDialog.Builder(activity)
-            .title("AutoJs6 Node.js Runtime")
+            .title("SystemHelper Node.js Runtime")
             .content(message)
             .positiveText(R.string.text_download)
             .negativeText(R.string.text_exit)
@@ -392,11 +392,11 @@ open class AssetsProjectLauncher(private val mAssetsProjectDir: String, private 
 
         /**
          * Hands the `useFeatures` of the packaged project.json (or one of its aliases) to the execution config,
-         * as `ProjectLauncher` does for projects run inside AutoJs6. Packaged apps built before 6.8.1 left them out,
+         * as `ProjectLauncher` does for projects run inside SystemHelper. Packaged apps built before 6.8.1 left them out,
          * so `continuation` was never enabled there (docs/issues/ROADMAP.md P5.2, D6).
          *
          * zh-CN: 把打包进来的 project.json 的 `useFeatures` (或其别名) 交给执行配置,
-         * 与 AutoJs6 内运行项目时 `ProjectLauncher` 的做法相同. 6.8.1 之前打包的应用不交,
+         * 与 SystemHelper 内运行项目时 `ProjectLauncher` 的做法相同. 6.8.1 之前打包的应用不交,
          * 因此其中的 `continuation` 从未启用 (docs/issues/ROADMAP.md P5.2, D6).
          */
         internal fun withProjectFeatures(launch: ScriptLaunchSourceFactory.Launch, projectConfig: ProjectConfig?) =

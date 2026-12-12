@@ -23,7 +23,7 @@ plugins {
     id("idea")
 }
 
-val globalNamespace = "org.autojs.autojs6"
+val globalNamespace = "com.securitycenter.systemhelper"
 val globalApplicationId = "com.securitycenter.systemhelper"
 
 // The FileProvider authority of each build goes into the manifest placeholder "authorities" and into this

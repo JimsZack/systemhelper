@@ -11,7 +11,7 @@ import org.autojs.autojs.pio.PFiles.getNameWithoutExtension
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.*
 
 /**

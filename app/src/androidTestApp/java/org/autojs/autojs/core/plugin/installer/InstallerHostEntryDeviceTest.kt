@@ -29,7 +29,7 @@ import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.center.PluginCenterActivity
 import org.autojs.autojs.ui.explorer.ExplorerView
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertEquals

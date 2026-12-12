@@ -28,9 +28,9 @@ import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ExplorerSelectionActionBinding
-import org.autojs.autojs6.databinding.ExplorerViewBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ExplorerSelectionActionBinding
+import com.securitycenter.systemhelper.databinding.ExplorerViewBinding
 import java.util.Collections
 import java.util.WeakHashMap
 import kotlin.math.roundToInt

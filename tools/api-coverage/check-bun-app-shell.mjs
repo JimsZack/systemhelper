@@ -24,7 +24,7 @@ const SKIPPED = new Set(['app.autojs']);
 
 // A client with every grant of the family, whose host answers only the app identity: building the modules and
 // reading their members must not reach the host otherwise.
-const IDENTITY = {packageName: 'org.autojs.autojs6', versionName: '6.8.0', versionCode: 5935};
+const IDENTITY = {packageName: 'com.securitycenter.systemhelper', versionName: '6.8.0', versionCode: 5935};
 async function client(capabilities, calls = []) {
   return sdk.createHostClient({socket: 'coverage', fetch: async (url, init) => {
     if (url.endsWith('/info')) return Response.json({ok: true, bridgeVersion: 1, capabilities, limits: {}});

@@ -15,7 +15,7 @@ import org.autojs.autojs.ui.widget.EWebView
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DocsUtils
 import org.autojs.autojs.util.WebViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Keeps the editor's pinned documentation independent from the host app day/night theme.

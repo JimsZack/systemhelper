@@ -14,8 +14,8 @@ import kotlin.jvm.functions.Function2;
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorDialogBuilder;
 import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoDataItem;
 import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoDataSummary;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.DialogListViewBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.DialogListViewBinding;
 
 import java.util.Comparator;
 import java.util.List;

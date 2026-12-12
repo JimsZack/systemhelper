@@ -24,8 +24,8 @@ import org.autojs.autojs.core.plugin.center.PluginCenterRowSheets.RecordingListe
 import org.autojs.autojs.core.plugin.center.download.PluginDownloadFailure
 import org.autojs.autojs.core.plugin.center.download.PluginDownloadState
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginCenterRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginCenterRecyclerViewItemBinding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

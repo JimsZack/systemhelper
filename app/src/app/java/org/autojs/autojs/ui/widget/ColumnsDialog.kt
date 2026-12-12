@@ -17,7 +17,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.theme.preference.MaterialDialogPreference
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Locale
 import kotlin.math.roundToInt
 

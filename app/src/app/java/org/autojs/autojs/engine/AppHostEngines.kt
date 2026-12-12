@@ -24,7 +24,7 @@ import org.autojs.autojs.script.PythonScriptSource
 import org.autojs.autojs.script.ScriptSource
 import org.autojs.autojs.ui.jvm.JvmSourcePluginUi
 import org.autojs.autojs.ui.python.PythonRuntimePluginUi
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /**
  * The script engines only AutoJs6 has (docs/inrt-slim/ROADMAP.md D40, D53, D58; P6.12, P6.23, P6.27), registered with

@@ -17,8 +17,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 APP_DIR = REPO / 'app/build/outputs/apk/app/debug'
 TEST_APK = REPO / 'app/build/outputs/apk/androidTest/app/debug/app-app-debug-androidTest.apk'
-PKG = 'org.autojs.autojs6'
-RUNNER = 'org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner'
+PKG = 'com.securitycenter.systemhelper'
+RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
 CLASSES = [
     'org.autojs.autojs.ui.floating.CircularMenuMoreDialogInstrumentationTest',
     'org.autojs.autojs.app.CircularMenuOperationDialogInstrumentationTest',

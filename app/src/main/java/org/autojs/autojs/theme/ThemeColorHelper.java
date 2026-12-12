@@ -38,7 +38,7 @@ import org.autojs.autojs.theme.dialog.DialogWidgetColors;
 import org.autojs.autojs.theme.internal.ScrollingViewEdgeGlowColorHelper;
 import org.autojs.autojs.util.ColorUtils;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 /**
  * Created by Stardust on Oct 24, 2016.

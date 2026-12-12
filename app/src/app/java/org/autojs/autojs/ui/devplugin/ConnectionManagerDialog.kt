@@ -21,13 +21,13 @@ import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.A11yServiceManagerEntryItemBinding
-import org.autojs.autojs6.databinding.A11yServiceManagerSwitchItemBinding
-import org.autojs.autojs6.databinding.ConnectionManagerHeaderButtonBinding
-import org.autojs.autojs6.databinding.ConnectionManagerClientItemBinding
-import org.autojs.autojs6.databinding.DialogConnectionManagerBinding
-import org.autojs.autojs6.databinding.OperationDialogItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.A11yServiceManagerEntryItemBinding
+import com.securitycenter.systemhelper.databinding.A11yServiceManagerSwitchItemBinding
+import com.securitycenter.systemhelper.databinding.ConnectionManagerHeaderButtonBinding
+import com.securitycenter.systemhelper.databinding.ConnectionManagerClientItemBinding
+import com.securitycenter.systemhelper.databinding.DialogConnectionManagerBinding
+import com.securitycenter.systemhelper.databinding.OperationDialogItemBinding
 import kotlin.math.roundToInt
 
 /**

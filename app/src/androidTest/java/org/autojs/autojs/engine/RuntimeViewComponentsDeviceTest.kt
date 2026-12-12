@@ -121,7 +121,7 @@ class RuntimeViewComponentsDeviceTest {
         val instrumentation = InstrumentationRegistry.getInstrumentation()
         instrumentation.runOnMainSync {
             val session = NodeBridgeUiSession("component-release", JSONObject())
-            val theme = android.view.ContextThemeWrapper(context, org.autojs.autojs6.R.style.ScriptTheme)
+            val theme = android.view.ContextThemeWrapper(context, com.securitycenter.systemhelper.R.style.ScriptTheme)
             val root = NodeBridgeUiRenderer(theme, session).createView(RuntimeUiInterop.xml("<viewpager><webview id='a'/><text/><webview id='b'/></viewpager>"))
             val views = listOf("a", "b").map { RuntimeViewComponents.find(root, it) as RuntimeWebView }
             assertTrue(views.none { it.disposed }); RuntimeViewComponents.dispose(root)

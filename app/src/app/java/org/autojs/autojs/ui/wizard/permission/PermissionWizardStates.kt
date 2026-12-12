@@ -19,7 +19,7 @@ import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.service.NotificationService
 import org.autojs.autojs.util.RomUtils
 import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku
 
 /**

@@ -81,7 +81,7 @@ class PackagedScriptModulesProducerDeviceTest {
         const val MARK = "P71_PRODUCER"
         const val ARG_APPS = "autojs.p71.apps"
         const val APP_ALL = "c"
-        const val PACKAGE_PREFIX = "org.autojs.autojs6.p71"
+        const val PACKAGE_PREFIX = "com.securitycenter.systemhelper.p71"
         const val MODULES = "assets/modules/"
 
         // Static names (require and the global getters), and os through a computed name the scan cannot see.

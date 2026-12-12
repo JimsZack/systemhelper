@@ -66,7 +66,7 @@ class CompanionPackOverviewTest {
     @Test
     fun warningsOfANewerFormatAndOfAnotherHostPackage() {
         val manifest = CompanionPackTestKit.standardPack().manifest
-        assertEquals(setOf(Warning.OTHER_HOST_PACKAGE), CompanionPackOverview.of(manifest, "org.autojs.autojs6.inrt").warnings)
+        assertEquals(setOf(Warning.OTHER_HOST_PACKAGE), CompanionPackOverview.of(manifest, "com.securitycenter.systemhelper.inrt").warnings)
         val newer = manifest.copy(formatVersion = 2)
         val o = CompanionPackOverview.of(newer, HOST)
         assertEquals(setOf(Warning.NEWER_FORMAT), o.warnings)

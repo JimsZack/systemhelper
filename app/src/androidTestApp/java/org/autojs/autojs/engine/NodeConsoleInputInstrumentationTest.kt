@@ -9,7 +9,7 @@ import org.autojs.autojs.core.console.ConsoleImpl
 import org.autojs.autojs.core.console.ConsoleView
 import org.autojs.autojs.tool.UiHandler
 import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Test
 import java.util.UUID

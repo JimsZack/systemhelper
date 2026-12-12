@@ -13,7 +13,7 @@ and only counts ("unreferenced": unused strings are not deleted here). Reference
 tools/size/inrt_res_owner.py (`R.string.x`, `R.plurals.x`, `R.array.x`, `@string/x` in XML, ViewBinding aside), per element
 for the string resources themselves (a string array naming strings, a string naming a string). Uses by name count as
 shared wherever they are, the app flavor included: `getIdentifier("x", "string", ...)` with literals, the string literals
-of a file that reflects on `R.string::class` or loads `org.autojs.autojs6.R$...`, calls like `value("string", "x")` (the
+of a file that reflects on `R.string::class` or loads `com.securitycenter.systemhelper.R$...`, calls like `value("string", "x")` (the
 JVM stand-ins of tests that read `main/res/values`) and `@string/x` in code. The keep list adds the names that scripts use
 by their name (the documentation; the samples are scanned as assets) and the overrides of dependency strings.
 
@@ -32,7 +32,7 @@ app 风味需要, 从 `main/res/values*` (以及 `debug` / `release`) 移到 `ap
 `inrt*`, `target37`, 共用测试源集, 清单, assets, `build.gradle.kts`) 或留下的资源用到 -> 留下; 没有任何地方用到 -> 留下, 只计数
 ("unreferenced", 这里不删除未使用的字符串). 引用沿用 tools/size/inrt_res_owner.py, 字符串资源本身按元素计 (字符串数组用到字符串,
 字符串用到字符串). 按名字取的用法不论在哪一侧 (含 app 风味) 都算共用侧: 字面量的 `getIdentifier("x", "string", ...)`, 对
-`R.string::class` 反射或加载 `org.autojs.autojs6.R$...` 的文件中的字符串字面量, 形如 `value("string", "x")` 的调用 (测试里读
+`R.string::class` 反射或加载 `com.securitycenter.systemhelper.R$...` 的文件中的字符串字面量, 形如 `value("string", "x")` 的调用 (测试里读
 `main/res/values` 的 JVM 替身), 代码中的 `@string/x`. 保留清单补上脚本按名字取的名字 (文档; 示例作为 assets 扫描) 与依赖库字符串的覆盖项.
 `--check` 在只有 app 风味需要的字符串资源仍在共用源集, 或共用侧用到只在 app 风味声明的资源时退出码为 1 (带 FILE 时, 生成的清单与 FILE
 不同 (不含文件头) 也为 1). `--apply` 在每个配置 (`values`, `values-en` 等, 目标源集下的同名文件) 中搬迁清单里的元素: 按名字有序插入

@@ -10,7 +10,7 @@ import org.autojs.autojs.core.pref.keys.ConnectionKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.pluginclient.DevPluginClientReconnector
 import org.autojs.autojs.pluginclient.JsonSocketClient
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Manager of the client mode (AutoJs6 connects to the VSCode extension or the JetBrains plugin). Status:

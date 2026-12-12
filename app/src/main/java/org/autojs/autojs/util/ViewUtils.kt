@@ -77,7 +77,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.intelligent.NightModeState
 import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.abs
 import kotlin.math.floor
 import kotlin.math.max

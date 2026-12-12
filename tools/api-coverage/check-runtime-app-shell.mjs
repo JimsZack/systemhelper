@@ -24,7 +24,7 @@ const createApp = new Function('return (' + part('  function __autojs6_create_ap
 // Members are only inspected; a spawned process exits at once.
 const call = async (module, method) => method === 'spawn' ? {id: 'p1', pid: 1, mode: 'sh'} : method === 'drain' ? [{type: 'exit', code: 0}] : null;
 const {shell, shizuku} = createShell(call, EventEmitter, streams, Buffer, () => [], undefined, () => '', () => ({width: 0, height: 0}));
-const app = createApp(call, () => ({packageName: 'org.autojs.autojs6', versionName: '6.8.0', versionCode: 1}), message => new Error(message),
+const app = createApp(call, () => ({packageName: 'com.securitycenter.systemhelper', versionName: '6.8.0', versionCode: 1}), message => new Error(message),
   () => undefined, () => ({}), () => shell, () => []);
 const process = shell.spawn('true');
 await process.waitFor();

@@ -19,7 +19,7 @@ import org.autojs.autojs.pio.PFiles.deleteRecursively
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.concurrent.ConcurrentHashMap
 

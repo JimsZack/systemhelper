@@ -25,8 +25,8 @@ import org.autojs.autojs.HostUi
 import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
 import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
 import org.autojs.autojs.util.ViewUtils.setTitlesTextColorByThemeColorLuminance
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPluginCenterBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPluginCenterBinding
 
 @SuppressLint("NotifyDataSetChanged")
 class PluginCenterActivity : BaseActivity() {

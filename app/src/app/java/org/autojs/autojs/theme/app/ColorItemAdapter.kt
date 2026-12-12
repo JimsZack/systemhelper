@@ -13,8 +13,8 @@ import org.autojs.autojs.theme.library.ColorSelectionStore.saveDatabaseForColorH
 import org.autojs.autojs.theme.library.ColorSelectionStore.savePrefsForLegacy
 import org.autojs.autojs.theme.library.ColorSelectionStore.savePrefsForLibraries
 import org.autojs.autojs.theme.library.PresetColorLibraries.PresetColorItem
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtColorLibraryRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 
 @SuppressLint("NotifyDataSetChanged")
 class ColorItemAdapter(

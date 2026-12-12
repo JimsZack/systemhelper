@@ -15,7 +15,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.project.ProjectJsonMerge
 import org.autojs.autojs.ui.project.ProjectConfigActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject

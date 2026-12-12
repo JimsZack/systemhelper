@@ -45,7 +45,7 @@ $requiredRunnerContracts = @(
     '$expectedSerial = ''QV710AF65F''',
     '$expectedDeviceAbi = ''arm64-v8a''',
     '$expectedSignerSha256 = ''2e64822e13a6c80c12e1c4b47e8fb32d1e9334526289da75777b7a79145de4b8''',
-    '$hostPackage = ''org.autojs.autojs6''',
+    '$hostPackage = ''com.securitycenter.systemhelper''',
     '$pluginPackage = ''io.github.supermonster003.autojs6.plugin.python.runtime''',
     '$consumerPackage = ''org.autojs.plugin.python.runtime.consumer''',
     '$expectedConsumerTestPackage = ''org.autojs.plugin.python.runtime.consumer.test''',
@@ -327,7 +327,7 @@ $requiredTestContracts = @(
     'class PythonRuntimeSameSignerDifferentUidAndroidTest',
     'fun sameSignerDifferentUidIsRejectedAtEveryProviderEntry()',
     'TARGET_PACKAGE = "org.autojs.plugin.python.runtime.consumer"',
-    'HOST_PACKAGE = "org.autojs.autojs6"',
+    'HOST_PACKAGE = "com.securitycenter.systemhelper"',
     'REAL_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.python.runtime"',
     'assertEquals("Instrumentation must execute as the consumer target UID", targetUid, Process.myUid())',
     'val targetUidPackages = packageManager.getPackagesForUid(targetUid)?.toSet().orEmpty()',
@@ -407,7 +407,7 @@ $manifestQueryPackages = @(
     ) | ForEach-Object { $_.Groups[1].Value }
 )
 $expectedManifestQueries = @(
-    'org.autojs.autojs6',
+    'com.securitycenter.systemhelper',
     'io.github.supermonster003.autojs6.plugin.python.runtime'
 )
 if (

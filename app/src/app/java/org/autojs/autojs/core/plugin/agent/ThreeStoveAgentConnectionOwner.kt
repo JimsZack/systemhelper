@@ -15,7 +15,7 @@ import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.plugin.center.PluginWakeManager
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 import org.autojs.autojs.core.pref.keys.ExtensibilityKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 data class ThreeStoveAgentConnectionState(val state: ThreeStoveAgentUiState, val status: ThreeStoveAgentLinkStatus = ThreeStoveAgentLinkStatus())
 

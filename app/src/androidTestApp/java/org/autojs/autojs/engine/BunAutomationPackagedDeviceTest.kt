@@ -7,7 +7,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject
 import org.junit.Assert.*
@@ -18,7 +18,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 class BunAutomationPackagedDeviceTest {
     private val instrumentation=InstrumentationRegistry.getInstrumentation()
     private val context=instrumentation.targetContext
-    private val packageName="org.autojs.autojs6.interop.bun"
+    private val packageName="com.securitycenter.systemhelper.interop.bun"
     private val harness=CaptureWorkerBridgeDeviceTest()
     private val controls=RuntimeWebMediaControls(harness)
     @Test fun produce() {

@@ -74,7 +74,7 @@ class RenderTest(unittest.TestCase):
         self.assertEqual("20 / +3.00 / -1.00 / +0 / +1 / 0", run_gate.cell(report()))
         self.assertEqual("skipped", run_gate.cell({"status": "skipped"}))
         meta = {"device": {"model": "XQ-AT72", "manufacturer": "Sony", "sdk": "31", "serial": "X"}, "versionCode": 5700,
-                "versionName": "6.8.0", "package": "org.autojs.autojs6", "runId": "r", "label": "baseline",
+                "versionName": "6.8.0", "package": "com.securitycenter.systemhelper", "runId": "r", "label": "baseline",
                 "started": "a", "finished": "b", "date": "20261020", "deviceState": {}, "warmups": 2, "iterations": 20,
                 "pollMs": 10000, "forceDelayMs": 1000, "capture": "off"}
         text = run_gate.markdown(meta, [report(), report("S1", "force", "pass", 0)],
@@ -172,7 +172,7 @@ class BridgeSuiteTest(unittest.TestCase):
 
     def test_bridge_markdown(self):
         meta = {"suite": "bridge-gate", "device": {"model": "23046RP50C", "manufacturer": "Xiaomi", "sdk": "34", "serial": "X"},
-                "versionCode": 5935, "versionName": "6.8.0", "package": "org.autojs.autojs6", "runId": "r", "label": "mp2-baseline",
+                "versionCode": 5935, "versionName": "6.8.0", "package": "com.securitycenter.systemhelper", "runId": "r", "label": "mp2-baseline",
                 "started": "a", "finished": "b", "date": "20261022", "deviceState": {}, "warmups": 2, "iterations": 20,
                 "pollMs": 10000, "forceDelayMs": 1000, "capture": "off",
                 "plugin": {"package": run_gate.NODE_PLUGIN, "versionCode": 292, "versionName": "1.32.0"}, "pluginCommit": "6d4e6bdb",
@@ -201,7 +201,7 @@ class BridgeSuiteTest(unittest.TestCase):
         self.assertIn("- byte[]: 12 objects, 1.00 MB", text)
 
     def test_bridge_markdown_lists_every_plugin_and_the_session_counts(self):
-        meta = {"suite": "bridge-gate", "device": {"model": "23046RP50C"}, "versionCode": 5935, "package": "org.autojs.autojs6",
+        meta = {"suite": "bridge-gate", "device": {"model": "23046RP50C"}, "versionCode": 5935, "package": "com.securitycenter.systemhelper",
                 "runId": "r", "started": "a", "finished": "b", "date": "20261023", "warmups": 2, "iterations": 20, "pollMs": 10000,
                 "forceDelayMs": 1000, "capture": "off",
                 "plugins": [{"engine": "bun", "package": run_gate.BUN_PLUGIN, "versionCode": 296, "versionName": "0.21.0", "commit": "fb879f3"},
@@ -265,7 +265,7 @@ class BridgeSuiteTest(unittest.TestCase):
         dump = ("    runtime permissions:\n      android.permission.CAMERA: granted=false, flags=[ USER_SET ]\n"
                 "      android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SET ]\n")
         device = FakeDevice({("dumpsys", "package"): dump, ("settings", "get"): "null\n"})
-        self.assertEqual({"android.permission.RECORD_AUDIO"}, run_gate.granted_permissions(device, "org.autojs.autojs6"))
+        self.assertEqual({"android.permission.RECORD_AUDIO"}, run_gate.granted_permissions(device, "com.securitycenter.systemhelper"))
         self.assertIsNone(run_gate.global_setting(device, "hidden_api_policy"))
         run_gate.put_global_setting(device, "hidden_api_policy", "1")
         run_gate.put_global_setting(device, "hidden_api_policy", None)
@@ -378,7 +378,7 @@ class AttachTest(unittest.TestCase):
 
     def test_attached_report_header(self):
         meta = {"device": {"model": "SM-A566B", "manufacturer": "samsung", "sdk": "36", "serial": "localhost:57135"}, "versionCode": 5935,
-                "versionName": "6.8.0", "package": "org.autojs.autojs6", "runId": self.RUN, "label": "p6g",
+                "versionName": "6.8.0", "package": "com.securitycenter.systemhelper", "runId": self.RUN, "label": "p6g",
                 "started": "2026-10-29T23:10:00", "finished": "2026-10-29T23:29:00", "date": "20261029", "deviceState": {}, "warmups": 2,
                 "iterations": 20, "pollMs": 10000, "forceDelayMs": 1000, "capture": "on",
                 "attached": {"dir": "attach-p6g", "deviceScript": "tools/memory/device_gate.sh"},
@@ -433,7 +433,7 @@ class AttachTest(unittest.TestCase):
             # S4a force: collected after a timeout, the runner never finished and the crash buffer has the reason.
             self.write(folder, "S4a-force.log", "\n".join([start.replace("normal", "force"), "am_rc=0", "end 2026-10-29T23:45:00", ""]))
             self.write(folder, "S4a-force.logcat", self.runner_lines())
-            self.write(folder, "S4a-force.crash", "y" * 300 + "\nFATAL EXCEPTION: main\nProcess: org.autojs.autojs6, PID: 24001\n")
+            self.write(folder, "S4a-force.crash", "y" * 300 + "\nFATAL EXCEPTION: main\nProcess: com.securitycenter.systemhelper, PID: 24001\n")
             reports, failures, projection, window, printed = self.attach(folder, [("S4a", "normal"), ("S4a", "force")])
         self.assertEqual([("S4a", "normal", "pass", "pass", "detached")],
                          [(r["scenario"], r["mode"], r["status"], r["instrumentation"], r["launch"]) for r in reports])
@@ -445,7 +445,7 @@ class AttachTest(unittest.TestCase):
 
     def test_detached_report_header(self):
         meta = {"device": {"model": "SM-A566B", "manufacturer": "samsung", "sdk": "36", "serial": "localhost:57135"}, "versionCode": 5935,
-                "versionName": "6.8.0", "package": "org.autojs.autojs6", "runId": self.RUN, "label": "p6g",
+                "versionName": "6.8.0", "package": "com.securitycenter.systemhelper", "runId": self.RUN, "label": "p6g",
                 "started": "2026-10-29T23:22:20", "finished": "2026-10-29T23:29:10", "date": "20261029", "deviceState": {}, "warmups": 2,
                 "iterations": 20, "pollMs": 10000, "forceDelayMs": 1000, "capture": "on",
                 "attached": {"dir": "attach-p6g", "deviceScript": "tools/memory/detached_gate.sh", "launch": "detached"}}

@@ -6,8 +6,8 @@ import okhttp3.OkHttpClient
 import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfiguration
 import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogRepository
 import org.autojs.autojs.ui.edit.editor.ace.font.OkHttpFontCatalogFetcher
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 
 /** Android resource/path adapter; the repository and its trust policy remain JVM-testable.
  * zh-CN: 仅适配 Android 资源与目录; 仓库与信任校验保留为可在 JVM 测试的纯 Kotlin. */

@@ -6,7 +6,7 @@ import org.autojs.autojs.core.plugin.gallery.GalleryErrorMapper
 import org.autojs.autojs.core.plugin.gallery.GalleryPluginException
 import org.autojs.autojs.core.plugin.gallery.GalleryPluginHost
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.gallery.api.GalleryContract
 import org.autojs.plugin.gallery.api.GalleryErrorCodes
 import java.io.Closeable

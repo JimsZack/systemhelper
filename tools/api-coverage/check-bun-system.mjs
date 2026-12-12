@@ -33,7 +33,7 @@ async function client(capabilities, calls = []) {
     if (url.endsWith('/info')) return Response.json({ok: true, bridgeVersion: 1, capabilities, limits: {}});
     const request = JSON.parse(init.body);
     calls.push([url.slice(url.lastIndexOf('/') + 1), request]);
-    if (request.action === 'identity') return Response.json({ok: true, capability: 'app.control', result: {value: {packageName: 'org.autojs.autojs6', versionName: '6.8.0', versionCode: 5935}}});
+    if (request.action === 'identity') return Response.json({ok: true, capability: 'app.control', result: {value: {packageName: 'com.securitycenter.systemhelper', versionName: '6.8.0', versionCode: 5935}}});
     throw Error(`Coverage inspection must not call the host: ${url} ${init.body}`);
   }});
 }

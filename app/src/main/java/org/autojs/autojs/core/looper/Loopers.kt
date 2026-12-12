@@ -10,7 +10,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
 import org.autojs.autojs.util.RhinoUtils.isMainThread
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.AsyncTracker
 import org.mozilla.javascript.Context
 import java.lang.ref.WeakReference

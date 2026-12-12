@@ -25,7 +25,7 @@ import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.ThreadUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 /**

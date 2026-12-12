@@ -20,8 +20,8 @@ import org.autojs.autojs.theme.library.ColorLibraryJson.Reason
 import org.autojs.autojs.theme.library.ColorLibraryRepository
 import org.autojs.autojs.theme.library.PresetColorLibraries
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.IOException
 import java.time.LocalDateTime
 import java.time.ZoneId

@@ -1,4 +1,4 @@
-package org.autojs.autojs.deviceid
+package org.autojs.autojs.manager.deviceid
 
 import android.content.ContentProvider
 import android.content.ContentValues
@@ -8,7 +8,7 @@ import android.database.MatrixCursor
 import android.net.Uri
 import android.os.Bundle
 import androidx.core.content.edit
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.util.*
 
 class DeviceIdProvider : ContentProvider() {

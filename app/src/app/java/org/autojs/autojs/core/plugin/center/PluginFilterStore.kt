@@ -12,7 +12,7 @@ import org.autojs.autojs.core.pref.keys.PluginCenterKeys.FILTER_UPDATABLE_ONLY
 import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.SharedPreferencesStore
 import org.autojs.autojs.core.pref.store.set
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Filters of the plugin list in the named store `plugin_center_filter_state`, declared in [org.autojs.autojs.core.pref.keys.PluginCenterKeys]

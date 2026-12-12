@@ -8,7 +8,7 @@ import android.widget.EditText
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import java.util.concurrent.atomic.AtomicReference
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

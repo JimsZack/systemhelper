@@ -17,7 +17,7 @@ import org.autojs.autojs.core.plugin.center.PluginAuthorizedState
 import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.editor.api.EditorPluginCallback
 import org.autojs.plugin.editor.api.EditorPluginContract
 import org.autojs.plugin.editor.api.EditorPluginEntrypoint

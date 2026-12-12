@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import androidx.annotation.IdRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The "More" menu of a Plugin Center row (plugin-center P8.4, D17, T25): Settings (an installed plugin with a settings

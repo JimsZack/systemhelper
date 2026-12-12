@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.SettingCategory.Companion.TIMED_TASK
 import org.autojs.autojs.core.pref.SettingEffect.APPLY
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Timed tasks (docs/settings/ROADMAP.md P2.4, appendix A.1 `timed_task`): the scheduling backend, which

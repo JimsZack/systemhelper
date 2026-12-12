@@ -20,7 +20,7 @@ import org.autojs.autojs.core.plugin.compose.ComposeUiPluginLoader
 import org.autojs.autojs.core.plugin.compose.ScriptUiDispatcher
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.Floaty
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.compose.api.*
 import org.autojs.plugin.compose.api.loading.ComposeUiEventSink
 import org.autojs.plugin.compose.api.model.ThemeSpec

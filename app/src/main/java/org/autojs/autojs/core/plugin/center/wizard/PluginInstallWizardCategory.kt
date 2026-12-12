@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center.wizard
 
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Display groups of the plugin install wizard, in the order they appear in the list.

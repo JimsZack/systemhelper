@@ -11,7 +11,7 @@ import org.autojs.autojs.theme.intelligent.IntelligentSnapshot
 import org.autojs.autojs.theme.library.ColorLibraryIds
 import org.autojs.autojs.theme.library.ColorLibraryRepository
 import org.autojs.autojs.theme.library.ColorSelectionStore
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Clone, rename and delete for intelligent libraries, shared by the list and the detail page (roadmap P1.2).

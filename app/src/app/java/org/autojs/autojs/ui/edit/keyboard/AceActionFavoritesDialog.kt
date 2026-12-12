@@ -21,7 +21,7 @@ import org.autojs.autojs.ui.edit.theme.EditorChromePalette
 import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 object AceActionFavoritesDialog {

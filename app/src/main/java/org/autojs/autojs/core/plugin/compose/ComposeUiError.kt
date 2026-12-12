@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.compose
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.compose.api.ComposeUiContractException
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes
 import org.autojs.plugin.compose.api.ComposeUiIds

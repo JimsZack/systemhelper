@@ -14,7 +14,7 @@ import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.AutoJs6HostSettingsContract
 
 /** Read-only IPC endpoint guarded by signature permission and official-plugin verification. */

@@ -461,7 +461,7 @@ internal class AudioCapture(
 
     fun start() {
         if (context.checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-            throw SecurityException("Grant AutoJs6 microphone (RECORD_AUDIO) permission in Android settings before recording audio, including playback capture.")
+            throw SecurityException("Grant SystemHelper microphone (RECORD_AUDIO) permission in Android settings before recording audio, including playback capture.")
         }
         if (track.source.usesPlayback && Build.VERSION.SDK_INT < 29) throw IllegalArgumentException(PLAYBACK_API_MESSAGE)
         if (track.source.usesPlayback) requireNotNull(capturer) { "Playback audio capture requires a screen capture session." }

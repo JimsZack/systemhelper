@@ -1,6 +1,6 @@
 package org.autojs.autojs.external.fileprovider
 
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

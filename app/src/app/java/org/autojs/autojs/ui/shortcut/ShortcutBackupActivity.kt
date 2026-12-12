@@ -28,8 +28,8 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPreferencesBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPreferencesBinding
 import java.io.File
 
 class ShortcutBackupPreference(context: Context, attrs: AttributeSet?) : MaterialPreference(context, attrs) {

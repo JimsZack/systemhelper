@@ -27,8 +27,8 @@ import org.autojs.autojs.runtime.api.shell.ShellPipes
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.NotificationUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.JavaScriptException
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.ScriptableObject
@@ -272,7 +272,7 @@ object MissingPluginGuide {
             )
             val titles = plugins.joinToString(", ") { it.title }
             val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-                .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
                 .setContentTitle(context.getString(R.string.text_missing_plugin_guide_title))
                 .setContentText(context.getString(R.string.text_missing_plugin_guide_notification_content, titles))
                 .setStyle(NotificationCompat.BigTextStyle().bigText(contentOf(context, plugins)))

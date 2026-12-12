@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.settings.codegen
 
 import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfiguration
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Change this source-only switch for distribution smoke tests, then rebuild the debug APK.
  * Normal debug builds use production, and no preference or Intent can change the trusted key.

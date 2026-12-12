@@ -3,7 +3,7 @@ package org.autojs.autojs.util
 import org.autojs.autojs.script.LuaFileSource
 import org.autojs.autojs.script.LuaScriptSource
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule

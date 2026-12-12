@@ -12,7 +12,7 @@ import org.autojs.autojs.execution.ScriptExecution
 import org.autojs.autojs.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.PythonProjectSource
 import org.autojs.autojs.script.PythonScriptSource
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.PythonExecutionResult
 import org.junit.After
 import org.junit.Assert.assertEquals

@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.settings.codegen
 
 import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfiguration
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertSame
 import org.junit.Test

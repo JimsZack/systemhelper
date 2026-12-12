@@ -18,8 +18,8 @@ import org.autojs.autojs.ui.edit.editor.ace.font.FontInstallationStatus
 import org.autojs.autojs.ui.edit.editor.ace.font.FontStore
 import org.autojs.autojs.ui.edit.editor.ace.font.OpenedInstalledFont
 import org.autojs.autojs.ui.edit.editor.ace.font.RemoteFont
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.Executor
 import java.util.concurrent.ExecutorService
 import java.util.concurrent.Executors

@@ -19,7 +19,7 @@ import java.util.concurrent.atomic.AtomicReference
  * UnsupportedOperationException. Run it on an API 24 device or emulator to cover the fix.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoUnicodePropertyEscapeDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoUnicodePropertyEscapeDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 生产脚本引擎中 `RegExp` 的 Unicode 属性转义. Rhino 曾用 java.util.regex 命名分组解析 `\p{...}`, Android 自 API 26 起

@@ -8,8 +8,8 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.app.ColorEntities.ColorLibrary
 import org.autojs.autojs.theme.library.ColorLibraryIds
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtColorLibrariesRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtColorLibrariesRecyclerViewItemBinding
 
 class ColorLibraryViewHolder(itemViewBinding: MtColorLibrariesRecyclerViewItemBinding) : RecyclerView.ViewHolder(itemViewBinding.root) {
 

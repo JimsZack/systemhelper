@@ -10,7 +10,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeoutOrNull
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.junit.Assert.assertArrayEquals
@@ -290,7 +290,7 @@ class RemoteApkBuildBinderDeathDeviceTest {
         const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val OUTPUT_APK_NAME = "m3-g6-existing-output.apk"
-        const val OUTPUT_PACKAGE_NAME = "org.autojs.autojs6.m3g6binderdeath"
+        const val OUTPUT_PACKAGE_NAME = "com.securitycenter.systemhelper.m3g6binderdeath"
         const val REMOTE_SESSION_ACTIVE_TITLE = "Reading remote build request"
         const val SENSITIVE_PATH_SENTINEL = "M3_G6_PRIVATE_PATH_DO_NOT_LOG"
         const val SENSITIVE_SOURCE_SENTINEL = "M3_G6_PRIVATE_SOURCE_DO_NOT_LOG"

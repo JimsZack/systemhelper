@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
 import org.autojs.autojs.util.AndroidUtils
 import org.autojs.autojs.util.DialogUtils.buildAndShowAdaptiveOrNull
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by JetBrains AI Assistant (GPT-5.3-Codex (xhigh)) on Mar 27, 2026.

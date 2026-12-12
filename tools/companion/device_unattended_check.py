@@ -3,7 +3,7 @@
 Usage: py -3.12 -I -u tools/companion/device_unattended_check.py -s SERIAL --work DIR COMMAND [options]
 
 Everything goes through adb, as the command line of P7b will: the entry is `adb shell content call --uri
-content://org.autojs.autojs6.companion --method info|apply|status|cancel` (docs/dev/companion-unattended-contract-v1.md),
+content://com.securitycenter.systemhelper.companion --method info|apply|status|cancel` (docs/dev/companion-unattended-contract-v1.md),
 the files reach the inbox with `adb exec-in content write` where the content tool has `write` (Android 11 and later),
 else with `adb push` to the inbox `info` names. Nothing is ever tapped on the device. A few states adb cannot see (the
 plugin center switches, the first welcome, the operation "Undo last import" undoes) are read by
@@ -59,7 +59,7 @@ import zipfile
 HERE = pathlib.Path(__file__).resolve().parent
 TOOLS = HERE.parent
 
-HOST = 'org.autojs.autojs6'
+HOST = 'com.securitycenter.systemhelper'
 AUTHORITY = HOST + '.companion'
 URI = 'content://' + AUTHORITY
 RUN_ACTIVITY = 'org.autojs.autojs.external.open.RunIntentActivity'

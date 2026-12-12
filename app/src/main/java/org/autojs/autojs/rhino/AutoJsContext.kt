@@ -4,7 +4,7 @@ import org.autojs.autojs.core.debug.DebugHooks
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
 import org.autojs.autojs.util.RhinoUtils.unregisterStandardObjects
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.ContextFactory
 import org.mozilla.javascript.ContinuationPending

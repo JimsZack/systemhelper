@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.edit.editor.ace
 
 import android.content.Context
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 enum class AceEditorFont(
     val preferenceValue: String,

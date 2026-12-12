@@ -56,7 +56,7 @@ class PythonHostCapabilitySnapshotTest {
         entryPoint = "src/main.py",
         projectFilesAvailable = project,
         app = PythonHostCapabilitySnapshot.AppSnapshot(
-            packageName = "org.autojs.autojs6",
+            packageName = "com.securitycenter.systemhelper",
             versionName = "6.7.0",
             versionCode = 670,
             debuggable = true,

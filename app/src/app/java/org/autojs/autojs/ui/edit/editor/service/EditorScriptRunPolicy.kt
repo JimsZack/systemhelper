@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.edit.editor.service
 import org.autojs.autojs.script.JavaScriptSource
 import org.autojs.autojs.script.JvmSourceKind
 import org.autojs.autojs.script.LuaScriptSource
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /** Selects the temporary source suffix used to route an editor-buffer execution. */
 internal object EditorScriptRunPolicy {

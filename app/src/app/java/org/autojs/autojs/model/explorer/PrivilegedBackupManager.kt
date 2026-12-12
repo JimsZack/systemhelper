@@ -10,7 +10,7 @@ import org.autojs.autojs.core.pref.optBoolean
 import org.autojs.autojs.core.pref.optLong
 import org.autojs.autojs.core.pref.optObject
 import org.autojs.autojs.core.pref.optString
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap

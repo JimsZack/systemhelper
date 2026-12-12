@@ -12,7 +12,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -50,7 +50,7 @@ class RemoteEmbeddedNodePackagingGateDeviceTest {
             File(sourceRoot, "main.js").writeText("\"nodejs\";\nconsole.log('node gate');\n", Charsets.UTF_8)
             val baseConfig = ProjectConfig()
                 .setName("M3 G3 Embedded Node gate")
-                .setPackageName("org.autojs.autojs6.m3g3nodegate")
+                .setPackageName("com.securitycenter.systemhelper.m3g3nodegate")
                 .setVersionName("1.0.0")
                 .setVersionCode(1)
                 .setMainScriptFileName("main.js")
@@ -137,7 +137,7 @@ class RemoteEmbeddedNodePackagingGateDeviceTest {
             )
             val config = ProjectConfig()
                 .setName("Node packaged smoke")
-                .setPackageName(if (singleFile) "org.autojs.autojs6.m24nodefile" else "org.autojs.autojs6.m24nodepackaged")
+                .setPackageName(if (singleFile) "com.securitycenter.systemhelper.m24nodefile" else "com.securitycenter.systemhelper.m24nodepackaged")
                 .setVersionName("1.0.0")
                 .setVersionCode(1)
                 .setMainScriptFileName(entry.name)
@@ -191,7 +191,7 @@ class RemoteEmbeddedNodePackagingGateDeviceTest {
         try {
             File(root, "main.cjs").writeText("console.log(42);\n")
             val config = ProjectConfig().setName("Node UI smoke")
-                .setPackageName("org.autojs.autojs6.m24nodeui")
+                .setPackageName("com.securitycenter.systemhelper.m24nodeui")
                 .setVersionName("1.0.0").setVersionCode(1)
                 .setProjectType("node").setMainScriptFileName("main.cjs")
                 .setSourcePath(root.path).setLibs(emptyList())

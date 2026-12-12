@@ -31,7 +31,7 @@ import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory.L
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory.OTHERS
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory.RUNTIME
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory.TOOLS
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -490,7 +490,7 @@ class PluginCenterCategoryDeviceTest {
             row("opencv", PREFIX + "opencv"), // IMAGE
             row("nodejs", PREFIX + "nodejs"), // RUNTIME
             row("mlkitocr", PREFIX + "mlkitocr"), // IMAGE
-            row("thirdparty", "org.autojs.autojs6.test.category.thirdparty", PluginIndexSource.THIRD_PARTY), // OTHERS
+            row("thirdparty", "com.securitycenter.systemhelper.test.category.thirdparty", PluginIndexSource.THIRD_PARTY), // OTHERS
             row("lua", PREFIX + "lua.runtime"), // RUNTIME
             row("paddleocr", PREFIX + "paddleocr.v5"), // IMAGE
             row("javalibs", PREFIX + "java.libraries"), // LIBRARY (Q31 B)

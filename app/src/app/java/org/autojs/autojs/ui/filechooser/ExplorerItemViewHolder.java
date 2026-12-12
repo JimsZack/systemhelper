@@ -11,9 +11,9 @@ import org.autojs.autojs.theme.ThemeColorHelper;
 import org.autojs.autojs.ui.explorer.ExplorerViewHelper;
 import org.autojs.autojs.ui.widget.BindableViewHolder;
 import org.autojs.autojs.util.ColorUtils;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.ExplorerFirstCharIconBinding;
-import org.autojs.autojs6.databinding.FileChooseListFileBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.ExplorerFirstCharIconBinding;
+import com.securitycenter.systemhelper.databinding.FileChooseListFileBinding;
 
 class ExplorerItemViewHolder extends BindableViewHolder<Object> {
 

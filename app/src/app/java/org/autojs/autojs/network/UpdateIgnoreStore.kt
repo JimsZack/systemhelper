@@ -2,7 +2,7 @@ package org.autojs.autojs.network
 
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.pref.keys.UpdatesKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Ignored plugin versions in the named store named like `R.string.key_ignored_updates`, the key family

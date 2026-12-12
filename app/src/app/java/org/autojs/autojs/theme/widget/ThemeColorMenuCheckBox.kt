@@ -8,7 +8,7 @@ import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorMutable
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class ThemeColorMenuCheckBox : AppCompatCheckBox, ThemeColorMutable {
 

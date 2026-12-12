@@ -14,7 +14,7 @@ import org.autojs.autojs.core.pref.store.get
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.runtime.memory.LeakCanaryStatus
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * LeakCanary in debug builds (docs/memory/ROADMAP.md D5 / T5): heap dumps follow the developer options switch,

@@ -5,7 +5,7 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.preference.PreferenceButtonColorMutable
 import org.autojs.autojs.theme.preference.PreferenceSummaryColorMutable
 import org.autojs.autojs.theme.preference.PreferenceTitleColorMutable
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object PreferenceUtils {
 

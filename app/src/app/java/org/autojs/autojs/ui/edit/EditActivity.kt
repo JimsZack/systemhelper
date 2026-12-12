@@ -57,9 +57,9 @@ import org.autojs.autojs.util.Observers
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.onceGlobalLayout
 import org.autojs.autojs.util.ViewUtils.titleView
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityEditBinding
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityEditBinding
 import java.io.File
 import java.util.UUID
 

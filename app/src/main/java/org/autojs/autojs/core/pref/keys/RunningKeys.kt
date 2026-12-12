@@ -9,7 +9,7 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingResources
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Running scripts (docs/settings/ROADMAP.md P2.4, appendix A.1 `running`): stopping scripts with the volume

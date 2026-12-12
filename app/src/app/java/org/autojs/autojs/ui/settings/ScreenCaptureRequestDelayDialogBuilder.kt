@@ -8,8 +8,8 @@ import android.widget.SeekBar.OnSeekBarChangeListener
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.RunningKeys
 import org.autojs.autojs.theme.widget.ThemeColorSeekBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogScreenCaptureRequestDelaySettingsBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogScreenCaptureRequestDelaySettingsBinding
 import kotlin.properties.Delegates
 
 class ScreenCaptureRequestDelayDialogBuilder(context: Context, onChangeConfirmed: () -> Unit = {}) : MaterialDialog.Builder(context), OnSeekBarChangeListener {

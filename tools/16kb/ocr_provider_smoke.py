@@ -15,7 +15,7 @@ import sys
 import time
 from pathlib import Path
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 RUNNER = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
 FILES = f"/sdcard/Android/data/{HOST}/files"
 

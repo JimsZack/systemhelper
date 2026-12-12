@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.settings.memory
 
 import android.content.Context
 import org.autojs.autojs.HostUi
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Where the Memory diagnostics page lives, as cited by the unreclaimed-runtime console warning (docs/feedback-680/ROADMAP.md T8).

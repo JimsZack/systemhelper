@@ -16,8 +16,8 @@ import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
 import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
 import org.autojs.autojs.util.WebViewUtils
 import org.json.JSONTokener
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPluginInstructionBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPluginInstructionBinding
 
 /**
  * Created by JetBrains AI Assistant (GPT-5.3-Codex (xhigh)) on Mar 22, 2026.

@@ -35,7 +35,7 @@ import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.pluginclient.DebugTunnelFrame
 import org.autojs.autojs.pluginclient.DevDebugTunnels
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.debug.adapter.api.DebugAdapterCapabilityKeys
 import org.autojs.plugin.debug.adapter.api.DebugAdapterIds
 import java.util.concurrent.Executors

@@ -1,6 +1,6 @@
 """Device check of plugin first-level menus given as cases (docs/explorer/ROADMAP.md P8.1 / P8.2, D21, T24).
 
-    py -3.12 -I tools/explorer/device_plugin_group_check.py SERIAL [--package org.autojs.autojs6] [--values values-zh]
+    py -3.12 -I tools/explorer/device_plugin_group_check.py SERIAL [--package com.securitycenter.systemhelper] [--values values-zh]
         --case "APK Inspector|检查 Android 软件包|p8.apk" [--case ...] [--autojs4 [--autojs4-run]] [--shots DIR]
         [--prefix p8a-tablet]
 
@@ -100,7 +100,7 @@ def run_autojs4(serial, shots, prefix, expected, t):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--values", default="values")
     parser.add_argument("--case", action="append", default=[])
     parser.add_argument("--autojs4", action="store_true")

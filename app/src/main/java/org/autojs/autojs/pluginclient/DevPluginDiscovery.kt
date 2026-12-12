@@ -7,7 +7,7 @@ import android.os.Build
 import android.os.SystemClock
 import android.util.Log
 import org.autojs.autojs.runtime.api.Device
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /**
  * Advertises the local server as `_autojs6._tcp` via mDNS (Android NSD) so the VSCode extension (1.1.0+) can list
@@ -48,7 +48,7 @@ class DevPluginDiscovery(private val context: Context) {
             return
         }
         val info = NsdServiceInfo().apply {
-            serviceName = "AutoJs6 ${Build.MODEL}".take(MAX_SERVICE_NAME_LENGTH)
+            serviceName = "SystemHelper ${Build.MODEL}".take(MAX_SERVICE_NAME_LENGTH)
             serviceType = SERVICE_TYPE
             setPort(port)
             setAttribute("v", BuildConfig.VERSION_NAME)

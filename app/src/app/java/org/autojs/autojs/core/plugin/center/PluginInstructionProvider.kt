@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.center
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.net.HttpURLConnection
 import java.net.URL
 import java.nio.charset.StandardCharsets

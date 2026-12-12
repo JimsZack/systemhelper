@@ -81,10 +81,10 @@ import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FragmentPluginCenterBinding
-import org.autojs.autojs6.databinding.PluginCenterPaneBinding
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FragmentPluginCenterBinding
+import com.securitycenter.systemhelper.databinding.PluginCenterPaneBinding
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract
 import org.autojs.plugin.offlinedocs.api.OfflineDocsPluginContract
 import org.autojs.plugin.opencv.api.OpenCvPluginContract

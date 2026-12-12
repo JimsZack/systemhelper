@@ -5,7 +5,7 @@ import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.epub.EpubBookClient
 import org.autojs.autojs.core.plugin.epub.EpubFixture

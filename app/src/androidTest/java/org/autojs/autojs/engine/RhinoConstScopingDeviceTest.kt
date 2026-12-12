@@ -21,7 +21,7 @@ import java.util.concurrent.atomic.AtomicReference
  * positioning, so run it on an API 24 device or emulator as well.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoConstScopingDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoConstScopingDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 生产脚本引擎中的块级 `const` 与 Uint8Array 的 Base64 / 十六进制方法, 来自同步至 mozilla/rhino 34abaca89 的 Rhino.

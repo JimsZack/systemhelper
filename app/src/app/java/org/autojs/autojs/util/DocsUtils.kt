@@ -2,7 +2,7 @@ package org.autojs.autojs.util
 
 import org.autojs.autojs.core.pref.keys.GeneralKeys
 import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** URL and route conversion shared by online documentation and the Offline Docs plugin. */
 object DocsUtils {

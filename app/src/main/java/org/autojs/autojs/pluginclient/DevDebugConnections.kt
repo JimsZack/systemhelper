@@ -151,10 +151,10 @@ object DevDebugConnections {
     private fun unavailableMessage(state: DebugAdapterUiState) = when (state) {
         DebugAdapterUiState.NOT_INSTALLED -> "3-Probe Debugger is not installed"
         DebugAdapterUiState.APPLICATION_DISABLED -> "3-Probe Debugger is disabled in the system settings"
-        DebugAdapterUiState.ACTIVATION_REQUIRED -> "3-Probe Debugger has to be opened once before AutoJs6 can start it"
-        DebugAdapterUiState.PLUGIN_DISABLED -> "3-Probe Debugger is disabled in Plugin Center of AutoJs6"
-        DebugAdapterUiState.AUTHORIZATION_REQUIRED -> "3-Probe Debugger needs authorization in Plugin Center of AutoJs6"
-        DebugAdapterUiState.INCOMPATIBLE -> "the installed 3-Probe Debugger does not work with this version of AutoJs6"
+        DebugAdapterUiState.ACTIVATION_REQUIRED -> "3-Probe Debugger has to be opened once before SystemHelper can start it"
+        DebugAdapterUiState.PLUGIN_DISABLED -> "3-Probe Debugger is disabled in Plugin Center of SystemHelper"
+        DebugAdapterUiState.AUTHORIZATION_REQUIRED -> "3-Probe Debugger needs authorization in Plugin Center of SystemHelper"
+        DebugAdapterUiState.INCOMPATIBLE -> "the installed 3-Probe Debugger does not work with this version of SystemHelper"
         else -> "3-Probe Debugger could not be checked"
     }
 

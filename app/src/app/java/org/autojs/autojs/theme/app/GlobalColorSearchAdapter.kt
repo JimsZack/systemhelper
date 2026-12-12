@@ -9,7 +9,7 @@ import org.autojs.autojs.theme.intelligent.IntelligentGroup
 import org.autojs.autojs.theme.intelligent.IntelligentSnapshot
 import org.autojs.autojs.theme.library.PresetColorLibraries.PresetColorItem
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorLibraries
-import org.autojs.autojs6.databinding.MtColorLibraryRecyclerViewItemBinding
+import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 
 /**
  * A result of the search over all color libraries (roadmap P2.4).

@@ -27,8 +27,8 @@ import org.autojs.autojs.ui.explorer.ExplorerBatchRenamePluginUi
 import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenu
 import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenuEntry
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.batchrename.api.BatchRenamePluginActions
 import org.autojs.plugin.batchrename.api.BatchRenamePluginIds
 import org.json.JSONObject

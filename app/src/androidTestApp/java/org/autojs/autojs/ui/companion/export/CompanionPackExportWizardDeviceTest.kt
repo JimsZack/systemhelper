@@ -22,7 +22,7 @@ import org.autojs.autojs.ui.companion.export.CompanionPackExportState.Mode
 import org.autojs.autojs.ui.companion.export.CompanionPackExportState.Step
 import org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

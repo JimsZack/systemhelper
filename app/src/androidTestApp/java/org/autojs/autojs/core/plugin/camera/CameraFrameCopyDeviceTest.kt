@@ -33,7 +33,7 @@ import java.util.concurrent.TimeUnit
  * mirrors, and the script gets the pixels of the host's own turn.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraFrameCopyDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraFrameCopyDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 宿主在真机上的帧拷贝, 不需要插件 (3-Prism Camera 路线图 D19, 附录 D Q63 (a)): 对每种旋转与镜像, [CameraFrameTransport.copy] 得到的 `Bitmap`

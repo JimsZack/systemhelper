@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.SettingCategory.Companion.DEVELOPER
 import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Developer options (docs/settings/ROADMAP.md P2.5, appendix A.1 `developer`, not selected by default): the debug

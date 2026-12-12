@@ -9,8 +9,8 @@ import org.autojs.autojs.leakcanary.LeakCanarySetup
 import org.autojs.autojs.ui.error.HangReportActivity
 import org.autojs.autojs.ui.error.ProcessExitHistoryActivity
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 
 class DeveloperOptionsFragment : PreferenceFragmentCompat() {
 

@@ -2,7 +2,7 @@ package org.autojs.autojs.engine
 
 import android.content.Context
 import androidx.core.net.toUri
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.autojs.app.tool.PointerLocationTool
 import org.autojs.autojs.runtime.api.Device
 import org.autojs.autojs.util.DeviceUtils

@@ -40,7 +40,7 @@ class SettingsArchiveSensitivePluginTest : DomainKeysTestBase() {
 
     private val wrongPassword = SettingsPassword.of("correct hearse", SettingsPassword.MIN_ITERATIONS)!!
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5935, "6.8.1")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5935, "6.8.1")
 
     private val device = SettingsArchiveManifest.Device("22120RN86C", 33)
 
@@ -328,7 +328,7 @@ class SettingsArchiveSensitivePluginTest : DomainKeysTestBase() {
 
     companion object {
 
-        private const val SECRET = "org.autojs.autojs6.plugin.mcp.server"
+        private const val SECRET = "com.securitycenter.systemhelper.plugin.mcp.server"
 
         private const val PLAIN = "org.autojs.plugin.three.macaw.speech"
     }

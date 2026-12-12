@@ -31,7 +31,7 @@ import org.autojs.autojs.runtime.exception.UserFacingScriptFailure;
 import org.autojs.autojs.script.JavaScriptSource;
 import org.autojs.autojs.script.ScriptSource;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.text.MessageFormat;
 import java.util.ArrayList;

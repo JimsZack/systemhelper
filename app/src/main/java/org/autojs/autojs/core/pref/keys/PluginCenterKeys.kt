@@ -12,7 +12,7 @@ import org.autojs.autojs.core.pref.SettingsJson
 import org.autojs.autojs.core.pref.StateKey
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
 import org.autojs.autojs.ui.widget.MultiColumnStore
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Plugin center (docs/settings/ROADMAP.md P2.6 / P3.1, appendix A.1 `plugin_center` and `plugin_enable_state`).

@@ -4,13 +4,13 @@ import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.Reason
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 
 /**
  * The install and enable guidance for a class of [PluginJavaPackageCatalog] that cannot be loaded now, the notice for a
  * class of a retired package with the modules that replace it, and in a packaged app the notice for a class of a library
- * only AutoJs6 includes (inrt-slim D43, D44), from the host's string resources
+ * only SystemHelper includes (inrt-slim D43, D44), from the host's string resources
  * (`strings_plugin_java_packages.xml`, 10 languages); without an Android context (JVM tests) the English text of the default
  * resources, which `PluginJavaPackageMessagesTest` keeps equal to them.
  *
@@ -20,7 +20,7 @@ import org.autojs.autojs6.R
  * imported package (`"<name>" is not defined.`) name only the last part, which [PluginJavaPackages.recentMisses] completes.
  * [forError] reads the error a script ended with once; the lookups before it only keep the names they missed.
  *
- * zh-CN: [PluginJavaPackageCatalog] 中当前不能加载的类的安装与启用指引, 已不再内置的包中的类的说明与替代模块, 以及打包应用中只有 AutoJs6
+ * zh-CN: [PluginJavaPackageCatalog] 中当前不能加载的类的安装与启用指引, 已不再内置的包中的类的说明与替代模块, 以及打包应用中只有 SystemHelper
  * 包含的库的类的说明 (inrt-slim D43, D44), 取自宿主字符串资源 (`strings_plugin_java_packages.xml`,
  * 10 种语言); 没有 Android Context 时 (JVM 测试) 用默认资源的英文文本, 由 PluginJavaPackageMessagesTest 保证一致.
  * 脚本引用这类名字时 Rhino 并不报错: 名字成为一个 Java 包, 脚本在调用, 构造它或把它传给 `importClass` 时才失败. 构造与 `importClass`
@@ -166,11 +166,11 @@ internal object PluginJavaPackageMessages {
     }
 
     /**
-     * The message for the class [name] of [item], a library that AutoJs6 includes and packaged apps do not (inrt-slim D43,
-     * D44, P6.10), followed by its alternative when there is one; null in AutoJs6 itself ([packaged] false), which has the
+     * The message for the class [name] of [item], a library that SystemHelper includes and packaged apps do not (inrt-slim D43,
+     * D44, P6.10), followed by its alternative when there is one; null in SystemHelper itself ([packaged] false), which has the
      * library: a name of it missing there is a name the library does not have.
-     * zh-CN: [item] 中的类 [name] 的消息: 该库 AutoJs6 包含而打包应用不包含 (inrt-slim D43, D44, P6.10), 有替代办法时接在其后; 在 AutoJs6
-     * 中 ([packaged] 为 false) 为 null: AutoJs6 带有该库, 找不到的名字是该库本来就没有的名字.
+     * zh-CN: [item] 中的类 [name] 的消息: 该库 SystemHelper 包含而打包应用不包含 (inrt-slim D43, D44, P6.10), 有替代办法时接在其后; 在 SystemHelper
+     * 中 ([packaged] 为 false) 为 null: SystemHelper 带有该库, 找不到的名字是该库本来就没有的名字.
      */
     fun hostOnly(name: String, item: PluginJavaPackageCatalog.HostOnly, packaged: Boolean = BuildConfig.isInrt): String? {
         if (!packaged) return null
@@ -186,13 +186,13 @@ internal object PluginJavaPackageMessages {
         String.format(java.util.Locale.ROOT, fallback, *args)
     }
 
-    internal const val NOT_INSTALLED = "The Java class %1\$s is provided by the official plugin \"%2\$s\", which is not installed. Install the plugin in AutoJs6 > Plugin center."
-    internal const val UNAUTHORIZED = "The Java class %1\$s is provided by the plugin \"%2\$s\", which is not authorized. Authorize the plugin in AutoJs6 > Plugin center."
-    internal const val PLUGIN_DISABLED = "The Java class %1\$s is provided by the plugin \"%2\$s\", which is disabled. Enable the plugin in AutoJs6 > Plugin center."
-    internal const val INCOMPATIBLE = "The Java class %1\$s is provided by the official plugin \"%2\$s\", but the installed version does not export it. Update the plugin to %3\$s or later in AutoJs6 > Plugin center."
+    internal const val NOT_INSTALLED = "The Java class %1\$s is provided by the official plugin \"%2\$s\", which is not installed. Install the plugin in SystemHelper > Plugin center."
+    internal const val UNAUTHORIZED = "The Java class %1\$s is provided by the plugin \"%2\$s\", which is not authorized. Authorize the plugin in SystemHelper > Plugin center."
+    internal const val PLUGIN_DISABLED = "The Java class %1\$s is provided by the plugin \"%2\$s\", which is disabled. Enable the plugin in SystemHelper > Plugin center."
+    internal const val INCOMPATIBLE = "The Java class %1\$s is provided by the official plugin \"%2\$s\", but the installed version does not export it. Update the plugin to %3\$s or later in SystemHelper > Plugin center."
     internal const val PACKAGED = "The Java class %1\$s is provided by the official plugin \"%2\$s\". Install and enable the plugin (%3\$s or later) on this device."
-    internal const val RETIRED = "The Java class %1\$s belongs to %2\$s, which AutoJs6 no longer includes since 6.8.0."
-    internal const val HOST_ONLY = "The Java class %1\$s belongs to %2\$s, which is only available in AutoJs6, not in packaged applications."
-    internal const val RETIRED_REPLACED = "The Java class %1\$s belongs to %2\$s, which AutoJs6 no longer includes since 6.8.0. Use the %3\$s module instead, provided by the plugin %4\$s (AutoJs6 > Plugin center)."
+    internal const val RETIRED = "The Java class %1\$s belongs to %2\$s, which SystemHelper no longer includes since 6.8.0."
+    internal const val HOST_ONLY = "The Java class %1\$s belongs to %2\$s, which is only available in SystemHelper, not in packaged applications."
+    internal const val RETIRED_REPLACED = "The Java class %1\$s belongs to %2\$s, which SystemHelper no longer includes since 6.8.0. Use the %3\$s module instead, provided by the plugin %4\$s (SystemHelper > Plugin center)."
 
 }

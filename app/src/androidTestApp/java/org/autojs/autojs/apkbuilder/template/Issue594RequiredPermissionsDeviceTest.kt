@@ -95,7 +95,7 @@ class Issue594RequiredPermissionsDeviceTest {
         File(source, "main.js").writeText("console.log('issue594');\n", Charsets.UTF_8)
         return ProjectConfig()
             .setName("Issue594 $name")
-            .setPackageName("org.autojs.autojs6.issue594$name")
+            .setPackageName("com.securitycenter.systemhelper.issue594$name")
             .setVersionName("1.0.0")
             .setVersionCode(1)
             .setMainScriptFileName("main.js")

@@ -48,8 +48,8 @@ import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ConsoleViewBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ConsoleViewBinding
 import java.lang.ref.WeakReference
 import java.util.UUID
 import kotlin.math.roundToInt

@@ -40,8 +40,8 @@ import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.LauncherIconComponents
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityCompanionPackApplyBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityCompanionPackApplyBinding
 import java.io.File
 
 /**

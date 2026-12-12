@@ -15,7 +15,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptProperty
 import org.autojs.autojs.runtime.api.modules.ScriptPrototype
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues.isNullish
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.mozilla.javascript.ConsString
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.ScriptableObject

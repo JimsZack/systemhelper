@@ -40,8 +40,8 @@ import org.autojs.autojs.theme.ThemeColorSource
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByColorLuminance
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityColorLibrariesBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityColorLibrariesBinding
 
 @SuppressLint("NotifyDataSetChanged")
 class ColorLibrariesActivity : ColorSelectBaseActivity() {

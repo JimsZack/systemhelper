@@ -11,7 +11,7 @@ import android.os.IBinder
 import android.os.ParcelFileDescriptor
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.r8compiler.api.IR8CompilerCallback
 import org.autojs.plugin.r8compiler.api.IR8CompilerProvider
 import org.autojs.plugin.r8compiler.api.IR8CompilerSession

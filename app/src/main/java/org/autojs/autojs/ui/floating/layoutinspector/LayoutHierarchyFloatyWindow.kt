@@ -19,7 +19,7 @@ import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchBar
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchSession
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView
 import org.autojs.autojs.util.EventUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by Stardust on Mar 12, 2017.

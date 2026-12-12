@@ -29,7 +29,7 @@ import org.autojs.autojs.ui.widget.ColumnsDialog
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.EnvironmentUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 /**

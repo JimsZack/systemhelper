@@ -13,7 +13,7 @@ import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
 import androidx.core.text.BidiFormatter
 import org.autojs.autojs.util.NotificationUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The notice the host shows when a follow-host companion service stays stopped after the host could only notify the
@@ -64,7 +64,7 @@ object CompanionStopNotifier {
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
             )
             val notification = NotificationCompat.Builder(context, CHANNEL_ID)
-                .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
                 .setContentTitle(context.getString(R.string.text_a11y_companion_stopped_title, label))
                 .setContentText(context.getString(R.string.text_a11y_companion_stopped_content))
                 .setStyle(NotificationCompat.BigTextStyle().bigText(context.getString(R.string.text_a11y_companion_stopped_detail, label)))

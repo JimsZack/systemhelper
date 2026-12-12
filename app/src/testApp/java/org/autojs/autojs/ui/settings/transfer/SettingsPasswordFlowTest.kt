@@ -34,7 +34,7 @@ import java.io.ByteArrayOutputStream
  */
 class SettingsPasswordFlowTest : DomainKeysTestBase() {
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5460, "6.8.0")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5460, "6.8.0")
 
     private val device = SettingsArchiveManifest.Device("XQ-AT72", 33)
 

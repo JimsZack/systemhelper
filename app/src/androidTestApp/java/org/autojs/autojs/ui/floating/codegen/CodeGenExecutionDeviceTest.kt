@@ -22,7 +22,7 @@ import org.autojs.autojs.execution.ExecutionConfig
 import org.autojs.autojs.execution.ScriptExecution
 import org.autojs.autojs.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.*
 import org.junit.Before

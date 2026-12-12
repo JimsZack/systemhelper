@@ -10,7 +10,7 @@ import android.text.InputType
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.execution.ExecutionConfig
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.PythonInputEcho
 import org.autojs.plugin.python.runtime.api.PythonInputPrompt
 import org.autojs.plugin.python.runtime.api.PythonInputReplyStatus

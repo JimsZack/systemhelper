@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.set
 import org.autojs.autojs.ui.edit.editor.ace.font.AceFontIds
 import org.autojs.autojs.ui.edit.editor.ace.font.FontFeature
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 enum class AceEditorFontSortMode(
     @param:StringRes val labelRes: Int,

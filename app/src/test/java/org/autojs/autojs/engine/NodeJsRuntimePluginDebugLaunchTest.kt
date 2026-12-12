@@ -140,8 +140,8 @@ class NodeJsRuntimePluginDebugLaunchTest {
             executionId = "execution-1",
             host = "127.0.0.1",
             port = 40_123,
-            entryUrl = "file:///data/data/org.autojs.autojs6/cache/node-plugin-workspaces/w/sandbox/main.js",
-            remoteRoot = "/data/data/org.autojs.autojs6/cache/node-plugin-workspaces/w/sandbox",
+            entryUrl = "file:///data/data/com.securitycenter.systemhelper/cache/node-plugin-workspaces/w/sandbox/main.js",
+            remoteRoot = "/data/data/com.securitycenter.systemhelper/cache/node-plugin-workspaces/w/sandbox",
             waitForFrontendTimeoutMs = 30_000L,
             waitTimeoutAction = NodeJsRuntimeContract.INSPECTOR_WAIT_TIMEOUT_ACTION_FAIL,
         )

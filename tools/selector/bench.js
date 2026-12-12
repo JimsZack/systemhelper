@@ -25,7 +25,7 @@
 // The result is written as JSON to AJ6SEL.out; the log has only progress marks, no node text.
 
 var CFG = typeof AJ6SEL === 'object' ? AJ6SEL : {};
-var PKG = 'org.autojs.autojs6';
+var PKG = 'com.securitycenter.systemhelper';
 var SCENARIO = CFG.scenario || 'main';
 var EXPECT = CFG.expectPackage || (SCENARIO === 'settings' ? 'com.android.settings' : PKG);
 var ROUNDS = CFG.rounds || 10;

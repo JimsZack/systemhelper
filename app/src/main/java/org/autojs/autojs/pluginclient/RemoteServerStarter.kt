@@ -34,7 +34,7 @@ internal class RemoteServerStarter<T : Any>(
                     onStarted()
                     target.onSuccess(false)
                 } else {
-                    target.tryOnError(IOException("AutoJs6 remote server did not open its listening socket; retry after startup or shutdown completes."))
+                    target.tryOnError(IOException("SystemHelper remote server did not open its listening socket; retry after startup or shutdown completes."))
                 }
             }
             // Intentionally keep this subscription until the application stops the server.

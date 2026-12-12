@@ -37,7 +37,7 @@ import org.autojs.autojs.util.DialogUtils.makeTextCopyable
 import org.autojs.autojs.util.StringUtils
 import org.autojs.autojs.util.ViewUtils.showSnack
 import org.autojs.autojs.util.ViewUtils.showToast
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.FileOutputStream
 import java.io.IOException

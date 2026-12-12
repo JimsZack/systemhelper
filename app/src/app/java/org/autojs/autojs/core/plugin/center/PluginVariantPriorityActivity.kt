@@ -14,9 +14,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPluginVariantPriorityBinding
-import org.autojs.autojs6.databinding.PluginVariantPriorityItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPluginVariantPriorityBinding
+import com.securitycenter.systemhelper.databinding.PluginVariantPriorityItemBinding
 
 /**
  * Created by JetBrains AI Assistant (GPT-5.3-Codex (xhigh)) on Mar 21, 2026.

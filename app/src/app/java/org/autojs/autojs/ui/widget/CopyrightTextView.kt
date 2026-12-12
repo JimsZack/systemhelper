@@ -4,7 +4,7 @@ import android.content.Context
 import android.util.AttributeSet
 import androidx.appcompat.widget.AppCompatTextView
 import org.autojs.autojs.theme.widget.withWidgetFallbackStyle
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Calendar
 
 class CopyrightTextView : AppCompatTextView {

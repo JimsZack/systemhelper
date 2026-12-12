@@ -18,9 +18,9 @@ import org.autojs.autojs.core.accessibility.diagnostics.A11yServiceInfoFormat
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.A11yEventMonitorItemBinding
-import org.autojs.autojs6.databinding.DialogA11yEventMonitorBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.A11yEventMonitorItemBinding
+import com.securitycenter.systemhelper.databinding.DialogA11yEventMonitorBinding
 import kotlin.math.roundToInt
 
 /**

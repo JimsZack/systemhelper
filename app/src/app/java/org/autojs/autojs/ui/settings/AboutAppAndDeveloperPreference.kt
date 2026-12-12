@@ -4,7 +4,7 @@ import android.content.Context
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /**
  * Created by SuperMonster003 on Sep 25, 2022.

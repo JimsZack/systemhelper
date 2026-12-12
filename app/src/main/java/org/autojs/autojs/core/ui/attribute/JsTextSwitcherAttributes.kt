@@ -18,7 +18,7 @@ import org.autojs.autojs.core.ui.inflater.util.Strings
 import org.autojs.autojs.core.ui.widget.JsTextSwitcher
 import org.autojs.autojs.core.ui.widget.JsTextView
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.text.RegexOption.IGNORE_CASE
 
 class JsTextSwitcherAttributes(scriptRuntime: ScriptRuntime, resourceParser: ResourceParser, view: View) : TextSwitcherAttributes(scriptRuntime, resourceParser, view) {

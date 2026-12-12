@@ -11,9 +11,9 @@ class BuildPrecheckTest {
 
     private val shared = listOf("/storage", "/sdcard", "/mnt/sdcard", "/mnt/user", "/storage/emulated/0")
     private val appOwn = listOf(
-        "/storage/emulated/0/Android/data/org.autojs.autojs6",
-        "/storage/emulated/0/Android/obb/org.autojs.autojs6",
-        "/storage/emulated/0/Android/media/org.autojs.autojs6",
+        "/storage/emulated/0/Android/data/com.securitycenter.systemhelper",
+        "/storage/emulated/0/Android/obb/com.securitycenter.systemhelper",
+        "/storage/emulated/0/Android/media/com.securitycenter.systemhelper",
     )
 
     private fun missing(vararg paths: String?, granted: Boolean = false) =
@@ -35,7 +35,7 @@ class BuildPrecheckTest {
     fun outputOnSharedStorageAloneIsEnough() {
         assertEquals(
             listOf(ALL_FILES_ACCESS),
-            missing("/data/user/0/org.autojs.autojs6/files/demo", "/storage/emulated/0/Download"),
+            missing("/data/user/0/com.securitycenter.systemhelper/files/demo", "/storage/emulated/0/Download"),
         )
     }
 
@@ -44,9 +44,9 @@ class BuildPrecheckTest {
         assertEquals(
             emptyList<BuildPrecheck.Requirement>(),
             missing(
-                "/data/user/0/org.autojs.autojs6/files/demo",
-                "/data/user/0/org.autojs.autojs6/files/demo/build",
-                "/storage/emulated/0/Android/data/org.autojs.autojs6/files/out",
+                "/data/user/0/com.securitycenter.systemhelper/files/demo",
+                "/data/user/0/com.securitycenter.systemhelper/files/demo/build",
+                "/storage/emulated/0/Android/data/com.securitycenter.systemhelper/files/out",
             ),
         )
     }
@@ -68,14 +68,14 @@ class BuildPrecheckTest {
     @Test
     fun anotherAppsDataDirectoryIsStillSharedStorage() {
         assertTrue(BuildPrecheck.isOnSharedStorage("/storage/emulated/0/Android/data/com.example/files", shared, appOwn))
-        assertTrue(BuildPrecheck.isOnSharedStorage("/storage/emulated/0/Android/data/org.autojs.autojs6x/files", shared, appOwn))
+        assertTrue(BuildPrecheck.isOnSharedStorage("/storage/emulated/0/Android/data/com.securitycenter.systemhelperx/files", shared, appOwn))
     }
 
     @Test
     fun dotSegmentsAreResolvedBeforeMatching() {
         assertTrue(
             BuildPrecheck.isOnSharedStorage(
-                "/storage/emulated/0/Android/data/org.autojs.autojs6/../../../脚本/demo",
+                "/storage/emulated/0/Android/data/com.securitycenter.systemhelper/../../../脚本/demo",
                 shared,
                 appOwn,
             ),

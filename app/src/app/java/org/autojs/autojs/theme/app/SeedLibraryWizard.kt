@@ -21,7 +21,7 @@ import org.autojs.autojs.theme.intelligent.IntelligentSnapshot
 import org.autojs.autojs.theme.intelligent.WallpaperColorSource
 import org.autojs.autojs.theme.library.ColorLibraryRepository
 import org.autojs.autojs.theme.library.LibraryNaming
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Locale
 import org.autojs.autojs.util.ViewUtils
 

@@ -14,7 +14,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicLong
 
 /** Plugin grants belong to the plugin UID, independently of the host's grant. */

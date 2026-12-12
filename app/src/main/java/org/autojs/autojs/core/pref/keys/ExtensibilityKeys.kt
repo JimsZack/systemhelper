@@ -7,7 +7,7 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingType
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Extensibility (docs/settings/ROADMAP.md P2.4, appendix A.1 `extensibility`): extending the built-in

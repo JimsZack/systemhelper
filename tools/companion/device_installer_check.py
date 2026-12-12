@@ -24,7 +24,7 @@ import subprocess
 import sys
 import time
 
-HOST = 'org.autojs.autojs6'
+HOST = 'com.securitycenter.systemhelper'
 APK_TYPE = 'application/vnd.android.package-archive'
 CHOOSERS = ('ResolverActivity', 'ChooserActivity')
 failed = False

@@ -9,7 +9,7 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Appearance (docs/settings/ROADMAP.md P2.1, appendix A.1 `appearance`): language, night mode with its two

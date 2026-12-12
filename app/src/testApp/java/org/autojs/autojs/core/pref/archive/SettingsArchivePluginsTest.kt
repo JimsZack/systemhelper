@@ -28,7 +28,7 @@ import java.util.zip.ZipInputStream
  */
 class SettingsArchivePluginsTest : DomainKeysTestBase() {
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5781, "6.8.0")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5781, "6.8.0")
 
     private val device = SettingsArchiveManifest.Device("XQ-DQ72", 33)
 

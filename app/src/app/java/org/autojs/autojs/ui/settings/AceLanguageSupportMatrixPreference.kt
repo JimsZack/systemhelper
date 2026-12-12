@@ -11,7 +11,7 @@ import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.SemanticSupp
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.SyntaxSupport
 import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class AceLanguageSupportMatrixPreference : MaterialPreference {
 

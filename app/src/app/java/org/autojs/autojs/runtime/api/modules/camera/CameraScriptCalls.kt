@@ -13,7 +13,7 @@ import org.autojs.autojs.runtime.api.modules.toJsPromise
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.util.RhinoUtils
 import org.autojs.autojs.util.StringUtils.str
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.camera.api.CameraErrorCodes
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.NativeArray

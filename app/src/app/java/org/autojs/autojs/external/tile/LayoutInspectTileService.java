@@ -17,7 +17,7 @@ import org.autojs.autojs.core.accessibility.control.A11yServiceController.Ensure
 import org.autojs.autojs.ui.floating.FloatyWindowManger;
 import org.autojs.autojs.ui.floating.FullScreenFloatyWindow;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.NotNull;
 
 import static org.autojs.autojs.util.ContextUtils.withHostConfiguration;

@@ -6,7 +6,7 @@ import org.autojs.autojs.execution.ScriptExecution
 import org.autojs.autojs.execution.ScriptExecutionListener
 import org.autojs.autojs.script.JvmFileSource
 import org.autojs.autojs.script.JvmSourceKind
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 
 class JvmSourceExperimentDisabledException : JvmSourceUserFacingException(

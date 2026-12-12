@@ -36,9 +36,9 @@ import org.autojs.autojs.ui.timing.TimedTaskSettingActivity;
 import org.autojs.autojs.util.ColorUtils;
 import org.autojs.autojs.util.FileUtils;
 import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.ExplorerFirstCharIconBinding;
-import org.autojs.autojs6.databinding.TaskListRecyclerViewItemBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.ExplorerFirstCharIconBinding;
+import com.securitycenter.systemhelper.databinding.TaskListRecyclerViewItemBinding;
 
 import java.util.ArrayList;
 import java.util.ConcurrentModificationException;

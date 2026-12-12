@@ -16,7 +16,7 @@ import org.autojs.autojs.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.rhino.AndroidClassLoader
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract
 import org.autojs.plugin.dexcompiler.api.DexCompilerDiagnosticSeverity
 import org.autojs.plugin.dexcompiler.api.DexCompilerErrorCode

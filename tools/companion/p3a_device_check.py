@@ -80,8 +80,8 @@ var saved = W.WizardProfile.Companion.custom('p3a saved', members, W.WizardProfi
 store.addCustomProfile(ctx, saved);
 store.setLastProfileId(ctx, saved.getId());
 var out = { before: probe(), titles: {}, visible: [], grantedIds: [], showDone: store.isShowDone(ctx),
-    granted: String(ctx.getString(org.autojs.autojs6.R.string.text_granted)),
-    notGranted: String(ctx.getString(org.autojs.autojs6.R.string.text_not_granted)) };
+    granted: String(ctx.getString(com.securitycenter.systemhelper.R.string.text_granted)),
+    notGranted: String(ctx.getString(com.securitycenter.systemhelper.R.string.text_not_granted)) };
 var entries = P.PermissionWizardEntry.values();
 for (var i = 0; i < entries.length; i++) {
     var id = String(entries[i].getId());

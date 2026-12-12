@@ -26,7 +26,7 @@
 // AJ6SEL.out.
 
 var CFG = typeof AJ6SEL === 'object' ? AJ6SEL : {};
-var PKG = 'org.autojs.autojs6';
+var PKG = 'com.securitycenter.systemhelper';
 var OUT = CFG.out || '/sdcard/Download/aj6-selector/pick_table.out.json';
 
 // PickResultType spellings (core/automator/pick/PickResultType.kt groups, in order).

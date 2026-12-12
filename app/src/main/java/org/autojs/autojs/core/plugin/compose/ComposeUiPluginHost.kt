@@ -13,7 +13,7 @@ import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.compose.api.ComposeUiContract
 import org.autojs.plugin.compose.api.ComposeUiIds
 import java.io.Closeable

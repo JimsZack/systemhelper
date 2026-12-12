@@ -6,7 +6,7 @@ import androidx.core.content.pm.PackageInfoCompat
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject
 import org.junit.Assert.*
@@ -22,7 +22,7 @@ class RuntimeInteropPackagedDeviceTest {
     private val fixture=RuntimeUiComposeDeviceTest()
     private val harness=CaptureWorkerBridgeDeviceTest()
     private val kind get()=requireNotNull(args.getString("runtimeKind")).also{require(it in listOf("node","bun"))}
-    private val packageName get()="org.autojs.autojs6.interop.$kind"
+    private val packageName get()="com.securitycenter.systemhelper.interop.$kind"
 
     @Test fun bunProjectTimeoutAndExecutionOverride() {
         val root=File(context.cacheDir,"bun-project-timeout-${java.util.UUID.randomUUID()}").apply{mkdirs()}
@@ -73,7 +73,7 @@ class RuntimeInteropPackagedDeviceTest {
                 try {
                   await browserWait(async()=>String(await address.text).startsWith('http://127.0.0.1:'),'packaged fixture address');const base=await address.text;
                   await browser.setWebViewClient({onPageFinished(){loaded++;}},{resourceRules:[{url:base+'/virtual.js',response:{mimeType:'application/javascript',body:'window.virtualLoaded=73;'}}]});
-                  await browser.setWebChromeClient({onJsPrompt(){prompts++;return 'packaged-$kind';},async onShowFileChooser(e){chooser++;lastSelection=await this.chooseFiles({...e,initialUri:'content://org.autojs.autojs6.test.web.documents/root/fixtures'});return lastSelection;}});
+                  await browser.setWebChromeClient({onJsPrompt(){prompts++;return 'packaged-$kind';},async onShowFileChooser(e){chooser++;lastSelection=await this.chooseFiles({...e,initialUri:'content://com.securitycenter.systemhelper.test.web.documents/root/fixtures'});return lastSelection;}});
                   await browser.setDownloadListener(e=>browserDownload=e);await browser.loadUrl(base+'/index');
                   await browserWait(async()=>await browser.evaluateJavascript('document.readyState==="complete"&&!!document.getElementById("pick")')===true,'packaged web page');
                   if(await browser.evaluateJavascript('window.virtualLoaded')!==73||await browser.evaluateJavascript('prompt("Packaged prompt")')!=='packaged-$kind')throw Error('Packaged WebView callbacks');
@@ -91,13 +91,13 @@ class RuntimeInteropPackagedDeviceTest {
                   await browser.loadUrl(base+'/capture');await browserWait(async()=>await browser.evaluateJavascript('document.readyState==="complete"&&!!document.getElementById("capture")')===true,'packaged camera page');
                   await browser.evaluateJavascript('document.getElementById("capture").textContent="Packaged-$kind-camera"');await browserWait(async()=>await browser.evaluateJavascript('window.uploaded')===true,'packaged camera upload');
                   const photo=await browser.evaluateJavascript('window.photoInfo');if(photo.size<20000||!lastSelection||photo.width<200)throw Error('Packaged camera photo');
-                  const saved=await browser.chooseFiles({mode:'save',fileName:'autojs6-webfile-fixture-$kind-photo-'+Date.now()+'.jpg',acceptTypes:['image/jpeg'],initialUri:'content://org.autojs.autojs6.test.web.documents/document/outputs'});if(!saved)throw Error('Packaged save cancelled');
+                  const saved=await browser.chooseFiles({mode:'save',fileName:'autojs6-webfile-fixture-$kind-photo-'+Date.now()+'.jpg',acceptTypes:['image/jpeg'],initialUri:'content://com.securitycenter.systemhelper.test.web.documents/document/outputs'});if(!saved)throw Error('Packaged save cancelled');
                   const photoJob=await browser.download({url:lastSelection[0],destinationUri:saved[0],mimeType:'image/jpeg'});localJobs.push(photoJob.id);const savedState=await downloaded(photoJob);if(savedState.bytesDownloaded!==photo.size)throw Error('Packaged saved photo size');
                   const bytes=new Uint8Array(photo.size);offset=0;while(offset<bytes.length){const chunk=await browser.readDocument(saved[0],offset);if(!chunk.length)throw Error('Packaged short photo');bytes.set(chunk,offset);offset+=chunk.length;}
                   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
                   await address.set({text:'Photo-$kind-'+photo.size+'-'+hash});
                   await browserWait(async()=>await address.text==='Photo-checked','photo byte acknowledgement');
-                  const tree=await browser.chooseFiles({mode:'directory',writable:true,initialUri:'content://org.autojs.autojs6.test.web.documents/document/outputs'});if(!tree)throw Error('Packaged tree cancelled');
+                  const tree=await browser.chooseFiles({mode:'directory',writable:true,initialUri:'content://com.securitycenter.systemhelper.test.web.documents/document/outputs'});if(!tree)throw Error('Packaged tree cancelled');
                   const treeJob=await browser.download({url:'data:text/plain;charset=UTF-8,packaged%20tree%20%2B%20%E4%BD%A0',directoryUri:tree[0],fileName:'autojs6-webfile-fixture-$kind-tree-'+Date.now()+'.txt'});localJobs.push(treeJob.id);const treeState=await downloaded(treeJob);
                   if(new TextDecoder().decode(await browser.readDocument(treeState.contentUri))!=='packaged tree + 你')throw Error('Packaged tree file');await browser.cancelDownload(treeJob.id);
                   if(new TextDecoder().decode(await browser.readDocument(treeState.contentUri))!=='packaged tree + 你')throw Error('SAF output deleted');

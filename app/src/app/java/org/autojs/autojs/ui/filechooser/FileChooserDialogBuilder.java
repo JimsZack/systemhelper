@@ -17,7 +17,7 @@ import org.autojs.autojs.model.explorer.PrivilegedAccessMode;
 import org.autojs.autojs.model.script.Scripts;
 import org.autojs.autojs.pio.PFile;
 import org.autojs.autojs.theme.ThemeColorHelper;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.io.File;
 import java.io.FileFilter;

@@ -8,8 +8,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplateCapabilityKeys
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.junit.Assert.assertArrayEquals
@@ -224,7 +224,7 @@ class RemoteApkBuildCapabilityGateDeviceTest {
         const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
         const val OUTPUT_APK_NAME = "m3-g6-capability-gate-existing-output.apk"
-        const val OUTPUT_PACKAGE_NAME = "org.autojs.autojs6.m3g6capabilitygate"
+        const val OUTPUT_PACKAGE_NAME = "com.securitycenter.systemhelper.m3g6capabilitygate"
         const val SENSITIVE_PATH_SENTINEL = "M3_G6_CAPABILITY_PRIVATE_PATH_DO_NOT_LOG"
         const val SENSITIVE_SOURCE_SENTINEL = "M3_G6_CAPABILITY_PRIVATE_SOURCE_DO_NOT_LOG"
         const val EXISTING_OUTPUT_SENTINEL = "M3_G6_CAPABILITY_EXISTING_OUTPUT_MUST_SURVIVE"

@@ -7,8 +7,8 @@ import android.widget.SeekBar;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import com.afollestad.materialdialogs.MaterialDialog;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.DialogTextSizeSettingsBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.DialogTextSizeSettingsBinding;
 
 import java.util.List;
 

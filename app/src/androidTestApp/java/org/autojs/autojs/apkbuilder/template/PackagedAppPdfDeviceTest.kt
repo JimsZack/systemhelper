@@ -88,7 +88,7 @@ class PackagedAppPdfDeviceTest {
         const val TAG = "PaperPackaged"
         const val MARK = "PAPER_PACKAGED_PRODUCER"
         const val ARG_PRODUCE = "autojs.paper.packaged.produce"
-        const val APP_PACKAGE = "org.autojs.autojs6.paperpdf"
+        const val APP_PACKAGE = "com.securitycenter.systemhelper.paperpdf"
         const val APP_FILE_NAME = "paper-packaged"
         const val RESULT_FILE_NAME = "paper-packaged-result.json"
 

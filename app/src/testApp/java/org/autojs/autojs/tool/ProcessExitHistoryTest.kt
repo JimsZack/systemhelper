@@ -11,7 +11,7 @@ class ProcessExitHistoryTest {
     private val now = 1_800_000_000_000L
     private fun record(
         timestamp: Long = now,
-        process: String = "org.autojs.autojs6",
+        process: String = "com.securitycenter.systemhelper",
         pid: Int = 123,
         reason: Int = REASON_OTHER,
         status: Int = 0,
@@ -98,7 +98,7 @@ class ProcessExitHistoryTest {
 
     @Test
     fun retainsDifferentProcessesAndReusedPids() {
-        val values = listOf(record(), record(process = "org.autojs.autojs6:crash_report"), record(now - 1), record(pid = 456))
+        val values = listOf(record(), record(process = "com.securitycenter.systemhelper:crash_report"), record(now - 1), record(pid = 456))
         assertEquals(values.toSet(), ProcessExitHistory.select(values, now, 0).toSet())
     }
 

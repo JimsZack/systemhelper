@@ -50,7 +50,7 @@ import java.util.concurrent.atomic.AtomicReference
  * the device unlocked:
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraFrameTransportInstrumentedTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraFrameTransportInstrumentedTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * Key numbers go to logcat under the tag `CameraFrameTransportIT`.

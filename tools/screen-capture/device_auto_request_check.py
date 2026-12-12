@@ -1,7 +1,7 @@
 """Automatic screen capture requests after a refusal and the capturers in the screen capture notification on an emulator
 (docs/issues/ROADMAP.md P23, D22 / D23, issue #601).
 
-    py -3.12 -I tools/screen-capture/device_auto_request_check.py -s emulator-PORT [--package org.autojs.autojs6] [--verbose]
+    py -3.12 -I tools/screen-capture/device_auto_request_check.py -s emulator-PORT [--package com.securitycenter.systemhelper] [--verbose]
 
 Steps (one Rhino probe, tools/screen-capture/auto_request_probe_rhino.js, run through RunIntentActivity):
   deny     run 1: captureScreen() requests screen capture automatically, the runner dismisses the system consent dialog
@@ -133,7 +133,7 @@ def verdict(name, ok, detail):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--timeout", type=int, default=90, help="seconds per probe step")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()

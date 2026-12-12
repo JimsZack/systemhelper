@@ -135,12 +135,12 @@ internal class MicrophonePermissionGate(
         const val CANCELLED_MESSAGE = "The microphone permission request was cancelled because the recording call ended."
 
         /** The part of every refusal that tells what to do. zh-CN: 每条拒绝消息中说明怎么做的部分. */
-        const val SETTINGS_HINT = "Grant AutoJs6 the microphone (RECORD_AUDIO) permission in Android settings, then record again."
+        const val SETTINGS_HINT = "Grant SystemHelper the microphone (RECORD_AUDIO) permission in Android settings, then record again."
 
         fun noWindowReason(timeoutMillis: Long) =
-            "Android did not open the permission request within $timeoutMillis ms: AutoJs6 has no foreground window, or starts from the background are blocked"
+            "Android did not open the permission request within $timeoutMillis ms: SystemHelper has no foreground window, or starts from the background are blocked"
 
-        fun message(reason: String) = "AutoJs6 has no microphone permission ($reason). $SETTINGS_HINT"
+        fun message(reason: String) = "SystemHelper has no microphone permission ($reason). $SETTINGS_HINT"
     }
 }
 

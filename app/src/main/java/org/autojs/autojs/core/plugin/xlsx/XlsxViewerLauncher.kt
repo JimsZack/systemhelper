@@ -25,8 +25,8 @@ import org.autojs.plugin.xlsx.api.XlsxErrorCodes
 object XlsxViewerLauncher {
 
     /**
-     * Whether AutoJs6 shows an Activity now (the precedent of the camera preview, `CameraScriptCalls.isHostVisible`).
-     * zh-CN: AutoJs6 当前是否显示着 Activity (沿用相机预览的判断, `CameraScriptCalls.isHostVisible`).
+     * Whether SystemHelper shows an Activity now (the precedent of the camera preview, `CameraScriptCalls.isHostVisible`).
+     * zh-CN: SystemHelper 当前是否显示着 Activity (沿用相机预览的判断, `CameraScriptCalls.isHostVisible`).
      */
     fun isHostInForeground(): Boolean = runCatching { AutoJs.instance.appUtils.currentActivity != null }.getOrDefault(false)
 
@@ -52,9 +52,9 @@ object XlsxViewerLauncher {
 
     /**
      * After the plugin refused a takeover: returns normally when the refusal is `SESSION_CLOSED` (the old viewer closed or went
-     * out of sight meanwhile) and AutoJs6 is in the [foreground] now, so the session opens the ordinary way; `SESSION_CLOSED`
+     * out of sight meanwhile) and SystemHelper is in the [foreground] now, so the session opens the ordinary way; `SESSION_CLOSED`
      * in the background is `UI_REQUIRES_FOREGROUND`; any other [failure] is rethrown.
-     * zh-CN: 插件拒绝接管之后: 拒绝为 `SESSION_CLOSED` (旧查看器在此期间已关闭或不可见) 且 AutoJs6 此刻在前台 ([foreground]) 时正常返回, 会话改走普通路径;
+     * zh-CN: 插件拒绝接管之后: 拒绝为 `SESSION_CLOSED` (旧查看器在此期间已关闭或不可见) 且 SystemHelper 此刻在前台 ([foreground]) 时正常返回, 会话改走普通路径;
      * 后台时的 `SESSION_CLOSED` 报 `UI_REQUIRES_FOREGROUND`; 其他 [failure] 原样抛出.
      */
     fun checkTakeoverFallback(failure: Throwable, function: String, foreground: Boolean) {
@@ -73,7 +73,7 @@ object XlsxViewerLauncher {
 
     fun foregroundRequired(function: String, cause: Throwable? = null): XlsxPluginException = XlsxErrorMapper.failure(
         XlsxErrorCodes.UI_REQUIRES_FOREGROUND,
-        "$function needs AutoJs6 in the foreground to show the viewer" + (((cause as? XlsxPluginException)?.error?.message ?: cause?.message)?.let { ": $it" } ?: ""),
+        "$function needs SystemHelper in the foreground to show the viewer" + (((cause as? XlsxPluginException)?.error?.message ?: cause?.message)?.let { ": $it" } ?: ""),
         cause,
     )
 

@@ -60,7 +60,7 @@ class BunAutomationDeviceTest {
     }
     @Test fun independentGrantsAndRawRequestsRejectEscapes() {
         grants(emptyList()) { run("bun","""
-            for(const [cap,fn] of [['app.control',()=>app.isInstalled('org.autojs.autojs6')],['clipboard.control',()=>clipboard.getText()],['accessibility.control',()=>a.isEnabled()]]){
+            for(const [cap,fn] of [['app.control',()=>app.isInstalled('com.securitycenter.systemhelper')],['clipboard.control',()=>clipboard.getText()],['accessibility.control',()=>a.isEnabled()]]){
               eq((await rejects(fn)).code,'NOT_GRANTED',cap);
               const response=await fetch('http://autojs6/v1/'+cap,{unix:process.env.AUTOJS6_HOST_BRIDGE_SOCKET,method:'POST',body:JSON.stringify({action:'start',method:'isEnabled',args:[]})});eq(response.status,403,'Raw grant');
             }return {denied:true};

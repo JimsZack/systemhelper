@@ -1,7 +1,7 @@
 """Device check of the start directory of panes 2 and up after a real cold start (docs/multi-column/ROADMAP.md P5.4 and
 P8.1, appendix A Q2, T34 - T38).
 
-    py -3.12 -I tools/explorer/device_cold_start_check.py SERIAL [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_cold_start_check.py SERIAL [--package com.securitycenter.systemhelper]
         [--install-apk PATH --install-test-apk PATH] [--shots DIR]
 
 The device tests of ExplorerPanesDeviceTest start the page anew in the test process; this check stops the app and starts
@@ -132,7 +132,7 @@ def enter_in_pane(serial, pane, name, timeout=20):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--install-apk")
     parser.add_argument("--install-test-apk")
     parser.add_argument("--shots", help="save a screenshot of each cold start to this directory")

@@ -4,7 +4,7 @@ import android.content.Context
 import android.util.AttributeSet
 import android.util.Log
 import androidx.core.content.res.ResourcesCompat
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 /**

@@ -38,7 +38,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--adb", default=os.environ.get("ADB", "adb"))
     parser.add_argument("--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6", choices=["org.autojs.autojs6", "org.autojs.autojs6.inrt"])
+    parser.add_argument("--package", default="com.securitycenter.systemhelper", choices=["com.securitycenter.systemhelper", "com.securitycenter.systemhelper.inrt"])
     parser.add_argument("--expect", required=True, choices=["granted", "denied"])
     parser.add_argument("--suite", default="transports", choices=["transports", *UI_SUITES])
     parser.add_argument("--host", default="10.0.2.2", type=ipaddress.IPv4Address,

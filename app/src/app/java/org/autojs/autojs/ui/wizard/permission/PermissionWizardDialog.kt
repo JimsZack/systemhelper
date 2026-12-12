@@ -18,8 +18,8 @@ import org.autojs.autojs.ui.wizard.WizardProfileStore
 import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogWizardBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogWizardBinding
 
 /**
  * The permission wizard dialog: the drawer permissions as a checkable list with built-in and

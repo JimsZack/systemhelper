@@ -1,4 +1,4 @@
-package org.autojs.autojs.deviceid
+package org.autojs.autojs.manager.deviceid
 
 import android.annotation.SuppressLint
 import android.content.Context

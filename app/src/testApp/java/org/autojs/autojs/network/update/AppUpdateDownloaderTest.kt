@@ -48,10 +48,10 @@ class AppUpdateDownloaderTest {
     private val sha = DownloadKey.sha256Hex(body)
 
     private class FakeHost : AppUpdateDownloader.Host {
-        override val packageName = "org.autojs.autojs6"
+        override val packageName = "com.securitycenter.systemhelper"
         @Volatile var installed = 6640L
         @Volatile var signers = setOf("aa".repeat(32))
-        @Volatile var archive = AppUpdateArchive("org.autojs.autojs6", 6641L, setOf("aa".repeat(32)))
+        @Volatile var archive = AppUpdateArchive("com.securitycenter.systemhelper", 6641L, setOf("aa".repeat(32)))
         @Volatile var foreground = true
         val installs = CopyOnWriteArrayList<File>()
         val reads = CopyOnWriteArrayList<File>()
@@ -165,9 +165,9 @@ class AppUpdateDownloaderTest {
     @Test
     fun eachFailedSelfCheckRefusesAndDeletesThePackage() {
         val cases = listOf(
-            AppUpdateArchive("org.example.other", 6641L, setOf("aa".repeat(32))) to AppUpdatePackageProblem.PackageMismatch("org.autojs.autojs6", "org.example.other"),
-            AppUpdateArchive("org.autojs.autojs6", 6641L, setOf("bb".repeat(32))) to AppUpdatePackageProblem.SignerMismatch,
-            AppUpdateArchive("org.autojs.autojs6", 6640L, setOf("aa".repeat(32))) to AppUpdatePackageProblem.NotNewer(6640L, 6640L),
+            AppUpdateArchive("org.example.other", 6641L, setOf("aa".repeat(32))) to AppUpdatePackageProblem.PackageMismatch("com.securitycenter.systemhelper", "org.example.other"),
+            AppUpdateArchive("com.securitycenter.systemhelper", 6641L, setOf("bb".repeat(32))) to AppUpdatePackageProblem.SignerMismatch,
+            AppUpdateArchive("com.securitycenter.systemhelper", 6640L, setOf("aa".repeat(32))) to AppUpdatePackageProblem.NotNewer(6640L, 6640L),
             AppUpdateArchive(null, null, emptySet()) to AppUpdatePackageProblem.NotAnApk,
         )
         for ((archive, problem) in cases) {
@@ -186,17 +186,17 @@ class AppUpdateDownloaderTest {
 
     @Test
     fun unreadableCertificatesOnEitherSideFail() {
-        host.archive = AppUpdateArchive("org.autojs.autojs6", 6641L, emptySet())
+        host.archive = AppUpdateArchive("com.securitycenter.systemhelper", 6641L, emptySet())
         assertEquals(AppUpdatePackageProblem.SignerMismatch, AppUpdatePackageCheck.check(host.archive, host.packageName, host.signers, 6640L))
         assertEquals(
             AppUpdatePackageProblem.SignerMismatch,
-            AppUpdatePackageCheck.check(AppUpdateArchive("org.autojs.autojs6", 6641L, host.signers), host.packageName, emptySet(), 6640L),
+            AppUpdatePackageCheck.check(AppUpdateArchive("com.securitycenter.systemhelper", 6641L, host.signers), host.packageName, emptySet(), 6640L),
         )
         // A rotated key keeps the installed certificate in the history; case does not matter.
         // zh-CN: 密钥轮换后历史中仍有已安装的证书; 大小写不影响.
         assertNull(
             AppUpdatePackageCheck.check(
-                AppUpdateArchive("org.autojs.autojs6", 6641L, setOf("AA".repeat(32), "cc".repeat(32))), host.packageName, host.signers, 6640L,
+                AppUpdateArchive("com.securitycenter.systemhelper", 6641L, setOf("AA".repeat(32), "cc".repeat(32))), host.packageName, host.signers, 6640L,
             ),
         )
     }
@@ -325,7 +325,7 @@ class AppUpdateDownloaderTest {
             if (r.path.contains("6.8.2")) TinyHttpServer.file(r, other, etag = "\"v2\"")
             else TinyHttpServer.file(r, body, etag = "\"v1\"").also { Thread.sleep(500) }
         }
-        host.archive = AppUpdateArchive("org.autojs.autojs6", 6700L, host.signers)
+        host.archive = AppUpdateArchive("com.securitycenter.systemhelper", 6700L, host.signers)
         val downloader = downloader()
         downloader.start(target(), installWhenReady = false)
         Thread.sleep(100)

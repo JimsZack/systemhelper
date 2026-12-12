@@ -6,8 +6,8 @@ import org.autojs.autojs.runtime.memory.ExitKind
 import org.autojs.autojs.runtime.memory.MemorySnapshot
 import org.autojs.autojs.runtime.memory.RetainedBridgeSession
 import org.autojs.autojs.runtime.memory.RetainedRuntime
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

@@ -5,7 +5,7 @@ import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfigurat
 import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogJson
 import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogRepository
 import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame

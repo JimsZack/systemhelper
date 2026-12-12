@@ -16,7 +16,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.plugin.center.PluginCenterFragment.Sort
 import org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -326,6 +326,6 @@ class PluginCenterActionPositionDeviceTest {
     )
 
     private companion object {
-        const val PACKAGE_PREFIX = "org.autojs.autojs6.test.position."
+        const val PACKAGE_PREFIX = "com.securitycenter.systemhelper.test.position."
     }
 }

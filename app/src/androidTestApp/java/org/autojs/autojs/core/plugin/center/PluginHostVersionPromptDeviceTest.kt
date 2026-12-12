@@ -10,9 +10,9 @@ import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardAdapter
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardItem
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardLoader
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginInstallWizardPluginItemBinding
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

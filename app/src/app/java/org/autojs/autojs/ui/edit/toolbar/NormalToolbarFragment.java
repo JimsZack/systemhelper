@@ -6,8 +6,8 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import org.autojs.autojs.ui.widget.ToolbarMenuItem;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.FragmentNormalToolbarBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.FragmentNormalToolbarBinding;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.Arrays;

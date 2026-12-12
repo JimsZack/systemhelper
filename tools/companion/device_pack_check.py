@@ -70,8 +70,8 @@ import zipfile
 HERE = pathlib.Path(__file__).resolve().parent
 TOOLS = HERE.parent
 ROOT = TOOLS.parent
-HOST = 'org.autojs.autojs6'
-RUNNER = 'org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner'
+HOST = 'com.securitycenter.systemhelper'
+RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
 TEST = 'org.autojs.autojs.ui.companion.apply.CompanionPackDeviceTest'
 PREFIX = 'io.github.supermonster003.autojs6.plugin.'
 ACCESSIBILITY_SERVICE = 'org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'

@@ -24,7 +24,7 @@ import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.LauncherIconComponents
 import org.autojs.autojs.util.NotificationUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The step that applies an import or an undo (docs/settings/ROADMAP.md T10 step 4, P7.5) behind a progress dialog:

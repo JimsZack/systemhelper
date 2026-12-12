@@ -13,8 +13,8 @@ import io.reactivex.subjects.BehaviorSubject
 import org.autojs.autojs.core.http.LocalNetworkDiagnostics
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.IOException
 import java.lang.ref.WeakReference
 import java.net.InetSocketAddress

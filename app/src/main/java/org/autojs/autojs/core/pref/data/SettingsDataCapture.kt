@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
 import org.autojs.autojs.external.shortcut.ShortcutBackupState
 import org.autojs.autojs.theme.library.ColorLibraryJson
 import org.autojs.autojs.theme.library.ColorLibraryRepository
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /**
  * The data files of the data categories (docs/settings/ROADMAP.md D21 / T19) as their pages would export them now:

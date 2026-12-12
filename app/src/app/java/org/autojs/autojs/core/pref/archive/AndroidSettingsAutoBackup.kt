@@ -22,8 +22,8 @@ import org.autojs.autojs.external.foreground.AppForegroundService
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.util.ForegroundServiceUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 
@@ -160,7 +160,7 @@ object AndroidSettingsAutoBackup {
             val intent = HostUi.delegate.settingsTransferIntent(context)?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             val content = context.getString(R.string.settings_transfer_auto_backup_failed_content, directory().path)
             val notification = NotificationCompat.Builder(context, ForegroundServiceUtils.getChannelId(AppForegroundService::class.java))
-                .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
                 .setContentTitle(context.getString(R.string.settings_transfer_auto_backup_failed))
                 .setContentText(content)
                 .setStyle(NotificationCompat.BigTextStyle().bigText(content))

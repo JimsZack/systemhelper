@@ -26,7 +26,7 @@ class NodeLifecycleCheckpointStoreJsonTest {
         {
           "schemaVersion": 1,
           "projectKey": "6f1d0c3b9a8e7d6c5b4a39281706f5e4",
-          "packageName": "org.autojs.autojs6",
+          "packageName": "com.securitycenter.systemhelper",
           "workingDirectory": "\/storage\/emulated\/0\/Scripts\/node-app",
           "executionId": "node-exec-42",
           "sourceName": "\/storage\/emulated\/0\/Scripts\/node-app\/main.cjs",
@@ -58,7 +58,7 @@ class NodeLifecycleCheckpointStoreJsonTest {
     """.trimIndent()
 
     private val scope = NodeLifecycleCheckpointStore.ProjectScope(
-        packageName = "org.autojs.autojs6",
+        packageName = "com.securitycenter.systemhelper",
         workingDirectory = "/storage/emulated/0/Scripts/node-app",
         projectKey = "6f1d0c3b9a8e7d6c5b4a39281706f5e4",
     )
@@ -160,7 +160,7 @@ class NodeLifecycleCheckpointStoreJsonTest {
             {
               "schemaVersion": 1,
               "projectKey": "6f1d0c3b9a8e7d6c5b4a39281706f5e4",
-              "packageName": "org.autojs.autojs6",
+              "packageName": "com.securitycenter.systemhelper",
               "workingDirectory": "/storage/emulated/0/Scripts/node-app",
               "executionId": "node-exec-42",
               "sourceName": "/storage/emulated/0/Scripts/node-app/main.cjs",

@@ -193,7 +193,7 @@ import org.autojs.autojs.core.ui.xml.SecureXml
 import org.autojs.autojs.core.ui.xml.XmlConverter
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedRuntimeException
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.w3c.dom.Node
 import java.io.File
 

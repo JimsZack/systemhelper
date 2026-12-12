@@ -26,7 +26,7 @@ import android.os.IBinder
 import android.os.Looper
 import android.util.Log
 import androidx.core.content.ContextCompat
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 
 /**
@@ -351,7 +351,7 @@ class ScriptMusicService : Service() {
         val playing = prepared && player.isPlaying
         @Suppress("DEPRECATION") // API 24-25 have no notification channels.
         val builder = if (Build.VERSION.SDK_INT >= 26) Notification.Builder(this, CHANNEL_ID) else Notification.Builder(this)
-        return builder.setSmallIcon(R.drawable.autojs6_status_bar_icon)
+        return builder.setSmallIcon(R.drawable.systemhelper_status_bar_icon)
             .setContentTitle(title ?: getString(R.string.text_script_music))
             .addAction(
                 if (playing) action(R.drawable.ic_pause_black_48dp, R.string.text_pause, ACTION_PAUSE, 1)

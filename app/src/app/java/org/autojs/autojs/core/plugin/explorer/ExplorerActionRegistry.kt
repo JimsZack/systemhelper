@@ -557,7 +557,7 @@ internal object ExplorerActionRegistry : ExplorerPluginActionProvider {
         }
         val requiresHostVersion = PluginCapabilityResolver.resolveRequiresHostVersion(pluginInfo.capabilities)
         if (!ExplorerActionAvailabilityPolicy.isHostVersionCompatible(
-                org.autojs.autojs6.BuildConfig.VERSION_CODE.toLong(),
+                com.securitycenter.systemhelper.BuildConfig.VERSION_CODE.toLong(),
                 requiresHostVersion,
             )
         ) {

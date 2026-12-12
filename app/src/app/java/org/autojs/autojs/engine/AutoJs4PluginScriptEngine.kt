@@ -16,7 +16,7 @@ import org.autojs.autojs.core.plugin.autojs4.AutoJs4RuntimePluginClient
 import org.autojs.autojs.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.AutoJs4ScriptSource
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4RuntimeContract
 import org.autojs.plugin.autojs4.runtime.api.IAutoJs4RuntimeCallback
 import java.util.UUID

@@ -19,7 +19,7 @@ import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.SnackExceptionHolder
 import org.autojs.autojs.util.StringUtils
 import org.autojs.autojs.util.StringUtils.dropBom
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object EditableFileInfoDialogManager {
 

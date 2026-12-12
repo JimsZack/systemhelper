@@ -22,7 +22,7 @@ import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.storage.BatchRenameHistoryActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.batchrename.api.BatchRenamePluginIds
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.autojs.plugin.explorer.api.ExplorerActionValues

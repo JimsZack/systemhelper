@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api
 
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Why an `app.launch` family call did not, or may not, bring the target app up (feedback-680 P16.2).

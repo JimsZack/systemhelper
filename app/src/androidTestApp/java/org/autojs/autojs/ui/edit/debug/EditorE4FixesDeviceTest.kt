@@ -25,7 +25,7 @@ import org.autojs.autojs.ui.edit.theme.AceEditorThemes
 import org.autojs.autojs.ui.edit.toolbar.DebugToolbarFragment
 import org.autojs.autojs.ui.edit.toolbar.NormalToolbarFragment
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.editor.api.EditorPluginContract
 import org.junit.After
 import org.junit.Assert.assertEquals

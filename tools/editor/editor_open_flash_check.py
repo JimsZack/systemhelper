@@ -38,7 +38,7 @@ import tempfile
 import time
 import xml.etree.ElementTree as ElementTree
 
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 ACE = 'io.github.supermonster003.autojs6.plugin.ace.editor'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
 TEST_CLASS = 'org.autojs.autojs.ui.edit.EditorEnginePresentationDeviceTest'

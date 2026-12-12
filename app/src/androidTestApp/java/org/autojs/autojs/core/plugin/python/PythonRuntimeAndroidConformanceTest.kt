@@ -6,7 +6,7 @@ import android.os.Binder
 import android.os.Build
 import android.os.ParcelFileDescriptor
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.IPythonExecutionCallback
 import org.autojs.plugin.python.runtime.api.IPythonExecutionSession
 import org.autojs.plugin.python.runtime.api.IPythonRuntimeProvider

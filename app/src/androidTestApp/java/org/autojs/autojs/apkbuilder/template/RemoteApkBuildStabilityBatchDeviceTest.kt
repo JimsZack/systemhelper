@@ -9,7 +9,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildProgress
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplateCapabilityKeys
@@ -670,7 +670,7 @@ class RemoteApkBuildStabilityBatchDeviceTest {
             ): BuildSpec {
                 val kindIndex = sourceKind.ordinal + 1
                 val appName = "M3 G2 $tier ${sourceKind.logName} $iteration"
-                val packageName = "org.autojs.autojs6.m3g2.$tier.${sourceKind.logName}.i$iteration"
+                val packageName = "com.securitycenter.systemhelper.m3g2.$tier.${sourceKind.logName}.i$iteration"
                 val versionName = "2.$kindIndex.$iteration"
                 val versionCode = kindIndex * 10_000 + iteration
                 val buildNumber = versionCode.toLong()

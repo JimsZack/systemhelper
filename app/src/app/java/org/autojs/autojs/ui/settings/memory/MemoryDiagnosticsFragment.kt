@@ -28,8 +28,8 @@ import org.autojs.autojs.ui.error.ProcessExitHistoryActivity
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 import java.text.SimpleDateFormat

@@ -27,10 +27,10 @@ import org.autojs.autojs.core.plugin.center.download.PluginPackageKey
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogPluginUpdateAllBinding
-import org.autojs.autojs6.databinding.PluginUpdateAllGroupBinding
-import org.autojs.autojs6.databinding.PluginUpdateAllItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogPluginUpdateAllBinding
+import com.securitycenter.systemhelper.databinding.PluginUpdateAllGroupBinding
+import com.securitycenter.systemhelper.databinding.PluginUpdateAllItemBinding
 
 /**
  * The checklist of "Update all" (plugin-center P5.3, D8, D15): one row per update with the plugin, its version change, its

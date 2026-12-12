@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules
 
 import android.content.res.Resources
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.text.DecimalFormatSymbols
 import java.util.Locale
 import java.util.concurrent.ConcurrentHashMap

@@ -4,7 +4,7 @@ import android.content.Context
 import androidx.annotation.StringRes
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.theme.library.LibraryNaming
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Dialogs shared by the color library pages (roadmap P1.1).

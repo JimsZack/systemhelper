@@ -21,7 +21,7 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.widget.ThemeColorSwitch
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The blocks the pages of "Apply companion pack" are made of, after the dialog preferences of the maintainer: a header

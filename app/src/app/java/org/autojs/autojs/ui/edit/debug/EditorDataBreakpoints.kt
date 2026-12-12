@@ -7,7 +7,7 @@ import org.autojs.autojs.core.debug.DataBreakpointProblem
 import org.autojs.autojs.core.debug.DataBreakpointRequest
 import org.autojs.autojs.core.debug.DebugDataBreakpoints
 import org.autojs.autojs.pio.PFiles
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * A data breakpoint of the debug panel (3-Probe Debugger ROADMAP P10.2e): the [dataId] the debugger gave for a variable, the

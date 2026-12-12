@@ -16,7 +16,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import org.autojs.autojs.core.plugin.center.update.PluginUpdateAllDialog
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -280,7 +280,7 @@ class PluginCenterUpdateAllDeviceTest {
 
     private companion object {
 
-        const val PREFIX = "org.autojs.autojs6.test.updateall."
+        const val PREFIX = "com.securitycenter.systemhelper.test.updateall."
 
         /** An ABI the device does not have, so the update of "charlie" may not fit. zh-CN: 本机没有的 ABI, 使 "charlie" 的更新可能不适用. */
         val foreignAbi: String = listOf("arm64-v8a", "x86_64", "armeabi-v7a", "x86").first { it !in Build.SUPPORTED_ABIS }

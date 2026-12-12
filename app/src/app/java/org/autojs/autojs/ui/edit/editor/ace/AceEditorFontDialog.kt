@@ -36,7 +36,7 @@ import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.ui.settings.AceEditorPluginUi
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 object AceEditorFontDialog {

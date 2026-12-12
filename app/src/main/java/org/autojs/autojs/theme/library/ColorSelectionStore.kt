@@ -21,7 +21,7 @@ import org.autojs.autojs.theme.library.PresetColorLibraries.PresetColorItem
 import org.autojs.autojs.theme.library.PresetColorLibraries.PresetColorLibrary
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorLibraries
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.properties.Delegates
 
 /**

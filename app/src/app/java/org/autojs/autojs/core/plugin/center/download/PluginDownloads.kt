@@ -34,7 +34,7 @@ import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.installer.api.InstallerContract
 import java.lang.ref.WeakReference
 import java.util.concurrent.CopyOnWriteArrayList

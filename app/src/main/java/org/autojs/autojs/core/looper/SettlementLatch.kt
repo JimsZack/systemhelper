@@ -2,7 +2,7 @@ package org.autojs.autojs.core.looper
 
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.locks.LockSupport
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime

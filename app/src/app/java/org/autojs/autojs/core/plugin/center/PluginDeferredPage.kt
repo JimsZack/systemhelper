@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The "Deferred plugins" page (plugin-center P23.2, maintainer 2026-11-18): the deferred entries of the official index

@@ -20,7 +20,7 @@ from .join import AssociatedTarget, associate
 FAMILIES = ("login", "list", "settings", "grid", "tabs", "dialog", "nested-scroll", "no-id")
 MUTATIONS = ("shuffle", "insert", "delete", "retext", "locale", "strip-ids", "rename-ids", "wrap", "sibling")
 FIXTURE = "org.autojs.test.codegen.fixture"
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 SAFE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,95}\Z")
 
 

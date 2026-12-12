@@ -39,8 +39,8 @@ import org.autojs.autojs.script.PythonProjectLaunchPolicy
 import org.autojs.autojs.script.PythonProjectSource
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.PythonSha256
 import org.json.JSONObject
 import org.junit.After

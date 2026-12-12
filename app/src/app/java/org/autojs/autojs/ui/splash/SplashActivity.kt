@@ -9,7 +9,7 @@ import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.floating.CircularMenuManager
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.databinding.ActivitySplashBinding
+import com.securitycenter.systemhelper.databinding.ActivitySplashBinding
 
 /**
  * Created by Stardust on Jul 7, 2017.

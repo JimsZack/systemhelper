@@ -12,7 +12,7 @@ import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.apkbuilder.ApkBuilder
 import org.autojs.autojs.project.LaunchConfig
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplateCapabilityKeys
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject
@@ -314,7 +314,7 @@ class RemoteApkBuildEquivalenceMatrixDeviceTest {
         const val PRIVATE_ROOT = "m3-g3-remote-matrix"
         const val HOST_STAGING_DIRECTORY = "apk-remote-build-input"
         const val PROJECT_CONFIG_ENTRY = "assets/project/project.json"
-        const val PACKAGE_NAME = "org.autojs.autojs6.m3g3equivalence"
+        const val PACKAGE_NAME = "com.securitycenter.systemhelper.m3g3equivalence"
         const val APP_NAME = "M3 G3 builder equivalence"
         const val MAIN_SCRIPT = "main.js"
         const val SIGNATURE_SCHEME = "V2"

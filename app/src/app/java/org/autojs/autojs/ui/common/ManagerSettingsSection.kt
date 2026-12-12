@@ -9,7 +9,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.StateKey
 import org.autojs.autojs.theme.widget.ThemeColorScrollView
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** A settings section shares its actual controls with the standalone dialog. */
 class ManagerSettingsSection(

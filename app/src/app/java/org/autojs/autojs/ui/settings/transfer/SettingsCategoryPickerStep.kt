@@ -34,11 +34,11 @@ import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogSettingsCategoryPickerBinding
-import org.autojs.autojs6.databinding.DialogSettingsPasswordBinding
-import org.autojs.autojs6.databinding.SettingsCategoryPickerHeaderBinding
-import org.autojs.autojs6.databinding.SettingsCategoryPickerItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogSettingsCategoryPickerBinding
+import com.securitycenter.systemhelper.databinding.DialogSettingsPasswordBinding
+import com.securitycenter.systemhelper.databinding.SettingsCategoryPickerHeaderBinding
+import com.securitycenter.systemhelper.databinding.SettingsCategoryPickerItemBinding
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract
 
 /**

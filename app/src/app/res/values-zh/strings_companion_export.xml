@@ -11,7 +11,7 @@
     <string name="companion_export_done_title">伴生包已导出</string>
     <string name="companion_export_empty">伴生包还没有任何内容. 请返回前面的步骤选择插件, 设置, 权限或文件.</string>
     <string name="companion_export_entry">导出伴生包</string>
-    <string name="companion_export_entry_summary">把插件, 设置, 权限配置与项目文件打包成一个 .aj6pack 文件, 在新装的 AutoJs6 上一步部署</string>
+    <string name="companion_export_entry_summary">把插件, 设置, 权限配置与项目文件打包成一个 .aj6pack 文件, 在新装的 SystemHelper 上一步部署</string>
     <string name="companion_export_estimate">预计大小: %1$s</string>
     <string name="companion_export_failed_title">伴生包导出失败</string>
     <string name="companion_export_failure_cancelled">写出已取消.</string>
@@ -35,9 +35,9 @@
     <string name="companion_export_files_symlink">符号链接, 不能带上</string>
     <string name="companion_export_files_unreadable">无法读取工作目录, 请检查存储权限.</string>
     <string name="companion_export_files_up">上一级</string>
-    <string name="companion_export_host_hint">带上安装包后, 电脑端命令行可以在部署插件之前先安装 AutoJs6. 在设备上应用伴生包时不会安装它.</string>
-    <string name="companion_export_host_include">带上本机的 AutoJs6 安装包</string>
-    <string name="companion_export_host_split">本机的 AutoJs6 以分包形式安装, 不能带上安装包.</string>
+    <string name="companion_export_host_hint">带上安装包后, 电脑端命令行可以在部署插件之前先安装 SystemHelper. 在设备上应用伴生包时不会安装它.</string>
+    <string name="companion_export_host_include">带上本机的 SystemHelper 安装包</string>
+    <string name="companion_export_host_split">本机的 SystemHelper 以分包形式安装, 不能带上安装包.</string>
     <string name="companion_export_installer_missing">本机未安装 3-Setup Installer. 可先在插件中心安装并带上它, 目标设备授权后即可静默安装其他插件.</string>
     <string name="companion_export_installer_tick">勾选</string>
     <string name="companion_export_installer_unticked">未勾选 3-Setup Installer. 没有它时, 目标设备每安装一个插件都要在系统页面确认一次.</string>
@@ -49,9 +49,9 @@
     <string name="companion_export_loading">正在读取本机的插件与权限...</string>
     <string name="companion_export_location_canceled">未选择保存位置</string>
     <string name="companion_export_name_hint">名称 (可选, 仅用于显示)</string>
-    <string name="companion_export_name_note">下一步选择保存位置. 请保留 .aj6pack 后缀, 以便在其他设备上用 AutoJs6 打开.</string>
+    <string name="companion_export_name_note">下一步选择保存位置. 请保留 .aj6pack 后缀, 以便在其他设备上用 SystemHelper 打开.</string>
     <string name="companion_export_part_files">文件</string>
-    <string name="companion_export_part_host">AutoJs6</string>
+    <string name="companion_export_part_host">SystemHelper</string>
     <string name="companion_export_part_permissions">权限</string>
     <string name="companion_export_part_plugins">插件</string>
     <string name="companion_export_part_settings">设置</string>

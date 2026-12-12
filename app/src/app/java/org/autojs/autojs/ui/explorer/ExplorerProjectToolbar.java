@@ -19,8 +19,8 @@ import org.autojs.autojs.pio.PFile;
 import org.autojs.autojs.project.ProjectConfig;
 import org.autojs.autojs.script.PythonProjectLaunchPolicy;
 import org.autojs.autojs.ui.project.BuildActivity;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.ExplorerProjectToolbarBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.ExplorerProjectToolbarBinding;
 import org.greenrobot.eventbus.Subscribe;
 
 import java.io.File;

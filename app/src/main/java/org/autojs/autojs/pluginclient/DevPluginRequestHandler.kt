@@ -13,8 +13,8 @@ import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.util.EnvironmentUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 import java.io.RandomAccessFile

@@ -21,7 +21,7 @@ import androidx.test.runner.lifecycle.Stage
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity
 import org.autojs.autojs.ui.settings.PluginReleaseHistorySources
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsPageContract
 import org.autojs.plugin.mcp.server.api.McpServerIds
 import org.junit.After

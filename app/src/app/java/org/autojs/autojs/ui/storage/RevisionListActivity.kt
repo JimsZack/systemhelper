@@ -20,8 +20,8 @@ import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityRevisionListBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityRevisionListBinding
 import java.io.File
 import java.security.MessageDigest
 import java.text.SimpleDateFormat

@@ -8,7 +8,7 @@
 // files/companion-p3c/result-<phase>.json. 不代点任何界面; 系统安装确认, 权限申请与 Shizuku 授权由人操作. 结果与日志不含设置值与口令 (R4), 设置只比较摘要.
 
 var app = context.getApplicationContext();
-var R = Packages.org.autojs.autojs6.R;
+var R = Packages.com.securitycenter.systemhelper.R;
 var companion = Packages.org.autojs.autojs.core.companion;
 var applyPkg = Packages.org.autojs.autojs.ui.companion.apply;
 var exportPkg = Packages.org.autojs.autojs.ui.companion.export;

@@ -25,10 +25,10 @@ import org.autojs.autojs.core.accessibility.inspector.InspectorQuery
 import org.autojs.autojs.core.accessibility.inspector.InspectorQueryError
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.LayoutInspectorHistoryItemBinding
-import org.autojs.autojs6.databinding.LayoutInspectorSearchBarBinding
-import org.autojs.autojs6.databinding.LayoutInspectorSearchPillBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.LayoutInspectorHistoryItemBinding
+import com.securitycenter.systemhelper.databinding.LayoutInspectorSearchBarBinding
+import com.securitycenter.systemhelper.databinding.LayoutInspectorSearchPillBinding
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min

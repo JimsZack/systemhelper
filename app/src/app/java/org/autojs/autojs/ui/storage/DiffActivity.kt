@@ -12,8 +12,8 @@ import org.autojs.autojs.storage.history.HistoryRepository
 import org.autojs.autojs.storage.history.HistoryTextCodec
 import org.autojs.autojs.storage.history.LineDiff
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityDiffBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityDiffBinding
 import java.io.File
 import java.io.FileNotFoundException
 import java.text.SimpleDateFormat

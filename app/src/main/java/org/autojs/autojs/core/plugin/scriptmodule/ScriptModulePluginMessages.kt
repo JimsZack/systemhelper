@@ -2,8 +2,8 @@ package org.autojs.autojs.core.plugin.scriptmodule
 
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.scriptmodule.ScriptModulePluginState.Reason
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 
 /**
  * The install and enable guidance of a plugin module that cannot be loaded now (design P4-3 (d)), from the host's
@@ -38,12 +38,12 @@ internal object ScriptModulePluginMessages {
         }
     }
 
-    internal const val NOT_INSTALLED = "Cannot find module '%1\$s': it is provided by the official plugin \"%2\$s\", which is not installed. Install the plugin in AutoJs6 > Plugin center."
-    internal const val UNAUTHORIZED = "Cannot find module '%1\$s': the plugin \"%2\$s\" that provides it is not authorized. Authorize the plugin in AutoJs6 > Plugin center."
-    internal const val PLUGIN_DISABLED = "Cannot find module '%1\$s': the plugin \"%2\$s\" that provides it is disabled. Enable the plugin in AutoJs6 > Plugin center."
-    internal const val LIBRARY_DISABLED = "Cannot find module '%1\$s': the library \"%3\$s\" is switched off in the plugin \"%2\$s\". Switch it on in AutoJs6 > Plugin center > %2\$s."
-    internal const val PACKAGED_LIBRARY_DISABLED = "Cannot find module '%1\$s': this app was packaged without the library \"%3\$s\", and the library is switched off in the plugin \"%2\$s\" on this device. Package the app again with AutoJs6, or switch the library on in the plugin."
-    internal const val PACKAGED_NOT_INCLUDED = "Cannot find module '%1\$s': this app was packaged without the library \"%3\$s\". Package the app again with AutoJs6 (select \"%2\$s\" in \"Libraries\" if the module is loaded dynamically), or install the plugin \"%2\$s\" on this device."
-    internal const val INCOMPATIBLE = "Cannot find module '%1\$s': the installed plugin \"%2\$s\" cannot be read by this version of AutoJs6. Update AutoJs6 or the plugin."
+    internal const val NOT_INSTALLED = "Cannot find module '%1\$s': it is provided by the official plugin \"%2\$s\", which is not installed. Install the plugin in SystemHelper > Plugin center."
+    internal const val UNAUTHORIZED = "Cannot find module '%1\$s': the plugin \"%2\$s\" that provides it is not authorized. Authorize the plugin in SystemHelper > Plugin center."
+    internal const val PLUGIN_DISABLED = "Cannot find module '%1\$s': the plugin \"%2\$s\" that provides it is disabled. Enable the plugin in SystemHelper > Plugin center."
+    internal const val LIBRARY_DISABLED = "Cannot find module '%1\$s': the library \"%3\$s\" is switched off in the plugin \"%2\$s\". Switch it on in SystemHelper > Plugin center > %2\$s."
+    internal const val PACKAGED_LIBRARY_DISABLED = "Cannot find module '%1\$s': this app was packaged without the library \"%3\$s\", and the library is switched off in the plugin \"%2\$s\" on this device. Package the app again with SystemHelper, or switch the library on in the plugin."
+    internal const val PACKAGED_NOT_INCLUDED = "Cannot find module '%1\$s': this app was packaged without the library \"%3\$s\". Package the app again with SystemHelper (select \"%2\$s\" in \"Libraries\" if the module is loaded dynamically), or install the plugin \"%2\$s\" on this device."
+    internal const val INCOMPATIBLE = "Cannot find module '%1\$s': the installed plugin \"%2\$s\" cannot be read by this version of SystemHelper. Update SystemHelper or the plugin."
 
 }

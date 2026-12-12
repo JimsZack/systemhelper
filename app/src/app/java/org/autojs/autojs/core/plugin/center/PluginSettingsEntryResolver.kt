@@ -8,7 +8,7 @@ import android.content.pm.ResolveInfo
 import android.os.Build
 import androidx.annotation.StringRes
 import org.autojs.autojs.core.plugin.terminal.ThreeShellTerminalOfficialPlugin
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.mcp.server.api.McpServerActions
 import org.autojs.plugin.mcp.server.api.McpServerIds
 import org.autojs.plugin.terminal.api.TerminalActions

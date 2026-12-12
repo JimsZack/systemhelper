@@ -789,7 +789,7 @@
             android:value="true" />
 
         <provider
-            android:name="org.autojs.autojs.deviceid.DeviceIdProvider"
+            android:name="org.autojs.autojs.manager.deviceid.DeviceIdProvider"
             android:authorities="${applicationId}.deviceid.provider"
             android:exported="true" />
     </application>

@@ -40,8 +40,8 @@ import org.autojs.autojs.util.PreferenceUtils.setSummaryColorVisualEnabledWith
 import org.autojs.autojs.util.PreferenceUtils.setTitleColorVisualEnabledWith
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogPluginMountInputBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogPluginMountInputBinding
 import org.autojs.plugin.bun.runtime.api.BunRuntimeContract
 import java.util.Locale
 import kotlin.math.max

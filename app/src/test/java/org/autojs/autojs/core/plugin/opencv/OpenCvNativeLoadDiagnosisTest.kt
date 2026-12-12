@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.opencv
 
 import org.autojs.autojs.core.plugin.opencv.OpenCvNativeLoadDiagnosis.Facts
 import org.autojs.autojs.core.plugin.opencv.OpenCvNativeLoadDiagnosis.Hint
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -31,7 +31,7 @@ class OpenCvNativeLoadDiagnosisTest {
         "hint_opencv_plugin_host_abi_translated",
     )
 
-    private val linkError = "java.lang.UnsatisfiedLinkError: dlopen failed: \"/data/user/0/org.autojs.autojs6/files/libopencv_java4.so\" " +
+    private val linkError = "java.lang.UnsatisfiedLinkError: dlopen failed: \"/data/user/0/com.securitycenter.systemhelper/files/libopencv_java4.so\" " +
             "is for EM_AARCH64 (183) instead of EM_X86_64 (62)"
 
     /** AutoJs6 installed with `--abi arm64-v8a` on an x86_64 emulator: the translated process cannot load the library. */

@@ -23,7 +23,7 @@ import org.autojs.autojs.ui.companion.apply.CompanionApplyFlowModel.View
 import org.autojs.autojs.ui.settings.transfer.SettingsTransferMessages
 import org.autojs.autojs.ui.settings.transfer.SettingsTransferOutcome
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.installer.api.InstallerContract
 
 /**

@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api.modules.autojs
 import org.autojs.autojs.runtime.api.modules.ScriptFunction
 import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.ScriptProperty
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.mozilla.javascript.Wrapper
 import io.github.g00fy2.versioncompare.Version as InternalVersion
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime

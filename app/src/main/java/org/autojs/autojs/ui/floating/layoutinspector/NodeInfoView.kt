@@ -15,9 +15,9 @@ import org.autojs.autojs.core.accessibility.NodeInfo
 import org.autojs.autojs.rhino.extension.NumberExtensions.jsString
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.NodeInfoViewHeaderBinding
-import org.autojs.autojs6.databinding.NodeInfoViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.NodeInfoViewHeaderBinding
+import com.securitycenter.systemhelper.databinding.NodeInfoViewItemBinding
 import org.opencv.core.Point
 import java.lang.reflect.Field
 

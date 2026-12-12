@@ -33,7 +33,7 @@ import org.autojs.autojs.model.explorer.ExplorerFileProvider
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.FavoriteAction
 import org.autojs.autojs.ui.main.FloatingActionMenu
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.AfterClass
 import org.junit.Assert.assertEquals

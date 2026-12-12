@@ -14,7 +14,7 @@
 // The result is written as JSON to AJ6SEL.out; the log has only progress marks, no node text.
 
 var CFG = typeof AJ6SEL === 'object' ? AJ6SEL : {};
-var PKG = 'org.autojs.autojs6';
+var PKG = 'com.securitycenter.systemhelper';
 var OUT = CFG.out || '/sdcard/Download/aj6-selector/accuracy.out.json';
 var CASES = CFG.cases || ['refind'];
 var TARGET = 'aj6sel-refind';

@@ -6,7 +6,7 @@ import androidx.annotation.NonNull;
 
 import com.afollestad.materialdialogs.MaterialDialog;
 
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import static org.autojs.autojs.util.ContextUtils.withHostConfiguration;
 

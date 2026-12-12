@@ -15,7 +15,7 @@ import org.junit.Test
  * zh-CN: 3-Prism Camera 路线图 Q41 (b): `camera.open()` 与 `analyze()` 的请求 Bundle 只携带脚本给出的键. 缺少 `facing` / `cameraId`,
  * `width` / `height` 或 `fps` 表示 "由插件按自身设置补齐", 应答的 `STATE_*` 键返回它的选择 (协议文档 "Open" 一节). 不需要插件: JVM 上无法构造 Bundle.
  *
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraRequestBundleDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraRequestBundleDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  */
 class CameraRequestBundleDeviceTest {
 

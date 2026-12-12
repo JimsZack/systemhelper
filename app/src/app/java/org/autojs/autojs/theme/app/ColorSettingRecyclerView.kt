@@ -31,8 +31,8 @@ import org.autojs.autojs.theme.library.PresetColorLibraries.COLOR_LIBRARY_ID_MAT
 import org.autojs.autojs.theme.library.PresetColorLibraries.COLOR_LIBRARY_ID_PALETTE
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorLibraries
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtColorSettingRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtColorSettingRecyclerViewItemBinding
 
 class ColorSettingRecyclerView : ThemeColorRecyclerView {
 

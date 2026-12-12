@@ -4,7 +4,7 @@ import android.content.SharedPreferences
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object PluginOnlineSettingsStore {
 

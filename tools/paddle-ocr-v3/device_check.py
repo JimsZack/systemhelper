@@ -67,10 +67,10 @@ import time
 import uuid
 import zipfile
 
-HOST = "org.autojs.autojs6"
-RUNNER = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+HOST = "com.securitycenter.systemhelper"
+RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
 PRODUCER = "org.autojs.autojs.apkbuilder.template.PaddleOcrOnnxPackagingDeviceTest"
-SMOKE = "org.autojs.autojs6.paddleocrpackagingsmoke"
+SMOKE = "com.securitycenter.systemhelper.paddleocrpackagingsmoke"
 TEMPLATE = "org.autojs.plugin.apkbuilder.template"
 PADDLE_PREFIX = "io.github.supermonster003.autojs6.plugin.paddleocr."
 ORT = PADDLE_PREFIX + "v3"

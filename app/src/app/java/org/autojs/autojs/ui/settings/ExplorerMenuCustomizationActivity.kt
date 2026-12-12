@@ -5,7 +5,7 @@ import android.content.Intent
 import androidx.fragment.app.Fragment
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings sub-page "Customize menu items" of the file manager (docs/explorer/ROADMAP.md D20, P7.4), opened from

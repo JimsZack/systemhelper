@@ -25,7 +25,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import org.autojs.autojs.groundwork.WrapContentLinearLayoutManager;
 import org.autojs.autojs.model.autocomplete.CodeCompletions;
 import org.autojs.autojs.util.DisplayUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.util.ArrayList;
 import java.util.List;

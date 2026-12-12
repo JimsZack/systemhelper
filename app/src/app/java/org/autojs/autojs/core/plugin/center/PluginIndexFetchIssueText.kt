@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Turns index fetch issues into text that names every host tried, with the exception type or HTTP status and a

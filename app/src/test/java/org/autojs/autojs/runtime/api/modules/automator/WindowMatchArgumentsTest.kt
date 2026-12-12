@@ -49,7 +49,7 @@ class WindowMatchArgumentsTest {
         val match = WindowMatchArguments.parse(js("({ type: ['application', 'system'], packageName: /^com\\./, title: 'Settings', displayId: 0, active: true, focused: false, id: 7, layer: 2 })"))
         assertEquals(setOf(1, 3), match.types)
         assertTrue(match.packageName!!.test("com.android.settings"))
-        assertFalse(match.packageName.test("org.autojs.autojs6"))
+        assertFalse(match.packageName.test("com.securitycenter.systemhelper"))
         assertFalse(match.packageName.test(null))
         assertTrue(match.title!!.test("Settings"))
         assertFalse(match.title.test("settings"))

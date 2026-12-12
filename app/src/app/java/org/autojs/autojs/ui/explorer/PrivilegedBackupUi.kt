@@ -29,7 +29,7 @@ import org.autojs.autojs.util.DialogUtils.makeTextCopyable
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.text.DateFormat
 import java.util.Date

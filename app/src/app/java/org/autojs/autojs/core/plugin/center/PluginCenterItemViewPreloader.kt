@@ -4,7 +4,7 @@ import android.content.Context
 import android.view.View
 import androidx.asynclayoutinflater.view.AsyncLayoutInflater
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.ceil
 
 /**

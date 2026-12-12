@@ -9,7 +9,7 @@ import android.util.Log
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.tool.ForegroundServiceCreator
 import org.autojs.autojs.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Transformed by SuperMonster003 on May 13, 2023.

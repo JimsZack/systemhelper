@@ -29,7 +29,7 @@ import org.autojs.autojs.theme.widget.ThemeColorSwipeRefreshLayout;
 import org.autojs.autojs.tool.ImageSelector;
 import org.autojs.autojs.util.ContextUtils;
 import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.util.Arrays;
 import java.util.List;

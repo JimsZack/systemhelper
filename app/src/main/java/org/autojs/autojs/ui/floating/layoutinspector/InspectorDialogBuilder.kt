@@ -4,7 +4,7 @@ import android.content.Context
 import android.view.ContextThemeWrapper
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.util.ContextUtils.withHostConfiguration
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** All inspector dialogs share the host configuration and a surface-aware theme. */
 open class InspectorDialogBuilder(context: Context) : MaterialDialog.Builder(

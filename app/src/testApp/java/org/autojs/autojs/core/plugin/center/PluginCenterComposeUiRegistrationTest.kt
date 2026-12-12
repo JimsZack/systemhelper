@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.center
 
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCatalog
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.PluginActions
 import org.autojs.plugin.compose.api.ComposeUiContract
 import org.autojs.plugin.compose.api.ComposeUiIds

@@ -49,8 +49,8 @@ import org.autojs.autojs.core.plugin.text.Pinyin4jPluginHost
 import org.autojs.autojs.core.plugin.text.PinyinPluginHost
 import org.autojs.autojs.network.UpdateIgnoreStore
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.ai.provider.api.AiProviderProtocol
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginActions
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

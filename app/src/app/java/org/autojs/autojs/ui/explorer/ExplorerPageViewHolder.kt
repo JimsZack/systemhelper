@@ -41,9 +41,9 @@ import org.autojs.autojs.ui.settings.ExplorerMenuCustomizationActivity
 import org.autojs.autojs.ui.widget.BindableViewHolder
 import org.autojs.autojs.util.Observers
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
-import org.autojs.autojs6.databinding.ExplorerDirectoryBinding
+import com.securitycenter.systemhelper.databinding.ExplorerDirectoryBinding
 
 private const val LOG_TAG = "ExplorerPageView"
 

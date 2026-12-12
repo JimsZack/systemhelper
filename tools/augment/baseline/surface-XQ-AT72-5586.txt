@@ -52,7 +52,7 @@ $app.autojs.isScreenLandscape	EW-	function name='isScreenLandscape' length=0
 $app.autojs.isScreenPortrait	EW-	function name='isScreenPortrait' length=0
 $app.autojs.name	EW-	string 'AutoJs6'
 $app.autojs.orientation	EW-	number '1'
-$app.autojs.packageName	EW-	string 'org.autojs.autojs6'
+$app.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 $app.autojs.restart	EW-	function name='restart' length=0
 $app.autojs.rotation	EW-	number '0'
 $app.autojs.setRootMode	EW-	function name='setRootMode' length=0
@@ -411,7 +411,7 @@ $autojs.isScreenPortrait.length	--C	number '0'
 $autojs.isScreenPortrait.name	--C	string 'isScreenPortrait'
 $autojs.name	EW-	string 'AutoJs6'
 $autojs.orientation	EW-	number '1'
-$autojs.packageName	EW-	string 'org.autojs.autojs6'
+$autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 $autojs.restart	EW-	function name='restart' length=0
 $autojs.restart.arity	--C	number '0'
 $autojs.restart.length	--C	number '0'
@@ -6138,7 +6138,7 @@ app.autojs.isScreenLandscape	EW-	function name='isScreenLandscape' length=0
 app.autojs.isScreenPortrait	EW-	function name='isScreenPortrait' length=0
 app.autojs.name	EW-	string 'AutoJs6'
 app.autojs.orientation	EW-	number '1'
-app.autojs.packageName	EW-	string 'org.autojs.autojs6'
+app.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 app.autojs.restart	EW-	function name='restart' length=0
 app.autojs.rotation	EW-	number '0'
 app.autojs.setRootMode	EW-	function name='setRootMode' length=0
@@ -6497,7 +6497,7 @@ autojs.isScreenPortrait.length	--C	number '0'
 autojs.isScreenPortrait.name	--C	string 'isScreenPortrait'
 autojs.name	EW-	string 'AutoJs6'
 autojs.orientation	EW-	number '1'
-autojs.packageName	EW-	string 'org.autojs.autojs6'
+autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 autojs.restart	EW-	function name='restart' length=0
 autojs.restart.arity	--C	number '0'
 autojs.restart.length	--C	number '0'
@@ -9508,7 +9508,7 @@ global.$autojs.isScreenLandscape	EW-	function name='isScreenLandscape' length=0
 global.$autojs.isScreenPortrait	EW-	function name='isScreenPortrait' length=0
 global.$autojs.name	EW-	string 'AutoJs6'
 global.$autojs.orientation	EW-	number '1'
-global.$autojs.packageName	EW-	string 'org.autojs.autojs6'
+global.$autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 global.$autojs.restart	EW-	function name='restart' length=0
 global.$autojs.rotation	EW-	number '0'
 global.$autojs.setRootMode	EW-	function name='setRootMode' length=0
@@ -11288,7 +11288,7 @@ global.autojs.isScreenLandscape	EW-	function name='isScreenLandscape' length=0
 global.autojs.isScreenPortrait	EW-	function name='isScreenPortrait' length=0
 global.autojs.name	EW-	string 'AutoJs6'
 global.autojs.orientation	EW-	number '1'
-global.autojs.packageName	EW-	string 'org.autojs.autojs6'
+global.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 global.autojs.restart	EW-	function name='restart' length=0
 global.autojs.rotation	EW-	number '0'
 global.autojs.setRootMode	EW-	function name='setRootMode' length=0
@@ -15347,7 +15347,7 @@ globalThis.$autojs.isScreenLandscape	EW-	function name='isScreenLandscape' lengt
 globalThis.$autojs.isScreenPortrait	EW-	function name='isScreenPortrait' length=0
 globalThis.$autojs.name	EW-	string 'AutoJs6'
 globalThis.$autojs.orientation	EW-	number '1'
-globalThis.$autojs.packageName	EW-	string 'org.autojs.autojs6'
+globalThis.$autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 globalThis.$autojs.restart	EW-	function name='restart' length=0
 globalThis.$autojs.rotation	EW-	number '0'
 globalThis.$autojs.setRootMode	EW-	function name='setRootMode' length=0
@@ -17134,7 +17134,7 @@ globalThis.autojs.isScreenLandscape	EW-	function name='isScreenLandscape' length
 globalThis.autojs.isScreenPortrait	EW-	function name='isScreenPortrait' length=0
 globalThis.autojs.name	EW-	string 'AutoJs6'
 globalThis.autojs.orientation	EW-	number '1'
-globalThis.autojs.packageName	EW-	string 'org.autojs.autojs6'
+globalThis.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 globalThis.autojs.restart	EW-	function name='restart' length=0
 globalThis.autojs.rotation	EW-	number '0'
 globalThis.autojs.setRootMode	EW-	function name='setRootMode' length=0

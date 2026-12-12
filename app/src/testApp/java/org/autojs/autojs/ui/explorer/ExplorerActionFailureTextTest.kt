@@ -10,7 +10,7 @@ import org.autojs.autojs.core.plugin.explorer.explorerActionFailureReason
 import org.autojs.autojs.core.plugin.explorer.explorerArchiveFailureReason
 import org.autojs.autojs.core.plugin.explorer.requireExplorerAction
 import org.autojs.autojs.ui.explorer.ExplorerActionFailureText.ArchiveOperation
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

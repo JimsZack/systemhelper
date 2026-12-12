@@ -36,7 +36,7 @@ import sys
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-HOST = 'org.autojs.autojs6'
+HOST = 'com.securitycenter.systemhelper'
 PLUGIN = 'io.github.supermonster003.autojs6.plugin.ace.editor'
 TEST_PKG = HOST + '.test'
 RUNNER = TEST_PKG + '/androidx.test.runner.AndroidJUnitRunner'

@@ -18,7 +18,7 @@ import org.autojs.autojs.script.PythonProjectLaunchAdmission;
 import org.autojs.autojs.script.PythonProjectLaunchPolicy;
 import org.autojs.autojs.script.ScriptLaunchSourceFactory;
 import org.autojs.autojs.script.ScriptSource;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.io.File;
 import java.util.function.BiConsumer;

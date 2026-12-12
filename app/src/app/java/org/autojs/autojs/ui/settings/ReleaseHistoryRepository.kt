@@ -14,7 +14,7 @@ import okhttp3.Response
 import okhttp3.ResponseBody
 import org.autojs.autojs.util.ProcessLogger
 import java.io.File
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.EnumSet
 import java.util.Locale
 

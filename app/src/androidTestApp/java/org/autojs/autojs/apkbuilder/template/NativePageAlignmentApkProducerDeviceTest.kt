@@ -42,7 +42,7 @@ class NativePageAlignmentApkProducerDeviceTest {
             val includeOpenCv = InstrumentationRegistry.getArguments().getString("autojs.nativeAlignment.includeOpenCv", "true").toBoolean()
             File(source, "main.js").writeText(SCRIPT.replace("__WITH_PADDLE__", includePaddle.toString()))
             val config = ProjectConfig().setName("16 KB native runtime smoke")
-                .setPackageName("org.autojs.autojs6.nativepagesmoke").setVersionName("1.0").setVersionCode(1)
+                .setPackageName("com.securitycenter.systemhelper.nativepagesmoke").setVersionName("1.0").setVersionCode(1)
                 .setMainScriptFileName("main.js").setProjectType("rhino").setSourcePath(source.absolutePath)
                 .setAbis(listOf(Build.SUPPORTED_ABIS.first()))
                 .setLibs((listOf(ApkBuildLibrary.IMAGE_QUANT, ApkBuildLibrary.RAPID_OCR) +

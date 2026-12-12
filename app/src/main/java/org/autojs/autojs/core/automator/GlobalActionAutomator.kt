@@ -14,7 +14,7 @@ import android.view.ViewConfiguration
 
 import org.autojs.autojs.concurrent.VolatileDispose
 import org.autojs.autojs.runtime.api.ScreenMetrics
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by Stardust on May 16, 2017.

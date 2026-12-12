@@ -22,8 +22,8 @@ import org.autojs.autojs.util.DisplayUtils.pxToSp
 import org.autojs.autojs.util.StringUtils.indexOf
 import org.autojs.autojs.util.ViewUtils.showSnack
 import org.autojs.autojs.util.ViewUtils.showToast
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.CodeEditorBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.CodeEditorBinding
 import java.util.regex.Matcher
 import java.util.regex.Pattern
 import java.util.regex.PatternSyntaxException

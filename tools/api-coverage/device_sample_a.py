@@ -29,8 +29,8 @@ import subprocess
 import sys
 import time
 
-HOST = "org.autojs.autojs6"
-HOST_TEST = "org.autojs.autojs6.test"
+HOST = "com.securitycenter.systemhelper"
+HOST_TEST = "com.securitycenter.systemhelper.test"
 NODE = "io.github.supermonster003.autojs6.plugin.nodejs"
 BUN = "io.github.supermonster003.autojs6.plugin.bun.runtime"
 RUNNER = f"{HOST_TEST}/androidx.test.runner.AndroidJUnitRunner"

@@ -30,7 +30,7 @@ import org.autojs.autojs.model.explorer.PrivilegedExternalFiles.FileDescription
 import org.autojs.autojs.model.explorer.PrivilegedExternalFiles.OpenKind
 import org.autojs.autojs.model.explorer.PrivilegedExternalFiles.PreparedOpen
 import org.autojs.autojs.model.explorer.PrivilegedFileOperationException
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -35,7 +35,7 @@ class ScriptMessagesTest {
         assertEquals("No integer lies within the range [1.2, 1.8]", ScriptMessages.rangeNoInteger("1.2", "1.8"))
         assertEquals("Unknown built-in object extension \"x\", expected one of Arrayx", ScriptMessages.unknownBuiltInExtension("x", "Arrayx"))
         assertEquals("An operation is not implemented", ScriptMessages.notImplemented())
-        assertEquals("UI thread cannot be blocked. Try running sleep() in sub-thread or sub-script", ScriptMessages.resource(org.autojs.autojs6.R.string.error_function_called_in_ui_thread, "UI thread cannot be blocked. Try running %s() in sub-thread or sub-script", "sleep"))
+        assertEquals("UI thread cannot be blocked. Try running sleep() in sub-thread or sub-script", ScriptMessages.resource(com.securitycenter.systemhelper.R.string.error_function_called_in_ui_thread, "UI thread cannot be blocked. Try running %s() in sub-thread or sub-script", "sleep"))
     }
 
     @Test

@@ -26,8 +26,8 @@ import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.util.IntentUtils.startSafelyWithOptions
 import org.autojs.autojs.util.ViewUtils.showToast
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityLogBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityLogBinding
 import java.io.File
 
 class LogActivity : BaseActivity(), ConsoleView.LogPage {

@@ -14,7 +14,7 @@ import org.autojs.autojs.core.automator.search.FastPath
 import org.autojs.autojs.permission.UsageStatsPermission
 import org.autojs.autojs.runtime.accessibility.AccessibilityConfig
 import org.autojs.autojs.tool.UiHandler
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Per-script-runtime view of the accessibility service: the query settings a script can change

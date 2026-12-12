@@ -21,7 +21,7 @@ import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.ToastExceptionHolder
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.pdf.api.PdfIds
 import org.autojs.plugin.xlsx.api.XlsxIds
 import java.util.concurrent.atomic.AtomicBoolean

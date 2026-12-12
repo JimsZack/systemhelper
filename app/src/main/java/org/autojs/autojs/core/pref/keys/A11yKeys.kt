@@ -4,7 +4,7 @@ import org.autojs.autojs.core.pref.PrefKey
 import org.autojs.autojs.core.pref.SettingCategory.Companion.A11Y
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Accessibility service (docs/settings/ROADMAP.md P2.4, appendix A.1 `a11y`): the three ways to enable the

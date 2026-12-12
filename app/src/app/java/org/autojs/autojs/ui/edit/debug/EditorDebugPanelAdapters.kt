@@ -12,7 +12,7 @@ import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.core.debug.DebugFrameInfo
 import org.autojs.autojs.core.debug.DebugThreadInfo
 import org.autojs.autojs.core.debug.DebugThreadState
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The rows of a [DebugVariableTree] (the variables page and the watch page of the debug panel, 3-Probe Debugger ROADMAP

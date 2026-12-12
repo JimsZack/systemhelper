@@ -7,7 +7,7 @@ import androidx.annotation.ColorInt
 import com.wdullaer.materialdatetimepicker.date.DatePickerDialog
 import com.wdullaer.materialdatetimepicker.time.TimePickerDialog
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The theme color of the date and time pickers of the timed task settings. They were overloads of [ThemeColorHelper] in the

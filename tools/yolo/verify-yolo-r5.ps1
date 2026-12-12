@@ -12,7 +12,7 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $fakeProviderPackage = "org.autojs.plugin.yolo.fake"
 $testPackage = "$hostPackage.test"

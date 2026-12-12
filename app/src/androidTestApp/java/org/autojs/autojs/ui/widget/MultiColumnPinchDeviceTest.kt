@@ -39,7 +39,7 @@ import org.autojs.autojs.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.ui.explorer.ExplorerColumnPolicy
 import org.autojs.autojs.ui.explorer.ExplorerView
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -25,8 +25,8 @@ from physical_device import Device, SUITES, parse_instrumentation, run, snapshot
 from run_parcel_tests import CONTROLS, WIRE, effective_parcel_policy
 
 ROOT = Path(__file__).resolve().parents[2]
-HOST = "org.autojs.autojs6"
-INRT = "org.autojs.autojs6.inrt"
+HOST = "com.securitycenter.systemhelper"
+INRT = "com.securitycenter.systemhelper.inrt"
 RUNNER_SUFFIX = ".test/androidx.test.runner.AndroidJUnitRunner"
 ANDROID_TEST = ROOT / "app/src/androidTest/java"
 APK_ROOT = ROOT / "app/build/outputs/apk"

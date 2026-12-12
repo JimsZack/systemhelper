@@ -40,7 +40,7 @@ import com.google.android.material.snackbar.Snackbar;
 import org.autojs.autojs.core.eventloop.EventEmitter;
 import org.autojs.autojs.core.looper.Loopers;
 import org.autojs.autojs.tool.UiHandler;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.mozilla.javascript.Callable;
 
 import java.text.NumberFormat;

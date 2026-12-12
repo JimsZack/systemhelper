@@ -17,8 +17,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.autojs.autojs.core.accessibility.node.NodeLifecycle
 import org.autojs.autojs.core.accessibility.node.default
 import org.autojs.autojs.core.accessibility.node.release
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ExplorerViewBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ExplorerViewBinding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

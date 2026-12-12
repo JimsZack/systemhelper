@@ -373,7 +373,7 @@ class RemoteBuildApkValidatorDeviceTest {
         private const val VALID_APK_FILE_NAME = "m3-g1-directory-runtime-smoke.apk"
         private const val CUSTOM_KEY_STORE_FILE_NAME = "m3-g5-custom-signer-fixture.bin"
         private const val PROJECT_SCRIPT_ENTRY = "assets/project/main.js"
-        private const val EXPECTED_PACKAGE_NAME = "org.autojs.autojs6.m3g1directorysmoke"
+        private const val EXPECTED_PACKAGE_NAME = "com.securitycenter.systemhelper.m3g1directorysmoke"
         private const val EXPECTED_VERSION_NAME = "1.0.1"
         private const val EXPECTED_VERSION_CODE = 1L
         private const val MIN_FIXTURE_BYTES = 1_000_000L

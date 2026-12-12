@@ -26,7 +26,7 @@ import org.autojs.autojs.script.EncryptedScriptFileHeader
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.script.JavaScriptSource
 import org.autojs.autojs.script.TypeScriptStringSource
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.bun.runtime.api.BunPluginCapabilityKeys
 import org.autojs.plugin.bun.runtime.api.BunRuntimeContract
 import org.autojs.plugin.bun.runtime.api.IBunRuntimeCallback

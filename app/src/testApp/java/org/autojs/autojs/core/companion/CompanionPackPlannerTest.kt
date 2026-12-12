@@ -277,7 +277,7 @@ class CompanionPackPlannerTest {
         assertTrue(host.packIsNewer)
         assertTrue(host.embedded)
         assertFalse(host.otherPackage)
-        val other = plan(device = arm.copy(hostPackageName = "org.autojs.autojs6.inrt"))
+        val other = plan(device = arm.copy(hostPackageName = "com.securitycenter.systemhelper.inrt"))
         assertTrue(other.host.otherPackage)
         assertEquals(setOf(CompanionPackManifest.Warning.OTHER_HOST_PACKAGE), other.warnings)
         // Confirmations (D10) and cache (two largest packages: Pinyin4j 1 000 000 and Ace Editor 900 bytes of the pack).

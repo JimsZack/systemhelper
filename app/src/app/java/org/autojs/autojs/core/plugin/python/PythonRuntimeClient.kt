@@ -11,7 +11,7 @@ import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
 import org.autojs.autojs.script.PythonFileSource
 import org.autojs.autojs.script.PythonRuntimeChannelPolicy
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.IPythonExecutionCallback
 import org.autojs.plugin.python.runtime.api.IPythonExecutionSession
 import org.autojs.plugin.python.runtime.api.IPythonSessionOpenCallback

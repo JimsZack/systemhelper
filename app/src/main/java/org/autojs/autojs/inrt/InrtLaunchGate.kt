@@ -13,7 +13,7 @@ import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
 import org.autojs.autojs.project.LaunchConfig
 import org.autojs.autojs.theme.dialog.DialogActionColors
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Registers before STARTED and restores pending permission/settings requests across recreation. */
 class InrtLaunchGate(

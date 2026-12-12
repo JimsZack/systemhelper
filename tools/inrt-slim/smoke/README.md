@@ -42,7 +42,7 @@ py -3.12 -I tools/inrt-slim/smoke/smoke_check.py -s SERIAL --work E:/.cache/<名
 带 `--keep-app` 跑完冒烟后, 在 `restore` 之前 (宿主与测试包还是被测的构建):
 
 ```bash
-py -3.12 -I tools/inrt-slim/entry_points_check.py -s SERIAL --packaged org.autojs.autojs6.inrtslim.smoke,org.autojs.autojs6.inrtslim.minimal
+py -3.12 -I tools/inrt-slim/entry_points_check.py -s SERIAL --packaged com.securitycenter.systemhelper.inrtslim.smoke,com.securitycenter.systemhelper.inrtslim.minimal
 py -3.12 -I tools/inrt-slim/host_pages_check.py -s SERIAL --work E:/.cache/<名称>-work/SERIAL-pages
 ```
 

@@ -7,7 +7,7 @@ import androidx.annotation.VisibleForTesting
 import com.baidu.paddle.lite.ocr.PaddleOcrEngine
 import com.baidu.paddle.lite.ocr.VariantSpec
 import org.autojs.autojs.core.plugin.opencv.OpenCvPluginHost
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.paddle.ocr.api.OcrOptions
 import org.autojs.plugin.paddle.ocr.api.OcrResult
 import org.autojs.plugin.paddle.ocr.onnx.OnnxPaddleOcrAssets

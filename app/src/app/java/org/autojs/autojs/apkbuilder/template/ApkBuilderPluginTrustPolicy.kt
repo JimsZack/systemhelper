@@ -3,7 +3,7 @@ package org.autojs.autojs.apkbuilder.template
 import android.content.Context
 import org.autojs.autojs.core.plugin.center.PluginSignatureUtils
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /**
  * APK building receives project sources and signing passwords, so its trust boundary is stricter

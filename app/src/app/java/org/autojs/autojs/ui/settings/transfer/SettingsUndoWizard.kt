@@ -7,7 +7,7 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Kind
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * "Undo last import" (docs/settings/ROADMAP.md D8 / T9, P7.5): a confirmation that names the operation and the number

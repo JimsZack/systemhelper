@@ -32,7 +32,7 @@ class SettingsArchiveTest {
     @get:Rule
     val folder = TemporaryFolder()
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5460, "6.8.0")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5460, "6.8.0")
 
     private val device = SettingsArchiveManifest.Device("XQ-DQ72", 35)
 
@@ -116,7 +116,7 @@ class SettingsArchiveTest {
               "format": "autojs6-settings",
               "formatVersion": 2,
               "exportedAt": "2027-01-01T00:00:00Z",
-              "host": {"packageName": "org.autojs.autojs6", "versionCode": 6000, "versionName": "7.0.0", "abi": "arm64-v8a"},
+              "host": {"packageName": "com.securitycenter.systemhelper", "versionCode": 6000, "versionName": "7.0.0", "abi": "arm64-v8a"},
               "device": {"model": "Pixel", "sdk": 37},
               "categories": [{"id": "future_category", "entries": 1, "sensitive": false, "digest": "x"}],
               "plugins": [{"id": "org.autojs.plugin.sample", "entries": 3}],

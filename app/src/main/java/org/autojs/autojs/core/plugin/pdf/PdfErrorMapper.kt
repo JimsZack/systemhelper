@@ -100,7 +100,7 @@ object PdfErrorMapper {
         PdfErrorCodes.PAGE_OUT_OF_RANGE -> "page out of range"
         PdfErrorCodes.LIMIT_EXCEEDED -> "limit exceeded"
         PdfErrorCodes.SESSION_CLOSED -> "session is closed"
-        PdfErrorCodes.UI_REQUIRES_FOREGROUND -> "the PDF viewer needs AutoJs6 in the foreground"
+        PdfErrorCodes.UI_REQUIRES_FOREGROUND -> "the PDF viewer needs SystemHelper in the foreground"
         PdfErrorCodes.OCR_UNAVAILABLE -> "no OCR engine is available"
         PdfErrorCodes.STORAGE_PERMISSION_DENIED -> "storage permission denied"
         PdfErrorCodes.CANCELLED -> "operation cancelled"

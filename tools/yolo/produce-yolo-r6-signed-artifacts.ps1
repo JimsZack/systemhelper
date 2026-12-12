@@ -47,7 +47,7 @@ $expectedHostVersionCode = 5275L
 $expectedHostVersionName = "6.8.0"
 $expectedProviderVersionCode = 2L
 $expectedProviderVersionName = "0.1.0"
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $expectedProviderRuntimeComponent = "$providerPackage/$providerPackage.provider.YoloProviderService"
 $expectedProviderContract = [ordered]@{
@@ -345,12 +345,12 @@ function Get-R6ProducerApkIdentityFromText {
         Assert-R6ProducerCondition ($null -eq $badgingInstrumentation) "$Label ordinary APK badging must not claim instrumentation"
         $versionCode = $parsedVersionCode
     } else {
-        Assert-R6ProducerCondition ($packageName -ceq "org.autojs.autojs6.test") "$Label instrumentation package differs"
+        Assert-R6ProducerCondition ($packageName -ceq "com.securitycenter.systemhelper.test") "$Label instrumentation package differs"
         Assert-R6ProducerCondition ([string]::IsNullOrEmpty($rawVersionCode)) "$Label instrumentation versionCode must be empty"
         Assert-R6ProducerCondition ([string]::IsNullOrEmpty($rawVersionName)) "$Label instrumentation versionName must be empty"
         Assert-R6ProducerCondition ($nodes.Count -eq 1) "$Label must declare exactly one instrumentation node"
         Assert-R6ProducerCondition ([string]$nodes[0].runner -ceq "androidx.test.runner.AndroidJUnitRunner") "$Label instrumentation runner differs"
-        Assert-R6ProducerCondition ([string]$nodes[0].targetPackage -ceq "org.autojs.autojs6") "$Label instrumentation target package differs"
+        Assert-R6ProducerCondition ([string]$nodes[0].targetPackage -ceq "com.securitycenter.systemhelper") "$Label instrumentation target package differs"
         if ($null -ne $badgingInstrumentation) {
             Assert-R6ProducerCondition (
                 [string]$badgingInstrumentation.runner -ceq [string]$nodes[0].runner -and
@@ -813,19 +813,19 @@ if ($SelfTest) {
         Assert-R6ProducerRejects -Label "duplicate signer-count claim" -Action {
             Get-R6ProducerSingleSignerDigestFromText -Text "$signerText`nNumber of signers: 1" -Label "duplicate signer-count self-test"
         }
-        $ordinaryBadging = "package: name='org.autojs.autojs6' versionCode='5275' versionName='6.8.0' platformBuildVersionName='16'"
+        $ordinaryBadging = "package: name='com.securitycenter.systemhelper' versionCode='5275' versionName='6.8.0' platformBuildVersionName='16'"
         $ordinaryIdentity = Get-R6ProducerApkIdentityFromText -BadgingText $ordinaryBadging -XmlTreeText "  E: manifest (line=2)" -Kind Ordinary -Label "ordinary self-test"
         Assert-R6ProducerCondition ($ordinaryIdentity.versionCode -eq 5275L -and $null -eq $ordinaryIdentity.instrumentation) "Ordinary identity parser self-test failed"
         Assert-R6ProducerRejects -Label "ordinary empty versionCode" -Action {
-            Get-R6ProducerApkIdentityFromText -BadgingText "package: name='org.autojs.autojs6' versionCode='' versionName='6.8.0'" -XmlTreeText "  E: manifest" -Kind Ordinary -Label "ordinary empty version"
+            Get-R6ProducerApkIdentityFromText -BadgingText "package: name='com.securitycenter.systemhelper' versionCode='' versionName='6.8.0'" -XmlTreeText "  E: manifest" -Kind Ordinary -Label "ordinary empty version"
         }
 
-        $instrumentationBadging = "package: name='org.autojs.autojs6.test' versionCode='' versionName='' platformBuildVersionName='16'"
+        $instrumentationBadging = "package: name='com.securitycenter.systemhelper.test' versionCode='' versionName='' platformBuildVersionName='16'"
         $instrumentationXml = @'
   E: manifest (line=2)
     E: instrumentation (line=9)
       A: http://schemas.android.com/apk/res/android:name(0x01010003)=0x7f010001 (Raw: "androidx.test.runner.AndroidJUnitRunner")
-      A: http://schemas.android.com/apk/res/android:targetPackage(0x01010021)="org.autojs.autojs6" (Raw: "org.autojs.autojs6")
+      A: http://schemas.android.com/apk/res/android:targetPackage(0x01010021)="com.securitycenter.systemhelper" (Raw: "com.securitycenter.systemhelper")
       E: meta-data (line=10)
         A: http://schemas.android.com/apk/res/android:name(0x01010003)="decoy.runner" (Raw: "decoy.runner")
         A: http://schemas.android.com/apk/res/android:targetPackage(0x01010021)="decoy.target" (Raw: "decoy.target")
@@ -836,31 +836,31 @@ if ($SelfTest) {
             $instrumentationIdentity.versionCode -ceq "" -and
             $instrumentationIdentity.versionName -ceq "" -and
             [string]$instrumentationIdentity.instrumentation.runner -ceq "androidx.test.runner.AndroidJUnitRunner" -and
-            [string]$instrumentationIdentity.instrumentation.targetPackage -ceq "org.autojs.autojs6"
+            [string]$instrumentationIdentity.instrumentation.targetPackage -ceq "com.securitycenter.systemhelper"
         ) "Instrumentation identity parser self-test failed"
 
         $secondInstrumentationXml = @'
     E: instrumentation (line=40)
       A: http://schemas.android.com/apk/res/android:name="androidx.test.runner.AndroidJUnitRunner" (Raw: "androidx.test.runner.AndroidJUnitRunner")
-      A: http://schemas.android.com/apk/res/android:targetPackage="org.autojs.autojs6" (Raw: "org.autojs.autojs6")
+      A: http://schemas.android.com/apk/res/android:targetPackage="com.securitycenter.systemhelper" (Raw: "com.securitycenter.systemhelper")
 '@
         $nestedInstrumentationXml = @'
   E: manifest (line=2)
     E: application (line=8)
       E: instrumentation (line=9)
         A: http://schemas.android.com/apk/res/android:name="androidx.test.runner.AndroidJUnitRunner" (Raw: "androidx.test.runner.AndroidJUnitRunner")
-        A: http://schemas.android.com/apk/res/android:targetPackage="org.autojs.autojs6" (Raw: "org.autojs.autojs6")
+        A: http://schemas.android.com/apk/res/android:targetPackage="com.securitycenter.systemhelper" (Raw: "com.securitycenter.systemhelper")
 '@
         $invalidIdentitySamples = @(
             [pscustomobject]@{ label = "missing instrumentation"; badging = $instrumentationBadging; xml = "  E: manifest" },
             [pscustomobject]@{ label = "duplicate instrumentation"; badging = $instrumentationBadging; xml = "$instrumentationXml`n$secondInstrumentationXml" },
             [pscustomobject]@{ label = "wrong runner"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('androidx.test.runner.AndroidJUnitRunner', 'wrong.runner') },
-            [pscustomobject]@{ label = "wrong target"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('org.autojs.autojs6', 'wrong.target') },
+            [pscustomobject]@{ label = "wrong target"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('com.securitycenter.systemhelper', 'wrong.target') },
             [pscustomobject]@{ label = "fake badging instrumentation"; badging = "$instrumentationBadging`ninstrumentation: name='androidx.test.runner.AndroidJUnitRunner' targetPackage='forged.target'"; xml = $instrumentationXml },
             [pscustomobject]@{ label = "duplicate package line"; badging = "$instrumentationBadging`n$instrumentationBadging"; xml = $instrumentationXml },
             [pscustomobject]@{ label = "duplicate direct runner"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('      A: http://schemas.android.com/apk/res/android:targetPackage', '      A: http://schemas.android.com/apk/res/android:name="duplicate" (Raw: "duplicate")' + "`n" + '      A: http://schemas.android.com/apk/res/android:targetPackage') },
             [pscustomobject]@{ label = "missing direct runner"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('      A: http://schemas.android.com/apk/res/android:name(0x01010003)=0x7f010001 (Raw: "androidx.test.runner.AndroidJUnitRunner")' + "`n", '') },
-            [pscustomobject]@{ label = "missing direct target"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('      A: http://schemas.android.com/apk/res/android:targetPackage(0x01010021)="org.autojs.autojs6" (Raw: "org.autojs.autojs6")' + "`n", '') },
+            [pscustomobject]@{ label = "missing direct target"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('      A: http://schemas.android.com/apk/res/android:targetPackage(0x01010021)="com.securitycenter.systemhelper" (Raw: "com.securitycenter.systemhelper")' + "`n", '') },
             [pscustomobject]@{ label = "nested instrumentation"; badging = $instrumentationBadging; xml = $nestedInstrumentationXml },
             [pscustomobject]@{ label = "evil runner namespace"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('http://schemas.android.com/apk/res/android:name', 'evil:name') },
             [pscustomobject]@{ label = "evil target namespace"; badging = $instrumentationBadging; xml = $instrumentationXml.Replace('http://schemas.android.com/apk/res/android:targetPackage', 'evil:targetPackage') }
@@ -880,12 +880,12 @@ if ($SelfTest) {
             $validMetadata = [ordered]@{
                 version = 3
                 artifactType = [ordered]@{ type = "APK"; kind = "Directory" }
-                applicationId = "org.autojs.autojs6.test"
+                applicationId = "com.securitycenter.systemhelper.test"
                 variantName = "appReleaseAndroidTest"
                 elements = @([ordered]@{ type = "SINGLE"; filters = @(); attributes = @(); versionCode = 0; versionName = ""; outputFile = $outputFile })
             }
             [System.IO.File]::WriteAllText($metadataPath, ($validMetadata | ConvertTo-Json -Depth 8))
-            $resolved = Resolve-R6ProducerApkFromMetadata -MetadataPath $metadataPath -Label "metadata self-test" -ExpectedApplicationId "org.autojs.autojs6.test" -ExpectedVariantName "appReleaseAndroidTest" -ExpectedOutputFile $outputFile
+            $resolved = Resolve-R6ProducerApkFromMetadata -MetadataPath $metadataPath -Label "metadata self-test" -ExpectedApplicationId "com.securitycenter.systemhelper.test" -ExpectedVariantName "appReleaseAndroidTest" -ExpectedOutputFile $outputFile
             Assert-R6ProducerCondition ($resolved -ceq [System.IO.Path]::GetFullPath((Join-Path $metadataDirectory $outputFile))) "Instrumentation metadata resolver self-test failed"
             foreach ($mutation in @(
                 [pscustomobject]@{ label = "metadata missing schema"; apply = { param($value) $value.Remove('version') } },
@@ -898,7 +898,7 @@ if ($SelfTest) {
                 & $mutation.apply $candidate
                 [System.IO.File]::WriteAllText($metadataPath, ($candidate | ConvertTo-Json -Depth 8))
                 Assert-R6ProducerRejects -Label $mutation.label -Action {
-                    Resolve-R6ProducerApkFromMetadata -MetadataPath $metadataPath -Label $mutation.label -ExpectedApplicationId "org.autojs.autojs6.test" -ExpectedVariantName "appReleaseAndroidTest" -ExpectedOutputFile $outputFile
+                    Resolve-R6ProducerApkFromMetadata -MetadataPath $metadataPath -Label $mutation.label -ExpectedApplicationId "com.securitycenter.systemhelper.test" -ExpectedVariantName "appReleaseAndroidTest" -ExpectedOutputFile $outputFile
                 }
             }
         } finally {

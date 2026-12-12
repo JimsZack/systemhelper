@@ -3,7 +3,7 @@ package org.autojs.autojs.theme.intelligent
 import android.content.Context
 import org.autojs.autojs.core.image.ColorItems
 import org.autojs.autojs.theme.color.ThemeColorDerivation
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Built-in intelligent libraries (roadmap P1.5, P1.6). They are read-only and built from resources on demand;

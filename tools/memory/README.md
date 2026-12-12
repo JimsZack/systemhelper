@@ -22,7 +22,7 @@ adb -s SERIAL install -r -t app/build/outputs/apk/androidTest/app/debug/<测试 
 2. 每次运行只通过 `EngineLifecycleCallback` 持有引擎与 `ScriptRuntime` 的弱引用; 运行结束后 `Runtime.gc` + `System.runFinalization` 3 次, 最长轮询 `--poll-ms` (默认 10 s, 连续 3 次未回收后降为 1 s 以控制时长), 最后再统一回收一次判定残留.
 3. 强制停止模式 (F): 脚本调用 `gateReady()` 表示工作负载已开始 (S9 还要等 4 个引擎都创建), 之后等 `--force-delay-ms` (默认 1 s), 在主线程对本次运行的每个存活引擎调用 `forceStop()` (与任务列表的停止按钮相同).
 4. 有 runtime 残留时, 设备端 `Debug.dumpHprofData` 后用 shark (LeakCanary 2.14 的分析库) 找每个已退出 (`isExiting == true`) 的 `ScriptRuntime` 的最短强引用链, 写进报告. `--hprof` 保留并把 hprof 拉回 `<out>/hprof/` (不提交), `--no-analyze` 跳过设备端分析 (ROADMAP T4 的退路).
-5. 结果从 instrumentation status (`aj6mem_json`) 读取; 取不到时依次退回到设备上的 JSON 文件 (`/sdcard/Android/data/org.autojs.autojs6/files/memory-gate/`) 与 logcat `AJ6MEM` 分段行.
+5. 结果从 instrumentation status (`aj6mem_json`) 读取; 取不到时依次退回到设备上的 JSON 文件 (`/sdcard/Android/data/com.securitycenter.systemhelper/files/memory-gate/`) 与 logcat `AJ6MEM` 分段行.
 
 输出: `<out>/gate-<model>-<versionCode>[-<label>]-<yyyyMMdd>.md` 与同名 `.json` (`results` 下一行一个场景报告, 含每次运行的六项度量). 终端每个场景一行:
 
@@ -43,7 +43,7 @@ S2   N FAIL  retained=20/20 java=+3.10MB native=+0.12MB threads=+0 contexts=+0 e
 
 其他参数: `--capture on` 运行 S4a, S4f, S4g 与 S4h, `--wake` 每个场景前发送 `KEYCODE_WAKEUP` (只点亮屏幕, 不点击), `--timeout` 单个场景与模式的上限秒数 (默认 1500), `--merge` 只替换同名报告中本次重跑的场景与模式 (补跑被打断的部分).
 
-S4a / S4f 的截屏授权 (ROADMAP 附录 C Q3, 维护者 2026-10-20 拍板方案 (a)): 每次运行都是新的 runtime, 脚本结束时会释放 MediaProjection, 因此每次都会重新申请授权. `--capture on` 时脚本在每个 S4a / S4f 进程开始前执行 `adb shell appops set org.autojs.autojs6 PROJECT_MEDIA allow`, 系统据此跳过授权框; 该进程结束后 (包括失败, 超时与异常路径) 立即执行 `appops set ... PROJECT_MEDIA default` 恢复. 报告头部记录设置前的模式与恢复后的模式. 脚本被强行结束 (例如直接杀掉 Python 进程) 时来不及恢复, 需手动执行 `adb -s SERIAL shell appops set org.autojs.autojs6 PROJECT_MEDIA default`.
+S4a / S4f 的截屏授权 (ROADMAP 附录 C Q3, 维护者 2026-10-20 拍板方案 (a)): 每次运行都是新的 runtime, 脚本结束时会释放 MediaProjection, 因此每次都会重新申请授权. `--capture on` 时脚本在每个 S4a / S4f 进程开始前执行 `adb shell appops set com.securitycenter.systemhelper PROJECT_MEDIA allow`, 系统据此跳过授权框; 该进程结束后 (包括失败, 超时与异常路径) 立即执行 `appops set ... PROJECT_MEDIA default` 恢复. 报告头部记录设置前的模式与恢复后的模式. 脚本被强行结束 (例如直接杀掉 Python 进程) 时来不及恢复, 需手动执行 `adb -s SERIAL shell appops set com.securitycenter.systemhelper PROJECT_MEDIA default`.
 
 S7 的无障碍部分与 S7b (ROADMAP 附录 C Q9): instrumentation 在启动和结束时都会杀掉宿主进程, 系统随即把宿主无障碍服务列入 "Crashed services" 并不再绑定, 测试进程里因此拿不到服务 (设置里仍显示开启). 做法:
 
@@ -93,7 +93,7 @@ py -3.12 -I -u tools/memory/ci_gate.py -s SERIAL [--adb ADB] [--suite runtime|br
 `.github/workflows/memory-gate.yml` (ROADMAP P6.1, `workflow_dispatch` 与推送 `v*` 标签时运行) 只调用本脚本; 手动运行时输入 `suite` 选 runtime (默认, S1-S12) 或 bridge (第二期插件引擎桥接门禁, docs/memory-phase2 P5.1), 推送标签只跑 runtime; 本机复现用同款 AVD (API 35, google_apis, x86_64, pixel_7, 内存 4096M), 步骤与 CI 相同. 本脚本会安装 APK 并修改设置, 所以只接受模拟器, 真机仍走 run_gate.py.
 
 1. 等待框架就绪: 开机完成, 开机动画停止, activity 与 package 服务应答, 并稳定 10 s.
-2. 准备: 按设备 ABI 从 `--apk-dir` (默认 `app/build/outputs/apk`, 依据同一次构建的 output-metadata.json) 选 debug 宿主, 以 `-t -g` 安装 (授予运行时权限), 再装测试 APK 与各个 `--plugin` (S4b / S4d / S4e 需要官方 OpenCV 插件, 宿主 APK 不含 OpenCV; S12 需要 3-ImGui; CI 从两个插件仓库的 Release 下载 x86_64 包并校验 sha256, 官方插件凭签名证书受信且默认启用, 装上即可); bridge 套件需要五个运行时插件 (Node / Bun / QuickJS / Lua / Python) 与 3-Block Compose (ND6), CI 从各插件仓库的 Release 下载 (Bun 无 x86_64 分包, 用 universal 包; Lua 只有预发布版; 3-Block Compose 是单一 APK), tag 与 sha256 固定在 workflow 的 env 里; 必须通过的场景所需插件未安装时直接报错退出, 不进入运行; 核对已安装的 versionCode (bridge 还在 `CI_GATE_PREPARED` 行列出各插件的 versionCode); 解锁, 关闭动画, 屏幕常亮, `appops set org.autojs.autojs6 SYSTEM_ALERT_WINDOW allow` (否则 S6 / ND9 跳过).
+2. 准备: 按设备 ABI 从 `--apk-dir` (默认 `app/build/outputs/apk`, 依据同一次构建的 output-metadata.json) 选 debug 宿主, 以 `-t -g` 安装 (授予运行时权限), 再装测试 APK 与各个 `--plugin` (S4b / S4d / S4e 需要官方 OpenCV 插件, 宿主 APK 不含 OpenCV; S12 需要 3-ImGui; CI 从两个插件仓库的 Release 下载 x86_64 包并校验 sha256, 官方插件凭签名证书受信且默认启用, 装上即可); bridge 套件需要五个运行时插件 (Node / Bun / QuickJS / Lua / Python) 与 3-Block Compose (ND6), CI 从各插件仓库的 Release 下载 (Bun 无 x86_64 分包, 用 universal 包; Lua 只有预发布版; 3-Block Compose 是单一 APK), tag 与 sha256 固定在 workflow 的 env 里; 必须通过的场景所需插件未安装时直接报错退出, 不进入运行; 核对已安装的 versionCode (bridge 还在 `CI_GATE_PREPARED` 行列出各插件的 versionCode); 解锁, 关闭动画, 屏幕常亮, `appops set com.securitycenter.systemhelper SYSTEM_ALERT_WINDOW allow` (否则 S6 / ND9 跳过).
 3. 以 `--suite SUITE --mode normal --capture on --wake --hprof` 运行 run_gate.py (S4a / S4f / ND8 的截屏授权按上文用 PROJECT_MEDIA app-op 放行), logcat 全程写入 `<work>/logcat.txt`, 输出转录写入 `<work>/run-gate-attempt-N.txt`. 运行中每 30 s 探测一次 adb (超时 15 s), 连续 3 次无应答判定 adb 丢失并停止 run_gate.py (参照 3-Stove Agent 的 run_main_suite.py).
 4. 只有出现 "System has crashed", system_server 的 pid 变化或 adb 丢失时才重跑一次: adb 丢失时先重启 adb server (`--restart-adb-server`), 仍无应答再用 `--relaunch` 的命令重启模拟器; 重新准备后只重跑未通过的场景, 用 `--merge` 并入同一份报告, 第一次的报告复制到 `<work>/attempt-1`.
 5. 判定: 选中的场景 (默认 S1-S12, 强制停止模式不进 CI) 全部通过, 或因模拟器无法避免的原因跳过 (`--allow-skip`, 默认 S7b / S12 / S13: S7b 需维护者重新开启无障碍服务, 见上文; S12 未装 3-ImGui; S13 无语音插件; CI 装了 3-ImGui, 传 `--allow-skip S7b,S13`, S12 必须通过; bridge 默认 ND13 / BN5 / QJ5 / LU5 / PY5 / ND6: 前五个只在 ColorOS (OPD2413) 上运行, ND6 未装 3-Block Compose; CI 装了 3-Block Compose, 传 `--allow-skip ND13,BN5,QJ5,LU5,PY5`, ND6 必须通过). 其他跳过, 失败或缺报告都判 FAIL, 以免权限丢失后静默通过. S7 不带无障碍服务运行, 按键与无障碍事件部分记录在报告中.
@@ -183,10 +183,10 @@ py -3.12 -I tools/memory/static_audit.py [--out docs/memory/evidence] [--json]
 ### Q11 探针: 标准对象在脚本线程上首次创建 (ROADMAP 附录 C Q11, P4.4)
 
 ```
-adb -s SERIAL shell am instrument -w -r -e class org.autojs.autojs.memory.RhinoStandardObjectsDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s SERIAL shell am instrument -w -r -e class org.autojs.autojs.memory.RhinoStandardObjectsDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
-`RhinoStandardObjectsDeviceTest` 在一个尚未创建 `RhinoUtils.standardObjects` 的进程中, 先由一个脚本在其线程上首次读取它, 再连续运行 3 个脚本 (observe polyfill, `util.inspect`, JSON, Promise, `util.versionCodes`), 任一失败即不通过; 进程里已有代码先创建了标准对象时跳过 (该情形无法再现). 每次单独起一个 instrumentation 进程运行, 运行前 `am force-stop org.autojs.autojs6`.
+`RhinoStandardObjectsDeviceTest` 在一个尚未创建 `RhinoUtils.standardObjects` 的进程中, 先由一个脚本在其线程上首次读取它, 再连续运行 3 个脚本 (observe polyfill, `util.inspect`, JSON, Promise, `util.versionCodes`), 任一失败即不通过; 进程里已有代码先创建了标准对象时跳过 (该情形无法再现). 每次单独起一个 instrumentation 进程运行, 运行前 `am force-stop com.securitycenter.systemhelper`.
 
 ### 源码守卫白名单 (ROADMAP T8 / P4.3)
 

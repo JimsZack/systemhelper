@@ -50,7 +50,7 @@ import java.util.zip.ZipOutputStream
  * access), else as a read-only copy the viewer marks (plugin appendix D Q70 (b)). Skipped without the plugin.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.xlsx.TallySheetExplorerFlowTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.xlsx.TallySheetExplorerFlowTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 3-Tally Sheet 工具的文件管理器路径端到端测试 (插件路线图 P3.5): 宿主的 Explorer Action 注册表按表格格式提供已安装插件的工具,

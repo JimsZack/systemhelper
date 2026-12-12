@@ -7,7 +7,7 @@ import android.util.Log
 import androidx.core.content.pm.PackageInfoCompat
 import org.autojs.autojs.core.plugin.scriptmodule.ScriptModulePluginState.Reason
 import org.autojs.autojs.core.plugin.scriptmodule.ScriptModuleUsageScanner.Usage
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.zip.ZipFile
 

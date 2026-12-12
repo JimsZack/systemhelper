@@ -14,7 +14,7 @@ import org.autojs.autojs.model.script.Scripts
 import java.io.File
 
 /**
- * Receives the `org.autojs.autojs6.action.SPEECH_RESIDENT_RUN` ordered broadcast of 3-Macaw Speech (its roadmap
+ * Receives the `com.securitycenter.systemhelper.action.SPEECH_RESIDENT_RUN` ordered broadcast of 3-Macaw Speech (its roadmap
  * P11.3.2, D187, D220): a resident wake word whose action is "Run script" was heard, and AutoJs6 runs that script now,
  * also from the background and on the lock screen. The manifest entry is exported behind the host's signature permission
  * `org.autojs.permission.PLUGIN`, like the alarm plugin's trigger receiver, so only a package signed like the host can
@@ -24,7 +24,7 @@ import java.io.File
  * argument. The result extras answer the plugin: `launched`, or `skipped` (`version`, `invalid`, `locked`, `missing`,
  * `failed`). The log never carries the keyword or the recognized text.
  *
- * zh-CN: 接收 3-Macaw Speech 的 `org.autojs.autojs6.action.SPEECH_RESIDENT_RUN` 有序广播 (其路线图 P11.3.2, D187, D220): 听到了动作为 "运行脚本"
+ * zh-CN: 接收 3-Macaw Speech 的 `com.securitycenter.systemhelper.action.SPEECH_RESIDENT_RUN` 有序广播 (其路线图 P11.3.2, D187, D220): 听到了动作为 "运行脚本"
  * 的常驻唤醒词, AutoJs6 立即运行该脚本, 在后台与锁屏下同样如此. 清单项与闹钟插件的触发接收器一样以宿主的签名权限 `org.autojs.permission.PLUGIN`
  * 导出, 只有与宿主同签名的包才能这样启动脚本; 显式广播在各 Android 版本上都能从后台到达清单接收器, 而启动服务在 Android 8+ 做不到. 被启动的脚本读取
  * `execArgv.keyword`, `execArgv.matchedText`, `execArgv.arguments`, `execArgv.timeMillis` 与 `execArgv.source` (`resident-wake`), 广播本身为其
@@ -102,7 +102,7 @@ class SpeechResidentRunReceiver : BroadcastReceiver() {
  */
 object SpeechResidentRun {
 
-    const val ACTION = "org.autojs.autojs6.action.SPEECH_RESIDENT_RUN"
+    const val ACTION = "com.securitycenter.systemhelper.action.SPEECH_RESIDENT_RUN"
     const val VERSION = 1
 
     const val EXTRA_CONTRACT_VERSION = "contractVersion"

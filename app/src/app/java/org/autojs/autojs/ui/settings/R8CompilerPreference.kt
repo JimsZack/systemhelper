@@ -14,7 +14,7 @@ import org.autojs.autojs.core.plugin.r8.R8CompilerServiceCandidate
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.r8compiler.api.R8CompilerContract
 
 /** User-visible, default-off exact-component selector for the R8-only script entry. */

@@ -28,7 +28,7 @@ import org.autojs.autojs.project.RuntimeRequiredPermissions
 import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA
 import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MEDIA_PROJECTION
 import org.autojs.autojs.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MICROPHONE
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.assertEquals

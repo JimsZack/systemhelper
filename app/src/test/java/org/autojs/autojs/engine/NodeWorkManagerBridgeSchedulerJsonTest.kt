@@ -29,7 +29,7 @@ class NodeWorkManagerBridgeSchedulerJsonTest {
         """"entryKind":"scriptPath","scriptPath":"main.cjs","packaged":false,"delayMs":60000,"timeoutMs":30000,""" +
         """"constraints":{"network":true},"engineId":"node-exec-42",""" +
         """"sourceName":"\/storage\/emulated\/0\/Scripts\/node-app\/main.cjs",""" +
-        """"workingDirectory":"\/storage\/emulated\/0\/Scripts\/node-app","packageName":"org.autojs.autojs6",""" +
+        """"workingDirectory":"\/storage\/emulated\/0\/Scripts\/node-app","packageName":"com.securitycenter.systemhelper",""" +
         """"versionName":"6.8.0","versionCode":5456,"createdAtEpochMs":1761134340000,"schemaVersion":1,""" +
         """"noImplicitRetry":true,"scheduledRunnerVersion":1,"executionMode":"scheduled",""" +
         """"launchSurface":"scheduled_runner","updatedAtEpochMs":1761134401250,"lastFailure":null,""" +
@@ -72,7 +72,7 @@ class NodeWorkManagerBridgeSchedulerJsonTest {
         """"entryKind":"scriptPath","scriptPath":"main.cjs","packaged":false,"delayMs":60000,"timeoutMs":30000,""" +
         """"constraints":{"network":true},"engineId":"node-exec-42",""" +
         """"sourceName":"/storage/emulated/0/Scripts/node-app/main.cjs",""" +
-        """"workingDirectory":"/storage/emulated/0/Scripts/node-app","packageName":"org.autojs.autojs6",""" +
+        """"workingDirectory":"/storage/emulated/0/Scripts/node-app","packageName":"com.securitycenter.systemhelper",""" +
         """"versionName":"6.8.0","versionCode":5456,"createdAtEpochMs":1761134340000}"""
 
     @Test
@@ -143,7 +143,7 @@ class NodeWorkManagerBridgeSchedulerJsonTest {
             """"entryKind":"scriptPath","scriptPath":"main.cjs","packaged":false,"delayMs":60000,"timeoutMs":30000,""" +
             """"constraints":{"network":true},"engineId":"node-exec-42",""" +
             """"sourceName":"/storage/emulated/0/Scripts/node-app/main.cjs",""" +
-            """"workingDirectory":"/storage/emulated/0/Scripts/node-app","packageName":"org.autojs.autojs6",""" +
+            """"workingDirectory":"/storage/emulated/0/Scripts/node-app","packageName":"com.securitycenter.systemhelper",""" +
             """"versionName":"6.8.0","versionCode":5456,"createdAtEpochMs":1761134340000,"schemaVersion":1,""" +
             """"noImplicitRetry":true,"scheduledRunnerVersion":1,"executionMode":"scheduled",""" +
             """"launchSurface":"scheduled_runner","updatedAtEpochMs":1761134340005,"lastFailure":null,"runHistory":[],""" +

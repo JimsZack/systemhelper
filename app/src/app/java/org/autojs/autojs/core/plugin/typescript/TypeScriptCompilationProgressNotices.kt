@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.typescript
 import android.content.Context
 import android.os.SystemClock
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * User-visible progress for a remote TypeScript compilation (startup-latency L1-8).

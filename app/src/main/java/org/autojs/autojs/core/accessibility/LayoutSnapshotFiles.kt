@@ -30,7 +30,7 @@ object LayoutSnapshotFiles {
     @Keep
     class LayoutSnapshot(
         var version: Int = FORMAT_VERSION,
-        var generator: String = "AutoJs6",
+        var generator: String = "SystemHelper",
         var capturedAt: String = "",
         var root: NodeInfoSnapshot? = null,
     )

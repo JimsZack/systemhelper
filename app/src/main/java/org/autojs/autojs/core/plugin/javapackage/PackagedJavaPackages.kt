@@ -6,7 +6,7 @@ import android.util.Log
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageCatalog.Entry
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.Installed
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.Reason
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.ByteArrayOutputStream

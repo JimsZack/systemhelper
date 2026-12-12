@@ -21,7 +21,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.accessibility.AdvancedProtectionNotice
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.bun.runtime.api.BunRuntimeContract
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

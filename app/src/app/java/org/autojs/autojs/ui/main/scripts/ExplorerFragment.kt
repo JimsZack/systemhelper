@@ -43,8 +43,8 @@ import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.SnackExceptionHolder
 import org.autojs.autojs.util.IntentUtils.ToastExceptionHolder
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FragmentExplorerBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FragmentExplorerBinding
 import org.greenrobot.eventbus.EventBus
 import org.greenrobot.eventbus.Subscribe
 

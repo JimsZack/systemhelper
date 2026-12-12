@@ -37,7 +37,7 @@ import java.util.IdentityHashMap
  * 仍有重叠, 不能作为真实应用泛化证据. 真值仅保存在节点身份及路径列表中.
  */
 object ConstructionThirdSyntheticFixtures {
-    private const val APP = "org.autojs.autojs6.fixture.third"
+    private const val APP = "com.securitycenter.systemhelper.fixture.third"
     private const val FRAME = "android.widget.FrameLayout"
     private const val COLUMN = "android.widget.LinearLayout"
     private const val TEXT = "android.widget.TextView"

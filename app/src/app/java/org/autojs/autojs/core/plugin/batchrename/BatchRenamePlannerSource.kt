@@ -11,7 +11,7 @@ internal object BatchRenamePlannerSource {
             withContext(Dispatchers.IO) {
                 val store = BatchRenameBuiltinPresetStore.create(context)
                 withContext(Dispatchers.Default) {
-                    BatchRenameBuiltinPlanner { name -> store.find(name)?.options }.plan(request)
+                    BatchRenameBuiltinPlanner(presetOptions = { name -> store.find(name)?.options }).plan(request)
                 }
             }
         } else {

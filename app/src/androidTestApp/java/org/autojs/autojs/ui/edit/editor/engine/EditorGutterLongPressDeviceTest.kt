@@ -22,7 +22,7 @@ import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.edit.debug.EditorBreakpointDialogs
 import org.autojs.autojs.ui.edit.debug.EditorBreakpointStore
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.editor.api.EditorPluginContract
 import org.json.JSONObject
 import org.json.JSONTokener

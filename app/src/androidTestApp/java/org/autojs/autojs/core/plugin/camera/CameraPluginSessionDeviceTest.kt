@@ -60,7 +60,7 @@ import kotlin.math.roundToInt
  * [requestPermissionOpensTheSystemDialog], whose wait `prismPermissionWaitSeconds` defaults to 120).
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraPluginSessionDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.camera.CameraPluginSessionDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 3-Prism Camera 相机核心的设备检查 (路线图 P2.1 - P2.5), 经相机契约的宿主客户端 ([CameraPluginHost], [CameraSessionClient]) 驱动. 每个用例以

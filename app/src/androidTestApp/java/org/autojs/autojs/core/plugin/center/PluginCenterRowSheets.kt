@@ -12,8 +12,8 @@ import android.view.View
 import android.widget.FrameLayout
 import org.autojs.autojs.core.plugin.center.download.PluginDownloadState
 import org.autojs.autojs.core.plugin.center.download.PluginDownloadTarget
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginCenterRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginCenterRecyclerViewItemBinding
 import java.io.File
 import java.io.FileOutputStream
 import java.util.Locale

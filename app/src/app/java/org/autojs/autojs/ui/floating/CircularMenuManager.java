@@ -9,7 +9,7 @@ import androidx.annotation.Nullable;
 import org.autojs.autojs.permission.DisplayOverOtherAppsPermission;
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.lang.ref.WeakReference;
 

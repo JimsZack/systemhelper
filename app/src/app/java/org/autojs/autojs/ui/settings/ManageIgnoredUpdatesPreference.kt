@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.UpdatesKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.util.UpdateUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on Sep 25, 2022.

@@ -31,7 +31,7 @@ import org.autojs.autojs.ui.edit.theme.EditorDialogViewThemeApplier
 import org.autojs.autojs.ui.edit.theme.Theme
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class CodeEditorSettingsFragment : PreferenceFragmentCompat(), SharedPreferences.OnSharedPreferenceChangeListener {
 

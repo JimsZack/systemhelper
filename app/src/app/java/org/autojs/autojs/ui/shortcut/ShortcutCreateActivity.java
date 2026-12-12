@@ -32,8 +32,8 @@ import org.autojs.autojs.util.BitmapUtils;
 import org.autojs.autojs.util.ColorUtils;
 import org.autojs.autojs.util.ShortcutUtils;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.ShortcutCreateDialogBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.ShortcutCreateDialogBinding;
 import java.util.UUID;
 
 /**

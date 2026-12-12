@@ -26,8 +26,8 @@ import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.RhinoUtils
 import org.autojs.autojs.util.RootUtils
 import org.autojs.autojs.util.RootUtils.RootMode
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.ConsString
 import org.mozilla.javascript.NativeArray

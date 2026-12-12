@@ -30,7 +30,7 @@ import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.TimeUnit
 import java.lang.ref.WeakReference
 

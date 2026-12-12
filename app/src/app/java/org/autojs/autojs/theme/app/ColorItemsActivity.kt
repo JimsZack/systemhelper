@@ -42,8 +42,8 @@ import org.autojs.autojs.util.ViewUtils.onceGlobalLayout
 import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByColorLuminance
 import org.autojs.autojs.util.ViewUtils.setOnSubtitleViewClickListener
 import org.autojs.autojs.util.ViewUtils.setOnTitleViewClickListener
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityColorItemsBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityColorItemsBinding
 import kotlin.properties.Delegates
 import androidx.core.graphics.ColorUtils as AndroidColorUtils
 

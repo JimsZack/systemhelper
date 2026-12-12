@@ -8,7 +8,7 @@ import org.autojs.autojs.core.plugin.center.batch.PluginBatchInstaller
 import org.autojs.autojs.core.plugin.center.batch.PluginBatchMode
 import org.autojs.autojs.core.plugin.installer.PackageChangeObserver
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Batch installer of the plugin install wizard and of companion packs, on the batch core [PluginBatchInstaller]

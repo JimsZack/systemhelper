@@ -6,7 +6,7 @@ import android.os.Looper
 import android.util.Base64
 import androidx.test.platform.app.InstrumentationRegistry
 import dalvik.system.DexClassLoader
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotSame

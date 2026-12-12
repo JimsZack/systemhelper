@@ -5,7 +5,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
-import org.autojs.autojs6.databinding.PluginCenterRecyclerViewItemBinding
+import com.securitycenter.systemhelper.databinding.PluginCenterRecyclerViewItemBinding
 import java.util.ArrayDeque
 
 class PluginCenterItemAdapter(

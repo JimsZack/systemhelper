@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.settings
 
 import android.content.Context
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object EditorSettingActionRegistry {
 

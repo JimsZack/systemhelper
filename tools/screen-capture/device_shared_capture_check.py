@@ -580,7 +580,7 @@ def appops_mode(serial, package, op="PROJECT_MEDIA"):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--scenarios", default="ABCD")
     parser.add_argument("--expect", default="after", choices=["before", "after"])
     parser.add_argument("--rerequests", type=int, default=1)

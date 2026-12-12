@@ -4,7 +4,7 @@ import com.afollestad.materialdialogs.DialogAction
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Kind
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * "Restore default settings..." (docs/settings/ROADMAP.md D11, P8.1): the category step of the other wizards with every

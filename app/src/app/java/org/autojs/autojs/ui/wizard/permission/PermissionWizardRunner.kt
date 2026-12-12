@@ -29,7 +29,7 @@ import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku
 
 /**

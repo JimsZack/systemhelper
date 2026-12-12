@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.wizard.permission
 
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The permissions of the home drawer, in drawer order, with the built-in profile markers of

@@ -37,9 +37,9 @@ import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityUserColorLibraryBinding
-import org.autojs.autojs6.databinding.MtColorLibraryRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityUserColorLibraryBinding
+import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 
 /**
  * The virtual libraries "Favorites" (roadmap P5.1) and "Frequent and recommended" (roadmap P5.4). Favorites can be

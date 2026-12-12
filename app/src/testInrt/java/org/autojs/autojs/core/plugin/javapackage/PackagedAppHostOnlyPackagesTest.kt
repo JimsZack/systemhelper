@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.javapackage
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailableException
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertThrows

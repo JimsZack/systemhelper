@@ -20,7 +20,7 @@ import java.util.IdentityHashMap
  * Nothing in the accessible node attributes marks a node as a ground-truth target.
  */
 object ConstructionBottleneckFixtures {
-    private const val APP = "org.autojs.autojs6.fixture.construction"
+    private const val APP = "com.securitycenter.systemhelper.fixture.construction"
     private const val FRAME = "android.widget.FrameLayout"
     private const val COLUMN = "android.widget.LinearLayout"
     private const val TEXT = "android.widget.TextView"

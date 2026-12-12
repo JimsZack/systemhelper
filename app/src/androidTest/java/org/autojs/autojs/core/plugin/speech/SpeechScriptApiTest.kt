@@ -34,7 +34,7 @@ import java.util.concurrent.atomic.AtomicReference
  * (it does not answer the contract yet). Each test skips itself when the device is in the other state.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.speech.SpeechScriptApiTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.speech.SpeechScriptApiTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: `speech` 脚本 API 端到端测试 (3-Macaw Speech 路线图 P1.4): 脚本经正式 Rhino 引擎运行, 把所见写入标记文件. 安装了

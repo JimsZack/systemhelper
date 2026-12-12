@@ -30,7 +30,7 @@ import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogCompatibil
 import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
 import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionInfo
 import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionStatus
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

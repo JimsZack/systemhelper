@@ -7,7 +7,7 @@ import org.autojs.autojs.model.explorer.ExplorerPage
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.FavoriteAction
 import org.autojs.autojs.ui.main.FloatingActionMenu
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * "Add to favorites" for the current directory (docs/multi-column/ROADMAP.md D5, P7.1), shared by the button of the path

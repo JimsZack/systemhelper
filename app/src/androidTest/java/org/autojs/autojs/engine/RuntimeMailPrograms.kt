@@ -50,7 +50,7 @@ internal object RuntimeMailPrograms {
             check((await mail.providers.resolve('test@qq.com')).id==='qq','preset resolution');
             check((await mail.providers.get('qq')).id==='qq','preset lookup');
             let savedBoundary;
-            if(packageName==='org.autojs.autojs6'){
+            if(packageName==='com.securitycenter.systemhelper'){
                 check(await mail.accounts.has('runtime-mail-fixture'),'fixture saved alias');
                 const alias=await mail.connectAsync('runtime-mail-fixture');
                 try{same(alias.account.alias,'runtime-mail-fixture','alias snapshot');check((await alias.test()).ok,'alias network');}

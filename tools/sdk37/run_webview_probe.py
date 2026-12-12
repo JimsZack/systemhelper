@@ -22,7 +22,7 @@ import uuid
 
 from physical_device import Device, snapshot, utc_now, write_json
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 HTML_PACKAGE = "io.github.supermonster003.autojs6.plugin.htmlpreviewer"
 DOCS_PACKAGE = "io.github.supermonster003.autojs6.plugin.offlinedocs"
 CUSTOM_UA = "AutoJs6-SDK37-WebView-Probe/1.0"

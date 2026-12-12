@@ -17,8 +17,8 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogSettingsPasswordBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogSettingsPasswordBinding
 
 /**
  * The export wizard (docs/settings/ROADMAP.md T10, D4 / D5 / D6, P6.4): choose the categories, set an optional password

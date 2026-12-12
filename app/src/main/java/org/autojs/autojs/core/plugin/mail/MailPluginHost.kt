@@ -13,7 +13,7 @@ import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
 import org.autojs.autojs.core.plugin.center.PluginDefaultEnabledPolicy
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.mail.api.IMailPlugin
 import org.autojs.plugin.mail.api.MailActions

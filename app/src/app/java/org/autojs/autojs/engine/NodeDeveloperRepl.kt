@@ -1,7 +1,7 @@
 package org.autojs.autojs.engine
 
 import android.content.Context
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.json.JSONObject
 import java.io.Closeable
 import java.io.File

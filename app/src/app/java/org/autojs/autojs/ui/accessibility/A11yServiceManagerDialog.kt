@@ -46,11 +46,11 @@ import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.RootUtils
 import org.autojs.autojs.util.ThreadUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.A11yServiceManagerEntryItemBinding
-import org.autojs.autojs6.databinding.A11yServiceManagerSwitchItemBinding
-import org.autojs.autojs6.databinding.DialogA11yServiceManagerBinding
-import org.autojs.autojs6.databinding.OperationDialogItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.A11yServiceManagerEntryItemBinding
+import com.securitycenter.systemhelper.databinding.A11yServiceManagerSwitchItemBinding
+import com.securitycenter.systemhelper.databinding.DialogA11yServiceManagerBinding
+import com.securitycenter.systemhelper.databinding.OperationDialogItemBinding
 import java.util.EnumMap
 import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.math.roundToInt

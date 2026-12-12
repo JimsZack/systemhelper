@@ -57,7 +57,7 @@ import org.autojs.autojs.timing.IntentTask
 import org.autojs.autojs.timing.TimedTask
 import org.autojs.autojs.ui.log.StackFrameTargetResolver
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.typescript.api.TypeScriptCompilerContract
 import org.autojs.plugin.typescript.api.TypeScriptR2Contract
 import org.json.JSONObject
@@ -3044,7 +3044,7 @@ class TypeScriptCompilerPluginClientDeviceTest {
         const val BUTTON_CLASS_NAME = "android.widget.Button"
         const val SYSTEM_UI_PACKAGE = "com.android.systemui"
         const val AUTOJS_ACCESSIBILITY_SERVICE =
-            "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+            "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
         const val POSITIVE_BUTTON_ID = "android:id/button1"
         val NEGATIVE_BUTTON_IDS = setOf(
             "android:id/button2",

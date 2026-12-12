@@ -46,7 +46,7 @@ sys.path.insert(0, str(ROOT / "tools/rhino"))
 import device_bench as db  # noqa: E402
 
 PACKAGE = db.PACKAGE
-TEST_PACKAGE = "org.autojs.autojs6.test"
+TEST_PACKAGE = "com.securitycenter.systemhelper.test"
 MARK = "AJ6MATRIX"
 ITEMS = ["layer", "eval", "surface", "bootstrap", "instrumented"]
 

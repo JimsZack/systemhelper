@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.explorer
 
 import androidx.annotation.StringRes
 import org.autojs.autojs.model.explorer.PrivilegedAccessMode
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 

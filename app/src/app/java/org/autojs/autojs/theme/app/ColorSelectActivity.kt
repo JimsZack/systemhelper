@@ -7,8 +7,8 @@ import android.view.View
 import org.autojs.autojs.theme.library.ColorSelectionStore.customColorPosition
 import org.autojs.autojs.theme.library.ColorSelectionStore.isLegacyLayout
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityColorSelectBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityColorSelectBinding
 
 /**
  * Created by SuperMonster003 on Mar 20, 2025.

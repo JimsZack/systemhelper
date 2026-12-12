@@ -169,7 +169,7 @@ function installedPlugin() {
 // language changes in a row race on Android 13, where the recreated activities write the app language back.
 function setValues(values, language, icon, apply) {
     var appearance = keys.AppearanceKeys;
-    put(appearance.NIGHT_MODE, str(values.night ? Packages.org.autojs.autojs6.R.string.key_night_mode_always_on : Packages.org.autojs.autojs6.R.string.key_night_mode_always_off));
+    put(appearance.NIGHT_MODE, str(values.night ? Packages.com.securitycenter.systemhelper.R.string.key_night_mode_always_on : Packages.com.securitycenter.systemhelper.R.string.key_night_mode_always_off));
     put(appearance.NIGHT_MODE_ENABLED, java.lang.Boolean.valueOf(values.night));
     put(appearance.AUTO_NIGHT_MODE_ENABLED, java.lang.Boolean.FALSE);
     put(keys.EditorKeys.EDITOR_TEXT_SIZE, java.lang.Integer.valueOf(values.size));
@@ -352,7 +352,7 @@ function verify() {
     if (AJ6_ICON_EXPECT) {
         var icon = stored(keys.GeneralKeys.LAUNCHER_ICON);
         var transparent = Packages.org.autojs.autojs.util.LauncherIconComponents.isTransparentBackground(context);
-        var wantTransparent = AJ6_ICON_EXPECT === str(Packages.org.autojs.autojs6.R.string.key_launcher_icon_transparent_background);
+        var wantTransparent = AJ6_ICON_EXPECT === str(Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_transparent_background);
         check('icon-stored', String(icon) === AJ6_ICON_EXPECT, String(icon));
         check('icon-component', transparent === wantTransparent, transparent ? 'transparent background alias enabled' : 'adaptive alias in use');
     }
@@ -769,7 +769,7 @@ function restore() {
                 else icons.switchComponent(context, icons.ALIAS_ADAPTIVE, icons.ALIAS_TRANSPARENT_BACKGROUND);
             });
         }
-        put(keys.GeneralKeys.LAUNCHER_ICON, str(transparent ? Packages.org.autojs.autojs6.R.string.key_launcher_icon_transparent_background : Packages.org.autojs.autojs6.R.string.key_launcher_icon_adaptive));
+        put(keys.GeneralKeys.LAUNCHER_ICON, str(transparent ? Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_transparent_background : Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_adaptive));
     }
     var vaultFiles = VAULT.listFiles();
     if (vaultFiles) for (var j = 0; j < vaultFiles.length; j++) vaultFiles[j].delete();

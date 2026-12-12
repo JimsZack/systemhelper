@@ -9,7 +9,7 @@ class EditorScriptRunPolicyTest {
     fun javaAndKotlinDocumentsFollowTheJvmSourceFeatureFlag() {
         listOf("Main.java", "Main.JAVA", "Main.kt", "Main.KT").forEach { fileName ->
             assertEquals(
-                org.autojs.autojs6.BuildConfig.JVM_SOURCE_EXPERIMENTAL_ENABLED,
+                com.securitycenter.systemhelper.BuildConfig.JVM_SOURCE_EXPERIMENTAL_ENABLED,
                 EditorScriptRunPolicy.isRunEnabledForDocument(fileName, null, null),
             )
         }

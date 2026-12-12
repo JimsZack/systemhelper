@@ -11,7 +11,7 @@ import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException.Comp
 import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException.Companion.INVALID_RESULT
 import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException.Companion.TIMEOUT
 import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException.Companion.UNAVAILABLE
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract
 import org.json.JSONException
 import org.json.JSONObject

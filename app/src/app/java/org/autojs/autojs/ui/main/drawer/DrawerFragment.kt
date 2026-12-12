@@ -94,9 +94,9 @@ import org.autojs.autojs.util.NotificationUtils
 import org.autojs.autojs.util.RomUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.MODE
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FragmentDrawerBinding
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FragmentDrawerBinding
 import org.greenrobot.eventbus.EventBus
 import org.greenrobot.eventbus.Subscribe
 import org.autojs.plugin.screencolorpicker.api.ScreenColorPickerContract

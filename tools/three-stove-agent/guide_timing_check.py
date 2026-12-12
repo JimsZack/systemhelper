@@ -25,14 +25,14 @@ import sys
 import time
 from pathlib import Path
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.stove.agent"
 RUNNER = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
 HOME = f"{HOST}/org.autojs.autojs.ui.main.MainActivity"
 PLUGIN_CENTER = "org.autojs.autojs.core.plugin.center.PluginCenterActivity"
 WORKBENCH = f"{PLUGIN}/.ui.LauncherActivity"
 FILES = f"/sdcard/Android/data/{HOST}/files"
-ATTACH_ACTION = "org.autojs.autojs6.action.THREE_STOVE_AGENT_ATTACH"
+ATTACH_ACTION = "com.securitycenter.systemhelper.action.THREE_STOVE_AGENT_ATTACH"
 DISABLED_HINT = "3-Stove Agent is disabled in AutoJs6 Plugin Center; enable it there"
 
 TEMPLATE = r'''

@@ -14,7 +14,7 @@ import org.autojs.autojs.annotation.ScriptInterface
 import org.autojs.autojs.core.http.LocalNetworkDiagnostics
 import org.autojs.autojs.core.pref.keys.ConnectionKeys
 import org.autojs.autojs.permission.LocalNetworkPermission
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.autojs.pluginclient.JsonSocket.HANDSHAKE_TIMEOUT
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.util.NetworkUtils

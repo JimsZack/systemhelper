@@ -18,7 +18,7 @@ import org.autojs.plugin.mail.api.MailActions
 import org.autojs.plugin.mail.api.MailContract
 
 /**
- * Receives the `org.autojs.autojs6.action.MAIL_TRIGGER` wake-up of the mail plugin's background
+ * Receives the `com.securitycenter.systemhelper.action.MAIL_TRIGGER` wake-up of the mail plugin's background
  * watches (mail roadmap P8, contract version 2) and launches the "mail arrived" intent tasks
  * that listen to the watch. The manifest entry is exported behind the host's signature
  * permission `org.autojs.permission.PLUGIN`, so only a package signed like the host can wake a
@@ -26,7 +26,7 @@ import org.autojs.plugin.mail.api.MailContract
  * The event document rides along as `KEY_EVENT_JSON`, becomes the launched script's
  * `execArgv.mail` and the wake-up intent its `intent` argument; the log lines carry the watch
  * id, folder and uid only, never the subject or an address.
- * zh-CN: 接收邮件插件后台守望的 `org.autojs.autojs6.action.MAIL_TRIGGER` 唤醒 (邮件路线图 P8, 契约版本 2), 启动监听该守望的 "邮件到达" 意图任务.
+ * zh-CN: 接收邮件插件后台守望的 `com.securitycenter.systemhelper.action.MAIL_TRIGGER` 唤醒 (邮件路线图 P8, 契约版本 2), 启动监听该守望的 "邮件到达" 意图任务.
  * 清单项以宿主的签名权限 `org.autojs.permission.PLUGIN` 导出, 只有与宿主同签名的包才能这样唤醒脚本; 定时任务管理器的动态接收器不注册此动作.
  * 事件文档随 `KEY_EVENT_JSON` 传入, 成为被启动脚本的 `execArgv.mail`, 唤醒意图成为其 `intent` 参数; 日志只含守望 id, 文件夹与 uid, 不含主题或地址.
  */

@@ -25,7 +25,7 @@ from run_gate import HOST, RUNNER_SUFFIX, a11y_services, describe_apk, find_aapt
 PRODUCER_CLASS = "org.autojs.autojs.apkbuilder.template.Sdk37PackagedExamplesProducerDeviceTest"
 PRODUCER_ARGUMENT = "autojs.sdk37.produceExamples"
 PLUGIN = "org.autojs.plugin.apkbuilder.template"
-PACKAGE_PREFIX = "org.autojs.autojs6.sdk37"
+PACKAGE_PREFIX = "com.securitycenter.systemhelper.sdk37"
 A11Y_CLASS = "org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
 EXAMPLES = ("a11y", "ui", "timer")
 RECEIPT = "sdk37-example.json"

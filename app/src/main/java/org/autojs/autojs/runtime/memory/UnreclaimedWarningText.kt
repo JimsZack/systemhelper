@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.memory
 
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The console warning for a finished script whose runtime was not reclaimed (docs/feedback-680/ROADMAP.md P29.3). AutoJs6 points

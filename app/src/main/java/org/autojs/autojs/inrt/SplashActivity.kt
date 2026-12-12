@@ -17,8 +17,8 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.inrt.autojs.AutoJs
 import org.autojs.autojs.inrt.launch.GlobalProjectLauncher
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivitySplashInrtBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivitySplashInrtBinding
 
 /**
  * Delay before the first check of the launch state; the host splash screen (`ui.splash.SplashActivity`, app flavor

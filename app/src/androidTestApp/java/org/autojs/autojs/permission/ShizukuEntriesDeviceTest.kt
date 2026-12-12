@@ -26,7 +26,7 @@ import org.autojs.autojs.ui.accessibility.RestrictedSettingsProbeActivity
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.ResumedMainActivity
 import org.autojs.autojs.ui.widget.PrefSwitch
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

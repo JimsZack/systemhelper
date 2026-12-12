@@ -7,7 +7,7 @@ import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The page that runs a settings wizard (docs/settings/ROADMAP.md T10): it keeps [wizardState] with its instance state

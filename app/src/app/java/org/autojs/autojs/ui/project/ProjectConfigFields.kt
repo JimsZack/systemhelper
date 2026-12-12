@@ -16,8 +16,8 @@ import org.autojs.autojs.project.ScriptConfig
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityProjectConfigBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityProjectConfigBinding
 import java.io.File
 
 /**

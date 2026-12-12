@@ -4,7 +4,7 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.storage.history.HistoryEntities
-import org.autojs.autojs6.databinding.ItemRevisionBinding
+import com.securitycenter.systemhelper.databinding.ItemRevisionBinding
 
 /**
  * One revision of a tracked file plus whether its content equals the file on disk right now.

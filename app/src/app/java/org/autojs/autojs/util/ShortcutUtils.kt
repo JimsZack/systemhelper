@@ -16,7 +16,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.external.shortcut.ShortcutBackupRepository
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on Oct 11, 2022.

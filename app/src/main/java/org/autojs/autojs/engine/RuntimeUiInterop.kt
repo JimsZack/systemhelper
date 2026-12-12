@@ -26,7 +26,7 @@ import androidx.activity.setViewTreeOnBackPressedDispatcherOwner
 import org.autojs.autojs.core.plugin.compose.ComposeActivityInsets
 import org.autojs.autojs.runtime.api.modules.colors.Colors
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.compose.api.interop.AndroidViewClaimsV1
 import org.json.JSONArray
 import org.json.JSONObject
@@ -125,7 +125,7 @@ internal class RuntimeUiInterop(private val context: Context, private val image:
         .put("density", context.resources.displayMetrics.density.toDouble())
         .put("scaledDensity", context.resources.displayMetrics.scaledDensity.toDouble())
         .put("packageName", context.packageName)
-        .put("runtimeVersionCode", org.autojs.autojs6.BuildConfig.VERSION_CODE)
+        .put("runtimeVersionCode", com.securitycenter.systemhelper.BuildConfig.VERSION_CODE)
         .put("applicationVersionCode", androidx.core.content.pm.PackageInfoCompat.getLongVersionCode(context.packageManager.getPackageInfo(context.packageName, 0)))
 
     fun resolve(value: JSONObject): NativeView {

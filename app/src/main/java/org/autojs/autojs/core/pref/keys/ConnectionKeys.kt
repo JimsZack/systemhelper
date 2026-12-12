@@ -7,7 +7,7 @@ import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.util.NetworkUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Client and server mode (docs/settings/ROADMAP.md P2.5, appendix A.1 `connection`): the server address of the client

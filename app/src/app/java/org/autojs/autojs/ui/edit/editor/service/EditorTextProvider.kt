@@ -4,7 +4,7 @@ import android.view.View
 import io.reactivex.Observable
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineNotRespondingException
 import org.autojs.autojs.ui.edit.editor.engine.ScriptEditorEngine
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class EditorTextProvider(
     private val hostView: View,

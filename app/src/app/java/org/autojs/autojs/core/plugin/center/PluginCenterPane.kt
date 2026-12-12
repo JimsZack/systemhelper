@@ -14,8 +14,8 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.widget.ColumnGridDividers
 import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
 import org.autojs.autojs.ui.widget.PlaceKeepingGridLayoutManager
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginCenterPaneBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginCenterPaneBinding
 
 /**
  * One pane of Plugin Center (docs/multi-column/ROADMAP.md P4.1): what belongs to one list, namely the list view, its

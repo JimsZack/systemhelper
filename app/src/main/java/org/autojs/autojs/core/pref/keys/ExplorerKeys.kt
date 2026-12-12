@@ -18,7 +18,7 @@ import org.autojs.autojs.ui.widget.MultiColumnPolicy
 import org.autojs.autojs.ui.widget.MultiColumnStore
 import org.autojs.autojs.util.EnvironmentUtils
 import org.autojs.autojs.util.WorkingDirectoryPathPolicy
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > File manager (docs/settings/ROADMAP.md P2.2, appendix A.1 `explorer`): the working directory (an import

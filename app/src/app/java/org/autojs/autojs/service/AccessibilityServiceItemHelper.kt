@@ -5,7 +5,7 @@ import org.autojs.autojs.core.accessibility.AccessibilityService
 import org.autojs.autojs.core.accessibility.AccessibilityTool
 import org.autojs.autojs.ui.main.drawer.ServiceItemHelper
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Drawer-switch helper of the accessibility service (formerly `service/AccessibilityService`, renamed

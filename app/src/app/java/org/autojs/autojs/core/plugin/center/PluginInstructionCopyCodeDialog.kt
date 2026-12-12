@@ -15,8 +15,8 @@ import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ItemPluginInstructionCodeBlockBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ItemPluginInstructionCodeBlockBinding
 
 /**
  * "Copy code" of the usage instruction page (plugin-center P16.2, D35): every fenced code block is a row with a check

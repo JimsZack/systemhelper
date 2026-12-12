@@ -13,7 +13,7 @@ import androidx.core.view.ViewCompat
 import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionInfo
 import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.max
 import kotlin.math.roundToInt
 

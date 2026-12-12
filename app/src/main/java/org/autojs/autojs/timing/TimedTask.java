@@ -13,7 +13,7 @@ import org.autojs.autojs.external.ScriptIntents;
 import org.autojs.autojs.script.PersistedScriptLaunchContext;
 import org.autojs.autojs.script.ScriptLaunchSourceFactory;
 import org.autojs.autojs.storage.database.BaseModel;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.joda.time.DateTime;
 import org.joda.time.DateTimeConstants;
 import org.joda.time.LocalDate;

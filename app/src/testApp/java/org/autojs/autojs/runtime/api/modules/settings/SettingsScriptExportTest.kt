@@ -39,7 +39,7 @@ class SettingsScriptExportTest {
     @get:Rule
     val temp = TemporaryFolder()
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5781, "6.8.0")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5781, "6.8.0")
 
     private val device = SettingsArchiveManifest.Device("OPD2413", 35)
 

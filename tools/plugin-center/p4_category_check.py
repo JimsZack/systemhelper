@@ -22,8 +22,8 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-PKG = 'org.autojs.autojs6'
-RUNNER = 'org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner'
+PKG = 'com.securitycenter.systemhelper'
+RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
 CATEGORY_TEST = 'org.autojs.autojs.core.plugin.center.PluginCenterCategoryDeviceTest'
 TEST_CLASSES = [
     CATEGORY_TEST,

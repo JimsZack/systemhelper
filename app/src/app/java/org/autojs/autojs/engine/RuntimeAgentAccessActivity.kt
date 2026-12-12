@@ -7,7 +7,7 @@ import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import org.autojs.autojs.theme.dialog.DialogActionColors
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** The Android result caller selects the application; Intent extras never select a grantee. */
 class RuntimeAgentAccessActivity : BaseActivity() {

@@ -25,7 +25,7 @@ import org.autojs.autojs.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.external.open.RunIntentActivity
 import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.compose.api.ComposeUiIds
 import org.json.JSONObject
 import org.junit.After

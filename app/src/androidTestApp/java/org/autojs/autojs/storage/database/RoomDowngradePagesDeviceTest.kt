@@ -21,7 +21,7 @@ import org.autojs.autojs.ui.keystore.ManageKeyStoreActivity
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.storage.TrashActivity
 import org.autojs.autojs.ui.storage.VersionHistoryActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue

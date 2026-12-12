@@ -33,7 +33,7 @@ import org.autojs.autojs.external.ScriptIntents
 import org.autojs.autojs.ui.doc.DocumentationActivity
 import org.autojs.autojs.ui.log.LogActivity
 import org.autojs.autojs.ui.settings.PreferencesActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.InputStream

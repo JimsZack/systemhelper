@@ -26,7 +26,7 @@ import re
 import subprocess
 import sys
 
-TEST_PACKAGE = "org.autojs.autojs6.test"
+TEST_PACKAGE = "com.securitycenter.systemhelper.test"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.tally.sheet"
 RUNNER = TEST_PACKAGE + "/androidx.test.runner.AndroidJUnitRunner"
 CLASSES = (

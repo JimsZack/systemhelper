@@ -8,7 +8,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplateCapabilityKeys
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
@@ -307,8 +307,8 @@ class RemoteApkBuildRuntimeSmokeProducerDeviceTest {
 
         const val HOST_PACKAGE = "com.securitycenter.systemhelper"
         const val PLUGIN_PACKAGE = ApkBuilderTemplatePluginIds.PACKAGE_NAME
-        const val DIRECTORY_PACKAGE = "org.autojs.autojs6.m3g1directorysmoke"
-        const val SINGLE_FILE_PACKAGE = "org.autojs.autojs6.m3g1singlefilesmoke"
+        const val DIRECTORY_PACKAGE = "com.securitycenter.systemhelper.m3g1directorysmoke"
+        const val SINGLE_FILE_PACKAGE = "com.securitycenter.systemhelper.m3g1singlefilesmoke"
         const val DIRECTORY_OUTPUT_APK = "m3-g1-directory-runtime-smoke.apk"
         const val SINGLE_FILE_OUTPUT_APK = "m3-g1-single-file-runtime-smoke.apk"
         const val DIRECTORY_MARKER = "M3 G1 directory runtime smoke OK"

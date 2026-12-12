@@ -34,7 +34,7 @@ class SettingsAutoBackupPluginsTest : DomainKeysTestBase() {
     @get:Rule
     val folder = TemporaryFolder()
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5460, "6.8.1")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5460, "6.8.1")
 
     private val device = SettingsArchiveManifest.Device("22120RN86C", 34)
 

@@ -23,7 +23,7 @@ import org.autojs.plugin.alarm.api.AlarmPluginActions
 import java.io.File
 
 /**
- * Receives the `org.autojs.autojs6.action.ALARM_TRIGGER` ordered broadcast of the alarm plugin (3-Chime Alarm roadmap T11,
+ * Receives the `com.securitycenter.systemhelper.action.ALARM_TRIGGER` ordered broadcast of the alarm plugin (3-Chime Alarm roadmap T11,
  * `docs/dev/alarm-plugin-protocol-v1.md` "`ALARM_TRIGGER`") and starts the scripts bound to the alarm. The manifest entry
  * is exported behind the host's signature permission `org.autojs.permission.PLUGIN`, so only a package signed like the
  * host can start a script this way; nothing registers this action dynamically. The event becomes the started script's
@@ -33,7 +33,7 @@ import java.io.File
  * `scriptSkipped`) answer the plugin (T28); the log lines carry the event type, alarm id and occurrence only, never the
  * label.
  *
- * zh-CN: 接收闹钟插件的 `org.autojs.autojs6.action.ALARM_TRIGGER` 有序广播 (3-Chime Alarm 路线图 T11), 启动绑定到该闹钟的脚本. 清单项以宿主的签名
+ * zh-CN: 接收闹钟插件的 `com.securitycenter.systemhelper.action.ALARM_TRIGGER` 有序广播 (3-Chime Alarm 路线图 T11), 启动绑定到该闹钟的脚本. 清单项以宿主的签名
  * 权限 `org.autojs.permission.PLUGIN` 导出, 只有与宿主同签名的包才能这样启动脚本; 没有任何地方动态注册此动作. 事件成为被启动脚本的
  * `execArgv.alarm`, 广播成为其 `intent` 参数. 请求 `unbind` 删除用户在插件界面解除的绑定; 请求 `scriptStatus` 以
  * [AlarmScriptChallengeTracker] 的计数应答插件对 `script` 关闭挑战的轮询 (P9.2). 结果 extras (`launched`, `duplicates`, `missing`,

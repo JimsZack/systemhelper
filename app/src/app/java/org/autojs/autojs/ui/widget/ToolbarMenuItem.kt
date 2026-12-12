@@ -14,8 +14,8 @@ import androidx.annotation.ColorInt
 import androidx.core.content.ContextCompat
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.DrawableUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ToolbarMenuItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ToolbarMenuItemBinding
 
 /**
  * Created by Stardust on Jan 29, 2017.

@@ -32,7 +32,7 @@ import sys
 import tempfile
 import time
 
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 RUN_ACTIVITY = PACKAGE + "/org.autojs.autojs.external.open.RunIntentActivity"
 REMOTE_DIR = "/sdcard/Download/issue587"
 RECEIPT_DIR = f"/sdcard/Android/data/{PACKAGE}/files"

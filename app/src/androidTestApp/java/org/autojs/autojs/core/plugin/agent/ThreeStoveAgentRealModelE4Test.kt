@@ -380,7 +380,7 @@ class ThreeStoveAgentRealModelE4Test {
     private fun reference(id: String) = envelope(C.KEY_RUN_REF_JSON, JSONObject().put("runId", id))
     private fun rebindConfiguredAccessibility() {
         val key = android.provider.Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES
-        val service = "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+        val service = "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
         fun configured() = android.provider.Settings.Secure.getString(context.contentResolver, key)
             .orEmpty().split(':').filter { it.isNotBlank() }.toSet()
         // Instrumentation restarts the host process; some OEMs mark its existing service crashed.

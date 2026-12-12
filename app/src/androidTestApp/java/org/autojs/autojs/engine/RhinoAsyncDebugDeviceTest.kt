@@ -34,7 +34,7 @@ import java.util.concurrent.atomic.AtomicReference
  * the debugger.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoAsyncDebugDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoAsyncDebugDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: [RhinoAsyncDeviceTest] 的调试器用例 (附录 C Q60), 因调试核心在 app 风味而单独成类 (docs/inrt-slim/ROADMAP.md P6.19, D48): 调试器下 for-of,

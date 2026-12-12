@@ -5,7 +5,7 @@ import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Keeps at most one floating controller per script path and opens new ones on request.

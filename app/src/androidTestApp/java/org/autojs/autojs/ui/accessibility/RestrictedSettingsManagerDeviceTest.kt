@@ -21,7 +21,7 @@ import org.autojs.autojs.core.accessibility.control.RestrictedSettings.OpMode
 import org.autojs.autojs.core.accessibility.control.RestrictedSettings.OpState
 import org.autojs.autojs.core.accessibility.control.RestrictedSettings.Probe
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue

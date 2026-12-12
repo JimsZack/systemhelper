@@ -16,7 +16,7 @@ import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionInfo
 import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 /**

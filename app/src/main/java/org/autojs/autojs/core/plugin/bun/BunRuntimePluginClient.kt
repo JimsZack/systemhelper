@@ -21,7 +21,7 @@ import org.autojs.plugin.bun.runtime.api.IBunRuntimePlugin
 
 internal object BunRuntimePluginClient {
     private val host = AidlPluginHost(
-        action = if (org.autojs.autojs6.BuildConfig.isInrt) BunPluginActions.PACKAGED_RUNTIME else BunPluginActions.RUNTIME,
+        action = if (com.securitycenter.systemhelper.BuildConfig.isInrt) BunPluginActions.PACKAGED_RUNTIME else BunPluginActions.RUNTIME,
         category = BunPluginActions.CATEGORY,
         tag = "BunRuntimePluginClient",
         moduleLabel = "Bun Runtime",
@@ -119,7 +119,7 @@ internal object BunRuntimePluginClient {
     private fun validateServiceForNewCall(context: Context, serviceInfo: ServiceInfo) {
         check(serviceInfo.exported) { "Bun runtime service is not exported" }
         check(serviceInfo.enabled && serviceInfo.applicationInfo.enabled) { "Bun runtime service is disabled" }
-        val permission = if (org.autojs.autojs6.BuildConfig.isInrt) BunPluginActions.PACKAGED_RUNTIME_PERMISSION else BunRuntimeContract.PLUGIN_PERMISSION
+        val permission = if (com.securitycenter.systemhelper.BuildConfig.isInrt) BunPluginActions.PACKAGED_RUNTIME_PERMISSION else BunRuntimeContract.PLUGIN_PERMISSION
         check(serviceInfo.permission == permission) {
             "Bun runtime service must require $permission"
         }

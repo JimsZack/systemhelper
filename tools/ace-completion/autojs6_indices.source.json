@@ -729,8 +729,8 @@
         {
           "name": "fileProviderAuthority",
           "kind": "variable",
-          "doc": "fileProviderAuthority: 'org.autojs.autojs6.fileprovider' | string;",
-          "signature": "fileProviderAuthority: 'org.autojs.autojs6.fileprovider' | string;"
+          "doc": "fileProviderAuthority: 'com.securitycenter.systemhelper.fileprovider' | string;",
+          "signature": "fileProviderAuthority: 'com.securitycenter.systemhelper.fileprovider' | string;"
         },
         {
           "name": "intent",
@@ -1036,8 +1036,8 @@
         {
           "name": "R",
           "kind": "variable",
-          "doc": "R: typeof org.autojs.autojs6.R;",
-          "signature": "R: typeof org.autojs.autojs6.R;"
+          "doc": "R: typeof com.securitycenter.systemhelper.R;",
+          "signature": "R: typeof com.securitycenter.systemhelper.R;"
         },
         {
           "name": "rotation",
@@ -2025,8 +2025,8 @@
         {
           "name": "R",
           "kind": "variable",
-          "doc": "R: typeof org.autojs.autojs6.R;",
-          "signature": "R: typeof org.autojs.autojs6.R;"
+          "doc": "R: typeof com.securitycenter.systemhelper.R;",
+          "signature": "R: typeof com.securitycenter.systemhelper.R;"
         },
         {
           "name": "rotation",
@@ -37516,8 +37516,8 @@
         {
           "name": "R",
           "kind": "variable",
-          "doc": "R: org.autojs.autojs6.R;",
-          "signature": "R: org.autojs.autojs6.R;"
+          "doc": "R: com.securitycenter.systemhelper.R;",
+          "signature": "R: com.securitycenter.systemhelper.R;"
         },
         {
           "name": "Widget",

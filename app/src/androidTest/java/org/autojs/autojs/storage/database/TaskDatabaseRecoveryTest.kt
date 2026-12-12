@@ -108,14 +108,14 @@ class TaskDatabaseRecoveryTest {
             db.execSQL("CREATE TABLE `future_extra` (`id` INTEGER PRIMARY KEY, `value` TEXT)")
             db.execSQL(
                 "INSERT INTO `IntentTask` (`script_path`, `action`, `local`, `extras`, `future_note`) VALUES (?, ?, ?, ?, ?)",
-                arrayOf<Any?>("/sdcard/c.js", "org.autojs.autojs6.dbdowngrade.NOOP", 1, "{\"k\":1}", "note-c"),
+                arrayOf<Any?>("/sdcard/c.js", "com.securitycenter.systemhelper.dbdowngrade.NOOP", 1, "{\"k\":1}", "note-c"),
             )
         }
         val database = open { IntentTaskDatabase(context) }
         val tasks = database.queryAll()
         assertEquals(1, tasks.size)
         assertEquals("/sdcard/c.js", tasks[0].scriptPath)
-        assertEquals("org.autojs.autojs6.dbdowngrade.NOOP", tasks[0].action)
+        assertEquals("com.securitycenter.systemhelper.dbdowngrade.NOOP", tasks[0].action)
         assertTrue(tasks[0].isLocal)
         assertEquals("{\"k\":1}", tasks[0].extras)
         read(IntentTaskDatabase.FILE_NAME) { db ->

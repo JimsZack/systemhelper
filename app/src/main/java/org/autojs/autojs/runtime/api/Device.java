@@ -19,7 +19,7 @@ import android.view.WindowManager;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import ezy.assist.compat.SettingsCompat;
-import org.autojs.autojs.deviceid.AndroidIdReader;
+import org.autojs.autojs.manager.deviceid.AndroidIdReader;
 import org.autojs.autojs.pio.PFiles;
 import org.autojs.autojs.pio.UncheckedIOException;
 import org.autojs.autojs.runtime.ScriptRuntime;
@@ -27,7 +27,7 @@ import org.autojs.autojs.runtime.api.modules.sysprops.SystemProperties;
 import org.autojs.autojs.util.DeviceUtils;
 import org.autojs.autojs.util.RomUtils;
 import org.autojs.autojs.util.RomUtils.Brand;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.net.NetworkInterface;
 import java.net.SocketException;

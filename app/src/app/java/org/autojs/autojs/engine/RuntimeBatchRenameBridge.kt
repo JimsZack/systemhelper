@@ -2,6 +2,7 @@ package org.autojs.autojs.engine
 
 import android.content.Context
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameHostServices
+import org.autojs.autojs.core.plugin.batchrename.BatchRenamePlannerSource
 import org.autojs.autojs.core.plugin.batchrename.BatchRenamePluginHost
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameRegExp
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameScriptArguments

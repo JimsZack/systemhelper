@@ -6,7 +6,7 @@ import android.os.Build
 import android.os.Looper
 import androidx.test.platform.app.InstrumentationRegistry
 import dalvik.system.DexClassLoader
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompileRequest
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract
 import org.autojs.plugin.dexcompiler.api.DexCompilerInputFormat

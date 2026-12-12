@@ -2,7 +2,7 @@ package org.autojs.autojs.core.image.capture
 
 import org.autojs.autojs.core.image.capture.ScreenCaptureCompatibility.Reason
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The texts of the shared screen capture session that scripts and executions see (docs/screen-capture/ROADMAP.md P4.2, appendix F):

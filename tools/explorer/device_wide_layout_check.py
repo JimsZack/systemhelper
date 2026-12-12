@@ -1,6 +1,6 @@
 """Device check of the wide-screen layout of the file manager (docs/explorer/ROADMAP.md P4.2 - P4.4, D7, T10 - T12).
 
-    py -3.12 -I tools/explorer/device_wide_layout_check.py SERIAL [--apk PATH] [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_wide_layout_check.py SERIAL [--apk PATH] [--package com.securitycenter.systemhelper]
         [--values values-zh] [--locale ar] [--orientations portrait,landscape] [--shots DIR] [--prefix p4-tablet]
         [--dialogs access,backups,favorites] [--no-chooser]
 
@@ -298,7 +298,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
     parser.add_argument("--apk")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--values", default="values")
     parser.add_argument("--locale")
     parser.add_argument("--orientations", default="portrait,landscape")

@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.epub
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
 import org.autojs.autojs.core.plugin.epub.EpubBookClient
 import org.autojs.autojs.core.plugin.epub.EpubError

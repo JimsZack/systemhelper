@@ -164,7 +164,7 @@ class AccessibilityCompanionPolicyTest {
         )
         assertEquals("org.autojs.plugin.category.ACCESSIBILITY_COMPANION", AutoJs6AccessibilityCompanionContract.INFO_CATEGORY)
         assertEquals(
-            "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+            "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
             AutoJs6AccessibilityCompanionContract.HOST_SERVICE_COMPONENT,
         )
     }

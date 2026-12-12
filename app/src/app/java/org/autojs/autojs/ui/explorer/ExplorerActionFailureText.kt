@@ -31,7 +31,7 @@ import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRemoteFailure
 import org.autojs.autojs.core.plugin.explorer.explorerActionFailureReason
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import java.util.Locale
 

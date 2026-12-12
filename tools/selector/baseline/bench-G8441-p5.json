@@ -20,7 +20,7 @@
    }
   },
   "main": {
-   "rootPackage": "org.autojs.autojs6",
+   "rootPackage": "com.securitycenter.systemhelper",
    "nodes": 641,
    "items": {
     "full": {
@@ -410,7 +410,7 @@
    }
   },
   "overlay": {
-   "rootPackage": "org.autojs.autojs6",
+   "rootPackage": "com.securitycenter.systemhelper",
    "nodes": 303,
    "items": {
     "full": {

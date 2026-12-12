@@ -42,7 +42,7 @@ import sys
 import tempfile
 import time
 
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 SERVICE = PACKAGE + "/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
 TEST_PACKAGE = PACKAGE + ".test"
 FIXTURE_ACTIVITY = TEST_PACKAGE + "/org.autojs.autojs.engine.BunAutomationFixtureActivity"

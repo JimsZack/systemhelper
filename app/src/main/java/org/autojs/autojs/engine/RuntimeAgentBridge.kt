@@ -4,7 +4,7 @@ import android.content.Context
 import com.google.gson.JsonElement
 import com.google.gson.JsonNull
 import com.google.gson.JsonParser
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.autojs.execution.AgentScriptExecutionState
 import org.json.JSONArray
 import org.json.JSONObject

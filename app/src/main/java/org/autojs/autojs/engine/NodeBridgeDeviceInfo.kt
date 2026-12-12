@@ -14,7 +14,7 @@ import android.os.SystemClock
 import android.provider.Settings
 import org.autojs.autojs.core.accessibility.AccessibilityService as AutoJsAccessibilityService
 import org.autojs.autojs.runtime.api.ScreenMetrics
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.Locale

@@ -8,7 +8,7 @@ import android.util.Log
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.pref.keys.DeveloperKeys
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.nodejs.api.INodeJsModuleSourceProvider
 import org.autojs.plugin.nodejs.api.INodeJsRuntimeCallback
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract

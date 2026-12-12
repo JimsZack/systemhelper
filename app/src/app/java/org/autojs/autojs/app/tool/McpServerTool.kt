@@ -25,8 +25,8 @@ import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.main.drawer.SocketItemHelper
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.BuildConfig
 import java.util.concurrent.atomic.AtomicLong
 import kotlin.coroutines.EmptyCoroutineContext
 import org.autojs.plugin.mcp.server.api.McpServerCapabilityKeys

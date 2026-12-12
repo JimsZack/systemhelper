@@ -126,8 +126,8 @@ internal class RuntimeSystemBridge(
         }
         "retained" -> wrap(MemoryDiagnostics.retained().map(Memory::retainedOf))
         "dumpHeap" -> {
-            check(org.autojs.autojs6.BuildConfig.DEBUG || DeveloperKeys.MEMORY_SCRIPT_HEAP_DUMP.get()) {
-                context.getString(org.autojs.autojs6.R.string.error_memory_script_heap_dump_not_allowed)
+            check(com.securitycenter.systemhelper.BuildConfig.DEBUG || DeveloperKeys.MEMORY_SCRIPT_HEAP_DUMP.get()) {
+                context.getString(com.securitycenter.systemhelper.R.string.error_memory_script_heap_dump_not_allowed)
             }
             val defaultName = Memory.heapDumpFileName(System.currentTimeMillis())
             val text = if (args.isNull(0)) defaultName else args.getString(0)

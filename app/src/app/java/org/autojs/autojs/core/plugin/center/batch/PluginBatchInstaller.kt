@@ -53,7 +53,7 @@ import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.UUID
 import java.util.concurrent.atomic.AtomicBoolean

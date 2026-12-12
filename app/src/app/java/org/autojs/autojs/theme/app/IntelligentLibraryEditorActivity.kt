@@ -54,9 +54,9 @@ import org.autojs.autojs.theme.widget.ThemeColorCheckBox
 import org.autojs.autojs.theme.widget.ThemeColorRadioButton
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityIntelligentLibraryEditorBinding
-import org.autojs.autojs6.databinding.MtColorLibraryRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityIntelligentLibraryEditorBinding
+import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 import java.time.ZoneId
 import org.autojs.autojs.theme.color.ThemeColorDerivation
 import org.autojs.autojs.theme.dialog.DialogWidgetColors

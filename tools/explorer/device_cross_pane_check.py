@@ -1,7 +1,7 @@
 """Device check of "Copy to other pane" and "Move to other pane" (docs/multi-column/ROADMAP.md P6.1 - P6.2, D4, T13).
 
     py -3.12 -I tools/explorer/device_cross_pane_check.py SERIAL [--size phone|tablet|keep] [--class NAME ...]
-        [--install-apk PATH --install-test-apk PATH] [--package org.autojs.autojs6]
+        [--install-apk PATH --install-test-apk PATH] [--package com.securitycenter.systemhelper]
 
 Runs the device tests of the cross-pane actions with the preconditions they need and puts everything back:
   1. all files access for the host (`appops set <package> MANAGE_EXTERNAL_STORAGE allow`): the fixture of the tests lies
@@ -101,7 +101,7 @@ def run_class(serial, package, cls):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--size", choices=["phone", "tablet", "keep"], default="keep")
     parser.add_argument("--class", dest="classes", action="append")
     parser.add_argument("--install-apk")

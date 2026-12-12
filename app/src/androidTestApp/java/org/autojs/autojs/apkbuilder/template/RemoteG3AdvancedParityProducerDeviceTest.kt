@@ -19,7 +19,7 @@ import org.autojs.autojs.apkbuilder.ApkBuilder
 import org.autojs.autojs.core.plugin.typescript.TypeScriptApkBuildCompiler
 import org.autojs.autojs.project.LaunchConfig
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplateCapabilityKeys
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject
@@ -464,8 +464,8 @@ class RemoteG3AdvancedParityProducerDeviceTest {
         const val IMAGE_QUANT_PLUGIN_PACKAGE = "io.github.supermonster003.autojs6.plugin.imagequant"
         const val PRIVATE_ROOT = "m3-g3-remote-advanced"
         const val HOST_STAGING_DIRECTORY = "apk-remote-build-input"
-        const val TYPESCRIPT_PACKAGE = "org.autojs.autojs6.m3g3typescript"
-        const val IMAGE_QUANT_PACKAGE = "org.autojs.autojs6.m3g3imagequant"
+        const val TYPESCRIPT_PACKAGE = "com.securitycenter.systemhelper.m3g3typescript"
+        const val IMAGE_QUANT_PACKAGE = "com.securitycenter.systemhelper.m3g3imagequant"
         const val TYPESCRIPT_OUTPUT_NAME = "m3-g3-typescript-remote-v301.apk"
         const val IMAGE_QUANT_OUTPUT_NAME = "m3-g3-imagequant-remote-v401.apk"
         const val TYPESCRIPT_REMOTE_VERSION = 301

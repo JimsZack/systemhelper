@@ -198,10 +198,10 @@ import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.showSnack
 import org.autojs.autojs.util.ViewUtils.showToast
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.R.string.text_unknown
-import org.autojs.autojs6.databinding.DialogAceEditorFontFilterBinding
-import org.autojs.autojs6.databinding.EditorViewBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.R.string.text_unknown
+import com.securitycenter.systemhelper.databinding.DialogAceEditorFontFilterBinding
+import com.securitycenter.systemhelper.databinding.EditorViewBinding
 import org.autojs.plugin.editor.api.EditorPluginDefinitionTarget
 import org.autojs.plugin.editor.api.EditorPluginCurrentDocumentCodeAction
 import org.autojs.plugin.editor.api.EditorPluginProjectRenameCallback

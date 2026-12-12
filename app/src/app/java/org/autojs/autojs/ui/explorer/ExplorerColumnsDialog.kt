@@ -5,7 +5,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.ui.widget.ColumnsDialog
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The "Multi-column" dialog of the file list (docs/multi-column/ROADMAP.md D2, T4 / T7; docs/explorer/ROADMAP.md D13 /

@@ -25,8 +25,8 @@ import org.autojs.autojs.runtime.api.modules.toast.Toast
 import org.autojs.autojs.runtime.api.modules.util.UtilModule
 import org.autojs.autojs.runtime.exception.NotImplementedError
 import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeObject

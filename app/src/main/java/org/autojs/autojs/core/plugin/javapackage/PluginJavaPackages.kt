@@ -20,7 +20,7 @@ import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.Installe
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.NotInstalled
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.Packaged
 import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageState.Reason
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 import java.io.IOException
 import java.util.concurrent.ConcurrentHashMap

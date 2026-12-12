@@ -145,7 +145,7 @@ object GlobalJavaClasses : ScriptNameLookup {
         "RootUtils" -> org.autojs.autojs.util.RootUtils::class.java
         "StringUtils" -> org.autojs.autojs.util.StringUtils::class.java
         "TextUtils" -> org.autojs.autojs.util.TextUtils::class.java
-        "BuildConfig" -> org.autojs.autojs6.BuildConfig::class.java
+        "BuildConfig" -> com.securitycenter.systemhelper.BuildConfig::class.java
         "VolatileBox" -> org.autojs.autojs.concurrent.VolatileBox::class.java
         "TopLevelScope" -> org.autojs.autojs.rhino.TopLevelScope::class.java
         "Imgproc" -> org.opencv.imgproc.Imgproc::class.java

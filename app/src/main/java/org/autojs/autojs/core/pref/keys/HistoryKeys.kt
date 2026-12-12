@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.SettingCategory.Companion.HISTORY
 import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Trash and version history (docs/settings/ROADMAP.md P2.2, appendix A.1 `history`): the nine retention

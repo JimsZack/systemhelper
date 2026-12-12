@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.xlsx
 
 import android.content.Context
 import android.content.pm.PackageManager
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.xlsx.api.XlsxActions
 
 /**

@@ -11,7 +11,7 @@ import org.autojs.autojs.core.accessibility.codegen.plan.SelectorText
 import org.autojs.autojs.core.accessibility.codegen.rank.Explanation
 import org.autojs.autojs.core.accessibility.codegen.verify.Rejected
 import org.autojs.autojs.core.accessibility.codegen.verify.RejectionReason
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Localizes structured engine facts; diagnostic strings are never shown to the user.
  * zh-CN: 本地化引擎的结构化事实, 不向用户显示诊断字符串. */

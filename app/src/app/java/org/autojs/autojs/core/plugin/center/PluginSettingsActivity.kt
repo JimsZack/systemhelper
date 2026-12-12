@@ -9,8 +9,8 @@ import org.autojs.autojs.ui.settings.AceEditorPluginUi
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils.setToolbarAsBack
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPluginSettingsBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPluginSettingsBinding
 import org.autojs.plugin.editor.api.EditorPluginContract
 
 /**

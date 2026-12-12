@@ -18,7 +18,7 @@ import xml.etree.ElementTree as ET
 from physical_device import Device, utc_now, write_json
 from run_framework_probe import checked
 
-HOST = 'org.autojs.autojs6'
+HOST = 'com.securitycenter.systemhelper'
 ACTIVITY = 'org.autojs.autojs.ui.error.ProcessExitHistoryActivity'
 
 

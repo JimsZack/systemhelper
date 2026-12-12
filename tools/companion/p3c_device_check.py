@@ -79,7 +79,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 TOOLS = HERE.parent
 sys.path.insert(0, str(TOOLS / 'settings'))
 
-HOST = 'org.autojs.autojs6'
+HOST = 'com.securitycenter.systemhelper'
 RUN_ACTIVITY = 'org.autojs.autojs.external.open.RunIntentActivity'
 DEVICE_DIR = '/sdcard/Download/aj6-companion-p3c'
 PACK_NAME = 'p3c-sample.aj6pack'

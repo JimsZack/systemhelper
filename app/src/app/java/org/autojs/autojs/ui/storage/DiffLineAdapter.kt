@@ -5,9 +5,9 @@ import android.view.ViewGroup
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.storage.history.LineDiff
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ItemDiffCollapsedBinding
-import org.autojs.autojs6.databinding.ItemDiffLineBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ItemDiffCollapsedBinding
+import com.securitycenter.systemhelper.databinding.ItemDiffLineBinding
 
 /**
  * A row of the diff page: one diff line, or a run of unchanged lines folded away.

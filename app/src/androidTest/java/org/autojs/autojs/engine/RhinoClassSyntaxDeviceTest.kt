@@ -30,7 +30,7 @@ import java.util.concurrent.atomic.AtomicReference
  * (`tools/rhino/device_rhino_check.py --inrt`). Run it on API 24 as well, where the host dexes with the legacy path.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoClassSyntaxDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoClassSyntaxDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 生产脚本引擎中 Rhino 分支的 class 语法: class, 字段与私有名, 内建构造器的子类, 以及继承 Java 类的 class (其适配器类经宿主的

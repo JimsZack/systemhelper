@@ -8,7 +8,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.rhino.AndroidClassLoader
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.r8compiler.api.R8ArtifactRole
 import org.autojs.plugin.r8compiler.api.R8CompilerContract
 import org.json.JSONArray

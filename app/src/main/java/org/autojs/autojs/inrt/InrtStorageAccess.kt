@@ -8,7 +8,7 @@ import android.net.Uri
 import android.os.Build
 import android.os.Environment
 import android.provider.Settings
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Broad shared-file access, distinct from the private directory containing the packaged project. */
 object InrtStorageAccess {

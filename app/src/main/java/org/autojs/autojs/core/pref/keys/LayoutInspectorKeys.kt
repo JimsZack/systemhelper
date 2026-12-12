@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.SettingCategory.Companion.LAYOUT_INSPECTOR
 import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Layout inspector (docs/settings/ROADMAP.md P2.5, appendix A.1 `layout_inspector`): the filter profiles and the

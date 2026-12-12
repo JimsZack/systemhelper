@@ -33,7 +33,7 @@ import org.autojs.autojs.core.accessibility.codegen.CodeGenResult
 import org.autojs.autojs.core.accessibility.inspector.InspectorNode
 import org.autojs.autojs.core.automator.filter.JsLiteral
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

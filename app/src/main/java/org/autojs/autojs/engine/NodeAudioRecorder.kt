@@ -26,7 +26,7 @@ import org.autojs.autojs.core.record.RecordingForegroundLease
 import org.autojs.autojs.core.record.RecordingStopReasons
 import org.autojs.autojs.service.ForegroundServiceManifest
 import org.autojs.autojs.service.ForegroundServicePermissionGuard
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import java.io.File
 import java.util.UUID
@@ -210,7 +210,7 @@ class NodeAudioRecordingService : Service() {
         private const val CHANNEL = "node_audio_recording"
         private const val NOTIFICATION_ID = 0xC9
         private const val EXTRA_ID = "recordingId"
-        private const val ACTION_STOP = "org.autojs.autojs6.STOP_NODE_AUDIO_RECORDING"
+        private const val ACTION_STOP = "com.securitycenter.systemhelper.STOP_NODE_AUDIO_RECORDING"
         private const val FOREGROUND_SERVICE_SUBJECT = "Audio recording foreground service"
         private val MICROPHONE_TYPE_PERMISSIONS = listOf(ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MICROPHONE)
         private data class Entry(val onReady: (Result<Unit>) -> Unit, val onStop: (String) -> Unit)

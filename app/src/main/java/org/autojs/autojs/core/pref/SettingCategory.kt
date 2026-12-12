@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.pref
 
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * One category of the export / import wizards (docs/settings/ROADMAP.md D6, T4, appendix A.1).

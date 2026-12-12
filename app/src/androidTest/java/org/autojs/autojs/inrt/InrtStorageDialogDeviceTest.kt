@@ -12,7 +12,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.internal.ActionColorContrast
 import com.afollestad.materialdialogs.util.DialogUtils
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals

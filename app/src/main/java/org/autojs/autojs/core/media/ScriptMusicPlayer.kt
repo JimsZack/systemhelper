@@ -8,7 +8,7 @@ import android.os.Handler
 import android.os.IBinder
 import android.os.Looper
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.CompletableFuture
 import java.util.concurrent.ExecutionException
 import java.util.concurrent.TimeUnit

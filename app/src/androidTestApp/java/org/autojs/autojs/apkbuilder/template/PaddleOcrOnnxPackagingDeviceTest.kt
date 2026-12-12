@@ -8,7 +8,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray
 import org.json.JSONObject
@@ -129,7 +129,7 @@ class PaddleOcrOnnxPackagingDeviceTest {
 
         const val PREFIX = "autojs.paddleOcrPackaging"
         const val TAG = "PaddleOcrPackaging"
-        const val PACKAGED_APP_PACKAGE_NAME = "org.autojs.autojs6.paddleocrpackagingsmoke"
+        const val PACKAGED_APP_PACKAGE_NAME = "com.securitycenter.systemhelper.paddleocrpackagingsmoke"
         const val MARKER = "@MARKER@"
         const val ENABLE_STATE_PREFERENCES = "plugin_center_enable_state"
 

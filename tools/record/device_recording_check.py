@@ -36,7 +36,7 @@ import subprocess
 import sys
 import time
 
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 RUNNER = PACKAGE + ".test/androidx.test.runner.AndroidJUnitRunner"
 NODE_PACKAGE = "io.github.supermonster003.autojs6.plugin.nodejs"
 PERMISSION = "android.permission.RECORD_AUDIO"

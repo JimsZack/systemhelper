@@ -4,8 +4,8 @@ import android.view.View
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.storage.history.VersionHistoryController
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ItemRevisionBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ItemRevisionBinding
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

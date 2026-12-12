@@ -45,7 +45,7 @@ time("rhino-undefined-property-read-stack", () => { try { u.x; } catch (e) { e.s
 time("part bridge", () => A.isNullish(null));
 time("part messages-failedToCall", () => M.failedToCall("base64.encode", "x"));
 time("part messages-arity", () => M.arity(1, 2));
-let ID = org.autojs.autojs6.R.string.error_failed_to_call_method_with_cause;
+let ID = com.securitycenter.systemhelper.R.string.error_failed_to_call_method_with_cause;
 // Explicit signatures: Rhino would pick the varargs overloads (getString(int, Object...)) for these calls.
 let PATTERN = context["getString(int)"](ID);
 let LOCALE = context.getResources().getConfiguration().getLocales().get(0);

@@ -8,7 +8,7 @@ import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
 import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionStatus
 import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison
 import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison.Field
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.text.NumberFormat
 import java.time.Instant
 import java.time.ZoneId

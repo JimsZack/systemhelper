@@ -15,8 +15,8 @@ import androidx.fragment.app.DialogFragment
 import org.autojs.autojs.theme.ThemeColorHelper
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogNewKeyStoreBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogNewKeyStoreBinding
 
 open class NewKeyStoreDialog(
     private val callback: Callback,

@@ -5,7 +5,7 @@ import android.util.Log
 import org.autojs.autojs.core.accessibility.inspector.SelectorExport
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * "Copy as selector" (roadmap P4.2): renders the session's conditions with

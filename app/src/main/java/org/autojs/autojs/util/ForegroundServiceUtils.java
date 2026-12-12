@@ -11,7 +11,7 @@ import android.os.Build;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.app.NotificationCompat;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.util.Collections;
 import java.util.List;
@@ -74,7 +74,7 @@ public class ForegroundServiceUtils {
                 .setContentTitle(title)
                 .setContentText(content)
                 .setContentIntent(contentIntent)
-                .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
                 .setAutoCancel(true)
                 .setOngoing(true)
                 .setSilent(true)

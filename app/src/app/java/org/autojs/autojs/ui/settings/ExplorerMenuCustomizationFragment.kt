@@ -39,7 +39,7 @@ import org.autojs.autojs.ui.explorer.ExplorerMenuTreeEditor
 import org.autojs.autojs.ui.explorer.ExplorerOptionsMenu
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 /**

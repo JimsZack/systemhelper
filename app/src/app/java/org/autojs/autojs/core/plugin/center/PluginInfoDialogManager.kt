@@ -50,7 +50,7 @@ import org.autojs.autojs.util.TimeUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.colorFilterWithDesaturateOrNull
 import org.autojs.autojs.util.ViewUtils.toCircular
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object PluginInfoDialogManager {
 

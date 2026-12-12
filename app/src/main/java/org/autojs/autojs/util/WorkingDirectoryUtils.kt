@@ -15,7 +15,7 @@ import org.autojs.autojs.permission.AllFilesAccessPermission
 import org.autojs.autojs.util.EnvironmentUtils.externalStorageDirectory
 import org.autojs.autojs.util.EnvironmentUtils.externalStoragePath
 import org.autojs.autojs.util.WorkingDirectoryAutoCreatePolicy.Outcome
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 
 object WorkingDirectoryUtils {

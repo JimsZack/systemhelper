@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.lua
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Localized Android facade over the Android-free Lua runtime failure classification. */
 object AndroidLuaRuntimeFailureMessages {

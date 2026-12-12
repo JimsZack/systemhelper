@@ -9,7 +9,7 @@ import org.autojs.autojs.core.plugin.hostbroker.HostCapabilityGrant
 import org.autojs.autojs.core.plugin.ocr.OcrPluginHost
 import org.autojs.autojs.core.plugin.opencv.OpenCvPluginHost
 import org.autojs.autojs.core.plugin.text.PinyinPluginHost
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.host.capability.api.HostCapabilityContract
 import org.json.JSONObject
 import org.junit.Assert.assertEquals

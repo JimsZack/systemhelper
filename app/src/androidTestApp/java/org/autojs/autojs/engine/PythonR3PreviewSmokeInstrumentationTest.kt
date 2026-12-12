@@ -14,7 +14,7 @@ import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.PythonFileSource
 import org.autojs.autojs.script.PythonScriptSource
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.PythonExecutionResult
 import org.autojs.plugin.python.runtime.api.PythonExecutionSessionPolicy
 import org.junit.After

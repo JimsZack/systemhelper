@@ -12,11 +12,12 @@ continues to separate its identity and implementation.
 | Installed application ID | `com.securitycenter.systemhelper` | Keep; verify it in packaged artifacts |
 | Android app label | `SystemHelper` | Keep |
 | Launcher icon | Original SystemHelper shield-and-plus vector assets | Keep; remove inherited AutoJs6 artwork |
-| Android namespace | `org.autojs.autojs6` | Retain temporarily; migrate only with generated `R`/`BuildConfig` imports and manifest references |
+| Android namespace | `com.securitycenter.systemhelper` | Migrated; generated `R`/`BuildConfig` imports, manifests, and test fixtures now use the SystemHelper namespace |
 | Java/Kotlin package names | Primarily `org.autojs.autojs` | Retain temporarily; move functionality behind module APIs before package migration |
 | Plugin AIDL and protocol identifiers | Existing upstream-compatible contracts | Preserve until a versioned compatibility plan and conformance tests permit changes |
 | Signing input | Root `sign.properties`, ignored by Git | Keep secret material out of source; confirm signing-key ownership and upgrade continuity outside this document |
 | Gradle modules | Separate `plugin-api`, `plugins`, and test-app projects exist; the main app still owns broad legacy packages | Keep existing module boundaries; extract one cohesive capability at a time |
+| Device identity | `deviceid` package migrated to `org.autojs.autojs.manager.deviceid` (provider, Android ID reader, unit test, manifest entry, inrt allowlist) | First `manager` module extraction; pattern established for capability-by-capability moves |
 
 ## Preserve
 

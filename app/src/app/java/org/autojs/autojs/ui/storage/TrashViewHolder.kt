@@ -7,8 +7,8 @@ import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.storage.history.TrashEntities
 import org.autojs.autojs.storage.history.TrashPreviewController
 import org.autojs.autojs.util.StringUtils.normalizeTrailingSlash
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ItemTrashBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ItemTrashBinding
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

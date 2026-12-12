@@ -14,7 +14,7 @@ import org.autojs.autojs.core.debug.HitCondition
 import org.autojs.autojs.core.debug.LogMessageTemplate
 import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The breakpoint menu of a line (a long press on its line number, or "Edit breakpoint..." of the debug menu) and the breakpoint

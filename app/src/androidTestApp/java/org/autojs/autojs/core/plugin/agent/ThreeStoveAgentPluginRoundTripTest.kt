@@ -139,7 +139,7 @@ class ThreeStoveAgentPluginRoundTripTest {
 
     @Test fun readOnlyScreenObservationsRoundTripThroughRealAccessibility() = withPlugin { api ->
         assumeTrue("Private AVD only: -e autojs.agent.observe true", InstrumentationRegistry.getArguments().getString("autojs.agent.observe").toBoolean())
-        val service = "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+        val service = "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
         val previous = shell("settings get secure enabled_accessibility_services").trim().takeUnless { it == "null" }.orEmpty().split(':').filter { it.isNotBlank() }.toSet()
         val others = previous - service
         shell(if (others.isEmpty()) "settings delete secure enabled_accessibility_services" else "settings put secure enabled_accessibility_services ${others.joinToString(":")}")
@@ -490,7 +490,7 @@ class ThreeStoveAgentPluginRoundTripTest {
 
     private fun withActionFixture(block: (org.autojs.autojs.engine.AgentActionSmokeActivity) -> Unit) {
         assumeTrue("Private AVD only: -e autojs.agent.actions true", InstrumentationRegistry.getArguments().getString("autojs.agent.actions").toBoolean())
-        val service = "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+        val service = "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
         val previous = shell("settings get secure enabled_accessibility_services").trim().takeUnless { it == "null" }.orEmpty().split(':').filter { it.isNotBlank() }.toSet()
         val others = previous - service
         shell(if (others.isEmpty()) "settings delete secure enabled_accessibility_services" else "settings put secure enabled_accessibility_services ${others.joinToString(":")}")
@@ -680,7 +680,7 @@ class ThreeStoveAgentPluginRoundTripTest {
     @Test fun realSettingsWifiToggleReadsBackThroughTheHostCapabilityBroker() = withPlugin { api ->
         assumeTrue("Private AVD only: -e autojs.agent.accessibility true", InstrumentationRegistry.getArguments().getString("autojs.agent.accessibility").toBoolean())
         assumeTrue("This AVD must expose Wi-Fi hardware", context.packageManager.hasSystemFeature(android.content.pm.PackageManager.FEATURE_WIFI))
-        val service = "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+        val service = "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
         val enabled = shell("settings get secure enabled_accessibility_services").trim().takeUnless { it == "null" }.orEmpty().split(':').filter { it.isNotBlank() }.toSet() + service
         // Instrumentation restarts the host; API 37 keeps that binding in its crashed-service set.
         // Toggle only this fixture's service to ask the platform for a fresh real connection.

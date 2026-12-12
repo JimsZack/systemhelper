@@ -9,7 +9,7 @@ import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.api.modules.bootstrap.BootstrapSides
 import org.autojs.autojs.runtime.api.modules.bootstrap.require.AssetModuleSource
 import org.autojs.autojs.runtime.api.modules.bootstrap.require.ScriptRequire
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before

@@ -9,8 +9,8 @@ import org.autojs.autojs.ui.wizard.WizardProfile
 import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
 import org.autojs.autojs.ui.wizard.WizardSelectionPolicy.CheckBoxState
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PermissionWizardItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PermissionWizardItemBinding
 
 /**
  * Flat, checkable permission rows in drawer order. Granted permissions follow the same rules as

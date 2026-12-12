@@ -13,7 +13,7 @@ import org.autojs.autojs.pluginclient.DevClientIdentity
 import org.autojs.autojs.pluginclient.DevPluginService
 import org.autojs.autojs.pluginclient.JsonSocket
 import org.autojs.autojs.pluginclient.JsonSocketServer
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Date
 
 /**

@@ -17,7 +17,7 @@ import org.autojs.autojs.theme.intelligent.StateSource
 import org.autojs.autojs.theme.intelligent.calendar.TimeZoneLocations
 import org.autojs.autojs.theme.intelligent.GeoLocation
 import org.autojs.autojs.theme.intelligent.Hemisphere
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.time.DayOfWeek
 import java.time.ZoneId
 import java.time.format.TextStyle

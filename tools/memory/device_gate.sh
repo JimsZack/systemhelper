@@ -14,7 +14,7 @@
 # and mode: <runId>-<S>-<mode>.log (this script's lines around the `am instrument -w -r` output), .json (the
 # report the test wrote under the host's memory-gate directory), .logcat (AJ6MEM lines), .crash (the crash
 # buffer) and .done (written last).
-PKG=org.autojs.autojs6
+PKG=com.securitycenter.systemhelper
 RUN=$1
 SC=$2
 METHOD=$3

@@ -7,7 +7,7 @@ import org.autojs.autojs.storage.history.HistoryCleanupScheduler
 import org.autojs.autojs.storage.history.RetentionLimitUnits
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Number input dialog for one retention limit; confirming stores the value and enqueues an

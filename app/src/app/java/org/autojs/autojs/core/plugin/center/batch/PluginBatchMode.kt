@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.center.batch
 
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * What a run of [PluginBatchInstaller] does, which decides its wording (plugin-center T12): the plugin install wizard and

@@ -79,7 +79,7 @@ import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DialogUtils.applyProgressThemeColorTintLists
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.assertEquals

@@ -415,7 +415,7 @@ def main(argv=None):
     p.add_argument("--apk", required=True)
     p.add_argument("--test-apk", required=True)
     p.add_argument("--set", choices=sorted(SETS), default="p625")
-    p.add_argument("--runner", default="org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner")
+    p.add_argument("--runner", default="com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner")
     p.add_argument("--class", dest="classes", action="append")
     p.add_argument("-e", "--extra", action="append", metavar="KEY=VALUE", help="runner argument (repeatable)")
     p.add_argument("--log")

@@ -10,7 +10,7 @@ import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.core.pref.SettingsJson
 import org.autojs.autojs.core.pref.StateKey
 import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Remembered states and caches of the default preferences (docs/settings/ROADMAP.md P2.6 / P4.2, T2): what the app

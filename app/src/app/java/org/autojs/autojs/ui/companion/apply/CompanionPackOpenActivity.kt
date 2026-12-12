@@ -13,7 +13,7 @@ import org.autojs.autojs.core.companion.CompanionPackException
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * "Open with AutoJs6" for companion packs (docs/companion/ROADMAP.md P4.1, T11): the exported entry of the `VIEW`

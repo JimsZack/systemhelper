@@ -33,7 +33,7 @@ import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.widget.MultiColumnGroup
 import org.autojs.autojs.ui.widget.MultiColumnMode
 import org.autojs.autojs.ui.widget.MultiColumnPanes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

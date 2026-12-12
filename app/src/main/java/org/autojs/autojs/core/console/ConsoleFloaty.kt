@@ -26,9 +26,9 @@ import org.autojs.autojs.util.ContextUtils.withHostConfiguration
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.setViewMeasure
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FloatingConsoleExpandBinding
-import org.autojs.autojs6.databinding.FloatingWindowCollapseBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FloatingConsoleExpandBinding
+import com.securitycenter.systemhelper.databinding.FloatingWindowCollapseBinding
 import kotlin.math.abs
 import kotlin.math.hypot
 import kotlin.math.roundToInt

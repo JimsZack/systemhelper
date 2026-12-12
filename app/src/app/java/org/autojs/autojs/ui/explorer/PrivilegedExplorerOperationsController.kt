@@ -36,7 +36,7 @@ import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.EnvironmentUtils
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import java.io.File
 import java.lang.ref.WeakReference

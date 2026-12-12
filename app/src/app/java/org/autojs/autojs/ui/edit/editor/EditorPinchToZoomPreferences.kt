@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.edit.editor
 import org.autojs.autojs.core.pref.keys.EditorKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object EditorPinchToZoomPreferences {
 

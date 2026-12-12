@@ -5,7 +5,7 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.app.ColorEntities.LibraryColor
-import org.autojs.autojs6.databinding.MtColorLibraryRecyclerViewItemBinding
+import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 
 /**
  * Colors of a user library. While [isReordering] is on, long presses are left to the drag helper.

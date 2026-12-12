@@ -135,7 +135,7 @@ STRING_CHECKS = [
 
 EVENTS_CHECKS = [
     ("waitForIdle", ["1. 安静了 "]),
-    ("waitForEvent flow", ["2. 事件: TYPE_WINDOW", " 来自 org.autojs.autojs6 "]),
+    ("waitForEvent flow", ["2. 事件: TYPE_WINDOW", " 来自 com.securitycenter.systemhelper "]),
     ("waitForEvent sync", ["3. 点击事件的类名: android.widget.Button"]),
     ("waitForToast timeout", ["4. FlowError TIMEOUT "]),
     ("waitForNotification", ["5. 通知: 示例通知 - 事件驱动等待"]),

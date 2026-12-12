@@ -18,7 +18,7 @@ import uuid
 from physical_device import Device, snapshot, utc_now, write_json
 from run_framework_probe import checked, close_host_tasks
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 CHANGE = 437043173
 
 

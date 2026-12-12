@@ -109,7 +109,7 @@ class SettingsSealedFileTest {
                 SettingsSnapshot.Category("credentials", linkedMapOf("github_auth" to linkedMapOf("token" to TypedValue("string", "ghp_secret")))),
             ),
         )
-        val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5781, "6.8.0")
+        val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5781, "6.8.0")
         val device = SettingsArchiveManifest.Device("OPD2413", 35)
         // No plain form any more: without the key nothing is written.
         val refused = ByteArrayOutputStream()

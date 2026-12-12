@@ -14,7 +14,7 @@ import org.autojs.autojs.permission.Base.getPermissionsToRequest
 import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on Jun 21, 2022.

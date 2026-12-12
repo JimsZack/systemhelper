@@ -93,8 +93,8 @@ import org.autojs.autojs.runtime.api.modules.ocr.OcrOptionReader
 import org.autojs.autojs.runtime.api.modules.ocr.toOcrBox
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
 import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.paddle.ocr.api.OcrResult as PluginOcrResult
 import org.autojs.plugin.paddle.ocr.api.PaddleOcrOptionExtraKeys
 import org.autojs.plugin.mediainfo.api.MediainfoSnapshotSchemas
@@ -623,8 +623,8 @@ data class NodeBridgeEngineInfo(
         put("versionName", versionName)
         put("versionCode", versionCode)
         // Rhino autojs.versionDate / autojs.name as synchronous values of the JS runtimes (api-coverage P3.1b).
-        put("versionDate", org.autojs.autojs6.BuildConfig.VERSION_DATE)
-        put("appName", runCatching { org.autojs.autojs.app.GlobalAppContext.get().getString(org.autojs.autojs6.R.string.app_name) }.getOrDefault("AutoJs6"))
+        put("versionDate", com.securitycenter.systemhelper.BuildConfig.VERSION_DATE)
+        put("appName", runCatching { org.autojs.autojs.app.GlobalAppContext.get().getString(com.securitycenter.systemhelper.R.string.app_name) }.getOrDefault("AutoJs6"))
         put("startedAt", startedAt)
     }
 
@@ -8346,7 +8346,7 @@ private data class ControlledNotificationDescriptor(
 ) {
     fun toNotification(context: Context): Notification {
         return NotificationCompat.Builder(context, channel)
-            .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+            .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
             .setContentTitle(title)
             .setContentText(text)
             .setStyle(NotificationCompat.BigTextStyle().bigText(text))

@@ -14,7 +14,7 @@ import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Arranges the file and directory menus of the file manager after [ExplorerMenuLayout] (docs/explorer/ROADMAP.md D20 /

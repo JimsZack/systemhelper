@@ -186,7 +186,7 @@ def evaluate(lines, args, sdk):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--orientation", default="auto", choices=["auto", "portrait", "landscape"])
     parser.add_argument("--statics", type=int, default=6)
     parser.add_argument("--max-static-ms", type=int, default=700)

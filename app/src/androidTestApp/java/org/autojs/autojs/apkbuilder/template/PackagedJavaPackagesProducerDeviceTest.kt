@@ -132,7 +132,7 @@ class PackagedJavaPackagesProducerDeviceTest {
         const val ARG_APPS = "autojs.jp2.apps"
         const val APP_SELECTED = "b"
         const val APP_PINYIN4J = "d"
-        const val PACKAGE_PREFIX = "org.autojs.autojs6.jp2"
+        const val PACKAGE_PREFIX = "com.securitycenter.systemhelper.jp2"
         const val ASSETS = "assets/java-packages/"
         val DEX = Regex("""classes\d*\.dex""")
         val SIGNATURE = Regex("""META-INF/[^/]+\.(SF|RSA|DSA|EC)|META-INF/SIG-[^/]*""")

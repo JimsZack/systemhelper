@@ -7,7 +7,7 @@ import org.junit.Test
 
 class EnabledA11yServicesTest {
 
-    private val self = "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+    private val self = "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
     private val other = "com.example.other/.OtherService"
 
     @Test
@@ -29,7 +29,7 @@ class EnabledA11yServicesTest {
 
     @Test
     fun detachRemovesEveryServiceOfThePackage() {
-        val legacy = "org.autojs.autojs6/.LegacyService"
+        val legacy = "com.securitycenter.systemhelper/.LegacyService"
         assertEquals(other, EnabledA11yServices.detach("$legacy:$other:$self", self))
         assertEquals("", EnabledA11yServices.detach(self, self))
         assertEquals("", EnabledA11yServices.detach("null", self))

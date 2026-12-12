@@ -15,7 +15,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.pio.PFiles
 import org.autojs.autojs.ui.dialog.InfoDialog
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object ImageInfoDialogManager {
 

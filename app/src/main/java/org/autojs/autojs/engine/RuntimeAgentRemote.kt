@@ -4,7 +4,7 @@ import android.content.Context
 import android.net.Uri
 import android.os.Binder
 import android.os.Bundle
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.Closeable
 
 /** Generated applications use the installed SystemHelper host, which owns the Agent's device brokers. */

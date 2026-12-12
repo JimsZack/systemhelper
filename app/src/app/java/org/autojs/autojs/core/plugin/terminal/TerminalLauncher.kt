@@ -15,7 +15,7 @@ import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.terminal.api.TerminalActions
 
 /**

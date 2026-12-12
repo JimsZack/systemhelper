@@ -131,10 +131,10 @@ WebView, a generated user APK's launcher, certificate trust, CT, or ECH.
 After installing matching debug application and instrumentation APKs on the selected test device:
 
 ```powershell
-python tools/sdk37/physical_device.py instrument --adb $Sdk37Adb --serial '<selected-serial>' --package org.autojs.autojs6 --suite cleartext --expected-target 36 --output build/sdk37-cleartext/host36
+python tools/sdk37/physical_device.py instrument --adb $Sdk37Adb --serial '<selected-serial>' --package com.securitycenter.systemhelper --suite cleartext --expected-target 36 --output build/sdk37-cleartext/host36
 ```
 
-Use `--package org.autojs.autojs6.inrt --expected-target 29` for the normal template, or target 37 for
+Use `--package com.securitycenter.systemhelper.inrt --expected-target 29` for the normal template, or target 37 for
 the debug override. The helper retains its debuggable-app requirement and does not install APKs or
 change permissions. Test and release APKs with the same signing certificate can also run these four
 methods directly with `am instrument`; the [Q7 evidence](../../docs/dev/evidence/android-sdk-37-q7-20260914.md)
@@ -282,12 +282,12 @@ For example, on an exclusively owned emulator with no initial overrides:
 ```powershell
 $Sdk37Adb = 'E:/.android/sdk/platform-tools/adb.exe'
 $Sdk37Serial = 'emulator-5572'
-& $Sdk37Adb -s $Sdk37Serial shell am compat disable DEFAULT_ENABLE_CERTIFICATE_TRANSPARENCY org.autojs.autojs6
+& $Sdk37Adb -s $Sdk37Serial shell am compat disable DEFAULT_ENABLE_CERTIFICATE_TRANSPARENCY com.securitycenter.systemhelper
 try {
     py tools/sdk37/run_tls_tests.py --adb $Sdk37Adb --serial $Sdk37Serial --expected-target 37 --default-ct false --ech-mode 2 --output build/sdk37-tls/target37-ct-disabled
     if ($LASTEXITCODE -ne 0) { throw 'TLS suite failed; inspect result.json and instrumentation.txt' }
 } finally {
-    & $Sdk37Adb -s $Sdk37Serial shell am compat reset DEFAULT_ENABLE_CERTIFICATE_TRANSPARENCY org.autojs.autojs6
+    & $Sdk37Adb -s $Sdk37Serial shell am compat reset DEFAULT_ENABLE_CERTIFICATE_TRANSPARENCY com.securitycenter.systemhelper
 }
 ```
 
@@ -326,9 +326,9 @@ Use Git Bash on Windows. Set `ADB` to the SDK executable when it is not on PATH.
 ```bash
 export ADB='E:/.android/sdk/platform-tools/adb.exe' # Replace with the actual SDK path.
 bash tools/sdk37/dump_compat.sh emulator-5560
-bash tools/sdk37/compat.sh emulator-5560 org.autojs.autojs6 enable USE_NEW_MESSAGEQUEUE LOOPER_CLEARS_THREAD_INTERRUPTED
+bash tools/sdk37/compat.sh emulator-5560 com.securitycenter.systemhelper enable USE_NEW_MESSAGEQUEUE LOOPER_CLEARS_THREAD_INTERRUPTED
 # Run and record the test cases, then restore each original override.
-bash tools/sdk37/compat.sh emulator-5560 org.autojs.autojs6 reset USE_NEW_MESSAGEQUEUE LOOPER_CLEARS_THREAD_INTERRUPTED
+bash tools/sdk37/compat.sh emulator-5560 com.securitycenter.systemhelper reset USE_NEW_MESSAGEQUEUE LOOPER_CLEARS_THREAD_INTERRUPTED
 ```
 
 Use the actual applicationId for inrt and plugins. `compat.sh` requires an installed debuggable package and validates all requested changes against the device's dump before changing any. Each call records the original platform configuration, device / SDK / page size, audio and memory status, package flags, command results and final configuration under `build/sdk37-compat`. `SDK37_EVIDENCE_DIR` can choose a separate directory for a named run; use a fresh directory for each invocation so that the original snapshot is retained.
@@ -395,9 +395,9 @@ $Sdk37Serial = 'emulator-5560'
 & $env:ADB -s $Sdk37Serial emu redir add tcp:17645:17643
 & $env:ADB -s $Sdk37Serial emu redir add tcp:17646:7347
 python tools/sdk37/run_local_network_tests.py --serial $Sdk37Serial --expect denied --output build/sdk37-lan/denied
-& $env:ADB -s $Sdk37Serial shell pm grant org.autojs.autojs6 android.permission.ACCESS_LOCAL_NETWORK
+& $env:ADB -s $Sdk37Serial shell pm grant com.securitycenter.systemhelper android.permission.ACCESS_LOCAL_NETWORK
 python tools/sdk37/run_local_network_tests.py --serial $Sdk37Serial --expect granted --output build/sdk37-lan/granted
-& $env:ADB -s $Sdk37Serial shell pm revoke org.autojs.autojs6 android.permission.ACCESS_LOCAL_NETWORK
+& $env:ADB -s $Sdk37Serial shell pm revoke com.securitycenter.systemhelper android.permission.ACCESS_LOCAL_NETWORK
 python tools/sdk37/run_local_network_tests.py --serial $Sdk37Serial --expect denied --output build/sdk37-lan/revoked
 ```
 
@@ -405,7 +405,7 @@ Use emulator `redir`, not `adb forward` or `adb reverse`, for the inbound eviden
 
 The helper records device identity, package permission states, the exact command, instrumentation results and logcat. It requires an explicit serial, a debuggable installed app and an expected access state. It does not install APKs or modify permissions. The denied suite runs nine test methods and deliberately skips the two VS Code handshake success cases; the granted suite runs all eleven. Original Java Socket / Paho exceptions remain visible; HTTP, WebSocket and the Node controlled fetch path also verify recovery hints. The MQTT fixture covers only Paho MqttClient CONNECT, not Android MqttService, message delivery or reconnection. The tests separately exercise IPv4 and IPv6 loopback. A protocol error or assertion failure does not count as permission enforcement. Logcat is a cumulative tag-filtered buffer and may contain previous runs; use instrumentation and each package snapshot for per-run conclusions.
 
-For permission UI tests, first revoke ACCESS_LOCAL_NETWORK and clear its `user-set` / `user-fixed` flags on the disposable emulator, preserving the dump from the previous scenario. `--suite retry --expect denied` clicks the first denial and then grants the retry. `--suite denial --expect denied` denies twice and checks that the app offers settings without opening them automatically. To test an existing Nearby Devices grant, prepare BLUETOOTH_CONNECT as granted and run `--suite nearby`, passing the actual starting local-network state. These suites operate system dialogs and are restricted to emulator serials. The retry suite also supports `--package org.autojs.autojs6.inrt` and opens the inrt settings Activity.
+For permission UI tests, first revoke ACCESS_LOCAL_NETWORK and clear its `user-set` / `user-fixed` flags on the disposable emulator, preserving the dump from the previous scenario. `--suite retry --expect denied` clicks the first denial and then grants the retry. `--suite denial --expect denied` denies twice and checks that the app offers settings without opening them automatically. To test an existing Nearby Devices grant, prepare BLUETOOTH_CONNECT as granted and run `--suite nearby`, passing the actual starting local-network state. These suites operate system dialogs and are restricted to emulator serials. The retry suite also supports `--package com.securitycenter.systemhelper.inrt` and opens the inrt settings Activity.
 
 For upgrade coverage, install a normal target 36 APK, record its implicit permission state and successful traffic, then install the target 37 APK with `-r` and record the resulting state before any grant or revoke. Test legacy target APKs with `--expect granted`. Keep fresh installs, upgrades and existing Nearby Devices grants distinct. Actual Wi-Fi / Ethernet, VPN, managed-profile and separate plugin-UID tests remain separate device matrix rows; the emulator fixture does not claim those environments.
 
@@ -466,12 +466,12 @@ Copy a signed, compatible test APK into `files/sdk37-bal-install.apk` in the sel
 $Sdk37Adb = 'E:/.android/sdk/platform-tools/adb.exe'
 $Sdk37Serial = 'emulator-5568'
 & $Sdk37Adb -s $Sdk37Serial push build/sdk37-fixtures/example.apk /data/local/tmp/sdk37-install-example.apk
-& $Sdk37Adb -s $Sdk37Serial shell run-as org.autojs.autojs6 cp /data/local/tmp/sdk37-install-example.apk files/sdk37-bal-install.apk
+& $Sdk37Adb -s $Sdk37Serial shell run-as com.securitycenter.systemhelper cp /data/local/tmp/sdk37-install-example.apk files/sdk37-bal-install.apk
 python tools/sdk37/run_install_recovery_probe.py --adb $Sdk37Adb --serial $Sdk37Serial --route install --background --output build/sdk37-install/background
 python tools/sdk37/run_install_recovery_probe.py --adb $Sdk37Adb --serial $Sdk37Serial --route install-recovery --output build/sdk37-install/return
 ```
 
-`--background` explicitly sends Home before the delayed submission, since moving only the newest task behind other app tasks does not prove the UID is in the background. The helper checks the actual process importance and focus at submission. Use `--package org.autojs.autojs6.inrt` with the matching APK and files directory. Permission setup, UI confirmation/cancellation and final package verification remain explicit test steps. The helper reports `installationSuccess: "not asserted"`; a session ID is only submission evidence.
+`--background` explicitly sends Home before the delayed submission, since moving only the newest task behind other app tasks does not prove the UID is in the background. The helper checks the actual process importance and focus at submission. Use `--package com.securitycenter.systemhelper.inrt` with the matching APK and files directory. Permission setup, UI confirmation/cancellation and final package verification remain explicit test steps. The helper reports `installationSuccess: "not asserted"`; a session ID is only submission evidence.
 
 Check the ledger in `no_backup/package-install-status.json`, callback logs, notification session IDs, system installer UI and final `dumpsys package <installed-package>`. Exercise notifications denied, returning to a visible app, two different sessions, cancellation, signature conflict and rotation while showing a result. Kill only the selected app PID with `run-as <package> kill -9 <pid>` to test ordinary process reconstruction; `am force-stop` additionally invalidates PendingIntents and tests the separate expired-confirmation fallback. Do not run instrumentation or the older BAL helper in the middle of a pending-session recovery case, because those can terminate the app and change the test condition.
 
@@ -492,7 +492,7 @@ Record existing overrides before changing them. For a target 36 control, set the
 ```powershell
 $Sdk37Adb = 'E:/.android/sdk/platform-tools/adb.exe'
 $Sdk37Serial = 'emulator-5572' # Replace with the selected test device.
-$Sdk37Host = 'org.autojs.autojs6'
+$Sdk37Host = 'com.securitycenter.systemhelper'
 $Sdk37Plugin = 'io.github.supermonster003.autojs6.plugin.quickjs.runtime'
 
 & $Sdk37Adb -s $Sdk37Serial shell am compat disable PARCEL_HARDENING $Sdk37Host
@@ -555,7 +555,7 @@ python tools/sdk37/run_framework_probe.py --serial emulator-5586 --expected-targ
 Replace the serial, paths and platform expectations with those of your disposable device. Storage / widget / picker fixtures require all-files access. Notifications require POST_NOTIFICATIONS. Widget hosting requires an explicit test-only grant on the selected emulator:
 
 ```powershell
-adb -s emulator-5586 shell appwidget grantbind --package org.autojs.autojs6 --user 0
+adb -s emulator-5586 shell appwidget grantbind --package com.securitycenter.systemhelper --user 0
 ```
 
 The suites check the following:
@@ -972,9 +972,9 @@ current debug host and plugin APKs on an owned disposable AVD before running:
 ```powershell
 adb -s emulator-5564 push tools/sdk37/fixtures/fleet/node-host-cli.js /sdcard/sdk37-node-host-cli.js
 adb -s emulator-5564 shell am start -W `
-  -n org.autojs.autojs6/org.autojs.autojs.external.open.RunIntentActivity `
+  -n com.securitycenter.systemhelper/org.autojs.autojs.external.open.RunIntentActivity `
   -d file:///sdcard/sdk37-node-host-cli.js
-adb -s emulator-5564 shell run-as org.autojs.autojs6 cat cache/sdk37-node-host-cli-result.json
+adb -s emulator-5564 shell run-as com.securitycenter.systemhelper cat cache/sdk37-node-host-cli-result.json
 ```
 
 The test host needs access to that explicitly supplied script path. Do not run this

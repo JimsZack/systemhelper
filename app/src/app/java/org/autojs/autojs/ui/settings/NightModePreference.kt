@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.theme.preference.MaterialListPreference
 import org.autojs.autojs.util.StringUtils.key
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class NightModePreference : MaterialListPreference {
 

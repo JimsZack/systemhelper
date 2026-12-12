@@ -13,7 +13,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.accessibility.node.NodeLifecycle
 import org.autojs.autojs.core.accessibility.node.default
 import org.autojs.autojs.core.accessibility.node.release
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.ai.common.api.AiDataLocality
 import org.autojs.plugin.ai.common.api.AiValidation
 import org.autojs.plugin.ai.provider.api.AiTargetInfo

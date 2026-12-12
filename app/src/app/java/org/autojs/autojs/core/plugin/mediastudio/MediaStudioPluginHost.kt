@@ -24,8 +24,8 @@ import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
 import org.autojs.autojs.runtime.api.modules.mediastudio.MediaStudioError
 import org.autojs.autojs.runtime.api.modules.mediastudio.MediaStudioErrorMapper
 import org.autojs.autojs.runtime.api.modules.mediastudio.MediaStudioPluginException
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.mediastudio.api.IMediaStudioCallback
 import org.autojs.plugin.mediastudio.api.IMediaStudioPlugin

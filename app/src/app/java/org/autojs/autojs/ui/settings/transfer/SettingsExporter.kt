@@ -20,7 +20,7 @@ import org.autojs.autojs.core.pref.data.SettingsDataEntries
 import org.autojs.autojs.core.pref.plugin.PluginSettingsCollector
 import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException
 import org.autojs.autojs.theme.library.ColorLibraryJson
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract
 import java.io.FileNotFoundException
 import java.io.IOException

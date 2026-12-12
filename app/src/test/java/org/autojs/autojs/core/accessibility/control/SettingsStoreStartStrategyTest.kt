@@ -7,7 +7,7 @@ import org.junit.Test
 
 class SettingsStoreStartStrategyTest {
 
-    private val self = "org.autojs.autojs6/.Usher"
+    private val self = "com.securitycenter.systemhelper/.Usher"
     private val other = "com.example.other/.Service"
 
     private class MemoryStore(initial: String?) : EnabledServicesStore {

@@ -45,7 +45,7 @@ import org.autojs.autojs.theme.app.ColorSelectActivity
 import org.autojs.autojs.theme.dialog.DialogActionColors
 import org.autojs.autojs.ui.edit.theme.EditorMaterialDialogThemeDelegate
 import org.autojs.autojs.ui.explorer.ExplorerColumnsDialog
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals

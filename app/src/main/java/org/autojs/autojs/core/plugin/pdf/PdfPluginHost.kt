@@ -16,7 +16,7 @@ import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
 import org.autojs.autojs.core.plugin.center.PluginDefaultEnabledPolicy
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.pdf.api.IPdfPlugin
 import org.autojs.plugin.pdf.api.PdfActions

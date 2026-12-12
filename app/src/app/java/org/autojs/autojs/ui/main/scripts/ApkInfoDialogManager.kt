@@ -31,7 +31,7 @@ import org.autojs.autojs.ui.dialog.InfoDialog
 import org.autojs.autojs.ui.dialog.InfoDialogItems
 import org.autojs.autojs.util.DialogUtils.makeSettingsLaunchable
 import org.autojs.autojs.core.plugin.installer.PackageInstallRouter
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.packagearchive.AndroidPackageArchive
 import org.autojs.plugin.packagearchive.AndroidPackageArchiveInspector
 import org.autojs.plugin.packagearchive.AndroidPackageFormat

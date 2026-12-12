@@ -8,9 +8,9 @@ import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
 import org.autojs.autojs.theme.intelligent.IntelligentGroup
 import org.autojs.autojs.theme.intelligent.IntelligentSnapshot
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtColorLibrariesRecyclerViewItemBinding
-import org.autojs.autojs6.databinding.MtColorLibraryRecyclerViewItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtColorLibrariesRecyclerViewItemBinding
+import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 
 /**
  * Rows of the intelligent libraries page: section headers, libraries and an empty hint.

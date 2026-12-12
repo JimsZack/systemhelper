@@ -12,7 +12,7 @@ An entry point passes when the host still has at least one component for it and 
 Run it once with the host before the change to record the host counts it should keep.
 
 Usage:
-  py -3.12 -I tools/inrt-slim/entry_points_check.py -s SERIAL --packaged PACKAGE[,PACKAGE...] [--host org.autojs.autojs6]
+  py -3.12 -I tools/inrt-slim/entry_points_check.py -s SERIAL --packaged PACKAGE[,PACKAGE...] [--host com.securitycenter.systemhelper]
 
 zh-CN: 宿主与打包应用的系统入口 (docs/inrt-slim/ROADMAP.md P1.1). 向包管理器 (与小组件服务) 查询哪些组件响应 P1.1 移到 app 风味的入口,
 每个入口输出一行 PASS / FAIL, 带宿主组件数与查到的打包应用: 小组件 (`dumpsys appwidget` 的提供者与 APPWIDGET_UPDATE 接收器),
@@ -66,7 +66,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("-s", "--serial", required=True)
     parser.add_argument("--packaged", required=True, help="comma separated package names of packaged apps")
-    parser.add_argument("--host", default="org.autojs.autojs6")
+    parser.add_argument("--host", default="com.securitycenter.systemhelper")
     args = parser.parse_args()
     packaged = [p for p in args.packaged.split(",") if p]
     missing = [p for p in packaged if f"package:{p}" not in shell(args.serial, f"pm list packages {p}").split()]

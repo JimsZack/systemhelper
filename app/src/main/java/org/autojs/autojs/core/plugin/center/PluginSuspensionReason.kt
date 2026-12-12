@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Why Plugin Center suspended a plugin ([PluginEnableSuspension]): the code and message of the failure that switched it

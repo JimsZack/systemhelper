@@ -57,7 +57,7 @@ import org.autojs.autojs.ui.wizard.permission.PermissionWizardDialog
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardStates
 import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 import java.util.concurrent.atomic.AtomicBoolean

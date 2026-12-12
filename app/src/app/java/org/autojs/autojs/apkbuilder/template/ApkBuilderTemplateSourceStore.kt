@@ -2,7 +2,7 @@ package org.autojs.autojs.apkbuilder.template
 
 import android.content.Context
 import androidx.preference.PreferenceManager
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.impl.ApkBuilderTemplateMetadata
 
 object ApkBuilderTemplateSourceStore {

@@ -22,7 +22,7 @@ import org.autojs.autojs.core.plugin.pdf.PdfPluginHost
 import org.autojs.autojs.core.plugin.pdf.PdfProgress
 import org.autojs.autojs.core.plugin.pdf.PdfViewerClient
 import org.autojs.autojs.core.plugin.pdf.PdfViewerSink
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.pdf.api.PdfContract
 import org.autojs.plugin.pdf.api.PdfErrorCodes
 import org.autojs.plugin.pdf.api.PdfOps

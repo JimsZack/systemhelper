@@ -9,7 +9,7 @@
 // 列表; "after" 阶段在新版本上比较. 样例键与探针键由 "after" 阶段删除, 已有的值只读不改.
 
 var Pref = org.autojs.autojs.core.pref.Pref.INSTANCE;
-var R = org.autojs.autojs6.R;
+var R = com.securitycenter.systemhelper.R;
 var MARK = 'AJ6SET';
 var PROBE = 'key_$_settings_probe_list';
 var PROBE_NEW = 'key_$_settings_probe_list_new';

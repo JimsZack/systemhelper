@@ -5,7 +5,7 @@ import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.EditorKeyboardKeys
 import org.autojs.autojs.util.LocaleUtils
 import org.autojs.autojs.util.StringUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.concurrent.ConcurrentHashMap

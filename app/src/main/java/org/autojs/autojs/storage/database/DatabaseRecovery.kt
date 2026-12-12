@@ -11,8 +11,8 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import org.autojs.autojs.external.foreground.AppForegroundService
 import org.autojs.autojs.util.ForegroundServiceUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.RandomAccessFile
 import java.text.SimpleDateFormat
@@ -246,7 +246,7 @@ object DatabaseRecovery {
                 else -> context.getString(R.string.database_recovery_notification_content, file.name, backup.file.name, backup.version)
             }
             val notification = NotificationCompat.Builder(context, ForegroundServiceUtils.getChannelId(AppForegroundService::class.java))
-                .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
                 .setContentTitle(context.getString(R.string.database_recovery_notification_title))
                 .setContentText(content)
                 .setStyle(NotificationCompat.BigTextStyle().bigText(content))

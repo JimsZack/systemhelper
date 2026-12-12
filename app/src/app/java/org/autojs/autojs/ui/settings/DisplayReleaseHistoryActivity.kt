@@ -41,8 +41,8 @@ import org.autojs.autojs.util.ProcessLogger
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
 import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityDisplayReleaseHistoryBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityDisplayReleaseHistoryBinding
 
 class DisplayReleaseHistoryActivity : BaseActivity() {
 
@@ -101,8 +101,11 @@ class DisplayReleaseHistoryActivity : BaseActivity() {
             val language = getPrefLanguageOrNull() ?: Language.EN
             val languageTag = language.getLocalCompatibleLanguageTag()
             val urlSuffix = "app/src/main/assets-app/doc/CHANGELOG-$languageTag.md"
-            val urlRaw = "https://raw.githubusercontent.com/SuperMonster003/AutoJs6/master/$urlSuffix"
-            val urlBlob = "https://github.com/SuperMonster003/AutoJs6/blob/master/$urlSuffix"
+            val githubOwner = getString(R.string.github_repository_owner)
+            val githubRepo = getString(R.string.github_repository_name)
+            val githubBranch = getString(R.string.github_repository_branch)
+            val urlRaw = "https://raw.githubusercontent.com/$githubOwner/$githubRepo/$githubBranch/$urlSuffix"
+            val urlBlob = "https://github.com/$githubOwner/$githubRepo/blob/$githubBranch/$urlSuffix"
 
             val localItems = withContext(Dispatchers.IO) {
                 ReleaseHistoryRepository.readBestLocalSample(

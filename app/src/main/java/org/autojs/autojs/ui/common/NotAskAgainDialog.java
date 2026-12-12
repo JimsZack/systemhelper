@@ -8,7 +8,7 @@ import com.afollestad.materialdialogs.MaterialDialog;
 import org.autojs.autojs.core.pref.StateKey;
 import org.autojs.autojs.core.pref.keys.DialogStateKeys;
 import org.autojs.autojs.util.MD5Utils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 /**
  * Created by Stardust on Jan 30, 2017.

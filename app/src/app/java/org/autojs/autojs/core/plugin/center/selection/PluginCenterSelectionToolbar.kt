@@ -28,9 +28,9 @@ import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.DisplayUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginCenterSelectionActionBinding
-import org.autojs.autojs6.databinding.PluginCenterSelectionToolbarBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginCenterSelectionActionBinding
+import com.securitycenter.systemhelper.databinding.PluginCenterSelectionToolbarBinding
 import kotlin.math.roundToInt
 
 /**

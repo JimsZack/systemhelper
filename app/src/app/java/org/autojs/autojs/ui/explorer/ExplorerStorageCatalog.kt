@@ -7,7 +7,7 @@ import android.os.StatFs
 import android.os.storage.StorageManager
 import android.os.storage.StorageVolume
 import androidx.annotation.WorkerThread
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import kotlin.math.roundToInt
 

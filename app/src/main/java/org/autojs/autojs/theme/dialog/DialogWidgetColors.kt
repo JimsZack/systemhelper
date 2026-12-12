@@ -16,7 +16,7 @@ import com.afollestad.materialdialogs.internal.MDTintHelper
 import com.google.android.material.textfield.TextInputLayout
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The color of the controls of dialogs which were given none (docs/multi-column/ROADMAP.md P13): check boxes, choices,

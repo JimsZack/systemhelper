@@ -41,7 +41,7 @@ import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
 import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.FileNotFoundException
 import java.util.concurrent.TimeUnit
@@ -363,8 +363,8 @@ object IntentUtils {
     object App {
 
         /**
-         * An activity with work to do before [exit], such as the main page of AutoJs6 stopping its services (inrt-slim P4.2).
-         * zh-CN: 在 [exit] 之前有工作要做的活动, 例如 AutoJs6 主页面要停止其服务 (inrt-slim P4.2).
+         * An activity with work to do before [exit], such as the main page of SystemHelper stopping its services (inrt-slim P4.2).
+         * zh-CN: 在 [exit] 之前有工作要做的活动, 例如 SystemHelper 主页面要停止其服务 (inrt-slim P4.2).
          */
         fun interface ExitPreparation {
             fun beforeExit()
@@ -376,7 +376,7 @@ object IntentUtils {
         @JvmOverloads
         fun restart(context: Context, beforeExit: (() -> Unit)? = null, scriptsAfterRestart: List<String>? = null) {
             val launchIntent = getLaunchIntent(context)
-                ?: throw RuntimeException("Failed to create launch intent for AutoJs6")
+                ?: throw RuntimeException("Failed to create launch intent for SystemHelper")
 
             if (context is AppCompatActivity && GeneralKeys.isQuickRestartEnabled) {
                 // When clicking the "Restart" button in the main drawer,
@@ -491,8 +491,8 @@ object IntentUtils {
         }
 
         private fun finishAllAppTasksSafely(context: Context) {
-            // Use AppTask API to remove all task stacks of the current application (AutoJs6).
-            // zh-CN: 使用 AppTask API 移除当前应用 (AutoJs6) 的所有任务栈.
+            // Use AppTask API to remove all task stacks of the current application (SystemHelper).
+            // zh-CN: 使用 AppTask API 移除当前应用 (SystemHelper) 的所有任务栈.
             runCatching {
                 val am = context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
                 am.appTasks?.forEach { it.runCatching { finishAndRemoveTask() } }

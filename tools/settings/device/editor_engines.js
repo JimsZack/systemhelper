@@ -56,7 +56,7 @@ if (typeof AJ6_RESTORE !== 'undefined') {
     K.EDITOR_TEXT_SIZE.remove(true);
     try {
         var sizes = onMain(function () {
-            var themed = new android.view.ContextThemeWrapper(context, org.autojs.autojs6.R.style.AppTheme);
+            var themed = new android.view.ContextThemeWrapper(context, com.securitycenter.systemhelper.R.style.AppTheme);
             var native = new org.autojs.autojs.ui.edit.editor.CodeEditor(themed);
             var sp2px = context.getResources().getDisplayMetrics().scaledDensity;
             return [native.getLastTextSize(), Math.round(native.getCodeEditText().getTextSize() / sp2px)];

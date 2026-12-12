@@ -29,7 +29,7 @@ import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
 import org.autojs.autojs.runtime.api.modules.alarms.AlarmError
 import org.autojs.autojs.runtime.api.modules.alarms.AlarmErrorMapper
 import org.autojs.autojs.runtime.api.modules.alarms.AlarmPluginException
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.alarm.api.AlarmBundles
 import org.autojs.plugin.alarm.api.AlarmCapabilityKeys
 import org.autojs.plugin.alarm.api.AlarmContract

@@ -15,7 +15,7 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.util.LocaleUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Test

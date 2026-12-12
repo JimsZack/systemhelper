@@ -6,9 +6,9 @@ import java.util.IdentityHashMap
 import java.util.concurrent.atomic.AtomicLong
 
 /**
- * A tunnel frame between AutoJs6 and 3-Probe Debugger, free of Android types (the Bundle of `sendTunnelFrame` /
+ * A tunnel frame between SystemHelper and 3-Probe Debugger, free of Android types (the Bundle of `sendTunnelFrame` /
  * `onTunnelFrame` is built and read in `DebugAdapterOwner`); the keys are `DebugAdapterContract.KEY_TUNNEL_*`.
- * zh-CN: AutoJs6 与 3-Probe Debugger 之间的隧道帧, 不含 Android 类型 (`sendTunnelFrame` / `onTunnelFrame` 的 Bundle 在 `DebugAdapterOwner`
+ * zh-CN: SystemHelper 与 3-Probe Debugger 之间的隧道帧, 不含 Android 类型 (`sendTunnelFrame` / `onTunnelFrame` 的 Bundle 在 `DebugAdapterOwner`
  * 中构造与读取); 键为 `DebugAdapterContract.KEY_TUNNEL_*`.
  */
 data class DebugTunnelFrame(
@@ -38,7 +38,7 @@ data class DevDapFrame(
 
 /**
  * The development connection tunnels of 3-Probe Debugger (ROADMAP P2.4, T105): each development connection carries at
- * most one tunnel, that is one DAP session of the plugin. AutoJs6 picks the tunnel id, cuts the messages of the
+ * most one tunnel, that is one DAP session of the plugin. SystemHelper picks the tunnel id, cuts the messages of the
  * connection into parts of at most [PART_BYTES] of UTF-8 for the plugin (Q103) and joins the plugin's parts into whole
  * messages for the connection. A connection that goes away closes its tunnel in the plugin; a listener that stops, a
  * failed send or a too large message closes the tunnel towards the connection with an error code.
@@ -47,7 +47,7 @@ data class DevDapFrame(
  * the frame (the plugin side sends from one worker thread in order), so the order of the frames of one tunnel is the
  * order they were accepted here.
  *
- * zh-CN: 3-Probe Debugger 的开发连接隧道 (ROADMAP P2.4, T105): 每条开发连接至多承载一条隧道, 即插件的一个 DAP 会话. AutoJs6 选定隧道 id,
+ * zh-CN: 3-Probe Debugger 的开发连接隧道 (ROADMAP P2.4, T105): 每条开发连接至多承载一条隧道, 即插件的一个 DAP 会话. SystemHelper 选定隧道 id,
  * 把连接发来的消息切成至多 [PART_BYTES] UTF-8 的分片发给插件 (Q103), 把插件的分片拼成完整消息发给连接. 连接离开时在插件中关闭其隧道;
  * 监听停止, 发送失败或消息过大时向连接关闭隧道并附错误码. 帧在持有登记表锁时交给 [PluginSide.send] 与 [Peer.writeDapFrame], 两者都只能排队
  * (插件一侧由一个工作线程按序发送), 因此同一隧道的帧顺序就是在这里被接受的顺序.
@@ -266,7 +266,7 @@ class DevDebugTunnels(
             return address.hostAddress
         }
 
-        const val MESSAGE_NOT_RUNNING = "the debug service of 3-Probe Debugger is not running; start it with the debug.start request or the switch in the AutoJs6 drawer"
+        const val MESSAGE_NOT_RUNNING = "the debug service of 3-Probe Debugger is not running; start it with the debug.start request or the switch in the SystemHelper drawer"
         const val MESSAGE_STOPPED = "the debug service of 3-Probe Debugger stopped"
         const val MESSAGE_NOT_OPEN = "this development connection has no open debug tunnel"
         const val MESSAGE_TOO_LARGE = "a DAP message is larger than 16 MiB"

@@ -14,8 +14,8 @@ import androidx.fragment.app.DialogFragment
 import org.autojs.autojs.apkbuilder.keystore.AESUtils
 import org.autojs.autojs.apkbuilder.keystore.KeyStore
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogVerifyKeyStoreBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogVerifyKeyStoreBinding
 
 open class VerifyKeyStoreDialog(
     private val callback: Callback,

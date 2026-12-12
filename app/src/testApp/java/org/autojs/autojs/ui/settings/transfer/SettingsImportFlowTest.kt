@@ -47,7 +47,7 @@ import java.io.ByteArrayOutputStream
  */
 class SettingsImportFlowTest : DomainKeysTestBase() {
 
-    private val host = SettingsArchiveManifest.Host("org.autojs.autojs6.other", 5460, "6.8.0")
+    private val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper.other", 5460, "6.8.0")
 
     private val device = SettingsArchiveManifest.Device("XQ-DQ72", 33)
 
@@ -115,7 +115,7 @@ class SettingsImportFlowTest : DomainKeysTestBase() {
         }
         CredentialKeys.GITHUB_TOKEN.set("token of this device")
         val reader = SettingsArchiveReader({ ByteArrayInputStream(exported) }, key = KEY)
-        val inspection = SettingsImporter.inspect(reader, "autojs6-settings-20261022-100000.zip", "org.autojs.autojs6")
+        val inspection = SettingsImporter.inspect(reader, "autojs6-settings-20261022-100000.zip", "com.securitycenter.systemhelper")
         assertEquals(setOf(SettingsArchiveManifest.Warning.OTHER_HOST_PACKAGE), inspection.warnings)
         assertEquals(listOf("credentials"), inspection.locked)
         assertEquals(listOf("future_category"), inspection.unknown)
@@ -164,7 +164,7 @@ class SettingsImportFlowTest : DomainKeysTestBase() {
             SettingsArchiveWriter.write(it, captured, "2026-10-22T10:00:00+08:00", host, device, listOf(shortcuts, colors))
         }.toByteArray()
         val reader = SettingsArchiveReader({ ByteArrayInputStream(exported) }, key = KEY)
-        val inspection = SettingsImporter.inspect(reader, "a.zip", "org.autojs.autojs6.other")
+        val inspection = SettingsImporter.inspect(reader, "a.zip", "com.securitycenter.systemhelper.other")
         assertEquals(listOf("appearance", "data_shortcuts", "data_color_library"), inspection.choices.map { it.category.id })
         assertEquals(listOf(2, 2), inspection.choices.drop(1).map { it.entries })
         val selected = listOf("appearance", "data_shortcuts", "data_color_library")

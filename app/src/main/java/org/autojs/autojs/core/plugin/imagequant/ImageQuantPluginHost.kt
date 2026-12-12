@@ -20,8 +20,8 @@ import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.runtime.api.PngQuantBridge
 import org.autojs.autojs.util.AndroidUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract
 import java.io.File
 
@@ -606,7 +606,7 @@ object ImageQuantPluginHost {
                 "Image Quantization runtime does not support resource control API version " +
                         ImageQuantPluginContract.RESOURCE_CONTROL_API_VERSION
             ImageQuantPluginLoadError.PLUGIN_CHANGED_RESTART_REQUIRED ->
-                "Image Quantization plugin changed while its native runtime was loaded; restart AutoJs6 before using it again"
+                "Image Quantization plugin changed while its native runtime was loaded; restart SystemHelper before using it again"
             else -> "Image Quantization plugin is incompatible or its native runtime is unavailable ($code)"
         }
         val error = ImageQuantPluginLoadException(code, message)

@@ -25,8 +25,8 @@ import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.Protection
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogExplorerPdfSearchableBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogExplorerPdfSearchableBinding
 import org.junit.After
 import org.junit.Assert.assertTrue
 import org.junit.Before

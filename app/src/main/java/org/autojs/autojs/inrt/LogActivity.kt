@@ -10,8 +10,8 @@ import org.autojs.autojs.inrt.launch.GlobalProjectLauncher
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityMainInrtBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityMainInrtBinding
 
 class LogActivity : BaseActivity() {
 

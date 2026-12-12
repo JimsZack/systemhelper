@@ -21,7 +21,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.ScriptSource
 import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ContextFactory
 import java.io.File
 import java.util.concurrent.ScheduledFuture

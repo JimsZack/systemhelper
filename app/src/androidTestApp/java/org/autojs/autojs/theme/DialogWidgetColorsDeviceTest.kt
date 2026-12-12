@@ -63,7 +63,7 @@ import org.autojs.autojs.ui.explorer.ExplorerColumnsDialog
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.assertEquals

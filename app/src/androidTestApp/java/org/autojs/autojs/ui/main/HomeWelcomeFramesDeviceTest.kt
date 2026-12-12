@@ -11,7 +11,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.util.concurrent.atomic.AtomicInteger

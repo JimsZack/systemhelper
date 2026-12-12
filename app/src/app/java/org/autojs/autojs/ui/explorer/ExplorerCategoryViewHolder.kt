@@ -17,8 +17,8 @@ import org.autojs.autojs.ui.viewmodel.ExplorerItemManager.Companion.SORT_TYPE_SI
 import org.autojs.autojs.ui.viewmodel.ExplorerItemManager.Companion.SORT_TYPE_TYPE
 import org.autojs.autojs.ui.widget.BindableViewHolder
 import org.autojs.autojs.util.ViewUtils.setForceShowIconCompat
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ExplorerCategoryBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ExplorerCategoryBinding
 
 internal interface ExplorerCategoryViewHost {
     val context: Context

@@ -12,8 +12,8 @@ import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.batchrename.api.BatchRenamePluginActions
 import org.autojs.plugin.batchrename.api.BatchRenamePluginIds
 import java.util.concurrent.atomic.AtomicBoolean

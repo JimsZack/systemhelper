@@ -18,7 +18,7 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Collections
 import kotlin.math.max
 import kotlin.math.min

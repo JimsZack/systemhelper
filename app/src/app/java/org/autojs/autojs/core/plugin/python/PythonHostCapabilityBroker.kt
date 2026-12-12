@@ -40,7 +40,7 @@ import org.autojs.autojs.script.PythonProjectSource
 import org.autojs.autojs.script.PythonScriptSource
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.IPythonHostCapabilityBroker
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract
 import java.io.File
@@ -762,7 +762,7 @@ internal class AndroidPythonHostCapabilityActions(
             }
         }
         val notification = NotificationCompat.Builder(appContext, PythonHostNoticePolicy.CHANNEL_ID)
-            .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+            .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
             .setContentTitle("AutoJs6 Python")
             .setContentText(text)
             .setStyle(NotificationCompat.BigTextStyle().bigText(text))

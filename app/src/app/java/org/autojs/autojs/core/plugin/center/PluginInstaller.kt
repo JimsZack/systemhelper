@@ -33,7 +33,7 @@ import org.autojs.autojs.util.FileUtils.toCacheFile
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.SnackExceptionHolder
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL

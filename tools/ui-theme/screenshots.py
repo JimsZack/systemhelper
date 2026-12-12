@@ -54,7 +54,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PAGES_FILE = HERE / "pages.json"
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 TEST = f"{HOST}.test"
 RUNNER = f"{TEST}/androidx.test.runner.AndroidJUnitRunner"
 TEST_CLASS = "org.autojs.autojs.ui.theme.UiThemeScreenshotDeviceTest"

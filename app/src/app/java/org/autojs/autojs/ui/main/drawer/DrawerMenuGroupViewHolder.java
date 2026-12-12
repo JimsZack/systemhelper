@@ -5,7 +5,7 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.appcompat.widget.TooltipCompat;
 import org.autojs.autojs.ui.widget.BindableViewHolder;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 /**
  * Created by Stardust on Dec 10, 2017.

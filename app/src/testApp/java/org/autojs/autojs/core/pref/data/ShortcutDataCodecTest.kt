@@ -42,7 +42,7 @@ class ShortcutDataCodecTest {
             ),
             ShortcutBackupEntry("copy-2", "Settings", "AutoJs6 settings", "settings", icon = null, status = ShortcutBackupEntry.Status.MISSING),
         ),
-        markerToken = "generation", launcher = "home/Launcher", activity = "org.autojs.autojs6/.Main",
+        markerToken = "generation", launcher = "home/Launcher", activity = "com.securitycenter.systemhelper/.Main",
     )
 
     @Test
@@ -133,7 +133,7 @@ class ShortcutDataCodecTest {
         /** 2026-10-20T15:30:00+08:00, an even second (the DOS time of a ZIP entry has a resolution of 2 seconds). */
         private const val TIME = 1_792_481_400_000L
 
-        private val HOST = SettingsArchiveManifest.Host("org.autojs.autojs6", 5781, "6.8.0")
+        private val HOST = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5781, "6.8.0")
 
         private val DEVICE = SettingsArchiveManifest.Device("XQ-DQ72", 33)
     }

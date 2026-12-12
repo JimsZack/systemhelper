@@ -22,8 +22,8 @@ import org.autojs.autojs.util.DialogUtils.toggleContentViewByItems
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 
 class PluginCenterSettingsFragment : PreferenceFragmentCompat() {
 

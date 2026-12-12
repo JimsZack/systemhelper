@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.dex
 import android.content.Context
 import android.os.Build
 import android.os.Looper
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompileRequest
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract
 import java.io.Closeable

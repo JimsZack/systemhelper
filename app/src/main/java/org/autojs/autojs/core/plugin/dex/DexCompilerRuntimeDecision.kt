@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.dex
 
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.Closeable
 import java.io.File
 import java.util.concurrent.atomic.AtomicBoolean

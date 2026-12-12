@@ -22,7 +22,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.widget.CompoundButtonCompat
 import com.afollestad.materialdialogs.internal.MDButton
 import com.google.android.material.textfield.TextInputLayout
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 import java.util.WeakHashMap
 

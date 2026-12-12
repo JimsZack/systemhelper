@@ -24,10 +24,10 @@ import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPluginAboutBinding
-import org.autojs.autojs6.databinding.ItemPluginAboutDeveloperBinding
-import org.autojs.autojs6.databinding.ItemPluginAboutFunctionButtonBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPluginAboutBinding
+import com.securitycenter.systemhelper.databinding.ItemPluginAboutDeveloperBinding
+import com.securitycenter.systemhelper.databinding.ItemPluginAboutFunctionButtonBinding
 
 /**
  * "About plugin and developer" (plugin-center P16.5, D34): a short about page after the about page of AutoJs6. The plugin's

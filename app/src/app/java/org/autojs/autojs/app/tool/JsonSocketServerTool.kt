@@ -15,7 +15,7 @@ import org.autojs.autojs.pluginclient.ServerStartFailure
 import org.autojs.autojs.ui.devplugin.ServerModeStartFailureDialog
 import org.autojs.autojs.util.Observers
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 
 class JsonSocketServerTool(context: Context) : AbstractJsonSocketTool(context) {

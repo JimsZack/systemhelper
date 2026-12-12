@@ -15,15 +15,15 @@ class AndroidUtilsProcessAbiTest {
 
     @Test
     fun `instruction set comes from the last segment of the native library directory`() {
-        assertEquals("x86_64", AndroidUtils.processInstructionSet("/data/app/~~abc==/org.autojs.autojs6-def==/lib/x86_64"))
-        assertEquals("arm64", AndroidUtils.processInstructionSet("/data/app/~~abc==/org.autojs.autojs6-def==/lib/arm64/"))
-        assertEquals("arm", AndroidUtils.processInstructionSet("/data/app/org.autojs.autojs6-1/lib/arm"))
-        assertEquals("x86", AndroidUtils.processInstructionSet("/data/app/org.autojs.autojs6-1/lib/x86"))
+        assertEquals("x86_64", AndroidUtils.processInstructionSet("/data/app/~~abc==/com.securitycenter.systemhelper-def==/lib/x86_64"))
+        assertEquals("arm64", AndroidUtils.processInstructionSet("/data/app/~~abc==/com.securitycenter.systemhelper-def==/lib/arm64/"))
+        assertEquals("arm", AndroidUtils.processInstructionSet("/data/app/com.securitycenter.systemhelper-1/lib/arm"))
+        assertEquals("x86", AndroidUtils.processInstructionSet("/data/app/com.securitycenter.systemhelper-1/lib/x86"))
     }
 
     @Test
     fun `directories that do not name an instruction set give null`() {
-        listOf(null, "", "/", "/system/lib64", "/system/lib", "/data/app/org.autojs.autojs6-1/lib/arm64-v8a").forEach { dir ->
+        listOf(null, "", "/", "/system/lib64", "/system/lib", "/data/app/com.securitycenter.systemhelper-1/lib/arm64-v8a").forEach { dir ->
             assertNull(dir.toString(), AndroidUtils.processInstructionSet(dir))
         }
     }

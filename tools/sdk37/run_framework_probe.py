@@ -17,7 +17,7 @@ import xml.etree.ElementTree as ET
 
 from physical_device import Device, snapshot, utc_now, write_json
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 ROWS = {
     "storage": {"files", "explorer", "volumes", "history", "trash", "media", "mediaTrash", "contacts", "permissionEntry"},
     "widgets": {"widgetMappings", "widgetFirstClick", "widgetUpdateClick", "widgetLargeIcon", "widgetLargeBitmap"},

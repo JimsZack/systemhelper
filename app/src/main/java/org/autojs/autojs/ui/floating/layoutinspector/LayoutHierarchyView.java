@@ -30,7 +30,7 @@ import org.autojs.autojs.core.accessibility.NodeInfo;
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView;
 import org.autojs.autojs.util.ColorUtils;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.util.ArrayList;
 import java.util.Collections;

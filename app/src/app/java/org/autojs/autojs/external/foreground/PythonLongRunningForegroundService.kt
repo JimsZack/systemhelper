@@ -16,7 +16,7 @@ import android.util.Log
 import androidx.core.app.NotificationCompat
 import org.autojs.autojs.core.plugin.python.PythonLongRunningExecutionRegistry
 import org.autojs.autojs.HostUi
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Host-owned foreground lifetime for an explicitly admitted long-running Python project. */
 class PythonLongRunningForegroundService : Service() {
@@ -113,7 +113,7 @@ class PythonLongRunningForegroundService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
         val builder = NotificationCompat.Builder(this, CHANNEL_ID)
-            .setSmallIcon(R.drawable.autojs6_status_bar_icon)
+            .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
             .setContentTitle(title)
             .setContentText(content)
             .setContentIntent(contentIntent)

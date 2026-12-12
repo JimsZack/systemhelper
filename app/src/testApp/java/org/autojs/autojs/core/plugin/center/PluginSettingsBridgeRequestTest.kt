@@ -23,8 +23,8 @@ class PluginSettingsBridgeRequestTest {
 
     @Test
     fun theContractLiteralsAreFrozen() {
-        assertEquals("org.autojs.autojs6.action.PLUGIN_SETTINGS", AutoJs6PluginSettingsPageContract.ACTION_PLUGIN_SETTINGS)
-        assertEquals("org.autojs.autojs6", AutoJs6PluginSettingsPageContract.HOST_PACKAGE_NAME)
+        assertEquals("com.securitycenter.systemhelper.action.PLUGIN_SETTINGS", AutoJs6PluginSettingsPageContract.ACTION_PLUGIN_SETTINGS)
+        assertEquals("com.securitycenter.systemhelper", AutoJs6PluginSettingsPageContract.HOST_PACKAGE_NAME)
         assertEquals("org.autojs.permission.PLUGIN", AutoJs6PluginSettingsPageContract.PLUGIN_PERMISSION)
         assertEquals("packageName", AutoJs6PluginSettingsPageContract.EXTRA_PACKAGE_NAME)
         assertEquals("error", AutoJs6PluginSettingsPageContract.EXTRA_ERROR)
@@ -50,15 +50,15 @@ class PluginSettingsBridgeRequestTest {
             "",
             " ",
             "pinyin",
-            "org.autojs.autojs6/org.autojs.autojs.ui.main.MainActivity",
-            "org.autojs.autojs6/.ui.main.MainActivity",
+            "com.securitycenter.systemhelper/org.autojs.autojs.ui.main.MainActivity",
+            "com.securitycenter.systemhelper/.ui.main.MainActivity",
             "org.autojs.plugin.mcp.server ",
             "org..autojs",
             ".org.autojs",
             "org.autojs.",
             "org.1autojs",
-            "intent:#Intent;component=org.autojs.autojs6/.Main;end",
-            "content://org.autojs.autojs6.plugin.settings",
+            "intent:#Intent;component=com.securitycenter.systemhelper/.Main;end",
+            "content://com.securitycenter.systemhelper.plugin.settings",
             "a." + "b".repeat(254),
         ).forEach { assertNull(it.toString(), PluginSettingsBridgeRequest.packageNameOf(it)) }
     }

@@ -66,7 +66,7 @@ import time
 import uuid
 from pathlib import Path
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 RUN_INTENT = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
 REMOTE = "/sdcard/Download/autojs6-xlsx-runtimes-check"
 DATA = f"{REMOTE}/data"

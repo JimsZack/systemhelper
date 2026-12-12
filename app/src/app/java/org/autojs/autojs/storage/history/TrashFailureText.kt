@@ -1,7 +1,7 @@
 package org.autojs.autojs.storage.history
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.zip.ZipException
 
 /**

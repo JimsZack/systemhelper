@@ -6,7 +6,7 @@ import org.autojs.autojs.inrt.LogActivity
 import org.autojs.autojs.inrt.SettingsActivity
 import org.autojs.autojs.runtime.api.AppUtils.Companion.ActivityShortForm
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Pages behind the activity short forms of app.startActivity, app.startDualActivity and the `intent` option of notices

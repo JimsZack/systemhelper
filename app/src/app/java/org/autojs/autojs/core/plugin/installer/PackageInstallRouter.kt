@@ -21,7 +21,7 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.external.fileprovider.AppFileProvider
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.installer.api.InstallerContract
 import org.autojs.plugin.installer.api.InstallerErrorCodes
 import java.io.File

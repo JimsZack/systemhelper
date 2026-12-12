@@ -22,9 +22,9 @@ import org.autojs.autojs.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginInstallWizardHeaderItemBinding
-import org.autojs.autojs6.databinding.PluginInstallWizardPluginItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginInstallWizardHeaderItemBinding
+import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding
 
 /**
  * Category headers plus checkable plugin rows. Every plugin shows a check box independently

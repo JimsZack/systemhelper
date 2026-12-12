@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.automator.pick
 
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.Undefined

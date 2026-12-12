@@ -3,7 +3,7 @@ package org.autojs.autojs.apkbuilder.template
 import android.content.Context
 import android.os.Bundle
 import android.util.Log
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuildResultExtraKeys
 
 /**

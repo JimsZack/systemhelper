@@ -12,7 +12,7 @@ import org.autojs.autojs.runtime.api.modules.global.GlobalValues.isNullish
 import org.autojs.autojs.runtime.api.modules.tasks.TaskArgs
 import org.autojs.autojs.runtime.api.modules.tasks.WorkManager
 import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.NativeObject
 

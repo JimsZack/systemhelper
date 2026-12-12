@@ -17,7 +17,7 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFont
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Code editor settings (docs/settings/ROADMAP.md P2.3, appendix A.1 `editor_*`), the eight categories of the code

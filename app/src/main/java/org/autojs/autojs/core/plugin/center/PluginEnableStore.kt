@@ -5,7 +5,7 @@ import org.autojs.autojs.core.pref.keys.NamedStores
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.set
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Enable and suspension state per plugin in the named store `plugin_center_enable_state`, the key families

@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.greenrobot.eventbus.EventBus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

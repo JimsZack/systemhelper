@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.ui
 
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.autojs.util.RhinoUtils
 import org.junit.After
 import org.junit.Assert.assertEquals

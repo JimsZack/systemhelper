@@ -70,7 +70,7 @@ class AndroidVectorDrawableDeviceTest {
                 val maxDiffering = width * height / if (strict) 100 else 20
                 val maxMean = if (strict) 3.0 else 6.0
                 if (differing > maxDiffering || mean > maxMean) {
-                    // Kept for a look: run-as org.autojs.autojs6 ls files/vector-diff
+                    // Kept for a look: run-as com.securitycenter.systemhelper ls files/vector-diff
                     val out = File(context.filesDir, "vector-diff").apply { mkdirs() }
                     File(out, "$name-${width}x$height-platform.png").outputStream().use { expected.compress(Bitmap.CompressFormat.PNG, 100, it) }
                     File(out, "$name-${width}x$height-host.png").outputStream().use { actual.compress(Bitmap.CompressFormat.PNG, 100, it) }

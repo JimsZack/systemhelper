@@ -45,7 +45,7 @@ import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.RootUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Locale
 import java.util.concurrent.TimeUnit
 import kotlin.math.roundToInt

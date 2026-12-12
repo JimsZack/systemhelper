@@ -36,7 +36,7 @@ class SettingsDeviceKey private constructor(private val bytes: ByteArray) {
 
         private const val LENGTH = 32
 
-        private val SALT = "org.autojs.autojs6/settings-archive/device-key/v1".toByteArray(Charsets.UTF_8)
+        private val SALT = "com.securitycenter.systemhelper/settings-archive/device-key/v1".toByteArray(Charsets.UTF_8)
 
         private val INFO = "credentials".toByteArray(Charsets.UTF_8)
 

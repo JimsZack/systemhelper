@@ -23,7 +23,7 @@ def main():
         parser.error('--soak-ms must be between 1000 and 300000')
     args.output.mkdir(parents=True, exist_ok=False)
     prefix = [args.adb, '-s', args.serial]
-    package = 'org.autojs.autojs6'
+    package = 'com.securitycenter.systemhelper'
     service = package + '/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
 
     def adb(*command, check=True):

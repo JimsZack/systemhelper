@@ -13,8 +13,8 @@ import org.autojs.autojs.core.plugin.batchrename.BatchRenameEntryState
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalEntry
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalRecord
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameSource
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ItemTrashBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ItemTrashBinding
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

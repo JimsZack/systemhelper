@@ -116,7 +116,7 @@
             android:name="org.autojs.autojs.launcher.TransparentBackgroundIconAlias"
             android:enabled="false"
             android:exported="true"
-            android:icon="@drawable/autojs6_material"
+            android:icon="@mipmap/ic_launcher"
             android:targetActivity="org.autojs.autojs.ui.splash.SplashActivity">
 
             <intent-filter>
@@ -531,7 +531,7 @@
             android:theme="@style/AppTheme.Settings">
 
             <intent-filter>
-                <action android:name="org.autojs.autojs6.action.RENAME_HISTORY" />
+                <action android:name="com.securitycenter.systemhelper.action.RENAME_HISTORY" />
 
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
@@ -620,7 +620,7 @@
             android:permission="org.autojs.permission.PLUGIN">
 
             <intent-filter>
-                <action android:name="org.autojs.autojs6.action.MAIL_TRIGGER" />
+                <action android:name="com.securitycenter.systemhelper.action.MAIL_TRIGGER" />
             </intent-filter>
         </receiver>
 
@@ -635,7 +635,7 @@
             android:permission="org.autojs.permission.PLUGIN">
 
             <intent-filter>
-                <action android:name="org.autojs.autojs6.action.ALARM_TRIGGER" />
+                <action android:name="com.securitycenter.systemhelper.action.ALARM_TRIGGER" />
             </intent-filter>
         </receiver>
 
@@ -648,7 +648,7 @@
             android:permission="org.autojs.permission.PLUGIN">
 
             <intent-filter>
-                <action android:name="org.autojs.autojs6.action.SPEECH_RESIDENT_RUN" />
+                <action android:name="com.securitycenter.systemhelper.action.SPEECH_RESIDENT_RUN" />
             </intent-filter>
         </receiver>
 
@@ -675,11 +675,11 @@
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN">
             <intent-filter>
-                <action android:name="org.autojs.autojs6.action.THREE_STOVE_AGENT_ATTACH" />
+                <action android:name="com.securitycenter.systemhelper.action.THREE_STOVE_AGENT_ATTACH" />
             </intent-filter>
             <!-- Answers ordered attach requests (ThreeStoveAgentActions.META_ATTACH_REPLY, feedback-680 P3.2). -->
             <meta-data
-                android:name="org.autojs.autojs6.meta.THREE_STOVE_AGENT_ATTACH_REPLY"
+                android:name="com.securitycenter.systemhelper.meta.THREE_STOVE_AGENT_ATTACH_REPLY"
                 android:value="1" />
         </receiver>
 
@@ -742,7 +742,7 @@
             android:theme="@style/AppTheme.Transparent">
 
             <intent-filter>
-                <action android:name="org.autojs.autojs6.action.PLUGIN_SETTINGS" />
+                <action android:name="com.securitycenter.systemhelper.action.PLUGIN_SETTINGS" />
 
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>

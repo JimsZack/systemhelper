@@ -52,8 +52,8 @@ $PSNativeCommandUseErrorActionPreference = $false
 # This is the single R6-P3 concentrated diagnostic runner. It deliberately emits only
 # PARTIAL_DIAGNOSTIC or BLOCKED. It cannot write the final release receipt: the independent final
 # verifier and declared-ABI coverage aggregation remain separate, explicit prerequisites.
-$hostPackage = 'org.autojs.autojs6'
-$hostTestPackage = 'org.autojs.autojs6.test'
+$hostPackage = 'com.securitycenter.systemhelper'
+$hostTestPackage = 'com.securitycenter.systemhelper.test'
 $pluginPackage = 'io.github.supermonster003.autojs6.plugin.python.runtime'
 $consumerPackage = 'org.autojs.plugin.python.runtime.consumer'
 $consumerTestPackage = 'org.autojs.plugin.python.runtime.consumer.test'

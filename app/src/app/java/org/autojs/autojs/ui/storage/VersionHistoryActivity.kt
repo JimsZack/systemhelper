@@ -20,8 +20,8 @@ import org.autojs.autojs.storage.history.HistoryRepository
 import org.autojs.autojs.storage.history.VersionHistoryController
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.ui.settings.TrashAndVersionHistorySettingsActivity
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityVersionHistoryBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityVersionHistoryBinding
 import java.io.File
 import java.util.Locale
 import java.util.concurrent.ConcurrentHashMap

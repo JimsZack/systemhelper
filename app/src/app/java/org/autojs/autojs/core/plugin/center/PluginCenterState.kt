@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import org.autojs.autojs.util.StringUtils.str
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 enum class PluginMechanism(private val displayNameRes: Int) {
     AIDL(R.string.text_plugin_mechanism_aidl),

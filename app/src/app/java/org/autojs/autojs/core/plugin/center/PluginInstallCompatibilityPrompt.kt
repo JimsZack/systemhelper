@@ -3,8 +3,8 @@ package org.autojs.autojs.core.plugin.center
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 
 /**
  * Applies all pre-download compatibility checks in a safe order.

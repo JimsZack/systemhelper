@@ -19,7 +19,7 @@ from physical_device import Device, snapshot, utc_now, write_json
 from run_framework_probe import checked, close_host_tasks
 from configuration_evidence import ACTIVITIES, retained, validate_result
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 
 
 def main():

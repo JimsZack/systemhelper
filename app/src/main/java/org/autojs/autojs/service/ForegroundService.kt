@@ -8,7 +8,7 @@ import org.autojs.autojs.external.foreground.AppForegroundService
 import org.autojs.autojs.ui.main.drawer.ServiceItemHelper
 import org.autojs.autojs.util.ForegroundServiceUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class ForegroundService @JvmOverloads constructor(
     override val context: Context,

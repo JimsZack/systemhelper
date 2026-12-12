@@ -6,7 +6,7 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import org.autojs.autojs.storage.history.HistoryEntities
 import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs6.databinding.ItemVersionHistoryFileBinding
+import com.securitycenter.systemhelper.databinding.ItemVersionHistoryFileBinding
 
 /**
  * Display row: the entry plus everything the row renders, so [DiffUtil] can detect stat / icon changes.

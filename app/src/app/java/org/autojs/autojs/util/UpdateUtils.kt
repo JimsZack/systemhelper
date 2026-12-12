@@ -14,7 +14,7 @@ import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.toggleActionButtonAbilityByItems
 import org.autojs.autojs.util.DialogUtils.toggleContentViewByItems
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on May 29, 2022.

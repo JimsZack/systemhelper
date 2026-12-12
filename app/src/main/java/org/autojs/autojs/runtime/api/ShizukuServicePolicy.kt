@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api
 
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Why the Shizuku user service of AutoJs6 cannot be used, checked in this order (docs/feedback-680/ROADMAP.md D13):

@@ -15,8 +15,8 @@ import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.core.companion.CompanionFileSelection.Check
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ItemCompanionExportRowBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ItemCompanionExportRowBinding
 import java.util.Locale
 
 /**

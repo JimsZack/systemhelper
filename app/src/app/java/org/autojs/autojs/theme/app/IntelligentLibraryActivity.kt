@@ -27,8 +27,8 @@ import org.autojs.autojs.theme.library.ColorSelectionStore.getCurrentColorSummar
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityIntelligentLibraryBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityIntelligentLibraryBinding
 import java.time.LocalDate
 
 /**

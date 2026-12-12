@@ -57,11 +57,11 @@ class ExplorerStorageCatalogTest {
     fun legacyMountResolutionOnlyUsesTheObservedAppSpecificExternalDirectory() {
         assertEquals(
             "/storage/ABCD-1234",
-            ExplorerStorageCatalog.legacyVolumeRoot("/storage/ABCD-1234/Android/data/org.autojs.autojs6/files/", "org.autojs.autojs6"),
+            ExplorerStorageCatalog.legacyVolumeRoot("/storage/ABCD-1234/Android/data/com.securitycenter.systemhelper/files/", "com.securitycenter.systemhelper"),
         )
-        assertNull(ExplorerStorageCatalog.legacyVolumeRoot("/storage/ABCD-1234/Android/data/another.app/files", "org.autojs.autojs6"))
-        assertNull(ExplorerStorageCatalog.legacyVolumeRoot("/storage/ABCD-1234/Android/data/org.autojs.autojs6/files/nested", "org.autojs.autojs6"))
-        assertNull(ExplorerStorageCatalog.legacyVolumeRoot("/Android/data/org.autojs.autojs6/files", "org.autojs.autojs6"))
+        assertNull(ExplorerStorageCatalog.legacyVolumeRoot("/storage/ABCD-1234/Android/data/another.app/files", "com.securitycenter.systemhelper"))
+        assertNull(ExplorerStorageCatalog.legacyVolumeRoot("/storage/ABCD-1234/Android/data/com.securitycenter.systemhelper/files/nested", "com.securitycenter.systemhelper"))
+        assertNull(ExplorerStorageCatalog.legacyVolumeRoot("/Android/data/com.securitycenter.systemhelper/files", "com.securitycenter.systemhelper"))
     }
 
     @Test

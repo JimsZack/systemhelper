@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.r8
 import android.content.Context
 import android.os.Build
 import android.os.Looper
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 
 /** Constructs R8-only host components without performing discovery or binding. */

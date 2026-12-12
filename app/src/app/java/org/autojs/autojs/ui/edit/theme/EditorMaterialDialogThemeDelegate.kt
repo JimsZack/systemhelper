@@ -19,7 +19,7 @@ import com.afollestad.materialdialogs.Theme
 import com.afollestad.materialdialogs.internal.MDRootLayout
 import com.afollestad.materialdialogs.R as MaterialDialogR
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R as AppR
+import com.securitycenter.systemhelper.R as AppR
 import java.util.Collections
 import java.util.WeakHashMap
 

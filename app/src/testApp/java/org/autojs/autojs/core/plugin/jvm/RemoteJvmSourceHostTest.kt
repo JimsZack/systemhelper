@@ -1741,7 +1741,7 @@ class RemoteJvmSourceHostTest {
         const val WORKER_PID = 20_002
         const val ARGS_JSON = "{\"count\":2,\"nested\":[true,null]}"
         const val FINAL_INSPECTION_BEFORE_FIRST_DISPATCH = 3
-        val HOST_IDENTITY = JvmSourceHostProcessIdentity(10_001, 10_000, "org.autojs.autojs6")
+        val HOST_IDENTITY = JvmSourceHostProcessIdentity(10_001, 10_000, "com.securitycenter.systemhelper")
         val COMPONENT = JvmSourceComponent(
             PACKAGE,
             "$PACKAGE.service.CompilerService",

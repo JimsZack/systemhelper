@@ -162,7 +162,7 @@ $zip	EW-	function name='zip' length=1
 @lookup.Bitmap	in=false own=false	bare=undefined function [JavaClass android.graphics.Bitmap]
 @lookup.BitmapFactory	in=false own=false	bare=undefined function [JavaClass android.graphics.BitmapFactory]
 @lookup.Build	in=false own=false	bare=undefined function [JavaClass android.os.Build]
-@lookup.BuildConfig	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs6.BuildConfig]
+@lookup.BuildConfig	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.BuildConfig]
 @lookup.ByteArrayOutputStream	in=false own=false	bare=undefined function [JavaClass java.io.ByteArrayOutputStream]
 @lookup.Callback	in=false own=false	bare=undefined function [JavaClass okhttp3.Callback]
 @lookup.ColorDetector	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.image.ColorDetector]

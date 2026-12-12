@@ -23,7 +23,7 @@ import sys
 import threading
 import time
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-q126"
 MARK = "Q126"

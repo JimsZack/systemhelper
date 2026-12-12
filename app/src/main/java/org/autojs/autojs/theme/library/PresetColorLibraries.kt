@@ -1,7 +1,7 @@
 package org.autojs.autojs.theme.library
 
 import org.autojs.autojs.core.image.ColorItems
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Preset color libraries and their ids, shared by the color pages and `colors.theme` of the scripting API.

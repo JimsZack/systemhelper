@@ -83,8 +83,8 @@ import org.autojs.autojs.util.ViewUtils.showSnack
 import org.autojs.autojs.util.WorkingDirectoryAutoCreatePolicy
 import org.autojs.autojs.util.WorkingDirectoryUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils.path
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ExplorerViewBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ExplorerViewBinding
 import org.greenrobot.eventbus.Subscribe
 import java.io.File
 import java.util.Objects

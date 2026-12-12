@@ -5,7 +5,7 @@ import org.autojs.autojs.core.pref.PrefKey
 import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.core.pref.StateKey
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * "Do not show again" states of `NotAskAgainDialog` (docs/settings/ROADMAP.md P4.1, T2): true while the dialog is still

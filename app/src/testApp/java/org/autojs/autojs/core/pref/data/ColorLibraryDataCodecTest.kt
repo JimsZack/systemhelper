@@ -111,7 +111,7 @@ class ColorLibraryDataCodecTest {
         /** 2026-10-20T15:30:00+08:00. */
         private const val TIME = 1_792_481_400_000L
 
-        private val HOST = SettingsArchiveManifest.Host("org.autojs.autojs6", 5781, "6.8.0")
+        private val HOST = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5781, "6.8.0")
 
         private val DEVICE = SettingsArchiveManifest.Device("XQ-DQ72", 33)
     }

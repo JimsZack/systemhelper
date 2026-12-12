@@ -19,9 +19,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogPluginCenterFilterBinding
-import org.autojs.autojs6.databinding.DialogPluginCenterSortBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogPluginCenterFilterBinding
+import com.securitycenter.systemhelper.databinding.DialogPluginCenterSortBinding
 
 class PluginCenterDialogs(private val activity: FragmentActivity) {
 

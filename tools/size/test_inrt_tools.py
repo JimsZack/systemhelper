@@ -87,7 +87,7 @@ class ReachReportTest(unittest.TestCase):
             "   %sruntime.Kept -> %score.plugin.center.Store  classes" % (P, P),
             "   %score.plugin.center.Store -> %sui.main.Screen$Inner  classes" % (P, P),
             "   %sui.main.Screen -> %sruntime.Kept  classes" % (P, P),
-            "   org.autojs.autojs6.databinding.ScreenBinding -> %sui.main.Screen  classes" % P,
+            "   com.securitycenter.systemhelper.databinding.ScreenBinding -> %sui.main.Screen  classes" % P,
         ]) + "\n", encoding="utf-8")
         self.list = self.root / "list.txt"
         self.list.write_text("[ui]\nui.main\n[logic]  # comment\ncore.plugin.center\n[later] optional\nruntime\n", encoding="utf-8")
@@ -217,7 +217,7 @@ class ReachEndToEndTest(unittest.TestCase):
             self.assertEqual(quiet(reach.main, args + ["--assert-no-refs", str(listed)])[0], 0)
 
 
-MANIFEST = """<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.autojs.autojs6.inrt">
+MANIFEST = """<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.securitycenter.systemhelper.inrt">
   <uses-permission android:name="android.permission.INTERNET"/>
   <application android:label="x">
     <activity android:name="org.autojs.autojs.inrt.SplashActivity" android:exported="true">
@@ -263,9 +263,9 @@ class ManifestAuditTest(unittest.TestCase):
     def test_audit(self):
         report = audit.audit(ET.fromstring(MANIFEST), audit.load_allowlist(self.allowlist))
         names = {row["name"]: row for row in report["extras"]}
-        self.assertEqual(set(names), {"org.autojs.autojs.external.widget.ScriptWidget", "org.autojs.autojs6.inrt.ui.Unknown"})
+        self.assertEqual(set(names), {"org.autojs.autojs.external.widget.ScriptWidget", "com.securitycenter.systemhelper.inrt.ui.Unknown"})
         self.assertEqual(names["org.autojs.autojs.external.widget.ScriptWidget"]["ref"], "A1")
-        self.assertEqual(names["org.autojs.autojs6.inrt.ui.Unknown"]["exported"], "implicit-false")
+        self.assertEqual(names["com.securitycenter.systemhelper.inrt.ui.Unknown"]["exported"], "implicit-false")
         self.assertEqual([r["unexpectedActions"] for r in report["unexpectedActions"]], [["x.NEW"]])
         self.assertEqual(report["goneLabels"], ["~.external.tile.Gone"])
         self.assertEqual(report["missingAllowed"], ["~.inrt.LogActivity"])
@@ -591,14 +591,14 @@ class ResOwnerTest(unittest.TestCase):
             "debug/res/raw/debug_key.der": "key",
             "app/res/layout/app_page.xml": "<ImageView android:src=\"@drawable/app_only_icon\" />\n",
             "app/" + pkg + "ui/HostActivity.kt":
-                "package org.autojs.autojs.ui\n\nimport org.autojs.autojs6.R\nimport org.autojs.autojs6.databinding.ScreenHostBinding\n\n"
+                "package org.autojs.autojs.ui\n\nimport com.securitycenter.systemhelper.R\nimport com.securitycenter.systemhelper.databinding.ScreenHostBinding\n\n"
                 "class HostActivity { val b: ScreenHostBinding? = null\n"
                 "    val ids = listOf(R.menu.menu_host, R.layout.id_holder, R.raw.sample_clip, R.layout.app_page, R.drawable.comment_code,\n"
                 "        R.drawable.reflected, R.menu.menu_shared_test, R.layout.shared_screen) }\n",
-            "app/" + pkg + "ui/Prefs.kt": "package org.autojs.autojs.ui\n\nimport org.autojs.autojs6.R.xml.host_prefs\n\nval prefs = host_prefs\n",
-            "appDebug/" + pkg + "ui/DebugKey.kt": "package org.autojs.autojs.ui\n\nval key = org.autojs.autojs6.R.raw.debug_key\n",
+            "app/" + pkg + "ui/Prefs.kt": "package org.autojs.autojs.ui\n\nimport com.securitycenter.systemhelper.R.xml.host_prefs\n\nval prefs = host_prefs\n",
+            "appDebug/" + pkg + "ui/DebugKey.kt": "package org.autojs.autojs.ui\n\nval key = com.securitycenter.systemhelper.R.raw.debug_key\n",
             "main/" + pkg + "core/Shared.kt":
-                "package org.autojs.autojs.core\n\nimport org.autojs.autojs6.R\nimport org.autojs.autojs6.databinding.SharedScreenBinding\n\n"
+                "package org.autojs.autojs.core\n\nimport com.securitycenter.systemhelper.R\nimport com.securitycenter.systemhelper.databinding.SharedScreenBinding\n\n"
                 "// R.drawable.comment_code\nclass Shared { val b: SharedScreenBinding? = null; val id = R.id.shared_id\n"
                 "    val framework = android.R.drawable.host_badge }\n",
             "androidTest/" + pkg + "core/MenuTest.kt": "package org.autojs.autojs.core\n\nclass MenuTest { val m = R.menu.menu_shared_test }\n",
@@ -771,13 +771,13 @@ class StringOwnerTest(unittest.TestCase):
             "app/res/values/strings.xml": self.HEAD +
                 "    <string name=\"text_aaa\">A</string>\n    <string name=\"text_zzz\">Z</string>\n</resources>\n",
             "app/" + pkg + "ui/HostActivity.kt":
-                "package org.autojs.autojs.ui\n\nimport org.autojs.autojs6.R\n\nclass HostActivity {\n"
+                "package org.autojs.autojs.ui\n\nimport com.securitycenter.systemhelper.R\n\nclass HostActivity {\n"
                 "    val ids = listOf(R.string.text_host, R.string.text_host_alias, R.string.key_host_setting, R.string.text_doc,\n"
                 "        R.string.text_needed, R.string.text_stand_in, R.plurals.host_count, R.array.app_entries, R.string.text_aaa)\n"
-                "    fun byName(r: android.content.res.Resources) = r.getIdentifier(\"text_by_name\", \"string\", \"org.autojs.autojs6\")\n}\n",
-            "appDebug/" + pkg + "ui/DebugLabel.kt": "package org.autojs.autojs.ui\n\nval label = org.autojs.autojs6.R.string.debug_label\n",
+                "    fun byName(r: android.content.res.Resources) = r.getIdentifier(\"text_by_name\", \"string\", \"com.securitycenter.systemhelper\")\n}\n",
+            "appDebug/" + pkg + "ui/DebugLabel.kt": "package org.autojs.autojs.ui\n\nval label = com.securitycenter.systemhelper.R.string.debug_label\n",
             "main/" + pkg + "core/Shared.kt":
-                "package org.autojs.autojs.core\n\nimport org.autojs.autojs6.R\n\n// R.string.text_unused\n"
+                "package org.autojs.autojs.core\n\nimport com.securitycenter.systemhelper.R\n\n// R.string.text_unused\n"
                 "val ids = listOf(R.string.text_shared, R.string.text_shared_alias, R.plurals.shared_count, R.layout.shared)\n",
             "test/" + pkg + "core/StringsTest.kt":
                 "package org.autojs.autojs.core\n\nclass StringsTest {\n    val t = R.string.text_test_only\n"

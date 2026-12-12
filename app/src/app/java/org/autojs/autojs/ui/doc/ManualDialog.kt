@@ -17,8 +17,8 @@ import org.autojs.autojs.ui.widget.EWebView
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.WebViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FloatingManualDialogBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FloatingManualDialogBinding
 
 /**
  * Created by Stardust on Oct 24, 2017.

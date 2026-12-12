@@ -32,7 +32,7 @@ import org.autojs.autojs.ui.widget.BubblePopupMenu
 import org.autojs.autojs.util.ContextUtils.withHostConfiguration
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.concurrent.thread
 import kotlin.reflect.KFunction0
 

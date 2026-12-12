@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="summary_bun_accessibility_service_grant">允许启动, 停止与配置 AutoJs6 无障碍服务 (模式与标志); 不被无障碍控制隐含.</string>
+    <string name="summary_bun_accessibility_service_grant">允许启动, 停止与配置 SystemHelper 无障碍服务 (模式与标志); 不被无障碍控制隐含.</string>
     <string name="summary_bun_barcode_control_grant">允许用 ML Kit Barcode 插件识别图片中的条码与二维码.</string>
     <string name="summary_bun_events_key_intercept_grant">允许拦截按键, 使其不再传给其他应用; 不被监听按键事件隐含.</string>
     <string name="summary_bun_events_touch_grant">允许经 Root 或 Shizuku 监听屏幕触摸; 不被监听系统事件隐含.</string>

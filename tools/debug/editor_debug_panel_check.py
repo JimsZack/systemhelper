@@ -28,7 +28,7 @@ import subprocess
 import sys
 import time
 
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
 CLASSES = {
     'panel': 'org.autojs.autojs.ui.edit.debug.EditorDebugPanelDeviceTest',

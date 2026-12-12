@@ -45,7 +45,7 @@ import org.autojs.autojs.ui.pager.ScrollControllableViewPager
 import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -781,6 +781,6 @@ class PluginCenterMultiSelectDeviceTest {
     )
 
     private companion object {
-        const val PREFIX = "org.autojs.autojs6.test.multiselect."
+        const val PREFIX = "com.securitycenter.systemhelper.test.multiselect."
     }
 }

@@ -6,7 +6,7 @@ import androidx.fragment.app.Fragment
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.editor.AceEditorPluginStateMonitor
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class CodeEditorSettingsActivity : PreferencesActivity() {
 

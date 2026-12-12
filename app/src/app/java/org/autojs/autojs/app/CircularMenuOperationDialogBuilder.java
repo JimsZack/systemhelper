@@ -13,8 +13,8 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import com.afollestad.materialdialogs.MaterialDialog;
 import org.autojs.autojs.util.DialogUtils;
-import org.autojs.autojs6.R;
-import org.autojs.autojs6.databinding.OperationDialogItemBinding;
+import com.securitycenter.systemhelper.R;
+import com.securitycenter.systemhelper.databinding.OperationDialogItemBinding;
 
 import java.util.ArrayList;
 import java.util.HashMap;

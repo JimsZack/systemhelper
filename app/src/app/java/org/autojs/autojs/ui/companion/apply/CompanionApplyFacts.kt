@@ -22,7 +22,7 @@ import org.autojs.autojs.core.plugin.installer.InstallerPluginHost
 import org.autojs.autojs.permission.AllFilesAccessPermission
 import org.autojs.autojs.ui.companion.export.CompanionExportSources
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.installer.api.InstallerContract
 import java.io.File
 import java.security.MessageDigest

@@ -7,7 +7,7 @@ import android.graphics.drawable.LayerDrawable
 import android.view.Gravity
 import androidx.annotation.ColorInt
 import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 /**

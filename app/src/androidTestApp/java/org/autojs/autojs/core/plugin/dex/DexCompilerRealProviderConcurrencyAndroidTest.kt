@@ -5,7 +5,7 @@ import android.os.Build
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.rhino.AndroidClassLoader
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

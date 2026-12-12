@@ -11,7 +11,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.test.platform.app.InstrumentationRegistry;
 import com.afollestad.materialdialogs.MaterialDialog;
 import org.autojs.autojs.runtime.api.WrappedShizuku;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;

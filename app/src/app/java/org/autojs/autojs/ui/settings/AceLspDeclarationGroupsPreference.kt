@@ -7,7 +7,7 @@ import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences
 import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 class AceLspDeclarationGroupsPreference : MaterialPreference {
 

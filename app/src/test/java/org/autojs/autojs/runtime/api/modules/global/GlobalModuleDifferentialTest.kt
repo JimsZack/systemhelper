@@ -5,7 +5,7 @@ import org.autojs.autojs.runtime.api.Scale
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialCases
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialCases.KnownDifference
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialRhino
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.After
 import org.junit.Before
 import org.junit.Test

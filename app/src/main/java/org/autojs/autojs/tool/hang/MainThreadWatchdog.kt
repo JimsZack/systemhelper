@@ -16,7 +16,7 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.debug.DebugHooks
 import org.autojs.autojs.core.pref.keys.RunningKeys
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 import java.util.Locale
 import java.util.concurrent.atomic.AtomicReference

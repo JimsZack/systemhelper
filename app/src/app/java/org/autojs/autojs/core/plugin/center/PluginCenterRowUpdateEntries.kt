@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.center
 
 import androidx.annotation.StringRes
 import org.autojs.autojs.core.plugin.center.PluginCenterRowDownloadPolicy.Button
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The entries of an update in a Plugin Center row (docs/plugin-center/ROADMAP.md appendix A Q92, T49): while an installed

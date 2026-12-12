@@ -38,7 +38,7 @@ object PdfViewerLauncher {
     /** The failure of a launch Android would block (D21). zh-CN: Android 会阻止的启动所对应的失败 (D21). */
     fun foregroundRequired(): PdfPluginException = PdfErrorMapper.failure(
         PdfErrorCodes.UI_REQUIRES_FOREGROUND,
-        "the PDF viewer needs AutoJs6 in the foreground (or the display over other apps permission) to open",
+        "the PDF viewer needs SystemHelper in the foreground (or the display over other apps permission) to open",
     )
 
     /** `UI_REQUIRES_FOREGROUND` unless [canLaunch] holds for the running host. zh-CN: 运行中的宿主不满足 [canLaunch] 时报 `UI_REQUIRES_FOREGROUND`. */

@@ -9,7 +9,7 @@ import org.autojs.autojs.pio.PFile
 import org.autojs.autojs.model.explorer.ExplorerDirPage
 import org.autojs.autojs.model.explorer.ExplorerProjectPage
 import org.autojs.autojs.model.explorer.WorkspaceFileProvider
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

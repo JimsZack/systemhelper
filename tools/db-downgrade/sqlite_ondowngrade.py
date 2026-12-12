@@ -155,7 +155,7 @@ def write_report(args, dev, items, meta):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--label", default="sqlite")
     parser.add_argument("--report-dir", default="docs/db-downgrade/evidence")
     parser.add_argument("--wait", type=int, default=90, help="seconds to wait for result.json")

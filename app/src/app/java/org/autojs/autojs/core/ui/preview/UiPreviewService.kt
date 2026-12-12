@@ -19,7 +19,7 @@ import org.autojs.autojs.core.plugin.typescript.TypeScriptCompilerPluginClient
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.IUiPreviewService
 import org.autojs.plugin.ui.preview.UiPreviewContract
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.IOException
 import java.security.SecureRandom
 import java.util.concurrent.ConcurrentHashMap

@@ -137,7 +137,7 @@ class NodeBridgeConformanceInstrumentationTest {
                   delayMs: 0,
                   intervalMs: type === "periodic" ? 900000 : null,
                   constraints: { charging: false, network: false, idle: false },
-                  packageName: "org.autojs.autojs6",
+                  packageName: "com.securitycenter.systemhelper",
                   createdAtEpochMs: 1
                 };
               }
@@ -151,7 +151,7 @@ class NodeBridgeConformanceInstrumentationTest {
                   installedAtEpochMs: 1,
                   fileCount: 1,
                   totalBytes: 42,
-                  packageDir: "/data/user/0/org.autojs.autojs6/files/nodejs/package-manager-store"
+                  packageDir: "/data/user/0/com.securitycenter.systemhelper/files/nodejs/package-manager-store"
                 };
               }
 
@@ -167,9 +167,9 @@ class NodeBridgeConformanceInstrumentationTest {
                     result = null;
                   } else if (moduleName === "app") {
                     if (method === "launchPackage" || method === "launchApp") result = true;
-                    else if (method === "getPackageName") result = request.args[0] === "AutoJs6" ? "org.autojs.autojs6" : null;
-                    else if (method === "getAppName") result = request.args[0] === "org.autojs.autojs6" ? "AutoJs6" : null;
-                    else if (method === "isInstalled") result = request.args[0] === "org.autojs.autojs6";
+                    else if (method === "getPackageName") result = request.args[0] === "AutoJs6" ? "com.securitycenter.systemhelper" : null;
+                    else if (method === "getAppName") result = request.args[0] === "com.securitycenter.systemhelper" ? "AutoJs6" : null;
+                    else if (method === "isInstalled") result = request.args[0] === "com.securitycenter.systemhelper";
                     else if (method === "viewFile" || method === "editFile") result = true;
                     else result = null;
                   } else if (moduleName === "dialogs") {
@@ -647,17 +647,17 @@ class NodeBridgeConformanceInstrumentationTest {
 
               await expectPromise("toast.showToast", toast.showToast("hello", { timeoutMs: 1010 }));
               await expectPromise("toast.toast", toast.toast("alias", { timeoutMs: 1011 }));
-              await expectPromise("app.launchPackage", app.launchPackage("org.autojs.autojs6", { timeoutMs: 1012 }));
+              await expectPromise("app.launchPackage", app.launchPackage("com.securitycenter.systemhelper", { timeoutMs: 1012 }));
               await expectPromise("app.launchApp", app.launchApp("AutoJs6", { timeoutMs: 1013 }));
-              assert.strictEqual(await expectPromise("app.getPackageName", app.getPackageName("AutoJs6", { timeoutMs: 1013 })), "org.autojs.autojs6");
-              assert.strictEqual(await expectPromise("app.getAppName", app.getAppName("org.autojs.autojs6", { timeoutMs: 1013 })), "AutoJs6");
-              assert.strictEqual(await expectPromise("app.isInstalled", app.isInstalled("org.autojs.autojs6", { timeoutMs: 1013 })), true);
+              assert.strictEqual(await expectPromise("app.getPackageName", app.getPackageName("AutoJs6", { timeoutMs: 1013 })), "com.securitycenter.systemhelper");
+              assert.strictEqual(await expectPromise("app.getAppName", app.getAppName("com.securitycenter.systemhelper", { timeoutMs: 1013 })), "AutoJs6");
+              assert.strictEqual(await expectPromise("app.isInstalled", app.isInstalled("com.securitycenter.systemhelper", { timeoutMs: 1013 })), true);
               assert.strictEqual(await expectPromise("app.getPackageName.missing", app.getPackageName("__autojs6_missing_app__", { timeoutMs: 1013 })), null);
               assert.strictEqual(await expectPromise("app.getAppName.missing", app.getAppName("org.autojs6.missing", { timeoutMs: 1013 })), null);
               assert.strictEqual(await expectPromise("app.isInstalled.missing", app.isInstalled("org.autojs6.missing", { timeoutMs: 1013 })), false);
               assert.strictEqual(await expectPromise("app.viewFile", app.viewFile("README.md", { timeoutMs: 1013 })), true);
               assert.strictEqual(await expectPromise("app.editFile", app.editFile("README.md", { timeoutMs: 1013 })), true);
-              assert.strictEqual(await expectPromise("app.launch", app.launch("org.autojs.autojs6", { timeoutMs: 1013 })), true);
+              assert.strictEqual(await expectPromise("app.launch", app.launch("com.securitycenter.systemhelper", { timeoutMs: 1013 })), true);
               const parsedUri = app.parseUri("https://example.com/path?q=1#frag");
               assert.strictEqual(Object.isFrozen(parsedUri), true, "app.parseUri descriptor must be frozen");
               assert.strictEqual(parsedUri.schema, "autojs6-node-app-uri-descriptor-v1");
@@ -668,7 +668,7 @@ class NodeBridgeConformanceInstrumentationTest {
               assert.strictEqual(parsedUri.fragment, "frag");
               assert.strictEqual(app.parseUri("README.md").path, "README.md");
               assert.strictEqual(app.parseUri(null), null);
-              await expectPromise("app.openAppSetting", app.openAppSetting("org.autojs.autojs6", { timeoutMs: 1014 }));
+              await expectPromise("app.openAppSetting", app.openAppSetting("com.securitycenter.systemhelper", { timeoutMs: 1014 }));
               const viewIntent = app.intent({
                 action: "VIEW",
                 url: "example.com",
@@ -700,8 +700,8 @@ class NodeBridgeConformanceInstrumentationTest {
               await expectPromise("app.openUrl", app.openUrl("example.com/docs", { timeoutMs: 1017 }));
               await expectPromise("app.sendEmail", app.sendEmail({ to: ["dev@example.com"], subject: "AutoJs6", text: "Node app facade" }, { timeoutMs: 1018 }));
               await expectPromise("app.openAppSettings", app.openAppSettings({ timeoutMs: 1019 }));
-              await expectPromise("app.launchSettings", app.launchSettings("org.autojs.autojs6", { timeoutMs: 1020 }));
-              await expectPromise("app.launchAppDetailsSettings", app.launchAppDetailsSettings("org.autojs.autojs6", { timeoutMs: 1021 }));
+              await expectPromise("app.launchSettings", app.launchSettings("com.securitycenter.systemhelper", { timeoutMs: 1020 }));
+              await expectPromise("app.launchAppDetailsSettings", app.launchAppDetailsSettings("com.securitycenter.systemhelper", { timeoutMs: 1021 }));
               const appStartRequest = requests.filter((request) => request.module === "app" && request.method === "startActivity").pop();
               assert(appStartRequest, "app.startActivity request must be dispatched");
               assert.strictEqual(appStartRequest.args[0].action, "android.intent.action.SENDTO");
@@ -724,10 +724,10 @@ class NodeBridgeConformanceInstrumentationTest {
               assert.strictEqual(broadcastRequest.args[0].action, "org.autojs6.TEST");
               const beforeAppRejects = requests.length;
               expectThrowCode("app.getUriForFile", () => app.getUriForFile("README.md"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
-              await expectRejectCode("app.kill", app.kill("org.autojs.autojs6"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
+              await expectRejectCode("app.kill", app.kill("com.securitycenter.systemhelper"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
               await expectRejectCode("app.startDualActivity", app.startDualActivity({ action: "VIEW", url: "example.com" }), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
-              await expectRejectCode("app.launchDualPackage", app.launchDualPackage("org.autojs.autojs6"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
-              await expectRejectCode("app.isDualInstalled", app.isDualInstalled("org.autojs.autojs6"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
+              await expectRejectCode("app.launchDualPackage", app.launchDualPackage("com.securitycenter.systemhelper"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
+              await expectRejectCode("app.isDualInstalled", app.isDualInstalled("com.securitycenter.systemhelper"), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
               await expectRejectCode("app.intent.root", Promise.resolve().then(() => app.intent({ action: "android.intent.action.VIEW", root: true })), "ERR_AUTOJS6_BRIDGE_PERMISSION_DENIED");
               assert.strictEqual(requests.length, beforeAppRejects, "app raw Uri/kill/dual/root rejected stubs must not dispatch bridge requests");
               await expectPromise("dialogs.alert", dialogs.alert("title", "message", { timeoutMs: 1016 }));

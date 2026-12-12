@@ -27,7 +27,7 @@ import org.junit.Test
  * Skipped when no Batch Rename plugin is installed. The plugin's services require this host's signature permission.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.batchrename.BatchRenamePluginRoundTripTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.batchrename.BatchRenamePluginRoundTripTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 与已安装的 Batch Rename 插件进行真实的跨进程往返 (插件路线图 P2.5 / P3): 请求与宿主实际发送的完全一致, 用契约键读取

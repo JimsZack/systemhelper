@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.javapackage
 
 import org.autojs.autojs.runtime.exception.PackagedAppText
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The Java packages of the libraries AutoJs6 included before 6.8.0. An [Entry] is a package an official plugin took over

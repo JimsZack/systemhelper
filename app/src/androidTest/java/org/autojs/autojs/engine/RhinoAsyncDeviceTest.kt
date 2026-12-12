@@ -34,7 +34,7 @@ import kotlin.concurrent.thread
  * logcat (tag GlobalConsole).
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoAsyncDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.engine.RhinoAsyncDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 生产脚本引擎中 Rhino 分支的 async 函数, 运行在真实 Looper 上: 微任务与计时器的先后, 宿主的 Promise, 脚本的线程, 协程与脚本结束; 调试器用例在 [RhinoAsyncDebugDeviceTest] (app 风味, docs/inrt-slim/ROADMAP.md P6.19).

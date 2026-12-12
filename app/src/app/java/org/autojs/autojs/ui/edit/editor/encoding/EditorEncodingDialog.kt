@@ -12,7 +12,7 @@ import androidx.core.widget.ImageViewCompat
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.theme.ThemeColorHelper
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object EditorEncodingDialog {
 

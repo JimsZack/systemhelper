@@ -22,8 +22,8 @@ import org.autojs.autojs.core.plugin.center.PluginWakeManager
 import org.autojs.autojs.ui.main.drawer.SocketItemHelper
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.debug.adapter.api.DebugAdapterActions
 import org.autojs.plugin.debug.adapter.api.DebugAdapterIds
 

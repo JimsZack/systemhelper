@@ -4,7 +4,7 @@ import android.os.Bundle
 import android.util.Log
 import androidx.preference.PreferenceManager
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response

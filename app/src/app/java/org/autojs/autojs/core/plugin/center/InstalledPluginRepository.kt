@@ -53,7 +53,7 @@ import org.autojs.autojs.core.plugin.text.PinyinPluginHost
 import org.autojs.autojs.core.plugin.tool.PluginToolProviderHost
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.util.StringUtils.truncateForSafeBinder
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.PluginActions
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.tool.api.PluginToolContract

@@ -98,7 +98,7 @@ class OpenCvOcrPackagingDeviceTest {
     private companion object {
 
         const val PREFIX = "autojs.ocrPackaging"
-        const val PACKAGED_APP_PACKAGE_NAME = "org.autojs.autojs6.ocrpackagingsmoke"
+        const val PACKAGED_APP_PACKAGE_NAME = "com.securitycenter.systemhelper.ocrpackagingsmoke"
 
         val OCR_PACKAGE_PREFIXES = listOf(
             "io.github.supermonster003.autojs6.plugin.paddleocr.",

@@ -15,7 +15,7 @@
 
 var CFG = typeof AJ6SEL === 'object' ? AJ6SEL : {};
 var SCENARIO = CFG.scenario || 'main';
-var EXPECT = CFG.expectPackage || 'org.autojs.autojs6';
+var EXPECT = CFG.expectPackage || 'com.securitycenter.systemhelper';
 var WIDTH = CFG.width || device.width;
 var HEIGHT = CFG.height || device.height;
 var OUT = CFG.out || '/sdcard/Download/aj6-selector/parity.out.json';

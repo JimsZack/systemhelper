@@ -25,8 +25,8 @@ import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.ui.log.LogActivity
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ContextUtils.withHostConfiguration
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.FloatingControllerBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.FloatingControllerBinding
 import kotlin.math.roundToInt
 
 /**

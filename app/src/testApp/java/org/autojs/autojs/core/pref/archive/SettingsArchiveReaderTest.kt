@@ -90,7 +90,7 @@ class SettingsArchiveReaderTest {
         listOf<(MutableMap<Any?, Any?>) -> Unit>(
             { it["host"] = mapOf("packageName" to "", "versionCode" to 1, "versionName" to "1") },
             { it["host"] = mapOf("packageName" to "autojs6", "versionCode" to 1, "versionName" to "1") },
-            { it["host"] = mapOf("packageName" to "org.autojs.autojs6/../x", "versionCode" to 1, "versionName" to "1") },
+            { it["host"] = mapOf("packageName" to "com.securitycenter.systemhelper/../x", "versionCode" to 1, "versionName" to "1") },
             { it["categories"] = listOf(category("general", 1), category("general", 2)) },
             { it["categories"] = listOf(category("general", -1)) },
             { it["data"] = listOf(data("data_shortcuts", 1, "categories/general.json")) },

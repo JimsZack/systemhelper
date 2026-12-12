@@ -28,7 +28,7 @@ import zipfile
 HERE = pathlib.Path(__file__).resolve().parent
 TIME = "2026-11-14T21:00:00+08:00"
 DATE_TIME = (2026, 11, 14, 21, 0, 0)
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 OFFICIAL = "31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213"
 PREFIX = "io.github.supermonster003.autojs6.plugin."
 INSTALLER = PREFIX + "three.setup.installer"

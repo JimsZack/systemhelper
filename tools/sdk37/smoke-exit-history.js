@@ -4,7 +4,7 @@ const config = __SDK37_EXIT_HISTORY_CONFIG__;
 const app = context.getApplicationContext();
 const output = new java.io.File(context.getFilesDir(), "sdk37-exit-" + config.caseId + ".json");
 const commandFile = new java.io.File(context.getFilesDir(), "sdk37-exit-" + config.caseId + ".command");
-const R = Packages.org.autojs.autojs6.R;
+const R = Packages.com.securitycenter.systemhelper.R;
 const receipt = { caseId: config.caseId, pid: android.os.Process.myPid(), target: context.getApplicationInfo().targetSdkVersion,
     ready: false, events: [], commands: [], errors: [] };
 let current = null, interval = null, lastCommand = 0;

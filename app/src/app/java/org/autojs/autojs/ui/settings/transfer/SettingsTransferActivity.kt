@@ -5,8 +5,8 @@ import android.content.Intent
 import android.os.Bundle
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityPreferencesBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityPreferencesBinding
 
 /**
  * The page "Manage AutoJs6 settings" (docs/settings/ROADMAP.md D4 / T10), hosting [SettingsTransferFragment].

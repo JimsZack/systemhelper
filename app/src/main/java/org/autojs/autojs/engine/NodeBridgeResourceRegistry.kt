@@ -2,7 +2,7 @@ package org.autojs.autojs.engine
 
 import android.util.Log
 import org.autojs.autojs.core.plugin.concurrentSnapshot
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.UUID

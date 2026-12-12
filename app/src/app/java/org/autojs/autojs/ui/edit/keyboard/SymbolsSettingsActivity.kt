@@ -34,9 +34,9 @@ import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivitySymbolsSettingsBinding
-import org.autojs.autojs6.databinding.FragmentSymbolsToolbarBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivitySymbolsSettingsBinding
+import com.securitycenter.systemhelper.databinding.FragmentSymbolsToolbarBinding
 import org.json.JSONObject
 import java.nio.charset.StandardCharsets
 

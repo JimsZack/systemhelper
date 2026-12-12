@@ -6,7 +6,7 @@ import androidx.core.content.ContextCompat
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCatalog
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuideLedger.Plugin
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.ConcurrentHashMap
 
 /**

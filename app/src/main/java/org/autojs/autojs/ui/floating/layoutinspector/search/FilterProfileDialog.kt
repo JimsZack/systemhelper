@@ -30,8 +30,8 @@ import org.autojs.autojs.core.accessibility.inspector.FilterProfileCatalog
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.LayoutInspectorFilterDialogBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.LayoutInspectorFilterDialogBinding
 import java.util.EnumMap
 import kotlin.math.roundToInt
 

@@ -28,7 +28,7 @@ import subprocess
 import sys
 import time
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 STORE = "shared_prefs/plugin_center_enable_state.xml"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-q8-fresh-install"

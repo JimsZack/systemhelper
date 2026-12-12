@@ -12,7 +12,7 @@ import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.autojs.runtime.memory.MemoryDiagnosticsCore
 import org.autojs.autojs.runtime.memory.MemorySnapshot
 import org.autojs.autojs.runtime.memory.RetainedRuntime
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ConsString
 import org.mozilla.javascript.Symbol
 import java.io.File

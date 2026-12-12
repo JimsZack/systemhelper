@@ -8,7 +8,7 @@ import android.util.Base64
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.autojs.core.plugin.ai.*
 import org.autojs.autojs.runtime.api.ai.*
 import org.json.JSONArray

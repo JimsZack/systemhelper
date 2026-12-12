@@ -6,7 +6,7 @@ import okhttp3.OkHttpClient
 import okhttp3.Response
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.permission.LocalNetworkPermission
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.IOException
 import java.io.InterruptedIOException
 import java.net.InetAddress

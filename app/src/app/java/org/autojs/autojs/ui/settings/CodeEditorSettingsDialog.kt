@@ -19,7 +19,7 @@ import org.autojs.autojs.ui.edit.theme.EditorDialogViewThemeApplier
 import org.autojs.autojs.ui.edit.theme.Theme
 import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.min
 import kotlin.math.roundToInt
 

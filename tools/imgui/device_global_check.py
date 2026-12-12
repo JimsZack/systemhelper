@@ -24,7 +24,7 @@ import time
 
 DEVICE_DIR = "/sdcard/Download/aj6-imgui-check"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 MARK = "AJ6IMGUI"
 LOG_TAIL = 50000
 

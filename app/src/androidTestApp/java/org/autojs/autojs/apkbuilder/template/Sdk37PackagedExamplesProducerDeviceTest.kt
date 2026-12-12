@@ -93,7 +93,7 @@ class Sdk37PackagedExamplesProducerDeviceTest {
 
     private companion object {
         const val ASSET_ROOT = "sdk37/packaged"
-        const val PACKAGE_PREFIX = "org.autojs.autojs6.sdk37"
+        const val PACKAGE_PREFIX = "com.securitycenter.systemhelper.sdk37"
         val SHARED_FILES = listOf("common.js", "sdk37-probe.dex")
         val EXAMPLES = listOf(
             Example("a11y", logsVisible = true),

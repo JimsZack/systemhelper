@@ -339,7 +339,7 @@ class PluginSettingsTransferClientTest {
 
         const val PLUGIN = "org.autojs.plugin.sample"
 
-        val HOST = PluginSettingsTransferClient.Host("org.autojs.autojs6", 5960L)
+        val HOST = PluginSettingsTransferClient.Host("com.securitycenter.systemhelper", 5960L)
 
         fun envelope(
             entries: Int = 1,

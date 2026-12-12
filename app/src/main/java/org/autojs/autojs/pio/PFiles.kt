@@ -9,7 +9,7 @@ import org.autojs.autojs.runtime.api.modules.cvt.core.Bytes
 import org.autojs.autojs.tool.Func1
 import org.autojs.autojs.util.EnvironmentUtils
 import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.Closeable
 import java.io.File
 import java.io.File.separator

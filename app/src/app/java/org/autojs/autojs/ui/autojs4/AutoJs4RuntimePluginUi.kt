@@ -14,7 +14,7 @@ import org.autojs.autojs.execution.ScriptExecution
 import org.autojs.autojs.script.AutoJs4ScriptSource
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4PluginActions
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4RuntimeContract
 import java.io.File

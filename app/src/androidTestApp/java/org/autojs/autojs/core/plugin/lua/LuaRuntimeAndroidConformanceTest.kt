@@ -10,7 +10,7 @@ import org.autojs.autojs.engine.LuaProviderExecutionException
 import org.autojs.autojs.engine.LuaRuntimeExecutionException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.LuaScriptSource
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.lua.runtime.api.LuaExecutionErrorCode
 import org.autojs.plugin.lua.runtime.api.LuaExecutionFailurePhase
 import org.autojs.plugin.lua.runtime.api.LuaExecutionRequest

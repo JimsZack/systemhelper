@@ -12,7 +12,7 @@ import org.autojs.autojs.apkbuilder.template.ApkBuilderPluginTrustPolicy
 import org.autojs.autojs.apkbuilder.template.ApkBuilderTemplatePluginHost
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject
 import org.junit.Assert.*
@@ -141,7 +141,7 @@ class ComposePackagedApkProducerDeviceTest {
     }
 
     companion object {
-        const val OUTPUT_PACKAGE = "org.autojs.autojs6.compose.packaged.p5"
+        const val OUTPUT_PACKAGE = "com.securitycenter.systemhelper.compose.packaged.p5"
         const val OUTPUT_APK = "compose-p5-packaged.apk"
     }
 }

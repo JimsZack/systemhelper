@@ -1,6 +1,6 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract
 import org.autojs.plugin.pdf.api.PdfContract
 import org.autojs.plugin.pinyin.api.PinyinCustomDictionaryContract

@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.NamedStores
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.core.pref.store.SettingsStore
 import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

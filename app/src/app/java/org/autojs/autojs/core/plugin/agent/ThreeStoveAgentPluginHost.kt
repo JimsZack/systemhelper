@@ -52,7 +52,7 @@ object ThreeStoveAgentPluginHost {
                 "Unexpected 3-Stove Agent identity"
             }
             val required = PluginCapabilityResolver.resolveRequiresHostVersion(info.capabilities)
-            require(required != null && required >= ThreeStoveAgentIds.REQUIRED_HOST_VERSION_CODE && required <= org.autojs.autojs6.BuildConfig.VERSION_CODE) {
+            require(required != null && required >= ThreeStoveAgentIds.REQUIRED_HOST_VERSION_CODE && required <= com.securitycenter.systemhelper.BuildConfig.VERSION_CODE) {
                 "Incompatible 3-Stove Agent metadata"
             }
         }

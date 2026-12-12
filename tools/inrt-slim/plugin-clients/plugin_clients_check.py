@@ -5,7 +5,7 @@ template plugin does it where it matters here: the template's definition of the 
 `org.autojs.permission.PLUGIN` is taken out (the plugin renames it in the string pool to `...PLUGIX`, so neither the
 definition nor the use refers to the real permission any more), the project of `project/` goes to `assets/project/`, and
 the APK is signed with a throwaway key. A packaged app therefore holds no PLUGIN permission and binds no plugin service
-that requires it; the package name stays the template's (`org.autojs.autojs6.inrt`).
+that requires it; the package name stays the template's (`com.securitycenter.systemhelper.inrt`).
 
 Subcommands:
   build   --inrt-apk APK --work DIR                       -> DIR/p621-probe.apk (key DIR/p621.jks, created once)
@@ -24,7 +24,7 @@ zh-CN:
 docs/inrt-slim/ROADMAP.md P6.21 的设备探针: 无打包通道的插件客户端在打包应用里的表现. 探针应用由 inrt 模板 APK 按 APK Builder
 模板插件的相关处理改成打包应用: 去掉模板对签名权限 `org.autojs.permission.PLUGIN` 的定义 (在字符串池里改名为 `...PLUGIX`, 定义与
 使用都不再指向真实权限), 把 `project/` 的工程放进 `assets/project/`, 用一次性密钥签名. 打包应用因此不持有 PLUGIN 权限, 绑定不了要求
-该权限的插件服务; 包名保留模板的 `org.autojs.autojs6.inrt`. `run` 在某个用例阻塞脚本线程 --stall 秒时重启应用 (脚本记为 blocked).
+该权限的插件服务; 包名保留模板的 `com.securitycenter.systemhelper.inrt`. `run` 在某个用例阻塞脚本线程 --stall 秒时重启应用 (脚本记为 blocked).
 输出每个用例一行: 结果类型与关键文案; 之后 CONSOLE_EXPECT 的每个用例一行 `expect` (P6.23: 只有 AutoJs6 才有的引擎, 打包应用的
 控制台显示 P6.10 的 "只在 AutoJs6 中可用" 消息), 其中有失败时 `run` 以 1 退出.
 """
@@ -41,7 +41,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE / "project"
-PACKAGE = "org.autojs.autojs6.inrt"
+PACKAGE = "com.securitycenter.systemhelper.inrt"
 RESULT = "p621-result.json"
 PLUGIN = "org.autojs.permission.PLUGIN"
 RENAMED = "org.autojs.permission.PLUGIX"

@@ -35,7 +35,7 @@ import time
 import uuid
 import zipfile
 
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
 SERVER_PORT = 7347
 HELPER_SCRIPT = 'files/probe-q240-helper.js'

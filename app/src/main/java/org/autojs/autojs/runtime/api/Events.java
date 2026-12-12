@@ -34,7 +34,7 @@ import org.autojs.autojs.runtime.resource.RuntimeResourceScope;
 import org.autojs.autojs.runtime.exception.ScriptException;
 import org.autojs.autojs.tool.MapBuilder;
 import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.mozilla.javascript.Callable;
 
 import java.util.HashSet;

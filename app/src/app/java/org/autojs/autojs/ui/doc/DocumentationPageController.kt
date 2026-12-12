@@ -17,7 +17,7 @@ import org.autojs.autojs.ui.widget.EWebView
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.DocsUtils
 import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.offlinedocs.api.OfflineDocsPluginContract
 
 /**

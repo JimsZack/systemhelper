@@ -3,7 +3,7 @@
 `ShizukuEntriesDeviceTest.realDialogOfTheDrawerAllowedAfterTwoRefusals`, each with a Shizuku that has no answer for AutoJs6
 yet.
 
-    py -3.12 -I tools/multi-column/shizuku_refusal_check.py emulator-PORT SHIZUKU_APK [--package org.autojs.autojs6]
+    py -3.12 -I tools/multi-column/shizuku_refusal_check.py emulator-PORT SHIZUKU_APK [--package com.securitycenter.systemhelper]
         [--entries explorer,drawer] [--screenshots DIR]
 
   1. setup: installs SHIZUKU_APK (the released APK, with the libraries of the emulator's ABI; it is not part of the
@@ -108,7 +108,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("serial")
     parser.add_argument("apk")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--entries", default=",".join(ENTRIES), help=f"of {', '.join(ENTRIES)}")
     parser.add_argument("--screenshots")
     args = parser.parse_args()

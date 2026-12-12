@@ -46,7 +46,7 @@ import org.autojs.autojs.util.MarkdownHtml;
 import org.autojs.autojs.util.SnackbarUtils;
 import org.autojs.autojs.util.UpdateUtils;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 import org.jsoup.Jsoup;
@@ -732,8 +732,8 @@ public class UpdateChecker {
 
         public Builder(Context context) {
             mContext = context;
-            mGitHubUser = context.getString(R.string.developer_full_name);
-            mGitHubRepo = context.getString(R.string.app_name);
+            mGitHubUser = context.getString(R.string.github_repository_owner);
+            mGitHubRepo = context.getString(R.string.github_repository_name);
         }
 
         public Builder(@NonNull View view) {

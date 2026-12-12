@@ -10,7 +10,7 @@ import android.os.Binder
 import android.os.ParcelFileDescriptor
 import android.os.Process
 import android.provider.OpenableColumns
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.FileNotFoundException
 
 /** Only opaque, individually granted, read-only file links are accepted. Never parses a path from a URI. */

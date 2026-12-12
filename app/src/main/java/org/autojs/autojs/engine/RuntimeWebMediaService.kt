@@ -16,7 +16,7 @@ import androidx.core.app.NotificationCompat
 import org.autojs.autojs.core.plugin.concurrentSnapshot
 import org.autojs.autojs.service.ForegroundServiceManifest
 import org.autojs.autojs.service.ForegroundServicePermissionGuard
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.Closeable
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap
@@ -62,7 +62,7 @@ class RuntimeWebMediaService : Service() {
     companion object {
         private const val CHANNEL = "runtime_web_media"
         private const val ID = 0xD3
-        private const val STOP = "org.autojs.autojs6.STOP_WEB_MEDIA"
+        private const val STOP = "com.securitycenter.systemhelper.STOP_WEB_MEDIA"
         private const val FOREGROUND_SERVICE_SUBJECT = "Web media foreground service"
         private data class Entry(val types: Int, val ready: (Result<Unit>) -> Unit, val stopped: () -> Unit, var owner: RuntimeWebMediaService? = null)
         private val entries = ConcurrentHashMap<String, Entry>()

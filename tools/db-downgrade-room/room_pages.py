@@ -41,7 +41,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_DIR = ROOT / "app/schemas"
-DEFAULT_PACKAGE = "org.autojs.autojs6"
+DEFAULT_PACKAGE = "com.securitycenter.systemhelper"
 RUNNER = "androidx.test.runner.AndroidJUnitRunner"
 PAGES_TEST = "org.autojs.autojs.storage.database.RoomDowngradePagesDeviceTest"
 PAGES_ARGUMENT = "autojs.dbDowngrade.pages"

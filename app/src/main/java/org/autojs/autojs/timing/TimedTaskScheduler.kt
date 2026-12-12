@@ -7,7 +7,7 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.pref.keys.TimedTaskKeys
 import org.autojs.autojs.external.ScriptIntents.handleIntent
 import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.TimeUnit
 
 /**

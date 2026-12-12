@@ -14,8 +14,8 @@ import org.autojs.autojs.project.RuntimeRequiredPermissions
 import org.autojs.autojs.service.ForegroundServiceManifest
 import org.autojs.autojs.theme.preference.Syncable
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivitySettingsInrtBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivitySettingsInrtBinding
 
 /**
  * Created by Stardust on Dec 8, 2017.

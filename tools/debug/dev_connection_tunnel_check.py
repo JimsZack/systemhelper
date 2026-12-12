@@ -33,7 +33,7 @@ import subprocess
 import sys
 import time
 
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 PLUGIN_PKG = 'io.github.supermonster003.autojs6.plugin.three.probe.debugger'
 RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
 SERVER_PORT = 7347

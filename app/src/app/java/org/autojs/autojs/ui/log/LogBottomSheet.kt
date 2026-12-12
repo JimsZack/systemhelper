@@ -34,8 +34,8 @@ import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ContextUtils.getColorsForMode
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.BottomSheetLogBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.BottomSheetLogBinding
 import java.io.File
 import kotlin.math.roundToInt
 import kotlin.properties.Delegates

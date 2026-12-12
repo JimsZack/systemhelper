@@ -43,7 +43,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scan_alignment  # noqa: E402
 
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 RUN_INTENT = f"{PACKAGE}/org.autojs.autojs.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/autojs6-release-check"
 SCRIPT_DIR = Path(__file__).resolve().parent

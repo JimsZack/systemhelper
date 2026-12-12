@@ -179,7 +179,7 @@ class HostCapabilityBrokerCore(
                 callback,
                 NodeBridgeResponse.failure(
                     recoverId(requestJson),
-                    NodeBridgeError.processDead("AutoJs6 $label capability broker is already destroyed."),
+                    NodeBridgeError.processDead("SystemHelper $label capability broker is already destroyed."),
                 ),
             )
             return
@@ -190,7 +190,7 @@ class HostCapabilityBrokerCore(
                 NodeBridgeResponse.failure(
                     recoverId(requestJson),
                     NodeBridgeError.resourceLimit(
-                        "AutoJs6 $label capability broker rejected an inline request of $requestBytes bytes " +
+                        "SystemHelper $label capability broker rejected an inline request of $requestBytes bytes " +
                                 "(limit ${HostCapabilityContract.MAX_BRIDGE_INLINE_JSON_BYTES}).",
                     ),
                 ),
@@ -202,7 +202,7 @@ class HostCapabilityBrokerCore(
                 callback,
                 NodeBridgeResponse.failure(
                     recoverId(requestJson),
-                    NodeBridgeError.invalidRequest(error.message ?: "AutoJs6 $label capability broker request is malformed."),
+                    NodeBridgeError.invalidRequest(error.message ?: "SystemHelper $label capability broker request is malformed."),
                 ),
             )
             return
@@ -222,7 +222,7 @@ class HostCapabilityBrokerCore(
         if (destroyed.compareAndSet(false, true)) {
             val message = reasonString(reason, HostCapabilityContract.KEY_ERROR_MESSAGE)
                 ?: reasonString(reason, HostCapabilityContract.KEY_ERROR_CODE)
-                ?: "AutoJs6 $label capability broker destroyed."
+                ?: "SystemHelper $label capability broker destroyed."
             dispatchQueue.destroy(NodeBridgeError.processDead(message))
             Log.i(TAG, "destroyed broker $id")
         }
@@ -236,7 +236,7 @@ class HostCapabilityBrokerCore(
             HostCapabilityGrant.Decision.Allowed -> null
             is HostCapabilityGrant.Decision.Denied -> when (decision.reason) {
                 HostCapabilityGrant.Reason.METHOD_NOT_GRANTED -> NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 $label session grant does not include ${request.module}.${request.method}.",
+                    message = "SystemHelper $label session grant does not include ${request.module}.${request.method}.",
                     module = request.module,
                     method = request.method,
                     category = NodeBridgeErrorCategory.CAPABILITY_DENIED,
@@ -247,7 +247,7 @@ class HostCapabilityBrokerCore(
                     decision.detail,
                 )
                 HostCapabilityGrant.Reason.REQUEST_TOO_LARGE -> NodeBridgeError.resourceLimit(
-                    message = "AutoJs6 $label session grant rejected ${request.module}.${request.method}: request payload is $requestBytes bytes, limit ${grant.maxRequestBytes}.",
+                    message = "SystemHelper $label session grant rejected ${request.module}.${request.method}: request payload is $requestBytes bytes, limit ${grant.maxRequestBytes}.",
                     module = request.module,
                     method = request.method,
                 )
@@ -263,7 +263,7 @@ class HostCapabilityBrokerCore(
             effective = NodeBridgeResponse.failure(
                 response.id,
                 NodeBridgeError.resourceLimit(
-                    "AutoJs6 $label capability broker result exceeds the inline limit of " +
+                    "SystemHelper $label capability broker result exceeds the inline limit of " +
                             "${HostCapabilityContract.MAX_BRIDGE_INLINE_JSON_BYTES} bytes; use a payload descriptor method.",
                 ),
             )
@@ -322,7 +322,7 @@ class HostCapabilityBrokerCore(
                 response = NodeBridgeResponse.failure(
                     response.id,
                     NodeBridgeError.resourceLimit(
-                        "AutoJs6 $label capability broker payload of $bytes bytes exceeds ${HostCapabilityContract.MAX_BRIDGE_PAYLOAD_BYTES}.",
+                        "SystemHelper $label capability broker payload of $bytes bytes exceeds ${HostCapabilityContract.MAX_BRIDGE_PAYLOAD_BYTES}.",
                     ),
                 ),
             )
@@ -350,7 +350,7 @@ class HostCapabilityBrokerCore(
         val bytes = response.resultJson?.toByteArray(StandardCharsets.UTF_8) ?: return null
         if (bytes.size <= 64 * 1024) return null
         if (bytes.size > HostCapabilityContract.MAX_BRIDGE_PAYLOAD_BYTES) return OneShotPayload(null, bytes.size.toLong(), "application/json",
-            NodeBridgeResponse.failure(response.id, NodeBridgeError.resourceLimit("AutoJs6 $label JSON result exceeds the payload limit.")))
+            NodeBridgeResponse.failure(response.id, NodeBridgeError.resourceLimit("SystemHelper $label JSON result exceeds the payload limit.")))
         var file: File? = null
         return try {
             file = File.createTempFile("host-json-", ".payload", appContext.cacheDir)
@@ -361,7 +361,7 @@ class HostCapabilityBrokerCore(
             OneShotPayload(descriptor, bytes.size.toLong(), "application/json", NodeBridgeResponse.success(response.id, result.toString()))
         } catch (_: Exception) {
             OneShotPayload(null, 0, "application/json", NodeBridgeResponse.failure(response.id,
-                NodeBridgeError.resourceLimit("AutoJs6 $label could not allocate a JSON payload descriptor.")))
+                NodeBridgeError.resourceLimit("SystemHelper $label could not allocate a JSON payload descriptor.")))
         } finally {
             file?.delete()
         }

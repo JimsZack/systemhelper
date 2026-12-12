@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.python
 
 import android.content.Context
 import android.os.Build
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.PythonRequestId
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract
 import java.nio.charset.StandardCharsets

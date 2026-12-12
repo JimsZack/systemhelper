@@ -19,7 +19,7 @@ import org.autojs.autojs.core.ui.inflater.AndroidResourceResolver
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ColorUtils.toInt
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.net.URL
 import java.util.concurrent.Executors

@@ -18,7 +18,7 @@ from physical_device import Device, snapshot, utc_now, write_json
 from run_framework_probe import checked, close_host_tasks
 from run_webview_probe import DevTools, OPENER
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 SCENARIOS = ("inputSelect", "inputCancel", "openSelect", "openCancel", "saveCancel", "directoryCancel")
 
 

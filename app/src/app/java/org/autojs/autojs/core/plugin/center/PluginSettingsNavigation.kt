@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.Intent
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 
 /**

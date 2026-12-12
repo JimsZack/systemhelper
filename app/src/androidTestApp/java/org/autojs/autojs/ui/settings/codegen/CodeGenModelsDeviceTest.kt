@@ -24,8 +24,8 @@ import org.autojs.autojs.core.accessibility.codegen.store.ModelDownloadSubscript
 import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
 import org.autojs.autojs.ui.floating.codegen.ModelComparisonView
 import org.autojs.autojs.ui.floating.codegen.ModelTransferDialog
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

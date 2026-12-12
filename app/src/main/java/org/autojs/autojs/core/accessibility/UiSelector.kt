@@ -35,7 +35,7 @@ import org.autojs.autojs.runtime.api.StringReadable
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.util.RhinoUtils.isMainThread
 import org.autojs.autojs.util.StringUtils.str
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable
 import java.util.concurrent.ExecutionException
 import java.util.concurrent.FutureTask

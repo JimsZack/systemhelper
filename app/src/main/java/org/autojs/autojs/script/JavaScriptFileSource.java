@@ -6,7 +6,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import org.autojs.autojs.pio.PFiles;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.io.File;
 import java.io.Reader;

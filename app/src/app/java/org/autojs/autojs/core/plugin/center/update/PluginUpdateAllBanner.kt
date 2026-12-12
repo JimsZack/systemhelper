@@ -8,8 +8,8 @@ import androidx.core.view.isVisible
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.PluginCenterUpdateAllBannerBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.PluginCenterUpdateAllBannerBinding
 
 /**
  * The banner on top of the Plugin Center list (plugin-center P5.3, D8): "N plugins can be updated, X in total" with

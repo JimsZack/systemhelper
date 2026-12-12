@@ -7,7 +7,7 @@ import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.project.LaunchConfig
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by Stardust on Dec 8, 2017.

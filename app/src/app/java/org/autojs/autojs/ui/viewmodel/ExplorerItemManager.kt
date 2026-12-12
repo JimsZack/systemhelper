@@ -7,7 +7,7 @@ import org.autojs.autojs.core.pref.store.set
 import org.autojs.autojs.model.explorer.ExplorerItem
 import org.autojs.autojs.model.explorer.ExplorerPage
 import org.autojs.autojs.model.explorer.ExplorerSorter
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by Stardust on Sep 30, 2017.

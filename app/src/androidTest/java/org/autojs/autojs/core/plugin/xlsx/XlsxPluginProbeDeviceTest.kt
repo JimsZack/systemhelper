@@ -20,7 +20,7 @@ import org.junit.Test
  * installed; the plugin's caller guard needs this host to be signed by the plugin's certificate.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.xlsx.XlsxPluginProbeDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.xlsx.XlsxPluginProbeDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 宿主绑定已安装的 3-Tally Sheet 插件并读取其 `getInfo` (3-Tally Sheet 路线图 P1.2): 发现找到插件, [XlsxPluginHost.probe] 应答宿主接受的

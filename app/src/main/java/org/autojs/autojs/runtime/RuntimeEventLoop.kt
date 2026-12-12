@@ -6,7 +6,7 @@ import org.autojs.autojs.rhino.AutoJsContext
 import org.autojs.autojs.rhino.ScriptEventLoop
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
 import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The [ScriptEventLoop] of a script: the timers of its threads and its console.

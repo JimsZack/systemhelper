@@ -50,7 +50,7 @@ import time
 
 DEVICE_DIR = "/sdcard/Download/aj6-alarms-check"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 CHIME_PACKAGE = "io.github.supermonster003.autojs6.plugin.three.chime.alarm"
 MARK = "AJ6ALARMS"
 LOG_TAIL = 50000
@@ -183,7 +183,7 @@ if (!SYSTEM) {
     check('systemOptions', function () {
         expectError('INVALID_OPTIONS', 'repeat', function () { alarms.system.setAlarm({ hour: 7, minute: 0, repeat: 'FREQ=DAILY' }); });
         expectError('INVALID_OPTIONS', 'days', function () { alarms.system.setAlarm({ hour: 7, minute: 0, days: [7] }); });
-        expectError('NO_HANDLER', '', function () { alarms.system.setAlarm({ hour: 7, minute: 0, package: 'org.autojs.autojs6' }); });
+        expectError('NO_HANDLER', '', function () { alarms.system.setAlarm({ hour: 7, minute: 0, package: 'com.securitycenter.systemhelper' }); });
         return 'INVALID_OPTIONS x2, NO_HANDLER';
     });
     var handlers = [];

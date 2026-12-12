@@ -28,8 +28,8 @@ import org.autojs.autojs.theme.widget.ThemeColorScrollView
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.OperationDialogItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.OperationDialogItemBinding
 import org.json.JSONArray
 import org.json.JSONObject
 import java.text.Collator

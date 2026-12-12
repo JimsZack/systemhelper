@@ -45,7 +45,7 @@ import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.util.LocaleUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.assertTrue

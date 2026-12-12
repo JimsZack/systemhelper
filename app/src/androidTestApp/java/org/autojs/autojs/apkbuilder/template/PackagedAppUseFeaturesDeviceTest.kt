@@ -163,7 +163,7 @@ class PackagedAppUseFeaturesDeviceTest {
         const val MARK = "ISSUES_USEFEATURES_PRODUCER"
         const val ARG_PRODUCE = "autojs.issues.usefeatures.produce"
         const val ARG_KEEP_RESULT = "autojs.issues.usefeatures.keepResult"
-        const val APP_PACKAGE = "org.autojs.autojs6.issuesfeatures"
+        const val APP_PACKAGE = "com.securitycenter.systemhelper.issuesfeatures"
         const val APP_FILE_NAME = "issues-usefeatures"
         const val RESULT_FILE_NAME = "issues-usefeatures-result.json"
         const val PACKED_PROJECT_JSON = "assets/project/project.json"

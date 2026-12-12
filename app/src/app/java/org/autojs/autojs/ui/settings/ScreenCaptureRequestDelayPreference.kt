@@ -5,7 +5,7 @@ import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.RunningKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on Jan 19, 2026.

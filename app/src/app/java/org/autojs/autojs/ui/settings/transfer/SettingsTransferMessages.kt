@@ -12,7 +12,7 @@ import org.autojs.autojs.core.pref.archive.SettingsEffects
 import org.autojs.autojs.core.pref.deploy.DeploymentException
 import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract
 import java.text.DateFormat
 import java.util.Date

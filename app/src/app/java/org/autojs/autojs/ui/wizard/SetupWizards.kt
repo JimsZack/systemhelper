@@ -28,7 +28,7 @@ import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
 import org.autojs.autojs.util.SnackbarUtils.coverNavigationBar
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Entry of the setup wizards. After the first launch the home screen shows a welcome snackbar

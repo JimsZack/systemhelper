@@ -38,7 +38,7 @@ import java.util.UUID
  * disk are renamed by the host executor and restored by the plugin's Undo. Skipped without the plugin.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.batchrename.BatchRenameExplorerFlowTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.batchrename.BatchRenameExplorerFlowTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: 文件管理器路径的端到端测试 (Batch Rename 路线图 P4.4): 宿主的 Explorer Action 注册表提供已安装插件的三个改名动作, 启动器以真实

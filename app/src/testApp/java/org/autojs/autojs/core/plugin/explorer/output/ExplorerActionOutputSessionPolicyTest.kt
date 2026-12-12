@@ -74,7 +74,7 @@ class ExplorerActionOutputSessionPolicyTest {
 
     private companion object {
         const val TRANSACTION_ID = "123e4567-e89b-42d3-a456-426614174000"
-        const val AUTHORITY = "org.autojs.autojs6.explorer_action_output"
+        const val AUTHORITY = "com.securitycenter.systemhelper.explorer_action_output"
         const val PLUGIN_PACKAGE = "com.example.image"
     }
 }

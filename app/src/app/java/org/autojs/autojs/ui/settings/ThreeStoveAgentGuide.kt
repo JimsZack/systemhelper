@@ -11,7 +11,7 @@ import kotlinx.coroutines.*
 import org.autojs.autojs.core.plugin.agent.*
 import org.autojs.autojs.core.plugin.center.*
 import org.autojs.autojs.core.pref.keys.CredentialKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 
 /**

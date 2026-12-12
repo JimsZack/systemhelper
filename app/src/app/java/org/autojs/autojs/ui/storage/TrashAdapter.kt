@@ -6,7 +6,7 @@ import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import org.autojs.autojs.storage.history.TrashEntities
 import org.autojs.autojs.storage.history.TrashExpiry
-import org.autojs.autojs6.databinding.ItemTrashBinding
+import com.securitycenter.systemhelper.databinding.ItemTrashBinding
 
 /**
  * Display row: the item plus its derived state, so [DiffUtil] notices countdown / broken-state changes.

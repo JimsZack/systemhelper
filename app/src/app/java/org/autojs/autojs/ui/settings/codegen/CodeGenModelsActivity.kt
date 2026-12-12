@@ -71,9 +71,9 @@ import org.autojs.autojs.ui.settings.codegen.CodeGenModelsViewModel.RowStatus
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityCodegenModelsBinding
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityCodegenModelsBinding
 import java.io.FileNotFoundException
 import java.io.IOException
 import java.io.InputStream

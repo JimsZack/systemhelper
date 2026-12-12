@@ -16,7 +16,7 @@ import com.bumptech.glide.Glide
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull

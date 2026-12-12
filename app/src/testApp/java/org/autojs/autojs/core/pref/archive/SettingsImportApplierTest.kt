@@ -152,7 +152,7 @@ class SettingsImportApplierTest : DomainKeysTestBase() {
         val exported = ByteArrayOutputStream().also {
             SettingsArchiveWriter.write(
                 it, SettingsSnapshot.capture(listOf(SettingCategory.APPEARANCE, SettingCategory.CONSOLE)), "t",
-                SettingsArchiveManifest.Host("org.autojs.autojs6", 5460, "6.8.0"), SettingsArchiveManifest.Device("XQ-DQ72", 35),
+                SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5460, "6.8.0"), SettingsArchiveManifest.Device("XQ-DQ72", 35),
             )
         }.toByteArray()
         // This device: other values, and a key the archive does not have.

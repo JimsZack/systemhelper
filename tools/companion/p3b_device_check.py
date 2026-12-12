@@ -1,7 +1,7 @@
 """Device check of opening companion packs (docs/companion/ROADMAP.md P3.1, P4.1; companion-p3b-open).
 
 Usage:
-  py -3.12 -I tools/companion/p3b_device_check.py -s SERIAL [--package org.autojs.autojs6] [--keep]
+  py -3.12 -I tools/companion/p3b_device_check.py -s SERIAL [--package com.securitycenter.systemhelper] [--keep]
       [--only resolve|samples]
 
 Checks, one line each (PASS / FAIL and the key values only):
@@ -280,7 +280,7 @@ def verify_first_launch(dev, package, s, keep):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('-s', '--serial', required=True)
-    p.add_argument('--package', default='org.autojs.autojs6')
+    p.add_argument('--package', default='com.securitycenter.systemhelper')
     p.add_argument('--only', choices=['resolve', 'samples', 'first-launch-prepare', 'first-launch-verify'])
     p.add_argument('--keep', action='store_true')
     p.add_argument('--allow-clear', action='store_true', help='first-launch-prepare: clear the data of the host')

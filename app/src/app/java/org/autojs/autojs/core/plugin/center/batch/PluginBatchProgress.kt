@@ -8,7 +8,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallTarget
 import org.autojs.autojs.util.DialogUtils.applyProgressThemeColorTintLists
 import org.autojs.autojs.util.DialogUtils.setProgressNumberFormatByBytes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicLong
 import kotlin.math.roundToInt

@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The localized hint for the plugin [title]: what to allow in the system settings, with the Flyme path (D30); with

@@ -18,8 +18,8 @@ import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.ui.settings.ThreeStoveAgentLauncher
 import org.autojs.autojs.engine.NodeAccessibilitySmokeActivity
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentActions
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 import org.autojs.plugin.common.api.PluginCapabilityKeys
@@ -126,7 +126,7 @@ class ThreeStoveAgentEntryDeviceTest {
         val request = Intent(ThreeStoveAgentActions.ACTION_ATTACH_REQUEST).setPackage(context.packageName)
         assertFalse(ThreeStoveAgentAttachRequestReceiver.isAuthorizedRequest(context, request))
         val identity = PendingIntent.getBroadcast(context, 519,
-            Intent("org.autojs.autojs6.test.AGENT_IDENTITY").setPackage(context.packageName),
+            Intent("com.securitycenter.systemhelper.test.AGENT_IDENTITY").setPackage(context.packageName),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_CANCEL_CURRENT)
         try {
             request.putExtra(ThreeStoveAgentActions.EXTRA_ATTACH_IDENTITY, identity)
@@ -142,7 +142,7 @@ class ThreeStoveAgentEntryDeviceTest {
     /** The plugin's launcher intent reaches the splash screen first; only the request extras move on. */
     @Test fun splashForwardsOnlyTheAttachRequestExtras() {
         val identity = PendingIntent.getBroadcast(context, 520,
-            Intent("org.autojs.autojs6.test.AGENT_FORWARD").setPackage(context.packageName),
+            Intent("com.securitycenter.systemhelper.test.AGENT_FORWARD").setPackage(context.packageName),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_CANCEL_CURRENT)
         try {
             val launch = Intent(Intent.ACTION_MAIN).putExtra(ThreeStoveAgentActions.EXTRA_THREE_STOVE_AGENT_ATTACH, true)

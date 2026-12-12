@@ -29,7 +29,7 @@ import java.util.concurrent.ConcurrentHashMap;
  * Kotlin runtime excluded from androidTest packaging as a duplicate of the instrumented app.
  */
 public class InstallerSmokePipeProvider extends ContentProvider {
-    public static final String AUTHORITY = "org.autojs.autojs6.test.installer.smoke.pipe";
+    public static final String AUTHORITY = "com.securitycenter.systemhelper.test.installer.smoke.pipe";
 
     private static final class Entry {
         ParcelFileDescriptor writer;

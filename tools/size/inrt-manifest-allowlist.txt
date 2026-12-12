@@ -30,7 +30,7 @@ activity org.autojs.autojs.engine.NodeDialogActivity
 activity org.autojs.autojs.engine.RuntimeComposeActivity
 activity org.autojs.autojs.engine.RuntimeInteropActivity
 activity org.autojs.autojs.engine.RuntimeWebActionActivity
-provider org.autojs.autojs.deviceid.DeviceIdProvider
+provider org.autojs.autojs.manager.deviceid.DeviceIdProvider
 receiver org.autojs.autojs.timing.TaskReceiver actions=org.autojs.autojs.action.task
 receiver org.autojs.autojs.timing.TimedTaskAlarmReceiver
 receiver org.autojs.autojs.timing.BootCompletedReceiver actions=android.intent.action.BOOT_COMPLETED,android.intent.action.LOCKED_BOOT_COMPLETED

@@ -20,7 +20,7 @@ import org.autojs.autojs.util.DialogUtils.applyProgressThemeColorTintLists
 import org.autojs.autojs.util.DialogUtils.setProgressNumberFormatByBytes
 import org.autojs.autojs.util.IntentUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.downloadkit.DownloadFailure
 import org.autojs.plugin.downloadkit.DownloadFailureKind
 import kotlin.math.roundToInt

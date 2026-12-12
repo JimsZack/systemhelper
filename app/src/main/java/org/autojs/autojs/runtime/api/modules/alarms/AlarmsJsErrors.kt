@@ -4,7 +4,7 @@ import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.alarm.api.AlarmErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError

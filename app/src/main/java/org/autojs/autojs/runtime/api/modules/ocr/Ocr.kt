@@ -234,7 +234,7 @@ class Ocr(private val scriptRuntime: ScriptRuntime) : ArgumentGuards() {
             if (requested != OcrMode.AUTO) return Selection(requested)
             if (isInrt) {
                 val embedded = availableModes().firstOrNull()
-                    ?: throw IllegalStateException(GlobalAppContext.get().getString(org.autojs.autojs6.R.string.error_no_available_ocr_engine))
+                    ?: throw IllegalStateException(GlobalAppContext.get().getString(com.securitycenter.systemhelper.R.string.error_no_available_ocr_engine))
                 return Selection(embedded)
             }
             val plugin = runBlocking(scriptRuntime.coroutineContext) {

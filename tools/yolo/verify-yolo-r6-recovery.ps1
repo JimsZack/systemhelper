@@ -55,7 +55,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
 $protectedSerial = "QV710AF65F"
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $testPackage = "$hostPackage.test"
 $runner = "androidx.test.runner.AndroidJUnitRunner"

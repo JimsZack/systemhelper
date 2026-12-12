@@ -163,7 +163,7 @@ object XlsxErrorMapper {
         XlsxErrorCodes.READ_ONLY -> "the workbook is read-only"
         XlsxErrorCodes.FORMULA_ERROR -> "formula evaluation failed"
         XlsxErrorCodes.SESSION_CLOSED -> "the handle is closed"
-        XlsxErrorCodes.UI_REQUIRES_FOREGROUND -> "the viewer needs AutoJs6 in the foreground"
+        XlsxErrorCodes.UI_REQUIRES_FOREGROUND -> "the viewer needs SystemHelper in the foreground"
         XlsxErrorCodes.STORAGE_PERMISSION_DENIED -> "storage permission denied"
         XlsxErrorCodes.CANCELLED -> "operation cancelled"
         XlsxErrorCodes.TIMEOUT -> "operation timed out"

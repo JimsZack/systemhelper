@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.exception
 
 import android.content.Context
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on Mar 23, 2026.

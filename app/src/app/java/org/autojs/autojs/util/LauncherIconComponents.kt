@@ -9,7 +9,7 @@ import android.content.pm.ShortcutManager
 import android.os.Build
 import org.autojs.autojs.core.pref.keys.GeneralKeys
 import org.autojs.autojs.external.shortcut.ShortcutActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The launcher components of the two launcher icons (adaptive / transparent background), switched without the

@@ -110,7 +110,7 @@ class Issue594ForegroundServiceProducerDeviceTest {
         const val ARG_APPS = "autojs.issue594.apps"
         const val APP_CUSTOM = "custom"
         const val APP_DEFAULT = "default"
-        const val PACKAGE_PREFIX = "org.autojs.autojs6.issue594"
+        const val PACKAGE_PREFIX = "com.securitycenter.systemhelper.issue594"
 
         // The 4 permissions of the report. zh-CN: 报告里的 4 项权限.
         val CUSTOM_PERMISSIONS = listOf(

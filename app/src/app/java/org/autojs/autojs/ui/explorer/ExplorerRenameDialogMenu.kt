@@ -12,7 +12,7 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.model.explorer.ExplorerItem
 import org.autojs.autojs.ui.storage.BatchRenameHistoryActivity
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * One entry of the "More" menu in the title of the Explorer rename dialog (Batch Rename plugin roadmap D10c / D29).

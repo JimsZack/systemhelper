@@ -19,7 +19,7 @@ import org.autojs.autojs.ui.jvm.JvmSourcePluginUi;
 import org.autojs.autojs.util.IntentUtils;
 import org.autojs.autojs.util.ScriptOriginResolver;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 import java.io.File;
 import java.io.FileNotFoundException;

@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.LayoutInspectorKeys
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Node attributes with a stable selection layout and a remembered selector copy format. */
 class NodeInfoDialog(private val context: Context) {

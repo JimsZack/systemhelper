@@ -51,7 +51,7 @@ import org.autojs.autojs.runtime.resource.RuntimeResourceScope;
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage;
 import org.autojs.autojs.script.ScriptSource;
 import org.autojs.autojs.util.BitmapUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 import org.opencv.android.Utils;

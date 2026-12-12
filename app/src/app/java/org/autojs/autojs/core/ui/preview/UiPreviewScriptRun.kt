@@ -24,7 +24,7 @@ import org.autojs.autojs.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.script.ScriptSource
 import org.autojs.autojs.script.StringScriptSource
 import org.autojs.autojs.script.TypeScriptStringSource
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.UiPreviewContract
 import org.mozilla.javascript.RhinoException

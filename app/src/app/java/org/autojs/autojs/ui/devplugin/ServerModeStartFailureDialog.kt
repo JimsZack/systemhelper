@@ -8,7 +8,7 @@ import org.autojs.autojs.pluginclient.ServerStartFailure.Kind
 import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Explains why server mode did not start (docs/feedback-680/ROADMAP.md F19): a missing local network permission with

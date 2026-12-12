@@ -10,7 +10,7 @@ import org.autojs.autojs.core.plugin.xlsx.XlsxErrorMapper
 import org.autojs.autojs.core.plugin.xlsx.XlsxHandleRegistry
 import org.autojs.autojs.core.plugin.xlsx.XlsxPluginException
 import org.autojs.autojs.core.plugin.xlsx.XlsxPluginHost
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.xlsx.api.XlsxContract
 import org.autojs.plugin.xlsx.api.XlsxErrorCodes
 import java.io.Closeable

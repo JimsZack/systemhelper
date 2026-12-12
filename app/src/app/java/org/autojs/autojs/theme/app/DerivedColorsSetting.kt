@@ -7,7 +7,7 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorSource
 import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The "Derived colors" setting (D2, roadmap P4.6): off keeps the accent and dark colors equal to the primary color;

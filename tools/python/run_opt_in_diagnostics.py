@@ -21,7 +21,7 @@ sys.path.insert(0, str(ROOT / "tools" / "sdk37"))
 import physical_device  # noqa: E402
 
 PACKAGE = "org.autojs.autojs.core.plugin.python."
-RUNNER = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
 DIAGNOSTICS = {
     "PythonRuntimeU1R1StartLeaseInstrumentationTest": ("autojs.python.u1r1.startLease.enabled", 1),
     "PythonRuntimeU1R2BinderInstrumentationTest": ("autojs.python.u1r2.binder.enabled", 2),

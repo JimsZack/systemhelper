@@ -8,8 +8,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogConsoleSettingsBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogConsoleSettingsBinding
 import kotlin.math.roundToInt
 
 /**

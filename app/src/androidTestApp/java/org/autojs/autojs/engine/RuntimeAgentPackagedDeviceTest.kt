@@ -10,8 +10,8 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.core.plugin.agent.ThreeStoveAgentLinkController
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray
 import org.json.JSONObject
@@ -25,7 +25,7 @@ class RuntimeAgentPackagedDeviceTest {
     private val context = InstrumentationRegistry.getInstrumentation().targetContext
     private val harness = CaptureWorkerBridgeDeviceTest()
     private val controls = RuntimeWebMediaControls(harness)
-    private fun packageName(mode: String) = "org.autojs.autojs6.interop.aiagent.$mode"
+    private fun packageName(mode: String) = "com.securitycenter.systemhelper.interop.aiagent.$mode"
 
     @Test fun produce() = harness.withFixture {
         val target = RuntimeAgentDeviceTest().localTarget()

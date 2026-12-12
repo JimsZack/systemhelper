@@ -66,7 +66,7 @@ class InstallerSourceDeviceTest {
     fun profileRetainedProviderAliasProtectsTheOwnedFile() = withDirectory { directory ->
         val first = File(directory, "first.apk").apply { writeText("shared source fixture") }
         val id = java.util.UUID.randomUUID().toString()
-        val uri = Uri.parse("content://org.autojs.autojs6.test.installer.sources/fixture/$id")
+        val uri = Uri.parse("content://com.securitycenter.systemhelper.test.installer.sources/fixture/$id")
         InstallerSource.fromFile(first, item = 0).use { source ->
             try {
                 ParcelFileDescriptor.dup(source.descriptor.fileDescriptor).use { shared ->
@@ -110,7 +110,7 @@ class InstallerSourceDeviceTest {
 
     @Test
     fun unknownSizeContentPipeCanBeConsumedWithoutOwningItsSource() {
-        InstallerSource.fromUri(context, Uri.parse("content://org.autojs.autojs6.test.installer.sources/stream")).use { source ->
+        InstallerSource.fromUri(context, Uri.parse("content://com.securitycenter.systemhelper.test.installer.sources/stream")).use { source ->
             assertEquals("stream.apk", source.displayName)
             assertEquals(-1L, source.size)
             assertNull(source.ownedFile)
@@ -125,11 +125,11 @@ class InstallerSourceDeviceTest {
     fun cancelledProviderOpenAndDeniedPermissionHaveSourceErrors() {
         val cancelled = CancellationSignal().apply { cancel() }
         val failure = assertThrows(OperationCanceledException::class.java) {
-            InstallerSource.fromUri(context, Uri.parse("content://org.autojs.autojs6.test.installer.sources/stream"), cancellationSignal = cancelled)
+            InstallerSource.fromUri(context, Uri.parse("content://com.securitycenter.systemhelper.test.installer.sources/stream"), cancellationSignal = cancelled)
         }
         assertEquals(InstallerErrorCodes.CANCELLED, InstallerErrorMapper.fromThrowable(failure, InstallerErrorMapper.Phase.SOURCE).code)
         val denied = assertThrows(SecurityException::class.java) {
-            InstallerSource.fromUri(context, Uri.parse("content://org.autojs.autojs6.test.installer.sources/denied"))
+            InstallerSource.fromUri(context, Uri.parse("content://com.securitycenter.systemhelper.test.installer.sources/denied"))
         }
         assertEquals(InstallerErrorCodes.SOURCE_UNREADABLE, InstallerErrorMapper.fromThrowable(denied, InstallerErrorMapper.Phase.SOURCE).code)
     }

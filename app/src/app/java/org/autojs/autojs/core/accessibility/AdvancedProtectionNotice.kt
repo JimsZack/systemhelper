@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Build
 import android.security.advancedprotection.AdvancedProtectionManager
 import androidx.core.content.ContextCompat
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** Reports the global mode, never a claim that a particular service is restricted. */
 object AdvancedProtectionNotice {

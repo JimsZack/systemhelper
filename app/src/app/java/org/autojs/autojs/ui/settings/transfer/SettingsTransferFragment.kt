@@ -20,7 +20,7 @@ import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.companion.apply.CompanionPackApplyActivity
 import org.autojs.autojs.ui.companion.export.CompanionPackExportFragment
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The preferences of "Manage AutoJs6 settings" (docs/settings/ROADMAP.md D4 / T10), written like `ShortcutBackupFragment`:

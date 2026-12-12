@@ -11,7 +11,7 @@ import android.widget.LinearLayout
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.max
 import kotlin.math.roundToInt
 

@@ -5,7 +5,7 @@ import org.autojs.autojs.core.pref.RegisteredName
 import org.autojs.autojs.core.pref.SettingCategory.Companion.RECORD
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Settings > Record scripts (docs/settings/ROADMAP.md P2.4, appendix A.1 `record`): the volume key, the toast and the

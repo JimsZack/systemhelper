@@ -7,7 +7,7 @@ import org.autojs.autojs.core.plugin.jvm.AndroidJvmSourceTransport
 import org.autojs.autojs.core.plugin.jvm.JvmSourceProviderLanguagePolicy
 import org.autojs.autojs.script.JvmSourceKind
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.jvmsource.api.JvmSourceContract
 import org.autojs.plugin.jvmsource.api.JvmSourceLanguage
 import java.util.concurrent.atomic.AtomicBoolean

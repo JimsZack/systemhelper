@@ -13,7 +13,7 @@ import org.autojs.autojs.core.debug.DebugWaitListener
 import org.autojs.autojs.core.debug.DebugWaitState
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.util.Locale
 
 /**

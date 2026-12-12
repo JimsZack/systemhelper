@@ -136,7 +136,7 @@ class TaskModulesTest {
             "typeof settings.isEnabled('stable_mode')" to "\"boolean\"",
             "(function () { var v = settings.isEnabled('stable_mode'); settings.setEnabled('stable_mode', v); return settings.isEnabled('stable_mode') === v; })()" to "true",
             "typeof powerManager.isIgnoringBatteryOptimizations()" to "\"boolean\"",
-            "powerManager.isIgnoringBatteryOptimizations('org.autojs.autojs6') === powerManager.isIgnoringBatteryOptimizations()" to "true",
+            "powerManager.isIgnoringBatteryOptimizations('com.securitycenter.systemhelper') === powerManager.isIgnoringBatteryOptimizations()" to "true",
             "Array.isArray(tasks.queryTimedTasks())" to "true",
             "tasks.queryIntentTasks({ action: 'aj6.p34.none' }).length" to "0",
             "tasks.getTimedTask(-1)" to "null",

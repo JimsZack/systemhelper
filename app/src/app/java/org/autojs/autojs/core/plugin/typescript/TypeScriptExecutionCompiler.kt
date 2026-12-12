@@ -15,7 +15,7 @@ import org.autojs.autojs.script.NodeProjectLaunchSource
 import org.autojs.autojs.script.ScriptSource
 import org.autojs.autojs.script.TypeScriptFileSource
 import org.autojs.autojs.script.TypeScriptStringSource
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.typescript.api.TypeScriptCompilerContract
 import org.autojs.plugin.typescript.api.TypeScriptR2Contract
 

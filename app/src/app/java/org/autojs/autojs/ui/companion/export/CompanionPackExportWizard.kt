@@ -50,9 +50,9 @@ import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogCompanionExportFormBinding
-import org.autojs.autojs6.databinding.DialogCompanionExportPageBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogCompanionExportFormBinding
+import com.securitycenter.systemhelper.databinding.DialogCompanionExportPageBinding
 import java.io.File
 import java.io.FileOutputStream
 import java.time.ZoneId

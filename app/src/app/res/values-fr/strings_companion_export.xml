@@ -11,7 +11,7 @@
     <string name="companion_export_done_title">Pack compagnon exporté</string>
     <string name="companion_export_empty">Le pack n\'a encore aucun contenu. Revenez aux étapes précédentes pour choisir des plugins, des paramètres, des permissions ou des fichiers.</string>
     <string name="companion_export_entry">Exporter un pack compagnon</string>
-    <string name="companion_export_entry_summary">Regrouper les plugins, les paramètres, le profil de permissions et les fichiers de projet dans un seul fichier .aj6pack pour configurer en une étape un AutoJs6 nouvellement installé</string>
+    <string name="companion_export_entry_summary">Regrouper les plugins, les paramètres, le profil de permissions et les fichiers de projet dans un seul fichier .aj6pack pour configurer en une étape un SystemHelper nouvellement installé</string>
     <string name="companion_export_estimate">Taille estimée: %1$s</string>
     <string name="companion_export_failed_title">Échec de l\'exportation du pack compagnon</string>
     <string name="companion_export_failure_cancelled">L\'écriture a été annulée.</string>
@@ -35,9 +35,9 @@
     <string name="companion_export_files_symlink">Lien symbolique, impossible à emporter</string>
     <string name="companion_export_files_unreadable">Impossible de lire le répertoire de travail. Veuillez vérifier la permission de stockage.</string>
     <string name="companion_export_files_up">Niveau supérieur</string>
-    <string name="companion_export_host_hint">Avec l\'APK dans le pack, l\'outil en ligne de commande sur ordinateur peut installer AutoJs6 avant les plugins. L\'application du pack sur un appareil ne l\'installe pas.</string>
-    <string name="companion_export_host_include">Emporter l\'APK d\'AutoJs6 de cet appareil</string>
-    <string name="companion_export_host_split">AutoJs6 est installé en APK fractionnés sur cet appareil, son APK ne peut donc pas être emporté.</string>
+    <string name="companion_export_host_hint">Avec l\'APK dans le pack, l\'outil en ligne de commande sur ordinateur peut installer SystemHelper avant les plugins. L\'application du pack sur un appareil ne l\'installe pas.</string>
+    <string name="companion_export_host_include">Emporter l\'APK d\'SystemHelper de cet appareil</string>
+    <string name="companion_export_host_split">SystemHelper est installé en APK fractionnés sur cet appareil, son APK ne peut donc pas être emporté.</string>
     <string name="companion_export_installer_missing">3-Setup Installer n\'est pas installé sur cet appareil. Installez-le depuis le centre des plugins et emportez-le, afin que l\'appareil cible puisse installer les autres plugins en silence une fois autorisé.</string>
     <string name="companion_export_installer_tick">Cocher</string>
     <string name="companion_export_installer_unticked">3-Setup Installer n\'est pas coché. Sans lui, l\'appareil cible demande une confirmation dans une page système pour chaque plugin installé.</string>
@@ -49,9 +49,9 @@
     <string name="companion_export_loading">Lecture des plugins et des permissions de cet appareil...</string>
     <string name="companion_export_location_canceled">Aucun emplacement choisi</string>
     <string name="companion_export_name_hint">Nom (facultatif, pour l\'affichage seulement)</string>
-    <string name="companion_export_name_note">L\'étape suivante choisit l\'emplacement d\'enregistrement. Conservez le suffixe .aj6pack afin qu\'AutoJs6 puisse ouvrir le fichier sur d\'autres appareils.</string>
+    <string name="companion_export_name_note">L\'étape suivante choisit l\'emplacement d\'enregistrement. Conservez le suffixe .aj6pack afin qu\'SystemHelper puisse ouvrir le fichier sur d\'autres appareils.</string>
     <string name="companion_export_part_files">Fichiers</string>
-    <string name="companion_export_part_host">AutoJs6</string>
+    <string name="companion_export_part_host">SystemHelper</string>
     <string name="companion_export_part_permissions">Permissions</string>
     <string name="companion_export_part_plugins">Plugins</string>
     <string name="companion_export_part_settings">Paramètres</string>

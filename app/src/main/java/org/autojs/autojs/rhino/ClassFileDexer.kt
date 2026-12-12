@@ -6,7 +6,7 @@ import androidx.annotation.VisibleForTesting
 import net.lingala.zip4j.ZipFile
 import net.lingala.zip4j.model.ZipParameters
 import org.autojs.autojs.util.StringUtils.str
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 import kotlin.random.Random

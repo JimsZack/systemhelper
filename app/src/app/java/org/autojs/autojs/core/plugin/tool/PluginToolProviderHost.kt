@@ -8,7 +8,7 @@ import org.autojs.autojs.core.plugin.PluginDiscoveryRecovery
 import org.autojs.autojs.core.plugin.ServiceBindingLease
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.tool.api.IPluginToolCallback
 import org.autojs.plugin.tool.api.IPluginToolProvider

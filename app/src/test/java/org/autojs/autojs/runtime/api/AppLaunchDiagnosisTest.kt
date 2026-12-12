@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api
 import org.autojs.autojs.runtime.api.AppLaunchDiagnosis.Facts
 import org.autojs.autojs.runtime.api.AppLaunchDiagnosis.LaunchPermission
 import org.autojs.autojs.runtime.api.AppLaunchDiagnosis.Reason
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

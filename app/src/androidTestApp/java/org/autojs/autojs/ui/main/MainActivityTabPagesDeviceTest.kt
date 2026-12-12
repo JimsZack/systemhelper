@@ -19,7 +19,7 @@ import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.doc.DocumentationFragment
 import org.autojs.autojs.ui.main.plugin.PluginFragment
 import org.autojs.autojs.ui.main.scripts.ExplorerFragment
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

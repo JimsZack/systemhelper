@@ -4,7 +4,7 @@ import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.plugin.nativealign.NativePageSize
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 object PluginNativeAlignmentPrompt {
     /**

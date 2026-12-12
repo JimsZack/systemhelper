@@ -36,7 +36,7 @@ import kotlin.math.abs
  * `PLUGIN_UNAVAILABLE`. Each test skips itself when the device is in the other state.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.gallery.GalleryScriptApiTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.gallery.GalleryScriptApiTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: `gallery` 脚本 API 端到端测试 (3-Maple Image 路线图 M6, 10.4): 脚本经正式 Rhino 引擎针对已安装的 3-Maple Image (3.4.0 及以上)

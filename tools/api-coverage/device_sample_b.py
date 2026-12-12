@@ -38,8 +38,8 @@ import uuid
 from device_sample_a import (adb, sh, package_state as installed_package_state, md5, install_files, parse_instrumentation,
                              failure_message, fetch_evidence, summarize)
 
-HOST = "org.autojs.autojs6"
-HOST_TEST = "org.autojs.autojs6.test"
+HOST = "com.securitycenter.systemhelper"
+HOST_TEST = "com.securitycenter.systemhelper.test"
 NODE = "io.github.supermonster003.autojs6.plugin.nodejs"
 BUN = "io.github.supermonster003.autojs6.plugin.bun.runtime"
 MAIL = "io.github.supermonster003.autojs6.plugin.three.stamp.mail"

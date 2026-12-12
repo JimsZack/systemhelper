@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api.modules.ui
 import android.content.Context as AndroidContext
 import android.view.View
 import androidx.annotation.StringRes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.autojs.core.ui.JsViewHelper
 import org.autojs.autojs.core.ui.ViewExtras
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish

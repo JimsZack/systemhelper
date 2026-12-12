@@ -20,7 +20,7 @@ import org.autojs.autojs.ui.storage.RevisionListActivity
 import org.autojs.autojs.util.DialogUtils
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException
 import java.security.MessageDigest

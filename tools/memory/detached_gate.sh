@@ -13,7 +13,7 @@
 # the host's memory-gate directory), .logcat (AJ6MEM and TestRunner lines), .crash (the crash buffer) and .done.
 export MSYS_NO_PATHCONV=1
 CMD=$1; S=$2; DIR=$3; RUN=$4; SC=$5
-PKG=org.autojs.autojs6
+PKG=com.securitycenter.systemhelper
 RUNNER="$PKG.test/androidx.test.runner.AndroidJUnitRunner"
 cr=$(printf '\r')
 dsh() { adb -s "$S" shell "$@" | tr -d "$cr"; }

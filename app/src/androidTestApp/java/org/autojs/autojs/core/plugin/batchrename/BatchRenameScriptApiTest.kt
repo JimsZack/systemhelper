@@ -31,7 +31,7 @@ import java.util.concurrent.atomic.AtomicReference
  * `PLUGIN_UNAVAILABLE`. Each test skips itself when the device is in the other state.
  *
  * ```
- * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.batchrename.BatchRenameScriptApiTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+ * adb shell am instrument -w -e class org.autojs.autojs.core.plugin.batchrename.BatchRenameScriptApiTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
  * ```
  *
  * zh-CN: `files.batchRename` 脚本 API 端到端测试 (插件路线图 P3.2): 脚本经正式 Rhino 引擎运行, 把所见写入标记文件. 安装了 Batch Rename

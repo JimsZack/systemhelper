@@ -102,7 +102,7 @@ class CompanionPackManifestTest {
             "formatVersion" to 1.0,
             "createdAt" to 20261114,
             "name" to 5,
-            "host" to "org.autojs.autojs6",
+            "host" to "com.securitycenter.systemhelper",
             "host.versionCode" to "6641",
             "host.versionCode" to 6641.5,
             "host.abis" to "arm64-v8a",
@@ -165,7 +165,7 @@ class CompanionPackManifestTest {
         assertEquals(2, newer.formatVersion)
         assertTrue(newer.isNewerFormat)
         assertEquals(setOf(Warning.NEWER_FORMAT), newer.warnings(HOST))
-        assertEquals(setOf(Warning.NEWER_FORMAT, Warning.OTHER_HOST_PACKAGE), newer.warnings("org.autojs.autojs6.inrt"))
+        assertEquals(setOf(Warning.NEWER_FORMAT, Warning.OTHER_HOST_PACKAGE), newer.warnings("com.securitycenter.systemhelper.inrt"))
         assertEquals(emptySet<Warning>(), standardPack().manifest.warnings(HOST))
         // A newer version with fields of its own still reads.
         decode { it["formatVersion"] = 7; it["signature"] = mapOf("alg" to "x") }

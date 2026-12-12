@@ -20,8 +20,8 @@ param(
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version Latest
 
-$hostPackage = "org.autojs.autojs6"
-$testPackage = "org.autojs.autojs6.test"
+$hostPackage = "com.securitycenter.systemhelper"
+$testPackage = "com.securitycenter.systemhelper.test"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.lua.runtime"
 $runner = "$testPackage/androidx.test.runner.AndroidJUnitRunner"
 $selector = "org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions"

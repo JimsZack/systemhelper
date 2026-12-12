@@ -11,9 +11,9 @@ import org.autojs.autojs.tool.ProcessExitHistory
 import org.autojs.autojs.tool.ProcessExitHistory.Category
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs6.BuildConfig
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ActivityProcessExitHistoryBinding
+import com.securitycenter.systemhelper.BuildConfig
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ActivityProcessExitHistoryBinding
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

@@ -24,7 +24,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 SERIAL = os.environ.get("ANDROID_SERIAL", "")
-HOST_PKG = "org.autojs.autojs6"
+HOST_PKG = "com.securitycenter.systemhelper"
 SAMPLE_ROOT = Path(__file__).resolve().parents[2] / "app/src/main/assets-app/sample"
 DEVICE_ROOT = "/sdcard/Scripts/autojs4-compare"
 OUT = Path(__file__).resolve().parent / "compare"

@@ -12,7 +12,7 @@ import org.autojs.autojs.tool.hang.HangReportStore
 import org.autojs.autojs.tool.hang.MainThreadWatchdog
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Tells the user once about the last automatic restart (feedback-680 P14.4). A freeze is not told, only listed on

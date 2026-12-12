@@ -4,7 +4,7 @@ const config = __SDK37_CONFIGURATION_CONFIG__;
 const application = context.getApplicationContext();
 const output = new java.io.File(context.getFilesDir(), "sdk37-config-" + config.caseId + ".json");
 const commandFile = new java.io.File(context.getFilesDir(), "sdk37-config-" + config.caseId + ".command");
-const R = Packages.org.autojs.autojs6.R;
+const R = Packages.com.securitycenter.systemhelper.R;
 const receipt = { caseId: config.caseId, target: context.getApplicationInfo().targetSdkVersion,
     sdk: android.os.Build.VERSION.SDK_INT, ready: false, events: [], commands: [], errors: [] };
 let current = null, interval = null, lastCommand = 0;

@@ -43,7 +43,7 @@
     <string name="default_value_working_directory">/脚本</string>
     <string name="description_ace_lsp_file_types_preference">LSP 仅会针对文件名符合所选后缀的文件启动. 使用默认值会恢复 JavaScript, TypeScript, JSON, Auto.js 与 Node.js 相关后缀.</string>
     <string name="description_local_network_permission">允许连接局域网中的设备和服务, 包括 VS Code 与 JetBrains IDE. 脚本可显式申请此权限.</string>
-    <string name="description_screen_capture_sharing">开启时 (默认), AutoJs6 进程内的全部屏幕捕获申请者共用一个捕获会话: Rhino 脚本, execScript 子脚本, Node.js / Bun 执行, 使用 getDisplayMedia 的网页, MCP Server 等插件的截图回退, 以及录屏. 第一个申请者弹出系统授权窗口, 之后参数兼容的申请者直接加入, 不再弹窗; 最后一个参与者退出后会话立即释放.\n\n申请参数与当前会话不兼容时 (显式指定了不同的方向或尺寸, 或使用 isAsync 异步帧流), 新申请者另建会话并再次弹出授权窗口, 系统随即停止当前会话, 其参与者在下次截图时重新申请. 同一时刻只能有一个录屏.\n\n关闭时每个申请者各自申请权限并建立会话, 与 6.8.0 及之前版本相同, 多个申请者会相互打断. 更改在下次申请时生效, 不影响已有会话.</string>
+    <string name="description_screen_capture_sharing">开启时 (默认), SystemHelper 进程内的全部屏幕捕获申请者共用一个捕获会话: Rhino 脚本, execScript 子脚本, Node.js / Bun 执行, 使用 getDisplayMedia 的网页, MCP Server 等插件的截图回退, 以及录屏. 第一个申请者弹出系统授权窗口, 之后参数兼容的申请者直接加入, 不再弹窗; 最后一个参与者退出后会话立即释放.\n\n申请参数与当前会话不兼容时 (显式指定了不同的方向或尺寸, 或使用 isAsync 异步帧流), 新申请者另建会话并再次弹出授权窗口, 系统随即停止当前会话, 其参与者在下次截图时重新申请. 同一时刻只能有一个录屏.\n\n关闭时每个申请者各自申请权限并建立会话, 与 6.8.0 及之前版本相同, 多个申请者会相互打断. 更改在下次申请时生效, 不影响已有会话.</string>
     <string name="description_stable_mode">稳定模式省略布局细节, 脚本分析布局时更稳定, 但可能影响获取的控件总量.\n需重启无障碍服务.</string>
     <string name="dialog_button_abandon">放弃</string>
     <string name="dialog_button_activate">激活</string>
@@ -88,8 +88,8 @@
     <string name="error_argument_name_for_class_name_and_member_func_name_cannot_be_nullish">参数 %1$s 对于 %2$s#%3$s 不可为 nullish</string>
     <string name="error_arguments_cannot_be_empty">参数列表不可为空</string>
     <string name="error_arguments_must_be_empty">参数列表需为空</string>
-    <string name="error_autojs6_version_must_not_be_lower_than_ver">AutoJs6 应用版本需不低于 %1$s</string>
-    <string name="error_autojs6_version_number_must_not_be_lower_than_num">AutoJs6 应用版本号需不低于 %1$s</string>
+    <string name="error_autojs6_version_must_not_be_lower_than_ver">SystemHelper 应用版本需不低于 %1$s</string>
+    <string name="error_autojs6_version_number_must_not_be_lower_than_num">SystemHelper 应用版本号需不低于 %1$s</string>
     <string name="error_both_bitmap_and_mat_are_null">Bitmap 与 Mat 不能同时为 null</string>
     <string name="error_cannot_be_null">%s 不能为 null</string>
     <string name="error_cannot_convert_value_into_a_script_runtime_path">无法将 %s 转换为脚本运行时路径</string>
@@ -100,20 +100,20 @@
     <string name="error_colon_must_follow_a_valid_ip_address">冒号需跟随有效的 IP 地址</string>
     <string name="error_compass_cannot_be_null">罗盘参数不能为 null</string>
     <string name="error_compose_duplicate_key">同级 Compose 节点必须使用不同的 key</string>
-    <string name="error_compose_host_too_old">请升级 AutoJs6 后使用插件 \"%1$s\"</string>
+    <string name="error_compose_host_too_old">请升级 SystemHelper 后使用插件 \"%1$s\"</string>
     <string name="error_compose_internal">3-Block Compose 发生内部错误</string>
     <string name="error_compose_invalid_argument">3-Block Compose 参数无效</string>
     <string name="error_compose_invalid_modifier">Compose 修饰符无效</string>
     <string name="error_compose_limit_exceeded">已超出 3-Block Compose 会话限制</string>
     <string name="error_compose_node_detached">Compose 节点未挂载到此会话</string>
-    <string name="error_compose_permission_required">请允许 AutoJs6 显示悬浮窗后使用 Compose 悬浮界面</string>
-    <string name="error_compose_plugin_incompatible">插件 \"%1$s\" 不兼容. 请升级 AutoJs6 和插件</string>
+    <string name="error_compose_permission_required">请允许 SystemHelper 显示悬浮窗后使用 Compose 悬浮界面</string>
+    <string name="error_compose_plugin_incompatible">插件 \"%1$s\" 不兼容. 请升级 SystemHelper 和插件</string>
     <string name="error_compose_plugin_system_disabled">插件 \"%1$s\" 已在 Android 设置中停用. 请启用后重试</string>
     <string name="error_compose_render_failed">Compose 渲染函数执行失败</string>
     <string name="error_compose_renderer_failed">3-Block Compose 渲染器发生错误</string>
     <string name="error_compose_scope_mismatch">此 Compose 修饰符不适用于当前父布局</string>
     <string name="error_compose_session_closed">3-Block Compose 会话已关闭</string>
-    <string name="error_compose_shared_dependencies">AutoJs6 与插件 \"%1$s\" 的依赖版本不匹配. 请将两者升级到兼容版本</string>
+    <string name="error_compose_shared_dependencies">SystemHelper 与插件 \"%1$s\" 的依赖版本不匹配. 请将两者升级到兼容版本</string>
     <string name="error_compose_ui_mode_required">挂载 3-Block Compose 需要 UI 模式. 请在脚本开头添加 \"ui\";</string>
     <string name="error_compose_unknown_component">未知 Compose 组件</string>
     <string name="error_compose_unknown_prop">未知 Compose 属性</string>
@@ -127,7 +127,7 @@
     <string name="error_email_taken">邮箱已被占用</string>
     <string name="error_embedded_paddle_ocr_onnx_runtime_libraries_missing">内置 Paddle OCR (ONNX Runtime) 缺少原生库: %1$s, 请在打包时勾选并注入 Paddle OCR 后重试.</string>
     <string name="error_empty_shell_command">命令为空</string>
-    <string name="error_enable_server">AutoJs6 服务启用失败: %s</string>
+    <string name="error_enable_server">SystemHelper 服务启用失败: %s</string>
     <string name="error_epub_plugin_unavailable">3-Folio EPUB 插件不可用. 请在插件中心安装, 启用或更新后重试.</string>
     <string name="error_excessive_height_for_template_n_region">高度超限: 模板图像 [%1$d] > 限定区域 [%2$d]</string>
     <string name="error_excessive_width_for_template_n_region">宽度超限: 模板图像 [%1$d] > 限定区域 [%2$d]</string>
@@ -172,7 +172,7 @@
     <string name="error_local_network_permission_hint">本地网络权限未开启. 如果目标位于局域网, 请在应用设置中允许附近的设备, 或调用 runtime.requestPermissions([\"access_local_network\"]), 完成授权后重试. 同时检查地址, 服务端与防火墙.</string>
     <string name="error_local_network_permission_required">请先允许本地网络权限, 再启动局域网服务端.</string>
     <string name="error_max_listeners_exceeded">超出最大监听器数量限制: %d</string>
-    <string name="error_may_not_have_root_access_to_run_auto_file">AutoJs6 可能因缺少 Root 权限而无法运行 \"auto\" 文件</string>
+    <string name="error_may_not_have_root_access_to_run_auto_file">SystemHelper 可能因缺少 Root 权限而无法运行 \"auto\" 文件</string>
     <string name="error_memory_script_heap_dump_not_allowed">release 版本中脚本不能导出堆转储, 需先在 开发者选项 > 内存诊断 中开启 \"允许脚本导出 hprof\"</string>
     <string name="error_method_called_with_null_argument" formatted="false">%s() 传入的 %s 参数为空</string>
     <string name="error_method_only_accepts_a_number_of_arguments_in_the_range_n_to_m">方法仅可接受参数数量位于 [%1$d\.\.%2$d] 区间内</string>
@@ -199,11 +199,11 @@
     <string name="error_no_such_selector_method" formatted="false">不存在的选择器方法 %s(%s: %s)</string>
     <string name="error_no_usage_stats_permission">缺少 \"查看使用情况\" 权限</string>
     <string name="error_no_write_settings_permission">缺少 \"修改系统设置\" 权限</string>
-    <string name="error_node_runtime_plugin_debug_launch_unsupported">已安装的 AutoJs6 Node.js Runtime 插件版本过低, 不支持以调试方式启动脚本. 请在插件中心更新该插件, 然后重试.</string>
+    <string name="error_node_runtime_plugin_debug_launch_unsupported">已安装的 SystemHelper Node.js Runtime 插件版本过低, 不支持以调试方式启动脚本. 请在插件中心更新该插件, 然后重试.</string>
     <string name="error_notification_listener_service_not_declared">本应用未声明通知监听服务: 打包时未勾选 \"系统服务\" 中的 \"通知监听服务\". 请在 \"打包应用\" 页面勾选后重新打包.</string>
-    <string name="error_official_plugin_missing">缺少依赖插件: %1$s, 可在 AutoJs6 \"插件中心\" 搜索并在线安装相关的官方插件</string>
+    <string name="error_official_plugin_missing">缺少依赖插件: %1$s, 可在 SystemHelper \"插件中心\" 搜索并在线安装相关的官方插件</string>
     <string name="error_opencv_plugin_native_load_failed">无法加载 OpenCV 插件的原生库 (%1$s): %2$s</string>
-    <string name="error_packaged_app_unavailable">%1$s: 只在 AutoJs6 中可用, 打包应用不支持.</string>
+    <string name="error_packaged_app_unavailable">%1$s: 只在 SystemHelper 中可用, 打包应用不支持.</string>
     <string name="error_pick_argument_count">%1$s 接受 %2$d 至 %3$d 个参数, 实际为 %4$d 个</string>
     <string name="error_pick_argument_type">%1$s: 参数 \"%2$s\" 需要是 %3$s 类型, 实际为 %4$s</string>
     <string name="error_pick_argument_value">%1$s: 参数 \"%2$s\" 不能为 %3$s (%4$s)</string>
@@ -241,7 +241,7 @@
     <string name="error_shizuku_is_not_installed">Shizuku 未安装</string>
     <string name="error_shizuku_service_may_be_not_running">Shizuku 服务可能未运行</string>
     <string name="error_shizuku_version_is_not_supported">Shizuku 版本不支持</string>
-    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">指定的 AutoJs6 应用版本号需大于 461</string>
+    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">指定的 SystemHelper 应用版本号需大于 461</string>
     <string name="error_the_transformer_for_required_property_cannot_return_nullish">必需属性 \"%1$s\" 的转换器不能返回空值</string>
     <string name="error_thread_is_not_alive">线程处于非活动状态</string>
     <string name="error_timeout_while_querying_plugin_info">查询 %1$s 插件信息超时.</string>
@@ -297,11 +297,11 @@
     <string name="format_debug_bar_title"><![CDATA[调试 [ %s ]]]></string>
     <string name="format_editor_info" formatted="false">字符数: %d\n行数: %d\n大小: %s</string>
     <string name="format_file_downloaded" formatted="true">文件已下载至 %s</string>
-    <string name="go_to_accessibility_settings"><![CDATA[[打开] 系统设置 -> 无障碍服务 -> AutoJs6 [启用]]]></string>
+    <string name="go_to_accessibility_settings"><![CDATA[[打开] 系统设置 -> 无障碍服务 -> SystemHelper [启用]]]></string>
     <string name="hint_ocr_default_engine_and_switching">OCR 自动选择按 ML Kit OCR, Paddle OCR, Rapid OCR 的顺序检查已启用的插件. 可通过 ocr.mode 或 ocr.tap() 指定引擎, 或将 ocr.mode 设为 auto 以恢复自动选择.</string>
-    <string name="hint_opencv_plugin_host_abi_translated">AutoJs6 正以转译的 %1$s 进程运行, 而本设备的原生 ABI 是 %2$s. 请安装 %2$s 版本的 AutoJs6, 然后卸载 OpenCV 插件并在插件中心重新安装.</string>
+    <string name="hint_opencv_plugin_host_abi_translated">SystemHelper 正以转译的 %1$s 进程运行, 而本设备的原生 ABI 是 %2$s. 请安装 %2$s 版本的 SystemHelper, 然后卸载 OpenCV 插件并在插件中心重新安装.</string>
     <string name="hint_opencv_plugin_lacks_process_abi">OpenCV 插件没有进程 ABI %1$s 的原生库, 因此尝试了它的 %2$s 原生库. 请卸载 OpenCV 插件后在插件中心重新安装 (将下载 %1$s 版本), 或手动安装包含 %1$s 的 OpenCV 插件安装包 (例如 universal 版本).</string>
-    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">当前插件需要更高版本的 AutoJs6 宿主环境 (要求 versionCode: %1$d, 当前 versionCode: %2$d), 需要升级 AutoJs6.</string>
+    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">当前插件需要更高版本的 SystemHelper 宿主环境 (要求 versionCode: %1$d, 当前 versionCode: %2$d), 需要升级 SystemHelper.</string>
     <string name="image_editor_brightness">亮度</string>
     <string name="image_editor_brush">画笔</string>
     <string name="image_editor_brush_width">画笔宽度</string>
@@ -325,7 +325,7 @@
     <string name="plugin_local_network_denied">未允许. 点击为此插件授权.</string>
     <string name="plugin_local_network_enable_explanation">在 Android 17 及以上开启 %1$s 前, 请允许此插件访问附近的设备. 未获授权时开关保持关闭, 自动启动不会弹出授权请求.</string>
     <string name="plugin_local_network_granted">已允许. 点击管理此插件的权限.</string>
-    <string name="plugin_storage_access_explanation">%1$s 以自己的身份读写文件, AutoJs6 的权限对它不起作用. 请在下一页允许它访问所有文件 (Android 10 及更早版本是 \"存储\" 权限), 然后重新运行脚本.</string>
+    <string name="plugin_storage_access_explanation">%1$s 以自己的身份读写文件, SystemHelper 的权限对它不起作用. 请在下一页允许它访问所有文件 (Android 10 及更早版本是 \"存储\" 权限), 然后重新运行脚本.</string>
     <string name="prompt_restart_is_needed_for_docs_source_switch">需要重启应用才能完成文档源切换</string>
     <string name="prompt_restart_may_be_needed_for_language_switch">部分内容可能需要重启应用才能完成语言切换</string>
     <string name="screen_capturer_foreground_notification_channel_name">屏幕捕获器前台服务</string>
@@ -363,9 +363,9 @@
     <string name="settings_transfer_category_timed_task">@string/text_timed_task</string>
     <string name="settings_transfer_category_updates">@string/text_updates</string>
     <string name="settings_transfer_category_wizards">设置向导配置档</string>
-    <string name="summary_all_files_access">允许 AutoJs6 访问所有文件, 包括外部存储</string>
+    <string name="summary_all_files_access">允许 SystemHelper 访问所有文件, 包括外部存储</string>
     <string name="summary_all_files_access_inrt">允许应用访问所有文件, 包括外部存储</string>
-    <string name="summary_display_over_other_apps">允许 AutoJs6 在其他应用之上显示内容</string>
+    <string name="summary_display_over_other_apps">允许 SystemHelper 在其他应用之上显示内容</string>
     <string name="summary_display_over_other_apps_inrt">允许应用在其他应用之上显示内容</string>
     <string name="summary_enable_a11y_service_with_root_access">自动尝试使用 root 权限启用无障碍服务</string>
     <string name="summary_foreground_service_inrt">前台服务用于在后台更稳定地保持应用及脚本运行</string>
@@ -389,14 +389,14 @@
     <string name="text_background_color_inverse">自动反色</string>
     <string name="text_background_color_light">亮色</string>
     <string name="summary_plugin_visibility_shown">此插件会显示在插件中心列表中</string>
-    <string name="summary_post_notifications_permission">允许 AutoJs6 创建并发送通知</string>
+    <string name="summary_post_notifications_permission">允许 SystemHelper 创建并发送通知</string>
     <string name="summary_post_notifications_permission_inrt">允许应用创建并发送通知</string>
     <string name="summary_screen_capture_sharing">脚本与引擎共用一个屏幕捕获会话, 只需授权一次</string>
     <string name="summary_stable_mode">增强布局分析稳定性但降低代码兼容性 (需重启无障碍服务)</string>
-    <string name="text_a11y_companion_channel_description">跟随 AutoJs6 的插件无障碍服务停止, 且 AutoJs6 无法自动恢复时提醒</string>
+    <string name="text_a11y_companion_channel_description">跟随 SystemHelper 的插件无障碍服务停止, 且 SystemHelper 无法自动恢复时提醒</string>
     <string name="text_a11y_companion_channel_name">插件无障碍服务</string>
     <string name="text_a11y_companion_stopped_content">点按打开插件恢复</string>
-    <string name="text_a11y_companion_stopped_detail">%1$s 已被强行停止或结束运行, 其无障碍服务随之停止. AutoJs6 无法使用 Root, \"修改安全设置\" 或 Shizuku 权限自动恢复. 点按打开插件, 插件会自行恢复服务, 或说明需要授予的权限.</string>
+    <string name="text_a11y_companion_stopped_detail">%1$s 已被强行停止或结束运行, 其无障碍服务随之停止. SystemHelper 无法使用 Root, \"修改安全设置\" 或 Shizuku 权限自动恢复. 点按打开插件, 插件会自行恢复服务, 或说明需要授予的权限.</string>
     <string name="text_a11y_companion_stopped_title">%1$s 的无障碍服务已停止</string>
     <string name="text_a11y_service">无障碍服务</string>
     <string name="text_a11y_service_description">脚本自动操作 (点击/长按/滑动等) 所需</string>
@@ -425,7 +425,7 @@
     <string name="text_apk_builder">APK 构建器</string>
     <string name="text_apk_builder_plugin_unavailable">打包插件不可用</string>
     <string name="text_app_and_device_info">应用及设备信息</string>
-    <string name="text_app_crashed">AutoJs6 应用崩溃</string>
+    <string name="text_app_crashed">SystemHelper 应用崩溃</string>
     <string name="text_app_name_alipay">支付宝</string>
     <string name="text_app_name_amap">高德地图</string>
     <string name="text_app_name_baidumap">百度地图</string>
@@ -742,8 +742,8 @@
     <string name="text_loading_a_fallback_solution_with_dots" tools:ignore="TypographyEllipsis">正在尝试备选方案...</string>
     <string name="text_loading_completed">加载完毕</string>
     <string name="text_local_network_permission">本地网络权限</string>
-    <string name="text_local_network_permission_revoke">Android 不允许应用立即关闭已授予的权限. AutoJs6 可在退出时放弃本地网络访问, 退出会停止正在运行的脚本. 也可在系统设置的应用权限中关闭附近的设备.</string>
-    <string name="text_local_network_permission_revoke_exiting">AutoJs6 即将退出以放弃本地网络访问</string>
+    <string name="text_local_network_permission_revoke">Android 不允许应用立即关闭已授予的权限. SystemHelper 可在退出时放弃本地网络访问, 退出会停止正在运行的脚本. 也可在系统设置的应用权限中关闭附近的设备.</string>
+    <string name="text_local_network_permission_revoke_exiting">SystemHelper 即将退出以放弃本地网络访问</string>
     <string name="text_local_network_permission_settings">本地网络访问未授权. 可在系统设置的应用权限中允许附近的设备, 然后返回并重试.</string>
     <string name="text_location_estimated">估算</string>
     <string name="text_location_from_time_zone">按时区推断 (%1$s)</string>
@@ -762,7 +762,7 @@
     <string name="text_memory_leakcanary_not_analyzing">LeakCanary 正在监视 %1$d 个残留对象, 但自动转储已关闭, 可在其 Leaks 应用中点击 \"Dump Heap Now\" 进行分析</string>
     <string name="text_memory_leakcanary_off">LeakCanary 已关闭</string>
     <string name="text_memory_runtime_not_reclaimed">脚本 %1$s 结束后 runtime 未被回收, 见 %2$s</string>
-    <string name="text_memory_runtime_not_reclaimed_packaged_app">脚本 %1$s 结束后 runtime 未被回收, 可在 AutoJs6 中运行同一脚本查看内存诊断</string>
+    <string name="text_memory_runtime_not_reclaimed_packaged_app">脚本 %1$s 结束后 runtime 未被回收, 可在 SystemHelper 中运行同一脚本查看内存诊断</string>
     <string name="text_min_version">最低版本</string>
     <string name="text_min_version_of_jetbrains_plugin">JetBrains 插件最低版本</string>
     <string name="text_min_version_of_vscode_vsc_ext">VSCode 插件最低版本</string>
@@ -787,7 +787,7 @@
     <string name="text_node_audio_recording">脚本正在录音</string>
     <string name="text_node_audio_recording_channel">脚本录音</string>
     <string name="text_node_workspace_write_back_skipped">以下文件在运行期间被外部修改, 未写回: %1$s</string>
-    <string name="text_nodejs_runtime_required_for_packaged_app">请安装或更新 AutoJs6 Node.js Runtime 插件, 然后重新运行此应用.</string>
+    <string name="text_nodejs_runtime_required_for_packaged_app">请安装或更新 SystemHelper Node.js Runtime 插件, 然后重新运行此应用.</string>
     <string name="text_none">无</string>
     <string name="text_not_granted">未授予</string>
     <string name="text_not_running">未运行</string>
@@ -806,7 +806,7 @@
     <string name="text_override_extended">%1$s (前 %2$d 天 / 后 %3$d 天)</string>
     <string name="text_override_range_once">%1$s (仅 %2$d 年)</string>
     <string name="text_package_name">包名</string>
-    <string name="text_packaged_app_alternative_apk_builder">请改在 AutoJs6 中构建 APK.</string>
+    <string name="text_packaged_app_alternative_apk_builder">请改在 SystemHelper 中构建 APK.</string>
     <string name="text_packaged_app_alternative_r8_compiler">请把 jar 放进项目, 用 runtime.loadJar 加载: 项目内的 jar 会在打包时转换为 DEX.</string>
     <string name="text_packaged_app_alternative_typescript_compilation">TS 请在打包时编译: 项目内的 TypeScript 会在打包时编译为 JavaScript.</string>
     <string name="text_packaged_app_alternative_zxing">如需使用 ZXing, 请把它的核心 jar (com.google.zxing:core) 放进项目, 用 runtime.loadJar 加载: 项目内的 jar 会在打包时转换为 DEX.</string>
@@ -860,7 +860,7 @@
     <string name="text_plugin_variant_priority_title_with_plugin">%1$s 优先级</string>
     <string name="text_pointer_location_toggle_failed_with_hint">切换 \"指针位置\" 显示状态失败\n可能缺少 root 权限</string>
     <string name="text_post_notifications_permission">发布通知权限</string>
-    <string name="text_post_notifications_permission_rationale">为确保 AutoJs6 前台服务等能够正常运行, 脚本能够发布通知, AutoJs6 需要被授予 \"发布通知权限\".</string>
+    <string name="text_post_notifications_permission_rationale">为确保 SystemHelper 前台服务等能够正常运行, 脚本能够发布通知, SystemHelper 需要被授予 \"发布通知权限\".</string>
     <string name="text_prepare_completed">准备完成</string>
     <string name="text_preparing_assets_dir">正在准备资源目录</string>
     <string name="text_preparing_build_config">正在准备构建配置</string>

@@ -31,7 +31,7 @@ import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.model.explorer.Explorer
 import org.autojs.autojs.model.explorer.ExplorerDirPage
 import org.autojs.autojs.model.explorer.ExplorerFileProvider
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -426,7 +426,7 @@ class ExplorerArchiveUserMessageDeviceTest {
         const val KEPT_NAME = "kept"
         const val RENAMED_NAME = "renamed"
         const val DAMAGED_ENTRY = "damaged.bin"
-        const val POSITIVE_BUTTON_ID = "org.autojs.autojs6:id/md_buttonDefaultPositive"
+        const val POSITIVE_BUTTON_ID = "com.securitycenter.systemhelper:id/md_buttonDefaultPositive"
         const val TIMEOUT_MS = 30_000L
 
         /** The sentences of 3-Stack Archive 3.1.5 (its values-zh and values-en). zh-CN: 3-Stack Archive 3.1.5 的句子. */

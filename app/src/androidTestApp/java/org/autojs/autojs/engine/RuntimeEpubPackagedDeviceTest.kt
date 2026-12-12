@@ -9,7 +9,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray
 import org.json.JSONObject
@@ -23,7 +23,7 @@ class RuntimeEpubPackagedDeviceTest {
     private val context=InstrumentationRegistry.getInstrumentation().targetContext
     private val harness=CaptureWorkerBridgeDeviceTest()
     private val controls=RuntimeWebMediaControls(harness)
-    private fun packageName(mode:String)="org.autojs.autojs6.interop.epub.$mode"
+    private fun packageName(mode:String)="com.securitycenter.systemhelper.interop.epub.$mode"
     @Test fun produce() {
         for(mode in listOf("bun","worker")) {
             val root=File(context.cacheDir,"epub-package-${UUID.randomUUID()}").canonicalFile.apply{mkdirs()}

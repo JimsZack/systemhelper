@@ -59,7 +59,7 @@ import org.autojs.autojs.util.EnvironmentUtils
 import org.autojs.autojs.util.RootUtils
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.concurrent.TimeUnit
 import kotlin.math.roundToInt

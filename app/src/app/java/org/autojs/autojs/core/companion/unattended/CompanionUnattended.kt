@@ -42,7 +42,7 @@ import org.autojs.autojs.ui.settings.transfer.SettingsImporter
 import org.autojs.autojs.ui.settings.transfer.SettingsPasswords
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
 import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 import java.io.FileInputStream
 import java.util.UUID

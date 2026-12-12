@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.center.selection
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import org.autojs.autojs.core.plugin.center.PluginCenterItem
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * The batch actions of a Plugin Center selection (plugin-center P25, Q212): each acts only on the selected plugins it

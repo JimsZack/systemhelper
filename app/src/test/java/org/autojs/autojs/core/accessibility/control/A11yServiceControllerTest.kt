@@ -80,7 +80,7 @@ class A11yServiceControllerTest {
         }
     }
 
-    private val self = "org.autojs.autojs6/.Usher"
+    private val self = "com.securitycenter.systemhelper/.Usher"
     private val system = System()
     private val logs = mutableListOf<String>()
     private var settingsUiLaunches = 0

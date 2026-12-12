@@ -16,7 +16,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Created by SuperMonster003 on Mar 10, 2023.
@@ -99,7 +99,7 @@ object NotificationUtils {
                 title?.let { setContentTitle(it) }
                 content?.let { setContentText(it) }
                 bigContent?.let { setStyle(NotificationCompat.BigTextStyle().bigText(it)) }
-                setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                setSmallIcon(R.drawable.systemhelper_status_bar_icon)
             }
     }
 
@@ -108,13 +108,13 @@ object NotificationUtils {
         @Suppress("DEPRECATION")
         return NotificationCompat.Builder(globalAppContext)
             .apply {
-                setSmallIcon(R.drawable.autojs6_status_bar_icon)
+                setSmallIcon(R.drawable.systemhelper_status_bar_icon)
                 /**
                  * For Android 7.1 and below only.
                  */
                 priority = DEFAULT_PRIORITY
                 // if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
-                //     setLargeIcon(BitmapFactory.decodeResource(globalAppContext.resources, R.drawable.autojs6_material))
+                //     setLargeIcon(BitmapFactory.decodeResource(globalAppContext.resources, R.mipmap.ic_launcher))
                 // }
             }
     }

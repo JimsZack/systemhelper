@@ -218,11 +218,11 @@ class AppModulesTest {
     fun deviceOnlyCases() = RuntimeModulesFixture.exportForDevice(
         EXPORT,
         listOf(
-            "app.isInstalled('org.autojs.autojs6')" to "true",
+            "app.isInstalled('com.securitycenter.systemhelper')" to "true",
             "isInstalled('no.such.package.aj6p34')" to "false",
             "app.launch(null)" to "false",
             "app.getPackageName(null)" to "null",
-            "typeof app.getAppName('org.autojs.autojs6')" to "\"string\"",
+            "typeof app.getAppName('com.securitycenter.systemhelper')" to "\"string\"",
             "String(app.intent({ action: 'VIEW', data: 'https://example.com' }).getAction())" to "\"android.intent.action.VIEW\"",
             "app.intentToShell({ action: 'VIEW', data: 'x' })" to "\"-a 'android.intent.action.VIEW' -d x\"",
             // Strings built at run time are ConsStrings; 6.8.0 dropped them from data, action, flags and extras (issue #587).
@@ -248,7 +248,7 @@ class AppModulesTest {
             "autojs.isScreenPortrait() !== autojs.isScreenLandscape()" to "true",
             "typeof R.string.app_name" to "\"number\"",
             "R.string.app_name === autojs.R.strings.app_name" to "true",
-            "autojs.name.length > 0 && autojs.packageName === 'org.autojs.autojs6'" to "true",
+            "autojs.name.length > 0 && autojs.packageName === 'com.securitycenter.systemhelper'" to "true",
             "device.width > 0 && device.height > 0 && device.density > 0" to "true",
             "device.pageSize === 4096 || device.pageSize === 16384" to "true",
             "(function () { 'use strict'; try { device.pageSize = 1; return 'written'; } catch (e) { return e.name; } })()" to "\"TypeError\"",

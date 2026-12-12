@@ -59,9 +59,9 @@ class OfficialPluginSettingsAccessPolicyTest {
 
     @Test
     fun `public protocol one identifiers remain stable`() {
-        assertEquals("org.autojs.autojs6", AutoJs6HostSettingsContract.HOST_PACKAGE_NAME)
+        assertEquals("com.securitycenter.systemhelper", AutoJs6HostSettingsContract.HOST_PACKAGE_NAME)
         assertEquals(
-            "content://org.autojs.autojs6.plugin.settings",
+            "content://com.securitycenter.systemhelper.plugin.settings",
             AutoJs6HostSettingsContract.CONTENT_URI,
         )
         assertEquals(1, AutoJs6HostSettingsContract.PROTOCOL_VERSION)

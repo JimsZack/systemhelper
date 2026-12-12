@@ -30,8 +30,8 @@ import org.autojs.autojs.theme.library.ColorSelectionStore.savePrefsForSelection
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityUserColorLibraryBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityUserColorLibraryBinding
 
 /**
  * Colors of one user (plain) color library: apply, add, edit, reorder and delete (roadmap P1.1).

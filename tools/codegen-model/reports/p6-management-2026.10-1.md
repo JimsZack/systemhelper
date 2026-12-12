@@ -163,7 +163,7 @@ For distribution device cases, explicitly enable USE_DISTRIBUTION_TEST_CATALOG i
 source, rebuild/install the host and test APKs, and use:
 
 ```text
-adb -s <device> shell am instrument -w -r -e codegenModelsDevice true -e class org.autojs.autojs.ui.floating.codegen.ModelDialogsDeviceTest,org.autojs.autojs.ui.settings.codegen.CodeGenModelsDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <device> shell am instrument -w -r -e codegenModelsDevice true -e class org.autojs.autojs.ui.floating.codegen.ModelDialogsDeviceTest,org.autojs.autojs.ui.settings.codegen.CodeGenModelsDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Overlay permission and an unlocked device are required for the dialog cases. The runner uses

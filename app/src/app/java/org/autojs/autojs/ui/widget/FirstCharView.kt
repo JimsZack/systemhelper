@@ -13,7 +13,7 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorManagerCompat
 import org.autojs.autojs.theme.widget.withWidgetFallbackStyle
 import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 
 class FirstCharView : AppCompatTextView {

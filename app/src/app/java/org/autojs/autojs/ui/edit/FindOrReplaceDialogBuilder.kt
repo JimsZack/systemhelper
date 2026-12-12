@@ -12,8 +12,8 @@ import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.set
 import org.autojs.autojs.ui.edit.editor.engine.EditorSearchSyntaxException
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogFindOrReplaceBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogFindOrReplaceBinding
 
 /**
  * Created by Stardust on Sep 28, 2017.

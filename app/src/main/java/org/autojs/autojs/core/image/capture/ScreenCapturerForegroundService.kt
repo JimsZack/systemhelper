@@ -13,7 +13,7 @@ import android.util.Log
 import androidx.core.app.NotificationCompat
 import org.autojs.autojs.tool.ForegroundServiceCreator
 import org.autojs.autojs.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import kotlin.concurrent.thread
 
 /**

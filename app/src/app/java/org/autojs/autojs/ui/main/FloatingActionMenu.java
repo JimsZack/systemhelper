@@ -23,7 +23,7 @@ import androidx.annotation.StringRes;
 import androidx.interpolator.view.animation.FastOutSlowInInterpolator;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import io.reactivex.subjects.PublishSubject;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.NotNull;
 
 /**

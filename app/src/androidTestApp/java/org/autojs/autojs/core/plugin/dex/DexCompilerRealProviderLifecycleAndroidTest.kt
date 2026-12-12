@@ -10,7 +10,7 @@ import android.os.IBinder
 import android.os.ParcelFileDescriptor
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompileCancellation
 import org.autojs.plugin.dexcompiler.api.DexCompileError
 import org.autojs.plugin.dexcompiler.api.DexCompileProgress

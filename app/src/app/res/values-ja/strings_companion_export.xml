@@ -11,7 +11,7 @@
     <string name="companion_export_done_title">コンパニオンパックをエクスポートしました</string>
     <string name="companion_export_empty">コンパニオンパックにはまだ内容がありません. 前の手順に戻り, プラグイン, 設定, 権限またはファイルを選択してください.</string>
     <string name="companion_export_entry">コンパニオンパックをエクスポート</string>
-    <string name="companion_export_entry_summary">プラグイン, 設定, 権限プロファイルとプロジェクトファイルを 1 つの .aj6pack ファイルにまとめ, 新しくインストールした AutoJs6 に一度で展開します</string>
+    <string name="companion_export_entry_summary">プラグイン, 設定, 権限プロファイルとプロジェクトファイルを 1 つの .aj6pack ファイルにまとめ, 新しくインストールした SystemHelper に一度で展開します</string>
     <string name="companion_export_estimate">予想サイズ: %1$s</string>
     <string name="companion_export_failed_title">コンパニオンパックのエクスポートに失敗しました</string>
     <string name="companion_export_failure_cancelled">書き出しをキャンセルしました.</string>
@@ -35,9 +35,9 @@
     <string name="companion_export_files_symlink">シンボリックリンクのため持っていけません</string>
     <string name="companion_export_files_unreadable">作業ディレクトリを読み取れません. ストレージの権限を確認してください.</string>
     <string name="companion_export_files_up">1 つ上へ</string>
-    <string name="companion_export_host_hint">インストールパッケージを含めると, パソコンのコマンドラインツールはプラグインの前に AutoJs6 をインストールできます. 端末上でコンパニオンパックを適用するときはインストールしません.</string>
-    <string name="companion_export_host_include">この端末の AutoJs6 インストールパッケージを含める</string>
-    <string name="companion_export_host_split">この端末の AutoJs6 は分割 APK でインストールされているため, インストールパッケージを含められません.</string>
+    <string name="companion_export_host_hint">インストールパッケージを含めると, パソコンのコマンドラインツールはプラグインの前に SystemHelper をインストールできます. 端末上でコンパニオンパックを適用するときはインストールしません.</string>
+    <string name="companion_export_host_include">この端末の SystemHelper インストールパッケージを含める</string>
+    <string name="companion_export_host_split">この端末の SystemHelper は分割 APK でインストールされているため, インストールパッケージを含められません.</string>
     <string name="companion_export_installer_missing">この端末には 3-Setup Installer がインストールされていません. プラグインセンターでインストールして含めておくと, 対象端末では承認後に他のプラグインをサイレントインストールできます.</string>
     <string name="companion_export_installer_tick">チェック</string>
     <string name="companion_export_installer_unticked">3-Setup Installer にチェックが付いていません. これがないと, 対象端末ではプラグインを 1 つインストールするたびにシステム画面で確認が必要です.</string>
@@ -49,9 +49,9 @@
     <string name="companion_export_loading">この端末のプラグインと権限を読み取っています...</string>
     <string name="companion_export_location_canceled">保存先が選択されませんでした</string>
     <string name="companion_export_name_hint">名前 (任意, 表示のみ)</string>
-    <string name="companion_export_name_note">次に保存先を選択します. 他の端末の AutoJs6 で開けるように, 拡張子 .aj6pack はそのままにしてください.</string>
+    <string name="companion_export_name_note">次に保存先を選択します. 他の端末の SystemHelper で開けるように, 拡張子 .aj6pack はそのままにしてください.</string>
     <string name="companion_export_part_files">ファイル</string>
-    <string name="companion_export_part_host">AutoJs6</string>
+    <string name="companion_export_part_host">SystemHelper</string>
     <string name="companion_export_part_permissions">権限</string>
     <string name="companion_export_part_plugins">プラグイン</string>
     <string name="companion_export_part_settings">設定</string>

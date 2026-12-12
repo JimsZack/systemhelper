@@ -5,7 +5,7 @@ import android.os.Bundle;
 
 import org.autojs.autojs.model.script.Scripts;
 import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs6.R;
+import com.securitycenter.systemhelper.R;
 
 /**
  * Created by Stardust on Jan 23, 2017.

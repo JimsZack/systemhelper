@@ -47,7 +47,7 @@
     <string name="default_value_working_directory">/Scripts</string>
     <string name="description_ace_lsp_file_types_preference">LSP démarre uniquement pour les fichiers dont le nom se termine par un des suffixes sélectionnés. Utiliser les valeurs par défaut restaure les suffixes JavaScript, TypeScript, JSON, Auto.js et Node.js.</string>
     <string name="description_local_network_permission">Autoriser les connexions aux appareils et services du réseau local, dont VS Code et les IDE JetBrains. Les scripts peuvent demander explicitement cette autorisation.</string>
-    <string name="description_screen_capture_sharing">Activé (par défaut), tous les demandeurs de capture d\'écran du processus AutoJs6 partagent une seule session de capture: scripts Rhino, scripts enfants execScript, exécutions Node.js / Bun, pages web utilisant getDisplayMedia, capture de secours des plugins tels que MCP Server, et enregistrements d\'écran. Le premier demandeur affiche la fenêtre d\'autorisation du système, les demandeurs suivants aux options compatibles rejoignent la session sans fenêtre, et la session est libérée dès que le dernier participant la quitte.\n\nUn demandeur dont les options ne correspondent pas à la session en cours (orientation ou taille explicitement différente, ou flux d\'images isAsync) crée sa propre session et affiche de nouveau la fenêtre d\'autorisation. Le système arrête alors la session en cours, et ses participants redemandent la capture d\'écran lors de leur prochaine capture. Un seul enregistrement d\'écran peut avoir lieu à la fois.\n\nDésactivé, chaque demandeur demande l\'autorisation et crée sa propre session, comme dans la version 6.8.0 et les précédentes, et les demandeurs s\'interrompent mutuellement. Les modifications s\'appliquent à la prochaine demande, sans modifier les sessions existantes.</string>
+    <string name="description_screen_capture_sharing">Activé (par défaut), tous les demandeurs de capture d\'écran du processus SystemHelper partagent une seule session de capture: scripts Rhino, scripts enfants execScript, exécutions Node.js / Bun, pages web utilisant getDisplayMedia, capture de secours des plugins tels que MCP Server, et enregistrements d\'écran. Le premier demandeur affiche la fenêtre d\'autorisation du système, les demandeurs suivants aux options compatibles rejoignent la session sans fenêtre, et la session est libérée dès que le dernier participant la quitte.\n\nUn demandeur dont les options ne correspondent pas à la session en cours (orientation ou taille explicitement différente, ou flux d\'images isAsync) crée sa propre session et affiche de nouveau la fenêtre d\'autorisation. Le système arrête alors la session en cours, et ses participants redemandent la capture d\'écran lors de leur prochaine capture. Un seul enregistrement d\'écran peut avoir lieu à la fois.\n\nDésactivé, chaque demandeur demande l\'autorisation et crée sa propre session, comme dans la version 6.8.0 et les précédentes, et les demandeurs s\'interrompent mutuellement. Les modifications s\'appliquent à la prochaine demande, sans modifier les sessions existantes.</string>
     <string name="description_stable_mode">Le mode stable le rend plus stable lors de l\'obtention des limites de mise en page, mais certains résultats peuvent être ignorés.\nA11y service\'s restart required.</string>
     <string name="dialog_button_abandon">Abandonner</string>
     <string name="dialog_button_activate">Activer</string>
@@ -92,8 +92,8 @@
     <string name="error_argument_name_for_class_name_and_member_func_name_cannot_be_nullish">L\'argument %1$s pour %2$s#%3$s ne peut pas être nul</string>
     <string name="error_arguments_cannot_be_empty">Les arguments ne peuvent pas être vides</string>
     <string name="error_arguments_must_be_empty">Les arguments doivent être vides</string>
-    <string name="error_autojs6_version_must_not_be_lower_than_ver">La version d\'AutoJs6 ne doit pas être inférieure à %1$s</string>
-    <string name="error_autojs6_version_number_must_not_be_lower_than_num">Le numéro de version d\'AutoJs6 ne doit pas être inférieur à %1$s</string>
+    <string name="error_autojs6_version_must_not_be_lower_than_ver">La version d\'SystemHelper ne doit pas être inférieure à %1$s</string>
+    <string name="error_autojs6_version_number_must_not_be_lower_than_num">Le numéro de version d\'SystemHelper ne doit pas être inférieur à %1$s</string>
     <string name="error_both_bitmap_and_mat_are_null">Le bitmap et le mat sont tous deux nuls</string>
     <string name="error_cannot_be_null">%s ne peut pas être nul</string>
     <string name="error_cannot_convert_value_into_a_script_runtime_path">Impossible de convertir %s en chemin d\'exécution de script</string>
@@ -104,20 +104,20 @@
     <string name="error_colon_must_follow_a_valid_ip_address">Les deux points doivent suivre une adresse IP valide</string>
     <string name="error_compass_cannot_be_null">Compass ne peut pas être null</string>
     <string name="error_compose_duplicate_key">Les nœuds Compose de même parent doivent avoir des clés distinctes.</string>
-    <string name="error_compose_host_too_old">Mettez AutoJs6 à jour pour utiliser le plugin \"%1$s\".</string>
+    <string name="error_compose_host_too_old">Mettez SystemHelper à jour pour utiliser le plugin \"%1$s\".</string>
     <string name="error_compose_internal">Une erreur interne de 3-Block Compose s\'est produite.</string>
     <string name="error_compose_invalid_argument">Argument 3-Block Compose non valide.</string>
     <string name="error_compose_invalid_modifier">Modificateur Compose non valide.</string>
     <string name="error_compose_limit_exceeded">Une limite de session 3-Block Compose a été dépassée.</string>
     <string name="error_compose_node_detached">Le nœud Compose n\'est pas attaché à cette session.</string>
-    <string name="error_compose_permission_required">Autorisez AutoJs6 à afficher des fenêtres flottantes pour utiliser l\'interface flottante Compose.</string>
-    <string name="error_compose_plugin_incompatible">Le plugin \"%1$s\" est incompatible. Mettez AutoJs6 et le plugin à jour.</string>
+    <string name="error_compose_permission_required">Autorisez SystemHelper à afficher des fenêtres flottantes pour utiliser l\'interface flottante Compose.</string>
+    <string name="error_compose_plugin_incompatible">Le plugin \"%1$s\" est incompatible. Mettez SystemHelper et le plugin à jour.</string>
     <string name="error_compose_plugin_system_disabled">Le plugin \"%1$s\" est désactivé dans les paramètres Android. Activez-le puis réessayez.</string>
     <string name="error_compose_render_failed">La fonction de rendu Compose a échoué.</string>
     <string name="error_compose_renderer_failed">Le moteur de rendu 3-Block Compose a échoué.</string>
     <string name="error_compose_scope_mismatch">Ce modificateur Compose ne peut pas être utilisé dans cette disposition parente.</string>
     <string name="error_compose_session_closed">La session 3-Block Compose a été fermée.</string>
-    <string name="error_compose_shared_dependencies">Les dépendances AutoJs6 et du plugin \"%1$s\" diffèrent. Mettez les deux à jour vers des versions compatibles.</string>
+    <string name="error_compose_shared_dependencies">Les dépendances SystemHelper et du plugin \"%1$s\" diffèrent. Mettez les deux à jour vers des versions compatibles.</string>
     <string name="error_compose_ui_mode_required">Le montage de 3-Block Compose nécessite le mode UI. Ajoutez \"ui\"; au début du script.</string>
     <string name="error_compose_unknown_component">Composant Compose inconnu.</string>
     <string name="error_compose_unknown_prop">Propriété Compose inconnue.</string>
@@ -131,7 +131,7 @@
     <string name="error_email_taken">L\'e-mail est pris</string>
     <string name="error_embedded_paddle_ocr_onnx_runtime_libraries_missing">Il manque des bibliothèques natives à Paddle OCR (ONNX Runtime) intégré: %1$s. Recréez le paquet en activant Paddle OCR.</string>
     <string name="error_empty_shell_command">Command est vide</string>
-    <string name="error_enable_server">Impossible de démarrer le serveur AutoJs6: %s</string>
+    <string name="error_enable_server">Impossible de démarrer le serveur SystemHelper: %s</string>
     <string name="error_epub_plugin_unavailable">Le plugin 3-Folio EPUB n\'est pas disponible. Installez-le, activez-le ou mettez-le à jour dans le Centre des plugins, puis réessayez.</string>
     <string name="error_excessive_height_for_template_n_region">Hauteur excessive : modèle [%1$d] > région [%2$d]</string>
     <string name="error_excessive_width_for_template_n_region">Largeur excessive : modèle [%1$d] > région [%2$d]</string>
@@ -176,7 +176,7 @@
     <string name="error_local_network_permission_hint">L\'autorisation du réseau local est désactivée. Si la destination est sur votre réseau local, autorisez les appareils à proximité dans les paramètres de l\'application ou appelez runtime.requestPermissions([\"access_local_network\"]), accordez l\'autorisation et réessayez. Vérifiez aussi l\'adresse, le serveur et le pare-feu.</string>
     <string name="error_local_network_permission_required">Autorisez l\'accès au réseau local avant de démarrer le serveur LAN.</string>
     <string name="error_max_listeners_exceeded">Max listeners exceeded : %d</string>
-    <string name="error_may_not_have_root_access_to_run_auto_file">AutoJs6 peut ne pas avoir l\'accès root pour exécuter le fichier \"auto\".</string>
+    <string name="error_may_not_have_root_access_to_run_auto_file">SystemHelper peut ne pas avoir l\'accès root pour exécuter le fichier \"auto\".</string>
     <string name="error_memory_script_heap_dump_not_allowed">Les versions release n\'autorisent pas les scripts à exporter un vidage du tas tant que \"Autoriser les scripts à exporter un hprof\" n\'est pas activé dans Les options du développeur > Diagnostic de la mémoire</string>
     <string name="error_method_called_with_null_argument" formatted="false">%s() appelé avec un argument nul : %s</string>
     <string name="error_method_only_accepts_a_number_of_arguments_in_the_range_n_to_m">La méthode n\'accepte qu\'un nombre d\'arguments dans la plage [%1$d..%2$d]</string>
@@ -203,11 +203,11 @@
     <string name="error_no_such_selector_method" formatted="false">No such selector method %s(%s : %s)</string>
     <string name="error_no_usage_stats_permission">Aucune autorisation de type \"usage stats\"</string>
     <string name="error_no_write_settings_permission">Non \"write settings\" permission</string>
-    <string name="error_node_runtime_plugin_debug_launch_unsupported">La version installée d\'AutoJs6 Node.js Runtime est trop ancienne pour lancer des scripts en mode débogage. Mettez-la à jour dans le Centre des plugins, puis réessayez.</string>
+    <string name="error_node_runtime_plugin_debug_launch_unsupported">La version installée d\'SystemHelper Node.js Runtime est trop ancienne pour lancer des scripts en mode débogage. Mettez-la à jour dans le Centre des plugins, puis réessayez.</string>
     <string name="error_notification_listener_service_not_declared">Cette application ne déclare pas le service d\'écoute des notifications: \"Service d\'écoute des notifications\" n\'était pas coché dans \"Services système\" lors de l\'empaquetage. Cochez-le sur la page \"Construire un APK\" et empaquetez de nouveau l\'application.</string>
-    <string name="error_official_plugin_missing">Plugin dépendant manquant: %1$s. Recherchez et installez en ligne le plugin officiel associé dans le \"Centre des plugins\" d\'AutoJs6</string>
+    <string name="error_official_plugin_missing">Plugin dépendant manquant: %1$s. Recherchez et installez en ligne le plugin officiel associé dans le \"Centre des plugins\" d\'SystemHelper</string>
     <string name="error_opencv_plugin_native_load_failed">Impossible de charger le runtime du plugin OpenCV (%1$s): %2$s</string>
-    <string name="error_packaged_app_unavailable">%1$s: disponible uniquement dans AutoJs6, pas dans les applications empaquetées.</string>
+    <string name="error_packaged_app_unavailable">%1$s: disponible uniquement dans SystemHelper, pas dans les applications empaquetées.</string>
     <string name="error_pick_argument_count">%1$s accepte de %2$d à %3$d arguments, reçu %4$d</string>
     <string name="error_pick_argument_type">%1$s: l\'argument \"%2$s\" doit être de type %3$s, reçu %4$s</string>
     <string name="error_pick_argument_value">%1$s: l\'argument \"%2$s\" ne peut pas être %3$s (%4$s)</string>
@@ -245,7 +245,7 @@
     <string name="error_shizuku_is_not_installed">Shizuku n\'est pas installé</string>
     <string name="error_shizuku_service_may_be_not_running">Le service Shizuku n\'est peut-être pas en cours d\'exécution</string>
     <string name="error_shizuku_version_is_not_supported">La version de Shizuku n\'est pas prise en charge</string>
-    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">Le numéro de version AutoJs6 spécifié doit être supérieur à 461</string>
+    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">Le numéro de version SystemHelper spécifié doit être supérieur à 461</string>
     <string name="error_the_transformer_for_required_property_cannot_return_nullish">Le transformateur pour la propriété requise \"%1$s\" ne peut pas retourner une valeur nulle</string>
     <string name="error_thread_is_not_alive">Thread n\'est pas vivant</string>
     <string name="error_timeout_while_querying_plugin_info">Délai d\'attente dépassé lors de la requête des informations du plugin %1$s.</string>
@@ -301,11 +301,11 @@
     <string name="format_debug_bar_title"><![CDATA[Debug [ %s ]]]></string>
     <string name="format_editor_info" formatted="false">Chars : %d\nLines : %d\nSize : %s</string>
     <string name="format_file_downloaded" formatted="true">Fichier téléchargé sur %s</string>
-    <string name="go_to_accessibility_settings"><![CDATA[[Ouvrir] Paramètres -> Services d\'accessibilité -> AutoJs6 [Activer]]]></string>
+    <string name="go_to_accessibility_settings"><![CDATA[[Ouvrir] Paramètres -> Services d\'accessibilité -> SystemHelper [Activer]]]></string>
     <string name="hint_ocr_default_engine_and_switching">La sélection automatique OCR examine les plugins activés dans cet ordre: ML Kit OCR, Paddle OCR, Rapid OCR. Utilisez ocr.mode ou ocr.tap() pour choisir un moteur, ou affectez auto à ocr.mode pour rétablir la sélection automatique.</string>
-    <string name="hint_opencv_plugin_host_abi_translated">AutoJs6 s\'exécute comme un processus %1$s traduit, alors que l\'ABI native de cet appareil est %2$s. Installez le paquet %2$s d\'AutoJs6, puis désinstallez le plugin OpenCV et réinstallez-le depuis le Centre des plugins.</string>
+    <string name="hint_opencv_plugin_host_abi_translated">SystemHelper s\'exécute comme un processus %1$s traduit, alors que l\'ABI native de cet appareil est %2$s. Installez le paquet %2$s d\'SystemHelper, puis désinstallez le plugin OpenCV et réinstallez-le depuis le Centre des plugins.</string>
     <string name="hint_opencv_plugin_lacks_process_abi">Le plugin OpenCV ne contient pas de runtime pour l\'ABI du processus %1$s, son runtime %2$s a donc été essayé. Désinstallez le plugin OpenCV puis réinstallez-le depuis le Centre des plugins (le paquet %1$s sera alors téléchargé), ou installez un paquet du plugin OpenCV qui contient %1$s (par exemple le paquet universal).</string>
-    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">Le plugin actuel nécessite une version plus élevée de l\'environnement hôte AutoJs6 (versionCode requis: %1$d, versionCode actuel: %2$d). Une mise à niveau d\'AutoJs6 est nécessaire.</string>
+    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">Le plugin actuel nécessite une version plus élevée de l\'environnement hôte SystemHelper (versionCode requis: %1$d, versionCode actuel: %2$d). Une mise à niveau d\'SystemHelper est nécessaire.</string>
     <string name="image_editor_brightness">Luminosité</string>
     <string name="image_editor_brush">Pinceau</string>
     <string name="image_editor_brush_width">Épaisseur du pinceau</string>
@@ -329,7 +329,7 @@
     <string name="plugin_local_network_denied">Non autorisé. Appuyez pour autoriser ce plugin.</string>
     <string name="plugin_local_network_enable_explanation">Pour activer %1$s sous Android 17 ou version ultérieure, autorisez les appareils à proximité pour ce plugin. Sans autorisation, le commutateur reste désactivé. Le démarrage automatique ne demande aucune autorisation.</string>
     <string name="plugin_local_network_granted">Autorisé. Appuyez pour gérer les autorisations de ce plugin.</string>
-    <string name="plugin_storage_access_explanation">%1$s lit et écrit des fichiers sous sa propre identité, les autorisations d\'AutoJs6 ne s\'appliquent donc pas à lui. Autorisez l\'accès à tous les fichiers sur la page suivante (Stockage sous Android 10 et versions antérieures), puis relancez le script.</string>
+    <string name="plugin_storage_access_explanation">%1$s lit et écrit des fichiers sous sa propre identité, les autorisations d\'SystemHelper ne s\'appliquent donc pas à lui. Autorisez l\'accès à tous les fichiers sur la page suivante (Stockage sous Android 10 et versions antérieures), puis relancez le script.</string>
     <string name="prompt_restart_is_needed_for_docs_source_switch">Un redémarrage de l\'application est nécessaire pour appliquer les nouveaux paramètres.</string>
     <string name="prompt_restart_may_be_needed_for_language_switch">Un redémarrage de l\'appli peut être nécessaire pour que la langue soit appliquée comme prévu.</string>
     <string name="screen_capturer_foreground_notification_channel_name">Service de capture d\'écran en avant-plan</string>
@@ -367,9 +367,9 @@
     <string name="settings_transfer_category_timed_task">@string/text_timed_task</string>
     <string name="settings_transfer_category_updates">@string/text_updates</string>
     <string name="settings_transfer_category_wizards">Profils des assistants de configuration</string>
-    <string name="summary_all_files_access">Permet à AutoJs6 d\'accéder à tous les fichiers, y compris ceux du stockage externe</string>
+    <string name="summary_all_files_access">Permet à SystemHelper d\'accéder à tous les fichiers, y compris ceux du stockage externe</string>
     <string name="summary_all_files_access_inrt">Autoriser l\'application à accéder à tous les fichiers, y compris le stockage externe</string>
-    <string name="summary_display_over_other_apps">Permet à AutoJs6 d\'afficher du contenu au-dessus d\'autres applications</string>
+    <string name="summary_display_over_other_apps">Permet à SystemHelper d\'afficher du contenu au-dessus d\'autres applications</string>
     <string name="summary_display_over_other_apps_inrt">Autoriser l\'application à afficher du contenu par-dessus d\'autres applications</string>
     <string name="summary_enable_a11y_service_with_root_access">Activer le service d\'accessibilité avec accès root automatiquement lorsque cela est nécessaire.</string>
     <string name="summary_foreground_service_inrt">Le service au premier plan permet de maintenir l\'application et les scripts en cours d\'exécution de manière plus stable en arrière-plan</string>
@@ -393,14 +393,14 @@
     <string name="text_background_color_inverse">Automatique (inversé)</string>
     <string name="text_background_color_light">Clair</string>
     <string name="summary_plugin_visibility_shown">Ce plugin est affiché dans la liste du Centre des plugins</string>
-    <string name="summary_post_notifications_permission">Permet à AutoJs6 de créer et d\'envoyer des notifications</string>
+    <string name="summary_post_notifications_permission">Permet à SystemHelper de créer et d\'envoyer des notifications</string>
     <string name="summary_post_notifications_permission_inrt">Autoriser l\'application à créer et envoyer des notifications</string>
     <string name="summary_screen_capture_sharing">Les scripts et les moteurs partagent une seule session de capture d\'écran et ne demandent l\'autorisation qu\'une fois</string>
     <string name="summary_stable_mode">Analyse de la mise en page plus stable mais moins bonne compatibilité du code (redémarrage du service a11y nécessaire).</string>
-    <string name="text_a11y_companion_channel_description">Alerte lorsque le service d\'accessibilité d\'un plugin qui suit AutoJs6 s\'arrête et qu\'AutoJs6 ne peut pas le rétablir automatiquement</string>
+    <string name="text_a11y_companion_channel_description">Alerte lorsque le service d\'accessibilité d\'un plugin qui suit SystemHelper s\'arrête et qu\'SystemHelper ne peut pas le rétablir automatiquement</string>
     <string name="text_a11y_companion_channel_name">Services d\'accessibilité des plugins</string>
     <string name="text_a11y_companion_stopped_content">Appuyez pour ouvrir le plugin et le rétablir</string>
-    <string name="text_a11y_companion_stopped_detail">%1$s a été arrêté de force ou son processus a été terminé, et son service d\'accessibilité s\'est arrêté. AutoJs6 ne peut pas le rétablir automatiquement avec l\'accès Root, \"Écriture des paramètres sécurisés\" ou Shizuku. Appuyez pour ouvrir le plugin, qui rétablit son service ou indique l\'accès dont il a besoin.</string>
+    <string name="text_a11y_companion_stopped_detail">%1$s a été arrêté de force ou son processus a été terminé, et son service d\'accessibilité s\'est arrêté. SystemHelper ne peut pas le rétablir automatiquement avec l\'accès Root, \"Écriture des paramètres sécurisés\" ou Shizuku. Appuyez pour ouvrir le plugin, qui rétablit son service ou indique l\'accès dont il a besoin.</string>
     <string name="text_a11y_companion_stopped_title">Service d\'accessibilité de %1$s arrêté</string>
     <string name="text_a11y_service">Service d\'accessibilité</string>
     <string name="text_a11y_service_description">Requise par le fonctionnement automatique du script (clic, appui long, glissement, etc.).</string>
@@ -429,7 +429,7 @@
     <string name="text_apk_builder">APK Builder</string>
     <string name="text_apk_builder_plugin_unavailable">APK Builder est indisponible</string>
     <string name="text_app_and_device_info">Infos sur les applications et les appareils</string>
-    <string name="text_app_crashed">AutoJs6 s\'est arrêté de manière inattendue</string>
+    <string name="text_app_crashed">SystemHelper s\'est arrêté de manière inattendue</string>
     <string name="text_app_name_alipay">Alipay</string>
     <string name="text_app_name_amap">Amap</string>
     <string name="text_app_name_baidumap">BaiduMap</string>
@@ -745,8 +745,8 @@
     <string name="text_loading_a_fallback_solution_with_dots" tools:ignore="TypographyEllipsis">Tentative d\'une solution de secours...</string>
     <string name="text_loading_completed">Chargement terminé</string>
     <string name="text_local_network_permission">Autorisation du réseau local</string>
-    <string name="text_local_network_permission_revoke">Android ne permet pas à une application de désactiver immédiatement une autorisation accordée. AutoJs6 peut renoncer à l\'accès au réseau local en quittant, ce qui arrête les scripts en cours. Vous pouvez aussi désactiver les appareils à proximité dans les autorisations de l\'application, dans les paramètres du système.</string>
-    <string name="text_local_network_permission_revoke_exiting">AutoJs6 va se fermer dans un instant pour renoncer à l\'accès au réseau local</string>
+    <string name="text_local_network_permission_revoke">Android ne permet pas à une application de désactiver immédiatement une autorisation accordée. SystemHelper peut renoncer à l\'accès au réseau local en quittant, ce qui arrête les scripts en cours. Vous pouvez aussi désactiver les appareils à proximité dans les autorisations de l\'application, dans les paramètres du système.</string>
+    <string name="text_local_network_permission_revoke_exiting">SystemHelper va se fermer dans un instant pour renoncer à l\'accès au réseau local</string>
     <string name="text_local_network_permission_settings">L\'accès au réseau local est désactivé. Autorisez les appareils à proximité dans les autorisations de l\'application, puis revenez et réessayez.</string>
     <string name="text_location_estimated">estimation</string>
     <string name="text_location_from_time_zone">D\'après le fuseau horaire (%1$s)</string>
@@ -765,7 +765,7 @@
     <string name="text_memory_leakcanary_not_analyzing">LeakCanary surveille %1$d objets retenus, mais le vidage automatique du tas est désactivé; touchez \"Dump Heap Now\" dans son application Leaks pour les analyser</string>
     <string name="text_memory_leakcanary_off">LeakCanary est désactivé</string>
     <string name="text_memory_runtime_not_reclaimed">L\'environnement d\'exécution du script %1$s n\'a pas été libéré après sa fin, voir %2$s</string>
-    <string name="text_memory_runtime_not_reclaimed_packaged_app">L\'environnement d\'exécution du script %1$s n\'a pas été libéré après sa fin, exécutez le même script dans AutoJs6 pour consulter le diagnostic de la mémoire</string>
+    <string name="text_memory_runtime_not_reclaimed_packaged_app">L\'environnement d\'exécution du script %1$s n\'a pas été libéré après sa fin, exécutez le même script dans SystemHelper pour consulter le diagnostic de la mémoire</string>
     <string name="text_min_version">Version minimale</string>
     <string name="text_min_version_of_jetbrains_plugin">Version minimale du plugin JetBrains</string>
     <string name="text_min_version_of_vscode_vsc_ext">Version minimale de l\'extension VSCode</string>
@@ -790,7 +790,7 @@
     <string name="text_node_audio_recording">Un script enregistre du son</string>
     <string name="text_node_audio_recording_channel">Enregistrement audio du script</string>
     <string name="text_node_workspace_write_back_skipped">Ces fichiers ont été modifiés en dehors du script pendant son exécution et n\'ont pas été réécrits: %1$s</string>
-    <string name="text_nodejs_runtime_required_for_packaged_app">Installez ou mettez à jour AutoJs6 Node.js Runtime, puis relancez cette application.</string>
+    <string name="text_nodejs_runtime_required_for_packaged_app">Installez ou mettez à jour SystemHelper Node.js Runtime, puis relancez cette application.</string>
     <string name="text_none">Aucun</string>
     <string name="text_not_granted">Non accordée</string>
     <string name="text_not_running">Non démarré</string>
@@ -809,7 +809,7 @@
     <string name="text_override_extended">%1$s (-%2$d / +%3$d jours)</string>
     <string name="text_override_range_once">%1$s (%2$d uniquement)</string>
     <string name="text_package_name">Nom du paquet</string>
-    <string name="text_packaged_app_alternative_apk_builder">Construisez plutôt l\'APK dans AutoJs6.</string>
+    <string name="text_packaged_app_alternative_apk_builder">Construisez plutôt l\'APK dans SystemHelper.</string>
     <string name="text_packaged_app_alternative_r8_compiler">Placez le jar dans le projet et chargez-le avec runtime.loadJar: les jar du projet sont convertis en DEX lors de l\'empaquetage de l\'application.</string>
     <string name="text_packaged_app_alternative_typescript_compilation">Compilez TypeScript lors de l\'empaquetage: le TypeScript du projet est compilé en JavaScript lors de l\'empaquetage de l\'application.</string>
     <string name="text_packaged_app_alternative_zxing">Pour utiliser ZXing, placez son jar principal (com.google.zxing:core) dans le projet et chargez-le avec runtime.loadJar: les jar du projet sont convertis en DEX lors de l\'empaquetage de l\'application.</string>
@@ -863,7 +863,7 @@
     <string name="text_plugin_variant_priority_title_with_plugin">Priorité de %1$s</string>
     <string name="text_pointer_location_toggle_failed_with_hint">Impossible de modifier l\'affichage de \"Position du pointeur\".\nUn accès Root est nécessaire.</string>
     <string name="text_post_notifications_permission">Publier des notifications</string>
-    <string name="text_post_notifications_permission_rationale">Afin de garantir que les services au premier plan d\'AutoJs6, etc. fonctionnent correctement et que les scripts puissent publier des notifications, AutoJs6 doit se voir accorder l\'autorisation de \"publier des notifications\".</string>
+    <string name="text_post_notifications_permission_rationale">Afin de garantir que les services au premier plan d\'SystemHelper, etc. fonctionnent correctement et que les scripts puissent publier des notifications, SystemHelper doit se voir accorder l\'autorisation de \"publier des notifications\".</string>
     <string name="text_prepare_completed">Préparation terminée</string>
     <string name="text_preparing_assets_dir">Préparation du dir des assets</string>
     <string name="text_preparing_build_config">Préparation de la config de build</string>

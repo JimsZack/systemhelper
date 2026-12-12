@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="summary_bun_accessibility_service_grant">Allow starting, stopping and configuring the AutoJs6 accessibility service (its mode and flags); not implied by accessibility control.</string>
+    <string name="summary_bun_accessibility_service_grant">Allow starting, stopping and configuring the SystemHelper accessibility service (its mode and flags); not implied by accessibility control.</string>
     <string name="summary_bun_barcode_control_grant">Allow recognizing barcodes and QR codes in images with the ML Kit Barcode plugin.</string>
     <string name="summary_bun_events_key_intercept_grant">Allow intercepting keys so that they do not reach other apps; not implied by observing key events.</string>
     <string name="summary_bun_events_touch_grant">Allow observing screen touches through root or Shizuku; not implied by observing system events.</string>

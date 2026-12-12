@@ -4,7 +4,7 @@ import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /** The prompt of [PluginStorageAccess], a window of its own because a script may run with no screen of AutoJs6 open. zh-CN: [PluginStorageAccess] 的提示, 用独立窗口是因为脚本运行时 AutoJs6 可能没有打开任何界面. */
 class PluginStorageAccessActivity : AppCompatActivity() {

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.editor.ace
 
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 object AceEditorTestHooks {
 

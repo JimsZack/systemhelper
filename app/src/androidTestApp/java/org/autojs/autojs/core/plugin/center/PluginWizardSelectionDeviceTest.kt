@@ -14,9 +14,9 @@ import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.wizard.WizardProfile
 import org.autojs.autojs.ui.wizard.WizardProfileController
 import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogWizardBinding
-import org.autojs.autojs6.databinding.PluginInstallWizardPluginItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogWizardBinding
+import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

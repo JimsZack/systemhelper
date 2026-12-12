@@ -1,7 +1,7 @@
 """Device check of the path menu panel of the file manager (docs/explorer/ROADMAP.md P6.1 - P6.5, D14 / D16 - D19,
 T19 - T22, appendix B Q21 / Q23 / Q24).
 
-    py -3.12 -I tools/explorer/device_panel_check.py SERIAL [--apk PATH] [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_panel_check.py SERIAL [--apk PATH] [--package com.securitycenter.systemhelper]
         [--values values-zh] [--locale ar] [--steps layout,state,pages,click,pathbar] [--shots DIR] [--prefix p6-tablet]
 
 Preconditions: a debug build with the P6 changes (installed, or passed with --apk; install -r -d keeps the data), all
@@ -629,7 +629,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
     parser.add_argument("--apk")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--values", default="values")
     parser.add_argument("--locale")
     parser.add_argument("--steps", default=",".join(STEPS))

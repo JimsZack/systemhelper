@@ -6,7 +6,7 @@ import androidx.core.content.pm.PackageInfoCompat
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray
 import org.json.JSONObject
@@ -21,7 +21,7 @@ class RuntimeWebMediaPackagedDeviceTest {
     private val args=InstrumentationRegistry.getArguments()
     private val kind get()=requireNotNull(args.getString("runtimeKind")).also{require(it in listOf("node","worker","bun"))}
     private val engine get()=if(kind=="bun")"bun" else "node"
-    private val packageName get()="org.autojs.autojs6.interop.$engine"
+    private val packageName get()="com.securitycenter.systemhelper.interop.$engine"
     private val harness=CaptureWorkerBridgeDeviceTest()
     private val controls=RuntimeWebMediaControls(harness)
 

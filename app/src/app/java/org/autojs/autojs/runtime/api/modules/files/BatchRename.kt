@@ -8,6 +8,7 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameHostServices
 import org.autojs.autojs.core.plugin.batchrename.BatchRenamePluginHost
+import org.autojs.autojs.core.plugin.batchrename.BatchRenamePlannerSource
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameRegExp
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameScriptArguments
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameScriptProgress

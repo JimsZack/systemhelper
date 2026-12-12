@@ -3,7 +3,7 @@ package org.autojs.autojs.pluginclient
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import org.autojs.autojs.pluginclient.DevClientIdentity.Kind
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame

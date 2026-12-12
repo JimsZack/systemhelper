@@ -107,7 +107,7 @@ class Issue594ScreenCaptureProducerDeviceTest {
         const val MARK = "Q8_PRODUCER"
         const val ARG_APPS = "autojs.issue594.q8apps"
         const val APP_BOOT = "boot"
-        const val PACKAGE_PREFIX = "org.autojs.autojs6.q8"
+        const val PACKAGE_PREFIX = "com.securitycenter.systemhelper.q8"
 
         // The default permission each app leaves out (none for capturefull).
         // zh-CN: 每个应用去掉的默认权限 (capturefull 不去掉).

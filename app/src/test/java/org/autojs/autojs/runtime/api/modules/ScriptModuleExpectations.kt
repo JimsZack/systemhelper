@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules
 
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialRhino
 import org.autojs.autojs.runtime.api.modules.differential.SurfaceDiff
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 
 /**

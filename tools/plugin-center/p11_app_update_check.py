@@ -3,7 +3,7 @@ override (red line 13), on a temporary AVD.
 
 Usage: py -3.12 -I -u tools/plugin-center/p11_app_update_check.py -s SERIAL --work DIR COMMAND [options]
 
-  make-fake --out FILE    an APK named like the host (org.autojs.autojs6, versionCode 999999) signed with the debug keystore of
+  make-fake --out FILE    an APK named like the host (com.securitycenter.systemhelper, versionCode 999999) signed with the debug keystore of
                           the SDK, so its certificate differs from the host's
   serve NAME=APK ...      local HTTP/1.1 server for the device (adb reverse), one JSON line per request in WORK/server.log. It
                           answers /version.properties and /repos/p11/autojs6/releases/latest from WORK/config.json (re-read on

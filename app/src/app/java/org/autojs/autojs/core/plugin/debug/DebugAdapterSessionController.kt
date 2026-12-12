@@ -25,7 +25,7 @@ import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.PluginAutoWake
 import org.autojs.autojs.core.plugin.debug.CoreDebugBrokerBackend.Companion.toCore
 import org.autojs.autojs.engine.NodePluginJavaScriptEngine
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.debug.adapter.api.DebugAdapterIds
 import org.autojs.plugin.debug.adapter.api.IDebugAdapterCallback
 import org.autojs.plugin.debug.adapter.api.IDebugAdapterSession

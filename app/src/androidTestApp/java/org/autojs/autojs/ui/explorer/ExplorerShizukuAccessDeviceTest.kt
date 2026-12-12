@@ -28,7 +28,7 @@ import org.autojs.autojs.model.explorer.PrivilegedAccessMode
 import org.autojs.autojs.permission.ShizukuAccessRequest
 import org.autojs.autojs.permission.ShizukuPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

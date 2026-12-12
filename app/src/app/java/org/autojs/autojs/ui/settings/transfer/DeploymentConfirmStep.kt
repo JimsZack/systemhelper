@@ -20,9 +20,9 @@ import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.DialogSettingsCategoryPickerBinding
-import org.autojs.autojs6.databinding.SettingsCategoryPickerItemBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.DialogSettingsCategoryPickerBinding
+import com.securitycenter.systemhelper.databinding.SettingsCategoryPickerItemBinding
 import org.autojs.plugin.editor.api.EditorPluginContract
 
 /**

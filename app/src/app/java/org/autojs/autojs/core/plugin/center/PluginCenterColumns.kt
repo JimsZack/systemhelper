@@ -7,7 +7,7 @@ import org.autojs.autojs.ui.explorer.ExplorerDialogWidth
 import org.autojs.autojs.ui.widget.ColumnPolicy
 import org.autojs.autojs.ui.widget.ColumnsDialog
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Columns of the plugin lists (docs/plugin-center/ROADMAP.md D19 / D25, T26 - T29): the Plugin Center page, the

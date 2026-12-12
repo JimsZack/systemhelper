@@ -6,7 +6,7 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.library.ColorLibraryRepository.PlainLibrarySummary
 import org.autojs.autojs.theme.library.PresetColorLibraries.PresetColorLibrary
-import org.autojs.autojs6.databinding.MtColorLibrariesRecyclerViewItemBinding
+import com.securitycenter.systemhelper.databinding.MtColorLibrariesRecyclerViewItemBinding
 
 /**
  * A row of the color libraries page: a preset library, a virtual library or a user library.

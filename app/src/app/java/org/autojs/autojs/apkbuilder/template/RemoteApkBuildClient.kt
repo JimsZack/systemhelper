@@ -8,7 +8,7 @@ import android.os.SystemClock
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildProgress
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
@@ -183,7 +183,7 @@ object RemoteApkBuildClient {
         progressListener?.onProgress(
             ApkBuildProgress(
                 step = ApkBuildProgress.STEP_PREPARE,
-                title = context.getString(org.autojs.autojs6.R.string.text_preparing_workspace),
+                title = context.getString(com.securitycenter.systemhelper.R.string.text_preparing_workspace),
                 detail = projectConfig.sourcePath,
             )
         )
@@ -375,7 +375,7 @@ object RemoteApkBuildClient {
                         progressListener?.onProgress(
                             ApkBuildProgress(
                                 step = ApkBuildProgress.STEP_CLEAN,
-                                title = context.getString(org.autojs.autojs6.R.string.text_cleaning_workspace),
+                                title = context.getString(com.securitycenter.systemhelper.R.string.text_cleaning_workspace),
                                 detail = null,
                             )
                         )
@@ -460,7 +460,7 @@ object RemoteApkBuildClient {
             progressListener?.onProgress(
                 ApkBuildProgress(
                     step = ApkBuildProgress.STEP_SIGN,
-                    title = context.getString(org.autojs.autojs6.R.string.text_writing_signed_apk),
+                    title = context.getString(com.securitycenter.systemhelper.R.string.text_writing_signed_apk),
                     detail = outApk.path,
                 )
             )
@@ -504,7 +504,7 @@ object RemoteApkBuildClient {
         progressListener?.onProgress(
             ApkBuildProgress(
                 step = ApkBuildProgress.STEP_SIGN,
-                title = context.getString(org.autojs.autojs6.R.string.text_sign_completed),
+                title = context.getString(com.securitycenter.systemhelper.R.string.text_sign_completed),
                 detail = outApk.path,
             )
         )

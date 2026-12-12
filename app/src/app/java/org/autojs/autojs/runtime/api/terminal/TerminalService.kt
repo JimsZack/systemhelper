@@ -26,7 +26,7 @@ import org.autojs.autojs.core.plugin.terminal.TerminalPluginInspector
 import org.autojs.autojs.core.plugin.terminal.TerminalPluginState
 import org.autojs.autojs.core.plugin.terminal.TerminalPluginStateMonitor
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.terminal.api.ITerminalCallback
 import org.autojs.plugin.terminal.api.TerminalContract
 import org.autojs.plugin.terminal.api.TerminalErrorCodes

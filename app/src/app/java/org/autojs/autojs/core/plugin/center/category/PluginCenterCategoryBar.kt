@@ -23,7 +23,7 @@ import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 
 /**
  * Draws the category chips into [container] (inside [scrollView]) and reports clicks. Chip views are reused across

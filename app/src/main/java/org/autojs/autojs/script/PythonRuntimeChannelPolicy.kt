@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs6.BuildConfig
+import com.securitycenter.systemhelper.BuildConfig
 
 /** Stable host-flavor admission policy for the independent Python Runtime plugin. */
 internal object PythonRuntimeChannelPolicy {

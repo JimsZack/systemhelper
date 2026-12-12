@@ -40,7 +40,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ui.UI
 import org.autojs.autojs.script.StringScriptSource
 import org.autojs.autojs.util.RhinoUtils.withRhinoContext
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.UiPreviewContract
 import org.mozilla.javascript.NativeArray

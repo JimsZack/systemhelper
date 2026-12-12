@@ -1,4 +1,4 @@
-package org.autojs.autojs.deviceid
+package org.autojs.autojs.manager.deviceid
 
 import org.autojs.autojs.runtime.api.AbstractShell
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException

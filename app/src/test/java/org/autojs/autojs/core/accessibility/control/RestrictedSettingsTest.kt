@@ -67,7 +67,7 @@ class RestrictedSettingsTest {
         assertFalse(RestrictedSettings.shouldGuide(restricted = true, serviceEnabled = true, period = period, shownForPeriod = -1L))
     }
 
-    // Outputs of `cmd appops get org.autojs.autojs6 ACCESS_RESTRICTED_SETTINGS` on AVD API 33 / 36 (evidence/p8.4-*.md).
+    // Outputs of `cmd appops get com.securitycenter.systemhelper ACCESS_RESTRICTED_SETTINGS` on AVD API 33 / 36 (evidence/p8.4-*.md).
 
     @Test
     fun parsesAnEntryOfThePackage() {
@@ -144,7 +144,7 @@ class RestrictedSettingsTest {
         override fun run(command: String): Output = answer(command).also { commands += command }
     }
 
-    private val pkg = "org.autojs.autojs6"
+    private val pkg = "com.securitycenter.systemhelper"
 
     @Test
     fun probeTakesTheFirstChannelThatAnswers() {

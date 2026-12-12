@@ -50,9 +50,9 @@ import org.autojs.autojs.ui.widget.FirstCharView
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.ExplorerFileBinding
-import org.autojs.autojs6.databinding.ExplorerFirstCharIconBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.ExplorerFileBinding
+import com.securitycenter.systemhelper.databinding.ExplorerFirstCharIconBinding
 import java.io.File
 
 private const val LOG_TAG = "ExplorerItemView"

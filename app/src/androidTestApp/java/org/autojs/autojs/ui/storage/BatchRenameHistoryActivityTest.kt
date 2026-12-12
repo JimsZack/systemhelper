@@ -24,7 +24,7 @@ import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalStore
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameOperation
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameSource
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.autojs.plugin.batchrename.api.BatchRenamePluginActions
 import org.junit.After
 import org.junit.Assert.assertEquals

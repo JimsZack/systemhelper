@@ -102,7 +102,7 @@ class SettingsPluginSelectionTest {
     fun importRowsComeFromTheManifest() {
         val manifest = SettingsArchiveManifest(
             "2026-11-05T10:00:00+08:00",
-            SettingsArchiveManifest.Host("org.autojs.autojs6", 5935, "6.8.1"),
+            SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5935, "6.8.1"),
             SettingsArchiveManifest.Device("OPD2413", 35),
             emptyList(),
             plugins = listOf(
@@ -128,7 +128,7 @@ class SettingsPluginSelectionTest {
     fun theChosenPluginsAreWrittenAndSensitiveOnesSealed() {
         val key = SettingsDeviceKey.fromAndroidId("0123456789abcdef")
         val snapshot = SettingsSnapshot(listOf(SettingsSnapshot.Category("appearance", linkedMapOf("default" to linkedMapOf("a" to TypedValue("int", 1))))))
-        val host = SettingsArchiveManifest.Host("org.autojs.autojs6", 5935, "6.8.1")
+        val host = SettingsArchiveManifest.Host("com.securitycenter.systemhelper", 5935, "6.8.1")
         val device = SettingsArchiveManifest.Device("OPD2413", 35)
         val files = PluginSettingsCollector.files(results)
         // A sensitive plugin needs the device key, like the credentials.

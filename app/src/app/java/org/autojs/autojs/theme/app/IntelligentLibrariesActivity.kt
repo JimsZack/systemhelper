@@ -20,8 +20,8 @@ import org.autojs.autojs.theme.library.ColorLibraryRepository
 import org.autojs.autojs.theme.library.ColorSelectionStore.getCurrentColorSummary
 import org.autojs.autojs.util.IntentUtils.startSafely
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs6.R
-import org.autojs.autojs6.databinding.MtActivityColorLibrariesBinding
+import com.securitycenter.systemhelper.R
+import com.securitycenter.systemhelper.databinding.MtActivityColorLibrariesBinding
 
 /**
  * The intelligent color libraries: built-in presets and the user's own (roadmap P1.2).

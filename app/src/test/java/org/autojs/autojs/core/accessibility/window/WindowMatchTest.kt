@@ -47,7 +47,7 @@ class WindowMatchTest {
 
     private val settings = Win(1, "com.android.settings", "Settings", active = true, focused = true, id = 7, layer = 3)
     private val keyboard = Win(2, "com.android.inputmethod", null, layer = 5)
-    private val overlay = Win(4, "org.autojs.autojs6", "Floaty", display = 1, id = 9)
+    private val overlay = Win(4, "com.securitycenter.systemhelper", "Floaty", display = 1, id = 9)
 
     @Test
     fun noRulesMatchEveryWindow() {

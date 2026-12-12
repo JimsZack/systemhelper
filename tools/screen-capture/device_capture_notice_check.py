@@ -187,7 +187,7 @@ def evaluate(key, lines, script_label, node_label, consents, crashes, separate, 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--scenarios", default="EF")
     parser.add_argument("--locale", choices=sorted(TEXTS), default="en")
     parser.add_argument("--grant", action="store_true")

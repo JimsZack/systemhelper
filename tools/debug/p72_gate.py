@@ -74,7 +74,7 @@ import sys
 import xml.etree.ElementTree as ElementTree
 
 ROOT = Path(__file__).resolve().parents[2]
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
 TEST = 'org.autojs.autojs.core.debug.DebugOffGateDeviceTest'
 STATUS_KEY = 'p72_json'

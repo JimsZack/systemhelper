@@ -51,7 +51,7 @@ import org.autojs.autojs.ui.widget.DeviceTestDisplaySize
 import org.autojs.autojs.ui.widget.MultiColumnGroup
 import org.autojs.autojs.ui.widget.MultiColumnMode
 import org.autojs.autojs.ui.widget.MultiColumnPanes
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -960,14 +960,14 @@ class PluginCenterPanesDeviceTest {
             row("opencv", PREFIX + "opencv", 110), // IMAGE
             row("nodejs", PREFIX + "nodejs", 120), // RUNTIME
             row("mlkitocr", PREFIX + "mlkitocr", 130), // IMAGE
-            row("thirdparty", "org.autojs.autojs6.test.category.thirdparty", 140, PluginIndexSource.THIRD_PARTY), // OTHERS
+            row("thirdparty", "com.securitycenter.systemhelper.test.category.thirdparty", 140, PluginIndexSource.THIRD_PARTY), // OTHERS
             row("lua", PREFIX + "lua.runtime", 150), // RUNTIME
             row("paddleocr", PREFIX + "paddleocr.v5", 160), // IMAGE
             row("javalibs", PREFIX + "java.libraries", 170), // LIBRARY
         )
 
         /** Enough rows for each pane to scroll. zh-CN: 足以让每栏滚动的条目. */
-        fun manyRows() = (0 until 60).map { i -> row("row%02d".format(Locale.ROOT, i), "org.autojs.autojs6.test.panes.row%02d".format(Locale.ROOT, i), 100L + i) }
+        fun manyRows() = (0 until 60).map { i -> row("row%02d".format(Locale.ROOT, i), "com.securitycenter.systemhelper.test.panes.row%02d".format(Locale.ROOT, i), 100L + i) }
 
         private fun row(title: String, packageName: String, time: Long, source: PluginIndexSource = PluginIndexSource.OFFICIAL) = PluginCenterItem(
             title = title, packageName = packageName, versionName = "1.0", isInstalled = true, isEnabled = true,

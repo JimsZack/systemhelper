@@ -8,7 +8,7 @@ import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs6.R
+import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku
 import java.lang.ref.WeakReference
 import java.util.concurrent.atomic.AtomicInteger
