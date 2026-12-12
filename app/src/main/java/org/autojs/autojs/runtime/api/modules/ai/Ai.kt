@@ -5,7 +5,7 @@ import com.google.gson.JsonArray
 import com.google.gson.JsonElement
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.core.plugin.ai.AiPluginMessage

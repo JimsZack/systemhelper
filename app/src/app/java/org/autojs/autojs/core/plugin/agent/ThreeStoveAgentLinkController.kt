@@ -17,7 +17,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.hostbroker.HostCapabilityBrokerCore
-import org.autojs.autojs.project.AgentManifestException
+import com.securitycenter.systemhelper.project.AgentManifestException
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract as C
 import org.autojs.plugin.three.stove.agent.api.IThreeStoveAgentLink
 import org.autojs.plugin.three.stove.agent.api.IThreeStoveAgentLinkCallback

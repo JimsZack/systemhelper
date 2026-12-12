@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import android.provider.Settings;
-import org.autojs.autojs.annotation.ReservedForCompatibility;
+import com.securitycenter.systemhelper.annotation.ReservedForCompatibility;
 import org.autojs.autojs.util.IntentUtils;
 
 /**

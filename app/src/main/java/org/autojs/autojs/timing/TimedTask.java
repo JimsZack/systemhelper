@@ -6,7 +6,7 @@ import android.content.Intent;
 
 import androidx.annotation.NonNull;
 
-import org.autojs.autojs.annotation.ScriptInterface;
+import com.securitycenter.systemhelper.annotation.ScriptInterface;
 import org.autojs.autojs.app.GlobalAppContext;
 import com.securitycenter.systemhelper.execution.ExecutionConfig;
 import com.securitycenter.systemhelper.external.ScriptIntents;

@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.settings
 
 import android.os.Build
 import android.util.Log
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
 import org.autojs.autojs.core.pref.SettingCategory
 import org.autojs.autojs.core.pref.SettingType

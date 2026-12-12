@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.floaty
 
 import android.view.View
 import android.view.ViewGroup
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.floaty.BaseResizableFloatyWindow
 import org.autojs.autojs.core.ui.ViewExtras
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish

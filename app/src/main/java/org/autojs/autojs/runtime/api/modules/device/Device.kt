@@ -1,8 +1,8 @@
 package org.autojs.autojs.runtime.api.modules.device
 
 import androidx.core.net.toUri
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.app.tool.PointerLocationTool
 import org.autojs.autojs.core.plugin.nativealign.NativePageSize

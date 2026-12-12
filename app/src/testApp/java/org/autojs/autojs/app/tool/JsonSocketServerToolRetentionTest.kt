@@ -3,7 +3,7 @@ package org.autojs.autojs.app.tool
 import android.content.Context
 import android.content.ContextWrapper
 import io.reactivex.subjects.PublishSubject
-import org.autojs.autojs.pluginclient.JsonSocketServer
+import com.securitycenter.systemhelper.pluginclient.JsonSocketServer
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test

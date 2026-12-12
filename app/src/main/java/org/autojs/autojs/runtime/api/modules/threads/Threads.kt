@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.threads
 
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.looper.TimerThread
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.rhino.ArgumentGuards

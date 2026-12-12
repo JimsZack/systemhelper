@@ -3,7 +3,7 @@
 package org.autojs.autojs.core.crypto
 
 import android.util.Base64
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.crypto.Crypto.input
 import org.autojs.autojs.rhino.extension.NativeArrayExtensions.jsBytesToByteArray
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop

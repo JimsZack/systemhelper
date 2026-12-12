@@ -2,7 +2,7 @@ package org.autojs.autojs.script
 
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.external.ScriptIntents
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.timing.TimedTask
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

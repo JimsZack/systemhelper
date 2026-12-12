@@ -2,8 +2,8 @@ package org.autojs.autojs.apkbuilder.template
 
 import androidx.test.platform.app.InstrumentationRegistry
 import com.google.gson.JsonObject
-import org.autojs.autojs.project.LaunchConfig
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.LaunchConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

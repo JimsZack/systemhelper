@@ -10,8 +10,8 @@ import androidx.core.graphics.ColorUtils.RGBToHSL
 import androidx.core.graphics.ColorUtils.blendARGB
 import androidx.core.graphics.ColorUtils.calculateContrast
 import androidx.core.graphics.ColorUtils.calculateLuminance
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoSingletonFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
 import org.autojs.autojs.core.image.ColorDetector
 import org.autojs.autojs.core.image.ColorTable
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1

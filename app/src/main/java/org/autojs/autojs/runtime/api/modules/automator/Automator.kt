@@ -6,8 +6,8 @@ import android.graphics.Path
 import android.graphics.Rect
 import android.os.Build
 import android.view.ViewConfiguration
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.automator.UiObject
 import org.autojs.autojs.core.automator.action.ActionTarget
 import org.autojs.autojs.core.image.ImageWrapper

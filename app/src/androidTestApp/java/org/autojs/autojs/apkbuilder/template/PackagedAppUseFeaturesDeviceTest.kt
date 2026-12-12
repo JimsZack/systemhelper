@@ -7,8 +7,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.inrt.launch.AssetsProjectLauncher
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.ProjectLauncher
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.script.ScriptLaunchSourceFactory
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.console
 
 import android.util.Log
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.console.ConsoleImpl
 import org.autojs.autojs.core.console.ConsoleImpl.Companion.DEFAULT_EXIT_ON_CLOSE_TIMEOUT
 import org.autojs.autojs.core.console.log.Level

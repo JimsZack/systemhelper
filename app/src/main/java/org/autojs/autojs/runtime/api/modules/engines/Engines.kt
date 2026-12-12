@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.engines
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.engine.JavaScriptEngine
 import org.autojs.autojs.engine.ScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig

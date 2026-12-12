@@ -12,7 +12,7 @@ import org.autojs.autojs.engine.RuntimeAgentBridge.Companion.errorValue
 import org.autojs.autojs.engine.RuntimeAgentBridge.Companion.jsonValue
 import org.autojs.autojs.engine.RuntimeAgentBridge.Companion.operations
 import org.autojs.autojs.engine.RuntimeAgentBridge.Companion.string
-import org.autojs.autojs.project.AgentScriptCatalog
+import com.securitycenter.systemhelper.project.AgentScriptCatalog
 import org.autojs.autojs.runtime.api.ai.AiAgentArguments
 import org.json.JSONArray
 import java.io.Closeable

@@ -7,7 +7,7 @@ import android.media.Image
 import androidx.annotation.VisibleForTesting
 import androidx.core.graphics.createBitmap
 import androidx.core.graphics.get
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.image.capture.ScreenCaptureTiming
 import org.autojs.autojs.core.opencv.Mat
 import org.autojs.autojs.core.opencv.OpenCVHelper

@@ -17,7 +17,7 @@ import com.securitycenter.systemhelper.execution.ScriptExecutionGlobalListener
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.ipc.LayoutInspectEvent
 import com.securitycenter.systemhelper.ipc.LayoutInspectEventBus
-import org.autojs.autojs.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.AppUtils
 import org.autojs.autojs.runtime.api.ActivityShortForms

@@ -1,9 +1,9 @@
 package org.autojs.autojs.runtime.api.modules.util
 
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoSingletonFunctionInterface
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsArray
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsBigInt

@@ -4,7 +4,7 @@ import android.os.Build
 import android.view.accessibility.AccessibilityNodeInfo.AccessibilityAction
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.accessibility.UiSelector
 
 interface UiObjectActions {

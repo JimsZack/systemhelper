@@ -10,7 +10,7 @@ import io.reactivex.Single
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.accessibility.control.A11yServiceController
 import org.autojs.autojs.core.accessibility.control.A11yServiceController.EnsureResult

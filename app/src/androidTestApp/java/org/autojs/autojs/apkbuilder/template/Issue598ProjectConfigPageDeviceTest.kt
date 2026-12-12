@@ -12,8 +12,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.ProjectJsonMerge
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectJsonMerge
 import org.autojs.autojs.ui.project.ProjectConfigActivity
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult

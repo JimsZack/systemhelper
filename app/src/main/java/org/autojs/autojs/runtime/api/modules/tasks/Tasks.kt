@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.tasks
 
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief

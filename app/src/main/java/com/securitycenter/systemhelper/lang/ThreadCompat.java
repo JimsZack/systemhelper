@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.lang;
 
-import org.autojs.autojs.annotation.ScriptInterface;
+import com.securitycenter.systemhelper.annotation.ScriptInterface;
 
 import java.util.Collections;
 import java.util.Set;

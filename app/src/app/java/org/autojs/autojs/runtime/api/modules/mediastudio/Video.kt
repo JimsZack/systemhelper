@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.mediastudio
 
 import android.graphics.BitmapFactory
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.image.ImageWrapper
 import org.autojs.autojs.core.plugin.mediastudio.MediaStudioRequests
 import org.autojs.autojs.core.plugin.mediastudio.MediaStudioValues

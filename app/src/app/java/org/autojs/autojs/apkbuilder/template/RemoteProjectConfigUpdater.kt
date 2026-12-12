@@ -1,7 +1,7 @@
 package org.autojs.autojs.apkbuilder.template
 
-import org.autojs.autojs.project.BuildInfo
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.BuildInfo
+import com.securitycenter.systemhelper.project.ProjectConfig
 import java.io.IOException
 
 object RemoteProjectConfigUpdater {

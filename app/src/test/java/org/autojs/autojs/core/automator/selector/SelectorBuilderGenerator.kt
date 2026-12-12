@@ -22,7 +22,7 @@ object SelectorBuilderGenerator {
         appendLine("package org.autojs.autojs.core.accessibility")
         appendLine()
         appendLine("import androidx.annotation.FloatRange")
-        appendLine("import org.autojs.autojs.annotation.ScriptInterface")
+        appendLine("import com.securitycenter.systemhelper.annotation.ScriptInterface")
         appendLine("import org.autojs.autojs.core.automator.filter.BooleanFilter")
         appendLine("import org.autojs.autojs.util.App")
         appendLine("import org.mozilla.javascript.regexp.NativeRegExp")

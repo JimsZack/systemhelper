@@ -9,7 +9,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
 import org.autojs.autojs.core.plugin.agent.ThreeStoveAgentLinkController
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

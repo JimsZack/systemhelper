@@ -13,8 +13,8 @@ import okhttp3.WebSocket
 import okhttp3.WebSocketListener
 import org.autojs.autojs.core.http.LocalNetworkDiagnostics
 import org.autojs.autojs.core.http.MutableOkHttp
-import org.autojs.autojs.pluginclient.DevPluginService
-import org.autojs.autojs.pluginclient.JsonSocketClient
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.JsonSocketClient
 import org.autojs.autojs.engine.AndroidNodeBridgeCapabilityProvider
 import org.autojs.autojs.engine.NodeBridgeError
 import org.autojs.autojs.engine.NodeBridgeRequest

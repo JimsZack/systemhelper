@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.util
 
-import org.autojs.autojs.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import org.autojs.autojs.core.automator.UiObjectCollection
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1

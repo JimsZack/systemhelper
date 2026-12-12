@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.ServiceConnection
 import android.content.pm.ApplicationInfo
 import android.os.IBinder
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
 import org.autojs.autojs.runtime.api.Plugins.PluginRuntime

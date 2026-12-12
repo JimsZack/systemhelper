@@ -7,8 +7,8 @@ import android.content.res.Resources
 import androidx.appcompat.app.AppCompatDelegate
 import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
 import org.autojs.autojs.App.Companion.app
-import org.autojs.autojs.annotation.KeyRes
-import org.autojs.autojs.annotation.ScriptInterfaceCompatible
+import com.securitycenter.systemhelper.annotation.KeyRes
+import com.securitycenter.systemhelper.annotation.ScriptInterfaceCompatible
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys

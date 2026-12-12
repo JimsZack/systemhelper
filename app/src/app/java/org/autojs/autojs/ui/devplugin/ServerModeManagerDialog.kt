@@ -9,10 +9,10 @@ import org.autojs.autojs.app.tool.JsonSocketServerTool
 import org.autojs.autojs.core.plugin.RemoteDebugEntry
 import org.autojs.autojs.core.pref.keys.ConnectionKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.pluginclient.DevClientIdentity
-import org.autojs.autojs.pluginclient.DevPluginService
-import org.autojs.autojs.pluginclient.JsonSocket
-import org.autojs.autojs.pluginclient.JsonSocketServer
+import com.securitycenter.systemhelper.pluginclient.DevClientIdentity
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.JsonSocket
+import com.securitycenter.systemhelper.pluginclient.JsonSocketServer
 import com.securitycenter.systemhelper.R
 import java.util.Date
 

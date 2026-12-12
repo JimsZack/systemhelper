@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.pref
 
 import android.content.Context
-import org.autojs.autojs.annotation.KeyRes
+import com.securitycenter.systemhelper.annotation.KeyRes
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.util.LocaleUtils
 import org.autojs.autojs.util.StringUtils.key

@@ -1,7 +1,7 @@
 package org.autojs.autojs.apkbuilder
 
 import android.content.Context
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

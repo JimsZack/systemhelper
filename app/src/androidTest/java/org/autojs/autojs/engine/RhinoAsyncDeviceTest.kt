@@ -6,7 +6,7 @@ import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.project.ScriptConfig
+import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.script.ScriptSource

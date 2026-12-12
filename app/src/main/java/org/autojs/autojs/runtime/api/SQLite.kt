@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api
 import android.content.ContentValues
 import android.content.Context
 import android.database.Cursor
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.database.Database
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief

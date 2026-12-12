@@ -7,7 +7,7 @@ import io.reactivex.Single
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.annotation.MinSize
+import com.securitycenter.systemhelper.annotation.MinSize
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys

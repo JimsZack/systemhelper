@@ -373,7 +373,7 @@ object BunHostCapabilityGrants {
     /** Capability IDs of the runtime bridge (plugin M7, dynamic calls) that are currently granted, in contract order. */
     fun grantedBridgeCapabilities(context: Context): List<String> {
         if (com.securitycenter.systemhelper.BuildConfig.isInrt) {
-            val config = org.autojs.autojs.project.ProjectConfig.fromAssets(context, "project/project.json")
+            val config = com.securitycenter.systemhelper.project.ProjectConfig.fromAssets(context, "project/project.json")
             return validatePackagedCapabilities(config?.bunConfig?.hostCapabilities.orEmpty())
         }
         return buildList {

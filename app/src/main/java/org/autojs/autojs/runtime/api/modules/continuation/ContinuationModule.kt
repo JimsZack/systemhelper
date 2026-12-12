@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.continuation
 
-import org.autojs.autojs.project.ScriptConfig.Companion.FEATURE_CONTINUATION
+import com.securitycenter.systemhelper.project.ScriptConfig.Companion.FEATURE_CONTINUATION
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptAttributes
 import org.autojs.autojs.runtime.api.modules.ScriptFunction

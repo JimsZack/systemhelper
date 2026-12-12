@@ -16,7 +16,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.inrt.autojs.AutoJs
 import org.autojs.autojs.inrt.launch.GlobalProjectLauncher
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivitySplashInrtBinding
 

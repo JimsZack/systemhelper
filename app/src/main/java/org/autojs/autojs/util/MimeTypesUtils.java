@@ -3,7 +3,7 @@ package org.autojs.autojs.util;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.annotation.ReservedForCompatibility;
+import com.securitycenter.systemhelper.annotation.ReservedForCompatibility;
 import org.autojs.autojs.runtime.api.Mime;
 
 /**

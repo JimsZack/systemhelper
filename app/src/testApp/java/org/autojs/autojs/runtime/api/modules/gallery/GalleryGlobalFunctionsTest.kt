@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.gallery
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.runtime.api.modules.generated.ScriptModules
 import org.junit.Assert.assertEquals
 import org.junit.Test

@@ -11,7 +11,7 @@ import java.util.zip.ZipFile
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

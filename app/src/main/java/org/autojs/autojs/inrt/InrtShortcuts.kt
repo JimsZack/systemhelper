@@ -5,7 +5,7 @@ import android.content.pm.ShortcutInfo
 import android.content.pm.ShortcutManager
 import android.os.Build
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.R
 
 /**

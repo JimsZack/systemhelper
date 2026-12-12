@@ -2,8 +2,8 @@ package org.autojs.autojs.runtime.api.modules.global
 
 import android.os.Build
 import io.github.g00fy2.versioncompare.Version
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.automator.UiObject
 import org.autojs.autojs.rhino.ArgumentGuards

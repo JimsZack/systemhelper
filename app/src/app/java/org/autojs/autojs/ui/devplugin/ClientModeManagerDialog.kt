@@ -8,8 +8,8 @@ import org.autojs.autojs.app.tool.JsonSocketClientTool
 import org.autojs.autojs.core.plugin.RemoteDebugEntry
 import org.autojs.autojs.core.pref.keys.ConnectionKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.pluginclient.DevPluginClientReconnector
-import org.autojs.autojs.pluginclient.JsonSocketClient
+import com.securitycenter.systemhelper.pluginclient.DevPluginClientReconnector
+import com.securitycenter.systemhelper.pluginclient.JsonSocketClient
 import com.securitycenter.systemhelper.R
 
 /**

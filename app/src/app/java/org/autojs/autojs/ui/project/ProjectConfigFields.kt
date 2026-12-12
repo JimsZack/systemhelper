@@ -10,9 +10,9 @@ import androidx.core.graphics.drawable.DrawableCompat
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
 import org.autojs.autojs.core.pref.Language
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.RuntimeRequiredPermissions
-import org.autojs.autojs.project.ScriptConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
+import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.util.ColorUtils
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor

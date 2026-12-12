@@ -8,8 +8,8 @@ import android.view.ContextThemeWrapper;
 import com.afollestad.materialdialogs.MaterialDialog;
 import com.afollestad.materialdialogs.Theme;
 
-import org.autojs.autojs.annotation.ScriptInterface;
-import org.autojs.autojs.annotation.ScriptVariable;
+import com.securitycenter.systemhelper.annotation.ScriptInterface;
+import com.securitycenter.systemhelper.annotation.ScriptVariable;
 import org.autojs.autojs.core.ui.UiContentHost;
 import org.autojs.autojs.core.ui.dialog.BlockedMaterialDialog;
 import org.autojs.autojs.core.ui.dialog.JsDialogBuilder;

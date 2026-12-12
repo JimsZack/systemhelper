@@ -3,8 +3,8 @@ package org.autojs.autojs.apkbuilder.template
 import android.content.res.AssetManager
 import android.os.Build
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.project.LaunchConfig
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.LaunchConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.junit.Assert.assertEquals

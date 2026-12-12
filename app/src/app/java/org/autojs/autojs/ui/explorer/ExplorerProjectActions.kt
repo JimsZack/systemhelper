@@ -3,8 +3,8 @@ package org.autojs.autojs.ui.explorer
 import android.content.Context
 import android.content.Intent
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.ProjectLauncher
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.ui.project.ProjectConfigActivity
 import org.autojs.autojs.ui.python.PythonRuntimePluginUi
 import org.autojs.autojs.util.IntentUtils.startSafely

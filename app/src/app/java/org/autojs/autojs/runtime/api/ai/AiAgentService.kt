@@ -6,7 +6,7 @@ import com.google.gson.JsonElement
 import com.google.gson.JsonObject
 import org.autojs.autojs.core.plugin.agent.ThreeStoveAgentLinkController
 import org.autojs.autojs.core.plugin.agent.ThreeStoveAgentControlException
-import org.autojs.autojs.project.AgentScriptCatalog
+import com.securitycenter.systemhelper.project.AgentScriptCatalog
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
 import org.autojs.autojs.runtime.api.modules.ai.AgentRunNativeObject

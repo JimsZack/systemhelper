@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.http
 
 import okhttp3.ResponseBody
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import com.securitycenter.systemhelper.pio.PFile
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1

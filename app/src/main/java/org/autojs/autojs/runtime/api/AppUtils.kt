@@ -18,7 +18,7 @@ import android.provider.Settings
 import android.util.Log
 import androidx.core.net.toUri
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.accessibility.AccessibilityService as A11yService
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider

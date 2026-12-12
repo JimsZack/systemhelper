@@ -11,8 +11,8 @@ import okhttp3.Request
 import okhttp3.Response
 import okhttp3.ResponseBody.Companion.asResponseBody
 import okio.Buffer
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.http.MutableOkHttp
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsFunction
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish

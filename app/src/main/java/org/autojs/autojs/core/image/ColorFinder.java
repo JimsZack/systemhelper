@@ -5,8 +5,8 @@ import android.graphics.Color;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import org.autojs.autojs.annotation.CodeAuthor;
-import org.autojs.autojs.annotation.ScriptInterface;
+import com.securitycenter.systemhelper.annotation.CodeAuthor;
+import com.securitycenter.systemhelper.annotation.ScriptInterface;
 import org.autojs.autojs.core.opencv.Mat;
 import org.autojs.autojs.core.opencv.MatOfPoint;
 import org.autojs.autojs.core.opencv.OpenCVHelper;

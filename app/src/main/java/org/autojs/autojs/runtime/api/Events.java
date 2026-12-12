@@ -8,7 +8,7 @@ import android.view.KeyEvent;
 
 import androidx.annotation.NonNull;
 
-import org.autojs.autojs.annotation.ScriptInterface;
+import com.securitycenter.systemhelper.annotation.ScriptInterface;
 import org.autojs.autojs.core.accessibility.AccessibilityBridge;
 import org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver;
 import org.autojs.autojs.core.accessibility.AccessibilityService;

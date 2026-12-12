@@ -57,11 +57,11 @@ import com.securitycenter.systemhelper.permission.VivoBackgroundPopupPermission
 import com.securitycenter.systemhelper.permission.WriteSecureSettingsPermission
 import com.securitycenter.systemhelper.permission.WriteSystemSettingsPermission
 import com.securitycenter.systemhelper.permission.XiaomiBackgroundPopupPermission
-import org.autojs.autojs.pluginclient.DevPluginClientReconnector
-import org.autojs.autojs.pluginclient.DevPluginService
-import org.autojs.autojs.pluginclient.ServerStartFailure
-import org.autojs.autojs.pluginclient.JsonSocketClient
-import org.autojs.autojs.pluginclient.JsonSocketServer
+import com.securitycenter.systemhelper.pluginclient.DevPluginClientReconnector
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.ServerStartFailure
+import com.securitycenter.systemhelper.pluginclient.JsonSocketClient
+import com.securitycenter.systemhelper.pluginclient.JsonSocketServer
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.service.AccessibilityServiceItemHelper

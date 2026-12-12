@@ -1,6 +1,6 @@
 package org.autojs.autojs.script
 
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import java.io.File
 
 /** Versioned local launch context stored by shortcuts and scheduled tasks. */

@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.image
 
 import androidx.annotation.ColorInt
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.util.ColorUtils
 
 /**

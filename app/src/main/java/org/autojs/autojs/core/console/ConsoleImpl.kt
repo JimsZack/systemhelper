@@ -12,8 +12,8 @@ import android.view.View
 import androidx.annotation.ColorInt
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.annotation.OmniColor
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.OmniColor
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.debug.DebugHooks
 import org.autojs.autojs.core.debug.ScriptDebugTarget
 import org.autojs.autojs.core.pref.Language

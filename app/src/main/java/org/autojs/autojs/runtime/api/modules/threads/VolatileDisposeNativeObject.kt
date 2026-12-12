@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.threads
 
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2

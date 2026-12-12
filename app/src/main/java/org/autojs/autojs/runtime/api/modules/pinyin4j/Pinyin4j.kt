@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.pinyin4j
 
 import android.os.Bundle
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.annotation.RhinoSingletonFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.text.Pinyin4jPluginHost
 import org.autojs.autojs.rhino.ArgumentGuards

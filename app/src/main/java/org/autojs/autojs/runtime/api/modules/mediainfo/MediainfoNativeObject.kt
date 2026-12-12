@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.mediainfo
 
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.mediainfo.MediainfoPluginHost
 import org.autojs.autojs.rhino.ArgumentGuards

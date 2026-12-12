@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api;
 import android.util.Log;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import org.autojs.autojs.annotation.ScriptInterface;
+import com.securitycenter.systemhelper.annotation.ScriptInterface;
 import org.autojs.autojs.core.opencv.OpenCVHelper;
 import org.opencv.calib3d.Calib3d;
 import org.opencv.core.Core;

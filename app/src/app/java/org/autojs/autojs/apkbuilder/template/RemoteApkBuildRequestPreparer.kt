@@ -32,8 +32,8 @@ import org.autojs.autojs.apkbuilder.ApkPluginLibrary
 import org.autojs.autojs.apkbuilder.ApkPluginLibraryVariant
 import org.autojs.autojs.apkbuilder.keystore.AESUtils
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.RuntimeRequiredPermissions
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import org.autojs.autojs.rhino.ClassFileDexer
 import org.autojs.autojs.script.EncryptedScriptFileHeader
 import org.autojs.autojs.script.JavaScriptSource

@@ -9,8 +9,8 @@ import android.view.ViewGroup
 import android.webkit.ValueCallback
 import android.webkit.WebChromeClient
 import android.webkit.WebView
-import org.autojs.autojs.annotation.ScriptClass
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptClass
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
 import org.mozilla.javascript.Scriptable

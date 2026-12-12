@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.ai
 
 import org.autojs.autojs.runtime.api.modules.AugmentMembers
 import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.util.RhinoUtils

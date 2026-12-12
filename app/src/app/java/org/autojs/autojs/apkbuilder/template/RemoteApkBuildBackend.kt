@@ -2,7 +2,7 @@ package org.autojs.autojs.apkbuilder.template
 
 import android.content.Context
 import org.autojs.autojs.apkbuilder.ApkBuilder
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import java.io.File

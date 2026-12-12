@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.flow
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.automator.flow.CallbackKind
 import org.autojs.autojs.core.automator.flow.CombinatorKind
 import org.autojs.autojs.rhino.ArgumentGuards

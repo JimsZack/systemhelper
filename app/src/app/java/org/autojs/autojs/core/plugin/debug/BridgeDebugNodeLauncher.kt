@@ -12,7 +12,7 @@ import org.autojs.autojs.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.project.ProjectLauncher
+import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.runtime.exception.ScriptCompilationException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.JavaScriptFileSource

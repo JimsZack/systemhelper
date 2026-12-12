@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.exception;
 
-import org.autojs.autojs.annotation.ScriptInterfaceCompatible;
+import com.securitycenter.systemhelper.annotation.ScriptInterfaceCompatible;
 
 /**
  * Created by Stardust on Apr 30, 2017.

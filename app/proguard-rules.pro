@@ -57,7 +57,7 @@
 -keepattributes *Annotation*,SourceFile,LineNumberTable
 
 -keepclassmembers class ** {
-    @org.autojs.autojs.annotation.ScriptInterface <methods>;
+    @com.securitycenter.systemhelper.annotation.ScriptInterface <methods>;
 }
 
 # Event bus

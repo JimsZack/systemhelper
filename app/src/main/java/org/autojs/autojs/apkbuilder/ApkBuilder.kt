@@ -7,7 +7,7 @@ import android.os.IBinder
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
 import com.securitycenter.systemhelper.R

@@ -8,10 +8,10 @@ import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.google.gson.JsonPrimitive
 import com.google.gson.annotations.SerializedName
-import org.autojs.autojs.annotation.SerializedNameCompatible
-import org.autojs.autojs.project.BuildInfo
-import org.autojs.autojs.project.LaunchConfig
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.annotation.SerializedNameCompatible
+import com.securitycenter.systemhelper.project.BuildInfo
+import com.securitycenter.systemhelper.project.LaunchConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull

@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.model.project;
 import android.annotation.SuppressLint;
 
 import com.securitycenter.systemhelper.pio.PFiles;
-import org.autojs.autojs.project.ProjectConfig;
+import com.securitycenter.systemhelper.project.ProjectConfig;
 
 import java.io.File;
 

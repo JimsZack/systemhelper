@@ -3,7 +3,7 @@ package org.autojs.autojs.engine
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.pref.keys.CredentialKeys
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.*
@@ -127,7 +127,7 @@ class RuntimeAgentDeviceTest {
                     .put("parameters", JSONObject().put("type", "object").put("properties", JSONObject()
                         .put("value", JSONObject().put("type", "integer"))).put("required", JSONArray().put("value")).put("additionalProperties", false))
                     .put("risk", "readonly").put("confirm", "never").put("timeoutMs", 120000))
-                assertNotNull(org.autojs.autojs.project.AgentManifestParser.parseProject(project.toString(), "runtime-ai-agent-fixture"))
+                assertNotNull(com.securitycenter.systemhelper.project.AgentManifestParser.parseProject(project.toString(), "runtime-ai-agent-fixture"))
                 File(root, "project.json").writeText(project.toString())
                 val content = """
                     const context=await ai.agent.context();if(context.parameters.value!==7||context.presetName!=='runtime-fixture')throw Error('Registered context');

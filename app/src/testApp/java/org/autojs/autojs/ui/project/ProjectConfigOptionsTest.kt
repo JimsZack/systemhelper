@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.project
 
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
-import org.autojs.autojs.project.RuntimeRequiredPermissions
+import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -50,7 +50,7 @@ class ProjectConfigOptionsTest {
     @Test
     fun signatureSchemesAreNormalized() {
         ProjectConfigOptions.SIGNATURE_SCHEMES.forEach { scheme ->
-            assertEquals(scheme.first, org.autojs.autojs.project.ProjectConfig.normalizeSignatureScheme(scheme.first))
+            assertEquals(scheme.first, com.securitycenter.systemhelper.project.ProjectConfig.normalizeSignatureScheme(scheme.first))
         }
     }
 

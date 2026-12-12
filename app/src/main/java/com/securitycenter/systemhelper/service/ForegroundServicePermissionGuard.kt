@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.service
 
-import org.autojs.autojs.project.RuntimeRequiredPermissions
+import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 
 /**
  * Decides whether a foreground service may be started: on Android 9+ the app must request `FOREGROUND_SERVICE`

@@ -5,7 +5,7 @@ import android.os.Parcelable
 import org.autojs.autojs.core.debug.ScriptDebugRequest
 import org.autojs.autojs.core.ui.UiContentHost
 import org.autojs.autojs.engine.NodeDebugLaunch
-import org.autojs.autojs.project.ScriptConfig
+import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
 
 /**

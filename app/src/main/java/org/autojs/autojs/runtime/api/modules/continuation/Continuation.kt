@@ -1,9 +1,9 @@
 package org.autojs.autojs.runtime.api.modules.continuation
 
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.project.ScriptConfig.Companion.FEATURE_CONTINUATION
+import com.securitycenter.systemhelper.project.ScriptConfig.Companion.FEATURE_CONTINUATION
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.mozilla.javascript.Scriptable
 import java.util.function.Supplier

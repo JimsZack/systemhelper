@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.events
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.eventloop.EventEmitter
 import org.autojs.autojs.core.looper.MainThreadProxy
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish

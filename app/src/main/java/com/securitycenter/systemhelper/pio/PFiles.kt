@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.pio
 import android.content.Context
 import android.content.res.AssetManager
 import android.text.TextUtils
-import org.autojs.autojs.annotation.ReservedForCompatibility
+import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.runtime.api.modules.cvt.core.Bytes
 import org.autojs.autojs.tool.Func1

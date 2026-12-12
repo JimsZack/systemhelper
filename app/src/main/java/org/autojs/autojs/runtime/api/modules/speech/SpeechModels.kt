@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.speech
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.plugin.speech.SpeechBundles
 import org.autojs.autojs.core.plugin.speech.SpeechModelQuery
 import org.autojs.autojs.core.plugin.speech.SpeechPluginHost

@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.storages
 
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.core.storage.LocalStorage
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.rhino.ArgumentGuards

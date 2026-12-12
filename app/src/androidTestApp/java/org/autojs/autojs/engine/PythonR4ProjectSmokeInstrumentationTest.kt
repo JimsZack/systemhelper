@@ -8,7 +8,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.project.ProjectLauncher
+import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.script.PythonProjectSource
 import org.autojs.autojs.script.PythonScriptSource
 import com.securitycenter.systemhelper.BuildConfig

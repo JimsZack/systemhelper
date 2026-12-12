@@ -15,7 +15,7 @@ import org.autojs.autojs.app.tool.DebugAdapterOwner
 import org.autojs.autojs.core.debug.DebugCore
 import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.ServiceBindingLease
-import org.autojs.autojs.pluginclient.DebugTunnelFrame
+import com.securitycenter.systemhelper.pluginclient.DebugTunnelFrame
 import org.autojs.plugin.debug.adapter.api.DebugAdapterActions
 import org.autojs.plugin.debug.adapter.api.IDebugAdapterPlugin
 import org.autojs.plugin.debug.adapter.api.IDebugAdapterSession

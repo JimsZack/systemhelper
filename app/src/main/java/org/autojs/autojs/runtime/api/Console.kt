@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api
 
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 
 /**
  * Created by Stardust on Apr 2, 2017.

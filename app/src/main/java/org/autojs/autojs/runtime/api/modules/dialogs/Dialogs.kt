@@ -8,7 +8,7 @@ import android.view.WindowManager.LayoutParams
 import android.window.OnBackInvokedCallback
 import android.window.OnBackInvokedDispatcher
 import com.afollestad.materialdialogs.Theme
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.ui.dialog.JsDialog
 import org.autojs.autojs.core.ui.dialog.JsDialogBuilder
 import org.autojs.autojs.core.ui.nativeview.NativeView

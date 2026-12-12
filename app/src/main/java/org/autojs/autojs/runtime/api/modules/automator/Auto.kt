@@ -2,8 +2,8 @@ package org.autojs.autojs.runtime.api.modules.automator
 
 import android.view.accessibility.AccessibilityWindowInfo
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.accessibility.AccessibilityBridge
 import org.autojs.autojs.core.accessibility.AccessibilityBridge.WindowFilter
 import org.autojs.autojs.core.accessibility.AccessibilityService

@@ -20,7 +20,7 @@ import org.autojs.autojs.core.plugin.center.PluginStorageAccess
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
 import org.autojs.autojs.engine.encryption.ScriptEncryption
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.EncryptedScriptFileHeader
 import org.autojs.autojs.script.JavaScriptFileSource

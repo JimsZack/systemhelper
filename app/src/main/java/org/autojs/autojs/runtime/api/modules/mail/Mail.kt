@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.mail
 
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief

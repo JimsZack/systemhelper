@@ -7,8 +7,8 @@ import android.widget.CheckBox
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.RuntimeRequiredPermissions
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import org.autojs.autojs.ui.project.BuildActivity
 import org.json.JSONObject
 import org.junit.Assert.assertEquals

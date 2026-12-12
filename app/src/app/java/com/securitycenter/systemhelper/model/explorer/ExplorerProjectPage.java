@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.model.explorer;
 
 import com.securitycenter.systemhelper.pio.PFile;
-import org.autojs.autojs.project.ProjectConfig;
+import com.securitycenter.systemhelper.project.ProjectConfig;
 
 import java.io.File;
 

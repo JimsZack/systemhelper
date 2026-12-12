@@ -24,7 +24,7 @@ import androidx.work.WorkerParameters
 import com.afollestad.materialdialogs.MaterialDialog
 import com.google.android.material.snackbar.Snackbar
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.annotation.ReservedForCompatibility
+import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
 import org.autojs.autojs.core.image.capture.ScreenCapturerForegroundService
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.GeneralKeys

@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.util
 
-import org.autojs.autojs.annotation.RhinoSingletonFunctionInterface
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1

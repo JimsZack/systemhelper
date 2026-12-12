@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.speech
 
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.eventloop.EventEmitter
 import org.autojs.autojs.core.plugin.speech.SpeechPluginHost
 import org.autojs.autojs.rhino.ArgumentGuards

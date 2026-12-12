@@ -24,7 +24,7 @@ import org.autojs.autojs.inrt.InrtStorageAccess
 import org.autojs.autojs.inrt.autojs.AutoJs
 import com.securitycenter.systemhelper.pio.PFiles
 import com.securitycenter.systemhelper.pio.UncheckedIOException
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailableException
 import org.autojs.autojs.script.JavaScriptFileSource

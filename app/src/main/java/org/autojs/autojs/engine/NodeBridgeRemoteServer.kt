@@ -4,7 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
-import org.autojs.autojs.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.concurrent.TimeUnit

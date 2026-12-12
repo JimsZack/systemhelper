@@ -1,8 +1,8 @@
 package org.autojs.autojs.runtime.api.modules.web
 
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.web.InjectableWebClient
 import org.autojs.autojs.core.web.InjectableWebView
 import org.autojs.autojs.core.web.destroyOnExitOf

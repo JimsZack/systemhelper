@@ -1,9 +1,9 @@
 package org.autojs.autojs.runtime
 
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.automator.UiObjectCollection
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
-import org.autojs.autojs.project.ScriptConfig
+import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.util.RhinoUtils.callFunction
 import org.autojs.autojs.util.RhinoUtils.callFunctionAsCoroutine
 import org.autojs.autojs.util.RhinoUtils.getOrCreateStandardObjects

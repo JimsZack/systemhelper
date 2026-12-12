@@ -34,8 +34,8 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerProjectPage
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import com.securitycenter.systemhelper.model.project.ProjectTemplate
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.ProjectJsonMerge
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectJsonMerge
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.error.ErrorDialogActivity

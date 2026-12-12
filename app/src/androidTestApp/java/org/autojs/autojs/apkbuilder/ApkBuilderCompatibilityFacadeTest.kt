@@ -4,8 +4,8 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import android.content.Context
 import org.autojs.autojs.apkbuilder.template.RemoteProjectConfigUpdater
-import org.autojs.autojs.project.BuildInfo
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.BuildInfo
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertSame

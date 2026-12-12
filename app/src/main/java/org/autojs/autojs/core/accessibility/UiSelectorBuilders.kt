@@ -3,7 +3,7 @@
 package org.autojs.autojs.core.accessibility
 
 import androidx.annotation.FloatRange
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.automator.filter.BooleanFilter
 import org.autojs.autojs.util.App
 import org.mozilla.javascript.regexp.NativeRegExp

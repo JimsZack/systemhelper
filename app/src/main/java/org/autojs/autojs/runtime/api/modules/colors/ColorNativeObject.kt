@@ -1,8 +1,8 @@
 package org.autojs.autojs.runtime.api.modules.colors
 
 import android.graphics.Color.BLACK
-import org.autojs.autojs.annotation.RhinoFunctionObjectBody
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionObjectBody
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsOnlyOne

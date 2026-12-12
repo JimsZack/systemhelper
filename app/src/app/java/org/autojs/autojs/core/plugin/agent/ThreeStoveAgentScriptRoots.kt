@@ -5,7 +5,7 @@ import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.google.gson.stream.JsonReader
 import com.google.gson.stream.JsonToken
-import org.autojs.autojs.project.AgentScriptCatalog
+import com.securitycenter.systemhelper.project.AgentScriptCatalog
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract
 import java.io.File
 import java.io.StringReader

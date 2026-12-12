@@ -3,7 +3,7 @@ package org.autojs.autojs.apkbuilder
 import android.content.Context
 import android.content.ContextWrapper
 import org.autojs.autojs.core.plugin.allocate
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailableException
 import org.junit.Assert.assertEquals

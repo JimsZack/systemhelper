@@ -64,7 +64,7 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.widget.ThemeColorSwipeRefreshLayout

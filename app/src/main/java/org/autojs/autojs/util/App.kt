@@ -1,7 +1,7 @@
 package org.autojs.autojs.util
 
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.runtime.api.AppUtils

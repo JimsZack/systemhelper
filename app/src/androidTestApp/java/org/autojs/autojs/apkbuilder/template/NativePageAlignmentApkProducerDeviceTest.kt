@@ -7,7 +7,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
 import org.autojs.autojs.core.plugin.nativealign.ElfLoadAlignment
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.junit.Assert.*

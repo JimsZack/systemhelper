@@ -3,7 +3,7 @@ package org.autojs.autojs.theme
 import android.content.Context
 import androidx.annotation.ColorRes
 import androidx.core.content.ContextCompat
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
 

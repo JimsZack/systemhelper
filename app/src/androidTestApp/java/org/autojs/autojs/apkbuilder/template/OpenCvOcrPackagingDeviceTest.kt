@@ -5,7 +5,7 @@ import android.graphics.BitmapFactory
 import android.os.Build
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray
 import org.json.JSONObject

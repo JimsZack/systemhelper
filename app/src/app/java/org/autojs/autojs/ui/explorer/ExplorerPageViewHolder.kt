@@ -33,7 +33,7 @@ import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.pio.PFile
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.project.BuildActivity

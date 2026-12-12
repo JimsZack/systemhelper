@@ -1,7 +1,7 @@
 package org.autojs.autojs.apkbuilder.template
 
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

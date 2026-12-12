@@ -9,7 +9,7 @@ import io.reactivex.schedulers.Schedulers;
 import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.pio.PFile;
 import com.securitycenter.systemhelper.pio.PFiles;
-import org.autojs.autojs.project.ProjectConfig;
+import com.securitycenter.systemhelper.project.ProjectConfig;
 import org.autojs.autojs.util.WorkingDirectoryUtils;
 
 import java.io.File;

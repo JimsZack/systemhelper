@@ -9,8 +9,8 @@ import org.autojs.autojs.engine.NodeBridgeErrorCategory
 import org.autojs.autojs.engine.NodeBridgeRequest
 import org.autojs.autojs.engine.NodeBridgeResponse
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
-import org.autojs.autojs.pluginclient.DevPluginService
-import org.autojs.autojs.pluginclient.JsonSocketServer
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.JsonSocketServer
 import org.autojs.plugin.host.capability.api.HostCapabilityContract
 import org.json.JSONObject
 import org.junit.Assert.*

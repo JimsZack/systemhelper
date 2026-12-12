@@ -9,8 +9,8 @@ import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.Preference
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.runtime.api.Permissions
-import org.autojs.autojs.project.ProjectConfig
-import org.autojs.autojs.project.RuntimeRequiredPermissions
+import com.securitycenter.systemhelper.project.ProjectConfig
+import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.service.ForegroundServiceManifest
 import org.autojs.autojs.theme.preference.Syncable
 import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar

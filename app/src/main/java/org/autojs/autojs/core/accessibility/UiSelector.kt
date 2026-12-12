@@ -4,7 +4,7 @@ package org.autojs.autojs.core.accessibility
 
 import android.os.SystemClock
 import android.view.accessibility.AccessibilityNodeInfo
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.accessibility.node.NodeLifecycle
 import org.autojs.autojs.core.accessibility.node.default
 import org.autojs.autojs.core.automator.ActionArgument

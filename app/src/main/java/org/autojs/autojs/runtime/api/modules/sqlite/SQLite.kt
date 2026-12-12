@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.sqlite
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.database.Database
 import org.autojs.autojs.core.database.Database.DatabaseCallback
 import org.autojs.autojs.rhino.ArgumentGuards

@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.yolo
 
 import android.content.ComponentName
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.plugin.yolo.YoloPluginHost
 import org.autojs.autojs.core.plugin.yolo.YoloSessionOpenException
 import org.autojs.autojs.rhino.ArgumentGuards

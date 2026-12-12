@@ -7,7 +7,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.Parcelable
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.core.automator.UiObjectCollection
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import org.autojs.autojs.rhino.TopLevelScope

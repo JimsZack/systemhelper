@@ -3,7 +3,7 @@ package org.autojs.autojs.core.accessibility
 import android.content.Context
 import android.view.accessibility.AccessibilityNodeInfo
 import android.view.accessibility.AccessibilityWindowInfo
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.accessibility.event.A11yEventPulse
 import org.autojs.autojs.core.accessibility.window.A11yWindowRootPolicy
 import org.autojs.autojs.core.accessibility.window.WindowRootPolicy

@@ -23,7 +23,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.annotation.ReservedForCompatibility
+import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
 import org.autojs.autojs.app.GlobalAppContext
 import com.securitycenter.systemhelper.event.BackCompat
 import org.autojs.autojs.theme.ThemeColorManager

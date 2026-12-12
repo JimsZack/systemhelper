@@ -32,8 +32,8 @@ import org.autojs.autojs.core.plugin.PluginStopRecovery
 import org.autojs.autojs.core.plugin.RemoteDebugEntry
 import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.pluginclient.DebugTunnelFrame
-import org.autojs.autojs.pluginclient.DevDebugTunnels
+import com.securitycenter.systemhelper.pluginclient.DebugTunnelFrame
+import com.securitycenter.systemhelper.pluginclient.DevDebugTunnels
 import org.autojs.autojs.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.debug.adapter.api.DebugAdapterCapabilityKeys

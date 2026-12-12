@@ -11,7 +11,7 @@ import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.apkbuilder.template.ApkBuilderPluginTrustPolicy
 import org.autojs.autojs.apkbuilder.template.ApkBuilderTemplatePluginHost
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONObject

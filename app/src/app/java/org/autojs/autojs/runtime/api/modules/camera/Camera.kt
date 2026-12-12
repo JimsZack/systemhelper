@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.camera
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.plugin.camera.CameraClose
 import org.autojs.autojs.core.plugin.camera.CameraError
 import org.autojs.autojs.core.plugin.camera.CameraOpenRequest

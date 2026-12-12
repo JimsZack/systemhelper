@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.selector
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.accessibility.UiSelector
 import org.autojs.autojs.core.automator.UiObject
 import org.autojs.autojs.core.automator.filter.BooleanFilter

@@ -13,7 +13,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import android.view.inputmethod.InputMethodManager
 import androidx.annotation.RequiresApi
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.accessibility.event.A11yEvent
 import org.autojs.autojs.core.accessibility.event.A11yEventBus
 import org.autojs.autojs.core.automator.AccessibilityEventWrapper

@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.gallery
 
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.plugin.gallery.GalleryOutputRequest
 import org.autojs.autojs.core.plugin.gallery.GalleryPickPolicy
 import org.autojs.autojs.core.plugin.gallery.GalleryPluginHost

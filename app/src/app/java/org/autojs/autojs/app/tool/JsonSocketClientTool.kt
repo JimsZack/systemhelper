@@ -16,8 +16,8 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.pref.keys.ConnectionKeys
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
-import org.autojs.autojs.pluginclient.DevPluginService
-import org.autojs.autojs.pluginclient.JsonSocketClient
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.JsonSocketClient
 import org.autojs.autojs.ui.common.NotAskAgainDialog
 import org.autojs.autojs.ui.qrcode.QrCodeScanActivity
 import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor

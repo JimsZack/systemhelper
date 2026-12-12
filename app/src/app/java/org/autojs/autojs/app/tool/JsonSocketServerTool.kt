@@ -9,9 +9,9 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.pref.keys.ConnectionKeys
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
-import org.autojs.autojs.pluginclient.DevPluginService
-import org.autojs.autojs.pluginclient.JsonSocketServer
-import org.autojs.autojs.pluginclient.ServerStartFailure
+import com.securitycenter.systemhelper.pluginclient.DevPluginService
+import com.securitycenter.systemhelper.pluginclient.JsonSocketServer
+import com.securitycenter.systemhelper.pluginclient.ServerStartFailure
 import org.autojs.autojs.ui.devplugin.ServerModeStartFailureDialog
 import org.autojs.autojs.util.Observers
 import org.autojs.autojs.util.ViewUtils

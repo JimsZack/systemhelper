@@ -3,8 +3,8 @@ package org.autojs.autojs.ui.devplugin
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
-import org.autojs.autojs.pluginclient.ServerStartFailure
-import org.autojs.autojs.pluginclient.ServerStartFailure.Kind
+import com.securitycenter.systemhelper.pluginclient.ServerStartFailure
+import com.securitycenter.systemhelper.pluginclient.ServerStartFailure.Kind
 import org.autojs.autojs.util.ContextUtils.findActivity
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.ViewUtils

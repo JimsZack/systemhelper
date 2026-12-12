@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api
 
 import android.os.SystemClock
 import android.util.Log
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import org.autojs.autojs.core.looper.MainThreadProxy
 import org.autojs.autojs.core.looper.Timer

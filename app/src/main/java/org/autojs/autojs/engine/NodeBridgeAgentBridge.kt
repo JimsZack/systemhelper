@@ -3,8 +3,8 @@ package org.autojs.autojs.engine
 import android.content.Context
 import android.os.Environment
 import com.google.gson.JsonParser
-import org.autojs.autojs.project.AgentScriptCatalog
-import org.autojs.autojs.project.AgentManifestException
+import com.securitycenter.systemhelper.project.AgentScriptCatalog
+import com.securitycenter.systemhelper.project.AgentManifestException
 import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import org.json.JSONArray
 import org.json.JSONObject

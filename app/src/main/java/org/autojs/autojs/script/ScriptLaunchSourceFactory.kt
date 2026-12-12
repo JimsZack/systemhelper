@@ -3,7 +3,7 @@ package org.autojs.autojs.script
 import org.autojs.autojs.core.plugin.python.PythonExecutionArguments
 import org.autojs.autojs.engine.NodeProjectRunner
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.util.WorkingDirectoryUtils
 import org.autojs.plugin.python.runtime.api.PythonEntryMode
 import java.io.File

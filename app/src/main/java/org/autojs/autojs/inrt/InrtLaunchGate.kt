@@ -11,7 +11,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.view.ContextThemeWrapper
 import androidx.core.os.bundleOf
 import androidx.fragment.app.DialogFragment
-import org.autojs.autojs.project.LaunchConfig
+import com.securitycenter.systemhelper.project.LaunchConfig
 import org.autojs.autojs.theme.dialog.DialogActionColors
 import com.securitycenter.systemhelper.R
 

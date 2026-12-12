@@ -36,7 +36,7 @@ import com.securitycenter.systemhelper.model.script.Scripts;
 import com.securitycenter.systemhelper.pio.PFile;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
-import org.autojs.autojs.project.ProjectConfig;
+import com.securitycenter.systemhelper.project.ProjectConfig;
 import org.autojs.autojs.storage.history.HistoryPaths;
 import org.autojs.autojs.storage.history.HistoryRepository;
 import org.autojs.autojs.storage.history.TrashEntities;

@@ -1,8 +1,8 @@
 package org.autojs.autojs.runtime.api.modules.opencc
 
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.annotation.RhinoFunctionBody
-import org.autojs.autojs.annotation.RhinoSingletonFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
+import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.text.OpenccPluginHost
 import org.autojs.autojs.rhino.ArgumentGuards

@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.project
 
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.template.RemoteApkBuildRequestPreparer
-import org.autojs.autojs.project.ProjectConfig
+import com.securitycenter.systemhelper.project.ProjectConfig
 import org.json.JSONObject
 import org.junit.Assert.*
 import org.junit.Test

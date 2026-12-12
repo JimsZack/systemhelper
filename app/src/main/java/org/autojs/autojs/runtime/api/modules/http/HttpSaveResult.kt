@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.http
 
-import org.autojs.autojs.annotation.RhinoStandardFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.runtime.api.StringReadable
 import org.autojs.autojs.runtime.api.modules.cvt.core.Bytes

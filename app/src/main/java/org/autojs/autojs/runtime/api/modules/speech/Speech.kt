@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.speech
 
 import com.google.gson.JsonPrimitive
-import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
+import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.core.plugin.speech.SpeechEventSink
 import org.autojs.autojs.core.plugin.speech.SpeechPluginHost
 import org.autojs.autojs.rhino.ArgumentGuards

@@ -9,7 +9,7 @@ import android.view.WindowManager
 import android.view.ViewTreeObserver
 import android.widget.FrameLayout
 import kotlinx.coroutines.Runnable
-import org.autojs.autojs.annotation.ScriptInterface
+import com.securitycenter.systemhelper.annotation.ScriptInterface
 import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import org.autojs.autojs.core.floaty.BaseResizableFloatyWindow
 import org.autojs.autojs.core.floaty.RawWindow
