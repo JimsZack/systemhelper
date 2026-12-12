@@ -21,7 +21,7 @@ import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.model.explorer.ExplorerItem
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.tool.SimpleObserver

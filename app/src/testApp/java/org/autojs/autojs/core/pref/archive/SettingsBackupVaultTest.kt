@@ -13,8 +13,8 @@ import org.autojs.autojs.core.pref.keys.CredentialKeys
 import org.autojs.autojs.core.pref.keys.DomainKeysTestBase
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.external.shortcut.ShortcutBackupEntry
-import org.autojs.autojs.external.shortcut.ShortcutBackupState
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.SettingsJson
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.external.ScriptIntents
+import com.securitycenter.systemhelper.external.ScriptIntents
 import org.autojs.autojs.model.script.ScriptFile
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.timing.TimedTask

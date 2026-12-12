@@ -5,7 +5,7 @@ import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Paint
 import android.net.Uri
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.theme.ThemeColorManager
 import org.json.JSONArray
 import org.json.JSONObject

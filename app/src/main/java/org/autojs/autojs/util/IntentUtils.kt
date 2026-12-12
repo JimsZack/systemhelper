@@ -28,7 +28,7 @@ import org.autojs.autojs.annotation.ReservedForCompatibility
 import org.autojs.autojs.core.image.capture.ScreenCapturerForegroundService
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.GeneralKeys
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.runtime.api.Mime

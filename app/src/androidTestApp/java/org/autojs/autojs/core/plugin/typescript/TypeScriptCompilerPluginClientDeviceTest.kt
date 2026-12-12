@@ -41,9 +41,9 @@ import org.autojs.autojs.engine.NodeRuntimeErrorCodes
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.external.ScriptIntents
-import org.autojs.autojs.external.receiver.BaseBroadcastReceiver
-import org.autojs.autojs.external.shortcut.ScriptShortcutIntentFactory
+import com.securitycenter.systemhelper.external.ScriptIntents
+import com.securitycenter.systemhelper.external.receiver.BaseBroadcastReceiver
+import com.securitycenter.systemhelper.external.shortcut.ScriptShortcutIntentFactory
 import org.autojs.autojs.runtime.api.Engines
 import org.autojs.autojs.runtime.exception.ScriptCompilationDiagnosticSeverity
 import org.autojs.autojs.runtime.exception.ScriptCompilationException

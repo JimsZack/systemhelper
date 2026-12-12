@@ -11,7 +11,7 @@ import org.autojs.autojs.core.pref.archive.SettingsDeviceKey
 import org.autojs.autojs.core.pref.archive.SettingsSnapshot
 import org.autojs.autojs.core.pref.data.ColorLibraryDataCodec
 import org.autojs.autojs.core.pref.data.ShortcutDataCodec
-import org.autojs.autojs.external.shortcut.ShortcutBackupState
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import org.autojs.autojs.theme.library.ColorLibraryJson
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import org.junit.Assert.assertEquals

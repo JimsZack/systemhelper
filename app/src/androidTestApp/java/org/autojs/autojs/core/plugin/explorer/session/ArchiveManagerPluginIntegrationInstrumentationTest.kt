@@ -12,7 +12,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionPluginHost
 import org.autojs.autojs.core.plugin.explorer.ForeignAnrDialog
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.TrashEntities
 import org.autojs.autojs.storage.history.TrashRepository

@@ -6,7 +6,7 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import org.autojs.autojs.core.plugin.PluginDiscoveryCache
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.plugin.xlsx.api.XlsxContract
 import java.util.concurrent.ConcurrentHashMap
 

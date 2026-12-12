@@ -14,8 +14,8 @@ import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.center.InstalledPluginRepository
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.external.ScriptIntents
-import org.autojs.autojs.external.shortcut.ScriptShortcutIntentFactory
+import com.securitycenter.systemhelper.external.ScriptIntents
+import com.securitycenter.systemhelper.external.shortcut.ScriptShortcutIntentFactory
 import org.autojs.plugin.common.api.PluginInfo
 import org.json.JSONObject
 import org.junit.Assert.*

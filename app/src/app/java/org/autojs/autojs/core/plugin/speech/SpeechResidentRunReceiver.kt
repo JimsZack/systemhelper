@@ -9,7 +9,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.UserManager
 import android.util.Log
-import org.autojs.autojs.external.ScriptIntents
+import com.securitycenter.systemhelper.external.ScriptIntents
 import org.autojs.autojs.model.script.Scripts
 import java.io.File
 

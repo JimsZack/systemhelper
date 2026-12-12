@@ -7,7 +7,7 @@ import android.os.Build
 import android.os.SystemClock
 import androidx.core.content.ContextCompat
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.external.foreground.PythonLongRunningForegroundService
+import com.securitycenter.systemhelper.external.foreground.PythonLongRunningForegroundService
 import com.securitycenter.systemhelper.service.ForegroundServiceManifest
 import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract

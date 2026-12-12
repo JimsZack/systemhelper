@@ -1,7 +1,7 @@
 package org.autojs.autojs.script
 
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.external.ScriptIntents
+import com.securitycenter.systemhelper.external.ScriptIntents
 import org.autojs.autojs.project.ProjectConfig
 import org.autojs.autojs.timing.TimedTask
 import org.junit.Assert.assertEquals

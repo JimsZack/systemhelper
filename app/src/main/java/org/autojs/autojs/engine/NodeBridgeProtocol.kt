@@ -83,7 +83,7 @@ import org.autojs.autojs.core.plugin.mediainfo.MediainfoPluginHost
 import org.autojs.autojs.core.plugin.ocr.OcrPluginHost
 import org.autojs.autojs.core.pref.SettingsJson
 import org.autojs.autojs.core.pref.optString
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.inrt.InrtToastVisibilityGuard
 import org.autojs.autojs.runtime.api.OcrResultExtras
 import org.autojs.autojs.runtime.api.ScriptToast

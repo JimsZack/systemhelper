@@ -17,7 +17,7 @@ import kotlinx.coroutines.launch
 import org.autojs.autojs.annotation.RhinoFunctionBody
 import org.autojs.autojs.annotation.RhinoRuntimeFunctionInterface
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.external.receiver.BaseBroadcastReceiver
+import com.securitycenter.systemhelper.external.receiver.BaseBroadcastReceiver
 import com.securitycenter.systemhelper.ipc.LayoutInspectEventBus
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1

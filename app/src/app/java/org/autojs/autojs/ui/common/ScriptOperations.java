@@ -23,7 +23,7 @@ import org.autojs.autojs.app.GlobalAppContext;
 import org.autojs.autojs.core.pref.Pref;
 import org.autojs.autojs.core.pref.keys.ExplorerKeys;
 import org.autojs.autojs.core.pref.keys.HistoryKeys;
-import org.autojs.autojs.external.ScriptIntents;
+import com.securitycenter.systemhelper.external.ScriptIntents;
 import org.autojs.autojs.model.explorer.Explorer;
 import org.autojs.autojs.model.explorer.ExplorerDirPage;
 import org.autojs.autojs.model.explorer.ExplorerFileItem;

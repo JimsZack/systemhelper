@@ -18,7 +18,7 @@ import org.autojs.autojs.core.pref.data.SettingsDataCapture
 import org.autojs.autojs.core.pref.keys.GeneralKeys
 import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.StoreId
-import org.autojs.autojs.external.foreground.AppForegroundService
+import com.securitycenter.systemhelper.external.foreground.AppForegroundService
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.util.ForegroundServiceUtils
 import org.autojs.autojs.util.WorkingDirectoryUtils

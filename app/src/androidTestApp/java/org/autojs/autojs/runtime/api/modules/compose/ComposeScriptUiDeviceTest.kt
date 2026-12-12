@@ -16,8 +16,8 @@ import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.external.ScriptIntents
-import org.autojs.autojs.external.open.RunIntentActivity
+import com.securitycenter.systemhelper.external.ScriptIntents
+import com.securitycenter.systemhelper.external.open.RunIntentActivity
 import org.autojs.autojs.script.StringScriptSource
 import org.autojs.plugin.compose.api.ComposeUiIds
 import org.json.JSONObject

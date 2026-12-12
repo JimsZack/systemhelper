@@ -24,8 +24,8 @@ import org.autojs.autojs.core.pref.keys.ConsoleKeys
 import org.autojs.autojs.core.pref.keys.CredentialKeys
 import org.autojs.autojs.core.pref.keys.DomainKeysTestBase
 import org.autojs.autojs.core.pref.plugin.PluginSettingsImports
-import org.autojs.autojs.external.shortcut.ShortcutBackupEntry
-import org.autojs.autojs.external.shortcut.ShortcutBackupState
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import org.autojs.autojs.theme.library.ColorLibraryJson
 import org.autojs.autojs.ui.settings.transfer.SettingsCategoryChoice.State
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Kind

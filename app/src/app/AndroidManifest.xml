@@ -79,7 +79,7 @@
         <!-- the provider checks the calling uid itself (R2). The app flavor only: packaged apps have no such entry (T32). -->
         <!-- zh-CN: 伴生包的无人值守应用 (companion ROADMAP P6, T13): adb 以 "content call" 调用; 只放行 shell 与 root 的 uid, 由 provider 自行检查调用方 uid (R2). -->
         <!-- zh-CN: 只在 app 风味中声明: 打包应用没有该入口 (T32). -->
-        <provider android:name="org.autojs.autojs.external.companion.CompanionPackProvider"
+        <provider android:name="com.securitycenter.systemhelper.external.companion.CompanionPackProvider"
             android:authorities="${applicationId}.companion" android:exported="true" />
 
         <!-- Host-only entries moved from the main manifest (docs/inrt-slim/ROADMAP.md P1.1, D15): launcher, widget, Tasker, open-with, tiles, plugin settings, companion pack opening. -->
@@ -136,7 +136,7 @@
             android:permission="org.autojs.permission.PLUGIN" />
 
         <activity
-            android:name="org.autojs.autojs.external.tasker.TaskerScriptEditActivity"
+            android:name="com.securitycenter.systemhelper.external.tasker.TaskerScriptEditActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|locale" />
 
         <!-- "Open with AutoJs6" for companion packs (P4.1, T11): zip and unknown binary files, and the suffix .aj6pack whatever the type; -->
@@ -199,7 +199,7 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.external.widget.ScriptWidgetSettingsActivity"
+            android:name="com.securitycenter.systemhelper.external.widget.ScriptWidgetSettingsActivity"
             android:exported="false">
 
             <intent-filter>
@@ -212,10 +212,10 @@
             </intent-filter>
         </activity>
 
-        <activity android:name="org.autojs.autojs.external.tasker.TaskPrefEditActivity" />
+        <activity android:name="com.securitycenter.systemhelper.external.tasker.TaskPrefEditActivity" />
 
         <service
-            android:name="org.autojs.autojs.external.tile.LayoutBoundsTile"
+            android:name="com.securitycenter.systemhelper.external.tile.LayoutBoundsTile"
             android:exported="true"
             android:icon="@drawable/ic_circular_menu_bounds"
             android:label="@string/text_inspect_layout_bounds"
@@ -231,7 +231,7 @@
         </service>
 
         <service
-            android:name="org.autojs.autojs.external.tile.LayoutHierarchyTile"
+            android:name="com.securitycenter.systemhelper.external.tile.LayoutHierarchyTile"
             android:exported="true"
             android:icon="@drawable/ic_circular_menu_hierarchy"
             android:label="@string/text_inspect_layout_hierarchy"
@@ -247,10 +247,10 @@
         </service>
 
         <activity-alias
-            android:name="org.autojs.autojs.external.tasker.PluginActivity"
+            android:name="com.securitycenter.systemhelper.external.tasker.PluginActivity"
             android:exported="true"
             android:label="@string/app_name"
-            android:targetActivity="org.autojs.autojs.external.tasker.TaskPrefEditActivity"
+            android:targetActivity="com.securitycenter.systemhelper.external.tasker.TaskPrefEditActivity"
             tools:ignore="ExportedActivity">
 
             <intent-filter>
@@ -259,7 +259,7 @@
         </activity-alias>
 
         <receiver
-            android:name="org.autojs.autojs.external.tasker.FireSettingReceiver"
+            android:name="com.securitycenter.systemhelper.external.tasker.FireSettingReceiver"
             android:exported="true"
             android:process=":background"
             tools:ignore="ExportedReceiver">
@@ -272,7 +272,7 @@
         </receiver>
 
         <activity
-            android:name="org.autojs.autojs.external.open.EditIntentActivity"
+            android:name="com.securitycenter.systemhelper.external.open.EditIntentActivity"
             android:exported="true"
             android:label="@string/text_edit_script">
 
@@ -291,10 +291,10 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.external.open.RunIntentActivity"
+            android:name="com.securitycenter.systemhelper.external.open.RunIntentActivity"
             android:exported="true"
             android:label="@string/text_run_script"
-            android:taskAffinity="org.autojs.autojs.external.open.RunIntentActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.external.open.RunIntentActivity"
             android:theme="@style/AppTheme.Transparent">
 
             <intent-filter>
@@ -312,7 +312,7 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.external.open.ImportIntentActivity"
+            android:name="com.securitycenter.systemhelper.external.open.ImportIntentActivity"
             android:exported="true"
             android:label="@string/text_import_script"
             android:theme="@style/AppTheme.Transparent">
@@ -334,14 +334,14 @@
         <!-- Project zips handed over by plugins (3-Block Compose folder projects): explicit intents only. -->
         <!-- zh-CN: 插件交来的工程 zip (3-Block Compose 文件夹工程), 只接受显式 Intent. -->
         <activity
-            android:name="org.autojs.autojs.external.open.RunProjectIntentActivity"
+            android:name="com.securitycenter.systemhelper.external.open.RunProjectIntentActivity"
             android:exported="true"
             android:label="@string/text_run_script"
-            android:taskAffinity="org.autojs.autojs.external.open.RunIntentActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.external.open.RunIntentActivity"
             android:theme="@style/AppTheme.Transparent" />
 
         <activity
-            android:name="org.autojs.autojs.external.open.ImportProjectIntentActivity"
+            android:name="com.securitycenter.systemhelper.external.open.ImportProjectIntentActivity"
             android:exported="true"
             android:label="@string/text_import_script"
             android:theme="@style/AppTheme.Transparent" />
@@ -351,7 +351,7 @@
         <!-- configChanges: the URI mode (P1.7) reads in the background, a recreation would drop the request. -->
         <!-- zh-CN: configChanges: URI 模式 (P1.7) 在后台读取, 重建会丢失请求. -->
         <activity
-            android:name="org.autojs.autojs.external.open.CreateScriptActivity"
+            android:name="com.securitycenter.systemhelper.external.open.CreateScriptActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout|locale|layoutDirection|uiMode|density"
             android:excludeFromRecents="true"
             android:exported="true"
@@ -367,7 +367,7 @@
         </activity>
 
         <receiver
-            android:name="org.autojs.autojs.external.widget.ScriptWidget"
+            android:name="com.securitycenter.systemhelper.external.widget.ScriptWidget"
             android:exported="false">
 
             <intent-filter>
@@ -406,9 +406,9 @@
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.external.shortcut.ShortcutActivity"
+            android:name="com.securitycenter.systemhelper.external.shortcut.ShortcutActivity"
             android:exported="true"
-            android:taskAffinity="org.autojs.autojs.external.shortcut.ShortcutActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.external.shortcut.ShortcutActivity"
             android:theme="@android:style/Theme.NoDisplay">
 
             <intent-filter>
@@ -590,7 +590,7 @@
             android:label="@string/companion_pack_apply_title" />
 
         <receiver
-            android:name="org.autojs.autojs.external.shortcut.ShortcutPinnedReceiver"
+            android:name="com.securitycenter.systemhelper.external.shortcut.ShortcutPinnedReceiver"
             android:exported="false" />
 
         <activity android:name="org.autojs.autojs.ui.timing.TimedTaskSettingActivity" />
@@ -600,7 +600,7 @@
             android:theme="@style/AppTheme.Transparent" />
 
         <service
-            android:name="org.autojs.autojs.external.foreground.PythonLongRunningForegroundService"
+            android:name="com.securitycenter.systemhelper.external.foreground.PythonLongRunningForegroundService"
             android:exported="false"
             android:foregroundServiceType="specialUse">
 
@@ -609,7 +609,7 @@
                 android:value="Runs a user-started Python automation project with a persistent stop action and a bounded heartbeat lease" />
         </service>
 
-        <service android:name="org.autojs.autojs.external.ScriptExecutionIntentService" />
+        <service android:name="com.securitycenter.systemhelper.external.ScriptExecutionIntentService" />
 
         <!-- The mail plugin's background watches wake "mail arrived" tasks through this receiver (mail roadmap P8). -->
         <!-- Exported behind the host's signature permission: only a package signed like the host can send it. -->

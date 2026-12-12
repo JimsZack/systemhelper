@@ -13,7 +13,7 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.external.ScriptIntents
+import com.securitycenter.systemhelper.external.ScriptIntents
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.util.ViewUtils
 import org.autojs.plugin.alarm.api.AlarmContract

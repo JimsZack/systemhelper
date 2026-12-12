@@ -5,7 +5,7 @@ import android.util.Log
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.pref.SettingCategory
 import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
-import org.autojs.autojs.external.shortcut.ShortcutBackupState
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import org.autojs.autojs.theme.library.ColorLibraryJson
 import org.autojs.autojs.theme.library.ColorLibraryRepository
 import com.securitycenter.systemhelper.BuildConfig

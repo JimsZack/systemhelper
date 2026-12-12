@@ -6,9 +6,9 @@ import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
 import org.autojs.autojs.core.pref.archive.SettingsArchiveReader
 import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
 import org.autojs.autojs.core.pref.archive.SettingsSnapshot
-import org.autojs.autojs.external.shortcut.ShortcutBackupArchive
-import org.autojs.autojs.external.shortcut.ShortcutBackupEntry
-import org.autojs.autojs.external.shortcut.ShortcutBackupState
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupArchive
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

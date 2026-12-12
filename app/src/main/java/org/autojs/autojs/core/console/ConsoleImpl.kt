@@ -19,7 +19,7 @@ import org.autojs.autojs.core.debug.ScriptDebugTarget
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.core.ui.inflater.util.Gravities
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.AbstractConsole

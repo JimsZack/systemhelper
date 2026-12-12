@@ -34,8 +34,8 @@ import org.autojs.autojs.core.plugin.mail.MailTriggerWatchEntry
 import org.autojs.autojs.core.ui.BiMaps
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ExecutionConfig.CREATOR.default
-import org.autojs.autojs.external.ScriptIntents
-import org.autojs.autojs.external.receiver.DynamicBroadcastReceivers
+import com.securitycenter.systemhelper.external.ScriptIntents
+import com.securitycenter.systemhelper.external.receiver.DynamicBroadcastReceivers
 import org.autojs.autojs.model.script.ScriptFile
 import com.securitycenter.systemhelper.permission.IgnoreBatteryOptimizationsPermission
 import org.autojs.autojs.script.PersistedScriptLaunchContext

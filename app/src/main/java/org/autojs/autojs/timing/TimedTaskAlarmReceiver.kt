@@ -4,7 +4,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.util.Log
-import org.autojs.autojs.external.ScriptIntents
+import com.securitycenter.systemhelper.external.ScriptIntents
 import org.autojs.autojs.timing.AlarmTimedTaskScheduler.ACTION_RUN_ALARM_TIMED_TASK
 import org.autojs.autojs.timing.TaskReceiver.EXTRA_TASK_ID
 

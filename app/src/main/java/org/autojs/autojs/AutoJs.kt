@@ -14,7 +14,7 @@ import org.autojs.autojs.core.accessibility.LayoutInspector.CaptureAvailableList
 import org.autojs.autojs.core.accessibility.control.A11yServiceController.EnsureResult
 import org.autojs.autojs.core.console.GlobalConsole
 import com.securitycenter.systemhelper.execution.ScriptExecutionGlobalListener
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.ipc.LayoutInspectEvent
 import com.securitycenter.systemhelper.ipc.LayoutInspectEventBus
 import org.autojs.autojs.pluginclient.DevPluginService

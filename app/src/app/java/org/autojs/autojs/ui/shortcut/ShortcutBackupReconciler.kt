@@ -6,7 +6,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.external.shortcut.ShortcutBackupRepository
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository
 import org.autojs.autojs.ui.BaseActivity
 
 /**

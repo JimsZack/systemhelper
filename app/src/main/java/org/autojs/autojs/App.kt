@@ -30,7 +30,7 @@ import org.autojs.autojs.core.ui.inflater.util.Drawables
 import org.autojs.autojs.engine.NodeJsRuntimePluginHost
 import org.autojs.autojs.engine.compile.CompileSupport
 import com.securitycenter.systemhelper.event.GlobalKeyObserver
-import org.autojs.autojs.external.receiver.DynamicBroadcastReceivers
+import com.securitycenter.systemhelper.external.receiver.DynamicBroadcastReceivers
 import org.autojs.autojs.inrt.InrtShortcuts
 import com.securitycenter.systemhelper.ipc.InAppEventBus
 import org.autojs.autojs.leakcanary.LeakCanarySetup

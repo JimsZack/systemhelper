@@ -4,7 +4,7 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
-import org.autojs.autojs.external.ScriptIntents;
+import com.securitycenter.systemhelper.external.ScriptIntents;
 
 /**
  * Created by Stardust on Nov 27, 2017.

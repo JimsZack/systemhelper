@@ -191,7 +191,7 @@ class Issue594ForegroundServiceProducerDeviceTest {
             // startForeground() 外的 try / catch 留下的结果 (ROADMAP T4).
             function probeDirectStart() {
                 try {
-                    var intent = new android.content.Intent(context, org.autojs.autojs.external.foreground.AppForegroundService);
+                    var intent = new android.content.Intent(context, com.securitycenter.systemhelper.external.foreground.AppForegroundService);
                     context.startForegroundService(intent);
                     result.direct = 'called';
                 } catch (e) {

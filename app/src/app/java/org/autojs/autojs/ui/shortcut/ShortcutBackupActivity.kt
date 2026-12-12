@@ -22,8 +22,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.external.shortcut.ShortcutBackupEntry
-import org.autojs.autojs.external.shortcut.ShortcutBackupRepository
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.BaseActivity

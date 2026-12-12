@@ -3,8 +3,8 @@ package org.autojs.autojs.core.pref.data
 import org.autojs.autojs.core.pref.SettingCategory
 import org.autojs.autojs.core.pref.archive.SettingsArchiveException
 import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
-import org.autojs.autojs.external.shortcut.ShortcutBackupArchive
-import org.autojs.autojs.external.shortcut.ShortcutBackupState
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupArchive
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 

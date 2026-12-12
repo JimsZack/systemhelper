@@ -9,7 +9,7 @@ import android.util.Log
 import androidx.annotation.VisibleForTesting
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
-import org.autojs.autojs.external.foreground.AppForegroundService
+import com.securitycenter.systemhelper.external.foreground.AppForegroundService
 import org.autojs.autojs.util.ForegroundServiceUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

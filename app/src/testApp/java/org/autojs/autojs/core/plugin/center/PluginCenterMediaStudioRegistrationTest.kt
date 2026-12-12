@@ -106,7 +106,7 @@ class PluginCenterMediaStudioRegistrationTest {
         // zh-CN: 该入口只服务宿主, 声明在 app 风味清单中 (docs/inrt-slim/ROADMAP.md P1.1).
         assertTrue("not in the main manifest", "external.open.CreateScriptActivity" !in locate("src/main/AndroidManifest.xml").readText())
         val manifest = locate("src/app/AndroidManifest.xml").readText().replace("\r\n", "\n")
-        val start = manifest.indexOf("android:name=\"org.autojs.autojs.external.open.CreateScriptActivity\"")
+        val start = manifest.indexOf("android:name=\"com.securitycenter.systemhelper.external.open.CreateScriptActivity\"")
         assertTrue("CreateScriptActivity is declared", start >= 0)
         val block = manifest.substring(start, manifest.indexOf("</activity>", start))
         assertTrue(block.contains("android:exported=\"true\""))

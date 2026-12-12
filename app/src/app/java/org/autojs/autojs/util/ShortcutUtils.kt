@@ -14,8 +14,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.external.ScriptIntents
-import org.autojs.autojs.external.shortcut.ShortcutBackupRepository
+import com.securitycenter.systemhelper.external.ScriptIntents
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository
 import com.securitycenter.systemhelper.R
 
 /**

@@ -8,7 +8,7 @@ import android.os.Looper
 import android.util.Log
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.external.ScriptIntents
+import com.securitycenter.systemhelper.external.ScriptIntents
 import org.autojs.autojs.model.script.Scripts
 import org.autojs.autojs.runtime.api.mail.MailScriptValues
 import org.autojs.autojs.timing.IntentTask

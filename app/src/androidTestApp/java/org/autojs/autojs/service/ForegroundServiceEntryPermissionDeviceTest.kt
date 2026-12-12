@@ -22,7 +22,7 @@ import org.autojs.autojs.core.plugin.python.PythonRuntimeHostError
 import org.autojs.autojs.core.plugin.python.PythonRuntimeHostException
 import org.autojs.autojs.engine.NodeAudioRecordingService
 import org.autojs.autojs.engine.RuntimeWebMediaService
-import org.autojs.autojs.external.foreground.PythonLongRunningForegroundService
+import com.securitycenter.systemhelper.external.foreground.PythonLongRunningForegroundService
 import org.autojs.autojs.inrt.SettingsActivity
 import org.autojs.autojs.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA

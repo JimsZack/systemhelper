@@ -18,7 +18,7 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.TOO_MA
 import org.autojs.autojs.core.plugin.explorer.output.ExplorerActionOutputCoordinator
 import org.autojs.autojs.core.plugin.explorer.session.ExplorerActionHostSession
 import org.autojs.autojs.core.plugin.explorer.session.ExplorerActionHostSessionTarget
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.model.explorer.ExplorerItem
 import org.autojs.autojs.runtime.api.Mime
 import com.securitycenter.systemhelper.BuildConfig

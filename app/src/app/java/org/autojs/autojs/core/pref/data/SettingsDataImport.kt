@@ -4,8 +4,8 @@ import android.content.Context
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
 import org.autojs.autojs.core.pref.archive.SettingsBackupVault
-import org.autojs.autojs.external.shortcut.ShortcutBackupEntry
-import org.autojs.autojs.external.shortcut.ShortcutBackupRepository
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository
 import org.autojs.autojs.theme.app.ColorLibraryExchange
 import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
 import org.autojs.autojs.theme.library.ColorLibraryIds

@@ -10,7 +10,7 @@ import java.nio.file.Files
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.external.fileprovider.AppFileProvider
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.ui.dialog.InfoDialog

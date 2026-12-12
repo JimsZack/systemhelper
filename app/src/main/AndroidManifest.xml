@@ -499,7 +499,7 @@
         <service android:name="org.autojs.autojs.ui.enhancedfloaty.FloatyService" />
 
         <service
-            android:name="org.autojs.autojs.external.foreground.AppForegroundService"
+            android:name="com.securitycenter.systemhelper.external.foreground.AppForegroundService"
             android:foregroundServiceType="specialUse">
 
             <property
@@ -568,7 +568,7 @@
 
 
         <receiver
-            android:name="org.autojs.autojs.external.receiver.StaticBroadcastReceiver"
+            android:name="com.securitycenter.systemhelper.external.receiver.StaticBroadcastReceiver"
             android:exported="false">
 
             <intent-filter>

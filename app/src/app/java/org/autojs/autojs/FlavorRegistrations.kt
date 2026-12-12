@@ -24,7 +24,7 @@ import org.autojs.autojs.engine.AppHostEngines
 import org.autojs.autojs.engine.HostEngines
 import org.autojs.autojs.engine.HostNodeBridgePluginModules
 import org.autojs.autojs.engine.NodeBridgePluginModules
-import org.autojs.autojs.external.shortcut.ShortcutBackupRepository
+import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository
 import org.autojs.autojs.model.explorer.ExplorerRefreshNotifier
 import org.autojs.autojs.model.explorer.Explorers
 import org.autojs.autojs.runtime.ScriptRuntimeHostServices

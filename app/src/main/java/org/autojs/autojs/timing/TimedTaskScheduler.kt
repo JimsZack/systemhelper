@@ -5,7 +5,7 @@ import android.content.Context
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.pref.keys.TimedTaskKeys
-import org.autojs.autojs.external.ScriptIntents.handleIntent
+import com.securitycenter.systemhelper.external.ScriptIntents.handleIntent
 import org.autojs.autojs.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.TimeUnit

@@ -4,7 +4,7 @@ import android.content.Context;
 import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import org.autojs.autojs.external.fileprovider.AppFileProvider;
+import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider;
 import org.autojs.autojs.model.script.ScriptFile;
 import org.autojs.autojs.script.PythonScriptSource;
 import org.autojs.autojs.runtime.api.Mime;

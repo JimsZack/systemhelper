@@ -44,7 +44,7 @@ import org.autojs.autojs.core.plugin.terminal.TerminalLauncher
 import org.autojs.autojs.core.plugin.terminal.TerminalPluginState
 import org.autojs.autojs.core.plugin.terminal.TerminalPluginStateMonitor
 import org.autojs.autojs.core.pref.PrefRx
-import org.autojs.autojs.external.foreground.AppForegroundService
+import com.securitycenter.systemhelper.external.foreground.AppForegroundService
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import com.securitycenter.systemhelper.permission.IgnoreBatteryOptimizationsPermission
