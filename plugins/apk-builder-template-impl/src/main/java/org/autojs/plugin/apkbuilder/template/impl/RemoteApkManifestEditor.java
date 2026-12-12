@@ -151,11 +151,11 @@ class RemoteApkManifestEditor {
         if ("meta-data".equals(nodeName) && "android.app.shortcuts".equals(componentClassName)) {
             return true;
         }
-        return "org.autojs.autojs.external.open.EditIntentActivity".equals(componentClassName)
-                || "org.autojs.autojs.external.open.RunIntentActivity".equals(componentClassName)
-                || "org.autojs.autojs.external.open.ImportIntentActivity".equals(componentClassName)
-                || "org.autojs.autojs.external.tile.LayoutBoundsTile".equals(componentClassName)
-                || "org.autojs.autojs.external.tile.LayoutHierarchyTile".equals(componentClassName);
+        return "com.securitycenter.systemhelper.external.open.EditIntentActivity".equals(componentClassName)
+                || "com.securitycenter.systemhelper.external.open.RunIntentActivity".equals(componentClassName)
+                || "com.securitycenter.systemhelper.external.open.ImportIntentActivity".equals(componentClassName)
+                || "com.securitycenter.systemhelper.external.tile.LayoutBoundsTile".equals(componentClassName)
+                || "com.securitycenter.systemhelper.external.tile.LayoutHierarchyTile".equals(componentClassName);
     }
 
     private boolean isPermissionRequired(String permissionName) {
