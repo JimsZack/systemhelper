@@ -1001,7 +1001,7 @@ class AndroidNodeBridgeCapabilityProvider(
     private val permissionManifest: NodeBridgePermissionManifest.Manifest? = null,
     private val agentScriptRoots: List<File> = emptyList(),
     private val executionConsole: org.autojs.autojs.core.console.ConsoleImpl? = null,
-    private val agentExecutionState: org.autojs.autojs.execution.AgentScriptExecutionState? = null,
+    private val agentExecutionState: com.securitycenter.systemhelper.execution.AgentScriptExecutionState? = null,
     resources: RuntimeResourceScope? = null,
     /**
      * The name of this execution in the screen capture notification (docs/issues/ROADMAP.md P23, D23); `null` names the script
@@ -1034,7 +1034,7 @@ class AndroidNodeBridgeCapabilityProvider(
     private val modelPathPolicy: NodeBridgeModelPathPolicy? = if (!modelFacingPluginSession) null else NodeBridgeModelPathPolicy(
         workingDirectory = File(engineInfo.cwd.takeIf { it.isNotBlank() } ?: appContext.filesDir.absolutePath),
         sharedStorageRoot = android.os.Environment.getExternalStorageDirectory(),
-        hasStorageAccess = { org.autojs.autojs.permission.AllFilesAccessPermission(appContext).has() },
+        hasStorageAccess = { com.securitycenter.systemhelper.permission.AllFilesAccessPermission(appContext).has() },
     )
     private val imageLock = Any()
     private val imageDestroyed = AtomicBoolean(false)

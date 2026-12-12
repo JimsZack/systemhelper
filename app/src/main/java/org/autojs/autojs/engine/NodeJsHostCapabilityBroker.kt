@@ -33,7 +33,7 @@ internal class NodeJsHostCapabilityBroker(
     request: NodePluginScriptRequest,
     launchSurface: String,
     console: org.autojs.autojs.core.console.ConsoleImpl? = null,
-    agentExecutionState: org.autojs.autojs.execution.AgentScriptExecutionState? = null,
+    agentExecutionState: com.securitycenter.systemhelper.execution.AgentScriptExecutionState? = null,
     resources: RuntimeResourceScope? = null,
 ) {
 

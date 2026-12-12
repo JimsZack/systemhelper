@@ -95,7 +95,7 @@ object NodeJsRuntimePluginBridge {
         stdinListener: ((ready: Boolean) -> Unit)? = null,
         startupTimings: Map<String, Long> = emptyMap(),
         console: org.autojs.autojs.core.console.ConsoleImpl? = null,
-        agentExecutionState: org.autojs.autojs.execution.AgentScriptExecutionState? = null,
+        agentExecutionState: com.securitycenter.systemhelper.execution.AgentScriptExecutionState? = null,
         resources: RuntimeResourceScope? = null,
         /**
          * Debug launch only: called once the plugin's Inspector listens, before the entry script runs (3-Probe P2.6).

@@ -33,7 +33,7 @@ class RuntimeInteropPackagedDeviceTest {
         assertEquals(150L,ProjectConfig.fromProjectDirForExecution(root.path)?.bunConfig?.timeoutMs)
         fun run(explicit:Long?) {
             val engine=BunPluginScriptEngine(context,org.autojs.autojs.AutoJs.instance.globalConsole)
-            engine.setTag(org.autojs.autojs.execution.ExecutionConfig.tag,org.autojs.autojs.execution.ExecutionConfig().apply {
+            engine.setTag(com.securitycenter.systemhelper.execution.ExecutionConfig.tag,com.securitycenter.systemhelper.execution.ExecutionConfig().apply {
                 workingDirectory=root.path
                 explicit?.let { setArgument("bun.timeoutMillis",it) }
             })

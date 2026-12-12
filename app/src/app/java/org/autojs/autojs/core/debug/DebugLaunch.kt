@@ -129,7 +129,7 @@ interface DebugServerHost {
 }
 
 /**
- * The debugging request an execution carries in its config ([org.autojs.autojs.execution.ExecutionConfig.debugRequest]) to
+ * The debugging request an execution carries in its config ([com.securitycenter.systemhelper.execution.ExecutionConfig.debugRequest]) to
  * [DebugCore.startExecution] (through [DebugHooks.startExecution]); only the core creates one.
  * zh-CN: 执行在其配置中携带的调试请求 (经 [DebugHooks.startExecution] 交给 [DebugCore.startExecution]); 只由调试核心创建.
  */

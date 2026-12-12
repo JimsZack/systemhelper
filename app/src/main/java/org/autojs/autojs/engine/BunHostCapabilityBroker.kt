@@ -46,7 +46,7 @@ internal class BunHostCapabilityBroker(
     capabilities: List<String>,
     consoleProvider: () -> ConsoleImpl,
     private val workingDirectory: String? = null,
-    private val agentExecutionState: org.autojs.autojs.execution.AgentScriptExecutionState? = null,
+    private val agentExecutionState: com.securitycenter.systemhelper.execution.AgentScriptExecutionState? = null,
     // The spawn depth of this execution (engines.execScript* of api-coverage P4.1b): a script started by a script starts no other.
     private val spawnDepth: Int = 0,
     // The script's name as the plugin reports it (engines.myEngine of api-coverage P4.1b).

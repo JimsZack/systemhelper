@@ -64,7 +64,7 @@ class NodePluginJavaScriptEngine(
             NodeJsRuntimePluginBridge.runScript(
                 context = androidContext,
                 request = request,
-                startupTimings = (getTag(org.autojs.autojs.execution.ExecutionConfig.tag) as? org.autojs.autojs.execution.ExecutionConfig)?.let { config ->
+                startupTimings = (getTag(com.securitycenter.systemhelper.execution.ExecutionConfig.tag) as? com.securitycenter.systemhelper.execution.ExecutionConfig)?.let { config ->
                     mapOf(
                         "launchStartedAtMs" to config.nodeLaunchStartedAtMs,
                         "timing.host.typescript_prepare.ms" to config.nodeTypeScriptPrepareMs,
@@ -74,7 +74,7 @@ class NodePluginJavaScriptEngine(
                 }.orEmpty(),
                 stdinListener = input::onState,
                 console = runtime.console,
-                agentExecutionState = (getTag(org.autojs.autojs.execution.ExecutionConfig.tag) as? org.autojs.autojs.execution.ExecutionConfig)?.agentExecutionState,
+                agentExecutionState = (getTag(com.securitycenter.systemhelper.execution.ExecutionConfig.tag) as? com.securitycenter.systemhelper.execution.ExecutionConfig)?.agentExecutionState,
                 outputListener = { type, text ->
                     printScriptOutput(
                         if (type == NodeJsRuntimeContract.EVENT_STDERR) {
@@ -264,12 +264,12 @@ class NodePluginJavaScriptEngine(
         else -> source
     }
 
-    private fun executionConfig(): org.autojs.autojs.execution.ExecutionConfig? =
-        getTag(org.autojs.autojs.execution.ExecutionConfig.tag) as? org.autojs.autojs.execution.ExecutionConfig
+    private fun executionConfig(): com.securitycenter.systemhelper.execution.ExecutionConfig? =
+        getTag(com.securitycenter.systemhelper.execution.ExecutionConfig.tag) as? com.securitycenter.systemhelper.execution.ExecutionConfig
 
     internal fun currentSpawnDepth(): Int {
-        val config = getTag(org.autojs.autojs.execution.ExecutionConfig.tag)
-            as? org.autojs.autojs.execution.ExecutionConfig
+        val config = getTag(com.securitycenter.systemhelper.execution.ExecutionConfig.tag)
+            as? com.securitycenter.systemhelper.execution.ExecutionConfig
             ?: return 0
         return (config.getArgument(NodeBridgeEngineInfo.SPAWN_DEPTH_ARGUMENT) as? Number)
             ?.toInt()
@@ -278,7 +278,7 @@ class NodePluginJavaScriptEngine(
     }
 
     private fun newExecutionId(): String {
-        val engineId = id.takeIf { it != org.autojs.autojs.execution.ScriptExecution.NO_ID }
+        val engineId = id.takeIf { it != com.securitycenter.systemhelper.execution.ScriptExecution.NO_ID }
             ?.toString()
             ?: "no-id"
         return "node-plugin-engine-$engineId-${UUID.randomUUID()}"
