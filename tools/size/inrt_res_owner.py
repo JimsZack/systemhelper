@@ -74,7 +74,7 @@ TEXT_ASSETS = {".js", ".mjs", ".cjs", ".ts", ".vue", ".xml", ".json", ".html", "
 XML_COMMENT = re.compile(r"<!--.*?-->", re.S)
 TOOLS_ATTR = re.compile(r"\btools:[\w.]+\s*=\s*(\"[^\"]*\"|'[^']*')")
 XML_REF = re.compile(r"@(\+)?(\*?[\w.]+:)?([a-z]+)/([\w.]+)")
-CODE_REF = re.compile(r"(?<![\w.])R\.([a-z]+)\.(\w+)|\borg\.autojs\.autojs6\.R\.([a-z]+)\.(\w+)")
+CODE_REF = re.compile(r"(?<![\w.])R\.([a-z]+)\.(\w+)|\bcom\.securitycenter\.systemhelper\.R\.([a-z]+)\.(\w+)")
 ASSET_REF = re.compile(r"(?<![\w$.])R\.([a-z]+)\.(\w+)|@([a-z]+)/([\w.]+)")
 REFLECT = re.compile(r"(?<![\w.])R\.([a-z]+)::class")
 GET_IDENTIFIER = re.compile(r"getIdentifier\(\s*\"(\w+)\"\s*,\s*\"(\w+)\"")

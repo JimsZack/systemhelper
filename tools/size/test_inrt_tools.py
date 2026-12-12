@@ -78,7 +78,7 @@ class ReachReportTest(unittest.TestCase):
             path = self.classes / ("org/autojs/autojs/%s.class" % name)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(b"\0" * size)
-        binding = self.classes / "org/autojs/autojs6/databinding/ScreenBinding.class"
+        binding = self.classes / "com/securitycenter/systemhelper/databinding/ScreenBinding.class"
         binding.parent.mkdir(parents=True, exist_ok=True)
         binding.write_bytes(b"\0" * 5)
         self.deps = self.root / "deps.txt"

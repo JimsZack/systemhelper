@@ -19,7 +19,6 @@ drawable/ic_ali_*  # icon set of the ali series (ic_ali_notification is in the d
 
 # Names of the documentation (AutoJs6-Documentation api/*.md).
 # zh-CN: 文档站写明的名字.
-drawable/autojs6_material  # api/notice.md
 layout/activity_log  # api/global.md: activity.setContentView(R.layout.activity_log) in "ui" mode
 menu/menu_script_options  # api/global.md: R.menu.menu_script_options
 
