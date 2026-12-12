@@ -4,7 +4,7 @@ import android.content.Context;
 import android.view.View;
 import androidx.annotation.NonNull;
 import com.afollestad.materialdialogs.util.DialogUtils;
-import org.autojs.autojs.model.explorer.ExplorerPage;
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage;
 import org.autojs.autojs.theme.ThemeColorHelper;
 import org.autojs.autojs.ui.explorer.ExplorerViewHelper;
 import org.autojs.autojs.ui.widget.BindableViewHolder;

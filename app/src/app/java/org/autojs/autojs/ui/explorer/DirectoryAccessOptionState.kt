@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
 
 /**
  * Availability and status labels of the four rows of the "Directory access" dialog (docs/explorer/ROADMAP.md D3 / T4).

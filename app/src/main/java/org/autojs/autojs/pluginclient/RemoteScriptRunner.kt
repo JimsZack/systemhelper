@@ -3,8 +3,8 @@ package org.autojs.autojs.pluginclient
 import android.content.Context
 import android.util.Log
 import com.securitycenter.systemhelper.execution.ScriptExecution
-import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.script.JavaScriptSource
 import org.autojs.autojs.script.LuaScriptSource

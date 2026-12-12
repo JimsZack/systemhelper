@@ -40,7 +40,7 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.common.ScriptOperations

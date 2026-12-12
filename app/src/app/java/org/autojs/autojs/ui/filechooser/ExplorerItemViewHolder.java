@@ -4,7 +4,7 @@ import android.content.Context;
 import android.view.View;
 import androidx.annotation.NonNull;
 import org.autojs.autojs.core.ui.widget.JsCheckBox;
-import org.autojs.autojs.model.explorer.ExplorerItem;
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem;
 import com.securitycenter.systemhelper.pio.PFile;
 import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.theme.ThemeColorHelper;

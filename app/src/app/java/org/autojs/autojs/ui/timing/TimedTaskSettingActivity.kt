@@ -36,7 +36,7 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ExecutionConfig.CREATOR.default
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.external.receiver.DynamicBroadcastReceivers
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.permission.IgnoreBatteryOptimizationsPermission
 import org.autojs.autojs.script.PersistedScriptLaunchContext
 import org.autojs.autojs.script.PythonProjectLaunchException

@@ -18,9 +18,9 @@ import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.pref.keys.HistoryKeys
-import org.autojs.autojs.model.explorer.PrivilegedEditSessions
-import org.autojs.autojs.model.explorer.Explorers
-import org.autojs.autojs.model.explorer.PrivilegedFileNative
+import com.securitycenter.systemhelper.model.explorer.PrivilegedEditSessions
+import com.securitycenter.systemhelper.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.PrivilegedFileNative
 import org.autojs.autojs.storage.file.EmergencyDraftDirectoryGuard
 import org.autojs.autojs.storage.file.StableDraftFileHelper
 import org.autojs.autojs.storage.history.HistoryPaths

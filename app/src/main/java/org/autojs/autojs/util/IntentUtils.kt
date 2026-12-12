@@ -30,7 +30,7 @@ import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.script.JavaScriptSource

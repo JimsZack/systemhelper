@@ -5,7 +5,7 @@ import android.view.ContextThemeWrapper
 import android.view.View
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.model.autocomplete.CodeCompletions
+import com.securitycenter.systemhelper.model.autocomplete.CodeCompletions
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

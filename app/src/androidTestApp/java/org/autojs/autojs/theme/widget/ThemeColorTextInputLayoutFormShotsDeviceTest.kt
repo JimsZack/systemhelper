@@ -11,7 +11,7 @@ import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
 import com.afollestad.materialdialogs.MaterialDialog
 import com.google.android.material.textfield.TextInputLayout
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.common.ScriptLoopDialog

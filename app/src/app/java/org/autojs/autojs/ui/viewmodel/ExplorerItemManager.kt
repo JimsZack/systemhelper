@@ -4,9 +4,9 @@ import android.content.Context
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.store.SettingsStores
 import org.autojs.autojs.core.pref.store.set
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.explorer.ExplorerSorter
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerSorter
 import com.securitycenter.systemhelper.R
 
 /**

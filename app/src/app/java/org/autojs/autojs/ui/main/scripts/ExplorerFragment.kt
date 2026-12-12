@@ -22,8 +22,8 @@ import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.tool.SimpleObserver
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.explorer.ExplorerFavoriteToggle

@@ -10,7 +10,7 @@ import androidx.activity.OnBackPressedCallback
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.HistoryKeys
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.HistoryRetentionPolicy

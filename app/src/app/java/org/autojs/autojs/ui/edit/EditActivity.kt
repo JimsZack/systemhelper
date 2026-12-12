@@ -34,7 +34,7 @@ import org.autojs.autojs.core.permission.PermissionRequestProxyActivity
 import org.autojs.autojs.core.permission.RequestPermissionCallbacks
 import org.autojs.autojs.core.plugin.typescript.TypeScriptCompilerStartupPrewarm
 import org.autojs.autojs.core.plugin.typescript.TypeScriptProjectSessionPolicy
-import org.autojs.autojs.model.explorer.PrivilegedEditSessions
+import com.securitycenter.systemhelper.model.explorer.PrivilegedEditSessions
 import org.autojs.autojs.theme.widget.ThemeColorToolbar
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.edit.editor.service.EditorDraftService

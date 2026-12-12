@@ -4,7 +4,7 @@ import android.content.Context
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionEntryPoint
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
-import org.autojs.autojs.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveSessionConnection
 

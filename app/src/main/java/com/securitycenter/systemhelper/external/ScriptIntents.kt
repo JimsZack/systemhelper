@@ -5,8 +5,8 @@ import android.content.Intent
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.app.GlobalAppContext
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.model.script.PathChecker
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.PathChecker
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.script.LuaScriptSource
 import org.autojs.autojs.script.JvmFileSource
 import org.autojs.autojs.script.PersistedScriptLaunchPolicy

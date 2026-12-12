@@ -18,7 +18,7 @@ import org.autojs.autojs.annotation.DeserializedMethodName;
 import org.autojs.autojs.annotation.SerializedNameCompatible;
 import org.autojs.autojs.annotation.SerializedNameCompatible.With;
 import org.autojs.autojs.apkbuilder.keystore.KeyStore;
-import org.autojs.autojs.model.explorer.ExplorerPage;
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.util.JsonUtils;

@@ -3,9 +3,9 @@ package org.autojs.autojs.ui.explorer
 import android.view.Menu
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.Observable
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.explorer.PrivilegedExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.util.DialogUtils.showAdaptive
 import org.autojs.autojs.util.ViewUtils

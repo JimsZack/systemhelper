@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.external.shortcut;
 import android.app.Activity;
 import android.os.Bundle;
 
-import org.autojs.autojs.model.script.Scripts;
+import com.securitycenter.systemhelper.model.script.Scripts;
 import org.autojs.autojs.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 

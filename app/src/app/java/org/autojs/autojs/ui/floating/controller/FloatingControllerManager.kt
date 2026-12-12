@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.floating.controller
 
 import android.content.Context
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.util.ViewUtils

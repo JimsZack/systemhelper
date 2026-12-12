@@ -14,7 +14,7 @@ import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveMutationPro
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveMutationResult
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions
 import org.autojs.autojs.core.plugin.explorer.session.ExplorerActionReplacementHistoryStore
-import org.autojs.autojs.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -103,7 +103,7 @@ class ExplorerArchiveProbeIntegrationInstrumentationTest {
             }
             assertEquals("hello.js", materialized.name)
             assertTrue(materialized.isFile)
-            org.autojs.autojs.model.script.Scripts.runInteractive(context, org.autojs.autojs.model.script.ScriptFile(materialized.path))
+            com.securitycenter.systemhelper.model.script.Scripts.runInteractive(context, com.securitycenter.systemhelper.model.script.ScriptFile(materialized.path))
             val deadline = android.os.SystemClock.elapsedRealtime() + 10_000
             while (!marker.exists() && android.os.SystemClock.elapsedRealtime() < deadline) android.os.SystemClock.sleep(50)
             assertTrue("The extracted script did not execute", marker.isFile)

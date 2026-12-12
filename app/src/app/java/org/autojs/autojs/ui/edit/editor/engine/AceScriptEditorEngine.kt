@@ -11,7 +11,7 @@ import android.view.View
 import org.autojs.autojs.core.plugin.editor.AceEditorPluginHost
 import org.autojs.autojs.core.plugin.typescript.TypeScriptEditorProjectSnapshotProvider
 import org.autojs.autojs.core.pref.keys.EditorKeys
-import org.autojs.autojs.model.autocomplete.AutoCompletion
+import com.securitycenter.systemhelper.model.autocomplete.AutoCompletion
 import org.autojs.autojs.ui.edit.editor.EditorFormatFailures
 import org.autojs.autojs.ui.edit.editor.ace.diagnostics.AceDiagnostics
 import org.autojs.autojs.ui.edit.editor.ace.diagnostics.AceDiagnosticsSnapshot

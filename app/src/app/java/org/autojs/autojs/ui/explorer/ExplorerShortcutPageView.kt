@@ -28,9 +28,9 @@ import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
 import com.google.android.material.snackbar.Snackbar
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.explorer.ExplorerShortcutClickAction
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuPage.Action
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuPage.Page
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.ShortcutRow

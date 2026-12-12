@@ -27,9 +27,9 @@ import org.autojs.autojs.core.plugin.batchrename.BatchRenameVolumeTraits
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionCatalogPolicy
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason
 import org.autojs.autojs.core.plugin.explorer.requireExplorerAction
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.storage.history.TrashMoveRecoveryRequiredException
 import org.autojs.autojs.storage.history.TrashRepository

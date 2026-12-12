@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.theme
 
-import org.autojs.autojs.model.editor.EditorTheme
+import com.securitycenter.systemhelper.model.editor.EditorTheme
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

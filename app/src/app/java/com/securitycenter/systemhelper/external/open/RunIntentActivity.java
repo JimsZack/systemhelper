@@ -8,7 +8,7 @@ import android.os.Bundle;
 import androidx.annotation.Nullable;
 
 import com.securitycenter.systemhelper.external.ScriptIntents;
-import org.autojs.autojs.model.script.Scripts;
+import com.securitycenter.systemhelper.model.script.Scripts;
 import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.runtime.api.Engines;
 import org.autojs.autojs.script.JavaScriptSource;

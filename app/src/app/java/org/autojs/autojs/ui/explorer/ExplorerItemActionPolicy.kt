@@ -4,8 +4,8 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerFileItem
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.PrivilegedExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import org.autojs.plugin.explorer.api.ExplorerActionValues
 
 /** Immutable presentation state for the action strip of one Explorer file row. */

@@ -9,8 +9,8 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.plugin.python.PythonRuntimeDispatchRegistry
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.script.PythonFileSource
 import org.autojs.autojs.script.PythonScriptSource

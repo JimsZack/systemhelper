@@ -6,8 +6,8 @@ import android.os.Looper
 import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.Scripts
 
 /**
  * Starts and stops one script file on behalf of a [FloatingControllerWindow] and tracks whether

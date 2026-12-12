@@ -19,7 +19,7 @@ import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoDataS
 import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoOrderDataItem
 import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoRootNodeDataItem
 import org.autojs.autojs.core.accessibility.WindowInfo.Companion.parseWindowType
-import org.autojs.autojs.model.explorer.ExplorerRefreshNotifier
+import com.securitycenter.systemhelper.model.explorer.ExplorerRefreshNotifier
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsView

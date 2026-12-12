@@ -22,7 +22,7 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.ACTION
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.PLUGIN_DISABLED
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.PLUGIN_NOT_AUTHORIZED
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.TARGET_UNREADABLE
-import org.autojs.autojs.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveSessionConnection
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenInteractionException
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions

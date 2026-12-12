@@ -15,7 +15,7 @@ import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.plugin.xlsx.XlsxOdsSupport
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.util.FileUtils
 import org.autojs.autojs.util.IntentUtils

@@ -24,7 +24,7 @@ import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.launch
 import org.autojs.autojs.core.plugin.center.PluginCenterItem
 import org.autojs.autojs.core.plugin.center.PluginInfoDialogManager
-import org.autojs.autojs.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.autojs.autojs.theme.app.ColorInfoDialogManager
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.scripts.ApkInfoDialogManager

@@ -26,10 +26,10 @@ import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.model.explorer.Explorer
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.model.explorer.ExplorerFileProvider
+import com.securitycenter.systemhelper.model.explorer.Explorer
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.FavoriteAction
 import org.autojs.autojs.ui.main.FloatingActionMenu
 import org.autojs.autojs.util.WorkingDirectoryUtils

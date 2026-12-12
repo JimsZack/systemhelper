@@ -1,12 +1,12 @@
 package org.autojs.autojs.ui.explorer
 
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerProjectPage
-import org.autojs.autojs.model.explorer.ExplorerSamplePage
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
-import org.autojs.autojs.model.explorer.PrivilegedExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerProjectPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerSamplePage
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import org.autojs.autojs.ui.explorer.ExplorerRecentRecordPolicy.Kind
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

@@ -10,9 +10,9 @@ import android.view.View
 import com.twofortyfouram.locale.sdk.client.ui.activity.AbstractAppCompatPluginActivity
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.external.ScriptIntents.isTaskerJsonObjectValid
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.explorer.ExplorerView
 import org.autojs.autojs.util.ViewUtils

@@ -4,7 +4,7 @@ import android.content.Context
 import android.graphics.Rect
 import android.text.TextWatcher
 import android.view.View
-import org.autojs.autojs.model.autocomplete.AutoCompletion
+import com.securitycenter.systemhelper.model.autocomplete.AutoCompletion
 import org.autojs.autojs.ui.edit.editor.CodeEditor
 import org.autojs.autojs.ui.edit.editor.EditorDisplayPreferences
 import org.autojs.autojs.ui.edit.editor.LayoutHelper

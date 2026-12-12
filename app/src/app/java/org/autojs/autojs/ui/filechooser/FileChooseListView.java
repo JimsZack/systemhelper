@@ -9,7 +9,7 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.SimpleItemAnimator;
 
-import org.autojs.autojs.model.script.ScriptFile;
+import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.pio.PFile;
 import org.autojs.autojs.ui.explorer.ExplorerView;
 import org.autojs.autojs.ui.widget.BindableViewHolder;

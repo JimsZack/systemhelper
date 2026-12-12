@@ -30,11 +30,11 @@ import org.autojs.autojs.core.accessibility.LayoutSnapshotFiles
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerFileItem
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerItem
 import org.autojs.autojs.core.plugin.installer.PackageInstallRouter
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.PrivilegedExplorerItem
-import org.autojs.autojs.model.explorer.WorkspaceFileProvider
-import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
+import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
+import com.securitycenter.systemhelper.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.script.AutoJs4ScriptSource
 import com.securitycenter.systemhelper.pio.PFile
 import com.securitycenter.systemhelper.pio.PFiles

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.ExplorerShortcutClickAction
+import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
 import org.autojs.autojs.ui.explorer.ExplorerShortcutClickPolicy.Choice
 import org.autojs.autojs.ui.explorer.ExplorerShortcutClickPolicy.Outcome
 import org.junit.Assert.assertEquals

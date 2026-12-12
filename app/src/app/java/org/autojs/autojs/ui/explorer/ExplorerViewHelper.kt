@@ -2,11 +2,11 @@ package org.autojs.autojs.ui.explorer
 
 import android.content.Context
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.explorer.ExplorerProjectPage
-import org.autojs.autojs.model.explorer.ExplorerSamplePage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerProjectPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerSamplePage
 import com.securitycenter.systemhelper.pio.PFiles.getNameWithoutExtension
 import org.autojs.autojs.util.ClipboardUtils
 import org.autojs.autojs.util.FileUtils

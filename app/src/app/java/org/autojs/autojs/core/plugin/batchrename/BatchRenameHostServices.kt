@@ -5,7 +5,7 @@ import android.os.Handler
 import android.os.Looper
 import android.util.Log
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.model.explorer.ExplorerRefreshNotifier
+import com.securitycenter.systemhelper.model.explorer.ExplorerRefreshNotifier
 import org.autojs.autojs.storage.history.HistoryRepository
 import org.autojs.autojs.storage.history.TrashRepository
 import org.autojs.autojs.util.DialogUtils

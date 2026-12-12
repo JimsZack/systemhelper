@@ -9,8 +9,8 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.external.ScriptIntents
-import org.autojs.autojs.model.script.ScriptFile
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.timing.TimedTask
 import org.json.JSONArray
 import org.json.JSONObject

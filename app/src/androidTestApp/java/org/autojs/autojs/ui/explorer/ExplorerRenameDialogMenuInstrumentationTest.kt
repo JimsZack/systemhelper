@@ -17,8 +17,8 @@ import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionCatalogPolicy
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.storage.BatchRenameHistoryActivity

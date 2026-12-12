@@ -11,7 +11,7 @@ import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionEntryPoint
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue

@@ -11,7 +11,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.TrashBlobStore
 import org.autojs.autojs.storage.history.TrashRepository

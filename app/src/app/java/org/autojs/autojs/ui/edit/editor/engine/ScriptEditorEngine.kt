@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.edit.editor.engine
 
 import android.content.Context
 import android.view.View
-import org.autojs.autojs.model.autocomplete.AutoCompletion
+import com.securitycenter.systemhelper.model.autocomplete.AutoCompletion
 import org.autojs.autojs.ui.edit.theme.Theme
 
 interface ScriptEditorEngine {

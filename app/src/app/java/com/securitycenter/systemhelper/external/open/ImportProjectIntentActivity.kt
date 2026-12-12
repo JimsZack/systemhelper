@@ -5,9 +5,9 @@ import android.os.Bundle
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.Pref
 import com.securitycenter.systemhelper.external.ScriptIntents
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.Explorers
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.util.ViewUtils
 import com.securitycenter.systemhelper.R

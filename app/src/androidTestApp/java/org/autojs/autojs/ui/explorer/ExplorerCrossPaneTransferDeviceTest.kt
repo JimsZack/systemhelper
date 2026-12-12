@@ -16,8 +16,8 @@ import androidx.viewpager.widget.ViewPager
 import org.autojs.autojs.core.pref.PrefKey
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.WorkspaceFileProvider
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.HistoryPaths
 import org.autojs.autojs.storage.history.HistoryRepository

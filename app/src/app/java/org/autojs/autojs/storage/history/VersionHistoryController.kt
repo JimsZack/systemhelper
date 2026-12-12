@@ -8,9 +8,9 @@ import android.text.InputType
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.Explorers
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.storage.file.TmpScriptFiles
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog

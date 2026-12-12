@@ -13,7 +13,7 @@ import org.autojs.autojs.core.debug.DebugTargetState
 import org.autojs.autojs.core.debug.EvaluateContext
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ScriptExecution
-import org.autojs.autojs.model.script.Scripts
+import com.securitycenter.systemhelper.model.script.Scripts
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

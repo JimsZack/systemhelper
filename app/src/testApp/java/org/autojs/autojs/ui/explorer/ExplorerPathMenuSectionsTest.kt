@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.model.explorer.ExplorerRecentList
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerRecentList
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.FavoriteAction
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.Input
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.MoreRow

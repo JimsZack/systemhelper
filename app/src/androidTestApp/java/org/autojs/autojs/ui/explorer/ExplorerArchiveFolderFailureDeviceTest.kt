@@ -25,9 +25,9 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import org.autojs.autojs.core.plugin.explorer.ForeignAnrDialog
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
-import org.autojs.autojs.model.explorer.Explorer
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileProvider
+import com.securitycenter.systemhelper.model.explorer.Explorer
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

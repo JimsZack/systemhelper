@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.DomainKeysTestBase
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.core.pref.store.StoreId
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
 import org.autojs.autojs.ui.explorer.ExplorerViewStateStore
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

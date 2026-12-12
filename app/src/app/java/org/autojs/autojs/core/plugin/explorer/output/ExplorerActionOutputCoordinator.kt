@@ -27,10 +27,10 @@ import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.core.plugin.explorer.checkExplorerAction
 import org.autojs.autojs.core.plugin.explorer.explorerActionError
 import org.autojs.autojs.core.plugin.explorer.requireExplorerAction
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.Mime
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.explorer.api.ExplorerActionIntentExtras

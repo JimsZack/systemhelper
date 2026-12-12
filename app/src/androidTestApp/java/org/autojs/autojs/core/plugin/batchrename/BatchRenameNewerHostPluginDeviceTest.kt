@@ -19,8 +19,8 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.runtime.api.modules.files.BatchRenameScriptCodes
 import org.autojs.autojs.script.StringScriptSource
 import org.autojs.autojs.ui.explorer.ExplorerBatchRenamePluginUi

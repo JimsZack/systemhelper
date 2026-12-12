@@ -8,7 +8,7 @@ import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.center.PluginResourceResolver
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
-import org.autojs.autojs.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.autojs.plugin.explorer.api.ExplorerActionValues
 import org.autojs.plugin.pdf.api.PdfIds
 import org.junit.After

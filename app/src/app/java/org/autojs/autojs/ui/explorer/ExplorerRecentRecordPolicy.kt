@@ -1,11 +1,11 @@
 package org.autojs.autojs.ui.explorer
 
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.explorer.PrivilegedExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 
 /**
  * Which visits an `ExplorerView` records as recent items (docs/explorer/ROADMAP.md D9, T7 / T8, appendix B Q3 (b)).

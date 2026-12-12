@@ -5,9 +5,9 @@ import android.util.SparseIntArray;
 
 import androidx.annotation.NonNull;
 
-import org.autojs.autojs.model.editor.EditorColors;
-import org.autojs.autojs.model.editor.EditorTheme;
-import org.autojs.autojs.model.editor.TokenColor;
+import com.securitycenter.systemhelper.model.editor.EditorColors;
+import com.securitycenter.systemhelper.model.editor.EditorTheme;
+import com.securitycenter.systemhelper.model.editor.TokenColor;
 import org.autojs.autojs.util.ColorUtils;
 
 import java.io.IOException;

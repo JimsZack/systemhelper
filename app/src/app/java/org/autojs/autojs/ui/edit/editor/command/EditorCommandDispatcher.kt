@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.edit.editor.command
 
-import org.autojs.autojs.model.autocomplete.CodeCompletions
-import org.autojs.autojs.model.indices.Module
-import org.autojs.autojs.model.indices.Property
+import com.securitycenter.systemhelper.model.autocomplete.CodeCompletions
+import com.securitycenter.systemhelper.model.indices.Module
+import com.securitycenter.systemhelper.model.indices.Property
 import org.autojs.autojs.ui.edit.editor.engine.ScriptEditorEngine
 import org.autojs.autojs.ui.edit.editor.service.EditorBreakpointModelStore
 

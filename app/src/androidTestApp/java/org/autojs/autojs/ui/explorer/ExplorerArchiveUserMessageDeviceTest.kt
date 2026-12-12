@@ -28,9 +28,9 @@ import org.autojs.autojs.core.plugin.explorer.ForeignAnrDialog
 import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
-import org.autojs.autojs.model.explorer.Explorer
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileProvider
+import com.securitycenter.systemhelper.model.explorer.Explorer
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.junit.After

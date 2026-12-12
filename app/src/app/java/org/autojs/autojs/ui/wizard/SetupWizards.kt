@@ -14,7 +14,7 @@ import kotlinx.coroutines.launch
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardDialog
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.core.ui.widget.CustomSnackbar
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.companion.apply.CompanionPackApplyActivity
 import org.autojs.autojs.ui.companion.apply.CompanionPackDiscovery

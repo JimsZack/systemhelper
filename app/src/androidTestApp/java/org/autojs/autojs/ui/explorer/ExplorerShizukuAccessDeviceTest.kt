@@ -21,10 +21,10 @@ import androidx.lifecycle.LifecycleRegistry
 import androidx.lifecycle.setViewTreeLifecycleOwner
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.model.explorer.Explorer
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileProvider
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.Explorer
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import com.securitycenter.systemhelper.permission.ShizukuPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku

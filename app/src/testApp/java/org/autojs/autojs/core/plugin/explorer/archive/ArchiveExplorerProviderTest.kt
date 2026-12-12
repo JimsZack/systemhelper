@@ -3,7 +3,7 @@ package org.autojs.autojs.core.plugin.explorer.archive
 import android.os.ParcelFileDescriptor
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason
 import org.autojs.autojs.core.plugin.explorer.explorerArchiveFailureReason
-import org.autojs.autojs.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows

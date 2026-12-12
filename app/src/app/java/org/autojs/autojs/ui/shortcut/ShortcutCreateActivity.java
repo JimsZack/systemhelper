@@ -25,7 +25,7 @@ import io.reactivex.schedulers.Schedulers;
 import com.securitycenter.systemhelper.external.ScriptIntents;
 import com.securitycenter.systemhelper.external.shortcut.ShortcutActivity;
 import com.securitycenter.systemhelper.external.shortcut.ScriptShortcutIntentFactory;
-import org.autojs.autojs.model.script.ScriptFile;
+import com.securitycenter.systemhelper.model.script.ScriptFile;
 import org.autojs.autojs.theme.ThemeColorManager;
 import org.autojs.autojs.theme.dialog.DialogWidgetColors;
 import org.autojs.autojs.util.BitmapUtils;

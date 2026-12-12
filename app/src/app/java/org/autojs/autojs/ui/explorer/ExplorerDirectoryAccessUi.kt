@@ -28,10 +28,10 @@ import io.reactivex.disposables.Disposable
 import io.reactivex.functions.BiFunction
 import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.plugin.explorer.explorerArchiveFailureReason
-import org.autojs.autojs.model.explorer.ExplorerDirectoryAccessException
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirectoryAccessException
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import com.securitycenter.systemhelper.pio.PFile

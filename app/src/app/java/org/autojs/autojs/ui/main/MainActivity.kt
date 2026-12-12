@@ -31,7 +31,7 @@ import org.autojs.autojs.core.pref.Pref
 import com.securitycenter.systemhelper.event.BackPressedHandler
 import com.securitycenter.systemhelper.event.BackPressedHandler.DoublePressExit
 import com.securitycenter.systemhelper.event.BackPressedHandler.HostActivity
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.Permissions
 import com.securitycenter.systemhelper.service.ForegroundService
 import org.autojs.autojs.theme.ThemeColorManager

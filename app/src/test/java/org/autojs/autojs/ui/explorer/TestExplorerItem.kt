@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.util.FileUtils
 
 /** JVM-only Explorer item fixture that never reaches Android filesystem APIs. */

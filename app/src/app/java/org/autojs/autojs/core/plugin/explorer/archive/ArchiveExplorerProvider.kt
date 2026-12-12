@@ -6,10 +6,10 @@ import java.io.File
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.ACTION_OUTDATED
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.ARCHIVE_UNSUPPORTED
 import org.autojs.autojs.core.plugin.explorer.checkExplorerAction
-import org.autojs.autojs.model.explorer.ExplorerItem
-import org.autojs.autojs.model.explorer.ExplorerPage
-import org.autojs.autojs.model.explorer.ExplorerProvider
-import org.autojs.autojs.model.script.ScriptFile
+import com.securitycenter.systemhelper.model.explorer.ExplorerItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerProvider
+import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.util.FileUtils
 
 internal sealed class ArchiveExplorerItem(

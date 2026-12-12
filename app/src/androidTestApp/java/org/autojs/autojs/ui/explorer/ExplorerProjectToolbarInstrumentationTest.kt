@@ -6,9 +6,9 @@ import android.widget.ImageView
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.securitycenter.systemhelper.pio.PFile
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerProjectPage
-import org.autojs.autojs.model.explorer.WorkspaceFileProvider
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerProjectPage
+import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

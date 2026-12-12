@@ -8,7 +8,7 @@ import android.util.Log;
 
 import com.securitycenter.systemhelper.external.ScriptIntents;
 import org.autojs.autojs.engine.RuntimeTasksBridge;
-import org.autojs.autojs.model.script.Scripts;
+import com.securitycenter.systemhelper.model.script.Scripts;
 import org.autojs.autojs.timing.IntentTask;
 import org.autojs.autojs.timing.TimedTaskManager;
 import org.autojs.autojs.util.ViewUtils;

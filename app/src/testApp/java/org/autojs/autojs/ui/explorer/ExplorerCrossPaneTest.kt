@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
 import org.autojs.autojs.ui.explorer.ExplorerCrossPane.Plan
 import org.autojs.autojs.ui.explorer.ExplorerCrossPane.Restriction
 import org.autojs.autojs.ui.explorer.ExplorerCrossPane.Route

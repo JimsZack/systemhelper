@@ -10,7 +10,7 @@ import org.autojs.autojs.engine.ScriptEngineService;
 import com.securitycenter.systemhelper.execution.ExecutionConfig;
 import com.securitycenter.systemhelper.execution.ScriptExecution;
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener;
-import org.autojs.autojs.model.script.Scripts;
+import com.securitycenter.systemhelper.model.script.Scripts;
 import org.autojs.autojs.script.NodeProjectLaunchDescriptor;
 import org.autojs.autojs.script.NodeProjectLaunchSource;
 import org.autojs.autojs.script.NodeProjectLaunchOptions;

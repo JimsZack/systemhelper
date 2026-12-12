@@ -32,9 +32,9 @@ import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.ocr.OcrPluginHost
 import org.autojs.autojs.core.plugin.pdf.PdfPluginException
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.ExplorerFileItem
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.pdf.PdfProgressSink
 import org.autojs.autojs.runtime.api.pdf.PdfSearchableOptions
 import org.autojs.autojs.runtime.api.pdf.PdfService

@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.edit.keyboard
 
-import org.autojs.autojs.model.autocomplete.CodeCompletion
-import org.autojs.autojs.model.autocomplete.CodeCompletions
+import com.securitycenter.systemhelper.model.autocomplete.CodeCompletion
+import com.securitycenter.systemhelper.model.autocomplete.CodeCompletions
 import com.securitycenter.systemhelper.R
 
 object AceShortcutPanel {

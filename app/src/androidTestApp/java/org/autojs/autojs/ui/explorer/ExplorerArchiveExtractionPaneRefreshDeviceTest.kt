@@ -26,8 +26,8 @@ import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
 import org.autojs.autojs.core.pref.PrefKey
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.model.explorer.ExplorerDirPage
-import org.autojs.autojs.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
+import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.ui.filechooser.FileChooseListView
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.widget.MultiColumnGroup

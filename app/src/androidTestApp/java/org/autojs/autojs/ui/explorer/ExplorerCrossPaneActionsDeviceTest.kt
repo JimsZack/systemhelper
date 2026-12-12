@@ -24,7 +24,7 @@ import androidx.viewpager.widget.ViewPager
 import org.autojs.autojs.core.pref.PrefKey
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.model.explorer.WorkspaceFileProvider
+import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
 import org.autojs.autojs.storage.history.HistoryPaths
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.widget.MultiColumnGroup

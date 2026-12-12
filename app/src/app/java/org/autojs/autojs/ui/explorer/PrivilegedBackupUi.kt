@@ -18,11 +18,11 @@ import io.reactivex.Single
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.model.explorer.Explorers
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
-import org.autojs.autojs.model.explorer.PrivilegedBackupManager
-import org.autojs.autojs.model.explorer.PrivilegedBackupManager.BackupEntry
-import org.autojs.autojs.model.explorer.PrivilegedBackupManager.RetentionPolicy
+import com.securitycenter.systemhelper.model.explorer.Explorers
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager
+import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager.BackupEntry
+import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager.RetentionPolicy
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.util.DialogUtils.makeTextCopyable

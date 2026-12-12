@@ -9,9 +9,9 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingType
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.model.explorer.ExplorerRecentList
-import org.autojs.autojs.model.explorer.ExplorerShortcutClickAction
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerRecentList
+import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
 import org.autojs.autojs.runtime.api.modules.files.BatchRenameJournalLimits
 import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization
 import org.autojs.autojs.ui.widget.MultiColumnPolicy

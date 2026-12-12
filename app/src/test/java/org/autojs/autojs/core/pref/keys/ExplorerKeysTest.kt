@@ -4,8 +4,8 @@ import org.autojs.autojs.core.pref.DeploymentKind
 import org.autojs.autojs.core.pref.SettingCategory
 import org.autojs.autojs.core.pref.SettingKind
 import org.autojs.autojs.core.pref.keys.ExplorerKeys.PaneStartDirectory
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.model.explorer.ExplorerShortcutClickAction
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
 import org.autojs.autojs.ui.widget.ColumnPolicy
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

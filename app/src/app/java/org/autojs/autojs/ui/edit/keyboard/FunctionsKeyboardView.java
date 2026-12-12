@@ -28,9 +28,9 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import org.autojs.autojs.model.indices.Module;
-import org.autojs.autojs.model.indices.Modules;
-import org.autojs.autojs.model.indices.Property;
+import com.securitycenter.systemhelper.model.indices.Module;
+import com.securitycenter.systemhelper.model.indices.Modules;
+import com.securitycenter.systemhelper.model.indices.Property;
 import org.autojs.autojs.ui.edit.theme.EditorChromePalette;
 import org.autojs.autojs.ui.widget.GridDividerDecoration;
 import com.securitycenter.systemhelper.R;

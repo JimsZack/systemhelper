@@ -424,13 +424,13 @@
             android:grantUriPermissions="true" />
 
         <provider
-            android:name="org.autojs.autojs.model.explorer.PrivilegedEditProvider"
+            android:name="com.securitycenter.systemhelper.model.explorer.PrivilegedEditProvider"
             android:authorities="${applicationId}.privileged-editor"
             android:exported="false"
             android:grantUriPermissions="false" />
 
         <provider
-            android:name="org.autojs.autojs.model.explorer.PrivilegedViewProvider"
+            android:name="com.securitycenter.systemhelper.model.explorer.PrivilegedViewProvider"
             android:authorities="${applicationId}.privileged-view"
             android:exported="false"
             android:grantUriPermissions="true" />

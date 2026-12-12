@@ -1,10 +1,10 @@
 package org.autojs.autojs.ui.explorer
 
 import android.content.Context
-import org.autojs.autojs.model.explorer.PrivilegedAccessMode
-import org.autojs.autojs.model.explorer.PrivilegedExternalFiles
-import org.autojs.autojs.model.explorer.PrivilegedExternalFiles.FileDescription
-import org.autojs.autojs.model.explorer.PrivilegedExternalFiles.PreparedOpen
+import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExternalFiles
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExternalFiles.FileDescription
+import com.securitycenter.systemhelper.model.explorer.PrivilegedExternalFiles.PreparedOpen
 import java.io.File
 
 /** Separates external-open UI decisions from storage and Binder work. */

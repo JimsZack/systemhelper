@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.model.explorer.ExplorerShortcutClickAction
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
 
 /**
  * What tapping an entry of the favorites or the recent items does (docs/explorer/ROADMAP.md D17 / T21, appendix B

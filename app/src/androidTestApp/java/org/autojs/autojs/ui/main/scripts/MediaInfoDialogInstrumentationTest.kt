@@ -19,7 +19,7 @@ import org.autojs.autojs.core.plugin.mediainfo.MediainfoPluginHost
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.model.explorer.ExplorerFileItem
+import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.autojs.autojs.script.JavaScriptFileSource
 import org.autojs.autojs.ui.log.LogActivity
 import org.autojs.autojs.ui.main.MainActivity

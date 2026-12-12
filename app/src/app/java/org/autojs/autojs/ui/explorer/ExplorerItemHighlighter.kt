@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.model.explorer.ExplorerFavoriteList
+import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
 
 /**
  * The highlight of an entry after "Go to file location" (docs/explorer/ROADMAP.md D17 / T21): once the parent directory
