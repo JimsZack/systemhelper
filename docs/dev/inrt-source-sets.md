@@ -28,8 +28,8 @@
 共用代码不直接引用 app 风味的类 (那样 AutoJs6 照常构建, 打包应用模板却编译不过). 做法:
 
 1. 在 `src/main` 定义登记点, 它的默认值就是打包应用的行为 (什么也不做, 返回 "不可用" 的状态, 或报第 4 节的错误).
-2. 宿主实现放 `src/app/java`, 在 `src/app/java/org/autojs/autojs/FlavorRegistrations.kt` 的 `install` 里注册 (`App` 在每个进程最先调用它, 宿主里的脚本看不到默认值). 宿主页面在主进程的启动工作放 `initializeMainProcess`, 启动维护放 `scheduleMaintenance`.
-3. inrt 风味的 `src/inrt/java/org/autojs/autojs/FlavorRegistrations.kt` 签名相同, 什么也不注册.
+2. 宿主实现放 `src/app/java`, 在 `src/app/java/com/securitycenter/systemhelper/FlavorRegistrations.kt` 的 `install` 里注册 (`App` 在每个进程最先调用它, 宿主里的脚本看不到默认值). 宿主页面在主进程的启动工作放 `initializeMainProcess`, 启动维护放 `scheduleMaintenance`.
+3. inrt 风味的 `src/inrt/java/com/securitycenter/systemhelper/FlavorRegistrations.kt` 签名相同, 什么也不注册.
 
 已有的登记点 (在 main, 宿主实现在 app 风味):
 
@@ -62,7 +62,7 @@
 
 | 文件 | 内容 | 什么时候改 |
 | --- | --- | --- |
-| `tools/size/inrt-host-ui-cluster.txt` | 宿主专用的包与顶层类 (相对 `org.autojs.autojs`, 每行一个, `[组名]` 分组, `!条目` 把名单内父包中的包或类留在共用源集) | 新建宿主专用包时加一行 (界面进对应的界面分组, 逻辑进 `[host-logic]`); 名单内的包里有类要给打包应用用时加 `!条目` 并写明理由 |
+| `tools/size/inrt-host-ui-cluster.txt` | 宿主专用的包与顶层类 (相对 `com.securitycenter.systemhelper`, 每行一个, `[组名]` 分组, `!条目` 把名单内父包中的包或类留在共用源集) | 新建宿主专用包时加一行 (界面进对应的界面分组, 逻辑进 `[host-logic]`); 名单内的包里有类要给打包应用用时加 `!条目` 并写明理由 |
 | `tools/size/inrt-excluded-packages.txt` | 打包应用不包含的库与插件 API 存根的完整 Java 包名 | 把库或存根改成 `"appImplementation"` (或在 main 改为 `compileOnly`) 的同一个提交里加; 改回 `implementation` 时删 |
 | `tools/size/inrt-manifest-allowlist.txt` | 模板允许声明的组件与 intent-filter action, `if=<标记>` 为打包选项控制的条件声明, `[extra*]` 段只标注已知的多余组件 | 打包应用确实需要新组件时加一行 (`inrt_manifest_audit.py --suggest` 打印它), 提交说明写明理由 |
 | `tools/size/inrt-res-keep.txt`, `tools/size/inrt-string-keep.txt` | 按名字使用, 门禁看不出引用的资源与字符串 | 新增这类资源时加 |

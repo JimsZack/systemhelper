@@ -59,22 +59,22 @@ confirming how existing installations will receive updates.
 
 ## Namespace migration status
 
-The Android namespace is fully migrated. Internal Java/Kotlin packages are being
-migrated capability by capability; both namespaces therefore coexist.
+The Android namespace is fully migrated. All internal Java/Kotlin packages now
+live under `com.securitycenter.systemhelper`; the only remaining `org.autojs.*`
+sources in `app/src` are two plugin-protocol test AIDL contracts under
+`androidTest`, kept intentionally as compatibility identifiers.
 
 | Scope | `com.securitycenter.systemhelper` | `org.autojs` | Status |
 | --- | --- | --- | --- |
-| `app/src/main` Kotlin | 79 files | 1669 files | Partial, incremental |
-| `app/src/main` Java | 42 files | 190 files | Partial, incremental |
-| All `app/src` Kotlin | 173 files | 4947 files | Partial, incremental |
-| All `app/src` Java | 90 files | 303 files | Partial, incremental |
+| `app/src/main` Kotlin | all files | 0 files | Complete |
+| `app/src/main` Java | all files | 0 files | Complete |
+| All `app/src` Kotlin | all files | 0 files | Complete |
+| All `app/src` Java | all files | 0 files | Complete |
 
-Counts are a snapshot taken on 2026-12-17 and are expected to change as
-capabilities move. The target layout is `com.securitycenter.systemhelper.core`,
-`.protocol`, `.service`, and `.manager`; migrations must move a cohesive
+The target layout `com.securitycenter.systemhelper.core`, `.protocol`,
+`.service`, and `.manager` is in place; migrations moved each cohesive
 capability together with its manifest entries, resources, tests, and
-compatibility documentation. The `manager/deviceid` and `protocol` extractions
-are the first slices of that layout.
+compatibility documentation.
 
 ## Compatibility surfaces that keep upstream identifiers
 
