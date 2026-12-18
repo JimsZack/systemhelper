@@ -196,7 +196,9 @@ jobs:
         run: |
           python -m unittest discover -s tools/api-coverage -p 'test_*.py'
           node tools/api-coverage/test-dts-types.mjs
-          python tools/api-coverage/check.py --source ksp --matrix --strict-arity --strict-types --docs-support
+          # --docs-support 暂停: 上游 AutoJs6-Documentation 已归档无法同步, 恢复前用
+          # node generator/runtime-support.js 在文档仓库重新生成 runtime-support 表 (console/pdf)
+          python tools/api-coverage/check.py --source ksp --matrix --strict-arity --strict-types
           node tools/api-coverage/check-runtime-java-callbacks.mjs
           node tools/api-coverage/check-runtime-tts.mjs
           node tools/api-coverage/check-runtime-speech.mjs
