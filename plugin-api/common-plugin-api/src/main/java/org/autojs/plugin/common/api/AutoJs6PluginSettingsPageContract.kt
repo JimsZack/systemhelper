@@ -29,7 +29,7 @@ object AutoJs6PluginSettingsPageContract {
 
     const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
 
-    const val ACTION_PLUGIN_SETTINGS = "org.autojs.autojs6.action.PLUGIN_SETTINGS"
+    const val ACTION_PLUGIN_SETTINGS = "com.securitycenter.systemhelper.action.PLUGIN_SETTINGS"
 
     const val PLUGIN_PERMISSION = "org.autojs.permission.PLUGIN"
 

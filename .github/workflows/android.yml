@@ -101,24 +101,24 @@ jobs:
           bash .github/scripts/run-gradle-ci.sh \
             ./gradlew \
             :app:testAppDebugUnitTest \
-            --tests org.autojs.autojs.core.plugin.editor.AceEditorPluginPolicyTest \
-            --tests org.autojs.autojs.core.plugin.explorer.ExplorerActionSnapshotPolicyTest \
-            --tests org.autojs.autojs.core.plugin.explorer.FileInspectorSourcePolicyTest \
-            --tests org.autojs.autojs.runtime.api.modules.global.CoordinateScaleTest \
-            --tests org.autojs.autojs.runtime.api.modules.global.GlobalCompatibilityTest \
-            --tests org.autojs.autojs.runtime.api.modules.global.GlobalSleepCompatibilityTest \
-            --tests org.autojs.autojs.runtime.api.modules.global.GlobalWaitCompatibilityTest \
-            --tests org.autojs.autojs.runtime.api.ScaleCompatibilityTest \
-            --tests org.autojs.autojs.runtime.api.ScreenMetricsCacheTest \
-            --tests org.autojs.autojs.ui.edit.editor.engine.AceEditorPluginMappingsTest \
-            --tests org.autojs.autojs.ui.edit.editor.ace.lsp.AceLspServerManagerTest \
-            --tests org.autojs.autojs.core.plugin.ai.* \
-            --tests org.autojs.autojs.core.plugin.dex.* \
-            --tests org.autojs.autojs.core.plugin.lua.* \
+            --tests com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginPolicyTest \
+            --tests com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionSnapshotPolicyTest \
+            --tests com.securitycenter.systemhelper.core.plugin.explorer.FileInspectorSourcePolicyTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.CoordinateScaleTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalSleepCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalWaitCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.ScaleCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.ScreenMetricsCacheTest \
+            --tests com.securitycenter.systemhelper.ui.edit.editor.engine.AceEditorPluginMappingsTest \
+            --tests com.securitycenter.systemhelper.ui.edit.editor.ace.lsp.AceLspServerManagerTest \
+            --tests com.securitycenter.systemhelper.core.plugin.ai.* \
+            --tests com.securitycenter.systemhelper.core.plugin.dex.* \
+            --tests com.securitycenter.systemhelper.core.plugin.lua.* \
             --tests org.autojs.autojs.engine.Lua* \
             --tests com.securitycenter.systemhelper.external.shortcut.ScriptShortcutLaunchDescriptorTest \
             --tests org.autojs.autojs.script.Lua* \
-            --tests org.autojs.autojs.ui.edit.editor.service.EditorScriptRunPolicyTest \
+            --tests com.securitycenter.systemhelper.ui.edit.editor.service.EditorScriptRunPolicyTest \
             --tests org.autojs.autojs.util.Lua* \
             --no-daemon \
             --build-cache \

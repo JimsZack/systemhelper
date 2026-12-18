@@ -1,5 +1,5 @@
 ComposeUiIds.ENGINE=compose
-ComposeUiIds.HOST_PACKAGE_NAME=org.autojs.autojs6
+ComposeUiIds.HOST_PACKAGE_NAME=com.securitycenter.systemhelper
 ComposeUiIds.PLUGIN_ID=three-block-compose
 ComposeUiIds.PLUGIN_PACKAGE_NAME=io.github.supermonster003.autojs6.plugin.three.block.compose
 ComposeUiIds.REQUIRED_HOST_VERSION_CODE=5316

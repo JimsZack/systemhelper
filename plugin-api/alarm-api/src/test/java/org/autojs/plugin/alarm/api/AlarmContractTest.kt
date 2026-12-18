@@ -25,7 +25,7 @@ class AlarmContractTest {
         assertEquals("org.autojs.plugin.ALARM", AlarmPluginActions.ALARM)
         assertEquals("alarm", AlarmPluginActions.SERVICE_CATEGORY)
         assertEquals("org.autojs.permission.PLUGIN", AlarmPluginActions.PLUGIN_PERMISSION)
-        assertEquals("org.autojs.autojs6.action.ALARM_TRIGGER", AlarmPluginActions.HOST_TRIGGER)
+        assertEquals("com.securitycenter.systemhelper.action.ALARM_TRIGGER", AlarmPluginActions.HOST_TRIGGER)
         assertEquals("org.autojs.plugin.alarm.OPEN", AlarmPluginActions.OPEN)
         assertEquals("page", AlarmPluginActions.EXTRA_PAGE)
         assertEquals(listOf("alarms", "timers", "stopwatch", "permissions", "settings"), AlarmPluginActions.PAGES.toList())

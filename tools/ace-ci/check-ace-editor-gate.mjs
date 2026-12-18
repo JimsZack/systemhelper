@@ -14,12 +14,12 @@ const FILES = {
   entrypoint: "plugin-api/editor-api/src/main/java/org/autojs/plugin/editor/api/EditorPluginEntrypoint.kt",
   session: "plugin-api/editor-api/src/main/java/org/autojs/plugin/editor/api/EditorPluginSession.kt",
   consumerRules: "plugin-api/editor-api/consumer-rules.pro",
-  host: "app/src/main/java/org/autojs/autojs/core/plugin/editor/AceEditorPluginHost.kt",
-  engine: "app/src/app/java/org/autojs/autojs/ui/edit/editor/engine/AceScriptEditorEngine.kt",
-  factory: "app/src/app/java/org/autojs/autojs/ui/edit/editor/engine/EditorEngineFactory.kt",
-  policyTest: "app/src/test/java/org/autojs/autojs/core/plugin/editor/AceEditorPluginPolicyTest.kt",
-  mappingsTest: "app/src/testApp/java/org/autojs/autojs/ui/edit/editor/engine/AceEditorPluginMappingsTest.kt",
-  deviceTest: "app/src/androidTestApp/java/org/autojs/autojs/core/plugin/editor/AceEditorPluginHostDeviceTest.kt",
+  host: "app/src/main/java/com/securitycenter/systemhelper/core/plugin/editor/AceEditorPluginHost.kt",
+  engine: "app/src/app/java/com/securitycenter/systemhelper/ui/edit/editor/engine/AceScriptEditorEngine.kt",
+  factory: "app/src/app/java/com/securitycenter/systemhelper/ui/edit/editor/engine/EditorEngineFactory.kt",
+  policyTest: "app/src/test/java/com/securitycenter/systemhelper/core/plugin/editor/AceEditorPluginPolicyTest.kt",
+  mappingsTest: "app/src/testApp/java/com/securitycenter/systemhelper/ui/edit/editor/engine/AceEditorPluginMappingsTest.kt",
+  deviceTest: "app/src/androidTestApp/java/com/securitycenter/systemhelper/core/plugin/editor/AceEditorPluginHostDeviceTest.kt",
 };
 
 function resolve(relativePath) {
@@ -96,13 +96,13 @@ assertIncludes(FILES.deviceTest, "assumeTrue(");
 
 [
   "app/src/main/assets/editor/ace-builds-1.4.12",
-  "app/src/main/java/org/autojs/autojs/ui/edit/editor/ace/AceBridge.kt",
-  "app/src/main/java/org/autojs/autojs/ui/edit/editor/ace/AceCodeEditor.kt",
-  "app/src/main/java/org/autojs/autojs/ui/edit/editor/ace/AceEditorAssets.kt",
-  "app/src/main/java/org/autojs/autojs/ui/edit/editor/ace/AceEditorDebugActivity.kt",
-  "app/src/main/java/org/autojs/autojs/ui/edit/editor/ace/AceImeController.kt",
+  "app/src/main/java/com/securitycenter/systemhelper/ui/edit/editor/ace/AceBridge.kt",
+  "app/src/main/java/com/securitycenter/systemhelper/ui/edit/editor/ace/AceCodeEditor.kt",
+  "app/src/main/java/com/securitycenter/systemhelper/ui/edit/editor/ace/AceEditorAssets.kt",
+  "app/src/main/java/com/securitycenter/systemhelper/ui/edit/editor/ace/AceEditorDebugActivity.kt",
+  "app/src/main/java/com/securitycenter/systemhelper/ui/edit/editor/ace/AceImeController.kt",
   "app/src/main/res/layout/activity_ace_editor_debug.xml",
-  "app/src/androidTest/java/org/autojs/autojs/ui/edit/editor/ace/AceCodeEditorSmokeTest.kt",
+  "app/src/androidTest/java/com/securitycenter/systemhelper/ui/edit/editor/ace/AceCodeEditorSmokeTest.kt",
 ].forEach(assertMissing);
 
 console.log("Editor plugin host gate passed.");
