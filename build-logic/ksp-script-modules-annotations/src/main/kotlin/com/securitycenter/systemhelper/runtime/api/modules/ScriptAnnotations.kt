@@ -1,11 +1,11 @@
-package org.autojs.autojs.runtime.api.modules
+package com.securitycenter.systemhelper.runtime.api.modules
 
 import kotlin.reflect.KClass
 
 /*
  * Annotations of the script module layer (Augment refactor, docs/augment/ROADMAP.md D5 / T2). A Kotlin class annotated
  * with @ScriptModule declares one script-visible module; the KSP processor `ksp-script-modules-processor` reads the
- * annotations below and generates, per module, a `<Class>Binding` in `org.autojs.autojs.runtime.api.modules.generated`
+ * annotations below and generates, per module, a `<Class>Binding` in `com.securitycenter.systemhelper.runtime.api.modules.generated`
  * (mount table, dispatch by function id, argument conversion from the real Kotlin signatures) plus the
  * `autojs6/script-modules.json` metadata. Nothing reads these annotations at run time (BINARY retention), so the
  * host only needs them at compile time.
@@ -19,7 +19,7 @@ import kotlin.reflect.KClass
  * Declares a script module.
  *
  * The class is either an `object` or a class with a public constructor taking no argument or one
- * `org.autojs.autojs.runtime.ScriptRuntime`.
+ * `com.securitycenter.systemhelper.runtime.ScriptRuntime`.
  *
  * @property name primary name on the target object (the global object, or the [parent] module object).
  * @property aliases further names bound to the same module object (as `powerManager` / `power_manager`).

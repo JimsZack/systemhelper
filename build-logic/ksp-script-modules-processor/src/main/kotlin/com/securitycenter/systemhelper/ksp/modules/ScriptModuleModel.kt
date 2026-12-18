@@ -1,4 +1,4 @@
-package org.autojs.autojs.ksp.modules
+package com.securitycenter.systemhelper.ksp.modules
 
 /*
  * The processor's view of one @ScriptModule class, built by ScriptModuleAnalyzer from the KSP symbols and consumed by

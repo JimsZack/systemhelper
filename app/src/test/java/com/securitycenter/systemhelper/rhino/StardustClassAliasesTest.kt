@@ -62,7 +62,7 @@ class StardustClassAliasesTest {
     fun `every alias names a loadable host class and the tiers do not overlap`() {
         for ((compat, host) in StardustClassAliases.TABLE + StardustClassAliases.BEST_EFFORT) {
             assertTrue(compat, compat.startsWith("com.stardust."))
-            assertTrue(host, host.startsWith("org.autojs.autojs."))
+            assertTrue(host, host.startsWith("com.securitycenter.systemhelper."))
             load(host)
         }
         for ((compat, host) in StardustClassAliases.TABLE) {

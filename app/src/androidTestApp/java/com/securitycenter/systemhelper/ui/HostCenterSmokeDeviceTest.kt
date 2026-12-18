@@ -7,7 +7,7 @@ import android.os.SystemClock
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AppHostUi
+import com.securitycenter.systemhelper.AppHostUi
 import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.core.plugin.center.PluginAboutActivity
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity

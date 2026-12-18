@@ -1,4 +1,4 @@
-package org.autojs.autojs.ksp.modules
+package com.securitycenter.systemhelper.ksp.modules
 
 import com.google.devtools.ksp.processing.CodeGenerator
 import com.google.devtools.ksp.processing.Dependencies

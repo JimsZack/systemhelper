@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.debug
 
 import android.app.Application
-import org.autojs.autojs.FlavorRegistrations
+import com.securitycenter.systemhelper.FlavorRegistrations
 import com.securitycenter.systemhelper.engine.ScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution

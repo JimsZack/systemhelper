@@ -45,7 +45,7 @@ class PickResultTypeInitOrderTest {
 
     private companion object {
 
-        const val HOST_PACKAGE = "org.autojs.autojs."
+        const val HOST_PACKAGE = "com.securitycenter.systemhelper."
 
         const val ARITY_TEST = "com.securitycenter.systemhelper.runtime.api.modules.ScriptModuleArityTest"
 

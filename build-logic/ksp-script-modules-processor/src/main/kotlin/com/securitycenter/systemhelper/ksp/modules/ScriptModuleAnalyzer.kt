@@ -1,4 +1,4 @@
-package org.autojs.autojs.ksp.modules
+package com.securitycenter.systemhelper.ksp.modules
 
 import com.google.devtools.ksp.getConstructors
 import com.google.devtools.ksp.isPublic
@@ -17,18 +17,18 @@ import com.google.devtools.ksp.symbol.KSTypeReference
 import com.google.devtools.ksp.symbol.KSValueParameter
 import com.google.devtools.ksp.symbol.Modifier
 import com.google.devtools.ksp.symbol.Variance
-import org.autojs.autojs.runtime.api.modules.ScriptAttributes
-import org.autojs.autojs.runtime.api.modules.ScriptConstruct
-import org.autojs.autojs.runtime.api.modules.ScriptFunction
-import org.autojs.autojs.runtime.api.modules.ScriptGetter
-import org.autojs.autojs.runtime.api.modules.ScriptInstall
-import org.autojs.autojs.runtime.api.modules.ScriptInvoke
-import org.autojs.autojs.runtime.api.modules.ScriptJavaClass
-import org.autojs.autojs.runtime.api.modules.ScriptModule
-import org.autojs.autojs.runtime.api.modules.ScriptProperty
-import org.autojs.autojs.runtime.api.modules.ScriptPrototype
-import org.autojs.autojs.runtime.api.modules.ScriptProxyGet
-import org.autojs.autojs.runtime.api.modules.ScriptProxySet
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptAttributes
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptConstruct
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptGetter
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptInstall
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptInvoke
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptJavaClass
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptModule
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptProperty
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptPrototype
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptProxyGet
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptProxySet
 
 /**
  * Turns a @ScriptModule class into a [ModuleModel], reporting every unsupported declaration as a compile error on the
@@ -481,11 +481,11 @@ internal class ScriptModuleAnalyzer(private val logger: KSPLogger, private val p
     companion object {
 
         const val PERMANENT = ScriptAttributes.PERMANENT
-        private const val SCRIPT_RUNTIME = "org.autojs.autojs.runtime.ScriptRuntime"
+        private const val SCRIPT_RUNTIME = "com.securitycenter.systemhelper.runtime.ScriptRuntime"
         private const val CONTEXT = "org.mozilla.javascript.Context"
         private const val VAR_SCOPE = "org.mozilla.javascript.VarScope"
         private const val SCRIPTABLE = "org.mozilla.javascript.Scriptable"
-        private const val INSTALLATION = "org.autojs.autojs.runtime.api.modules.ScriptModuleInstallation"
+        private const val INSTALLATION = "com.securitycenter.systemhelper.runtime.api.modules.ScriptModuleInstallation"
 
         private val UNSUPPORTED_KOTLIN = setOf("kotlin.Short", "kotlin.Byte", "kotlin.Char", "kotlin.Unit", "kotlin.Nothing", "kotlin.Array")
 

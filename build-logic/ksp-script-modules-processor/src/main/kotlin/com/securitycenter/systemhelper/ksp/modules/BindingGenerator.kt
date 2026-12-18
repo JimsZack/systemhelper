@@ -1,4 +1,4 @@
-package org.autojs.autojs.ksp.modules
+package com.securitycenter.systemhelper.ksp.modules
 
 /**
  * Writes the Kotlin source of `<Module>Binding` (roadmap T2 / T4): the mount table as a `ScriptModuleSpec`, a `when (id)`
@@ -11,8 +11,8 @@ package org.autojs.autojs.ksp.modules
  */
 internal object BindingGenerator {
 
-    const val PACKAGE = "org.autojs.autojs.runtime.api.modules.generated"
-    private const val RUNTIME_PACKAGE = "org.autojs.autojs.runtime.api.modules"
+    const val PACKAGE = "com.securitycenter.systemhelper.runtime.api.modules.generated"
+    private const val RUNTIME_PACKAGE = "com.securitycenter.systemhelper.runtime.api.modules"
 
     fun generate(model: ModuleModel): String = buildString {
         val m = model.qualifiedName
@@ -21,7 +21,7 @@ internal object BindingGenerator {
         appendLine()
         appendLine("package $PACKAGE")
         appendLine()
-        appendLine("import org.autojs.autojs.runtime.ScriptRuntime")
+        appendLine("import com.securitycenter.systemhelper.runtime.ScriptRuntime")
         appendLine("import $RUNTIME_PACKAGE.ScriptAccessorSpec")
         appendLine("import $RUNTIME_PACKAGE.ScriptArgs")
         appendLine("import $RUNTIME_PACKAGE.ScriptFunctionSpec")

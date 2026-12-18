@@ -1,4 +1,4 @@
-package org.autojs.autojs.ksp.modules
+package com.securitycenter.systemhelper.ksp.modules
 
 /**
  * Writes `autojs6/script-modules.json`: names, aliases, placement, attributes, parameter specs, return types and source
