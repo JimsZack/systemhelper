@@ -19,6 +19,7 @@ import io.reactivex.android.schedulers.AndroidSchedulers;
 import io.reactivex.schedulers.Schedulers;
 import okhttp3.ResponseBody;
 import com.securitycenter.systemhelper.core.pref.Language;
+import com.securitycenter.systemhelper.network.update.ReleaseManifestClient;
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys;
 import com.securitycenter.systemhelper.core.ui.widget.CustomSnackbar;
 import com.securitycenter.systemhelper.HostUi;
