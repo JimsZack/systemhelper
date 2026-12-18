@@ -25,7 +25,7 @@ import re
 import sys
 
 DEFAULT_METADATA = 'app/build/generated/ksp/appDebug/resources/autojs6/script-modules.json'
-METADATA_INPUTS = ['app/src/main/java/org/autojs/autojs/runtime/api/modules', 'build-logic/ksp-script-modules-processor/src']
+METADATA_INPUTS = ['app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules', 'build-logic/ksp-script-modules-processor/src']
 COMPARED_FIELDS = ['module', 'ownerModule', 'member', 'kind']
 
 FUNCTION_NAME = r'(?:\w+)?::`?\w+`?\.name(?:\.lowercase\(\))?'
@@ -223,10 +223,10 @@ def entries(s, start, end):
 
 def extract_kotlin(host):
     HOST = Path(host).resolve()
-    BASE = HOST / 'app/src/main/java/org/autojs/autojs/runtime/api/augment'
-    runtime = (HOST / 'app/src/main/java/org/autojs/autojs/runtime/ScriptRuntime.kt').read_text(encoding='utf-8')
+    BASE = HOST / 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment'
+    runtime = (HOST / 'app/src/main/java/com/securitycenter/systemhelper/runtime/ScriptRuntime.kt').read_text(encoding='utf-8')
     imports = {}
-    for m in re.finditer('^import org\\.autojs\\.autojs\\.runtime\\.api\\.augment\\.([\\w.]+)(?: as (\\w+))?$', runtime, re.M):
+    for m in re.finditer('^import com\\.securitycenter\\.systemhelper\\.runtime\\.api\\.augment\\.([\\w.]+)(?: as (\\w+))?$', runtime, re.M):
         imports[m[2] or m[1].split('.')[-1]] = m[1]
     routes = []
     # Mount syntax is code, not strings or comments. Keep offsets for matching
@@ -375,7 +375,7 @@ def extract_kotlin(host):
                     for name in names:
                         records.append({'api': loc + '.' + name if loc else name, 'module': loc, 'ownerModule': module, 'member': name, 'implementation': implementation, 'kind': reg.split('Assignment')[1], 'registration': reg, 'source': str(path), 'line': line})
     if 'augmentedApp.defineProp' in runtime:
-        records.append({'api': 'app.autojs', 'module': 'app', 'ownerModule': 'app', 'member': 'autojs', 'implementation': 'autojs', 'kind': 'Properties', 'registration': 'ScriptRuntime.defineProp', 'source': str(HOST / 'app/src/main/java/org/autojs/autojs/runtime/ScriptRuntime.kt'), 'line': runtime[:runtime.index('augmentedApp.defineProp')].count('\n') + 1})
+        records.append({'api': 'app.autojs', 'module': 'app', 'ownerModule': 'app', 'member': 'autojs', 'implementation': 'autojs', 'kind': 'Properties', 'registration': 'ScriptRuntime.defineProp', 'source': str(HOST / 'app/src/main/java/com/securitycenter/systemhelper/runtime/ScriptRuntime.kt'), 'line': runtime[:runtime.index('augmentedApp.defineProp')].count('\n') + 1})
     unique = {r['api']: r for r in records}
     result = {'scope': 'Explicit Augmentable registrations plus explicit Compose function map and colour table names. Excludes inherited Java prototype members, returned objects, nested dynamic objects, colour constants, generated Compose catalogue, JSOX prototype extensions, module alias expansion, overload semantics.', 'modules': modules, 'records': sorted(unique.values(), key=lambda x: x['api']), 'unresolved': unresolved}
     for record in result['records'] + result['modules'] + result['unresolved']:

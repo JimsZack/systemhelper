@@ -8,7 +8,7 @@ import unittest
 from extract_exports import DEFAULT_METADATA, compare, extract, placements, split_source
 
 HOST = Path(__file__).resolve().parents[2]
-SOURCE = 'app/src/main/java/org/autojs/autojs/runtime/api/modules/sample/SampleModule.kt'
+SOURCE = 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/sample/SampleModule.kt'
 
 
 def overload(name, line, params=()):
@@ -38,7 +38,7 @@ def write_host(root, modules, kotlin=None):
     metadata = root / DEFAULT_METADATA
     metadata.parent.mkdir(parents=True)
     metadata.write_text(json.dumps({'format': 1, 'generator': 'ksp-script-modules-processor', 'modules': modules}), encoding='utf-8')
-    runtime = root / 'app/src/main/java/org/autojs/autojs/runtime'
+    runtime = root / 'app/src/main/java/com/securitycenter/systemhelper/runtime'
     runtime.mkdir(parents=True, exist_ok=True)
     imports, mounts = [], []
     for class_name, source in (kotlin or {}).items():
@@ -126,7 +126,7 @@ class ScriptModulesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             metadata = write_host(root, [module('mail', install='install')])
-            (root / 'app/src/main/java/org/autojs/autojs/runtime/ScriptRuntime.kt').unlink()
+            (root / 'app/src/main/java/com/securitycenter/systemhelper/runtime/ScriptRuntime.kt').unlink()
             result = extract(root, metadata, 'ksp')
             self.assertEqual(1, len(result['unresolved']))
             self.assertIn('Kotlin registrations unavailable', result['unresolved'][0]['reason'])

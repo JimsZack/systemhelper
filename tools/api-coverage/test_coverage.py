@@ -37,7 +37,7 @@ class RegistrationTests(unittest.TestCase):
     def test_mail_forwarding_constants_cannot_hide_unparsed_suffixes(self):
         import re
         host = Path(__file__).resolve().parents[2]
-        mail = host / 'app/src/main/java/org/autojs/autojs/runtime/api/augment/mail/Mail.kt'
+        mail = host / 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment/mail/Mail.kt'
         if not mail.is_file():
             self.skipTest('the augment package is gone (augment roadmap P5.2)')
         source = masked(mail.read_text(encoding='utf-8'))
@@ -56,7 +56,7 @@ class RegistrationTests(unittest.TestCase):
     def test_registered_aliases_flags_and_unknown_forms(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            java = root / "app/src/main/java/org/autojs/autojs/runtime"
+            java = root / "app/src/main/java/com/securitycenter/systemhelper/runtime"
             module = java / "api/augment/sample/Sample.kt"
             module.parent.mkdir(parents=True)
             module.write_text('''class Sample : Augmentable() {
@@ -90,7 +90,7 @@ class RegistrationTests(unittest.TestCase):
     def test_inline_nested_mounts_keep_the_returned_parent_and_ignore_string_examples(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            java = root / 'app/src/main/java/org/autojs/autojs/runtime'
+            java = root / 'app/src/main/java/com/securitycenter/systemhelper/runtime'
             base = java / 'api/augment/sample'
             base.mkdir(parents=True)
             for name, key in [('Parent', 'speech'), ('Child', 'models'), ('Other', 'tools')]:
@@ -115,7 +115,7 @@ class RegistrationTests(unittest.TestCase):
 
     @staticmethod
     def single_module(root, class_name, body):
-        java = root / 'app/src/main/java/org/autojs/autojs/runtime'
+        java = root / 'app/src/main/java/com/securitycenter/systemhelper/runtime'
         module = java / 'api/augment/sample' / (class_name + '.kt')
         module.parent.mkdir(parents=True, exist_ok=True)
         module.write_text(f'class {class_name} : Augmentable() {{\n{body}\n}}', encoding='utf-8')
@@ -187,7 +187,7 @@ class RegistrationTests(unittest.TestCase):
 
     def test_current_colour_tables_and_compose_function_map_resolve(self):
         host = Path(__file__).resolve().parents[2]
-        if not (host / 'app/src/main/java/org/autojs/autojs/runtime/api/augment/compose/Compose.kt').is_file():
+        if not (host / 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment/compose/Compose.kt').is_file():
             self.skipTest('the augment package is gone (augment roadmap P5.2)')
         result = extract_kotlin(host)
         self.assertEqual([], [row for row in result['unresolved'] if row.get('module') in ('colors', 'compose')])
