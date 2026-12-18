@@ -39,7 +39,7 @@ threads.start(function () {
         files.write(document.getAbsolutePath(), content);
         let bitmap = android.graphics.Bitmap.createBitmap(18, 14, android.graphics.Bitmap.Config.ARGB_8888);
         bitmap["eraseColor(int)"](color);
-        let wrapper = Packages.org.autojs.autojs.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
+        let wrapper = Packages.com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
         images.save(wrapper, imagePath.getAbsolutePath(), "png"); wrapper.recycle();
         media.scanFile(imagePath.getAbsolutePath());
         for (let i = 0; i < 60 && imageUri === null; i++) {

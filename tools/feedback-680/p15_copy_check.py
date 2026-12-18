@@ -77,7 +77,7 @@ function waitFocus(ms) {
 // Each round first puts a marker on the clipboard, so a copy that did not happen is not taken for the previous round's text.
 let MARKER = 'p15-marker-%MARK%';
 function markClip() {
-    return onMain(() => org.autojs.autojs.util.ClipboardUtils.setClip(gc.getContext(), MARKER));
+    return onMain(() => com.securitycenter.systemhelper.util.ClipboardUtils.setClip(gc.getContext(), MARKER));
 }
 // A denied read (no window focus: the clipboard overlay of Android 13+, a dialog of another app) returns null; retry.
 function readClip() {
@@ -86,7 +86,7 @@ function readClip() {
     let box = null;
     while (Date.now() < until) {
         box = onMain(() => {
-            let clip = org.autojs.autojs.util.ClipboardUtils.getClip(gc.getContext());
+            let clip = com.securitycenter.systemhelper.util.ClipboardUtils.getClip(gc.getContext());
             return clip == null ? null : String(clip);
         });
         if (box.value != null && box.value !== MARKER) break;
@@ -178,14 +178,14 @@ let rows = [];
     let text = parts.join('');
     waitFocus(15000);
     let started = Date.now();
-    let set = onMain(() => { org.autojs.autojs.util.ClipboardUtils.setClip(gc.getContext(), text); return true; });
+    let set = onMain(() => { com.securitycenter.systemhelper.util.ClipboardUtils.setClip(gc.getContext(), text); return true; });
     let row = { kb: kb, chars: text.length, utf8: utf8Length(text), setMs: Date.now() - started,
         setError: set.error == null ? null : String(set.error).replace(/:.*$/, '') };
     let box = readClip();
     row.readChars = box.value == null ? -1 : box.value.length;
     row.readError = box.error == null ? null : String(box.error).replace(/:.*$/, '');
     rows.push(row);
-    onMain(() => { org.autojs.autojs.util.ClipboardUtils.setClip(gc.getContext(), 'p15'); return true; });
+    onMain(() => { com.securitycenter.systemhelper.util.ClipboardUtils.setClip(gc.getContext(), 'p15'); return true; });
     sleep(1500);
 });
 files.write('%DIR%/f680-p15-probe.json', JSON.stringify({ unitBudget: unitBudget, rows: rows }));

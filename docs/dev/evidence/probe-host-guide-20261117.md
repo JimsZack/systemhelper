@@ -4,7 +4,7 @@
 
 - 宿主: 本提交所在分支的隔离克隆构建, debug 6.8.1 (6641), arm64-v8a. 插件: 3-Probe Debugger 1.0.0 debug (插件仓库 e6a73b5, versionCode 55).
 - 驱动: `tools/debug/debug_adapter_guide_check.py` (仪器测试 `DebugAdapterToolDeviceTest` 的三个用例; 运行前强行停止插件, 使监听重新启动). 截图由测试在设备上截取后缩小.
-- JVM: `DebugAdapterWarningTest` (6), `DebugAdapterStringsTest` (3), `McpStopRecoveryTest` (8, 未改) 与 `org.autojs.autojs.app.tool.*`, `core.plugin.mcp.*` 共 50 个用例通过.
+- JVM: `DebugAdapterWarningTest` (6), `DebugAdapterStringsTest` (3), `McpStopRecoveryTest` (8, 未改) 与 `com.securitycenter.systemhelper.app.tool.*`, `core.plugin.mcp.*` 共 50 个用例通过.
 
 | 设备 | 用例 | 结论 | 关键值 |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@
 - 宿主: 隔离克隆构建 (提交 de0f183cd 的代码), debug 6.8.1 (6641), x86. 插件: TypeScript Engine 0.7.1 release x86 (versionCode 127, `app/releases/0.7.1/`).
 - 设备: AVD_API_24 只读实例 (emulator-5622, `-read-only -no-snapshot -no-window`, 系统 WebView 为 com.android.chrome 69.0.3497.100, 英文), 用完即关.
 - 驱动: TypeScript Engine 仓库的 `tools/check-device-ts-scripts.py --expect-old-webview` (只读使用), 之后读 logcat 的 `GlobalConsole` 与 `ScriptEngineService` 行.
-- JVM: `TypeScriptCompilerUnavailableMessageTest` (4) 与 `org.autojs.autojs.core.plugin.typescript.*` 共 96 个用例, 0 失败 (1 个按设计跳过).
+- JVM: `TypeScriptCompilerUnavailableMessageTest` (4) 与 `com.securitycenter.systemhelper.core.plugin.typescript.*` 共 96 个用例, 0 失败 (1 个按设计跳过).
 
 | 情形 | 结论 | 控制台首行 (`GlobalConsole` 的 `/E:` 行) 与 toast |
 | --- | --- | --- |

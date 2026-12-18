@@ -5,7 +5,7 @@ import org.autojs.plugin.common.api.PluginCapabilityKeys
 
 object ComposeUiIds {
     const val PLUGIN_PACKAGE_NAME = "io.github.supermonster003.autojs6.plugin.three.block.compose"
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
     const val PLUGIN_ID = "three-block-compose"
     const val ENGINE = "compose"
     const val VARIANT = "default"

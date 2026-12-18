@@ -37,7 +37,7 @@ PLUGIN = "io.github.supermonster003.autojs6.plugin.bundled.libraries"
 APPS = {app: f"{HOST}.p71{app}" for app in "abc"}
 CATALOG = db.HERE.parent.parent / "app/src/test/resources/script-modules/bundled-libraries-1.0.0.json"
 RUNNER = f"{TEST}/androidx.test.runner.AndroidJUnitRunner"
-PRODUCER = "org.autojs.autojs.apkbuilder.template.PackagedScriptModulesProducerDeviceTest"
+PRODUCER = "com.securitycenter.systemhelper.apkbuilder.template.PackagedScriptModulesProducerDeviceTest"
 OUTPUTS = f"/sdcard/Android/data/{HOST}/files"
 PRODUCER_RE = re.compile(r"P71_PRODUCER app=(\w) bytes=(\d+) modules=(\[.*?\]) notices=(\[.*\])$")
 SCAN_RE = re.compile(r"PackagedScriptModules: scan (\d+) ms(?:, plan (\d+) ms)?")

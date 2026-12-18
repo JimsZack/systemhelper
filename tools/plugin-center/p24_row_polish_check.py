@@ -49,7 +49,7 @@ _spec.loader.exec_module(p4)
 
 REPO = HERE.parents[1]
 PKG = p4.PKG
-PREFIX = 'org.autojs.autojs.core.plugin.center.'
+PREFIX = 'com.securitycenter.systemhelper.core.plugin.center.'
 POLISH_TEST = PREFIX + 'PluginCenterRowPolishDeviceTest'
 TEST_CLASSES = [
     POLISH_TEST,
@@ -88,7 +88,7 @@ def run_tests(serial, classes):
     return failures
 
 
-LAUNCHER_ALIAS = 'org.autojs.autojs.launcher.AdaptiveIconAlias'
+LAUNCHER_ALIAS = 'com.securitycenter.systemhelper.launcher.AdaptiveIconAlias'
 PREFS_FILE = f'shared_prefs/{PKG}_preferences.xml'
 
 

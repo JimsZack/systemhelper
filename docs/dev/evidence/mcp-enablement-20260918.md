@@ -26,7 +26,7 @@ APK SHA-256 values for that comparison:
 ## Verification
 
 - Host: AutoJs6 6.8.0 / 5281. Companion: MCP Server 1.0.2 / 65. Device: API 33 x86_64, `emulator-5584`, private read-only instance; no physical devices were modified.
-- `:app:testAppDebugUnitTest --tests org.autojs.autojs.core.plugin.center.* --tests org.autojs.autojs.core.plugin.mcp.*`: 89 tests in 23 classes, zero failures, errors or skips.
+- `:app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.core.plugin.center.* --tests com.securitycenter.systemhelper.core.plugin.mcp.*`: 89 tests in 23 classes, zero failures, errors or skips.
 - `:app:assembleAppDebug` and `:app:assembleAppDebugAndroidTest`: passed.
 - The same device regression against the fixed host passed. It covers absent preferences in both initial snapshot and full discovery, no implicit preference writes, explicit `true -> false -> true`, and repeated Plugin Center view-model creation.
 - `McpServerPluginRoundTripTest` also passed: real `openServer`, host capability attachment, running status, stop and close. Combined instrumentation result: `OK (3 tests)`, 2.218 s, zero skips.

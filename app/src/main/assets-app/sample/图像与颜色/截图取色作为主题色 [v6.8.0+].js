@@ -1,4 +1,4 @@
-// 截取屏幕并提取主要颜色, 可将最主要的颜色设为 AutoJs6 的主题色.
+// 截取屏幕并提取主要颜色, 可将最主要的颜色设为 SystemHelper 的主题色.
 // 主题色页面的菜单提供 "撤销脚本修改", 可恢复之前的选择.
 (function () {
     if (!images.requestScreenCapture()) {

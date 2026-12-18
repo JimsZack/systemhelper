@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="summary_bun_accessibility_service_grant">AutoJs6 のユーザー補助サービスの起動, 停止, 設定 (モードとフラグ) を許可します. ユーザー補助の制御には含まれません.</string>
+    <string name="summary_bun_accessibility_service_grant">SystemHelper のユーザー補助サービスの起動, 停止, 設定 (モードとフラグ) を許可します. ユーザー補助の制御には含まれません.</string>
     <string name="summary_bun_barcode_control_grant">ML Kit Barcode プラグインによる画像内のバーコードと QR コードの認識を許可します.</string>
     <string name="summary_bun_events_key_intercept_grant">キーを横取りして他のアプリに届かないようにすることを許可します. キーイベントの監視には含まれません.</string>
     <string name="summary_bun_events_touch_grant">Root または Shizuku を通じた画面タッチの監視を許可します. システムイベントの監視には含まれません.</string>

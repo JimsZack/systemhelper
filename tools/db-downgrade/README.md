@@ -5,7 +5,7 @@
 ## 用法
 
 ```
-py -3.12 -I tools/db-downgrade/roundtrip.py <子命令> -s SERIAL [--package org.autojs.autojs6.inrt] [--label before-fix]
+py -3.12 -I tools/db-downgrade/roundtrip.py <子命令> -s SERIAL [--package com.securitycenter.systemhelper.inrt] [--label before-fix]
 ```
 
 除 `forensics` 外都需要 debuggable 构建 (经 `run-as` 读写 `databases/`). 设备不需要 sqlite3: 库文件拉到本机用 Python sqlite3 改写, 推回时先 `adb push` 到 `/data/local/tmp/aj6-db-downgrade/`, 再由 `run-as` 写入, 重新拉取核对 sha256 后删除临时文件.
@@ -28,7 +28,7 @@ py -3.12 -I tools/db-downgrade/roundtrip.py <子命令> -s SERIAL [--package org
 在维护者继续使用的真机上, 测前测后用 `device_state.py` 保存并放回现装的包与 `databases/`:
 
 ```
-py -3.12 -I tools/db-downgrade/device_state.py save|restore -s SERIAL --dir <PC 上的目录> --package org.autojs.autojs6 [--package org.autojs.autojs6.test] [--package org.autojs.autojs6.inrt]
+py -3.12 -I tools/db-downgrade/device_state.py save|restore -s SERIAL --dir <PC 上的目录> --package com.securitycenter.systemhelper [--package com.securitycenter.systemhelper.test] [--package com.securitycenter.systemhelper.inrt]
 ```
 
 `save` 拉取每个包的全部 APK (记 md5), 强停后经 `run-as` 把 `databases/` 存成 tar (测试 APK 没有 `databases/`, 只存 APK; 未安装的包记下, `restore` 时卸载). `restore` 先在被测构建仍在且已停止时放回 `databases/`, 再 `install -r -d` 装回原包并核对 md5 与文件列表. 顺序不能反: 不含修复的旧构建遇到被新构建升级过的库会在启动时崩溃 (ROADMAP 1.4), 而包被替换后它可能随即被拉起. `room_pages.py` 另在 `files/` 写了 `aj6-db-downgrade-room.bks`, 测后手工删除.
@@ -49,7 +49,7 @@ py -3.12 -I tools/db-downgrade-room/room_pages.py -s SERIAL --future-apk <临时
 ## 崩溃移交 (`crash_handover.py`, P1.5)
 
 ```
-py -3.12 -I tools/db-downgrade/crash_handover.py foreground|background -s SERIAL [--package org.autojs.autojs6.inrt] [--label before-fix]
+py -3.12 -I tools/db-downgrade/crash_handover.py foreground|background -s SERIAL [--package com.securitycenter.systemhelper.inrt] [--label before-fix]
 ```
 
 核对 `CrashHandler` 把会结束进程的崩溃交给系统处理器 (D10): 系统记 `am_crash` 与 dropbox `data_app_crash`, 一分钟内第二次崩溃的进程被标为 bad, 之后不再为后台广播拉起. 需要带下面临时崩溃注入的 debuggable 构建 (只在隔离副本里改, 不提交), 放在 `App.onCreate` 主进程分支的 `setUpDebugEnvironment()` 之后:
@@ -87,7 +87,7 @@ if (getProcessNameCompat() == applicationInfo.processName) {
 
 ## 标记行
 
-标记行指向不存在的脚本 `/sdcard/aj6-db-downgrade/marker-*.js`, 只在 2099 年运行一次; IntentTask 标记行的 action 为 `org.autojs.autojs6.dbdowngrade.NOOP`, 不会被触发.
+标记行指向不存在的脚本 `/sdcard/aj6-db-downgrade/marker-*.js`, 只在 2099 年运行一次; IntentTask 标记行的 action 为 `com.securitycenter.systemhelper.dbdowngrade.NOOP`, 不会被触发.
 
 ## 备份命名
 

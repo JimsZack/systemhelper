@@ -2,15 +2,27 @@
 
 <!DOCTYPE resources [
 
-    <!ENTITY url_github_autojs6 "https://github.com/SuperMonster003/AutoJs6">
+    <!ENTITY url_systemhelper_home "https://systemhelper.010124.xyz">
 
-    <!ENTITY url_github_autojs6_vscode_extension "https://github.com/SuperMonster003/AutoJs6-VSCode-Extension">
+    <!ENTITY url_systemhelper_docs "https://systemhelper.010124.xyz/docs">
+
+    <!ENTITY url_systemhelper_issues "https://systemhelper.010124.xyz/issues">
+
+    <!ENTITY url_systemhelper_releases "https://systemhelper.010124.xyz/releases">
+
+    <!ENTITY url_systemhelper_changelog "https://systemhelper.010124.xyz/changelog">
+
+    <!ENTITY url_systemhelper_plugins "https://systemhelper.010124.xyz/plugins">
+
+    <!ENTITY url_systemhelper_vscode "https://systemhelper.010124.xyz/tools/vscode">
+
+    <!ENTITY url_systemhelper_jetbrains "https://systemhelper.010124.xyz/tools/jetbrains">
 
     ]>
 
 <resources xmlns:tools="http://schemas.android.com/tools">
 
-    <string name="app_name" translatable="false">AutoJs6</string>
+    <string name="app_name" translatable="false">SystemHelper</string>
     <string name="color_library_identifier_android_colors" translatable="false">Android</string>
     <string name="color_library_identifier_css_colors" translatable="false">CSS</string>
     <string name="color_library_identifier_web_colors" translatable="false">WEB</string>
@@ -420,7 +432,7 @@
     <string name="text_app_name_appops" translatable="false">App Ops</string>
     <string name="text_app_name_aquamail" translatable="false">Aqua Mail</string>
     <string name="text_app_name_autojs" translatable="false">Auto.js</string>
-    <string name="text_app_name_autojs6" translatable="false">@string/app_name</string>
+        <string name="text_app_name_systemhelper" translatable="false">SystemHelper</string>
     <string name="text_app_name_autojspro" translatable="false">AutoJsPro</string>
     <string name="text_app_name_chrome" translatable="false">Chrome</string>
     <string name="text_app_name_digical" translatable="false">DigiCal</string>
@@ -452,18 +464,18 @@
     <string name="text_app_name_zhihu" translatable="false">知乎</string>
     <string name="text_copyright_sample" translatable="false">Copyright © 2017-2022 All Rights Reserved</string>
     <string name="text_device_imei" translatable="false">IMEI</string>
-    <string name="text_powered_by_autojs" translatable="false">Powered by AutoJs6</string>
+    <string name="text_powered_by_autojs" translatable="false">Powered by SystemHelper</string>
     <string name="text_root" translatable="false">Root</string>
     <string name="text_sample_button" translatable="false">Hello</string>
     <string name="text_sample_file_date" translatable="false">2023-04-02 22:54</string>
     <string name="text_sample_file_path" translatable="false">/Scripts/My_First_Project/main.js</string>
     <string name="text_sample_file_size" translatable="false">18 KB</string>
-    <string name="text_share_app" translatable="false">AutoJs6:\n&url_github_autojs6;</string>
+    <string name="text_share_app" translatable="false">SystemHelper:\n&url_systemhelper_home;</string>
     <string name="text_should_never_happen" translatable="false">Should never happen</string>
-    <string name="url_github_autojs6" translatable="false">&url_github_autojs6;</string>
-    <string name="url_github_autojs6_jetbrains_plugin_repo" translatable="false">https://github.com/SuperMonster003/AutoJs6-JetBrains-Plugin</string>
-    <string name="url_github_autojs6_vscode_extension_repo" translatable="false">&url_github_autojs6_vscode_extension;</string>
-    <string name="url_github_autojs6_vscode_extension_usage" translatable="false">&url_github_autojs6_vscode_extension;/#%E4%BD%BF%E7%94%A8-usage</string>
+    <string name="url_systemhelper_home" translatable="false">&url_systemhelper_home;</string>
+    <string name="url_systemhelper_jetbrains_plugin" translatable="false">&url_systemhelper_jetbrains;</string>
+    <string name="url_systemhelper_vscode_extension" translatable="false">&url_systemhelper_vscode;</string>
+    <string name="url_systemhelper_vscode_extension_usage" translatable="false">&url_systemhelper_vscode;</string>
     <string name="value_app_language_default" translatable="false">@string/value_app_language_follow_system</string>
     <string name="value_app_language_english" translatable="false">EN</string>
     <string name="value_app_language_follow_system" translatable="false">Auto</string>

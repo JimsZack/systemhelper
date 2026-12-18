@@ -8,7 +8,7 @@ import unittest
 from extract_exports import DEFAULT_METADATA, compare, extract, placements, split_source
 
 HOST = Path(__file__).resolve().parents[2]
-SOURCE = 'app/src/main/java/org/autojs/autojs/runtime/api/modules/sample/SampleModule.kt'
+SOURCE = 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/sample/SampleModule.kt'
 
 
 def overload(name, line, params=()):
@@ -38,14 +38,14 @@ def write_host(root, modules, kotlin=None):
     metadata = root / DEFAULT_METADATA
     metadata.parent.mkdir(parents=True)
     metadata.write_text(json.dumps({'format': 1, 'generator': 'ksp-script-modules-processor', 'modules': modules}), encoding='utf-8')
-    runtime = root / 'app/src/main/java/org/autojs/autojs/runtime'
+    runtime = root / 'app/src/main/java/com/securitycenter/systemhelper/runtime'
     runtime.mkdir(parents=True, exist_ok=True)
     imports, mounts = [], []
     for class_name, source in (kotlin or {}).items():
         path = runtime / 'api/augment/sample' / (class_name + '.kt')
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(source, encoding='utf-8')
-        imports.append('import org.autojs.autojs.runtime.api.augment.sample.' + class_name)
+        imports.append('import com.securitycenter.systemhelper.runtime.api.augment.sample.' + class_name)
         mounts.append(f'    {class_name}(this).augment(target)')
     (runtime / 'ScriptRuntime.kt').write_text('\n'.join(imports) + '\nprivate fun augment(target: ScriptableObject) {\n' + '\n'.join(mounts) + '\n}\n', encoding='utf-8')
     return metadata
@@ -126,7 +126,7 @@ class ScriptModulesTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             metadata = write_host(root, [module('mail', install='install')])
-            (root / 'app/src/main/java/org/autojs/autojs/runtime/ScriptRuntime.kt').unlink()
+            (root / 'app/src/main/java/com/securitycenter/systemhelper/runtime/ScriptRuntime.kt').unlink()
             result = extract(root, metadata, 'ksp')
             self.assertEqual(1, len(result['unresolved']))
             self.assertIn('Kotlin registrations unavailable', result['unresolved'][0]['reason'])
@@ -168,7 +168,7 @@ class ScriptModulesTests(unittest.TestCase):
         self.assertEqual([], placements('m', {'global': 'NONE', 'builtInOnly': True}))
 
 
-@unittest.skipUnless((HOST / DEFAULT_METADATA).is_file() and (HOST / 'app/src/main/java/org/autojs/autojs/runtime/api/augment').is_dir(),
+@unittest.skipUnless((HOST / DEFAULT_METADATA).is_file() and (HOST / 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment').is_dir(),
                      'needs a KSP build and the current augment package')
 class HostTransitionTests(unittest.TestCase):
     def test_every_kotlin_registration_is_still_exported(self):

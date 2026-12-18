@@ -25,7 +25,7 @@ Signature: a039827e5d389ef7d8805d35cb51f7822947429d
 ├─ java.lang.Object[] array
 │    Leaking: NO (LooperHelper↓ is not leaking)
 │    ↓ Object[4104]
-├─ org.autojs.autojs.core.looper.LooperHelper class
+├─ com.securitycenter.systemhelper.core.looper.LooperHelper class
 │    Leaking: NO (a class is never leaking)
 │    ↓ static LooperHelper.sLoopers
 │                          ~~~~~~~~
@@ -34,25 +34,25 @@ Signature: a039827e5d389ef7d8805d35cb51f7822947429d
 │    Retaining 11.4 MB in 414259 objects
 │    ↓ ConcurrentHashMap[key()]
 │                       ~~~~~~~
-├─ org.autojs.autojs.runtime.api.Threads$Companion$TimerThread instance
+├─ com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread instance
 │    Leaking: UNKNOWN
 │    Retaining 1.0 kB in 32 objects
 │    Thread name: 'ScriptThread-6[/storage/emulated/0/Download/aj6-memory-probe/memory_probe_S2.js] (Spawn-5)'
 │    ↓ TimerThread.target
 │                  ~~~~~~
-├─ org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18 instance
+├─ com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18 instance
 │    Leaking: UNKNOWN
 │    Retaining 327 B in 11 objects
 │    ↓ RhinoUtils$$ExternalSyntheticLambda18.f$0
 │                                            ~~~
-╰→ org.autojs.autojs.runtime.ScriptRuntime instance
+╰→ com.securitycenter.systemhelper.runtime.ScriptRuntime instance
 ​     Leaking: YES (ObjectWatcher was watching this because ScriptRuntime of LoopBasedJavaScriptEngine #6
 ​     (/storage/emulated/0/Download/aj6-memory-probe/memory_probe_S2.js) exited)
 ​     Retaining 3.7 kB in 131 objects
 ​     key = 9e9b0916-0d5a-4e98-8eb3-aa410dbb270a
 ​     watchDurationMillis = 6330
 ​     retainedDurationMillis = 1314
-​     mUiHandlerAppContext instance of org.autojs.autojs.App
+​     mUiHandlerAppContext instance of com.securitycenter.systemhelper.App
 ====================================
 0 LIBRARY LEAKS
 

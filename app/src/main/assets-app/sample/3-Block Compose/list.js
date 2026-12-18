@@ -1,7 +1,7 @@
 'ui';
 
 /*
- * Requires a matching AutoJs6 6.8.0 local build (versionCode >= 5316) and
+ * Requires a matching SystemHelper 6.8.0 local build (versionCode >= 5316) and
  * 3-Block Compose 1.2.0 installed and enabled in the plugin center.
  * Run as a UI script. No accessibility or overlay permission is required.
  * Stable keys identify all 1000 items across reordering. Only visible items

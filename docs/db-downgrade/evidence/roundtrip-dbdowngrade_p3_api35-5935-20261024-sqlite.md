@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | plain: 无回调 2 -> 1 | PASS | 建库 v2, 打开 v1 后 v1 / 行 2; 再以 v2 打开 onUpgrade ['1->2'], v2 |
 | partial: 回调无 onDowngrade | PASS | v1 / 行 2, 事件 ['open'] |
-| callback: onDowngrade 参数与顺序 | PASS | 事件 ['downgrade 3->2', 'open'], 参数 3 个 ['number', 'number'], database org.autojs.autojs.core.database.Database, 回调内 v3 事务 True, onOpen 内 v2, 打开后 v2 / 行 3 |
+| callback: onDowngrade 参数与顺序 | PASS | 事件 ['downgrade 3->2', 'open'], 参数 3 个 ['number', 'number'], database com.securitycenter.systemhelper.core.database.Database, 回调内 v3 事务 True, onOpen 内 v2, 打开后 v2 / 行 3 |
 | throw: onDowngrade 抛出 | PASS | 抛出 True (Failed to call method "sqlite.open". p3 refuses the downgrade.), 之后 v2 / 行 2 |
 | readonly: readOnly 2 -> 1 | PASS | v1 / 行 2 |
 

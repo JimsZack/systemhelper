@@ -30,7 +30,7 @@ import xml.etree.ElementTree as ET
 
 HOST = "org.autojs.autojs6"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-SETTINGS_ACTIVITY = "org.autojs.autojs.core.plugin.center.PluginSettingsActivity"
+SETTINGS_ACTIVITY = "com.securitycenter.systemhelper.core.plugin.center.PluginSettingsActivity"
 META = "org.autojs.plugin.SETTINGS_ACTION"
 DEVICE_TMP = "/data/local/tmp/aj6-p12"
 PRIVATE_DIR = "files/p12-probe"

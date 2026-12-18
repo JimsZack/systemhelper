@@ -1,7 +1,7 @@
 """Device check of "Copy to other pane" and "Move to other pane" (docs/multi-column/ROADMAP.md P6.1 - P6.2, D4, T13).
 
     py -3.12 -I tools/explorer/device_cross_pane_check.py SERIAL [--size phone|tablet|keep] [--class NAME ...]
-        [--install-apk PATH --install-test-apk PATH] [--package org.autojs.autojs6]
+        [--install-apk PATH --install-test-apk PATH] [--package com.securitycenter.systemhelper]
 
 Runs the device tests of the cross-pane actions with the preconditions they need and puts everything back:
   1. all files access for the host (`appops set <package> MANAGE_EXTERNAL_STORAGE allow`): the fixture of the tests lies
@@ -11,7 +11,7 @@ Runs the device tests of the cross-pane actions with the preconditions they need
      340dpi, which holds three panes); `keep` leaves it as it is. The size and density found before are restored;
   3. each test class (default: ExplorerCrossPaneTransferDeviceTest, the transfers (P6.1), and
      ExplorerCrossPaneActionsDeviceTest, the toolbar and the menus (P6.2), whose three-pane case runs at the tablet size
-     only; --class repeats, a simple name means org.autojs.autojs.ui.explorer.NAME) through `am instrument -w -r`, printing PASS with
+     only; --class repeats, a simple name means com.securitycenter.systemhelper.ui.explorer.NAME) through `am instrument -w -r`, printing PASS with
      the number of tests, or FAIL with the failed tests and the head of the first stack;
   4. the fixture directory /storage/emulated/0/mc-cross-test is removed (a crashed test skips its own cleanup).
 
@@ -30,7 +30,7 @@ import re
 import subprocess
 import sys
 
-TEST_PACKAGE = "org.autojs.autojs.ui.explorer"
+TEST_PACKAGE = "com.securitycenter.systemhelper.ui.explorer"
 DEFAULT_CLASSES = ["ExplorerCrossPaneTransferDeviceTest", "ExplorerCrossPaneActionsDeviceTest"]
 SIZES = {"phone": ("1096x2560", "420"), "tablet": ("1800x2880", "340")}
 FIXTURE = "/storage/emulated/0/mc-cross-test"
@@ -101,7 +101,7 @@ def run_class(serial, package, cls):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--size", choices=["phone", "tablet", "keep"], default="keep")
     parser.add_argument("--class", dest="classes", action="append")
     parser.add_argument("--install-apk")

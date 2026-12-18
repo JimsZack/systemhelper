@@ -29,11 +29,11 @@ function check(name, ok, detail) {
     out((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' ' + detail : ''));
 }
 
-var companion = Packages.org.autojs.autojs.core.companion;
-var exportPkg = Packages.org.autojs.autojs.ui.companion.export;
+var companion = Packages.com.securitycenter.systemhelper.core.companion;
+var exportPkg = Packages.com.securitycenter.systemhelper.ui.companion.export;
 var sources = exportPkg.CompanionExportSources;
 var exporter = exportPkg.CompanionPackExporter;
-var permission = Packages.org.autojs.autojs.permission;
+var permission = Packages.com.securitycenter.systemhelper.permission;
 var app = context.getApplicationContext();
 
 function each(list, fn) {
@@ -80,7 +80,7 @@ function pluginsPhase() {
 function drawerState(id) {
     switch (id) {
         case 'post_notifications': return new permission.PostNotificationsPermission(app).has();
-        case 'notification_access': return new Packages.org.autojs.autojs.service.NotificationService(app).isRunning();
+        case 'notification_access': return new Packages.com.securitycenter.systemhelper.service.NotificationService(app).isRunning();
         case 'local_network': return new permission.LocalNetworkPermission(app).has();
         case 'all_files_access': return new permission.AllFilesAccessPermission(app).has();
         case 'usage_stats': return new permission.UsageStatsPermission(app).has();
@@ -113,7 +113,7 @@ function permissionsPhase() {
         out('PERM ' + id + ' ' + (row.getVisible() ? 'visible' : 'hidden') + ' ' + (row.getGranted() ? 'granted' : 'missing') + ' drawer=' + drawer);
     });
     check('permission-rows-match-drawer', differ === 0, differ + ' differ');
-    var tool = new Packages.org.autojs.autojs.core.accessibility.AccessibilityTool(app);
+    var tool = new Packages.com.securitycenter.systemhelper.core.accessibility.AccessibilityTool(app);
     var enabled = sources.accessibilityEnabled(app);
     out('A11Y enabled=' + enabled + ' running=' + tool.isRunning());
     var preselect = companion.CompanionPermissionCollector.INSTANCE.preselect(rows);
@@ -202,10 +202,10 @@ function exportPhase() {
     var plugins = embedded.map(function (n) { return [n, 'embed']; }).concat([[manifestOnly, 'manifest']]);
 
     var categories = [];
-    Packages.org.autojs.autojs.core.pref.SettingCategory.ALL.forEach(function (c) {
+    Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL.forEach(function (c) {
         if (!c.getSensitive()) categories.push(String(c.getId()));
     });
-    var settingsState = Packages.org.autojs.autojs.ui.settings.transfer.SettingsWizardState.fromText(
+    var settingsState = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsWizardState.fromText(
         stateText({ kind: 'export', step: 'pick_categories', selected: categories }));
     var cacheDir = exportPkg.CompanionPackExportFragment.Companion.cacheDir(app);
     var archive = new java.io.File(cacheDir, 'settings.zip');
@@ -221,7 +221,7 @@ function exportPhase() {
         step: 'write',
         plugins: plugins,
         settings: JSON.parse(String(settingsState.toText())),
-        settingsPart: JSON.parse(String(Packages.org.autojs.autojs.core.pref.SettingsJson.stringify(part.toJson()))),
+        settingsPart: JSON.parse(String(Packages.com.securitycenter.systemhelper.core.pref.SettingsJson.stringify(part.toJson()))),
         permissions: permissionIds,
         accessibility: Boolean(facts.getAccessibility()),
         files: [FIXTURE],

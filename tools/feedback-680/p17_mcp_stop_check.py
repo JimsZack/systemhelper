@@ -62,9 +62,9 @@ let mainHandler = new android.os.Handler(android.os.Looper.getMainLooper());
 let PLUGIN = '%PLUGIN%';
 let DIR = '%DIR%';
 let McpServerTool = org.autojs.autojs.app.tool.McpServerTool;
-let Inspector = org.autojs.autojs.core.plugin.mcp.McpServerPluginInspector.INSTANCE;
-let Store = org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE;
-let Wake = org.autojs.autojs.core.plugin.center.PluginWakeManager.INSTANCE;
+let Inspector = com.securitycenter.systemhelper.core.plugin.mcp.McpServerPluginInspector.INSTANCE;
+let Store = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;
+let Wake = com.securitycenter.systemhelper.core.plugin.center.PluginWakeManager.INSTANCE;
 function onMain(fn) {
     let box = { done: false, value: null, error: null };
     mainHandler.post(new java.lang.Runnable({ run() {

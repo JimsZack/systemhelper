@@ -89,8 +89,8 @@ import sys
 import threading
 import time
 
-RUNNER = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
-TEST = "org.autojs.autojs.core.plugin.debug.DebugNodeLaunchDeviceTest"
+RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
+TEST = "com.securitycenter.systemhelper.core.plugin.debug.DebugNodeLaunchDeviceTest"
 METHODS = {
     "too_old": "anOlderPluginAnswersEngineUnavailableTooOld",
     "port": "aDebugLaunchAnnouncesItsPortAndEndsAfterTheFrontendReleasesIt",

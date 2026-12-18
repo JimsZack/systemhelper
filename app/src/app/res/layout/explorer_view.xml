@@ -19,7 +19,7 @@
             android:layout_height="33.5dp"
             android:orientation="horizontal">
 
-            <org.autojs.autojs.ui.explorer.ExplorerPathBar
+            <com.securitycenter.systemhelper.ui.explorer.ExplorerPathBar
                 android:id="@+id/explorer_path_bar"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
@@ -108,7 +108,7 @@
             android:textSize="12sp"
             android:visibility="gone" />
 
-        <org.autojs.autojs.ui.explorer.ExplorerProjectToolbar
+        <com.securitycenter.systemhelper.ui.explorer.ExplorerProjectToolbar
             android:id="@+id/project_toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

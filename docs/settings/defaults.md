@@ -293,14 +293,14 @@
 | `key_$_plugin_update_check_$_` | Boolean | 调用处字面量 (人工) | `isEnabled(packageName, defaultEnabled = true)` | `true` | core/plugin/center/PluginUpdateCheckStore.kt:12 |  |
 | `key_$_plugin_variant_priority_$_` | Json | 调用处字面量 | `SettingDefault.of(emptyList())` | `[]` | core/pref/keys/PluginCenterKeys.kt:428 |  |
 | `key_$_plugin_variant_priority_$_` | Json (JSON 数组) | 调用处字面量 (人工) | `Pref.getStringOrNull(key).orEmpty()` | `[]` | core/plugin/center/PluginVariantPriorityStore.kt:15 |  |
-| `org.autojs.autojs.ui.floating.CircularMenuWindow.position.x_percent` | Float | 调用处字面量 | `SettingDefault.of(0f)` | `0` | core/pref/keys/FloatingKeys.kt:24 |  |
-| `org.autojs.autojs.ui.floating.CircularMenuWindow.position.y_percent` | Float | 表达式 | `SettingDefault.of(1 - 0.618f)` | `(需人工核对)` | core/pref/keys/FloatingKeys.kt:29 |  |
-| `org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.x_percent` | Float | 调用处字面量 | `SettingDefault.of(-1f)` | `-1` | core/pref/keys/FloatingKeys.kt:35 |  |
-| `org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.y_percent` | Float | 调用处字面量 | `SettingDefault.of(-1f)` | `-1` | core/pref/keys/FloatingKeys.kt:40 |  |
-| `org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.dir_ascending` | Boolean | 调用处字面量 | `SettingDefault.of(true)` | `true` | core/pref/keys/ExplorerKeys.kt:137 |  |
-| `org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.dir_sort_type` | Int | 表达式 | `SettingDefault.of(0x10)` | `(需人工核对)` | core/pref/keys/ExplorerKeys.kt:131 |  |
-| `org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.file_ascending` | Boolean | 调用处字面量 | `SettingDefault.of(true)` | `true` | core/pref/keys/ExplorerKeys.kt:134 |  |
-| `org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.file_sort_type` | Int | 表达式 | `SettingDefault.of(0x10)` | `(需人工核对)` | core/pref/keys/ExplorerKeys.kt:128 |  |
+| `com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.x_percent` | Float | 调用处字面量 | `SettingDefault.of(0f)` | `0` | core/pref/keys/FloatingKeys.kt:24 |  |
+| `com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.y_percent` | Float | 表达式 | `SettingDefault.of(1 - 0.618f)` | `(需人工核对)` | core/pref/keys/FloatingKeys.kt:29 |  |
+| `com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.x_percent` | Float | 调用处字面量 | `SettingDefault.of(-1f)` | `-1` | core/pref/keys/FloatingKeys.kt:35 |  |
+| `com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.y_percent` | Float | 调用处字面量 | `SettingDefault.of(-1f)` | `-1` | core/pref/keys/FloatingKeys.kt:40 |  |
+| `com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.dir_ascending` | Boolean | 调用处字面量 | `SettingDefault.of(true)` | `true` | core/pref/keys/ExplorerKeys.kt:137 |  |
+| `com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.dir_sort_type` | Int | 表达式 | `SettingDefault.of(0x10)` | `(需人工核对)` | core/pref/keys/ExplorerKeys.kt:131 |  |
+| `com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.file_ascending` | Boolean | 调用处字面量 | `SettingDefault.of(true)` | `true` | core/pref/keys/ExplorerKeys.kt:134 |  |
+| `com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.file_sort_type` | Int | 表达式 | `SettingDefault.of(0x10)` | `(需人工核对)` | core/pref/keys/ExplorerKeys.kt:128 |  |
 | `r8_compiler_explicit_component` | String | 声明 | `SettingDefault.None` | `null` | core/pref/keys/DeveloperKeys.kt:76 |  |
 | `r8_compiler_explicit_enabled` | Boolean | 调用处字面量 | `SettingDefault.of(false)` | `false` | core/pref/keys/DeveloperKeys.kt:72 |  |
 | `three_stove_agent_script_root_configuration` | Json | 调用处字面量 | `SettingDefault.of(emptyMap())` | `{}` | core/pref/keys/ExtensibilityKeys.kt:41 |  |

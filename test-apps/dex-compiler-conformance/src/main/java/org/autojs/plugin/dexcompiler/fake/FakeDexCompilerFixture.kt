@@ -16,7 +16,7 @@ import org.autojs.plugin.dexcompiler.api.DexRuntimeLibraryIdentity
 import org.autojs.plugin.dexcompiler.api.DexRuntimeLibraryModel
 
 object FakeDexCompilerFixture {
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
     const val PROVIDER_ID = "autojs6-dex-compiler-fake"
     const val PROVIDER_VERSION = "fixture-1"
     const val MAX_PROGRAM_BYTES = 8L * 1024L * 1024L

@@ -1,4 +1,4 @@
-{"version":1,"generator":"AutoJs6","capturedAt":"2026-10-03T00:00:00+0800","root":{
+{"version":1,"generator":"SystemHelper","capturedAt":"2026-10-03T00:00:00+0800","root":{
 "packageName":"org.autojs.test.codegen.fixture","id":"list","fullId":"org.autojs.test.codegen.fixture:id/list","className":"androidx.recyclerview.widget.RecyclerView","scrollable":true,"rowCount":20,"childCount":20,
 "children":[
 {"packageName":"org.autojs.test.codegen.fixture","id":"row","fullId":"org.autojs.test.codegen.fixture:id/row","className":"android.widget.LinearLayout","indexInParent":0,"depth":1,"childCount":2,"children":[{"packageName":"org.autojs.test.codegen.fixture","id":"title","fullId":"org.autojs.test.codegen.fixture:id/title","className":"android.widget.TextView","text":"项目 1","indexInParent":0,"depth":2},{"packageName":"org.autojs.test.codegen.fixture","id":"delete","fullId":"org.autojs.test.codegen.fixture:id/delete","className":"android.widget.Button","text":"删除","clickable":true,"enabled":true,"indexInParent":1,"depth":2,"actionNames":["ACTION_CLICK"]}]},

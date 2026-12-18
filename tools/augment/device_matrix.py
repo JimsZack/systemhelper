@@ -46,7 +46,7 @@ sys.path.insert(0, str(ROOT / "tools/rhino"))
 import device_bench as db  # noqa: E402
 
 PACKAGE = db.PACKAGE
-TEST_PACKAGE = "org.autojs.autojs6.test"
+TEST_PACKAGE = "com.securitycenter.systemhelper.test"
 MARK = "AJ6MATRIX"
 ITEMS = ["layer", "eval", "surface", "bootstrap", "instrumented"]
 
@@ -62,8 +62,8 @@ KNOWN_SURFACE = [
 ]
 
 EXTRA_CLASSES = [
-    "org.autojs.autojs.runtime.api.modules.global.CoordinateScaleDeviceTest",
-    "org.autojs.autojs.runtime.api.modules.device.DevicePageSizeInstrumentationTest",
+    "com.securitycenter.systemhelper.runtime.api.modules.global.CoordinateScaleDeviceTest",
+    "com.securitycenter.systemhelper.runtime.api.modules.device.DevicePageSizeInstrumentationTest",
 ]
 
 
@@ -96,7 +96,7 @@ def run_js(serial, name, lines, wait=30):
     """Runs a small script and returns its console lines that carry MARK (without the mark)."""
     local = HERE / "__pycache__" / name
     local.parent.mkdir(exist_ok=True)
-    local.write_text("var pref = org.autojs.autojs.core.pref.Pref.INSTANCE;\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    local.write_text("var pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;\n" + "\n".join(lines) + "\n", encoding="utf-8")
     adb(serial, "shell", "mkdir", "-p", db.DEVICE_DIR, check=True)
     adb(serial, "push", str(local), f"{db.DEVICE_DIR}/{name}", check=True)
     out = []

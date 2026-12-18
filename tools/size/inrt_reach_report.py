@@ -8,7 +8,7 @@ A list entry is a package or a top-level class; `!entry` takes a package or clas
 tools/size/inrt-host-ui-cluster.txt).
 
 Referrers fall into three kinds: kept code (outside the list), other listed packages, and the generated ViewBinding
-classes `org.autojs.autojs6.databinding.*` (they follow the layouts, so they are not roots of the reachability, but they
+classes `com.securitycenter.systemhelper.databinding.*` (they follow the layouts, so they are not roots of the reachability, but they
 are real references while the layouts stay in main and are reported on their own).
 
 Report sections:
@@ -41,7 +41,7 @@ Kotlin 与 javac 输出目录) 与包名单 (tools/size/inrt-host-only-packages.
 
 名单条目可以是包或顶层类; `!条目` 把包或类从名单内的父包中排除 (P4.1, tools/size/inrt-host-ui-cluster.txt).
 
-引用方分三类: 保留代码 (名单外), 名单内的其他包, 生成的 ViewBinding 类 `org.autojs.autojs6.databinding.*` (随布局走,
+引用方分三类: 保留代码 (名单外), 名单内的其他包, 生成的 ViewBinding 类 `com.securitycenter.systemhelper.databinding.*` (随布局走,
 不作为可达性的起点, 但布局还在 main 时是真实引用, 单独列出).
 
 报告: 可达性 (research-03); (b) 每个包单独移走的引用数 (research-06 move_cost); 每组与整份名单的切割 (research-06
@@ -70,7 +70,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import inrt_gate_hints as hints  # noqa: E402
 
 PREFIX = "org.autojs.autojs."
-BINDING = "org.autojs.autojs6.databinding."
+BINDING = "com.securitycenter.systemhelper.databinding."
 KIB = 1024.0
 EDGE = re.compile(r"\s+(\S+)\s+->\s+(\S+)")
 
@@ -323,7 +323,7 @@ def render(report):
     lines = ["# inrt 宿主专用包可达性报告", "", "生成时间: %s; 来源: %s" % (report["generatedAt"], report["source"] or "-"), "",
              "名单分组: " + "; ".join("%s %d 个包" % (g, len(ps)) for g, ps in report["groups"].items()) + ". "
              "按顶层类统计, 类字节为 .class 文件大小 (只作比例). 引用方分 保留 (名单外), 名单内其他包, ViewBinding "
-             "(`org.autojs.autojs6.databinding.*`, 不作为可达性起点) 三类.", "",
+             "(`com.securitycenter.systemhelper.databinding.*`, 不作为可达性起点) 三类.", "",
              "## 可达性 (research-03 口径)", "",
              "- 顶层类 %d 个, 类字节 %.0f KiB; 名单内 %d 个, %.0f KiB (%.1f%%)" % (
                  reach["classes"], reach["bytes"] / KIB, reach["listedClasses"], reach["listedBytes"] / KIB, pct),

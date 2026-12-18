@@ -38,8 +38,8 @@ import uuid
 from device_sample_a import (adb, sh, package_state as installed_package_state, md5, install_files, parse_instrumentation,
                              failure_message, fetch_evidence, summarize)
 
-HOST = "org.autojs.autojs6"
-HOST_TEST = "org.autojs.autojs6.test"
+HOST = "com.securitycenter.systemhelper"
+HOST_TEST = "com.securitycenter.systemhelper.test"
 NODE = "io.github.supermonster003.autojs6.plugin.nodejs"
 BUN = "io.github.supermonster003.autojs6.plugin.bun.runtime"
 MAIL = "io.github.supermonster003.autojs6.plugin.three.stamp.mail"
@@ -48,7 +48,7 @@ STONE = "io.github.supermonster003.autojs6.plugin.threestoneai"
 STOVE = "io.github.supermonster003.autojs6.plugin.three.stove.agent"
 MACAW = "io.github.supermonster003.autojs6.plugin.three.macaw.speech"
 RUNNER = f"{HOST_TEST}/androidx.test.runner.AndroidJUnitRunner"
-ENGINE = "org.autojs.autojs.engine."
+ENGINE = "com.securitycenter.systemhelper.engine."
 EVIDENCE_DIR = f"/sdcard/Android/data/{HOST}/files"
 ROOT = Path(__file__).resolve().parents[2]
 MAIL_REPO = ROOT.parent / "AutoJs6-Plugin-Three-Stamp-Mail"

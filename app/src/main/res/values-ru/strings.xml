@@ -47,7 +47,7 @@
     <string name="default_value_working_directory">/Сценарии</string>
     <string name="description_ace_lsp_file_types_preference">LSP запускается только для файлов, имена которых заканчиваются одним из выбранных суффиксов. Значение по умолчанию восстанавливает набор суффиксов JavaScript, TypeScript, JSON, Auto.js и Node.js.</string>
     <string name="description_local_network_permission">Разрешить соединения с устройствами и службами локальной сети, включая VS Code и IDE JetBrains. Скрипты могут явно запрашивать это разрешение.</string>
-    <string name="description_screen_capture_sharing">Если включено (по умолчанию), все запрашивающие захват экрана в процессе AutoJs6 используют один сеанс захвата: скрипты Rhino, дочерние скрипты execScript, выполнения Node.js / Bun, веб-страницы с getDisplayMedia, резервный снимок экрана плагинов, таких как MCP Server, и запись экрана. Первый запрашивающий показывает системный диалог разрешения, последующие запрашивающие с совместимыми параметрами присоединяются без диалога, а сеанс освобождается сразу после выхода последнего участника.\n\nЗапрашивающий, чьи параметры не совпадают с текущим сеансом (явно указаны другая ориентация или размер либо используется поток кадров isAsync), создаёт собственный сеанс и снова показывает диалог разрешения. Система при этом останавливает текущий сеанс, и его участники повторно запрашивают захват экрана при следующем снимке. Одновременно может выполняться только одна запись экрана.\n\nЕсли выключено, каждый запрашивающий сам запрашивает разрешение и создаёт свой сеанс, как в 6.8.0 и ранее, и запрашивающие прерывают друг друга. Изменения применяются при следующем запросе и не затрагивают существующие сеансы.</string>
+    <string name="description_screen_capture_sharing">Если включено (по умолчанию), все запрашивающие захват экрана в процессе SystemHelper используют один сеанс захвата: скрипты Rhino, дочерние скрипты execScript, выполнения Node.js / Bun, веб-страницы с getDisplayMedia, резервный снимок экрана плагинов, таких как MCP Server, и запись экрана. Первый запрашивающий показывает системный диалог разрешения, последующие запрашивающие с совместимыми параметрами присоединяются без диалога, а сеанс освобождается сразу после выхода последнего участника.\n\nЗапрашивающий, чьи параметры не совпадают с текущим сеансом (явно указаны другая ориентация или размер либо используется поток кадров isAsync), создаёт собственный сеанс и снова показывает диалог разрешения. Система при этом останавливает текущий сеанс, и его участники повторно запрашивают захват экрана при следующем снимке. Одновременно может выполняться только одна запись экрана.\n\nЕсли выключено, каждый запрашивающий сам запрашивает разрешение и создаёт свой сеанс, как в 6.8.0 и ранее, и запрашивающие прерывают друг друга. Изменения применяются при следующем запросе и не затрагивают существующие сеансы.</string>
     <string name="description_stable_mode">Стабильный режим повышает стабильность при получении границ макета, но некоторые результаты могут быть проигнорированы.\nТребуется перезапуск службы доступности.</string>
     <string name="dialog_button_abandon">Отказаться</string>
     <string name="dialog_button_activate">Активировать</string>
@@ -92,8 +92,8 @@
     <string name="error_argument_name_for_class_name_and_member_func_name_cannot_be_nullish">Аргумент %1$s для %2$s#%3$s не может быть пустым</string>
     <string name="error_arguments_cannot_be_empty">Аргументы не могут быть пустыми</string>
     <string name="error_arguments_must_be_empty">Аргументы должны быть пустыми</string>
-    <string name="error_autojs6_version_must_not_be_lower_than_ver">Версия AutoJs6 не должна быть ниже %1$s</string>
-    <string name="error_autojs6_version_number_must_not_be_lower_than_num">Номер версии AutoJs6 не должен быть ниже %1$s</string>
+    <string name="error_autojs6_version_must_not_be_lower_than_ver">Версия SystemHelper не должна быть ниже %1$s</string>
+    <string name="error_autojs6_version_number_must_not_be_lower_than_num">Номер версии SystemHelper не должен быть ниже %1$s</string>
     <string name="error_both_bitmap_and_mat_are_null">И bitmap, и mat являются нулевыми</string>
     <string name="error_cannot_be_null">%s не может быть null</string>
     <string name="error_cannot_convert_value_into_a_script_runtime_path">Невозможно преобразовать %s в путь ScriptRuntime</string>
@@ -104,20 +104,20 @@
     <string name="error_colon_must_follow_a_valid_ip_address">Двоеточие должно следовать за действительным IP-адресом</string>
     <string name="error_compass_cannot_be_null">Компас не может быть нулевым</string>
     <string name="error_compose_duplicate_key">Узлы Compose с общим родителем должны иметь разные ключи.</string>
-    <string name="error_compose_host_too_old">Обновите AutoJs6 для использования плагина \"%1$s\".</string>
+    <string name="error_compose_host_too_old">Обновите SystemHelper для использования плагина \"%1$s\".</string>
     <string name="error_compose_internal">Произошла внутренняя ошибка 3-Block Compose.</string>
     <string name="error_compose_invalid_argument">Недопустимый аргумент 3-Block Compose.</string>
     <string name="error_compose_invalid_modifier">Недопустимый модификатор Compose.</string>
     <string name="error_compose_limit_exceeded">Превышено ограничение сеанса 3-Block Compose.</string>
     <string name="error_compose_node_detached">Узел Compose не подключён к этому сеансу.</string>
-    <string name="error_compose_permission_required">Разрешите AutoJs6 отображать плавающие окна, чтобы использовать плавающий интерфейс Compose.</string>
-    <string name="error_compose_plugin_incompatible">Плагин \"%1$s\" несовместим. Обновите AutoJs6 и плагин.</string>
+    <string name="error_compose_permission_required">Разрешите SystemHelper отображать плавающие окна, чтобы использовать плавающий интерфейс Compose.</string>
+    <string name="error_compose_plugin_incompatible">Плагин \"%1$s\" несовместим. Обновите SystemHelper и плагин.</string>
     <string name="error_compose_plugin_system_disabled">Плагин \"%1$s\" отключен в настройках Android. Включите его и повторите попытку.</string>
     <string name="error_compose_render_failed">Ошибка выполнения функции отрисовки Compose.</string>
     <string name="error_compose_renderer_failed">Ошибка средства отрисовки 3-Block Compose.</string>
     <string name="error_compose_scope_mismatch">Этот модификатор Compose нельзя использовать в данном родительском макете.</string>
     <string name="error_compose_session_closed">Сеанс 3-Block Compose закрыт.</string>
-    <string name="error_compose_shared_dependencies">Зависимости AutoJs6 и плагина \"%1$s\" не совпадают. Обновите оба до совместимых версий.</string>
+    <string name="error_compose_shared_dependencies">Зависимости SystemHelper и плагина \"%1$s\" не совпадают. Обновите оба до совместимых версий.</string>
     <string name="error_compose_ui_mode_required">Для отображения 3-Block Compose требуется режим UI. Добавьте \"ui\"; в начало скрипта.</string>
     <string name="error_compose_unknown_component">Неизвестный компонент Compose.</string>
     <string name="error_compose_unknown_prop">Неизвестное свойство Compose.</string>
@@ -131,7 +131,7 @@
     <string name="error_email_taken">Электронная почта занята</string>
     <string name="error_embedded_paddle_ocr_onnx_runtime_libraries_missing">Во встроенном Paddle OCR (ONNX Runtime) отсутствуют нативные библиотеки: %1$s. Повторите упаковку, включив Paddle OCR.</string>
     <string name="error_empty_shell_command">Команда пуста</string>
-    <string name="error_enable_server">Не удается включить сервер AutoJs6: %s</string>
+    <string name="error_enable_server">Не удается включить сервер SystemHelper: %s</string>
     <string name="error_epub_plugin_unavailable">Плагин 3-Folio EPUB недоступен. Установите, включите или обновите его в Центре плагинов и повторите попытку.</string>
     <string name="error_excessive_height_for_template_n_region">Чрезмерная высота: шаблон [%1$d] > регион [%2$d]</string>
     <string name="error_excessive_width_for_template_n_region">Чрезмерная ширина: шаблон [%1$d] > регион [%2$d]</string>
@@ -176,7 +176,7 @@
     <string name="error_local_network_permission_hint">Разрешение доступа к локальной сети отключено. Если адрес находится в локальной сети, разрешите доступ к устройствам поблизости в настройках приложения или вызовите runtime.requestPermissions([\"access_local_network\"]), предоставьте разрешение и повторите попытку. Также проверьте адрес, сервер и межсетевой экран.</string>
     <string name="error_local_network_permission_required">Предоставьте разрешение доступа к локальной сети перед запуском LAN-сервера.</string>
     <string name="error_max_listeners_exceeded">Превышено максимальное количество слушателей: %d</string>
-    <string name="error_may_not_have_root_access_to_run_auto_file">AutoJs6 может не иметь root-доступа для запуска файла \"auto\"</string>
+    <string name="error_may_not_have_root_access_to_run_auto_file">SystemHelper может не иметь root-доступа для запуска файла \"auto\"</string>
     <string name="error_memory_script_heap_dump_not_allowed">В release-сборках скрипты не могут экспортировать дамп кучи, пока не включен параметр \"Разрешить скриптам экспорт hprof\" в Параметры разработчика > Диагностика памяти</string>
     <string name="error_method_called_with_null_argument" formatted="false">%s() вызвана с нулевым аргументом: %s</string>
     <string name="error_method_only_accepts_a_number_of_arguments_in_the_range_n_to_m">Метод принимает только количество аргументов в диапазоне [%1$d..%2$d]</string>
@@ -203,11 +203,11 @@
     <string name="error_no_such_selector_method" formatted="false">Нет такого метода селектора %s(%s: %s)</string>
     <string name="error_no_usage_stats_permission">Нет разрешения \"статистика использования\"</string>
     <string name="error_no_write_settings_permission">Нет разрешения \"запись настроек\"</string>
-    <string name="error_node_runtime_plugin_debug_launch_unsupported">Установленная версия AutoJs6 Node.js Runtime устарела и не поддерживает запуск скриптов в режиме отладки. Обновите её в Центре плагинов и повторите попытку.</string>
+    <string name="error_node_runtime_plugin_debug_launch_unsupported">Установленная версия SystemHelper Node.js Runtime устарела и не поддерживает запуск скриптов в режиме отладки. Обновите её в Центре плагинов и повторите попытку.</string>
     <string name="error_notification_listener_service_not_declared">Это приложение не объявляет службу прослушивания уведомлений: при упаковке пункт \"Служба прослушивания уведомлений\" в разделе \"Системные службы\" не был отмечен. Отметьте его на странице \"Сборка APK\" и упакуйте приложение заново.</string>
-    <string name="error_official_plugin_missing">Отсутствует зависимый плагин: %1$s. Найдите и установите связанный официальный плагин онлайн в \"Центре плагинов\" AutoJs6</string>
+    <string name="error_official_plugin_missing">Отсутствует зависимый плагин: %1$s. Найдите и установите связанный официальный плагин онлайн в \"Центре плагинов\" SystemHelper</string>
     <string name="error_opencv_plugin_native_load_failed">Не удалось загрузить среду выполнения плагина OpenCV (%1$s): %2$s</string>
-    <string name="error_packaged_app_unavailable">%1$s: доступно только в AutoJs6, но не в упакованных приложениях.</string>
+    <string name="error_packaged_app_unavailable">%1$s: доступно только в SystemHelper, но не в упакованных приложениях.</string>
     <string name="error_pick_argument_count">%1$s принимает от %2$d до %3$d аргументов, получено %4$d</string>
     <string name="error_pick_argument_type">%1$s: аргумент \"%2$s\" должен иметь тип %3$s, получено %4$s</string>
     <string name="error_pick_argument_value">%1$s: аргумент \"%2$s\" не может быть %3$s (%4$s)</string>
@@ -245,7 +245,7 @@
     <string name="error_shizuku_is_not_installed">Shizuku не установлен</string>
     <string name="error_shizuku_service_may_be_not_running">Служба Shizuku может быть не запущена</string>
     <string name="error_shizuku_version_is_not_supported">Версия Shizuku не поддерживается</string>
-    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">Указанный номер версии AutoJs6 должен быть больше 461</string>
+    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">Указанный номер версии SystemHelper должен быть больше 461</string>
     <string name="error_the_transformer_for_required_property_cannot_return_nullish">Преобразователь для требуемого свойства \"%1$s\" не может возвращать пустое значение</string>
     <string name="error_thread_is_not_alive">Нить не жива</string>
     <string name="error_timeout_while_querying_plugin_info">Тайм-аут при запросе информации о плагине %1$s.</string>
@@ -301,11 +301,11 @@
     <string name="format_debug_bar_title"><![CDATA[Отладка [ %s ]]]></string>
     <string name="format_editor_info" formatted="false">Заголовки: %d\nСтроки: %d\nРазмер: %s</string>
     <string name="format_file_downloaded" formatted="true">Файл загружен на %s</string>
-    <string name="go_to_accessibility_settings"><![CDATA[[Перейти к] Настройки -> Службы доступности -> AutoJs6 [Включить]]]></string>
+    <string name="go_to_accessibility_settings"><![CDATA[[Перейти к] Настройки -> Службы доступности -> SystemHelper [Включить]]]></string>
     <string name="hint_ocr_default_engine_and_switching">Автовыбор OCR проверяет включенные плагины в порядке ML Kit OCR, Paddle OCR, Rapid OCR. Укажите движок через ocr.mode или ocr.tap(), либо присвойте ocr.mode значение auto для возврата к автовыбору.</string>
-    <string name="hint_opencv_plugin_host_abi_translated">AutoJs6 работает как транслируемый процесс %1$s, тогда как нативный ABI этого устройства - %2$s. Установите пакет AutoJs6 для %2$s, затем удалите плагин OpenCV и установите его заново из Центра плагинов.</string>
+    <string name="hint_opencv_plugin_host_abi_translated">SystemHelper работает как транслируемый процесс %1$s, тогда как нативный ABI этого устройства - %2$s. Установите пакет SystemHelper для %2$s, затем удалите плагин OpenCV и установите его заново из Центра плагинов.</string>
     <string name="hint_opencv_plugin_lacks_process_abi">В плагине OpenCV нет среды выполнения для ABI процесса %1$s, поэтому была опробована среда выполнения %2$s. Удалите плагин OpenCV и установите его заново из Центра плагинов (будет загружен пакет %1$s) или установите пакет плагина OpenCV, содержащий %1$s (например, пакет universal).</string>
-    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">Текущий плагин требует более новой версии хост-среды AutoJs6 (требуемый versionCode: %1$d, текущий versionCode: %2$d). Необходимо обновить AutoJs6.</string>
+    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">Текущий плагин требует более новой версии хост-среды SystemHelper (требуемый versionCode: %1$d, текущий versionCode: %2$d). Необходимо обновить SystemHelper.</string>
     <string name="image_editor_brightness">Яркость</string>
     <string name="image_editor_brush">Кисть</string>
     <string name="image_editor_brush_width">Толщина кисти</string>
@@ -329,7 +329,7 @@
     <string name="plugin_local_network_denied">Не разрешено. Нажмите, чтобы выдать разрешение плагину.</string>
     <string name="plugin_local_network_enable_explanation">Чтобы включить %1$s на Android 17 и новее, разрешите этому плагину доступ к устройствам поблизости. Без разрешения переключатель остается выключенным. Автозапуск не запрашивает разрешение.</string>
     <string name="plugin_local_network_granted">Разрешено. Нажмите, чтобы управлять разрешением плагина.</string>
-    <string name="plugin_storage_access_explanation">%1$s читает и записывает файлы от своего имени, поэтому разрешения AutoJs6 на него не распространяются. Разрешите доступ ко всем файлам на следующей странице (на Android 10 и ниже - Хранилище), затем запустите скрипт снова.</string>
+    <string name="plugin_storage_access_explanation">%1$s читает и записывает файлы от своего имени, поэтому разрешения SystemHelper на него не распространяются. Разрешите доступ ко всем файлам на следующей странице (на Android 10 и ниже - Хранилище), затем запустите скрипт снова.</string>
     <string name="prompt_restart_is_needed_for_docs_source_switch">Для применения новых настроек требуется перезапуск приложения</string>
     <string name="prompt_restart_may_be_needed_for_language_switch">Перезапуск приложения может потребоваться для того, чтобы язык применялся как положено</string>
     <string name="screen_capturer_foreground_notification_channel_name">Служба захвата экрана на переднем плане</string>
@@ -367,9 +367,9 @@
     <string name="settings_transfer_category_timed_task">@string/text_timed_task</string>
     <string name="settings_transfer_category_updates">@string/text_updates</string>
     <string name="settings_transfer_category_wizards">Профили мастеров настройки</string>
-    <string name="summary_all_files_access">Позволяет AutoJs6 получать доступ ко всем файлам, включая файлы на внешнем хранилище</string>
+    <string name="summary_all_files_access">Позволяет SystemHelper получать доступ ко всем файлам, включая файлы на внешнем хранилище</string>
     <string name="summary_all_files_access_inrt">Разрешить приложению доступ ко всем файлам, включая внешнее хранилище</string>
-    <string name="summary_display_over_other_apps">Позволяет AutoJs6 отображать контент поверх других приложений</string>
+    <string name="summary_display_over_other_apps">Позволяет SystemHelper отображать контент поверх других приложений</string>
     <string name="summary_display_over_other_apps_inrt">Разрешить приложению отображать контент поверх других приложений</string>
     <string name="summary_enable_a11y_service_with_root_access">Автоматическое включение службы доступности с корневым доступом при необходимости</string>
     <string name="summary_foreground_service_inrt">Служба на переднем плане позволяет более стабильно поддерживать работу приложения и скриптов в фоновом режиме</string>
@@ -393,14 +393,14 @@
     <string name="text_background_color_inverse">Автоматически (инверсия)</string>
     <string name="text_background_color_light">Светлый</string>
     <string name="summary_plugin_visibility_shown">Этот плагин отображается в списке Центра плагинов</string>
-    <string name="summary_post_notifications_permission">Позволяет AutoJs6 создавать и отправлять уведомления</string>
+    <string name="summary_post_notifications_permission">Позволяет SystemHelper создавать и отправлять уведомления</string>
     <string name="summary_post_notifications_permission_inrt">Разрешить приложению создавать и отправлять уведомления</string>
     <string name="summary_screen_capture_sharing">Скрипты и движки используют один сеанс захвата экрана, разрешение запрашивается один раз</string>
     <string name="summary_stable_mode">Более стабильный анализ макета, но худшая совместимость кода (требуется перезапуск службы доступности)</string>
-    <string name="text_a11y_companion_channel_description">Оповещает, когда служба специальных возможностей плагина, следующего за AutoJs6, остановлена и AutoJs6 не может автоматически восстановить службу</string>
+    <string name="text_a11y_companion_channel_description">Оповещает, когда служба специальных возможностей плагина, следующего за SystemHelper, остановлена и SystemHelper не может автоматически восстановить службу</string>
     <string name="text_a11y_companion_channel_name">Службы специальных возможностей плагинов</string>
     <string name="text_a11y_companion_stopped_content">Нажмите, чтобы открыть плагин и восстановить службу</string>
-    <string name="text_a11y_companion_stopped_detail">%1$s был принудительно остановлен или его процесс завершен, поэтому служба специальных возможностей остановлена. AutoJs6 не может автоматически восстановить службу с помощью доступа Root, \"Изменение защищенных настроек\" или Shizuku. Нажмите, чтобы открыть плагин: он восстановит службу или подскажет, какой доступ ему нужен.</string>
+    <string name="text_a11y_companion_stopped_detail">%1$s был принудительно остановлен или его процесс завершен, поэтому служба специальных возможностей остановлена. SystemHelper не может автоматически восстановить службу с помощью доступа Root, \"Изменение защищенных настроек\" или Shizuku. Нажмите, чтобы открыть плагин: он восстановит службу или подскажет, какой доступ ему нужен.</string>
     <string name="text_a11y_companion_stopped_title">Служба специальных возможностей %1$s остановлена</string>
     <string name="text_a11y_service">Служба доступности</string>
     <string name="text_a11y_service_description">Требуется для автоматической работы сценария (щелчок, длительное нажатие, скольжение и т.д.).</string>
@@ -429,7 +429,7 @@
     <string name="text_apk_builder">APK Builder</string>
     <string name="text_apk_builder_plugin_unavailable">APK Builder недоступен</string>
     <string name="text_app_and_device_info">Информация о приложении и устройстве</string>
-    <string name="text_app_crashed">AutoJs6 аварийно завершил работу</string>
+    <string name="text_app_crashed">SystemHelper аварийно завершил работу</string>
     <string name="text_app_name_alipay">Alipay</string>
     <string name="text_app_name_amap">Amap</string>
     <string name="text_app_name_baidumap">BaiduMap</string>
@@ -745,8 +745,8 @@
     <string name="text_loading_a_fallback_solution_with_dots" tools:ignore="TypographyEllipsis">Пробуем запасное решение...</string>
     <string name="text_loading_completed">Загрузка завершена</string>
     <string name="text_local_network_permission">Разрешение доступа к локальной сети</string>
-    <string name="text_local_network_permission_revoke">Android не позволяет приложению сразу отключить выданное разрешение. AutoJs6 может отказаться от доступа к локальной сети при выходе, при этом запущенные скрипты остановятся. Также можно отключить доступ к устройствам поблизости в разрешениях приложения в системных настройках.</string>
-    <string name="text_local_network_permission_revoke_exiting">AutoJs6 скоро закроется, чтобы отказаться от доступа к локальной сети</string>
+    <string name="text_local_network_permission_revoke">Android не позволяет приложению сразу отключить выданное разрешение. SystemHelper может отказаться от доступа к локальной сети при выходе, при этом запущенные скрипты остановятся. Также можно отключить доступ к устройствам поблизости в разрешениях приложения в системных настройках.</string>
+    <string name="text_local_network_permission_revoke_exiting">SystemHelper скоро закроется, чтобы отказаться от доступа к локальной сети</string>
     <string name="text_local_network_permission_settings">Доступ к локальной сети запрещен. Разрешите доступ к устройствам поблизости в разрешениях приложения, затем вернитесь и повторите попытку.</string>
     <string name="text_location_estimated">приблизительно</string>
     <string name="text_location_from_time_zone">По часовому поясу (%1$s)</string>
@@ -765,7 +765,7 @@
     <string name="text_memory_leakcanary_not_analyzing">LeakCanary отслеживает удерживаемые объекты (%1$d), но автоматический дамп кучи отключен; для анализа нажмите \"Dump Heap Now\" в приложении Leaks</string>
     <string name="text_memory_leakcanary_off">LeakCanary отключен</string>
     <string name="text_memory_runtime_not_reclaimed">Среда выполнения скрипта %1$s не освобождена после его завершения, см. %2$s</string>
-    <string name="text_memory_runtime_not_reclaimed_packaged_app">Среда выполнения скрипта %1$s не освобождена после его завершения, запустите тот же скрипт в AutoJs6, чтобы посмотреть диагностику памяти</string>
+    <string name="text_memory_runtime_not_reclaimed_packaged_app">Среда выполнения скрипта %1$s не освобождена после его завершения, запустите тот же скрипт в SystemHelper, чтобы посмотреть диагностику памяти</string>
     <string name="text_min_version">Минимальная версия</string>
     <string name="text_min_version_of_jetbrains_plugin">Минимальная версия плагина JetBrains</string>
     <string name="text_min_version_of_vscode_vsc_ext">Минимальная версия расширения VSCode</string>
@@ -790,7 +790,7 @@
     <string name="text_node_audio_recording">Скрипт записывает звук</string>
     <string name="text_node_audio_recording_channel">Запись звука скрипта</string>
     <string name="text_node_workspace_write_back_skipped">Эти файлы были изменены вне скрипта во время его выполнения и не были перезаписаны: %1$s</string>
-    <string name="text_nodejs_runtime_required_for_packaged_app">Установите или обновите AutoJs6 Node.js Runtime, затем запустите приложение снова.</string>
+    <string name="text_nodejs_runtime_required_for_packaged_app">Установите или обновите SystemHelper Node.js Runtime, затем запустите приложение снова.</string>
     <string name="text_none">Нет</string>
     <string name="text_not_granted">Не предоставлено</string>
     <string name="text_not_running">Не запущено</string>
@@ -809,7 +809,7 @@
     <string name="text_override_extended">%1$s (-%2$d / +%3$d дн.)</string>
     <string name="text_override_range_once">%1$s (только %2$d)</string>
     <string name="text_package_name">Имя пакета</string>
-    <string name="text_packaged_app_alternative_apk_builder">Соберите APK в AutoJs6.</string>
+    <string name="text_packaged_app_alternative_apk_builder">Соберите APK в SystemHelper.</string>
     <string name="text_packaged_app_alternative_r8_compiler">Поместите jar в проект и загрузите его через runtime.loadJar: jar-файлы проекта преобразуются в DEX при упаковке приложения.</string>
     <string name="text_packaged_app_alternative_typescript_compilation">Компилируйте TypeScript при упаковке: TypeScript проекта компилируется в JavaScript при упаковке приложения.</string>
     <string name="text_packaged_app_alternative_zxing">Чтобы использовать ZXing, поместите его основной jar (com.google.zxing:core) в проект и загрузите его через runtime.loadJar: jar-файлы проекта преобразуются в DEX при упаковке приложения.</string>
@@ -863,7 +863,7 @@
     <string name="text_plugin_variant_priority_title_with_plugin">Приоритет %1$s</string>
     <string name="text_pointer_location_toggle_failed_with_hint">Переключение \"Расположение указателя\" не удалось.\nТребуется корневой доступ.</string>
     <string name="text_post_notifications_permission">Отправка уведомлений</string>
-    <string name="text_post_notifications_permission_rationale">Чтобы обеспечить корректную работу фоновых служб переднего плана AutoJs6 и возможность публикации уведомлений скриптами, AutoJs6 необходимо предоставить разрешение \"публикации уведомлений\".</string>
+    <string name="text_post_notifications_permission_rationale">Чтобы обеспечить корректную работу фоновых служб переднего плана SystemHelper и возможность публикации уведомлений скриптами, SystemHelper необходимо предоставить разрешение \"публикации уведомлений\".</string>
     <string name="text_prepare_completed">Подготовка завершена</string>
     <string name="text_preparing_assets_dir">Подготовка каталога assets</string>
     <string name="text_preparing_build_config">Подготовка конфигурации сборки</string>

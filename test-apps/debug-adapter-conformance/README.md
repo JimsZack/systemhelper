@@ -14,7 +14,7 @@ One service per scenario, selected by the `org.autojs.plugin.debug.adapter.fake.
 | `wrong-contract-version` | `WrongContractVersionDebugAdapterService` | `:debug_adapter` | `debugAdapterContractVersion` is one above the newest version the host supports; `openServer` throws `IllegalStateException("unsupported_contract: ...")` if a host calls it anyway |
 | `death` | `DeathDebugAdapterService` | `:debug_adapter_mortal` | Reports `running`, then kills its own process 400 ms later while the host still holds the session; no `stopped` callback ever arrives |
 
-The fixture serves one session at a time (`already_open` otherwise), validates the config bundle's contract version and ports (`invalid_config`, the DAP and relay ports must differ), and refuses callers whose UID does not belong to the `org.autojs.autojs6` package. It does not compare signatures, because the host under test may carry its release signer while this fixture keeps the default debug key.
+The fixture serves one session at a time (`already_open` otherwise), validates the config bundle's contract version and ports (`invalid_config`, the DAP and relay ports must differ), and refuses callers whose UID does not belong to the `com.securitycenter.systemhelper` package. It does not compare signatures, because the host under test may carry its release signer while this fixture keeps the default debug key.
 
 ## Control frames
 
@@ -52,7 +52,7 @@ Every status bundle also carries what the session observed:
 `app/src/androidTestApp/java/org/autojs/autojs/core/plugin/debug/DebugAdapterAndroidConformanceTest.kt` binds each component directly (the strict `DebugAdapterPluginHost` pins the production package and must keep the fixture invisible) and drives the real `DebugAdapterSessionController`, the `DebugHostBroker` and the debug core: a round trip launch -> breakpoint -> stopped -> variables -> continue -> exited, an fd-argument call, a data breakpoint round trip (`breakpoints.dataInfo`, `breakpoints.setData`, a stop with reason `data_breakpoint`), the wrong contract version and the plugin death with its rebind. It is opt-in:
 
 ```
-adb shell am instrument -w -r -e class org.autojs.autojs.core.plugin.debug.DebugAdapterAndroidConformanceTest \
+adb shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.debug.DebugAdapterAndroidConformanceTest \
     -e autojs.debugAdapter.conformance.enabled true \
     org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```

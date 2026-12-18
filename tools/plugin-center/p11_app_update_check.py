@@ -3,7 +3,7 @@ override (red line 13), on a temporary AVD.
 
 Usage: py -3.12 -I -u tools/plugin-center/p11_app_update_check.py -s SERIAL --work DIR COMMAND [options]
 
-  make-fake --out FILE    an APK named like the host (org.autojs.autojs6, versionCode 999999) signed with the debug keystore of
+  make-fake --out FILE    an APK named like the host (com.securitycenter.systemhelper, versionCode 999999) signed with the debug keystore of
                           the SDK, so its certificate differs from the host's
   serve NAME=APK ...      local HTTP/1.1 server for the device (adb reverse), one JSON line per request in WORK/server.log. It
                           answers /version.properties and /repos/p11/autojs6/releases/latest from WORK/config.json (re-read on
@@ -72,8 +72,8 @@ POSITIVE = 'md_buttonDefaultPositive'
 NEGATIVE = 'md_buttonDefaultNegative'
 
 OPEN_ABOUT_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var About = ctx.getClassLoader().loadClass('org.autojs.autojs.ui.settings.AboutActivity');
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
+var About = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.ui.settings.AboutActivity');
 function about() {
     var a = runtime.app.getCurrentActivity();
     return a != null && a.getClass() == About ? a : null;
@@ -97,12 +97,12 @@ sleep(500);
 """
 
 SAVE_JS = OPEN_ABOUT_JS + """
-var Updates = org.autojs.autojs.network.update.AppUpdates.INSTANCE;
+var Updates = com.securitycenter.systemhelper.network.update.AppUpdates.INSTANCE;
 var state = Updates.downloader(ctx).restore();
 if (state.getClass().getSimpleName() != 'Downloaded') throw new Error('No downloaded package: ' + state);
 for (var n = 0; n < 2; n++) {
     act.runOnUiThread(new java.lang.Runnable({ run: function () {
-        org.autojs.autojs.network.update.AppUpdateUi.INSTANCE.saveToDownload(act, state.getTarget(), state.getKey());
+        com.securitycenter.systemhelper.network.update.AppUpdateUi.INSTANCE.saveToDownload(act, state.getTarget(), state.getKey());
     } }));
     sleep(4000);
 }
@@ -111,15 +111,15 @@ for (var n = 0; n < 2; n++) {
 
 CHECK_DIALOG_JS = OPEN_ABOUT_JS + """
 act.runOnUiThread(new java.lang.Runnable({ run: function () {
-    new org.autojs.autojs.network.UpdateChecker.Builder(act)
-        .setPromptMode(org.autojs.autojs.network.UpdateChecker.PromptMode.DIALOG)
+    new com.securitycenter.systemhelper.network.UpdateChecker.Builder(act)
+        .setPromptMode(com.securitycenter.systemhelper.network.UpdateChecker.PromptMode.DIALOG)
         .setGitHubMainBranch('master').build().checkNow();
 } }));
 sleep(500);
 """
 
 PROBE_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var act = null;
 for (var i = 0; i < 50 && act == null; i++) {
     var a = runtime.app.getCurrentActivity();

@@ -82,7 +82,7 @@
   },
   "instrumentation": {
     "runner": "androidx.test.runner.AndroidJUnitRunner",
-    "class": "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR2AndroidTest",
+    "class": "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR2AndroidTest",
     "method": "productionHostUsesRemoteBinderOwnsPfdAndReopensAfterIdempotentClose",
     "singleMethodOnly": true,
     "passedTests": 1

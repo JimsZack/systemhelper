@@ -112,7 +112,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -148,7 +148,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{13d312f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{13d312f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -262,7 +262,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "AutoJs6-SDK37-WebView-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -298,7 +298,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{28ae6d8 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{28ae6d8 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -412,7 +412,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36 AutoJs6-SDK37-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -454,7 +454,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{b8b7271 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{b8b7271 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -568,7 +568,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -610,7 +610,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{2935172 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{2935172 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -806,7 +806,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{ab416a0 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{ab416a0 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1006,7 +1006,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{fb5770 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{fb5770 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1124,7 +1124,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -1160,7 +1160,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{ecfa172 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{ecfa172 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1282,7 +1282,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "AutoJs6-SDK37-WebView-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -1324,7 +1324,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{8bc6a6b u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{8bc6a6b u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1438,7 +1438,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36 AutoJs6-SDK37-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -1480,7 +1480,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{e73eff2 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{e73eff2 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1594,7 +1594,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -1636,7 +1636,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{665947e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{665947e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1832,7 +1832,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{53272a7 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{53272a7 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2032,7 +2032,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{c6cf5e8 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{c6cf5e8 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2150,7 +2150,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -2186,7 +2186,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{e1a6e20 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{e1a6e20 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2308,7 +2308,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "AutoJs6-SDK37-WebView-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -2350,7 +2350,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{3964cc1 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{3964cc1 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2464,7 +2464,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36 AutoJs6-SDK37-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -2506,7 +2506,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{36d23b8 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{36d23b8 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2620,7 +2620,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -2656,7 +2656,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{52a82ca u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{52a82ca u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2852,7 +2852,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{589b1f4 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{589b1f4 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -3060,7 +3060,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{7b42f79 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{7b42f79 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -3186,7 +3186,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -3228,7 +3228,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{8f30b4b u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{8f30b4b u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -3350,7 +3350,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "AutoJs6-SDK37-WebView-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -3386,7 +3386,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{e6429ab u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{e6429ab u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -3500,7 +3500,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36 AutoJs6-SDK37-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -3542,7 +3542,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{7aebcd2 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{7aebcd2 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -3656,7 +3656,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -3698,7 +3698,7 @@
         ],
         "errors": [],
         "anchorNavigation": "#details",
-        "focusedWindow": "mCurrentFocus=Window{d80db29 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}",
+        "focusedWindow": "mCurrentFocus=Window{d80db29 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -3894,7 +3894,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{e6586f8 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{e6586f8 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -4094,7 +4094,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{7cd0298 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{7cd0298 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -5302,7 +5302,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "AutoJs6-SDK37-WebView-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -5838,7 +5838,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -5941,7 +5941,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36 AutoJs6-SDK37-Probe/1.0",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -6030,7 +6030,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 17; sdk_gphone16k_x86_64 Build/CE2A.260420.019; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {
@@ -6187,7 +6187,7 @@
           "complete": true,
           "defaultUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
           "settingsUa": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36",
-          "viewClass": "org.autojs.autojs.core.ui.widget.JsWebView",
+          "viewClass": "com.securitycenter.systemhelper.core.ui.widget.JsWebView",
           "ok": true
         },
         "dom": {

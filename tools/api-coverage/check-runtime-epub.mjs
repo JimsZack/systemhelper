@@ -27,7 +27,7 @@ for (const method of hostExports().functions('epub')) {
 assert.equal(count, 20);
 assert(epub.EpubError('test', 'NOT_EPUB') instanceof epub.EpubError);
 assert(source.includes('for(const id of epubClients)closeEpub(id)'));
-const host = read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine/RuntimeEpubBridge.kt'));
+const host = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeEpubBridge.kt'));
 for (const method of ['getCapabilities', 'openBook', 'openReader']) assert(host.includes('EpubPluginHost.' + method));
 assert(host.includes('EpubBookOperations') && host.includes('scope.cancel()'));
 const contract = read(resolve(root, 'plugin-api/epub-api/src/main/java/org/autojs/plugin/epub/api/EpubActions.kt'));
@@ -43,6 +43,6 @@ assert(reader?.includes('android:permission="' + literal('PACKAGED_PERMISSION') 
 assert(reader.includes('android:name="' + literal('PACKAGED_READER_ACTIVITY_ACTION') + '"'));
 const guard = read(resolve(plugin, 'app/src/main/java/io/github/supermonster003/autojs6/plugin/three/folio/epub/service/CallerGuard.kt'));
 assert(guard.includes('ownerUid != null && uid != ownerUid'));
-const preparer = read(resolve(root, 'app/src/main/java/org/autojs/autojs/apkbuilder/template/RemoteApkBuildRequestPreparer.kt'));
+const preparer = read(resolve(root, 'app/src/app/java/com/securitycenter/systemhelper/apkbuilder/template/RemoteApkBuildRequestPreparer.kt'));
 assert.equal(preparer.split('EpubActions.PACKAGED_PERMISSION').length - 1, 2);
 console.log(JSON.stringify({rhinoEpubMethods: count, nodeBunWorker: true, sharedPlugin: true, packagedServiceAndReader: true}));

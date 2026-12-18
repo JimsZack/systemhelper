@@ -1,6 +1,6 @@
 """Device check of the spreadsheet previewer of the file manager (3-Tally Sheet roadmap P1.5, D40 / D51).
 
-Usage: py -3.12 -I tools/xlsx/device_explorer_sheet_check.py SERIAL [--package org.autojs.autojs6]
+Usage: py -3.12 -I tools/xlsx/device_explorer_sheet_check.py SERIAL [--package com.securitycenter.systemhelper]
        [--plugin-apk APK] [--values values] [--shots DIR] [--plugin-center [--requires-host 6641]] [--skip-explorer]
 
 Preconditions: a debug build of AutoJs6 (run-as reads the working directory) with all files access granted, the welcome
@@ -343,7 +343,7 @@ def check_plugin_center(serial, package, values, shots, requires):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--plugin-apk")
     parser.add_argument("--values", default="values")
     parser.add_argument("--shots")

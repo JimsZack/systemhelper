@@ -6,7 +6,7 @@
   zh-CN: 跟随多栏显示设置的列表的浮动条 (docs/multi-column/ROADMAP.md T9, MultiColumnBar): 显示模式 (仅在页面可以分栏时显示), 当前模式在
   当前方向的数字与分档滑块, 以及打开 "多栏显示" 对话框的按钮. 位置与配色在代码中设置.
 -->
-<org.autojs.autojs.ui.widget.MultiColumnBarLayout
+<com.securitycenter.systemhelper.ui.widget.MultiColumnBarLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/multi_column_bar"
@@ -117,4 +117,4 @@
         android:layout_height="40dp"
         android:mirrorForRtl="true" />
 
-</org.autojs.autojs.ui.widget.MultiColumnBarLayout>
+</com.securitycenter.systemhelper.ui.widget.MultiColumnBarLayout>

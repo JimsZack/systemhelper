@@ -17,7 +17,7 @@
             android:layout_height="wrap_content"
             app:theme="@style/AppTheme.AppBarOverlay">
 
-            <org.autojs.autojs.theme.widget.ThemeColorToolbar
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
                 android:id="@+id/toolbar"
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
@@ -165,7 +165,7 @@
                             android:layout_width="91dp"
                             android:layout_height="91dp"
                             android:layout_margin="12dp"
-                            android:src="@drawable/autojs6_material"
+                            android:src="@mipmap/ic_launcher"
                             tools:ignore="ContentDescription,ImageContrastCheck" />
 
                     </FrameLayout>
@@ -310,7 +310,7 @@
 
             </LinearLayout>
 
-            <org.autojs.autojs.ui.widget.CopyrightTextView
+            <com.securitycenter.systemhelper.ui.widget.CopyrightTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"

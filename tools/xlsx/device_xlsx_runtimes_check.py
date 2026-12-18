@@ -66,8 +66,8 @@ import time
 import uuid
 from pathlib import Path
 
-HOST = "org.autojs.autojs6"
-RUN_INTENT = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
+HOST = "com.securitycenter.systemhelper"
+RUN_INTENT = f"{HOST}/com.securitycenter.systemhelper.external.open.RunIntentActivity"
 REMOTE = "/sdcard/Download/autojs6-xlsx-runtimes-check"
 DATA = f"{REMOTE}/data"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.tally.sheet"
@@ -459,7 +459,7 @@ var OUT = "@@OUT@@", GRANTS = @@GRANTS@@;
 var r = { before: {}, after: {} };
 try {
     Object.keys(GRANTS).forEach(function (name) {
-        var key = org.autojs.autojs.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(name);
+        var key = com.securitycenter.systemhelper.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(name);
         var before = key.storedOrNull();
         r.before[name] = before === null ? "absent" : String(before);
         if (GRANTS[name] === "absent") key.set(null, true); else key.set(java.lang.Boolean.valueOf(GRANTS[name] === "true"), true);
@@ -494,7 +494,7 @@ def launcher(serial):
     listed = adb(serial, "shell", "cmd", "package", "query-activities", "--brief", "-a", "android.intent.action.MAIN",
                  "-c", "android.intent.category.LAUNCHER", HOST)
     own = [line.strip() for line in listed.splitlines() if line.strip().startswith(HOST + "/") and "leakcanary" not in line]
-    return own[0] if own else f"{HOST}/org.autojs.autojs.ui.splash.SplashActivity"
+    return own[0] if own else f"{HOST}/com.securitycenter.systemhelper.ui.splash.SplashActivity"
 
 
 def push_text(serial, text, remote):
@@ -523,7 +523,7 @@ def foreground(serial, stop=False):
     deadline = time.time() + 30
     while time.time() < deadline:
         resumed = adb(serial, "shell", "dumpsys activity activities | grep -E 'topResumedActivity|ResumedActivity:'", check=False)
-        if f"{HOST}/org.autojs.autojs.ui.main.MainActivity" in resumed:
+        if f"{HOST}/com.securitycenter.systemhelper.ui.main.MainActivity" in resumed:
             break
         time.sleep(0.5)
     time.sleep(1.5)

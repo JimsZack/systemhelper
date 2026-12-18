@@ -3,7 +3,7 @@
     <string name="agent_runtime_access_title">Доступ приложений к Agent</string>
     <string name="agent_runtime_allow">Разрешить</string>
     <string name="agent_runtime_deny">Запретить</string>
-    <string name="agent_runtime_description">Разрешить этому приложению запускать задачи Agent через AutoJs6 с его моделями ИИ, зарегистрированными скриптами и разрешениями устройства. Правила подтверждения задач сохраняются.</string>
+    <string name="agent_runtime_description">Разрешить этому приложению запускать задачи Agent через SystemHelper с его моделями ИИ, зарегистрированными скриптами и разрешениями устройства. Правила подтверждения задач сохраняются.</string>
     <string name="agent_runtime_empty">Нет авторизованных приложений</string>
     <string name="agent_runtime_request_app">%1$s (%2$s) запрашивает доступ к задачам Agent.</string>
     <string name="agent_runtime_revoke">Отозвать доступ</string>

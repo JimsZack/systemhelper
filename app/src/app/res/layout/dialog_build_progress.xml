@@ -169,7 +169,7 @@
             android:textSize="@dimen/build_progress_icon_text_size"
             tools:text="@string/text_title" />
 
-        <org.autojs.autojs.ui.widget.ThreeLineStateTextView
+        <com.securitycenter.systemhelper.ui.widget.ThreeLineStateTextView
             android:id="@+id/text_state_content"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

@@ -79,8 +79,8 @@ function expectUndeclaredError(name, body) {
     }
 }
 
-var A11Y_DECLARED = serviceDeclared('org.autojs.autojs.core.accessibility.AccessibilityServiceUsher');
-var LISTENER_DECLARED = serviceDeclared('org.autojs.autojs.core.notification.NotificationListenerService');
+var A11Y_DECLARED = serviceDeclared('com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher');
+var LISTENER_DECLARED = serviceDeclared('com.securitycenter.systemhelper.core.notification.NotificationListenerService');
 result.declared = { accessibility: A11Y_DECLARED, notificationListener: LISTENER_DECLARED };
 
 function waitUntil(test, timeout) {
@@ -98,7 +98,7 @@ function waitUntil(test, timeout) {
 // with error null after a success. zh-CN: 经引擎服务以执行监听器运行 [source], 最多等 15 秒: { error, detail }, 成功时 error 为 null.
 function launchSource(source) {
     var outcome = null;
-    var listener = new Packages.org.autojs.autojs.execution.ScriptExecutionListener({
+    var listener = new Packages.com.securitycenter.systemhelper.execution.ScriptExecutionListener({
         onStart: function (execution) {
         },
         onSuccess: function (execution, value) {
@@ -108,8 +108,8 @@ function launchSource(source) {
             outcome = { error: e };
         },
     });
-    Packages.org.autojs.autojs.engine.ScriptEngineService.getInstance()
-        .execute(source, listener, new Packages.org.autojs.autojs.execution.ExecutionConfig());
+    Packages.com.securitycenter.systemhelper.engine.ScriptEngineService.getInstance()
+        .execute(source, listener, new Packages.com.securitycenter.systemhelper.execution.ExecutionConfig());
     if (!waitUntil(function () {
         return outcome !== null;
     }, 15000)) {
@@ -123,12 +123,12 @@ function launchSource(source) {
 // zh-CN: 把 [name] 写进缓存目录并像 engines.execScriptFile 那样启动; 结果背后的 PackagedAppUnavailableException 的 feature (没有时为
 // 'none'), 以及它是否在创建启动源时抛出.
 function launchFile(name, text) {
-    var type = Packages.org.autojs.autojs.runtime.exception.PackagedAppUnavailableException;
+    var type = Packages.com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException;
     var file = new java.io.File(context.getCacheDir(), name);
     files.write(file.getAbsolutePath(), text);
     var source;
     try {
-        source = Packages.org.autojs.autojs.script.ScriptLaunchSourceFactory.createPathLaunch(file.getAbsolutePath()).getSource();
+        source = Packages.com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory.createPathLaunch(file.getAbsolutePath()).getSource();
     } catch (e) {
         var thrown = causeOf(e, type);
         return { sync: true, source: null, feature: thrown ? String(thrown.getFeature()) : 'none', detail: thrown ? thrown.getFeature() + ': ' + thrown.getMessage() : String(e) };
@@ -216,14 +216,14 @@ threads.start(function () {
     // compilation"), refused with the error that names the file where it has not (docs/inrt-slim/ROADMAP.md P2.2).
     // zh-CN: runtime.loadJar 加载运行时才出现的含 class 文件的 jar: 应用带 D8 ("运行时 DEX 编译") 时加载成功, 不带时以给出该文件的错误拒绝.
     attempt('loadJarRuntime', function () {
-        var d8 = Packages.org.autojs.autojs.rhino.ClassFileDexer.isD8Available();
+        var d8 = Packages.com.securitycenter.systemhelper.rhino.ClassFileDexer.isD8Available();
         var jar = new java.io.File(context.getCacheDir(), 'inrt-slim-smoke-runtime.jar');
         files.copy(files.path('./inrt-slim-smoke-runtime.bin'), jar.getAbsolutePath());
         try {
             runtime.loadJar(jar.getAbsolutePath());
         } catch (e) {
             var cause = e.javaException && e.javaException.getCause();
-            var refused = cause instanceof Packages.org.autojs.autojs.rhino.RuntimeDexCompilationUnavailableException
+            var refused = cause instanceof Packages.com.securitycenter.systemhelper.rhino.RuntimeDexCompilationUnavailableException
                 && String(cause.getMessage()).indexOf(String(jar.getAbsolutePath())) >= 0;
             record('loadJarRuntime', !d8 && refused, 'D8 ' + (d8 ? 'present' : 'absent') + ', refused: ' + (cause ? cause.getMessage() : e));
             return;
@@ -241,7 +241,7 @@ threads.start(function () {
     // 在本地编译程序 jar, 与 P6.13 之前相同 (此后打包应用没有 DEX 编译插件客户端); 不带时以给出程序 jar 的错误拒绝 (docs/inrt-slim/ROADMAP.md P6.13).
     // classpath jar 只是编译期输入, 不会被加载, 所以程序类只用它被内联的常量 (jar-src/SmokeClasspathProgram.java).
     attempt('loadJarWithClasspath', function () {
-        var d8 = Packages.org.autojs.autojs.rhino.ClassFileDexer.isD8Available();
+        var d8 = Packages.com.securitycenter.systemhelper.rhino.ClassFileDexer.isD8Available();
         var base = new java.io.File(context.getCacheDir(), 'inrt-slim-smoke-cp-base.jar');
         var program = new java.io.File(context.getCacheDir(), 'inrt-slim-smoke-cp-program.jar');
         files.copy(files.path('./inrt-slim-smoke-cp-base.bin'), base.getAbsolutePath());
@@ -249,7 +249,7 @@ threads.start(function () {
         try {
             runtime.loadJarWithClasspath(program.getAbsolutePath(), base.getAbsolutePath());
         } catch (e) {
-            var refusal = causeOf(e, Packages.org.autojs.autojs.rhino.RuntimeDexCompilationUnavailableException);
+            var refusal = causeOf(e, Packages.com.securitycenter.systemhelper.rhino.RuntimeDexCompilationUnavailableException);
             var refused = refusal !== null && String(refusal.getMessage()).indexOf(String(program.getAbsolutePath())) >= 0;
             record('loadJarWithClasspath', !d8 && refused, 'D8 ' + (d8 ? 'present' : 'absent') + ', refused: ' + (refusal ? refusal.getMessage() : e));
             return;
@@ -280,7 +280,7 @@ threads.start(function () {
                 ok = false;
                 details.push(name + ' returned');
             } catch (e) {
-                var error = causeOf(e, Packages.org.autojs.autojs.runtime.exception.PackagedAppUnavailableException);
+                var error = causeOf(e, Packages.com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException);
                 var feature = error ? String(error.getFeature()) : 'none';
                 ok = ok && feature === 'R8_COMPILER';
                 details.push(name + ': ' + feature + (error ? '' : ' (' + e + ')'));
@@ -306,7 +306,7 @@ threads.start(function () {
         var ok = true;
         var details = cases.map(function (item) {
             var outcome = launchFile(item[0], item[1]);
-            var isJvm = outcome.source instanceof Packages.org.autojs.autojs.script.JvmFileSource;
+            var isJvm = outcome.source instanceof Packages.com.securitycenter.systemhelper.script.JvmFileSource;
             ok = ok && isJvm && outcome.feature === 'JVM_SOURCE';
             return item[0] + ' (' + (outcome.source ? outcome.source.getClass().getSimpleName() : 'no source') + '): ' + outcome.detail;
         });
@@ -346,7 +346,7 @@ threads.start(function () {
                 ok = false;
                 return step + ' returned';
             } catch (e) {
-                var error = causeOf(e, Packages.org.autojs.autojs.runtime.exception.PackagedAppUnavailableException);
+                var error = causeOf(e, Packages.com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException);
                 var feature = error ? String(error.getFeature()) : 'none';
                 ok = ok && feature === 'APK_BUILDER';
                 return step + ': ' + feature + (error ? '' : ' (' + e + ')');
@@ -370,10 +370,10 @@ threads.start(function () {
     attempt('hostOnlyPackages', function () {
         var names = ['com.journeyapps.barcodescanner.BarcodeEncoder', 'com.android.apksig.ApkVerifier', 'io.noties.markwon.Markwon',
             'retrofit2.Retrofit', 'com.wdullaer.materialdatetimepicker.date.DatePickerDialog'];
-        var service = Packages.org.autojs.autojs.engine.ScriptEngineService.getInstance();
+        var service = Packages.com.securitycenter.systemhelper.engine.ScriptEngineService.getInstance();
         var ok = true;
         var details = names.map(function (name, index) {
-            var outcome = launchSource(new Packages.org.autojs.autojs.script.StringScriptSource('inrt-slim-host-only-' + index,
+            var outcome = launchSource(new Packages.com.securitycenter.systemhelper.script.StringScriptSource('inrt-slim-host-only-' + index,
                 'new Packages.' + name + '();'));
             // The guidance is printed by the engine service's own failure listener, which may run after this one: read
             // the console for up to 3 s. LogEntry.content is a field. zh-CN: 说明由引擎服务自己的失败监听器打印, 它可能在
@@ -484,14 +484,14 @@ threads.start(function () {
             member.setAccessible(true);
             return member;
         };
-        var windowsField = accessible(loader.loadClass('org.autojs.autojs.ui.enhancedfloaty.FloatyService').getDeclaredField('windows'));
-        var boundsClass = loader.loadClass('org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow');
-        var layoutClass = loader.loadClass('org.autojs.autojs.ui.floating.LayoutFloatyWindow');
+        var windowsField = accessible(loader.loadClass('com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService').getDeclaredField('windows'));
+        var boundsClass = loader.loadClass('com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutBoundsFloatyWindow');
+        var layoutClass = loader.loadClass('com.securitycenter.systemhelper.ui.floating.LayoutFloatyWindow');
         var actionsGetter = accessible(layoutClass.getDeclaredMethod('getPopMenuActions'));
         var menuGetter = accessible(layoutClass.getDeclaredMethod('getBubblePopMenu'));
         var contextField = accessible(layoutClass.getDeclaredField('context'));
-        var listField = accessible(loader.loadClass('org.autojs.autojs.ui.widget.BubblePopupMenu').getDeclaredField('mRecyclerView'));
-        var dataField = accessible(loader.loadClass('org.autojs.autojs.ui.widget.SimpleRecyclerViewAdapter').getDeclaredField('mDataList'));
+        var listField = accessible(loader.loadClass('com.securitycenter.systemhelper.ui.widget.BubblePopupMenu').getDeclaredField('mRecyclerView'));
+        var dataField = accessible(loader.loadClass('com.securitycenter.systemhelper.ui.widget.SimpleRecyclerViewAdapter').getDeclaredField('mDataList'));
         var findWindow = function () {
             var windows = windowsField.get(null);
             var iterator = windows == null ? null : windows.iterator();
@@ -635,7 +635,7 @@ threads.start(function () {
             }
             return false;
         }, 8000);
-        record('startActivitySettings', opened && top === 'org.autojs.autojs.inrt.SettingsActivity', 'top ' + top);
+        record('startActivitySettings', opened && top === 'com.securitycenter.systemhelper.inrt.SettingsActivity', 'top ' + top);
     });
 
     // Last: it leaves this activity. The driver checks the activity on top. zh-CN: 最后一项, 会离开本页面; 由驱动脚本核对顶层活动.

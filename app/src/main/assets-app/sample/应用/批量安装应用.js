@@ -37,7 +37,7 @@ function main() {
         }
     }
     if (typeof installer === 'undefined') {
-        toastLog('此示例需要支持 installer 模块的 AutoJs6 6.8.0 或更高版本');
+        toastLog('此示例需要支持 installer 模块的 SystemHelper 6.8.0 或更高版本');
         return;
     }
     try {

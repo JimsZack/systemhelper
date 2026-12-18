@@ -11,7 +11,7 @@
     <string name="companion_export_done_title">تم تصدير الحزمة المرافقة</string>
     <string name="companion_export_empty">لا تحتوي الحزمة على أي محتوى بعد. ارجع إلى الخطوات السابقة واختر إضافات أو إعدادات أو أذونات أو ملفات.</string>
     <string name="companion_export_entry">تصدير حزمة مرافقة</string>
-    <string name="companion_export_entry_summary">جمع الإضافات والإعدادات وملف تعريف الأذونات وملفات المشاريع في ملف .aj6pack واحد لإعداد AutoJs6 المثبت حديثا بخطوة واحدة</string>
+    <string name="companion_export_entry_summary">جمع الإضافات والإعدادات وملف تعريف الأذونات وملفات المشاريع في ملف .aj6pack واحد لإعداد SystemHelper المثبت حديثا بخطوة واحدة</string>
     <string name="companion_export_estimate">الحجم المتوقع: %1$s</string>
     <string name="companion_export_failed_title">فشل تصدير الحزمة المرافقة</string>
     <string name="companion_export_failure_cancelled">تم إلغاء الكتابة.</string>
@@ -35,9 +35,9 @@
     <string name="companion_export_files_symlink">رابط رمزي, لا يمكن أخذه</string>
     <string name="companion_export_files_unreadable">تتعذر قراءة دليل العمل. يرجى التحقق من إذن التخزين.</string>
     <string name="companion_export_files_up">مستوى أعلى</string>
-    <string name="companion_export_host_hint">عند وجود APK في الحزمة, تستطيع أداة سطر الأوامر على الحاسوب تثبيت AutoJs6 قبل الإضافات. لا يثبته تطبيق الحزمة على الجهاز.</string>
-    <string name="companion_export_host_include">أخذ APK الخاص بـ AutoJs6 من هذا الجهاز</string>
-    <string name="companion_export_host_split">تم تثبيت AutoJs6 على هذا الجهاز كملفات APK مقسمة, لذلك لا يمكن أخذ APK الخاص به.</string>
+    <string name="companion_export_host_hint">عند وجود APK في الحزمة, تستطيع أداة سطر الأوامر على الحاسوب تثبيت SystemHelper قبل الإضافات. لا يثبته تطبيق الحزمة على الجهاز.</string>
+    <string name="companion_export_host_include">أخذ APK الخاص بـ SystemHelper من هذا الجهاز</string>
+    <string name="companion_export_host_split">تم تثبيت SystemHelper على هذا الجهاز كملفات APK مقسمة, لذلك لا يمكن أخذ APK الخاص به.</string>
     <string name="companion_export_installer_missing">3-Setup Installer غير مثبت على هذا الجهاز. ثبته من مركز الإضافات وخذه معك, حتى يتمكن الجهاز الهدف بعد التفويض من تثبيت الإضافات الأخرى بصمت.</string>
     <string name="companion_export_installer_tick">تحديد</string>
     <string name="companion_export_installer_unticked">لم يتم تحديد 3-Setup Installer. بدونه يطلب الجهاز الهدف تأكيدا في صفحة النظام لكل إضافة يثبتها.</string>
@@ -49,9 +49,9 @@
     <string name="companion_export_loading">جار قراءة الإضافات والأذونات على هذا الجهاز...</string>
     <string name="companion_export_location_canceled">لم يتم اختيار موقع</string>
     <string name="companion_export_name_hint">الاسم (اختياري, للعرض فقط)</string>
-    <string name="companion_export_name_note">في الخطوة التالية تختار موقع الحفظ. احتفظ باللاحقة .aj6pack حتى يتمكن AutoJs6 من فتح الملف على الأجهزة الأخرى.</string>
+    <string name="companion_export_name_note">في الخطوة التالية تختار موقع الحفظ. احتفظ باللاحقة .aj6pack حتى يتمكن SystemHelper من فتح الملف على الأجهزة الأخرى.</string>
     <string name="companion_export_part_files">الملفات</string>
-    <string name="companion_export_part_host">AutoJs6</string>
+    <string name="companion_export_part_host">SystemHelper</string>
     <string name="companion_export_part_permissions">الأذونات</string>
     <string name="companion_export_part_plugins">الإضافات</string>
     <string name="companion_export_part_settings">الإعدادات</string>

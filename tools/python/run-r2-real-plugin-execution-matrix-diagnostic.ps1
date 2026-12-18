@@ -44,11 +44,11 @@ $PSNativeCommandUseErrorActionPreference = $false
 $expectedSerial = 'QV710AF65F'
 $expectedDeviceAbi = 'arm64-v8a'
 $expectedSignerSha256 = '2e64822e13a6c80c12e1c4b47e8fb32d1e9334526289da75777b7a79145de4b8'
-$hostPackage = 'org.autojs.autojs6'
-$testPackage = 'org.autojs.autojs6.test'
+$hostPackage = 'com.securitycenter.systemhelper'
+$testPackage = 'com.securitycenter.systemhelper.test'
 $pluginPackage = 'io.github.supermonster003.autojs6.plugin.python.runtime'
 $runnerComponent = "$testPackage/androidx.test.runner.AndroidJUnitRunner"
-$testClass = 'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest'
+$testClass = 'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest'
 $testMethods = @(
     'systemExitReturnsBoundedExitCode',
     'syntaxErrorReturnsStructuredProjectTraceback',

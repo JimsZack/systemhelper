@@ -44,12 +44,12 @@ function check(name, ok, detail) {
     out((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' ' + detail : ''));
 }
 
-var pref = Packages.org.autojs.autojs.core.pref;
+var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
 var keys = pref.keys;
 var Category = pref.SettingCategory;
 var stores = pref.store.SettingsStores.INSTANCE;
-var exporter = Packages.org.autojs.autojs.ui.settings.transfer.SettingsExporter;
+var exporter = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsExporter;
 var File = java.io.File;
 
 var PRIVATE = new File(context.getFilesDir(), 'aj6-import-check');
@@ -169,7 +169,7 @@ function installedPlugin() {
 // language changes in a row race on Android 13, where the recreated activities write the app language back.
 function setValues(values, language, icon, apply) {
     var appearance = keys.AppearanceKeys;
-    put(appearance.NIGHT_MODE, str(values.night ? Packages.org.autojs.autojs6.R.string.key_night_mode_always_on : Packages.org.autojs.autojs6.R.string.key_night_mode_always_off));
+    put(appearance.NIGHT_MODE, str(values.night ? Packages.com.securitycenter.systemhelper.R.string.key_night_mode_always_on : Packages.com.securitycenter.systemhelper.R.string.key_night_mode_always_off));
     put(appearance.NIGHT_MODE_ENABLED, java.lang.Boolean.valueOf(values.night));
     put(appearance.AUTO_NIGHT_MODE_ENABLED, java.lang.Boolean.FALSE);
     put(keys.EditorKeys.EDITOR_TEXT_SIZE, java.lang.Integer.valueOf(values.size));
@@ -185,7 +185,7 @@ function setValues(values, language, icon, apply) {
         if (apply) entries.push('LAUNCHER_ICON');
     }
     onMain(function () {
-        Packages.org.autojs.autojs.theme.ThemeColorCoordinator.INSTANCE.apply(values.theme, Packages.org.autojs.autojs.theme.ThemeColorSource.RESTORE);
+        Packages.com.securitycenter.systemhelper.theme.ThemeColorCoordinator.INSTANCE.apply(values.theme, Packages.com.securitycenter.systemhelper.theme.ThemeColorSource.RESTORE);
     });
     runEntries(entries);
 }
@@ -267,7 +267,7 @@ function keep() {
         plugin: plugin,
         pluginOriginal: plugin ? bool(keys.PluginCenterKeys.PLUGIN_ENABLED.key(plugin).get()) : null,
         languageB: String(stored(keys.AppearanceKeys.APP_LANGUAGE) || ''),
-        iconTransparent: Boolean(Packages.org.autojs.autojs.util.LauncherIconComponents.isTransparentBackground(context)),
+        iconTransparent: Boolean(Packages.com.securitycenter.systemhelper.util.LauncherIconComponents.isTransparentBackground(context)),
     };
     writeState(state);
     check('kept', true, original.getCategories().size() + ' categories, ' + keptBackups + ' internal backup files');
@@ -338,7 +338,7 @@ function verify() {
     check('night-stored', night !== null && bool(night) === expect.night, String(night));
     check('size-stored', size !== null && (size | 0) === expect.size, String(size));
     check('sort-stored', sort !== null && (sort | 0) === expect.sort, String(sort));
-    var applied = Packages.org.autojs.autojs.theme.ThemeColorManager.INSTANCE.getColorPrimary() | 0;
+    var applied = Packages.com.securitycenter.systemhelper.theme.ThemeColorManager.INSTANCE.getColorPrimary() | 0;
     check('theme-applied', applied === expect.theme, '#' + (applied >>> 0).toString(16));
     var mode = Packages.androidx.appcompat.app.AppCompatDelegate.getDefaultNightMode();
     var wanted = expect.night ? Packages.androidx.appcompat.app.AppCompatDelegate.MODE_NIGHT_YES : Packages.androidx.appcompat.app.AppCompatDelegate.MODE_NIGHT_NO;
@@ -351,8 +351,8 @@ function verify() {
     }
     if (AJ6_ICON_EXPECT) {
         var icon = stored(keys.GeneralKeys.LAUNCHER_ICON);
-        var transparent = Packages.org.autojs.autojs.util.LauncherIconComponents.isTransparentBackground(context);
-        var wantTransparent = AJ6_ICON_EXPECT === str(Packages.org.autojs.autojs6.R.string.key_launcher_icon_transparent_background);
+        var transparent = Packages.com.securitycenter.systemhelper.util.LauncherIconComponents.isTransparentBackground(context);
+        var wantTransparent = AJ6_ICON_EXPECT === str(Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_transparent_background);
         check('icon-stored', String(icon) === AJ6_ICON_EXPECT, String(icon));
         check('icon-component', transparent === wantTransparent, transparent ? 'transparent background alias enabled' : 'adaptive alias in use');
     }
@@ -379,7 +379,7 @@ function plugins() {
     var store = stores.get(keys.NamedStores.PLUGIN_CENTER_ENABLE_STATE);
     check('missing-package', !store.contains(enabled.getPrefix() + MISSING_PACKAGE), 'not written');
     // What the result page counts: every entry of b.zip whose package is not installed here, the test package included.
-    var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
+    var transfer = Packages.com.securitycenter.systemhelper.ui.settings.transfer;
     var reader = readerOf(new File(new File(AJ6_OUT), 'b.zip'));
     var inspection = transfer.SettingsImporter.inspect(reader, 'b.zip', context.getPackageName());
     var plan = transfer.SettingsImporter.plan(reader, inspection, list(['plugin_enable_state']), transfer.SettingsImporter.environment(context));
@@ -417,8 +417,8 @@ function reset() {
 function deployPrepare() {
     var state = readState();
     var directory = 'aj6-deploy-check-' + java.lang.System.currentTimeMillis();
-    var fonts = Packages.org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager.get(context);
-    var installer = new Packages.org.autojs.autojs.core.pref.deploy.AndroidEditorFontInstaller(context);
+    var fonts = Packages.com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontManager.get(context);
+    var installer = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidEditorFontInstaller(context);
     var catalog = fonts.catalog();
     var font = null;
     if (catalog) {
@@ -469,9 +469,9 @@ function deployVerify() {
     var state = readState();
     var directoryKey = String(stored(keys.ExplorerKeys.WORKING_DIRECTORY));
     var fontKey = String(stored(keys.EditorKeys.ACE_EDITOR_FONT));
-    var device = new Packages.org.autojs.autojs.core.pref.deploy.AndroidDeployments(context);
+    var device = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidDeployments(context);
     var created = device.directory(state.deployDirectory).isDirectory();
-    var installer = new Packages.org.autojs.autojs.core.pref.deploy.AndroidEditorFontInstaller(context);
+    var installer = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidEditorFontInstaller(context);
     var fontInstalled = state.deployFont ? installer.isInstalled(state.deployFont) : false;
     out('INFO storage access ' + device.hasStorageAccess() + ', Ace editor plugin ' + device.hasAceEditorPlugin());
     if (AJ6_EXPECT === 'deployed') {
@@ -579,7 +579,7 @@ function pngIcon(color) {
 }
 
 function shortcutRepository() {
-    return Packages.org.autojs.autojs.external.shortcut.ShortcutBackupRepository.Companion.get(context);
+    return Packages.com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository.Companion.get(context);
 }
 
 // The test shortcuts of the shortcut backup: id -> status.
@@ -595,7 +595,7 @@ function testShortcuts() {
 
 // The test color libraries ({id, name}), found by their names; read from the database, the repository only suspends.
 function testLibraries() {
-    var db = Packages.org.autojs.autojs.theme.app.ColorHistoryDatabase.Companion.getInstance(context).getOpenHelper().getReadableDatabase();
+    var db = Packages.com.securitycenter.systemhelper.theme.app.ColorHistoryDatabase.Companion.getInstance(context).getOpenHelper().getReadableDatabase();
     var cursor = db.query("SELECT id, name FROM color_library WHERE name LIKE '" + TEST_PREFIX + "%'");
     var found = [];
     try {
@@ -621,7 +621,7 @@ function dataPrepare() {
         check('data-prepare', false, 'test entries of an earlier check are still there; run data-delete first');
         return;
     }
-    var shortcut = Packages.org.autojs.autojs.external.shortcut;
+    var shortcut = Packages.com.securitycenter.systemhelper.external.shortcut;
     var Entry = shortcut.ShortcutBackupEntry;
     var SAVED = shortcut['ShortcutBackupEntry$Status'].SAVED;
     var specs = [['log', null], ['docs', pngIcon(0xFF3F51B5 | 0)], ['settings', pngIcon(0xFF009688 | 0)]];
@@ -630,7 +630,7 @@ function dataPrepare() {
         return new Entry(TEST_PREFIX + '-shortcut-' + (i + 1), label, label, spec[0], null, null, null, spec[1], SAVED, false, null, false);
     });
     var shortcuts = DATA.SettingsDataImport['import'](context, DATA.ShortcutDataCodec.encode(new shortcut.ShortcutBackupState(list(entries), null, null, null)), null);
-    var json = Packages.org.autojs.autojs.theme.library.ColorLibraryJson;
+    var json = Packages.com.securitycenter.systemhelper.theme.library.ColorLibraryJson;
     var libraries = [1, 2].map(function (n) {
         var colors = list([new json.Color(0xFFE91E63 | 0, 'aj6 pink ' + n, 0, 0), new json.Color(0xFF4CAF50 | 0, 'aj6 green ' + n, 0, 0)]);
         return new json.PlainLibrary(TEST_PREFIX + '-' + n, colors);
@@ -760,7 +760,7 @@ function restore() {
     // The state of the plugins of this device is not planned (TARGET_MISSING needs the installed packages): put it back.
     if (state.plugin) keys.PluginCenterKeys.PLUGIN_ENABLED.key(state.plugin).set(java.lang.Boolean.valueOf(state.pluginOriginal), true);
     // The launcher component of prepare, and a stored icon that matches it (older builds could store the other one).
-    var icons = Packages.org.autojs.autojs.util.LauncherIconComponents;
+    var icons = Packages.com.securitycenter.systemhelper.util.LauncherIconComponents;
     var transparent = state.iconTransparent === true;
     if (android.os.Build.VERSION.SDK_INT >= 26) {
         if (icons.isTransparentBackground(context) !== transparent) {
@@ -769,7 +769,7 @@ function restore() {
                 else icons.switchComponent(context, icons.ALIAS_ADAPTIVE, icons.ALIAS_TRANSPARENT_BACKGROUND);
             });
         }
-        put(keys.GeneralKeys.LAUNCHER_ICON, str(transparent ? Packages.org.autojs.autojs6.R.string.key_launcher_icon_transparent_background : Packages.org.autojs.autojs6.R.string.key_launcher_icon_adaptive));
+        put(keys.GeneralKeys.LAUNCHER_ICON, str(transparent ? Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_transparent_background : Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_adaptive));
     }
     var vaultFiles = VAULT.listFiles();
     if (vaultFiles) for (var j = 0; j < vaultFiles.length; j++) vaultFiles[j].delete();
@@ -780,10 +780,10 @@ function restore() {
     });
     // A directory and a font that c.zip deployed (P7.6) are removed again.
     if (state.deployDirectory) {
-        var made = new Packages.org.autojs.autojs.core.pref.deploy.AndroidDeployments(context).directory(state.deployDirectory);
+        var made = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidDeployments(context).directory(state.deployDirectory);
         if (made.isDirectory()) deleteDirectory(made);
     }
-    if (state.deployFont) Packages.org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager.get(context).delete(state.deployFont);
+    if (state.deployFont) Packages.com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontManager.get(context).delete(state.deployFont);
     // The test shortcuts and color libraries (P10.2), and the welcome state (P11.1).
     var data = removeTestData();
     if ('welcomeBefore' in state) {

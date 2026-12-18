@@ -1,7 +1,7 @@
 """Device check of the favorites and the recent items of the path menu (docs/explorer/ROADMAP.md P3.1 - P3.5, T5 - T8,
 appendix B Q1 / Q3 / Q7; their second-level pages since D17 / T19 - T21, the favorite button since multi-column D5).
 
-    py -3.12 -I tools/explorer/device_path_menu_check.py SERIAL [--apk PATH] [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_path_menu_check.py SERIAL [--apk PATH] [--package com.securitycenter.systemhelper]
         [--wipe-working-dir] [--shots DIR] [--skip-floating]
 
 Preconditions:
@@ -511,7 +511,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
     parser.add_argument("--apk", help="install this APK first (install -r)")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--wipe-working-dir", action="store_true", help="allow removing an existing /sdcard/Scripts")
     parser.add_argument("--shots", help="save screenshots to this directory")
     parser.add_argument("--skip-floating", action="store_true", help="skip the floating script list step")

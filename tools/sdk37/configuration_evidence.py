@@ -4,11 +4,11 @@ import hashlib
 
 
 ACTIVITIES = {
-    "script": "org.autojs.autojs.execution.ScriptExecuteActivity",
-    "main": "org.autojs.autojs.ui.main.MainActivity",
-    "edit-native": "org.autojs.autojs.ui.edit.EditActivity",
-    "edit-ace": "org.autojs.autojs.ui.edit.EditActivity",
-    "log": "org.autojs.autojs.ui.log.LogActivity",
+    "script": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
+    "main": "com.securitycenter.systemhelper.ui.main.MainActivity",
+    "edit-native": "com.securitycenter.systemhelper.ui.edit.EditActivity",
+    "edit-ace": "com.securitycenter.systemhelper.ui.edit.EditActivity",
+    "log": "com.securitycenter.systemhelper.ui.log.LogActivity",
 }
 
 

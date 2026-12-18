@@ -15,7 +15,7 @@
     <string name="companion_pack_apply_failed_title">يتعذّر المتابعة</string>
     <string name="companion_pack_apply_failure_no_release">لا يحتوي الفهرس الرسمي على حزمة لهذا الإصدار</string>
     <string name="companion_pack_apply_failure_no_settings">أرشيف إعدادات الحزمة مفقود</string>
-    <string name="companion_pack_apply_failure_no_storage">لا يملك AutoJs6 صلاحية الوصول إلى دليل العمل (الوصول إلى كل الملفات)</string>
+    <string name="companion_pack_apply_failure_no_storage">لا يملك SystemHelper صلاحية الوصول إلى دليل العمل (الوصول إلى كل الملفات)</string>
     <string name="companion_pack_apply_file_conflict">يعترضه مجلد أو ملف بالاسم نفسه</string>
     <string name="companion_pack_apply_file_excluded">غير محدّد</string>
     <string name="companion_pack_apply_file_failure_read">يتعذّر قراءة عنصر الحزمة أو لا يطابق بيانها</string>
@@ -34,7 +34,7 @@
     <string name="companion_pack_apply_files_skip">تخطٍّ</string>
     <string name="companion_pack_apply_files_summary">%1$d من الملفات, %2$s, إلى %3$s</string>
     <string name="companion_pack_apply_files_write">كتابة البرامج النصية والمشاريع</string>
-    <string name="companion_pack_apply_host_newer">تتضمن الحزمة AutoJs6 %1$s وهو أحدث من الإصدار الحالي. لن يُثبَّت هنا: حدّث AutoJs6 بشكل منفصل عند الحاجة.</string>
+    <string name="companion_pack_apply_host_newer">تتضمن الحزمة SystemHelper %1$s وهو أحدث من الإصدار الحالي. لن يُثبَّت هنا: حدّث SystemHelper بشكل منفصل عند الحاجة.</string>
     <string name="companion_pack_apply_index_failed">تعذّر جلب فهرس الإضافات (%1$s), لذا تُبقى الإصدارات الموجودة في الحزمة</string>
     <string name="companion_pack_apply_index_loading" tools:ignore="TypographyEllipsis">جارٍ جلب فهرس الإضافات...</string>
     <string name="companion_pack_apply_install_confirm_no_privilege">لا يملك 3-Setup Installer امتيازا بعد: ستؤكد %1$d مرة في صفحات النظام</string>
@@ -60,7 +60,7 @@
     <string name="companion_pack_apply_plugin_download_abi">الحزمة المضمّنة مخصّصة لمعالجات أخرى (ABI): سيُنزَّل %1$s المناسب لهذا الجهاز</string>
     <string name="companion_pack_apply_plugin_download_latest">تنزيل أحدث إصدار %1$s</string>
     <string name="companion_pack_apply_plugin_excluded">غير محدّد</string>
-    <string name="companion_pack_apply_plugin_host_version">يتطلب إصدارا أحدث من AutoJs6</string>
+    <string name="companion_pack_apply_plugin_host_version">يتطلب إصدارا أحدث من SystemHelper</string>
     <string name="companion_pack_apply_plugin_install">تثبيت %1$s</string>
     <string name="companion_pack_apply_plugin_latest">يتوفر إصدار أحدث: %1$s</string>
     <string name="companion_pack_apply_plugin_min_sdk">يتطلب إصدارا أحدث من Android</string>
@@ -85,7 +85,7 @@
     <string name="companion_pack_apply_result_installed">المثبّتة</string>
     <string name="companion_pack_apply_result_missing">غير الممنوحة</string>
     <string name="companion_pack_apply_result_not_chosen">غير محدّد</string>
-    <string name="companion_pack_apply_result_not_ready">لم يكتشفها مركز الإضافات خلال %1$d ث: قد تحتاج إلى الانتظار قليلا أو إعادة بدء AutoJs6</string>
+    <string name="companion_pack_apply_result_not_ready">لم يكتشفها مركز الإضافات خلال %1$d ث: قد تحتاج إلى الانتظار قليلا أو إعادة بدء SystemHelper</string>
     <string name="companion_pack_apply_result_open_a11y">فتح إعدادات إمكانية الوصول</string>
     <string name="companion_pack_apply_result_open_permissions">فتح معالج الأذونات</string>
     <string name="companion_pack_apply_result_plugin_installed">تم تثبيت %1$s</string>
@@ -129,7 +129,7 @@
     <string name="companion_pack_apply_summary_permissions">%1$d من الأذونات</string>
     <string name="companion_pack_apply_summary_plugins">%1$d للتثبيت, %2$d موجودة بالفعل, %3$d لن تُثبَّت</string>
     <string name="companion_pack_apply_summary_settings">%1$d من الفئات, %2$d من إعدادات الإضافات</string>
-    <string name="companion_pack_apply_tip_adb">أو طبّق الحزمة من حاسوب عبر adb (AutoJs6 Companion CLI)</string>
+    <string name="companion_pack_apply_tip_adb">أو طبّق الحزمة من حاسوب عبر adb (SystemHelper Companion CLI)</string>
     <string name="companion_pack_apply_tip_authorize">امنح 3-Setup Installer صلاحية Shizuku أو Root</string>
     <string name="companion_pack_apply_tip_installer">ثبّت 3-Setup Installer أولا وامنحه Shizuku أو Root</string>
     <string name="companion_pack_apply_tips_title">للتثبيت دون تأكيدات</string>
@@ -150,10 +150,10 @@
     <string name="companion_pack_failure_incomplete">الملف غير مكتمل, ربما لم يكتمل تنزيله أو نسخه. احصل عليه مرة أخرى وأعد المحاولة.</string>
     <string name="companion_pack_failure_invalid_manifest">بيان الحزمة (pack.json) غير صالح. ربما أُنشئ بأداة أخرى أو عُدّل يدويًا.</string>
     <string name="companion_pack_failure_invalid_settings">تعذّرت قراءة أرشيف الإعدادات في الحزمة.</string>
-    <string name="companion_pack_failure_not_a_pack">الحزمة المرافقة ملف .aj6pack يصدّره AutoJs6. هذا الملف من نوع آخر.</string>
+    <string name="companion_pack_failure_not_a_pack">الحزمة المرافقة ملف .aj6pack يصدّره SystemHelper. هذا الملف من نوع آخر.</string>
     <string name="companion_pack_failure_title">تعذّر فتح هذه الحزمة المرافقة</string>
     <string name="companion_pack_failure_too_large">جزء من الحزمة يتجاوز الحد الأقصى لحجمه.</string>
-    <string name="companion_pack_failure_unreadable">تعذّرت قراءة الملف. ربما نُقل أو حُذف, أو ليس لدى AutoJs6 إذن بالوصول إليه.</string>
+    <string name="companion_pack_failure_unreadable">تعذّرت قراءة الملف. ربما نُقل أو حُذف, أو ليس لدى SystemHelper إذن بالوصول إليه.</string>
     <string name="companion_pack_files_value">عدد الملفات: %1$d</string>
     <string name="companion_pack_folder_app">مجلد التطبيق</string>
     <string name="companion_pack_folder_download">التنزيلات</string>
@@ -163,13 +163,13 @@
     <string name="companion_pack_found_title">تم العثور على حزمة مرافقة</string>
     <string name="companion_pack_found_welcome">تم العثور على حزمة مرافقة: %1$s</string>
     <string name="companion_pack_not_a_pack_title">ليست حزمة مرافقة</string>
-    <string name="companion_pack_open_not_a_pack">\"%1$s\" ليس حزمة مرافقة. لا يفتح AutoJs6 إلا الحزم المرافقة (.aj6pack).</string>
+    <string name="companion_pack_open_not_a_pack">\"%1$s\" ليس حزمة مرافقة. لا يفتح SystemHelper إلا الحزم المرافقة (.aj6pack).</string>
     <string name="companion_pack_origin_device">الجهاز</string>
-    <string name="companion_pack_origin_host">إصدار AutoJs6</string>
+    <string name="companion_pack_origin_host">إصدار SystemHelper</string>
     <string name="companion_pack_origin_time">وقت التصدير</string>
     <string name="companion_pack_other_file">ملف آخر</string>
     <string name="companion_pack_part_files">البرامج النصية والمشاريع</string>
-    <string name="companion_pack_part_host">ملف APK لـ AutoJs6</string>
+    <string name="companion_pack_part_host">ملف APK لـ SystemHelper</string>
     <string name="companion_pack_part_none">لا يوجد</string>
     <string name="companion_pack_part_permissions">الأذونات</string>
     <string name="companion_pack_part_plugins">الإضافات</string>
@@ -187,6 +187,6 @@
     <string name="companion_pack_settings_device_only">أجزاء مشفّرة بلا كلمة مرور: لا يمكن فك تشفيرها إلا على الجهاز الذي صدّرها</string>
     <string name="companion_pack_settings_password">أجزاء مشفّرة: يلزم إدخال كلمة المرور التي عُيّنت عند التصدير</string>
     <string name="companion_pack_settings_value">عدد الفئات: %1$d, إعدادات الإضافات: %2$d</string>
-    <string name="companion_pack_warning_newer_format">تأتي هذه الحزمة من إصدار أحدث من AutoJs6 (إصدار التنسيق %1$d). يتم تجاهل ما لا يعرفه هذا الإصدار.</string>
-    <string name="companion_pack_warning_other_host">صدّر هذه الحزمة تطبيق AutoJs6 آخر (%1$s). قد لا تنطبق بعض الإعدادات هنا.</string>
+    <string name="companion_pack_warning_newer_format">تأتي هذه الحزمة من إصدار أحدث من SystemHelper (إصدار التنسيق %1$d). يتم تجاهل ما لا يعرفه هذا الإصدار.</string>
+    <string name="companion_pack_warning_other_host">صدّر هذه الحزمة تطبيق SystemHelper آخر (%1$s). قد لا تنطبق بعض الإعدادات هنا.</string>
 </resources>

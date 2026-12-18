@@ -35,7 +35,7 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-capture-check"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 SAMPLE_RE = re.compile(r"^(\S+) frame=(\d+)x(\d+) display=(\d+)x(\d+)(?: before=(\d+)x(\d+))? ms=(\d+) letterbox=(\w+)$")
 
 
@@ -72,7 +72,7 @@ def run_probe(serial, args):
 
     # A still page that follows user_rotation.
     if args.still_page == "autojs6":
-        adb(serial, "shell", "am", "start", "-W", "-n", f"{args.package}/org.autojs.autojs.ui.main.MainActivity")
+        adb(serial, "shell", "am", "start", "-W", "-n", f"{args.package}/com.securitycenter.systemhelper.ui.main.MainActivity")
     else:
         adb(serial, "shell", "am", "start", "-W", "-a", "android.settings.SETTINGS")
     time.sleep(2)
@@ -186,7 +186,7 @@ def evaluate(lines, args, sdk):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--orientation", default="auto", choices=["auto", "portrait", "landscape"])
     parser.add_argument("--statics", type=int, default=6)
     parser.add_argument("--max-static-ms", type=int, default=700)

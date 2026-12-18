@@ -2,7 +2,7 @@
 version before the multi-column display read back unchanged after an upgrade, and a fresh install stores nothing of it.
 
     py -3.12 -I tools/multi-column/device_upgrade_check.py SERIAL --old-apk PATH --new-apk PATH --test-apk PATH
-        [--mode fresh|upgrade|both] [--allow-device] [--package org.autojs.autojs6]
+        [--mode fresh|upgrade|both] [--allow-device] [--package com.securitycenter.systemhelper]
 
 Uninstalls the host, so it runs on emulators only (a serial starting with emulator-) unless --allow-device is given; use
 read-only AVDs (avd.sh ... -read-only), which drop every change when they close. The old version is a debug build of
@@ -34,7 +34,7 @@ import sys
 import tempfile
 import time
 
-TEST_CLASS = "org.autojs.autojs.ui.widget.MultiColumnUpgradeDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.ui.widget.MultiColumnUpgradeDeviceTest"
 TEMP = "/data/local/tmp/mc-upgrade-prefs.xml"
 COLUMN = "key_$_explorer_columns_"
 # The column settings stored by the old version: (key, value, expected argument). zh-CN: 旧版本写入的列数设置.
@@ -180,7 +180,7 @@ def upgrade(serial, package, args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--old-apk", required=True)
     parser.add_argument("--new-apk", required=True)
     parser.add_argument("--test-apk", required=True)

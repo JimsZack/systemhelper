@@ -55,11 +55,11 @@ p1 = p3.p1
 p1.DEVICE_DIR = '/sdcard/Download/aj6-pc-p7'
 p3.PROBE_OUT = p1.DEVICE_DIR + '/rows.json'
 HOST = pc.HOST
-CENTER = 'org.autojs.autojs.core.plugin.center.PluginCenterActivity'
+CENTER = 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity'
 
 # Waits for the shown Plugin Center page; RESULT is written as JSON to %OUT%. zh-CN: 等待显示中的插件中心页面; RESULT 以 JSON 写入 %OUT%.
 PAGE_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var Center = ctx.getClassLoader().loadClass('%CENTER%');
 var act = null;
 for (var i = 0; i < 100 && act == null; i++) {

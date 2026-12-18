@@ -41,11 +41,11 @@ p1 = p3.p1
 p1.DEVICE_DIR = '/sdcard/Download/aj6-pc2-p8'
 p3.PROBE_OUT = p1.DEVICE_DIR + '/rows.json'
 HOST = pc.HOST
-CENTER = 'org.autojs.autojs.core.plugin.center.PluginCenterActivity'
+CENTER = 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity'
 
 FAB_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Main = ctx.getClassLoader().loadClass('org.autojs.autojs.ui.main.MainActivity');
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
+var Main = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.ui.main.MainActivity');
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 var act = null;
 for (var i = 0; i < 100 && act == null; i++) {

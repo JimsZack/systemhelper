@@ -29,5 +29,5 @@ object BatchRenamePluginActions {
      * zh-CN: 宿主重命名历史页面的 Activity 动作 (插件路线图 D38 / D51), 由插件的 "重命名历史" 菜单项打开. Intent 需指定宿主包名; 该页面要求
      * [PLUGIN_PERMISSION]. 没有该页面的宿主无法解析此动作.
      */
-    const val RENAME_HISTORY = "org.autojs.autojs6.action.RENAME_HISTORY"
+    const val RENAME_HISTORY = "com.securitycenter.systemhelper.action.RENAME_HISTORY"
 }

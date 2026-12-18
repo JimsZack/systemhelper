@@ -157,7 +157,7 @@ class MailContractTest {
         assertEquals(setOf("idle", "savedAccounts", "append", "clientSearchFallback", "backgroundWatch"), MailContract.FEATURES)
         assertEquals("mail", MailContract.TRIGGER_EVENT_MAIL)
         assertEquals(setOf("stopped", "connecting", "connected", "failed"), MailContract.TRIGGER_STATES)
-        assertEquals("org.autojs.autojs6.action.MAIL_TRIGGER", MailActions.HOST_TRIGGER_ACTION)
+        assertEquals("com.securitycenter.systemhelper.action.MAIL_TRIGGER", MailActions.HOST_TRIGGER_ACTION)
     }
 
     @Test

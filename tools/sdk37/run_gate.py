@@ -25,20 +25,20 @@ from physical_device import Device, SUITES, parse_instrumentation, run, snapshot
 from run_parcel_tests import CONTROLS, WIRE, effective_parcel_policy
 
 ROOT = Path(__file__).resolve().parents[2]
-HOST = "org.autojs.autojs6"
-INRT = "org.autojs.autojs6.inrt"
+HOST = "com.securitycenter.systemhelper"
+INRT = "com.securitycenter.systemhelper.inrt"
 RUNNER_SUFFIX = ".test/androidx.test.runner.AndroidJUnitRunner"
 ANDROID_TEST = ROOT / "app/src/androidTest/java"
 APK_ROOT = ROOT / "app/build/outputs/apk"
 PLUGIN_PREFIX = "io.github.supermonster003.autojs6.plugin."
-A11Y_SERVICE = HOST + "/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
-RUN_INTENT_ACTIVITY = HOST + "/org.autojs.autojs.external.open.RunIntentActivity"
+A11Y_SERVICE = HOST + "/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
+RUN_INTENT_ACTIVITY = HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity"
 SMOKE_SCRIPT = ROOT / "sample/accessibility/smoke-legacy-api.js"
 PROJECT_ASSET = "assets/project/project.json"
 WRAPPER = Path(__file__).with_name("gate-a11y-wrapper.js")
-MEDIA_CLASS = "org.autojs.autojs.core.media.ScriptMusicDeviceTest"
-LOOPER_PLATFORM_CLASS = "org.autojs.autojs.core.looper.LooperPlatformCompatibilityDeviceTest"
-LOOPER_SCRIPT_CLASS = "org.autojs.autojs.core.looper.ScriptLooperCompatibilityDeviceTest"
+MEDIA_CLASS = "com.securitycenter.systemhelper.core.media.ScriptMusicDeviceTest"
+LOOPER_PLATFORM_CLASS = "com.securitycenter.systemhelper.core.looper.LooperPlatformCompatibilityDeviceTest"
+LOOPER_SCRIPT_CLASS = "com.securitycenter.systemhelper.core.looper.ScriptLooperCompatibilityDeviceTest"
 LOOPER_CHANGES = ("USE_NEW_MESSAGEQUEUE", "LOOPER_CLEARS_THREAD_INTERRUPTED", "OVERRIDDEN_THREAD_START_METHOD")
 NATIVE_PLUGINS = (PLUGIN_PREFIX + "opencv", PLUGIN_PREFIX + "imagequant")
 DEVICE_SUITES = ("cleartext", "dex", "install-state", "looper-platform", "media", "parcel", "native")

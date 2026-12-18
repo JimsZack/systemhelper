@@ -21,49 +21,49 @@
     {
       "id": "home-files",
       "title": "Main page, Files tab",
-      "activity": "org.autojs.autojs.ui.main.MainActivity",
+      "activity": "com.securitycenter.systemhelper.ui.main.MainActivity",
       "steps": [{"tab": 0}]
     },
     {
       "id": "home-docs",
       "title": "Main page, Documentation tab",
-      "activity": "org.autojs.autojs.ui.main.MainActivity",
+      "activity": "com.securitycenter.systemhelper.ui.main.MainActivity",
       "steps": [{"tab": 1}]
     },
     {
       "id": "home-plugins",
       "title": "Main page, Plugins tab",
-      "activity": "org.autojs.autojs.ui.main.MainActivity",
+      "activity": "com.securitycenter.systemhelper.ui.main.MainActivity",
       "steps": [{"tab": 2}],
       "guards": ["pluginCenterEmptyHint"]
     },
     {
       "id": "home-tasks",
       "title": "Main page, Tasks tab",
-      "activity": "org.autojs.autojs.ui.main.MainActivity",
+      "activity": "com.securitycenter.systemhelper.ui.main.MainActivity",
       "steps": [{"tab": 3}]
     },
     {
       "id": "home-drawer",
       "title": "Main page, drawer open",
-      "activity": "org.autojs.autojs.ui.main.MainActivity",
+      "activity": "com.securitycenter.systemhelper.ui.main.MainActivity",
       "steps": [{"tab": 0}, {"drawer": "start"}]
     },
     {
       "id": "settings",
       "title": "Settings",
-      "activity": "org.autojs.autojs.ui.settings.PreferencesActivity"
+      "activity": "com.securitycenter.systemhelper.ui.settings.PreferencesActivity"
     },
     {
       "id": "log",
       "title": "Log",
-      "activity": "org.autojs.autojs.ui.log.LogActivity",
+      "activity": "com.securitycenter.systemhelper.ui.log.LogActivity",
       "fixtures": ["console"]
     },
     {
       "id": "plugin-center",
       "title": "Plugin Center",
-      "activity": "org.autojs.autojs.core.plugin.center.PluginCenterActivity",
+      "activity": "com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity",
       "fixtures": ["pluginIndex"],
       "guards": ["pluginCenterEmptyHint"]
     }

@@ -80,12 +80,12 @@
         [
           "launcher-activity",
           true,
-          "org.autojs.autojs6.sdk37.a11y/org.autojs.autojs.inrt.SplashActivity"
+          "org.autojs.autojs6.sdk37.a11y/com.securitycenter.systemhelper.inrt.SplashActivity"
         ],
         [
           "launch",
           true,
-          "utojs6.sdk37.a11y/org.autojs.autojs.inrt.SplashActivity }\nStatus: ok\nLaunchState: WARM\nActivity: org.autojs.autojs6.sdk37.a11y/org.autojs.autojs.inrt.LogActivity\nTotalTime: 992\nWaitTime: 1007\nComplete"
+          "utojs6.sdk37.a11y/com.securitycenter.systemhelper.inrt.SplashActivity }\nStatus: ok\nLaunchState: WARM\nActivity: org.autojs.autojs6.sdk37.a11y/com.securitycenter.systemhelper.inrt.LogActivity\nTotalTime: 992\nWaitTime: 1007\nComplete"
         ]
       ],
       "receipt": {
@@ -199,12 +199,12 @@
         [
           "launcher-activity",
           true,
-          "org.autojs.autojs6.sdk37.ui/org.autojs.autojs.inrt.SplashActivity"
+          "org.autojs.autojs6.sdk37.ui/com.securitycenter.systemhelper.inrt.SplashActivity"
         ],
         [
           "launch",
           true,
-          "utojs6.sdk37.ui/org.autojs.autojs.inrt.SplashActivity }\nStatus: ok\nLaunchState: COLD\nActivity: org.autojs.autojs6.sdk37.ui/org.autojs.autojs.inrt.SplashActivity\nTotalTime: 1072\nWaitTime: 1084\nComplete"
+          "utojs6.sdk37.ui/com.securitycenter.systemhelper.inrt.SplashActivity }\nStatus: ok\nLaunchState: COLD\nActivity: org.autojs.autojs6.sdk37.ui/com.securitycenter.systemhelper.inrt.SplashActivity\nTotalTime: 1072\nWaitTime: 1084\nComplete"
         ],
         [
           "ui-predictive-back-finishes-activity",
@@ -322,12 +322,12 @@
         [
           "launcher-activity",
           true,
-          "org.autojs.autojs6.sdk37.timer/org.autojs.autojs.inrt.SplashActivity"
+          "org.autojs.autojs6.sdk37.timer/com.securitycenter.systemhelper.inrt.SplashActivity"
         ],
         [
           "launch",
           true,
-          "s6.sdk37.timer/org.autojs.autojs.inrt.SplashActivity }\nStatus: ok\nLaunchState: COLD\nActivity: org.autojs.autojs6.sdk37.timer/org.autojs.autojs.inrt.SplashActivity\nTotalTime: 721\nWaitTime: 739\nComplete"
+          "s6.sdk37.timer/com.securitycenter.systemhelper.inrt.SplashActivity }\nStatus: ok\nLaunchState: COLD\nActivity: org.autojs.autojs6.sdk37.timer/com.securitycenter.systemhelper.inrt.SplashActivity\nTotalTime: 721\nWaitTime: 739\nComplete"
         ],
         [
           "timed-task-fired",

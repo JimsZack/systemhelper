@@ -39,9 +39,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 RES = ROOT / "app" / "src" / "main" / "res"
 APP_RES = ROOT / "app" / "src" / "app" / "res"
-PACKAGE = "org.autojs.autojs6"
-MAIN_ACTIVITY = "org.autojs.autojs.ui.main.MainActivity"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
+MAIN_ACTIVITY = "com.securitycenter.systemhelper.ui.main.MainActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-ui-walk"
 DUMP_FILE = "/sdcard/Download/aj6-ui-walk/window.xml"
 LEAK_PREFS = "shared_prefs/LeakCanaryHeapDumpPrefs.xml"
@@ -727,7 +727,7 @@ def walk_docs(w):
 @page("docs-activity", "documentation activity (exported entry point) opened and closed")
 def walk_docs_activity(w):
     w.main()
-    w.dev.shell(f"am start -n {PACKAGE}/org.autojs.autojs.ui.doc.DocumentationActivity")
+    w.dev.shell(f"am start -n {PACKAGE}/com.securitycenter.systemhelper.ui.doc.DocumentationActivity")
     if not w.dev.wait_activity("DocumentationActivity", 10):
         raise WalkError(f"DocumentationActivity not shown (top: {w.dev.top_activity()})")
     time.sleep(3)

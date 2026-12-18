@@ -145,7 +145,7 @@ def main():
         version = args.version_code + index
         shared = case != 'private'
         config = {
-            'name': 'SDK37 storage fixture', 'packageName': 'org.autojs.autojs6.inrt',
+            'name': 'SDK37 storage fixture', 'packageName': 'com.securitycenter.systemhelper.inrt',
             'versionName': '1.0.0', 'versionCode': version, 'main': 'main.js',
             'build': {'id': f'storage-{version}-{case}', 'number': version, 'time': 0},
             'launchConfig': {'requiresSharedStorage': shared, 'splashVisible': False,
@@ -185,7 +185,7 @@ files.append(String(context.getFilesDir().getPath()) + '/storage-result.jsonl', 
             extra_env={'SDK37_FIXTURE_KS_PASS': signing['storePassword'], 'SDK37_FIXTURE_KEY_PASS': signing['keyPassword']})
         signer = run(bt / ('apksigner' + bat), 'verify', '--print-certs', apk)
         badging = run(bt / ('aapt2' + exe), 'dump', 'badging', apk)
-        assert "package: name='org.autojs.autojs6.inrt'" in badging
+        assert "package: name='com.securitycenter.systemhelper.inrt'" in badging
         assert f"versionCode='{version}'" in badging
         assert "application-debuggable" in badging
         if case == 'missing':

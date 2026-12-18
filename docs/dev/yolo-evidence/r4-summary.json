@@ -47,7 +47,7 @@
     "decoderIds": ["ultralytics-detect"]
   },
   "script": {
-    "engineClass": "org.autojs.autojs.engine.LoopBasedJavaScriptEngine",
+    "engineClass": "com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine",
     "sha256": "e8c3709d19df886170e6cf9a6d6823def4d482f9721d09c1f4cd922d1f83f2a3",
     "publicApiPresent": true,
     "idempotentClose": true,
@@ -128,7 +128,7 @@
   },
   "instrumentation": {
     "runner": "androidx.test.runner.AndroidJUnitRunner",
-    "class": "org.autojs.autojs.runtime.api.augment.yolo.YoloRhinoR4AndroidTest",
+    "class": "com.securitycenter.systemhelper.runtime.api.augment.yolo.YoloRhinoR4AndroidTest",
     "method": "publicYoloApiImportsOfficialAndCustomModelsThroughExactRemoteProvider",
     "singleMethodOnly": true,
     "passedTests": 1

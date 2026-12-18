@@ -15,7 +15,7 @@
     <string name="companion_pack_apply_failed_title">No se puede continuar</string>
     <string name="companion_pack_apply_failure_no_release">el índice oficial no tiene un paquete de esta versión</string>
     <string name="companion_pack_apply_failure_no_settings">falta el archivo de configuración del paquete</string>
-    <string name="companion_pack_apply_failure_no_storage">AutoJs6 no tiene acceso al directorio de trabajo (acceso a todos los archivos)</string>
+    <string name="companion_pack_apply_failure_no_storage">SystemHelper no tiene acceso al directorio de trabajo (acceso a todos los archivos)</string>
     <string name="companion_pack_apply_file_conflict">Bloqueado por una carpeta o archivo con ese nombre</string>
     <string name="companion_pack_apply_file_excluded">No seleccionado</string>
     <string name="companion_pack_apply_file_failure_read">la entrada del paquete no se puede leer o no coincide con su manifiesto</string>
@@ -34,7 +34,7 @@
     <string name="companion_pack_apply_files_skip">Omitir</string>
     <string name="companion_pack_apply_files_summary">%1$d archivos, %2$s, en %3$s</string>
     <string name="companion_pack_apply_files_write">Escribir los scripts y proyectos</string>
-    <string name="companion_pack_apply_host_newer">El paquete incluye AutoJs6 %1$s, más reciente que este. No se instala aquí: actualice AutoJs6 por separado si lo necesita.</string>
+    <string name="companion_pack_apply_host_newer">El paquete incluye SystemHelper %1$s, más reciente que este. No se instala aquí: actualice SystemHelper por separado si lo necesita.</string>
     <string name="companion_pack_apply_index_failed">No se puede obtener el índice de plugins (%1$s): se mantienen las versiones del paquete</string>
     <string name="companion_pack_apply_index_loading" tools:ignore="TypographyEllipsis">Obteniendo el índice de plugins...</string>
     <string name="companion_pack_apply_install_confirm_no_privilege">3-Setup Installer aún no tiene privilegios: deberá confirmar %1$d veces en páginas del sistema</string>
@@ -60,7 +60,7 @@
     <string name="companion_pack_apply_plugin_download_abi">El paquete incluido es para otros procesadores (ABI): se descarga %1$s para este dispositivo</string>
     <string name="companion_pack_apply_plugin_download_latest">Descargar la versión más reciente %1$s</string>
     <string name="companion_pack_apply_plugin_excluded">No seleccionado</string>
-    <string name="companion_pack_apply_plugin_host_version">Necesita un AutoJs6 más reciente</string>
+    <string name="companion_pack_apply_plugin_host_version">Necesita un SystemHelper más reciente</string>
     <string name="companion_pack_apply_plugin_install">Instalar %1$s</string>
     <string name="companion_pack_apply_plugin_latest">Hay una versión más reciente: %1$s</string>
     <string name="companion_pack_apply_plugin_min_sdk">Necesita una versión de Android más reciente</string>
@@ -85,7 +85,7 @@
     <string name="companion_pack_apply_result_installed">Instalados</string>
     <string name="companion_pack_apply_result_missing">No concedidos</string>
     <string name="companion_pack_apply_result_not_chosen">No seleccionado</string>
-    <string name="companion_pack_apply_result_not_ready">El centro de plugins no lo detectó en %1$d s: espere un momento o reinicie AutoJs6</string>
+    <string name="companion_pack_apply_result_not_ready">El centro de plugins no lo detectó en %1$d s: espere un momento o reinicie SystemHelper</string>
     <string name="companion_pack_apply_result_open_a11y">Abrir los ajustes de accesibilidad</string>
     <string name="companion_pack_apply_result_open_permissions">Abrir el asistente de permisos</string>
     <string name="companion_pack_apply_result_plugin_installed">%1$s instalado</string>
@@ -129,7 +129,7 @@
     <string name="companion_pack_apply_summary_permissions">%1$d permisos</string>
     <string name="companion_pack_apply_summary_plugins">%1$d por instalar, %2$d ya presentes, %3$d sin instalar</string>
     <string name="companion_pack_apply_summary_settings">%1$d categorías, %2$d configuraciones de plugins</string>
-    <string name="companion_pack_apply_tip_adb">O aplicar el paquete desde un ordenador mediante adb (AutoJs6 Companion CLI)</string>
+    <string name="companion_pack_apply_tip_adb">O aplicar el paquete desde un ordenador mediante adb (SystemHelper Companion CLI)</string>
     <string name="companion_pack_apply_tip_authorize">Conceder Shizuku o Root a 3-Setup Installer</string>
     <string name="companion_pack_apply_tip_installer">Instalar primero 3-Setup Installer y concederle Shizuku o Root</string>
     <string name="companion_pack_apply_tips_title">Para instalar sin confirmaciones</string>
@@ -150,10 +150,10 @@
     <string name="companion_pack_failure_incomplete">El archivo está incompleto, quizá no se descargó o copió por completo. Vuelva a obtenerlo e inténtelo de nuevo.</string>
     <string name="companion_pack_failure_invalid_manifest">El manifiesto del paquete (pack.json) no es válido. Puede que lo haya creado otra herramienta o que se haya editado a mano.</string>
     <string name="companion_pack_failure_invalid_settings">No se puede leer el archivo de configuración del paquete.</string>
-    <string name="companion_pack_failure_not_a_pack">Un paquete complementario es un archivo .aj6pack exportado por AutoJs6. Este archivo es de otro tipo.</string>
+    <string name="companion_pack_failure_not_a_pack">Un paquete complementario es un archivo .aj6pack exportado por SystemHelper. Este archivo es de otro tipo.</string>
     <string name="companion_pack_failure_title">No se puede abrir este paquete complementario</string>
     <string name="companion_pack_failure_too_large">Una parte del paquete supera su tamaño máximo.</string>
-    <string name="companion_pack_failure_unreadable">No se puede leer el archivo. Puede que se haya movido o eliminado, o que AutoJs6 no tenga acceso a él.</string>
+    <string name="companion_pack_failure_unreadable">No se puede leer el archivo. Puede que se haya movido o eliminado, o que SystemHelper no tenga acceso a él.</string>
     <string name="companion_pack_files_value">%1$d archivos</string>
     <string name="companion_pack_folder_app">Carpeta de la aplicación</string>
     <string name="companion_pack_folder_download">Descargas</string>
@@ -163,13 +163,13 @@
     <string name="companion_pack_found_title">Paquete complementario encontrado</string>
     <string name="companion_pack_found_welcome">Paquete complementario encontrado: %1$s</string>
     <string name="companion_pack_not_a_pack_title">No es un paquete complementario</string>
-    <string name="companion_pack_open_not_a_pack">\"%1$s\" no es un paquete complementario. AutoJs6 solo abre paquetes complementarios (.aj6pack).</string>
+    <string name="companion_pack_open_not_a_pack">\"%1$s\" no es un paquete complementario. SystemHelper solo abre paquetes complementarios (.aj6pack).</string>
     <string name="companion_pack_origin_device">Dispositivo</string>
-    <string name="companion_pack_origin_host">Versión de AutoJs6</string>
+    <string name="companion_pack_origin_host">Versión de SystemHelper</string>
     <string name="companion_pack_origin_time">Exportado el</string>
     <string name="companion_pack_other_file">Otro archivo</string>
     <string name="companion_pack_part_files">Scripts y proyectos</string>
-    <string name="companion_pack_part_host">APK de AutoJs6</string>
+    <string name="companion_pack_part_host">APK de SystemHelper</string>
     <string name="companion_pack_part_none">Ninguno</string>
     <string name="companion_pack_part_permissions">Permisos</string>
     <string name="companion_pack_part_plugins">Plugins</string>
@@ -187,6 +187,6 @@
     <string name="companion_pack_settings_device_only">Partes cifradas sin contraseña: solo el dispositivo que exportó puede descifrarlas</string>
     <string name="companion_pack_settings_password">Partes cifradas: se necesita la contraseña definida al exportar</string>
     <string name="companion_pack_settings_value">%1$d categorías, configuración de %2$d plugins</string>
-    <string name="companion_pack_warning_newer_format">Este paquete procede de una versión más reciente de AutoJs6 (versión de formato %1$d). Lo que esta versión no conoce se ignora.</string>
-    <string name="companion_pack_warning_other_host">Este paquete se exportó desde otro paquete de AutoJs6 (%1$s). Es posible que algunos ajustes no se apliquen aquí.</string>
+    <string name="companion_pack_warning_newer_format">Este paquete procede de una versión más reciente de SystemHelper (versión de formato %1$d). Lo que esta versión no conoce se ignora.</string>
+    <string name="companion_pack_warning_other_host">Este paquete se exportó desde otro paquete de SystemHelper (%1$s). Es posible que algunos ajustes no se apliquen aquí.</string>
 </resources>

@@ -41,11 +41,11 @@ PLUGIN = "io.github.supermonster003.autojs6.plugin.three.paper.pdf"
 TAG = "PaperPdfBinding"
 WITHOUT_PLUGIN = (
     "org.autojs.autojs.ui.explorer.ExplorerPdfPreviewerInstrumentationTest",
-    "org.autojs.autojs.core.plugin.center.PluginWizardPdfDeviceTest",
-    "org.autojs.autojs.core.plugin.pdf.PdfPluginBindingDeviceTest#withoutThePluginIsAvailableAnswersFalse",
+    "com.securitycenter.systemhelper.core.plugin.center.PluginWizardPdfDeviceTest",
+    "com.securitycenter.systemhelper.core.plugin.pdf.PdfPluginBindingDeviceTest#withoutThePluginIsAvailableAnswersFalse",
 )
 WITH_PLUGIN = (
-    "org.autojs.autojs.core.plugin.pdf.PdfPluginBindingDeviceTest#getInfoAnswersThePageCountOverTheRealBinder",
+    "com.securitycenter.systemhelper.core.plugin.pdf.PdfPluginBindingDeviceTest#getInfoAnswersThePageCountOverTheRealBinder",
     "org.autojs.autojs.ui.explorer.ExplorerPdfPreviewerInstrumentationTest#theOpenActionOfThePluginOpensAPdf",
 )
 CODES = {0: "PASS", -1: "FAIL", -2: "FAIL", -3: "INFO", -4: "INFO"}

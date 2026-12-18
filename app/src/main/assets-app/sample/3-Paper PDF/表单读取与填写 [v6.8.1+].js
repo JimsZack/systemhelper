@@ -1,7 +1,7 @@
 /**
  * 表单读取与填写 [v6.8.1+]
  *
- * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用. 本样例需要 AutoJs6 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上:
+ * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用. 本样例需要 SystemHelper 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上:
  * 插件为 1.0.x 时 pdf.forms 等 1.1.0 的新方法失败于 UNSUPPORTED, 本样例给出提示后结束.
  * 演示:
  * 1. pdf.forms 列出表单 (AcroForm) 字段: name 为全限定字段名 (填写时以它为准), type 为 text, checkbox, radio, combo, list,
@@ -107,7 +107,7 @@ function demoForm(path) {
 function sampleValue(field) {
     let options = field.options || [];
     if (field.type === 'text') {
-        let value = field.password ? '0000' : field.multiline ? 'AutoJs6\n3-Paper PDF' : 'AutoJs6';
+        let value = field.password ? '0000' : field.multiline ? 'SystemHelper\n3-Paper PDF' : 'SystemHelper';
         return field.maxLength ? value.slice(0, field.maxLength) : value;
     }
     if (field.type === 'checkbox') return !field.value;
@@ -194,13 +194,13 @@ if (!pdf.isAvailable()) {
     /* 4. 扁平化: 同样的值填写后把全部字段并入页面内容. 字段名数组 (例如 flatten: ['name']) 只扁平化所列的字段. */
     step('flatten', () => {
         let result = pdf.fillForm(source, outPath('form-flat.pdf'), values, { flatten: true });
-        let hits = pdf.search(result.path, 'AutoJs6');
+        let hits = pdf.search(result.path, 'SystemHelper');
         summary.flatten = {
             fields: pdf.forms(result.path).length,
             formFieldCount: pdf.info(result.path).formFieldCount,
             hits: hits.map(h => h.page),
         };
-        console.log('已扁平化:', result.path, '| 剩余字段:', summary.flatten.fields, '| 搜索 AutoJs6 的命中页:', JSON.stringify(summary.flatten.hits));
+        console.log('已扁平化:', result.path, '| 剩余字段:', summary.flatten.fields, '| 搜索 SystemHelper 的命中页:', JSON.stringify(summary.flatten.hits));
     });
 }
 

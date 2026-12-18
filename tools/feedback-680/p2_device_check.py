@@ -37,8 +37,8 @@ RUNNER = f'{TEST_PKG}/androidx.test.runner.AndroidJUnitRunner'
 RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
 TEST_CLASSES = [
     'org.autojs.autojs.project.ProjectLauncherInstrumentationTest',
-    'org.autojs.autojs.engine.NodeWorkspaceWriteBackInstrumentationTest',
-    'org.autojs.autojs.core.console.ConsoleViewMemoryDiagnosticsLinkDeviceTest',
+    'com.securitycenter.systemhelper.engine.NodeWorkspaceWriteBackInstrumentationTest',
+    'com.securitycenter.systemhelper.core.console.ConsoleViewMemoryDiagnosticsLinkDeviceTest',
 ]
 NODE_DIR = 'files/f680-node'
 RETAIN_SCRIPT = 'files/f680-retain.js'

@@ -44,25 +44,25 @@ CASES = ROOT / "app/src/androidTest/assets/rhino/class-syntax-cases.js"
 ASYNC_CASES = ROOT / "app/src/androidTest/assets/rhino/async-cases.js"
 UI_CASE = ROOT / "app/src/androidTest/assets/rhino/class-syntax-ui-case.js"
 BUILD_TOOLS = pathlib.Path(os.environ.get("ANDROID_HOME", "E:/.android/sdk")) / "build-tools/37.0.0"
-INRT_PACKAGE = "org.autojs.autojs6.inrt"
+INRT_PACKAGE = "com.securitycenter.systemhelper.inrt"
 INRT_TAG = "RhinoClassCase"
 INRT_TIMEOUT_SECONDS = 180
-APP_PACKAGE = "org.autojs.autojs6"
+APP_PACKAGE = "com.securitycenter.systemhelper"
 CALLBACK_FIXTURES = f"/sdcard/Android/data/{APP_PACKAGE}/files/java-callback-fixtures"
-RUNNER = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
-LOOPER = "org.autojs.autojs.core.looper.ScriptLooperCompatibilityDeviceTest"
-JAVA_CALLBACKS = "org.autojs.autojs.engine.RuntimeJavaCallbacksNativeTest"
+RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
+LOOPER = "com.securitycenter.systemhelper.core.looper.ScriptLooperCompatibilityDeviceTest"
+JAVA_CALLBACKS = "com.securitycenter.systemhelper.engine.RuntimeJavaCallbacksNativeTest"
 DEFAULT_CLASSES = [
-    "org.autojs.autojs.engine.RhinoConstScopingDeviceTest",
-    "org.autojs.autojs.engine.RhinoClassSyntaxDeviceTest",
-    "org.autojs.autojs.engine.RhinoAsyncDeviceTest",
-    "org.autojs.autojs.engine.RhinoUnicodePropertyEscapeDeviceTest",
-    "org.autojs.autojs.core.ui.widget.JsListViewDataBindingDeviceTest",
-    "org.autojs.autojs.runtime.api.modules.images.ImagesResizeRhinoInstrumentationTest",
-    "org.autojs.autojs.rhino.KotlinReflectionDeviceTest",
-    "org.autojs.autojs.rhino.AndroidClassLoaderRawDexDeviceTest",
-    "org.autojs.autojs.rhino.ClassFileDexerDeviceTest",
-    "org.autojs.autojs.rhino.JavaNioDesugarDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoConstScopingDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoClassSyntaxDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoAsyncDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoUnicodePropertyEscapeDeviceTest",
+    "com.securitycenter.systemhelper.core.ui.widget.JsListViewDataBindingDeviceTest",
+    "com.securitycenter.systemhelper.runtime.api.modules.images.ImagesResizeRhinoInstrumentationTest",
+    "com.securitycenter.systemhelper.rhino.KotlinReflectionDeviceTest",
+    "com.securitycenter.systemhelper.rhino.AndroidClassLoaderRawDexDeviceTest",
+    "com.securitycenter.systemhelper.rhino.ClassFileDexerDeviceTest",
+    "com.securitycenter.systemhelper.rhino.JavaNioDesugarDeviceTest",
     f"{JAVA_CALLBACKS}#typeNamesMatchThePlatformFromApi26",
     f"{JAVA_CALLBACKS}#superCallsResolveArrayAndNestedParameterTypes",
 ] + [

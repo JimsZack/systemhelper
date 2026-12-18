@@ -52,24 +52,24 @@ $PSNativeCommandUseErrorActionPreference = $false
 # This is the single R6-P3 concentrated diagnostic runner. It deliberately emits only
 # PARTIAL_DIAGNOSTIC or BLOCKED. It cannot write the final release receipt: the independent final
 # verifier and declared-ABI coverage aggregation remain separate, explicit prerequisites.
-$hostPackage = 'org.autojs.autojs6'
-$hostTestPackage = 'org.autojs.autojs6.test'
+$hostPackage = 'com.securitycenter.systemhelper'
+$hostTestPackage = 'com.securitycenter.systemhelper.test'
 $pluginPackage = 'io.github.supermonster003.autojs6.plugin.python.runtime'
 $consumerPackage = 'org.autojs.plugin.python.runtime.consumer'
 $consumerTestPackage = 'org.autojs.plugin.python.runtime.consumer.test'
 $hostRunner = "$hostTestPackage/androidx.test.runner.AndroidJUnitRunner"
 $consumerRunner = "$consumerTestPackage/androidx.test.runner.AndroidJUnitRunner"
 $availabilityTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeR6ProviderAvailabilityInstrumentationTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeR6ProviderAvailabilityInstrumentationTest#' +
     'productionClientMatchesExplicitProviderAvailabilityPhase'
 $relayTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeR6SessionRelayInstrumentationTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeR6SessionRelayInstrumentationTest#' +
     'alternateUidCannotMutateRelayedSessionAndOwnerStillCompletesExactlyOnce'
 $cancelRebindTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginCancelRebindDiagnosticTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginCancelRebindDiagnosticTest#' +
     'cancelAfterStartedKillsOldBinderThenExactRebindRunsFiniteRequestOnce'
 $timeoutRebindTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginTimeoutRebindDiagnosticTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginTimeoutRebindDiagnosticTest#' +
     'providerTimeoutFailsBeforeOldBinderDeathThenExactRebindRunsFiniteRequest'
 $sameSignerTest =
     'org.autojs.plugin.python.runtime.consumer.PythonRuntimeSameSignerDifferentUidAndroidTest#' +

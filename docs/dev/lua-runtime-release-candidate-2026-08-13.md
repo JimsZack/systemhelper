@@ -64,7 +64,7 @@ release verifier 在同一 revision 上独立复核通过：
 三个环境使用上述同一组冻结产物，并运行同一个 exact selector：
 
 ```text
-org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
+com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
 ```
 
 该方法顺序验证标量执行、console、`device.info`、受控模块快照、会话释放和

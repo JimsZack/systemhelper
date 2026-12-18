@@ -28,12 +28,12 @@ import subprocess
 import sys
 import time
 
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
 CLASSES = {
-    'panel': 'org.autojs.autojs.ui.edit.debug.EditorDebugPanelDeviceTest',
-    'ui': 'org.autojs.autojs.ui.edit.debug.EditorDebugUiDeviceTest',
-    'e4': 'org.autojs.autojs.ui.edit.debug.EditorE4FixesDeviceTest',
+    'panel': 'com.securitycenter.systemhelper.ui.edit.debug.EditorDebugPanelDeviceTest',
+    'ui': 'com.securitycenter.systemhelper.ui.edit.debug.EditorDebugUiDeviceTest',
+    'e4': 'com.securitycenter.systemhelper.ui.edit.debug.EditorE4FixesDeviceTest',
 }
 REMOTE_PREFIX = '/data/local/tmp/probe-p8-panel-'
 

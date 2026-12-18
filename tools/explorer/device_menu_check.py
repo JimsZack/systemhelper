@@ -1,7 +1,7 @@
 """Device check of the file and directory menus of the file manager (docs/explorer/ROADMAP.md P7.1 - P7.5, D15, D20,
 D21, T23 - T25, appendix B Q18).
 
-    py -3.12 -I tools/explorer/device_menu_check.py SERIAL [--package org.autojs.autojs6] [--values values-zh]
+    py -3.12 -I tools/explorer/device_menu_check.py SERIAL [--package com.securitycenter.systemhelper] [--values values-zh]
         [--plugins archive,autojs4] [--archive-title "3-Stack Archive"] [--backups] [--columns4] [--no-drag]
         [--shots DIR] [--prefix p7-tablet] [--groups P7A,P7B]
 
@@ -329,7 +329,7 @@ def to_p7check(serial, package):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--values", default="values")
     parser.add_argument("--plugins", default="")
     parser.add_argument("--archive-title", default="3-Stack Archive")

@@ -61,7 +61,7 @@ SCRIPT = ("var list = [];\n"
 # Reads the reachable finished runtimes before and after the host collects garbage, and the Java heap the VM reports.
 # zh-CN: 读取宿主回收前后仍可达的已结束 runtime, 以及虚拟机报告的 Java 堆.
 PROBE = """
-let d = org.autojs.autojs.runtime.memory.MemoryDiagnostics.INSTANCE;
+let d = com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics.INSTANCE;
 let raw = d.retainedCount();
 let s = d.collect(10000);
 let left = d.retained();

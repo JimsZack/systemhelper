@@ -23,7 +23,7 @@
             android:textSize="14sp"
             android:textStyle="bold" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_feature_mono"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -31,7 +31,7 @@
             android:minHeight="42dp"
             android:text="@string/text_ace_editor_font_feature_mono" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_feature_nerd"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -39,7 +39,7 @@
             android:minHeight="42dp"
             android:text="@string/text_ace_editor_font_feature_nerd" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_feature_variable"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -47,7 +47,7 @@
             android:minHeight="42dp"
             android:text="@string/text_ace_editor_font_feature_variable" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_feature_cn"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -55,7 +55,7 @@
             android:minHeight="42dp"
             android:text="@string/text_ace_editor_font_feature_cn" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_feature_jp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -63,7 +63,7 @@
             android:minHeight="42dp"
             android:text="@string/text_ace_editor_font_feature_jp" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_feature_other"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -82,7 +82,7 @@
             android:textSize="14sp"
             android:textStyle="bold" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_type_built_in"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -90,7 +90,7 @@
             android:minHeight="42dp"
             android:text="@string/text_ace_editor_font_built_in" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_type_installed"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -98,7 +98,7 @@
             android:minHeight="42dp"
             android:text="@string/text_installed" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/font_type_not_installed"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

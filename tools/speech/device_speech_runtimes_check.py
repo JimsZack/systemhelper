@@ -155,7 +155,7 @@ var OUT = "@@OUT@@", GRANTS = @@GRANTS@@;
 var r = { before: {}, after: {} };
 try {
     Object.keys(GRANTS).forEach(function (name) {
-        var key = org.autojs.autojs.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(name);
+        var key = com.securitycenter.systemhelper.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(name);
         var before = key.storedOrNull();
         r.before[name] = before === null ? "absent" : String(before);
         if (GRANTS[name] === "absent") key.set(null, true); else key.set(java.lang.Boolean.valueOf(GRANTS[name] === "true"), true);

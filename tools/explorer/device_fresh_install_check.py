@@ -1,6 +1,6 @@
 """Fresh-install check of the working directory auto creation (docs/explorer/ROADMAP.md P1.5 / T14).
 
-    py -3.12 -I tools/explorer/device_fresh_install_check.py SERIAL [--apk PATH] [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_fresh_install_check.py SERIAL [--apk PATH] [--package com.securitycenter.systemhelper]
         [--wipe-working-dir] [--timeout 40]
 
 Preconditions:
@@ -203,7 +203,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
     parser.add_argument("--apk", help="install this APK first (install -r)")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--wipe-working-dir", action="store_true", help="allow removing an existing /sdcard/Scripts")
     parser.add_argument("--timeout", type=int, default=40, help="seconds to wait for each screen state")
     parser.add_argument("--tap-grant", action="store_true", help="tap the panel's \"Grant permission\" and come back with Back")

@@ -36,8 +36,8 @@ from device_bench import clear_log, console_lines, pref_value_js  # noqa: E402
 HOST = HERE.parents[1]
 DEFAULT_CASES = HOST / "app" / "build" / "script-modules-device"
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
 MARK = "AJ6EVAL"
 DEBUG_PRINT_KEY = "key_$_script_module_debug_print"
 SWITCH_MARK = "AJ6SWITCH"
@@ -133,7 +133,7 @@ def run_script(serial, remote, out, count, wait, run):
 def set_pref(serial, key, value, label):
     """Sets the boolean preference [key] through Pref.putBooleanSync in a small script and returns its previous value."""
     lines = [
-        "var pref = org.autojs.autojs.core.pref.Pref.INSTANCE;",
+        "var pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;",
         f"var before = {pref_value_js(key)};",
         f"pref.putBooleanSync('{key}', {'true' if value else 'false'});",
         f"console.log('{SWITCH_MARK} ' + before + ' ' + {pref_value_js(key)});",

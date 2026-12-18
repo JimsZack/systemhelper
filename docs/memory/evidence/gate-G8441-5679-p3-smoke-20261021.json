@@ -70,14 +70,14 @@
       "scenario": "S4a",
       "mode": "normal",
       "outcome": "crashed",
-      "tail": "INSTRUMENTATION_STATUS: class=org.autojs.autojs.memory.RuntimeLeakGateDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=\norg.autojs.autojs.memory.RuntimeLeakGateDeviceTest:\nINSTRUMENTATION_STATUS: test=s04aCaptureScreen\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_RESULT: shortMsg=Process crashed.\nINSTRUMENTATION_CODE: 0\n",
+      "tail": "INSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=\ncom.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest:\nINSTRUMENTATION_STATUS: test=s04aCaptureScreen\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_RESULT: shortMsg=Process crashed.\nINSTRUMENTATION_CODE: 0\n",
       "crashLog": ""
     },
     {
       "scenario": "S4a",
       "mode": "force",
       "outcome": "crashed",
-      "tail": "INSTRUMENTATION_STATUS: class=org.autojs.autojs.memory.RuntimeLeakGateDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=\norg.autojs.autojs.memory.RuntimeLeakGateDeviceTest:\nINSTRUMENTATION_STATUS: test=s04aCaptureScreen\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_RESULT: shortMsg=Process crashed.\nINSTRUMENTATION_CODE: 0\n",
+      "tail": "INSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=\ncom.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest:\nINSTRUMENTATION_STATUS: test=s04aCaptureScreen\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_RESULT: shortMsg=Process crashed.\nINSTRUMENTATION_CODE: 0\n",
       "crashLog": ""
     }
   ],

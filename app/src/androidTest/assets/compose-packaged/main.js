@@ -2,12 +2,12 @@
 
 // Packed by the real APK Builder plugin from the paired INRT Runtime Kit.
 // This fixture uses the default application signer and grants no plugin trust or enable state.
-let runtimeBuild = Number(Packages.org.autojs.autojs6.BuildConfig.VERSION_CODE);
+let runtimeBuild = Number(Packages.com.securitycenter.systemhelper.BuildConfig.VERSION_CODE);
 let applicationBuild = Number(context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode);
 let identity = 'App: ' + applicationBuild + '; runtime: ' + runtimeBuild;
 
 try {
-    if (!Packages.org.autojs.autojs6.BuildConfig.isInrt) {
+    if (!Packages.com.securitycenter.systemhelper.BuildConfig.isInrt) {
         throw new Error('This fixture must run inside a packaged INRT application');
     }
     let count = compose.state(0);

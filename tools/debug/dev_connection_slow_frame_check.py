@@ -35,8 +35,8 @@ import time
 import uuid
 import zipfile
 
-PKG = 'org.autojs.autojs6'
-RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
+PKG = 'com.securitycenter.systemhelper'
+RUN_INTENT = f'{PKG}/com.securitycenter.systemhelper.external.open.RunIntentActivity'
 SERVER_PORT = 7347
 HELPER_SCRIPT = 'files/probe-q240-helper.js'
 MARKER = 'AJ6Q240'
@@ -52,7 +52,7 @@ CHECKS = ('receive', 'send', 'stall-in', 'stall-out')
 
 HELPER = """
 // AutoJs.devPluginService is internal (its getter name carries the module suffix), so find it by prefix.
-let host = org.autojs.autojs.AutoJs.getInstance();
+let host = com.securitycenter.systemhelper.AutoJs.getInstance();
 let getters = host.getClass().getMethods();
 let svc = null;
 for (let i = 0; i < getters.length; i++) {

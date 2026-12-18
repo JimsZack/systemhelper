@@ -94,7 +94,7 @@ function safely(body) {
 // zh-CN: 保护模式 (AutoJs6 设置 > 脚本运行 > 保护模式) 会让选择器与节点动作忽略 AutoJs6 自身的窗口.
 // 本脚本刻意以 AutoJs6 主界面为目标, 因此保护模式开启时所有 "屏幕上能找到内容" 的检查都会按设计失败.
 function isGuardModeEnabled() {
-    return Boolean(Packages.org.autojs.autojs.runtime.accessibility.AccessibilityConfig.isUnintendedGuardEnabled());
+    return Boolean(Packages.com.securitycenter.systemhelper.runtime.accessibility.AccessibilityConfig.isUnintendedGuardEnabled());
 }
 
 // One entry per accessibility window: type, package of its root, active / focused flags.
@@ -344,17 +344,17 @@ auto.stateListener({
 });
 
 function canRestartServiceUnattended() {
-    const A11yKeys = Packages.org.autojs.autojs.core.pref.keys.A11yKeys;
-    const RootUtils = Packages.org.autojs.autojs.util.RootUtils;
-    const SecureSettings = Packages.org.autojs.autojs.util.SettingsUtils.SecureSettings;
-    const WrappedShizuku = Packages.org.autojs.autojs.runtime.api.WrappedShizuku.INSTANCE;
+    const A11yKeys = Packages.com.securitycenter.systemhelper.core.pref.keys.A11yKeys;
+    const RootUtils = Packages.com.securitycenter.systemhelper.util.RootUtils;
+    const SecureSettings = Packages.com.securitycenter.systemhelper.util.SettingsUtils.SecureSettings;
+    const WrappedShizuku = Packages.com.securitycenter.systemhelper.runtime.api.WrappedShizuku.INSTANCE;
     return Boolean(A11yKeys.ENABLE_A11Y_SERVICE_WITH_ROOT_ACCESS.get() && RootUtils.isRootAvailable()
         || A11yKeys.ENABLE_A11Y_SERVICE_WITH_SECURE_SETTINGS.get() && SecureSettings.isGranted(context)
         || A11yKeys.ENABLE_A11Y_SERVICE_WITH_SHIZUKU.get() && WrappedShizuku.isOperational());
 }
 
 if (canRestartServiceUnattended()) {
-    const tool = new Packages.org.autojs.autojs.core.accessibility.AccessibilityTool(context);
+    const tool = new Packages.com.securitycenter.systemhelper.core.accessibility.AccessibilityTool(context);
     const serviceBefore = auto.service;
 
     // Stop and start are issued separately with the unbind observed in between. Re-enabling the

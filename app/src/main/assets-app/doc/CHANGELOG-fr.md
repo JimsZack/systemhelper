@@ -4,6 +4,33 @@
 
 ******
 
+# v6.9.2
+
+###### 2026/12/10 - SystemHelper 6.9.2
+
+* `Fonctionnalité` Remplacement de l'icône Android héritée par une icône SystemHelper originale en forme de bouclier avec un signe plus.
+* `Amélioration` Les README traduits distinguent désormais les manuels amont et l'extension VSCode maintenue séparément, expliquent que le Centre de plugins référence des paquets externes et fournissent les étapes de compilation de SystemHelper.
+* `Amélioration` Les instantanés de protocoles versionnés sont maintenant archivés dans docs/upstream-protocol/ avec leurs notices de provenance et de licence.
+* `Dépendance` Aucune nouvelle dépendance externe.
+
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `Fonctionnalité` Les paramètres du Plugin Center ajoutent une option pour activer la source intégrée de File Inspector. Elle est désactivée par défaut; son activation utilise l'implémentation incluse dans SystemHelper, tandis que sa désactivation conserve le recours au plugin autonome.
+* `Amélioration` File Inspector accède uniquement en lecture au content URI choisi par l'utilisateur et utilise une lecture en flux bornée. Le code source est intégré sous licence MPL-2.0, avec la provenance amont et les mentions conservées dans NOTICE.
+* `Dépendance` L'intégration intégrée n'embarque ni APK de plugin ni AAR binaire amont; elle utilise les API de projet validées de l'hôte.
+
+# v6.9.0
+
+###### 2026/12/10 - SystemHelper 6.9.0
+
+* `Astuce` SystemHelper 6.9.0 poursuit le code source AutoJs6 6.8.1 avec sa propre identité d application.
+* `Fonctionnalité` Les paramètres du Plugin Center ajoutent une option pour utiliser la source intégrée d APK Builder Template. Elle est désactivée par défaut; activée, l hôte utilise l implémentation incluse dans SystemHelper, et désactivée, le plugin autonome reste inchangé.
+* `Correction` Les APK de production de l hôte incluent maintenant le modèle intégré et le magasin de clés de signature par défaut, et CI vérifie les deux ressources.
+* `Amélioration` L implémentation APK Builder est partagée entre l hôte et le projet de plugin autonome; l inventaire consigne les origines des index et l état de révision de chaque entrée.
+* `Dépendance` Le parcours APK Builder intégré n ajoute aucun APK de plugin téléchargé ni nouvelle dépendance Maven externe.
+
 # v6.8.1
 
 ###### 2026/12/05 - Version finale, le projet n'est plus maintenu

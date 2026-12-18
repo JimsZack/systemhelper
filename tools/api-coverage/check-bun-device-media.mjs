@@ -93,7 +93,7 @@ assert.deepEqual(hostCalls, [], 'Reading the family must not call the host');
 for (const name of ['rotation', 'orientation', 'imei', 'serial']) assert.equal(typeof Object.getOwnPropertyDescriptor(host.device, name)?.get, 'function', `device.${name} getter`);
 
 // Method tables: client == host white list; the grants are host grants with plugin center switches and strings.
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const protocol = engine('NodeBridgeProtocol.kt'), deviceBridge = engine('RuntimeDeviceBridge.kt'), bridge = engine('BunAutomationBridge.kt');
 const registry = (text, name) => {
   const body = text.match(new RegExp(`val ${name}(?:: Set<String>)? = setOf\\(([^)]*)\\)`))?.[1];
@@ -108,7 +108,7 @@ assert.deepEqual(sdk.HOST_API_METHODS['media.library'], ['scanFile'], 'media.lib
 for (const pattern of [/Grants\.DEVICE_CONTROL to NodeBridgeModules\.deviceMethods \+ NodeBridgeModules\.deviceRhinoControls \+ RuntimeDeviceBridge\.methods/,
   /Grants\.MEDIA_CONTROL to NodeBridgeModules\.mediaPlaybackMethods/, /Grants\.MEDIA_LIBRARY to setOf\("scanFile"\)/,
   /Grants\.DEVICE_IDENTIFIERS in grants\) add\(NodeBridgePermissionManifest\.DEVICE_IDENTIFIERS\)/]) assert(pattern.test(bridge), `BunAutomationBridge ${pattern}`);
-const grantsFile = read(resolve(root, 'app/src/main/java/org/autojs/autojs/core/plugin/bun/BunHostCapabilityGrants.kt'));
+const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
 const strings = read(resolve(root, 'app/src/main/res/values/strings_bun_device.xml')) + read(resolve(root, 'app/src/main/res/values/strings_bun_media.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];

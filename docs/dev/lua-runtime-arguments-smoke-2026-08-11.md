@@ -42,7 +42,7 @@ Capability Broker 权限。
 精确 selector：
 
 ```text
-org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
+com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
 ```
 
 测试先执行 `return 7`，再传入：

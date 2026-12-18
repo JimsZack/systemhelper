@@ -13,7 +13,7 @@
         android:fitsSystemWindows="true"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
@@ -27,7 +27,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent"
                 android:layout_gravity="end" />
-        </org.autojs.autojs.theme.widget.ThemeColorToolbar>
+        </com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar>
     </com.google.android.material.appbar.AppBarLayout>
 
     <FrameLayout
@@ -136,7 +136,7 @@
                         android:layout_marginTop="8dp"
                         android:orientation="horizontal">
 
-                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
@@ -150,7 +150,7 @@
                                 android:lineSpacingMultiplier="1.1"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content" />
-                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                        </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                         <ImageView
                             android:id="@+id/select_source"
@@ -171,7 +171,7 @@
                         android:layout_marginTop="8dp"
                         android:orientation="horizontal">
 
-                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
@@ -185,7 +185,7 @@
                                 android:lineSpacingMultiplier="1.1"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content" />
-                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                        </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                         <ImageView
                             android:id="@+id/select_output"
@@ -217,7 +217,7 @@
                         android:textAppearance="@style/TextAppearance.AppCompat.Body2"
                         android:textColor="?android:textColorSecondary" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:hint="@string/text_app_name"
@@ -228,9 +228,9 @@
                             android:inputType="text"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content" />
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:id="@+id/package_name_parent"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -241,13 +241,13 @@
                         <!--  ! Input limitation will be handled in Java/Kotlin class. -->
                         <!--  ! zh-CN: 将于 Java/Kotlin 类中处理输入限制. -->
                         <!--  # android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890_." -->
-                        <org.autojs.autojs.ui.widget.PackageNameEditTextView
+                        <com.securitycenter.systemhelper.ui.widget.PackageNameEditTextView
                             android:id="@+id/package_name"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:inputType="text"
                             android:imeOptions="actionNext" />
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -261,7 +261,7 @@
                             android:layout_weight="1"
                             android:orientation="vertical">
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                 android:id="@+id/version_name_parent"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -275,9 +275,9 @@
                                     android:layout_height="wrap_content"
                                     android:inputType="text"
                                     tools:text="1.0.0" />
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                 android:id="@+id/version_code_parent"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -291,7 +291,7 @@
                                     android:layout_height="wrap_content"
                                     android:inputType="number"
                                     tools:text="1" />
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
                         </LinearLayout>
 
                         <LinearLayout
@@ -332,7 +332,7 @@
                         android:textAppearance="@style/TextAppearance.AppCompat.Body2"
                         android:textColor="?android:textColorSecondary" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_requires_shared_storage"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -348,7 +348,7 @@
                         android:text="@string/text_launch_requires_shared_storage_summary"
                         android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_run_on_boot"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -356,7 +356,7 @@
                         android:paddingStart="4dp"
                         android:paddingEnd="4dp" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_logs_visible"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -364,7 +364,7 @@
                         android:paddingStart="4dp"
                         android:paddingEnd="4dp" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_splash_visible"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -372,7 +372,7 @@
                         android:paddingStart="4dp"
                         android:paddingEnd="4dp" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_launcher_visible"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -380,7 +380,7 @@
                         android:paddingStart="4dp"
                         android:paddingEnd="4dp" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_log_shortcut_visible"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -388,7 +388,7 @@
                         android:paddingStart="4dp"
                         android:paddingEnd="4dp" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_settings_shortcut_visible"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -396,7 +396,7 @@
                         android:paddingStart="4dp"
                         android:paddingEnd="4dp" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:id="@+id/launch_slug_parent"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -410,7 +410,7 @@
                             android:layout_height="wrap_content"
                             android:inputType="text"
                             android:maxLines="2" />
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
                 </LinearLayout>
 
                 <LinearLayout
@@ -558,7 +558,7 @@
                         android:paddingEnd="0dp"
                         android:visibility="gone">
 
-                        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                             android:id="@+id/checkbox_accessibility_service"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -567,7 +567,7 @@
                             android:paddingEnd="4dp"
                             android:text="@string/text_apk_accessibility_service" />
 
-                        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                             android:id="@+id/checkbox_notification_listener_service"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -585,7 +585,7 @@
                             android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
                     </LinearLayout>
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_runtime_dex_compilation"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -735,7 +735,7 @@
             </LinearLayout>
         </ScrollView>
 
-        <org.autojs.autojs.theme.widget.ThemeColorFloatingActionButton
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorFloatingActionButton
             android:id="@+id/fab"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

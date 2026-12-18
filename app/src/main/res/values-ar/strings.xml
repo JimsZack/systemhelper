@@ -49,7 +49,7 @@
     <string name="default_value_working_directory">/نصوص</string>
     <string name="description_ace_lsp_file_types_preference">لا يبدأ LSP إلا للملفات التي تنتهي أسماؤها بإحدى اللواحق المحددة. يعيد خيار \"استخدام الافتراضي\" مجموعة لواحق JavaScript و TypeScript و JSON و Auto.js و Node.js.</string>
     <string name="description_local_network_permission">السماح بالاتصال بالأجهزة والخدمات على الشبكة المحلية, بما فيها VS Code و JetBrains IDE. يمكن للبرامج النصية طلب هذا الإذن صراحة.</string>
-    <string name="description_screen_capture_sharing">عند التفعيل (الافتراضي), يتشارك جميع طالبي التقاط الشاشة في عملية AutoJs6 جلسة التقاط واحدة: النصوص البرمجية لـ Rhino, والنصوص البرمجية الفرعية لـ execScript, وعمليات تنفيذ Node.js / Bun, وصفحات الويب التي تستخدم getDisplayMedia, ولقطة الشاشة الاحتياطية للمكونات الإضافية مثل MCP Server, وتسجيلات الشاشة. يعرض أول طالب نافذة إذن النظام, وينضم الطالبون اللاحقون ذوو الخيارات المتوافقة دون نافذة, وتُحرَّر الجلسة فور مغادرة آخر مشارك.\n\nإذا كانت خيارات الطالب لا تتوافق مع الجلسة الحالية (اتجاه أو حجم مختلف محدد صراحةً, أو تدفق إطارات isAsync), فإنه ينشئ جلسة خاصة به ويعرض نافذة الإذن مرة أخرى. ثم يوقف النظام الجلسة الحالية, ويطلب مشاركوها التقاط الشاشة من جديد عند الالتقاط التالي. لا يمكن تشغيل سوى تسجيل شاشة واحد في كل مرة.\n\nعند الإيقاف, يطلب كل طالب الإذن وينشئ جلسته الخاصة, كما في 6.8.0 والإصدارات السابقة, ويقاطع الطالبون بعضهم بعضًا. تسري التغييرات عند الطلب التالي ولا تؤثر على الجلسات الحالية.</string>
+    <string name="description_screen_capture_sharing">عند التفعيل (الافتراضي), يتشارك جميع طالبي التقاط الشاشة في عملية SystemHelper جلسة التقاط واحدة: النصوص البرمجية لـ Rhino, والنصوص البرمجية الفرعية لـ execScript, وعمليات تنفيذ Node.js / Bun, وصفحات الويب التي تستخدم getDisplayMedia, ولقطة الشاشة الاحتياطية للمكونات الإضافية مثل MCP Server, وتسجيلات الشاشة. يعرض أول طالب نافذة إذن النظام, وينضم الطالبون اللاحقون ذوو الخيارات المتوافقة دون نافذة, وتُحرَّر الجلسة فور مغادرة آخر مشارك.\n\nإذا كانت خيارات الطالب لا تتوافق مع الجلسة الحالية (اتجاه أو حجم مختلف محدد صراحةً, أو تدفق إطارات isAsync), فإنه ينشئ جلسة خاصة به ويعرض نافذة الإذن مرة أخرى. ثم يوقف النظام الجلسة الحالية, ويطلب مشاركوها التقاط الشاشة من جديد عند الالتقاط التالي. لا يمكن تشغيل سوى تسجيل شاشة واحد في كل مرة.\n\nعند الإيقاف, يطلب كل طالب الإذن وينشئ جلسته الخاصة, كما في 6.8.0 والإصدارات السابقة, ويقاطع الطالبون بعضهم بعضًا. تسري التغييرات عند الطلب التالي ولا تؤثر على الجلسات الحالية.</string>
     <string name="description_stable_mode">يجعل الوضع المستقر أكثر استقرارًا عند الحصول على حدود تخطيط ، ولكن قد يتم تجاهل بعض النتائج.\nإعادة تشغيل خدمة الوصول المطلوبة.</string>
     <string name="dialog_button_abandon">تخلَّ</string>
     <string name="dialog_button_activate">تفعيل</string>
@@ -94,8 +94,8 @@
     <string name="error_argument_name_for_class_name_and_member_func_name_cannot_be_nullish">لا يمكن أن تكون الوسائط %1$s بالنسبة لـ %2$s#%3$s فارغة</string>
     <string name="error_arguments_cannot_be_empty">لا يمكن أن تكون الوسائط فارغة</string>
     <string name="error_arguments_must_be_empty">يجب أن تكون الوسائط فارغة</string>
-    <string name="error_autojs6_version_must_not_be_lower_than_ver">يجب ألا يكون إصدار AutoJs6 أقل من %1$s</string>
-    <string name="error_autojs6_version_number_must_not_be_lower_than_num">يجب ألا يكون رقم إصدار AutoJs6 أقل من %1$s</string>
+    <string name="error_autojs6_version_must_not_be_lower_than_ver">يجب ألا يكون إصدار SystemHelper أقل من %1$s</string>
+    <string name="error_autojs6_version_number_must_not_be_lower_than_num">يجب ألا يكون رقم إصدار SystemHelper أقل من %1$s</string>
     <string name="error_both_bitmap_and_mat_are_null">كلا النقطات والحصيرة فارغة</string>
     <string name="error_cannot_be_null">%s لا يمكن أن يكون فارغا</string>
     <string name="error_cannot_convert_value_into_a_script_runtime_path">لا يمكن تحويل %s إلى مسار وقت تشغيل البرنامج النصي</string>
@@ -106,20 +106,20 @@
     <string name="error_colon_must_follow_a_valid_ip_address">يجب أن يتبع القولون عنوان IP صالحًا</string>
     <string name="error_compass_cannot_be_null">لا يمكن أن تكون البوصلة لاغية</string>
     <string name="error_compose_duplicate_key">يجب أن تستخدم عقد Compose التابعة لنفس الأصل مفاتيح مختلفة.</string>
-    <string name="error_compose_host_too_old">حدث AutoJs6 لاستخدام الإضافة \"%1$s\".</string>
+    <string name="error_compose_host_too_old">حدث SystemHelper لاستخدام الإضافة \"%1$s\".</string>
     <string name="error_compose_internal">حدث خطأ داخلي في ⁨3-Block Compose⁩.</string>
     <string name="error_compose_invalid_argument">وسيطة ⁨3-Block Compose⁩ غير صالحة.</string>
     <string name="error_compose_invalid_modifier">معدّل Compose غير صالح.</string>
     <string name="error_compose_limit_exceeded">تم تجاوز أحد حدود جلسة ⁨3-Block Compose⁩.</string>
     <string name="error_compose_node_detached">عقدة Compose غير متصلة بهذه الجلسة.</string>
-    <string name="error_compose_permission_required">اسمح لـ AutoJs6 بعرض النوافذ العائمة لاستخدام واجهة Compose العائمة.</string>
-    <string name="error_compose_plugin_incompatible">الإضافة \"%1$s\" غير متوافقة. حدث AutoJs6 والإضافة.</string>
+    <string name="error_compose_permission_required">اسمح لـ SystemHelper بعرض النوافذ العائمة لاستخدام واجهة Compose العائمة.</string>
+    <string name="error_compose_plugin_incompatible">الإضافة \"%1$s\" غير متوافقة. حدث SystemHelper والإضافة.</string>
     <string name="error_compose_plugin_system_disabled">الإضافة \"%1$s\" معطلة في إعدادات Android. فعلها ثم حاول مجددا.</string>
     <string name="error_compose_render_failed">فشل تنفيذ دالة عرض Compose.</string>
     <string name="error_compose_renderer_failed">فشل محرك عرض ⁨3-Block Compose⁩.</string>
     <string name="error_compose_scope_mismatch">لا يمكن استخدام معدّل Compose هذا في تخطيط الأصل الحالي.</string>
     <string name="error_compose_session_closed">تم إغلاق جلسة ⁨3-Block Compose⁩.</string>
-    <string name="error_compose_shared_dependencies">تبعيات AutoJs6 والإضافة \"%1$s\" غير متطابقة. حدث كليهما إلى إصدارين متوافقين.</string>
+    <string name="error_compose_shared_dependencies">تبعيات SystemHelper والإضافة \"%1$s\" غير متطابقة. حدث كليهما إلى إصدارين متوافقين.</string>
     <string name="error_compose_ui_mode_required">يتطلب عرض ⁨3-Block Compose⁩ وضع UI. أضف \"ui\"; في بداية البرنامج النصي.</string>
     <string name="error_compose_unknown_component">مكوّن Compose غير معروف.</string>
     <string name="error_compose_unknown_prop">خاصية Compose غير معروفة.</string>
@@ -133,7 +133,7 @@
     <string name="error_email_taken">يتم أخذ البريد الإلكتروني</string>
     <string name="error_embedded_paddle_ocr_onnx_runtime_libraries_missing">مكتبات أصلية مفقودة في Paddle OCR (ONNX Runtime) المضمن: %1$s. أعد إنشاء الحزمة مع تفعيل Paddle OCR.</string>
     <string name="error_empty_shell_command">الأمر فارغ</string>
-    <string name="error_enable_server">لا يمكن تمكين خادم AutoJs6: %s</string>
+    <string name="error_enable_server">لا يمكن تمكين خادم SystemHelper: %s</string>
     <string name="error_epub_plugin_unavailable">ملحق ⁨3-Folio EPUB⁩ غير متاح. ثبته أو مكّنه أو حدّثه في مركز الملحقات ثم أعد المحاولة.</string>
     <string name="error_excessive_height_for_template_n_region">الارتفاع الزائد: القالب [%1$d] > المنطقة [%2$d]</string>
     <string name="error_excessive_width_for_template_n_region">العرض الزائد: القالب [%1$d] > المنطقة [%2$d]</string>
@@ -178,7 +178,7 @@
     <string name="error_local_network_permission_hint">إذن الشبكة المحلية غير مفعل. إذا كانت الوجهة على شبكتك المحلية, فاسمح بالأجهزة القريبة في إعدادات التطبيق أو استدع runtime.requestPermissions([\"access_local_network\"]), وأكمل منح الإذن ثم حاول مجددا. تحقق أيضا من العنوان والخادم وجدار الحماية.</string>
     <string name="error_local_network_permission_required">اسمح بإذن الشبكة المحلية قبل تشغيل خادم LAN.</string>
     <string name="error_max_listeners_exceeded">تم تجاوز الحد الأقصى لعدد المستمعين: %d</string>
-    <string name="error_may_not_have_root_access_to_run_auto_file">قد لا يكون لدى AutoJs6 ملف الجذر لتشغيل ملف \"auto\"</string>
+    <string name="error_may_not_have_root_access_to_run_auto_file">قد لا يكون لدى SystemHelper ملف الجذر لتشغيل ملف \"auto\"</string>
     <string name="error_memory_script_heap_dump_not_allowed">لا تسمح إصدارات release للبرامج النصية بتصدير تفريغ الكومة إلا بعد تفعيل \"السماح للبرامج النصية بتصدير hprof\" في خيارات للمطور > تشخيص الذاكرة</string>
     <string name="error_method_called_with_null_argument" formatted="false">%s() دعا مع الوسيطة الفارغة: %s</string>
     <string name="error_method_only_accepts_a_number_of_arguments_in_the_range_n_to_m">تقبل الطريقة عددًا من الوسائط في النطاق [%1$d..%2$d]</string>
@@ -205,11 +205,11 @@
     <string name="error_no_such_selector_method" formatted="false">لا توجد طريقة محددة %s (%s: %s)</string>
     <string name="error_no_usage_stats_permission">لا يوجد إذن \"إحصائيات الاستخدام\"</string>
     <string name="error_no_write_settings_permission">لا يوجد إذن \"إعدادات الكتابة\"</string>
-    <string name="error_node_runtime_plugin_debug_launch_unsupported">إصدار AutoJs6 Node.js Runtime المثبت قديم ولا يدعم تشغيل البرامج النصية في وضع تصحيح الأخطاء. حدّثه من مركز الإضافات, ثم أعد المحاولة.</string>
+    <string name="error_node_runtime_plugin_debug_launch_unsupported">إصدار SystemHelper Node.js Runtime المثبت قديم ولا يدعم تشغيل البرامج النصية في وضع تصحيح الأخطاء. حدّثه من مركز الإضافات, ثم أعد المحاولة.</string>
     <string name="error_notification_listener_service_not_declared">لا يعلن هذا التطبيق عن خدمة الاستماع إلى الإخطارات: لم يكن \"خدمة الاستماع إلى الإخطارات\" محدداً في \"خدمات النظام\" عند التحزيم. حدّده في صفحة \"بناء APK\" ثم أعد تحزيم التطبيق.</string>
-    <string name="error_official_plugin_missing">المكون الإضافي التابع مفقود: %1$s. ابحث عن المكون الإضافي الرسمي ذي الصلة وثبّته عبر الإنترنت من \"مركز الإضافات\" في AutoJs6</string>
+    <string name="error_official_plugin_missing">المكون الإضافي التابع مفقود: %1$s. ابحث عن المكون الإضافي الرسمي ذي الصلة وثبّته عبر الإنترنت من \"مركز الإضافات\" في SystemHelper</string>
     <string name="error_opencv_plugin_native_load_failed">تعذر تحميل بيئة تشغيل إضافة OpenCV (%1$s): %2$s</string>
-    <string name="error_packaged_app_unavailable">%1$s: متاح في AutoJs6 فقط, وليس في التطبيقات المحزّمة.</string>
+    <string name="error_packaged_app_unavailable">%1$s: متاح في SystemHelper فقط, وليس في التطبيقات المحزّمة.</string>
     <string name="error_pick_argument_count">يقبل %1$s من %2$d إلى %3$d وسيطات, العدد الفعلي %4$d</string>
     <string name="error_pick_argument_type">%1$s: يجب أن تكون الوسيطة \"%2$s\" من النوع %3$s, القيمة الفعلية %4$s</string>
     <string name="error_pick_argument_value">%1$s: الوسيطة \"%2$s\" لا يمكن أن تكون %3$s (%4$s)</string>
@@ -247,7 +247,7 @@
     <string name="error_shizuku_is_not_installed">لم يتم تثبيت Shizuku</string>
     <string name="error_shizuku_service_may_be_not_running">قد لا تكون خدمة Shizuku قيد التشغيل</string>
     <string name="error_shizuku_version_is_not_supported">نسخة Shizuku غير مدعومة</string>
-    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">يجب أن يكون رقم إصدار AutoJs6 المحدد أكبر من 461</string>
+    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">يجب أن يكون رقم إصدار SystemHelper المحدد أكبر من 461</string>
     <string name="error_the_transformer_for_required_property_cannot_return_nullish">لا يمكن لمحول الخاصية المطلوبة \"%1$s\" إرجاع قيمة فارغة</string>
     <string name="error_thread_is_not_alive">الموضوع ليس على قيد الحياة</string>
     <string name="error_timeout_while_querying_plugin_info">انتهت مهلة الاستعلام عن معلومات المكوّن الإضافي %1$s.</string>
@@ -303,11 +303,11 @@
     <string name="format_debug_bar_title"><![CDATA[تصحيح [ %s ]]]></string>
     <string name="format_editor_info" formatted="false">الأحرف: %d\nالأسطر: %d\nالحجم: %s</string>
     <string name="format_file_downloaded" formatted="true">تم تنزيل الملف إلى %s</string>
-    <string name="go_to_accessibility_settings"><![CDATA[[إعدادات -> خدمات إمكانية الوصول -> AutoJs6 (يُمكَِن)]]></string>
+    <string name="go_to_accessibility_settings"><![CDATA[[إعدادات -> خدمات إمكانية الوصول -> SystemHelper (يُمكَِن)]]></string>
     <string name="hint_ocr_default_engine_and_switching">يفحص اختيار OCR التلقائي الإضافات المفعلة بالترتيب ML Kit OCR, Paddle OCR, Rapid OCR. استخدم ocr.mode أو ocr.tap() لاختيار محرك, أو عين auto إلى ocr.mode لاستعادة الاختيار التلقائي.</string>
-    <string name="hint_opencv_plugin_host_abi_translated">يعمل AutoJs6 كعملية %1$s مترجمة, بينما ABI الأصلي لهذا الجهاز هو %2$s. ثبت حزمة AutoJs6 الخاصة بـ %2$s, ثم أزل إضافة OpenCV وأعد تثبيتها من مركز الإضافات.</string>
+    <string name="hint_opencv_plugin_host_abi_translated">يعمل SystemHelper كعملية %1$s مترجمة, بينما ABI الأصلي لهذا الجهاز هو %2$s. ثبت حزمة SystemHelper الخاصة بـ %2$s, ثم أزل إضافة OpenCV وأعد تثبيتها من مركز الإضافات.</string>
     <string name="hint_opencv_plugin_lacks_process_abi">لا تحتوي إضافة OpenCV على بيئة تشغيل لـ ABI العملية %1$s, لذلك جرت تجربة بيئة التشغيل %2$s. أزل إضافة OpenCV ثم أعد تثبيتها من مركز الإضافات (سيتم تنزيل حزمة %1$s), أو ثبت حزمة لإضافة OpenCV تحتوي على %1$s (مثل حزمة universal).</string>
-    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">يتطلب المكون الإضافي الحالي إصدارا أعلى من بيئة المضيف AutoJs6 (versionCode المطلوب: %1$d, versionCode الحالي: %2$d). يجب ترقية AutoJs6.</string>
+    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">يتطلب المكون الإضافي الحالي إصدارا أعلى من بيئة المضيف SystemHelper (versionCode المطلوب: %1$d, versionCode الحالي: %2$d). يجب ترقية SystemHelper.</string>
     <string name="image_editor_brightness">السطوع</string>
     <string name="image_editor_brush">فرشاة</string>
     <string name="image_editor_brush_width">عرض الفرشاة</string>
@@ -331,7 +331,7 @@
     <string name="plugin_local_network_denied">غير مسموح. انقر لمنح الإذن لهذا الملحق.</string>
     <string name="plugin_local_network_enable_explanation">لتفعيل %1$s على Android 17 أو أحدث, اسمح بالأجهزة القريبة لهذا الملحق. يبقى المفتاح مغلقا دون الإذن. لا يطلب التشغيل التلقائي الإذن.</string>
     <string name="plugin_local_network_granted">مسموح. انقر لإدارة إذن هذا الملحق.</string>
-    <string name="plugin_storage_access_explanation">يقرأ %1$s الملفات ويكتبها بهويته الخاصة, لذا لا تنطبق عليه أذونات AutoJs6. اسمح له بالوصول إلى جميع الملفات في الصفحة التالية (التخزين على Android 10 والإصدارات الأقدم), ثم شغل البرنامج النصي مرة أخرى.</string>
+    <string name="plugin_storage_access_explanation">يقرأ %1$s الملفات ويكتبها بهويته الخاصة, لذا لا تنطبق عليه أذونات SystemHelper. اسمح له بالوصول إلى جميع الملفات في الصفحة التالية (التخزين على Android 10 والإصدارات الأقدم), ثم شغل البرنامج النصي مرة أخرى.</string>
     <string name="prompt_restart_is_needed_for_docs_source_switch">هناك حاجة إلى إعادة تشغيل التطبيق لتطبيق إعدادات جديدة</string>
     <string name="prompt_restart_may_be_needed_for_language_switch">قد تكون هناك حاجة إلى إعادة تشغيل التطبيق لجعل اللغة مطبقًا كما هو متوقع</string>
     <string name="screen_capturer_foreground_notification_channel_name">شاشة كابتوري فريجرونيد خدمة</string>
@@ -369,9 +369,9 @@
     <string name="settings_transfer_category_timed_task">@string/text_timed_task</string>
     <string name="settings_transfer_category_updates">@string/text_updates</string>
     <string name="settings_transfer_category_wizards">ملفات تعريف معالجات الإعداد</string>
-    <string name="summary_all_files_access">يسمح لـ AutoJs6 بالوصول إلى جميع الملفات، بما في ذلك الملفات الموجودة على التخزين الخارجي</string>
+    <string name="summary_all_files_access">يسمح لـ SystemHelper بالوصول إلى جميع الملفات، بما في ذلك الملفات الموجودة على التخزين الخارجي</string>
     <string name="summary_all_files_access_inrt">السماح للتطبيق بالوصول إلى جميع الملفات، بما في ذلك التخزين الخارجي</string>
-    <string name="summary_display_over_other_apps">يسمح لـ AutoJs6 بعرض المحتوى فوق التطبيقات الأخرى</string>
+    <string name="summary_display_over_other_apps">يسمح لـ SystemHelper بعرض المحتوى فوق التطبيقات الأخرى</string>
     <string name="summary_display_over_other_apps_inrt">السماح للتطبيق بعرض المحتوى فوق التطبيقات الأخرى</string>
     <string name="summary_enable_a11y_service_with_root_access">تمكين خدمة إمكانية الوصول مع الوصول إلى الجذر تلقائيًا عند الحاجة</string>
     <string name="summary_foreground_service_inrt">تتيح خدمة المقدمة الحفاظ على تشغيل التطبيق والبرامج النصية بشكل أكثر استقرارًا في الخلفية</string>
@@ -395,14 +395,14 @@
     <string name="text_background_color_inverse">تلقائي (معكوس)</string>
     <string name="text_background_color_light">فاتح</string>
     <string name="summary_plugin_visibility_shown">سيظهر هذا المكون الإضافي في قائمة مركز الإضافات</string>
-    <string name="summary_post_notifications_permission">يسمح لـ AutoJs6 بإنشاء وإرسال الإشعارات</string>
+    <string name="summary_post_notifications_permission">يسمح لـ SystemHelper بإنشاء وإرسال الإشعارات</string>
     <string name="summary_post_notifications_permission_inrt">السماح للتطبيق بإنشاء وإرسال الإشعارات</string>
     <string name="summary_screen_capture_sharing">تتشارك النصوص البرمجية والمحركات جلسة التقاط شاشة واحدة ويُطلب الإذن مرة واحدة فقط</string>
     <string name="summary_stable_mode">تحليل تخطيط أكثر استقرارًا ولكن توافق رمز أسوأ (إعادة تشغيل خدمة إمكانية الوصول المطلوبة)</string>
-    <string name="text_a11y_companion_channel_description">ينبه عند توقف خدمة إمكانية الوصول لإضافة تتبع AutoJs6 وتعذر استعادتها تلقائيا بواسطة AutoJs6</string>
+    <string name="text_a11y_companion_channel_description">ينبه عند توقف خدمة إمكانية الوصول لإضافة تتبع SystemHelper وتعذر استعادتها تلقائيا بواسطة SystemHelper</string>
     <string name="text_a11y_companion_channel_name">خدمات إمكانية الوصول للإضافات</string>
     <string name="text_a11y_companion_stopped_content">اضغط لفتح الإضافة واستعادتها</string>
-    <string name="text_a11y_companion_stopped_detail">تم إيقاف %1$s قسرا أو إنهاء عمليتها, فتوقفت خدمة إمكانية الوصول الخاصة بها. لا يستطيع AutoJs6 استعادتها تلقائيا باستخدام صلاحية Root أو \"تعديل إعدادات الأمان\" أو Shizuku. اضغط لفتح الإضافة, فتستعيد خدمتها بنفسها أو توضح الصلاحية التي تحتاجها.</string>
+    <string name="text_a11y_companion_stopped_detail">تم إيقاف %1$s قسرا أو إنهاء عمليتها, فتوقفت خدمة إمكانية الوصول الخاصة بها. لا يستطيع SystemHelper استعادتها تلقائيا باستخدام صلاحية Root أو \"تعديل إعدادات الأمان\" أو Shizuku. اضغط لفتح الإضافة, فتستعيد خدمتها بنفسها أو توضح الصلاحية التي تحتاجها.</string>
     <string name="text_a11y_companion_stopped_title">توقفت خدمة إمكانية الوصول لـ %1$s</string>
     <string name="text_a11y_service">خدمة إمكانية الوصول</string>
     <string name="text_a11y_service_description">مطلوب من خلال العملية التلقائية البرنامج النصي (انقر فوق ، اضغط لفترة طويلة ، شريحة ، إلخ).</string>
@@ -431,7 +431,7 @@
     <string name="text_apk_builder">APK Builder</string>
     <string name="text_apk_builder_plugin_unavailable">APK Builder غير متوفر</string>
     <string name="text_app_and_device_info">معلومات التطبيق والجهاز</string>
-    <string name="text_app_crashed">توقف AutoJs6 بشكل غير متوقع</string>
+    <string name="text_app_crashed">توقف SystemHelper بشكل غير متوقع</string>
     <string name="text_app_name_alipay">alipay</string>
     <string name="text_app_name_amap">خريطة</string>
     <string name="text_app_name_baidumap">Baidumap</string>
@@ -747,8 +747,8 @@
     <string name="text_loading_a_fallback_solution_with_dots" tools:ignore="TypographyEllipsis">جارٍ تجربة حل بديل...</string>
     <string name="text_loading_completed">اكتمل التحميل</string>
     <string name="text_local_network_permission">إذن الشبكة المحلية</string>
-    <string name="text_local_network_permission_revoke">لا يسمح Android للتطبيق بإيقاف إذن ممنوح على الفور. يمكن لـ AutoJs6 التخلي عن الوصول إلى الشبكة المحلية عند الخروج, وهذا يوقف البرامج النصية قيد التشغيل. يمكنك أيضا إيقاف الأجهزة القريبة ضمن أذونات التطبيق في إعدادات النظام.</string>
-    <string name="text_local_network_permission_revoke_exiting">سيخرج AutoJs6 بعد لحظات للتخلي عن الوصول إلى الشبكة المحلية</string>
+    <string name="text_local_network_permission_revoke">لا يسمح Android للتطبيق بإيقاف إذن ممنوح على الفور. يمكن لـ SystemHelper التخلي عن الوصول إلى الشبكة المحلية عند الخروج, وهذا يوقف البرامج النصية قيد التشغيل. يمكنك أيضا إيقاف الأجهزة القريبة ضمن أذونات التطبيق في إعدادات النظام.</string>
+    <string name="text_local_network_permission_revoke_exiting">سيخرج SystemHelper بعد لحظات للتخلي عن الوصول إلى الشبكة المحلية</string>
     <string name="text_local_network_permission_settings">الوصول إلى الشبكة المحلية غير مسموح. اسمح بالأجهزة القريبة ضمن أذونات التطبيق في إعدادات النظام, ثم عد وحاول مجددا.</string>
     <string name="text_location_estimated">تقديري</string>
     <string name="text_location_from_time_zone">حسب المنطقة الزمنية (%1$s)</string>
@@ -767,7 +767,7 @@
     <string name="text_memory_leakcanary_not_analyzing">يراقب LeakCanary عدد %1$d من الكائنات المحتجزة, لكن التفريغ التلقائي للكومة معطل, اضغط \"Dump Heap Now\" في تطبيق Leaks الخاص به لتحليلها</string>
     <string name="text_memory_leakcanary_off">LeakCanary معطل</string>
     <string name="text_memory_runtime_not_reclaimed">لم يتم تحرير بيئة تشغيل البرنامج النصي %1$s بعد انتهائه, راجع %2$s</string>
-    <string name="text_memory_runtime_not_reclaimed_packaged_app">لم يتم تحرير بيئة تشغيل البرنامج النصي %1$s بعد انتهائه, شغّل البرنامج النصي نفسه في AutoJs6 لعرض تشخيص الذاكرة</string>
+    <string name="text_memory_runtime_not_reclaimed_packaged_app">لم يتم تحرير بيئة تشغيل البرنامج النصي %1$s بعد انتهائه, شغّل البرنامج النصي نفسه في SystemHelper لعرض تشخيص الذاكرة</string>
     <string name="text_min_version">الإصدار الأدنى</string>
     <string name="text_min_version_of_jetbrains_plugin">أدنى إصدار من إضافة JetBrains</string>
     <string name="text_min_version_of_vscode_vsc_ext">أدنى إصدار من امتداد VSCode</string>
@@ -792,7 +792,7 @@
     <string name="text_node_audio_recording">يسجل البرنامج النصي الصوت</string>
     <string name="text_node_audio_recording_channel">تسجيل صوت البرنامج النصي</string>
     <string name="text_node_workspace_write_back_skipped">عُدلت هذه الملفات خارج البرنامج النصي أثناء تشغيله ولم تتم إعادة كتابتها: %1$s</string>
-    <string name="text_nodejs_runtime_required_for_packaged_app">ثبّت AutoJs6 Node.js Runtime أو حدّثه, ثم شغّل هذا التطبيق مجددا.</string>
+    <string name="text_nodejs_runtime_required_for_packaged_app">ثبّت SystemHelper Node.js Runtime أو حدّثه, ثم شغّل هذا التطبيق مجددا.</string>
     <string name="text_none">لا يوجد</string>
     <string name="text_not_granted">لم تمنح</string>
     <string name="text_not_running">غير قيد التشغيل</string>
@@ -811,7 +811,7 @@
     <string name="text_override_extended">%1$s (-%2$d / +%3$d أيام)</string>
     <string name="text_override_range_once">%1$s (%2$d فقط)</string>
     <string name="text_package_name">اسم الحزمة</string>
-    <string name="text_packaged_app_alternative_apk_builder">أنشئ ملف APK في AutoJs6 بدلا من ذلك.</string>
+    <string name="text_packaged_app_alternative_apk_builder">أنشئ ملف APK في SystemHelper بدلا من ذلك.</string>
     <string name="text_packaged_app_alternative_r8_compiler">ضع ملف jar في المشروع وحمّله باستخدام runtime.loadJar: تُحوَّل ملفات jar الموجودة في المشروع إلى DEX عند تحزيم التطبيق.</string>
     <string name="text_packaged_app_alternative_typescript_compilation">ترجم TypeScript عند التحزيم: يُترجَم TypeScript الموجود في المشروع إلى JavaScript عند تحزيم التطبيق.</string>
     <string name="text_packaged_app_alternative_zxing">لاستخدام ZXing, ضع ملف jar الأساسي الخاص به (com.google.zxing:core) في المشروع وحمّله باستخدام runtime.loadJar: تُحوَّل ملفات jar الموجودة في المشروع إلى DEX عند تحزيم التطبيق.</string>
@@ -865,7 +865,7 @@
     <string name="text_plugin_variant_priority_title_with_plugin">أولوية %1$s</string>
     <string name="text_pointer_location_toggle_failed_with_hint">فشل تغيير عرض \"موقع المؤشر\".\nتلزم صلاحيات Root.</string>
     <string name="text_post_notifications_permission">نشر الإخطارات</string>
-    <string name="text_post_notifications_permission_rationale">لضمان عمل خدمات المقدّمة في AutoJs6 وغيرها بشكل طبيعي، وتمكين السكربتات من نشر الإشعارات، يجب منح AutoJs6 إذن \"نشر الإشعارات\".</string>
+    <string name="text_post_notifications_permission_rationale">لضمان عمل خدمات المقدّمة في SystemHelper وغيرها بشكل طبيعي، وتمكين السكربتات من نشر الإشعارات، يجب منح SystemHelper إذن \"نشر الإشعارات\".</string>
     <string name="text_prepare_completed">اكتمل التحضير</string>
     <string name="text_preparing_assets_dir">جارٍ تحضير مجلد assets</string>
     <string name="text_preparing_build_config">جارٍ تحضير إعدادات البناء</string>

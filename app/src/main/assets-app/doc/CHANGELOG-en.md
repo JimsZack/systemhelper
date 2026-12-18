@@ -4,6 +4,33 @@
 
 ******
 
+# v6.9.2
+
+###### 2026/12/10 - SystemHelper 6.9.2
+
+* `Feature` Replaced the inherited Android robot launcher artwork with an original SystemHelper shield-and-plus icon.
+* `Improvement` Generated localized READMEs now distinguish upstream manuals and the separately maintained VSCode extension, explain that Plugin Center listings point to external packages, and provide SystemHelper build steps.
+* `Improvement` Versioned protocol snapshots now live in docs/upstream-protocol/ with source and license notices retained.
+* `Dependency` No new external dependencies.
+
+# v6.9.1
+
+###### 2026/12/10 - SystemHelper 6.9.1
+
+* `Feature` Plugin Center settings add an opt-in switch for File Inspector's built-in source. It is off by default; enabling it uses the implementation bundled with SystemHelper, while disabling it preserves the standalone plugin fallback.
+* `Improvement` File Inspector accesses only the user-selected content URI in read-only mode and uses bounded streaming. The source is integrated under MPL-2.0, with upstream provenance and notices retained in NOTICE.
+* `Dependency` The built-in integration bundles neither a plugin APK nor upstream binary AARs; it uses the host's validated project APIs.
+
+# v6.9.0
+
+###### 2026/12/10 - SystemHelper 6.9.0
+
+* `Hint` SystemHelper 6.9.0 continues from the AutoJs6 6.8.1 source under its own application identity.
+* `Feature` Plugin Center settings add an opt-in switch to use the built-in source for APK Builder Template. It is off by default; enabling it uses the implementation bundled with SystemHelper, while disabling it leaves the standalone plugin route unchanged.
+* `Fix` Host release APKs now package the built-in template and default signing keystore together, and CI verifies both assets.
+* `Improvement` The APK Builder implementation is shared by the host and standalone plugin project; the source inventory records index origins and per-entry review status.
+* `Dependency` The built-in APK Builder path adds no downloaded plugin APK or new external Maven dependency.
+
 # v6.8.1
 
 ###### 2026/12/05 - Final version; the project is no longer maintained

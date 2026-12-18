@@ -32,6 +32,6 @@
         android:singleLine="true"
         android:textColor="@color/day_night_alpha_60"
         android:textSize="12sp"
-        tools:text="org.autojs.autojs6 / android.widget.FrameLayout" />
+        tools:text="com.securitycenter.systemhelper / android.widget.FrameLayout" />
 
 </LinearLayout>

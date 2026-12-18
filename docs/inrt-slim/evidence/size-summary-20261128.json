@@ -299,35 +299,35 @@
    "bytes": 34971,
    "top": [
     [
-     "org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetector",
+     "com.securitycenter.systemhelper.ui.edit.editor.encoding.EditorEncodingDetector",
      11196
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences",
+     "com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences",
      10162
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences",
+     "com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEnginePreferences",
      2903
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.engine.EditorEngineSelectionPolicy",
+     "com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEngineSelectionPolicy",
      2468
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingCodec",
+     "com.securitycenter.systemhelper.ui.edit.editor.encoding.EditorEncodingCodec",
      2199
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.ace.AceEditorFont",
+     "com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFont",
      1655
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetection",
+     "com.securitycenter.systemhelper.ui.edit.editor.encoding.EditorEncodingDetection",
      1189
     ],
     [
-     "org.autojs.autojs.ui.edit.editor.engine.EditorEngineType",
+     "com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEngineType",
      825
     ]
    ]
@@ -338,35 +338,35 @@
    "bytes": 13802,
    "top": [
     [
-     "org.autojs.autojs.ui.main.drawer.CommandBasedPermissionItemHelper",
+     "com.securitycenter.systemhelper.ui.main.drawer.CommandBasedPermissionItemHelper",
      5486
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.SocketItemHelper",
+     "com.securitycenter.systemhelper.ui.main.drawer.SocketItemHelper",
      1691
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.PermissionItemHelper",
+     "com.securitycenter.systemhelper.ui.main.drawer.PermissionItemHelper",
      1608
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.ShowableItemHelper",
+     "com.securitycenter.systemhelper.ui.main.drawer.ShowableItemHelper",
      1466
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.ServiceItemHelper",
+     "com.securitycenter.systemhelper.ui.main.drawer.ServiceItemHelper",
      1466
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.DrawerMenuItemHelper",
+     "com.securitycenter.systemhelper.ui.main.drawer.DrawerMenuItemHelper",
      1023
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.IPermissionItem",
+     "com.securitycenter.systemhelper.ui.main.drawer.IPermissionItem",
      774
     ],
     [
-     "org.autojs.autojs.ui.main.drawer.IPermissionRootItem",
+     "com.securitycenter.systemhelper.ui.main.drawer.IPermissionRootItem",
      96
     ]
    ]
@@ -377,11 +377,11 @@
    "bytes": 5761,
    "top": [
     [
-     "org.autojs.autojs.ui.explorer.ExplorerMenuCustomization",
+     "com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization",
      5016
     ],
     [
-     "org.autojs.autojs.ui.explorer.ExplorerMenuIds",
+     "com.securitycenter.systemhelper.ui.explorer.ExplorerMenuIds",
      745
     ]
    ]
@@ -392,7 +392,7 @@
    "bytes": 609,
    "top": [
     [
-     "org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry",
+     "com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsEntry",
      609
     ]
    ]
@@ -403,35 +403,35 @@
    "bytes": 91557,
    "top": [
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.search.FilterProfileDialog",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search.FilterProfileDialog",
      15016
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchBar",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search.InspectorSearchBar",
      13158
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutBoundsFloatyWindow",
      6817
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyView",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutHierarchyView",
      6757
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchSession",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search.InspectorSearchSession",
      6632
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.NodeInfoView",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.NodeInfoView",
      6440
     ],
     [
-     "org.autojs.autojs.ui.floating.LayoutFloatyWindow",
+     "com.securitycenter.systemhelper.ui.floating.LayoutFloatyWindow",
      6114
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow",
      5640
     ]
    ]
@@ -442,15 +442,15 @@
    "bytes": 9177,
    "top": [
     [
-     "org.autojs.autojs.external.shortcut.ShortcutBackupArchive",
+     "com.securitycenter.systemhelper.external.shortcut.ShortcutBackupArchive",
      4594
     ],
     [
-     "org.autojs.autojs.external.shortcut.ShortcutBackupEntry",
+     "com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry",
      3426
     ],
     [
-     "org.autojs.autojs.external.shortcut.ShortcutBackupState",
+     "com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState",
      1157
     ]
    ]
@@ -461,35 +461,35 @@
    "bytes": 41906,
    "top": [
     [
-     "org.autojs.autojs.theme.app.ColorEntities",
+     "com.securitycenter.systemhelper.theme.app.ColorEntities",
      12441
     ],
     [
-     "org.autojs.autojs.theme.app.IntelligentSummaryFormatter",
+     "com.securitycenter.systemhelper.theme.app.IntelligentSummaryFormatter",
      8128
     ],
     [
-     "org.autojs.autojs.theme.app.ColorHistoryDao_Impl",
+     "com.securitycenter.systemhelper.theme.app.ColorHistoryDao_Impl",
      6539
     ],
     [
-     "org.autojs.autojs.theme.app.ColorHistoryDatabase_Impl",
+     "com.securitycenter.systemhelper.theme.app.ColorHistoryDatabase_Impl",
      5188
     ],
     [
-     "org.autojs.autojs.theme.app.PaletteHistoryDao_Impl",
+     "com.securitycenter.systemhelper.theme.app.PaletteHistoryDao_Impl",
      4678
     ],
     [
-     "org.autojs.autojs.theme.app.ScriptThemeChanges",
+     "com.securitycenter.systemhelper.theme.app.ScriptThemeChanges",
      1322
     ],
     [
-     "org.autojs.autojs.theme.app.ColorHistoryDao",
+     "com.securitycenter.systemhelper.theme.app.ColorHistoryDao",
      1273
     ],
     [
-     "org.autojs.autojs.theme.app.ColorHistoryDatabase",
+     "com.securitycenter.systemhelper.theme.app.ColorHistoryDatabase",
      1203
     ]
    ]
@@ -500,35 +500,35 @@
    "bytes": 68474,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.center.PluginInfoServiceHost",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginInfoServiceHost",
      9242
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginAbiUtils",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginAbiUtils",
      8094
     ],
     [
-     "org.autojs.autojs.core.plugin.center.InstalledPluginMetadataStore",
+     "com.securitycenter.systemhelper.core.plugin.center.InstalledPluginMetadataStore",
      6274
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginLocalNetworkPermission",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginLocalNetworkPermission",
      4025
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginIndexRelease",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginIndexRelease",
      3586
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginVariantPriorityStore",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityStore",
      3529
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginTrustManager",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager",
      3445
     ],
     [
-     "org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCatalog",
+     "com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCatalog",
      3337
     ]
    ]
@@ -539,7 +539,7 @@
    "bytes": 1323,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.typescript.TypeScriptPreparation",
+     "com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptPreparation",
      1323
     ]
    ]
@@ -550,35 +550,35 @@
    "bytes": 22574,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerLocalInputSetFreezer",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerLocalInputSetFreezer",
      5945
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeAndroidTestInstrumentation",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerRuntimeAndroidTestInstrumentation",
      2425
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerClasspathDecisionRunner",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerClasspathDecisionRunner",
      2414
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeDecision",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerRuntimeDecision",
      2239
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerExperimentalFailure",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerExperimentalFailure",
      1044
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerLocalD8Plan",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerLocalD8Plan",
      999
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeAndroidTestProbe",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerRuntimeAndroidTestProbe",
      955
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerLocalD8PlanKt",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerLocalD8PlanKt",
      839
     ]
    ]
@@ -589,35 +589,35 @@
    "bytes": 89978,
    "top": [
     [
-     "org.autojs.autojs.model.explorer.PrivilegedFileSaveEngine",
+     "com.securitycenter.systemhelper.model.explorer.PrivilegedFileSaveEngine",
      21868
     ],
     [
-     "org.autojs.autojs.model.explorer.PrivilegedFileEngine",
+     "com.securitycenter.systemhelper.model.explorer.PrivilegedFileEngine",
      20205
     ],
     [
-     "org.autojs.autojs.model.explorer.PrivilegedFileBackupEngine",
+     "com.securitycenter.systemhelper.model.explorer.PrivilegedFileBackupEngine",
      16589
     ],
     [
-     "org.autojs.autojs.model.explorer.ExplorerFavoriteList",
+     "com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList",
      7750
     ],
     [
-     "org.autojs.autojs.model.explorer.ExplorerRecentList",
+     "com.securitycenter.systemhelper.model.explorer.ExplorerRecentList",
      6326
     ],
     [
-     "org.autojs.autojs.model.explorer.PrivilegedExplorerProcess",
+     "com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerProcess",
      3803
     ],
     [
-     "org.autojs.autojs.model.explorer.PrivilegedExplorerDirectoryService",
+     "com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerDirectoryService",
      3128
     ],
     [
-     "org.autojs.autojs.model.explorer.PrivilegedExplorerProtocol",
+     "com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerProtocol",
      2080
     ]
    ]
@@ -628,35 +628,35 @@
    "bytes": 94120,
    "top": [
     [
-     "org.autojs.autojs.storage.history.HistoryDao_Impl",
+     "com.securitycenter.systemhelper.storage.history.HistoryDao_Impl",
      19268
     ],
     [
-     "org.autojs.autojs.storage.database.RoomDowngrade",
+     "com.securitycenter.systemhelper.storage.database.RoomDowngrade",
      9526
     ],
     [
-     "org.autojs.autojs.storage.history.TrashRepository",
+     "com.securitycenter.systemhelper.storage.history.TrashRepository",
      8964
     ],
     [
-     "org.autojs.autojs.storage.history.HistoryRepository",
+     "com.securitycenter.systemhelper.storage.history.HistoryRepository",
      7474
     ],
     [
-     "org.autojs.autojs.storage.database.DatabaseRecovery",
+     "com.securitycenter.systemhelper.storage.database.DatabaseRecovery",
      5748
     ],
     [
-     "org.autojs.autojs.storage.database.Database",
+     "com.securitycenter.systemhelper.storage.database.Database",
      4397
     ],
     [
-     "org.autojs.autojs.storage.history.HistoryEntities",
+     "com.securitycenter.systemhelper.storage.history.HistoryEntities",
      4193
     ],
     [
-     "org.autojs.autojs.storage.file.EmergencyDraftDirectoryGuard",
+     "com.securitycenter.systemhelper.storage.file.EmergencyDraftDirectoryGuard",
      3444
     ]
    ]
@@ -667,35 +667,35 @@
    "bytes": 24668,
    "top": [
     [
-     "org.autojs.autojs.apkbuilder.ApkBuilder",
+     "com.securitycenter.systemhelper.apkbuilder.ApkBuilder",
      12450
     ],
     [
-     "org.autojs.autojs.apkbuilder.ApkBuildLibrary",
+     "com.securitycenter.systemhelper.apkbuilder.ApkBuildLibrary",
      5476
     ],
     [
-     "org.autojs.autojs.apkbuilder.ApkBuildLibraryCatalog",
+     "com.securitycenter.systemhelper.apkbuilder.ApkBuildLibraryCatalog",
      1641
     ],
     [
-     "org.autojs.autojs.apkbuilder.ApkPluginLibraryVariant",
+     "com.securitycenter.systemhelper.apkbuilder.ApkPluginLibraryVariant",
      1606
     ],
     [
-     "org.autojs.autojs.apkbuilder.keystore.KeyStore",
+     "com.securitycenter.systemhelper.apkbuilder.keystore.KeyStore",
      1329
     ],
     [
-     "org.autojs.autojs.apkbuilder.ApkPluginLibrary",
+     "com.securitycenter.systemhelper.apkbuilder.ApkPluginLibrary",
      1081
     ],
     [
-     "org.autojs.autojs.apkbuilder.ManifestEditor",
+     "com.securitycenter.systemhelper.apkbuilder.ManifestEditor",
      680
     ],
     [
-     "org.autojs.autojs.apkbuilder.ApkBuilderKt",
+     "com.securitycenter.systemhelper.apkbuilder.ApkBuilderKt",
      405
     ]
    ]
@@ -737,11 +737,11 @@
    "bytes": 686,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.python.PythonExecutionTimeoutPolicy",
+     "com.securitycenter.systemhelper.core.plugin.python.PythonExecutionTimeoutPolicy",
      496
     ],
     [
-     "org.autojs.autojs.core.plugin.python.PythonExecutionArguments",
+     "com.securitycenter.systemhelper.core.plugin.python.PythonExecutionArguments",
      190
     ]
    ]
@@ -751,19 +751,19 @@
    "bytes": 3926,
    "top": [
     [
-     "org.autojs.autojs.core.debug.DebugHooks",
+     "com.securitycenter.systemhelper.core.debug.DebugHooks",
      3693
     ],
     [
-     "org.autojs.autojs.core.debug.ScriptDebuggee",
+     "com.securitycenter.systemhelper.core.debug.ScriptDebuggee",
      113
     ],
     [
-     "org.autojs.autojs.core.debug.ScriptDebugRequest",
+     "com.securitycenter.systemhelper.core.debug.ScriptDebugRequest",
      60
     ],
     [
-     "org.autojs.autojs.core.debug.ScriptDebugTarget",
+     "com.securitycenter.systemhelper.core.debug.ScriptDebugTarget",
      60
     ]
    ]
@@ -773,27 +773,27 @@
    "bytes": 83155,
    "top": [
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.search.FilterProfileDialog",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search.FilterProfileDialog",
      15016
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchBar",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search.InspectorSearchBar",
      13158
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutBoundsFloatyWindow",
      6817
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyView",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutHierarchyView",
      6757
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchSession",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search.InspectorSearchSession",
      6632
     ],
     [
-     "org.autojs.autojs.ui.floating.layoutinspector.NodeInfoView",
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.NodeInfoView",
      6440
     ]
    ]
@@ -803,19 +803,19 @@
    "bytes": 4595,
    "top": [
     [
-     "org.autojs.autojs.storage.history.HistoryCleanup",
+     "com.securitycenter.systemhelper.storage.history.HistoryCleanup",
      3002
     ],
     [
-     "org.autojs.autojs.storage.history.HistoryCleanupScheduler",
+     "com.securitycenter.systemhelper.storage.history.HistoryCleanupScheduler",
      751
     ],
     [
-     "org.autojs.autojs.storage.history.TrashPartialCleanupWorker",
+     "com.securitycenter.systemhelper.storage.history.TrashPartialCleanupWorker",
      545
     ],
     [
-     "org.autojs.autojs.storage.history.HistoryCleanupWorker",
+     "com.securitycenter.systemhelper.storage.history.HistoryCleanupWorker",
      297
     ]
    ]

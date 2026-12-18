@@ -19,9 +19,9 @@ function check(name, ok, detail) {
     out((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' ' + detail : ''));
 }
 
-var pref = Packages.org.autojs.autojs.core.pref;
+var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
-var exporter = Packages.org.autojs.autojs.ui.settings.transfer.SettingsExporter;
+var exporter = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsExporter;
 var capture = pref.data.SettingsDataCapture;
 
 var file = new java.io.File(context.getCacheDir(), 'aj6-export-check.zip');

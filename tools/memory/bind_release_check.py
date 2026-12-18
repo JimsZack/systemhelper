@@ -1,6 +1,6 @@
 """Checks on a device that a plugin binding the system refused is released (docs/memory-phase2/ROADMAP.md C43).
 
-Usage: py -3.12 -I -u tools/memory/bind_release_check.py -s SERIAL [--package org.autojs.autojs6] [--evidence DIR]
+Usage: py -3.12 -I -u tools/memory/bind_release_check.py -s SERIAL [--package com.securitycenter.systemhelper] [--evidence DIR]
 
 Runs PluginBindReleaseDeviceTest of the installed debug host and its test APK: the test disables the installed DEX compiler
 plugin (`pm disable-user`) so that the system refuses every binding to it, binds once raw (the control: the refused
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "sdk37"))
 import physical_device  # noqa: E402
 
-TEST_CLASS = "org.autojs.autojs.core.plugin.PluginBindReleaseDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.core.plugin.PluginBindReleaseDeviceTest"
 TESTS = ("theSystemKeepsARefusedConnectionRegistered", "bindServiceWakingUnbindsARefusedConnection",
          "aTransportUnbindsItsRefusedConnection")
 PLUGIN = "io.github.supermonster003.autojs6.plugin.dexcompiler"
@@ -53,7 +53,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("-s", "--serial", required=True)
     parser.add_argument("--adb", default="adb")
-    parser.add_argument("--package", type=physical_device.package_name, default="org.autojs.autojs6")
+    parser.add_argument("--package", type=physical_device.package_name, default="com.securitycenter.systemhelper")
     parser.add_argument("--evidence", type=Path, help="Directory for the evidence (e.g. docs/memory-phase2/evidence)")
     parser.add_argument("--timeout", type=int, default=300)
     args = parser.parse_args()

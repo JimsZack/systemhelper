@@ -21,7 +21,7 @@
         android:textSize="16sp"
         tools:text="Enable code highlighting only for files not larger than 512 KiB" />
 
-    <org.autojs.autojs.theme.widget.ThemeColorSeekBar
+    <com.securitycenter.systemhelper.theme.widget.ThemeColorSeekBar
         android:id="@+id/seekBar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

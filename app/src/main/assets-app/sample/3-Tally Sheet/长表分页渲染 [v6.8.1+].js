@@ -3,7 +3,7 @@
  *
  * xlsx 模块由 3-Tally Sheet 插件提供, 先在插件中心安装并启用.
  * 一张图片至多 16384 像素宽或高, 总像素至多 1600 万; 超出时报 LIMIT_EXCEEDED, 错误的 maxScale 属性给出能放下的最大 scale
- * (缩到 0.25 仍放不下时没有该属性; 较早的 AutoJs6 6.8.1 开发版本只在消息里给出).
+ * (缩到 0.25 仍放不下时没有该属性; 较早的 SystemHelper 6.8.1 开发版本只在消息里给出).
  * 长表可以分页, 每页一个文件:
  * - pages: true 按上限自动分页; pages: { maxRows, maxHeight, repeatRows } 指定每页至多几行, 至多多高 (像素),
  *   以及每页顶部重复前几行 (默认重复冻结的行, 第 2 页起画在顶部). 切点不会落在合并单元格中间.
@@ -33,7 +33,7 @@ function report(label, e) {
     summary.errors.push(label + ': ' + (e.code || e.name));
 }
 
-/* LIMIT_EXCEEDED 时能放下的最大 scale, 没有时为 null. 没有 maxScale 属性的 AutoJs6 (较早的 6.8.1 开发版本) 从消息中读取. */
+/* LIMIT_EXCEEDED 时能放下的最大 scale, 没有时为 null. 没有 maxScale 属性的 SystemHelper (较早的 6.8.1 开发版本) 从消息中读取. */
 function maxScaleOf(e) {
     if (e.code !== 'LIMIT_EXCEEDED') return null;
     if (typeof e.maxScale === 'number') return e.maxScale;

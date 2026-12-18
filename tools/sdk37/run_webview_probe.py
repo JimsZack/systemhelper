@@ -22,7 +22,7 @@ import uuid
 
 from physical_device import Device, snapshot, utc_now, write_json
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 HTML_PACKAGE = "io.github.supermonster003.autojs6.plugin.htmlpreviewer"
 DOCS_PACKAGE = "io.github.supermonster003.autojs6.plugin.offlinedocs"
 CUSTOM_UA = "AutoJs6-SDK37-WebView-Probe/1.0"
@@ -259,7 +259,7 @@ def main():
         # Each case owns a new task and stops the disposable previewer before launching.
         checked(device.shell("am", "force-stop", HOST))
         checked(device.shell("am", "force-stop", HTML_PACKAGE))
-        launch = device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        launch = device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                               "-f", "0x10008000", "--es", "script", script)
         write_json(args.output / "launch.json", launch)
         checked(launch)

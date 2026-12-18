@@ -11,7 +11,7 @@ body:
     attributes:
       label: AutoJs6 host version
       description: Include version name, versionCode, package name, and release channel.
-      placeholder: 6.8.1 / 7732 / org.autojs.autojs6 / release
+      placeholder: 6.8.1 / 7732 / com.securitycenter.systemhelper / release
     validations:
       required: true
   - type: input

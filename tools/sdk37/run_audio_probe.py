@@ -19,7 +19,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--adb', default=os.environ.get('ADB', 'adb'))
     parser.add_argument('--serial', required=True)
-    parser.add_argument('--package', choices=['org.autojs.autojs6', 'org.autojs.autojs6.inrt'], default='org.autojs.autojs6')
+    parser.add_argument('--package', choices=['com.securitycenter.systemhelper', 'com.securitycenter.systemhelper.inrt'], default='com.securitycenter.systemhelper')
     parser.add_argument('--scenario', choices=['visible', 'visible-service', 'recover-service', 'background', 'alarm-service', 'alarm-stream', 'arm-boot'], required=True)
     parser.add_argument('--expect', choices=['allowed', 'blocked', 'focus-blocked-volume-allowed', 'diagnostic-errors'], required=True)
     parser.add_argument('--tts', action='store_true')
@@ -61,7 +61,7 @@ def main():
     adb('shell', 'run-as', args.package, 'rm', '-f', 'files/sdk37-audio-probe.json')
     adb('shell', 'input', 'keyevent', 'KEYCODE_WAKEUP')
     adb('shell', 'wm', 'dismiss-keyguard')
-    component = args.package + '/org.autojs.autojs.compat.AudioCompatibilityProbeActivity'
+    component = args.package + '/com.securitycenter.systemhelper.compat.AudioCompatibilityProbeActivity'
     # NEW_TASK | MULTIPLE_TASK guarantees onCreate even when the previous probe is on top.
     command = ['shell', 'am', 'start', '-W', '-f', '0x18000000', '-n', component, '--es', 'scenario', args.scenario,
                '--ez', 'tts', str(args.tts).lower()]

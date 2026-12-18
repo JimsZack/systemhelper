@@ -26,12 +26,12 @@ import re
 import subprocess
 import sys
 
-TEST_PACKAGE = "org.autojs.autojs6.test"
+TEST_PACKAGE = "com.securitycenter.systemhelper.test"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.tally.sheet"
 RUNNER = TEST_PACKAGE + "/androidx.test.runner.AndroidJUnitRunner"
 CLASSES = (
-    ("probe", "org.autojs.autojs.core.plugin.xlsx.XlsxPluginProbeDeviceTest", "XlsxPluginProbe", "XLSX_PROBE PASS"),
-    ("script", "org.autojs.autojs.core.plugin.xlsx.XlsxScriptApiTest", "XlsxScriptApi", "XLSX_SCRIPT PASS"),
+    ("probe", "com.securitycenter.systemhelper.core.plugin.xlsx.XlsxPluginProbeDeviceTest", "XlsxPluginProbe", "XLSX_PROBE PASS"),
+    ("script", "com.securitycenter.systemhelper.core.plugin.xlsx.XlsxScriptApiTest", "XlsxScriptApi", "XLSX_SCRIPT PASS"),
 )
 
 

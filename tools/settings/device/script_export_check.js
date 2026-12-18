@@ -54,7 +54,7 @@ var NAME = /^autojs6-settings-[0-9]{8}-[0-9]{6}(-[0-9]+)?[.]zip$/;
 try {
     // settings.categories(): every category in page order, counted as the export wizard counts them.
     var all = settings.categories();
-    var known = Packages.org.autojs.autojs.core.pref.SettingCategory.ALL;
+    var known = Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL;
     var knownIds = [];
     for (var i = 0; i < known.size(); i++) knownIds.push(String(known.get(i).getId()));
     var byId = {};
@@ -90,7 +90,7 @@ try {
     info('explicit-entries', r.entries);
 
     // Defaults: the categories selected by default, written to <working directory>/backups/settings/.
-    var wd = String(Packages.org.autojs.autojs.util.WorkingDirectoryUtils.getPath());
+    var wd = String(Packages.com.securitycenter.systemhelper.util.WorkingDirectoryUtils.getPath());
     var backups = files.join(wd, 'backups');
     var directory = files.join(backups, 'settings');
     var created = [directory, backups].filter(function (d) { return !files.exists(d); });

@@ -40,7 +40,7 @@ PKG = 'org.autojs.autojs6'
 RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
 FILES = f'/data/user/0/{PKG}/files'
 PREFIX = 'f680-p22-'
-A11Y_SERVICE = f'{PKG}/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
+A11Y_SERVICE = f'{PKG}/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
 SETTINGS_KEYS = ('enabled_accessibility_services', 'accessibility_enabled')
 MESSAGE = 'f680-p22 thrown on the UI thread'
 

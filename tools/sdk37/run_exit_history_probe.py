@@ -18,8 +18,8 @@ import xml.etree.ElementTree as ET
 from physical_device import Device, utc_now, write_json
 from run_framework_probe import checked
 
-HOST = 'org.autojs.autojs6'
-ACTIVITY = 'org.autojs.autojs.ui.error.ProcessExitHistoryActivity'
+HOST = 'com.securitycenter.systemhelper'
+ACTIVITY = 'com.securitycenter.systemhelper.ui.error.ProcessExitHistoryActivity'
 
 
 def main():
@@ -77,11 +77,11 @@ def main():
     def start_observer():
         nonlocal case, command_id
         case, command_id = uuid.uuid4().hex, 0
-        checked(d.shell('am', 'start', '-W', '-n', HOST + '/org.autojs.autojs.ui.main.MainActivity'))
+        checked(d.shell('am', 'start', '-W', '-n', HOST + '/com.securitycenter.systemhelper.ui.main.MainActivity'))
         script = Path(__file__).with_name('smoke-exit-history.js').read_text(encoding='utf-8').replace('__SDK37_EXIT_HISTORY_CONFIG__', json.dumps({'caseId': case}))
         (args.output / (case + '.js')).write_text(script, encoding='utf-8')
         result['observers'].append({'caseId': case, 'scriptSha256': hashlib.sha256(script.encode()).hexdigest()})
-        checked(d.shell('am', 'start', '-n', HOST + '/org.autojs.autojs.external.open.RunIntentActivity', '--es', 'script', script, timeout=45))
+        checked(d.shell('am', 'start', '-n', HOST + '/com.securitycenter.systemhelper.external.open.RunIntentActivity', '--es', 'script', script, timeout=45))
         wait_for(lambda r: r.get('ready') is True, 'observer ready', 120)
 
     def capture(label):

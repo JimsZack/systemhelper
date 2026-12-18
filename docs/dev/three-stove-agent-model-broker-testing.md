@@ -23,7 +23,7 @@ do not contact a real model or network. Install the host, host androidTest and f
 from the same build, then run on the intended device:
 
 ```powershell
-adb -s <serial> shell am instrument -w -r -e class org.autojs.autojs.core.plugin.agent.ThreeStoveAgentModelBrokerAndroidTest -e autojs.threeStoveAgent.model.conformance.enabled true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <serial> shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentModelBrokerAndroidTest -e autojs.threeStoveAgent.model.conformance.enabled true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 The public fake targets `local:echo` and `local:stream` pass normal catalog validation. Two exact
@@ -105,7 +105,7 @@ starting discovery, binding or model execution, covering ASK, STREAM, TOOLS and 
 duplicate terminals and resource release. Run it with:
 
 ```powershell
-adb -s <serial> shell am instrument -w -r -e class org.autojs.autojs.core.plugin.ai.AiPluginAskFailureDispatchAndroidTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <serial> shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.ai.AiPluginAskFailureDispatchAndroidTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 A separate bounded real AiGoCode Wi-Fi diagnostic then returned MODEL_FAILED with the wire

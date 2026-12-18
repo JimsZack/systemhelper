@@ -92,7 +92,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -135,7 +135,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -216,7 +216,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -259,7 +259,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -323,7 +323,7 @@
       ],
       "platformEvents": [
         "09-13 14:45:08.041   766   794 I ActivityTaskManager: START u0 {xflg=0x5 cmp=org.autojs.sdk37.balfixture/.TargetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=47001237) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
-        "09-13 14:45:10.182   766  2072 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=47001237) (BAL_ALLOW_FOREGROUND) result code=0"
+        "09-13 14:45:10.182   766  2072 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=47001237) (BAL_ALLOW_FOREGROUND) result code=0"
       ],
       "rawHashes": {
         "small37-asm-allow-below/result.json": "10752bee598522d4f54dec9f6768df2524a5c9a136f83b8b1a95cbb6f16db336",
@@ -345,7 +345,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -407,7 +407,7 @@
       ],
       "platformEvents": [
         "09-13 14:44:36.581   766  2168 I ActivityTaskManager: START u0 {xflg=0x5 cmp=org.autojs.sdk37.balfixture/.TargetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=132124994) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
-        "09-13 14:44:38.714   766  2120 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=132124994) (BAL_ALLOW_FOREGROUND) result code=0"
+        "09-13 14:44:38.714   766  2120 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=132124994) (BAL_ALLOW_FOREGROUND) result code=0"
       ],
       "rawHashes": {
         "small37-asm-default/result.json": "59c0ae4fba2c2da421352d0e5eb8e97902d0228aa4beff85571b61a97f766039",
@@ -429,7 +429,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -494,7 +494,7 @@
       ],
       "platformEvents": [
         "09-13 14:44:52.450   766  1435 I ActivityTaskManager: START u0 {xflg=0x5 cmp=org.autojs.sdk37.balfixture/.TargetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=117707919) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
-        "09-13 14:44:54.497   766  1124 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=117707919) (BAL_ALLOW_FOREGROUND) result code=0"
+        "09-13 14:44:54.497   766  1124 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=117707919) (BAL_ALLOW_FOREGROUND) result code=0"
       ],
       "rawHashes": {
         "small37-asm-deny-below/result.json": "b2668fb2c73d5e645fff38501b1063b81a00d274b56a7a34e47d3996c754a22f",
@@ -516,7 +516,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -589,7 +589,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -667,7 +667,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -741,7 +741,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -820,7 +820,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -900,7 +900,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -946,7 +946,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1015,7 +1015,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1065,7 +1065,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1134,7 +1134,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1203,7 +1203,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1274,7 +1274,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1352,7 +1352,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1427,7 +1427,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1506,7 +1506,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1541,7 +1541,7 @@
           "sendImportance": 400,
           "windowFocusAtSend": false,
           "installSession": 1345951798,
-          "strictMode": "android.os.strictmode.BackgroundActivityLaunchViolation: PendingIntent Activity start blocked in null. PendingIntent was created in org.autojs.autojs6. The intent would have started org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity",
+          "strictMode": "android.os.strictmode.BackgroundActivityLaunchViolation: PendingIntent Activity start blocked in null. PendingIntent was created in org.autojs.autojs6. The intent would have started org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity",
           "fixtureEvent": {},
           "completed": true
         },
@@ -1553,8 +1553,8 @@
         "ChangeId(230590090; name=ASM_RESTRICTIONS; enableSinceTargetSdk=37; overridable)"
       ],
       "platformEvents": [
-        "09-13 15:08:34.929   766   902 E ActivityTaskManager: Background activity launch blocked! goo.gle/android-bal [callingPackage: org.autojs.autojs6; callingPackageTargetSdk: 36; callingUid: 10259; callingPid: -1; appSwitchState: 2; callingUidHasVisibleActivity: false; callingUidHasVisibleNotPinnedActivity: false; callingUidHasNonAppVisibleWindow: false; callingUidProcState: LAST_ACTIVITY; isCallingUidPersistentSystemProcess: false; allowBalExemptionForSystemProcess: false; intent: Intent { act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity (has extras) }; callerApp: null; balAllowedByPiCreator: BSP.ALLOW_BAL; resultIfPiCreatorAllowsBal: BAL_BLOCK; callerStartMode: MODE_BACKGROUND_ACTIVITY_START_ALWAYS; hasRealCaller: true; isCallForResult: false; isPendingIntent: true; autoOptInReason: null; realCallingPackage: android.uid.system:1000; realCallingPackageTargetSdk: -1; realCallingUid: 1000; realCallingPid: 766; realCallingUidHasVisibleActivity: false; realCallingUidHasVisibleNotPinnedActivity: false; realCallingUidHasNonAppVisibleWindow: false; realCallingUidProcState: PERSISTENT; isRealCallingUidPersistentSystemProcess: true; originatingPendingIntent: PendingIntentRecord{c6112a7 org.autojs.autojs6 startActivity}; realCallerApp: null; balAllowedByPiSender: BSP.NONE; resultIfPiSenderAllowsBal: BAL_BLOCK; realCallerStartMode: MODE_BACKGROUND_ACTIVITY_START_DENIED; balDontBringExistingBackgroundTaskStackToFg: true]",
-        "09-13 15:08:34.940   766   902 I ActivityTaskManager: START u0 {act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (realCallingUid=1000) (BAL_BLOCK) result code=102"
+        "09-13 15:08:34.929   766   902 E ActivityTaskManager: Background activity launch blocked! goo.gle/android-bal [callingPackage: org.autojs.autojs6; callingPackageTargetSdk: 36; callingUid: 10259; callingPid: -1; appSwitchState: 2; callingUidHasVisibleActivity: false; callingUidHasVisibleNotPinnedActivity: false; callingUidHasNonAppVisibleWindow: false; callingUidProcState: LAST_ACTIVITY; isCallingUidPersistentSystemProcess: false; allowBalExemptionForSystemProcess: false; intent: Intent { act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity (has extras) }; callerApp: null; balAllowedByPiCreator: BSP.ALLOW_BAL; resultIfPiCreatorAllowsBal: BAL_BLOCK; callerStartMode: MODE_BACKGROUND_ACTIVITY_START_ALWAYS; hasRealCaller: true; isCallForResult: false; isPendingIntent: true; autoOptInReason: null; realCallingPackage: android.uid.system:1000; realCallingPackageTargetSdk: -1; realCallingUid: 1000; realCallingPid: 766; realCallingUidHasVisibleActivity: false; realCallingUidHasVisibleNotPinnedActivity: false; realCallingUidHasNonAppVisibleWindow: false; realCallingUidProcState: PERSISTENT; isRealCallingUidPersistentSystemProcess: true; originatingPendingIntent: PendingIntentRecord{c6112a7 org.autojs.autojs6 startActivity}; realCallerApp: null; balAllowedByPiSender: BSP.NONE; resultIfPiSenderAllowsBal: BAL_BLOCK; realCallerStartMode: MODE_BACKGROUND_ACTIVITY_START_DENIED; balDontBringExistingBackgroundTaskStackToFg: true]",
+        "09-13 15:08:34.940   766   902 I ActivityTaskManager: START u0 {act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (realCallingUid=1000) (BAL_BLOCK) result code=102"
       ],
       "confirmationActivityBlocked": true,
       "systemConfirmationStarted": false,
@@ -1578,7 +1578,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1656,7 +1656,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1731,7 +1731,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1800,7 +1800,7 @@
       ],
       "platformEvents": [
         "09-13 14:55:26.185   766   922 I ActivityTaskManager: START u0 {xflg=0x5 cmp=org.autojs.sdk37.balfixture/.TargetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=33310197) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
-        "09-13 14:55:42.518   766  1412 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=33310197) (BAL_ALLOW_FOREGROUND) result code=0"
+        "09-13 14:55:42.518   766  1412 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=33310197) (BAL_ALLOW_FOREGROUND) result code=0"
       ],
       "rawHashes": {
         "v2-37-asm-default-deny/result.json": "b3d1b4e362063681dbd9e1df3e8c0bd8dac41429eac03bc803ea40d5d31574ed",
@@ -1822,7 +1822,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1887,7 +1887,7 @@
       ],
       "platformEvents": [
         "09-13 14:57:06.616   766  2128 I ActivityTaskManager: START u0 {xflg=0x5 cmp=org.autojs.sdk37.balfixture/.TargetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=64892296) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
-        "09-13 14:57:21.137   766  1435 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=64892296) (BAL_ALLOW_FOREGROUND) result code=0"
+        "09-13 14:57:21.137   766  1435 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=64892296) (BAL_ALLOW_FOREGROUND) result code=0"
       ],
       "rawHashes": {
         "v2-37-asm-disable/result.json": "88727a355f0ed3f45585cabf287327fbf796bba409a340076ade7a86b6c02a53",
@@ -1909,7 +1909,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1976,7 +1976,7 @@
       ],
       "platformEvents": [
         "09-13 14:56:34.336   766   904 I ActivityTaskManager: START u0 {xflg=0x5 cmp=org.autojs.sdk37.balfixture/.TargetActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=146295085) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
-        "09-13 14:56:48.546   766   904 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=146295085) (BAL_ALLOW_FOREGROUND) result code=0"
+        "09-13 14:56:48.546   766   904 I ActivityTaskManager: START u0 {xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=146295085) (BAL_ALLOW_FOREGROUND) result code=0"
       ],
       "rawHashes": {
         "v2-37-asm-enable/result.json": "4c18b1abaf15437910ea1b40b0f6a4967793e08f05635a5ca6d0666fec97ee37",
@@ -1998,7 +1998,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2035,7 +2035,7 @@
           "sendImportance": 400,
           "windowFocusAtSend": false,
           "installSession": 1414614009,
-          "strictMode": "android.os.strictmode.BackgroundActivityLaunchViolation: PendingIntent Activity start blocked in null. PendingIntent was created in org.autojs.autojs6. The intent would have started org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity",
+          "strictMode": "android.os.strictmode.BackgroundActivityLaunchViolation: PendingIntent Activity start blocked in null. PendingIntent was created in org.autojs.autojs6. The intent would have started org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity",
           "fixtureEvent": {},
           "completed": true
         },
@@ -2047,8 +2047,8 @@
         "ChangeId(230590090; name=ASM_RESTRICTIONS; enableSinceTargetSdk=37; overridable)"
       ],
       "platformEvents": [
-        "09-13 14:58:56.890   766   902 E ActivityTaskManager: Background activity launch blocked! goo.gle/android-bal [callingPackage: org.autojs.autojs6; callingPackageTargetSdk: 37; callingUid: 10259; callingPid: -1; appSwitchState: 2; callingUidHasVisibleActivity: false; callingUidHasVisibleNotPinnedActivity: false; callingUidHasNonAppVisibleWindow: false; callingUidProcState: LAST_ACTIVITY; isCallingUidPersistentSystemProcess: false; allowBalExemptionForSystemProcess: false; intent: Intent { act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity (has extras) }; callerApp: null; balAllowedByPiCreator: BSP.ALLOW_BAL; resultIfPiCreatorAllowsBal: BAL_BLOCK; callerStartMode: MODE_BACKGROUND_ACTIVITY_START_ALWAYS; hasRealCaller: true; isCallForResult: false; isPendingIntent: true; autoOptInReason: null; realCallingPackage: android.uid.system:1000; realCallingPackageTargetSdk: -1; realCallingUid: 1000; realCallingPid: 766; realCallingUidHasVisibleActivity: false; realCallingUidHasVisibleNotPinnedActivity: false; realCallingUidHasNonAppVisibleWindow: false; realCallingUidProcState: PERSISTENT; isRealCallingUidPersistentSystemProcess: true; originatingPendingIntent: PendingIntentRecord{92227b org.autojs.autojs6 startActivity}; realCallerApp: null; balAllowedByPiSender: BSP.NONE; resultIfPiSenderAllowsBal: BAL_BLOCK; realCallerStartMode: MODE_BACKGROUND_ACTIVITY_START_DENIED; balDontBringExistingBackgroundTaskStackToFg: true]",
-        "09-13 14:58:56.919   766   902 I ActivityTaskManager: START u0 {act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (realCallingUid=1000) (BAL_BLOCK) result code=102"
+        "09-13 14:58:56.890   766   902 E ActivityTaskManager: Background activity launch blocked! goo.gle/android-bal [callingPackage: org.autojs.autojs6; callingPackageTargetSdk: 37; callingUid: 10259; callingPid: -1; appSwitchState: 2; callingUidHasVisibleActivity: false; callingUidHasVisibleNotPinnedActivity: false; callingUidHasNonAppVisibleWindow: false; callingUidProcState: LAST_ACTIVITY; isCallingUidPersistentSystemProcess: false; allowBalExemptionForSystemProcess: false; intent: Intent { act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity (has extras) }; callerApp: null; balAllowedByPiCreator: BSP.ALLOW_BAL; resultIfPiCreatorAllowsBal: BAL_BLOCK; callerStartMode: MODE_BACKGROUND_ACTIVITY_START_ALWAYS; hasRealCaller: true; isCallForResult: false; isPendingIntent: true; autoOptInReason: null; realCallingPackage: android.uid.system:1000; realCallingPackageTargetSdk: -1; realCallingUid: 1000; realCallingPid: 766; realCallingUidHasVisibleActivity: false; realCallingUidHasVisibleNotPinnedActivity: false; realCallingUidHasNonAppVisibleWindow: false; realCallingUidProcState: PERSISTENT; isRealCallingUidPersistentSystemProcess: true; originatingPendingIntent: PendingIntentRecord{92227b org.autojs.autojs6 startActivity}; realCallerApp: null; balAllowedByPiSender: BSP.NONE; resultIfPiSenderAllowsBal: BAL_BLOCK; realCallerStartMode: MODE_BACKGROUND_ACTIVITY_START_DENIED; balDontBringExistingBackgroundTaskStackToFg: true]",
+        "09-13 14:58:56.919   766   902 I ActivityTaskManager: START u0 {act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (realCallingUid=1000) (BAL_BLOCK) result code=102"
       ],
       "confirmationActivityBlocked": true,
       "systemConfirmationStarted": false,
@@ -2072,7 +2072,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2120,7 +2120,7 @@
         "ChangeId(230590090; name=ASM_RESTRICTIONS; enableSinceTargetSdk=37; overridable)"
       ],
       "platformEvents": [
-        "09-13 15:00:08.019   766   902 I ActivityTaskManager: START u0 {act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/org.autojs.autojs.ui.main.scripts.PackageInstallStatusActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (realCallingUid=1000) (BAL_ALLOW_VISIBLE_WINDOW [onlyCaller]) result code=0",
+        "09-13 15:00:08.019   766   902 I ActivityTaskManager: START u0 {act=org.autojs.autojs.action.PACKAGE_INSTALL_STATUS dat=autojs6://package-install-status/... flg=0x50000000 xflg=0x4 cmp=org.autojs.autojs6/com.securitycenter.systemhelper.ui.main.scripts.PackageInstallStatusActivity (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (realCallingUid=1000) (BAL_ALLOW_VISIBLE_WINDOW [onlyCaller]) result code=0",
         "09-13 15:00:08.270   766  2072 I ActivityTaskManager: START u0 {act=android.content.pm.action.CONFIRM_INSTALL xflg=0x4 pkg=com.google.android.packageinstaller cmp=com.google.android.packageinstaller/com.android.packageinstaller.InstallStart (has extras)} with LAUNCH_MULTIPLE from uid 10259 (org.autojs.autojs6) (sr=194046818) (BAL_ALLOW_VISIBLE_WINDOW) result code=0",
         "09-13 15:00:08.882   766  2072 I ActivityTaskManager: START u0 {act=android.content.pm.action.CONFIRM_INSTALL flg=0x2000000 xflg=0x4 pkg=com.google.android.packageinstaller cmp=com.google.android.packageinstaller/com.android.packageinstaller.v2.ui.InstallLaunch (has extras)} with LAUNCH_MULTIPLE from uid 10119 (com.google.android.packageinstaller) (sr=102547941) (BAL_ALLOW_VISIBLE_WINDOW) result code=0"
       ],
@@ -2146,7 +2146,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2220,7 +2220,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2298,7 +2298,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2381,7 +2381,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2458,7 +2458,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -2535,7 +2535,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",

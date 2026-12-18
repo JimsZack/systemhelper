@@ -57,7 +57,7 @@ let describe = function (tag, conn) {
     out(tag + ' kind=' + id.getKind() + ' display=' + id.getDisplayName() + ' | description=' + id.getDescription()
         + ' | version=' + id.getDisplayVersion() + ' protocol=' + conn.getPeerProtocolVersion() + ' name=' + conn.getPeerName());
 };
-let notify = org.autojs.autojs.core.pref.keys.ConnectionKeys.SERVER_MODE_NOTIFY_CONNECTION_CHANGES;
+let notify = com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys.SERVER_MODE_NOTIFY_CONNECTION_CHANGES;
 if (mode === 'state') {
     let conns = svc.getServerConnections();
     out('state notify=' + notify.get() + ' server=' + conns.size()

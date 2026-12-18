@@ -48,7 +48,7 @@
     <string name="default_value_working_directory">/スクリプト</string>
     <string name="description_ace_lsp_file_types_preference">LSP は, ファイル名が選択した接尾辞のいずれかで終わる場合にのみ起動します. \"デフォルトを使用\" を選ぶと, JavaScript, TypeScript, JSON, Auto.js, Node.js の接尾辞セットに戻ります.</string>
     <string name="description_local_network_permission">VS Code や JetBrains IDE を含むローカルネットワーク上のデバイスやサービスへの接続を許可します. スクリプトから明示的に権限を要求できます.</string>
-    <string name="description_screen_capture_sharing">オンの場合 (デフォルト), AutoJs6 プロセス内のすべての画面キャプチャ要求元が 1 つのキャプチャセッションを共有します: Rhino スクリプト, execScript の子スクリプト, Node.js / Bun の実行, getDisplayMedia を使う Web ページ, MCP Server などのプラグインのスクリーンショットのフォールバック, および画面録画. 最初の要求元がシステムの権限ダイアログを表示し, その後オプションに互換性のある要求元はダイアログなしで参加します. 最後の参加者が終了するとセッションはすぐに解放されます.\n\n要求のオプションが現在のセッションと互換性がない場合 (異なる向きやサイズを明示的に指定した, または isAsync の非同期フレームストリームを使う), 新しい要求元は独自のセッションを作成して権限ダイアログを再び表示します. システムは現在のセッションを停止し, その参加者は次回のキャプチャ時に画面キャプチャを再要求します. 画面録画は同時に 1 つだけ実行できます.\n\nオフの場合, 各要求元がそれぞれ権限を要求してセッションを作成します. 6.8.0 以前と同じ動作で, 要求元どうしが互いに中断し合います. 変更は次回の要求から適用され, 既存のセッションには影響しません.</string>
+    <string name="description_screen_capture_sharing">オンの場合 (デフォルト), SystemHelper プロセス内のすべての画面キャプチャ要求元が 1 つのキャプチャセッションを共有します: Rhino スクリプト, execScript の子スクリプト, Node.js / Bun の実行, getDisplayMedia を使う Web ページ, MCP Server などのプラグインのスクリーンショットのフォールバック, および画面録画. 最初の要求元がシステムの権限ダイアログを表示し, その後オプションに互換性のある要求元はダイアログなしで参加します. 最後の参加者が終了するとセッションはすぐに解放されます.\n\n要求のオプションが現在のセッションと互換性がない場合 (異なる向きやサイズを明示的に指定した, または isAsync の非同期フレームストリームを使う), 新しい要求元は独自のセッションを作成して権限ダイアログを再び表示します. システムは現在のセッションを停止し, その参加者は次回のキャプチャ時に画面キャプチャを再要求します. 画面録画は同時に 1 つだけ実行できます.\n\nオフの場合, 各要求元がそれぞれ権限を要求してセッションを作成します. 6.8.0 以前と同じ動作で, 要求元どうしが互いに中断し合います. 変更は次回の要求から適用され, 既存のセッションには影響しません.</string>
     <string name="description_stable_mode">安定モードにするとレイアウト境界を取得する際に安定しますが, 一部の結果が無視されることがあります.\nアクセシビリティサービスの再起動が必要です</string>
     <string name="dialog_button_abandon">放棄</string>
     <string name="dialog_button_activate">有効化</string>
@@ -93,8 +93,8 @@
     <string name="error_argument_name_for_class_name_and_member_func_name_cannot_be_nullish">%2$s#%3$s の引数 %1$s を null 値にはできません</string>
     <string name="error_arguments_cannot_be_empty">引数を空にできません</string>
     <string name="error_arguments_must_be_empty">引数は空でなければなりません</string>
-    <string name="error_autojs6_version_must_not_be_lower_than_ver">AutoJs6 のバージョンは %1$s 未満であってはなりません</string>
-    <string name="error_autojs6_version_number_must_not_be_lower_than_num">AutoJs6 のバージョン番号は %1$s 未満であってはなりません</string>
+    <string name="error_autojs6_version_must_not_be_lower_than_ver">SystemHelper のバージョンは %1$s 未満であってはなりません</string>
+    <string name="error_autojs6_version_number_must_not_be_lower_than_num">SystemHelper のバージョン番号は %1$s 未満であってはなりません</string>
     <string name="error_both_bitmap_and_mat_are_null">ビットマップとマットの両方が null です</string>
     <string name="error_cannot_be_null">%s は null にできません</string>
     <string name="error_cannot_convert_value_into_a_script_runtime_path">%s をスクリプトランタイムパスに変換できません</string>
@@ -105,20 +105,20 @@
     <string name="error_colon_must_follow_a_valid_ip_address">有効な IP アドレスの後にコロンが続くこと</string>
     <string name="error_compass_cannot_be_null">コンパスは null にできません</string>
     <string name="error_compose_duplicate_key">同じ親を持つ Compose ノードには異なる key を指定してください.</string>
-    <string name="error_compose_host_too_old">プラグイン \"%1$s\" を使うには AutoJs6 を更新してください.</string>
+    <string name="error_compose_host_too_old">プラグイン \"%1$s\" を使うには SystemHelper を更新してください.</string>
     <string name="error_compose_internal">3-Block Compose の内部エラーが発生しました.</string>
     <string name="error_compose_invalid_argument">3-Block Compose の引数が無効です.</string>
     <string name="error_compose_invalid_modifier">Compose の修飾子が無効です.</string>
     <string name="error_compose_limit_exceeded">3-Block Compose セッションの上限を超えました.</string>
     <string name="error_compose_node_detached">Compose ノードはこのセッションに接続されていません.</string>
-    <string name="error_compose_permission_required">Compose のフローティング UI を使うには, AutoJs6 のフローティングウィンドウ表示を許可してください.</string>
-    <string name="error_compose_plugin_incompatible">プラグイン \"%1$s\" に互換性がありません. AutoJs6 とプラグインを更新してください.</string>
+    <string name="error_compose_permission_required">Compose のフローティング UI を使うには, SystemHelper のフローティングウィンドウ表示を許可してください.</string>
+    <string name="error_compose_plugin_incompatible">プラグイン \"%1$s\" に互換性がありません. SystemHelper とプラグインを更新してください.</string>
     <string name="error_compose_plugin_system_disabled">プラグイン \"%1$s\" は Android 設定で無効になっています. 有効にして再試行してください.</string>
     <string name="error_compose_render_failed">Compose の描画関数の実行に失敗しました.</string>
     <string name="error_compose_renderer_failed">3-Block Compose レンダラーでエラーが発生しました.</string>
     <string name="error_compose_scope_mismatch">この Compose 修飾子は現在の親レイアウトでは使えません.</string>
     <string name="error_compose_session_closed">3-Block Compose セッションは閉じられています.</string>
-    <string name="error_compose_shared_dependencies">AutoJs6 とプラグイン \"%1$s\" の依存関係が一致しません. 両方を互換性のあるバージョンに更新してください.</string>
+    <string name="error_compose_shared_dependencies">SystemHelper とプラグイン \"%1$s\" の依存関係が一致しません. 両方を互換性のあるバージョンに更新してください.</string>
     <string name="error_compose_ui_mode_required">3-Block Compose の表示には UI モードが必要です. スクリプトの先頭に \"ui\"; を追加してください.</string>
     <string name="error_compose_unknown_component">不明な Compose コンポーネントです.</string>
     <string name="error_compose_unknown_prop">不明な Compose プロパティです.</string>
@@ -132,7 +132,7 @@
     <string name="error_email_taken">メールが取られている</string>
     <string name="error_embedded_paddle_ocr_onnx_runtime_libraries_missing">組み込みの Paddle OCR (ONNX Runtime) にネイティブライブラリがありません: %1$s. Paddle OCR を有効にして再度パッケージ化してください.</string>
     <string name="error_empty_shell_command">コマンドが空である</string>
-    <string name="error_enable_server">AutoJs6 サーバーを有効にできません. %s</string>
+    <string name="error_enable_server">SystemHelper サーバーを有効にできません. %s</string>
     <string name="error_epub_plugin_unavailable">3-Folio EPUB プラグインを利用できません. プラグインセンターでインストール, 有効化または更新してから再試行してください.</string>
     <string name="error_excessive_height_for_template_n_region">高さ超過: テンプレート [%1$d] > 領域 [%2$d]</string>
     <string name="error_excessive_width_for_template_n_region">幅が超過しています: テンプレート [%1$d] > 領域 [%2$d]</string>
@@ -177,7 +177,7 @@
     <string name="error_local_network_permission_hint">ローカルネットワーク権限が無効です. 接続先がローカルネットワーク上にある場合は, アプリ設定で付近のデバイスを許可するか runtime.requestPermissions([\"access_local_network\"]) を呼び出し, 許可後に再試行してください. アドレス, サーバー, ファイアウォールも確認してください.</string>
     <string name="error_local_network_permission_required">LAN サーバーを起動する前にローカルネットワーク権限を許可してください.</string>
     <string name="error_max_listeners_exceeded">リスナーの最大数を超えています: %d</string>
-    <string name="error_may_not_have_root_access_to_run_auto_file">AutoJs6 は \"auto\" ファイルを実行するためのルートアクセス権を持っていない可能性があります</string>
+    <string name="error_may_not_have_root_access_to_run_auto_file">SystemHelper は \"auto\" ファイルを実行するためのルートアクセス権を持っていない可能性があります</string>
     <string name="error_memory_script_heap_dump_not_allowed">release ビルドではスクリプトからヒープダンプをエクスポートできません. デベロッパーオプション > メモリ診断 で \"スクリプトによる hprof のエクスポートを許可\" をオンにしてください</string>
     <string name="error_method_called_with_null_argument" formatted="false">null 引数で %s() が呼び出されました: %s</string>
     <string name="error_method_only_accepts_a_number_of_arguments_in_the_range_n_to_m">メソッドは [%1$d..%2$d] の範囲の引数しか受け付けません</string>
@@ -204,11 +204,11 @@
     <string name="error_no_such_selector_method" formatted="false">そのようなセレクタメソッドはありません %s(%s: %s)</string>
     <string name="error_no_usage_stats_permission">\"使用統計\" 権限がありません</string>
     <string name="error_no_write_settings_permission">\"設定の書き込み\" 権限なし</string>
-    <string name="error_node_runtime_plugin_debug_launch_unsupported">インストールされている AutoJs6 Node.js Runtime は古いため, スクリプトをデバッグ用に起動できません. プラグインセンターで更新してから, もう一度お試しください.</string>
+    <string name="error_node_runtime_plugin_debug_launch_unsupported">インストールされている SystemHelper Node.js Runtime は古いため, スクリプトをデバッグ用に起動できません. プラグインセンターで更新してから, もう一度お試しください.</string>
     <string name="error_notification_listener_service_not_declared">このアプリは通知リスナーサービスを宣言していません: パッケージ化の際に \"システムサービス\" の \"通知リスナーサービス\" が選択されていませんでした. \"APK のビルド\" ページで選択してから再度パッケージ化してください.</string>
-    <string name="error_official_plugin_missing">依存プラグインが不足しています: %1$s. AutoJs6 の \"プラグインセンター\" で関連する公式プラグインを検索してオンラインでインストールしてください</string>
+    <string name="error_official_plugin_missing">依存プラグインが不足しています: %1$s. SystemHelper の \"プラグインセンター\" で関連する公式プラグインを検索してオンラインでインストールしてください</string>
     <string name="error_opencv_plugin_native_load_failed">OpenCV プラグインのランタイムを読み込めません (%1$s): %2$s</string>
-    <string name="error_packaged_app_unavailable">%1$s: AutoJs6 でのみ使用でき, パッケージ化されたアプリでは使用できません.</string>
+    <string name="error_packaged_app_unavailable">%1$s: SystemHelper でのみ使用でき, パッケージ化されたアプリでは使用できません.</string>
     <string name="error_pick_argument_count">%1$s は %2$d から %3$d 個の引数を受け付けますが, %4$d 個が渡されました</string>
     <string name="error_pick_argument_type">%1$s: 引数 \"%2$s\" は %3$s 型である必要がありますが, %4$s が渡されました</string>
     <string name="error_pick_argument_value">%1$s: 引数 \"%2$s\" は %3$s にできません (%4$s)</string>
@@ -246,7 +246,7 @@
     <string name="error_shizuku_is_not_installed">Shizuku がインストールされていない</string>
     <string name="error_shizuku_service_may_be_not_running">Shizuku サービスが実行されていない可能性があります</string>
     <string name="error_shizuku_version_is_not_supported">Shizuku のバージョンがサポートされていない</string>
-    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">指定された AutoJs6 のバージョン番号は 461 より大きくなければなりません</string>
+    <string name="error_specified_autojs6_version_number_must_be_greater_than_461">指定された SystemHelper のバージョン番号は 461 より大きくなければなりません</string>
     <string name="error_the_transformer_for_required_property_cannot_return_nullish">必要なプロパティ \"%1$s\" のトランスフォーマーは null を返すことができません</string>
     <string name="error_thread_is_not_alive">スレッドが生きていない</string>
     <string name="error_timeout_while_querying_plugin_info">%1$s プラグイン情報の取得がタイムアウトしました.</string>
@@ -302,11 +302,11 @@
     <string name="format_debug_bar_title"><![CDATA[デバッグ [ %s ]]]></string>
     <string name="format_editor_info" formatted="false">文字数: %d\n行数 %d\nサイズ: %s</string>
     <string name="format_file_downloaded" formatted="true">ファイルは %s にダウンロードされました</string>
-    <string name="go_to_accessibility_settings"><![CDATA[設定 -> アクセシビリティサービス -> AutoJs6 [を有効にする]]></string>
+    <string name="go_to_accessibility_settings"><![CDATA[設定 -> アクセシビリティサービス -> SystemHelper [を有効にする]]></string>
     <string name="hint_ocr_default_engine_and_switching">OCR の自動選択は ML Kit OCR, Paddle OCR, Rapid OCR の順に有効なプラグインを確認します. ocr.mode または ocr.tap() でエンジンを指定し, ocr.mode に auto を設定すると自動選択に戻ります.</string>
-    <string name="hint_opencv_plugin_host_abi_translated">AutoJs6 はバイナリ変換によって %1$s プロセスとして動作していますが, この端末のネイティブ ABI は %2$s です. %2$s 版の AutoJs6 をインストールし, OpenCV プラグインをアンインストールしてからプラグインセンターで再度インストールしてください.</string>
+    <string name="hint_opencv_plugin_host_abi_translated">SystemHelper はバイナリ変換によって %1$s プロセスとして動作していますが, この端末のネイティブ ABI は %2$s です. %2$s 版の SystemHelper をインストールし, OpenCV プラグインをアンインストールしてからプラグインセンターで再度インストールしてください.</string>
     <string name="hint_opencv_plugin_lacks_process_abi">OpenCV プラグインにはプロセスの ABI %1$s 用のランタイムがないため, %2$s 用のランタイムを試しました. OpenCV プラグインをアンインストールしてからプラグインセンターで再度インストールする (%1$s 版がダウンロードされます) か, %1$s を含む OpenCV プラグインのパッケージ (universal 版など) をインストールしてください.</string>
-    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">現在のプラグインには, より新しいバージョンの AutoJs6 ホスト環境が必要です (必要な versionCode: %1$d, 現在の versionCode: %2$d). AutoJs6 をアップグレードしてください.</string>
+    <string name="hint_plugin_requires_higher_host_version_with_required_and_current">現在のプラグインには, より新しいバージョンの SystemHelper ホスト環境が必要です (必要な versionCode: %1$d, 現在の versionCode: %2$d). SystemHelper をアップグレードしてください.</string>
     <string name="image_editor_brightness">明るさ</string>
     <string name="image_editor_brush">ブラシ</string>
     <string name="image_editor_brush_width">ブラシの太さ</string>
@@ -330,7 +330,7 @@
     <string name="plugin_local_network_denied">未許可. タップしてこのプラグインに権限を付与します.</string>
     <string name="plugin_local_network_enable_explanation">Android 17 以降で %1$s を有効にするには, このプラグインに付近のデバイスへのアクセスを許可してください. 未許可の場合はスイッチがオフのままになり, 自動起動では権限を要求しません.</string>
     <string name="plugin_local_network_granted">許可済み. タップしてこのプラグインの権限を管理します.</string>
-    <string name="plugin_storage_access_explanation">%1$s は独自の ID でファイルを読み書きするため, AutoJs6 の権限は適用されません. 次のページですべてのファイルへのアクセスを許可し (Android 10 以前はストレージ), スクリプトを再実行してください.</string>
+    <string name="plugin_storage_access_explanation">%1$s は独自の ID でファイルを読み書きするため, SystemHelper の権限は適用されません. 次のページですべてのファイルへのアクセスを許可し (Android 10 以前はストレージ), スクリプトを再実行してください.</string>
     <string name="prompt_restart_is_needed_for_docs_source_switch">新しい設定を適用するには, アプリの再起動が必要です</string>
     <string name="prompt_restart_may_be_needed_for_language_switch">言語を正しく適用するために, アプリの再起動が必要な場合があります</string>
     <string name="screen_capturer_foreground_notification_channel_name">スクリーンキャプチャーのフォアグラウンドサービス</string>
@@ -368,9 +368,9 @@
     <string name="settings_transfer_category_timed_task">@string/text_timed_task</string>
     <string name="settings_transfer_category_updates">@string/text_updates</string>
     <string name="settings_transfer_category_wizards">セットアップウィザードのプロファイル</string>
-    <string name="summary_all_files_access">AutoJs6 が外部ストレージを含むすべてのファイルにアクセスすることを許可します</string>
+    <string name="summary_all_files_access">SystemHelper が外部ストレージを含むすべてのファイルにアクセスすることを許可します</string>
     <string name="summary_all_files_access_inrt">アプリが外部ストレージを含むすべてのファイルにアクセスすることを許可する</string>
-    <string name="summary_display_over_other_apps">AutoJs6 が他のアプリの上にコンテンツを表示することを許可します</string>
+    <string name="summary_display_over_other_apps">SystemHelper が他のアプリの上にコンテンツを表示することを許可します</string>
     <string name="summary_display_over_other_apps_inrt">アプリが他のアプリの上にコンテンツを表示することを許可する</string>
     <string name="summary_enable_a11y_service_with_root_access">必要なときに自動的に root 権限でアクセシビリティサービスを有効にする</string>
     <string name="summary_foreground_service_inrt">フォアグラウンドサービスは, バックグラウンドでアプリとスクリプトの実行をより安定して維持します</string>
@@ -394,14 +394,14 @@
     <string name="text_background_color_inverse">自動 (反転)</string>
     <string name="text_background_color_light">ライト</string>
     <string name="summary_plugin_visibility_shown">このプラグインはプラグインセンターの一覧に表示されます</string>
-    <string name="summary_post_notifications_permission">AutoJs6 が通知を作成して送信することを許可します</string>
+    <string name="summary_post_notifications_permission">SystemHelper が通知を作成して送信することを許可します</string>
     <string name="summary_post_notifications_permission_inrt">アプリが通知を作成して送信することを許可する</string>
     <string name="summary_screen_capture_sharing">スクリプトとエンジンが 1 つの画面キャプチャセッションを共有し, 権限の許可は 1 回で済みます</string>
     <string name="summary_stable_mode">レイアウト解析はより安定するが, コードの互換性は低下 (アクセシビリティサービスの再起動が必要)</string>
-    <string name="text_a11y_companion_channel_description">AutoJs6 に連動するプラグインのアクセシビリティサービスが停止し, AutoJs6 が自動で復帰させられないときに通知します</string>
+    <string name="text_a11y_companion_channel_description">SystemHelper に連動するプラグインのアクセシビリティサービスが停止し, SystemHelper が自動で復帰させられないときに通知します</string>
     <string name="text_a11y_companion_channel_name">プラグインのアクセシビリティサービス</string>
     <string name="text_a11y_companion_stopped_content">タップしてプラグインを開き, 復帰させます</string>
-    <string name="text_a11y_companion_stopped_detail">%1$s が強制停止されたかプロセスが終了したため, アクセシビリティサービスが停止しました. AutoJs6 は Root, \"セキュリティ設定の書き込み\" または Shizuku の権限で自動復帰させられません. タップしてプラグインを開くと, プラグインがサービスを復帰させるか, 必要な権限を案内します.</string>
+    <string name="text_a11y_companion_stopped_detail">%1$s が強制停止されたかプロセスが終了したため, アクセシビリティサービスが停止しました. SystemHelper は Root, \"セキュリティ設定の書き込み\" または Shizuku の権限で自動復帰させられません. タップしてプラグインを開くと, プラグインがサービスを復帰させるか, 必要な権限を案内します.</string>
     <string name="text_a11y_companion_stopped_title">%1$s のアクセシビリティサービスが停止しました</string>
     <string name="text_a11y_service">アクセシビリティサービス</string>
     <string name="text_a11y_service_description">スクリプトの自動操作 (クリック, 長押し, スライドなど) で必要です</string>
@@ -430,7 +430,7 @@
     <string name="text_apk_builder">APK Builder</string>
     <string name="text_apk_builder_plugin_unavailable">APK Builder は使用できません</string>
     <string name="text_app_and_device_info">アプリとデバイスの情報</string>
-    <string name="text_app_crashed">AutoJs6 がクラッシュしました</string>
+    <string name="text_app_crashed">SystemHelper がクラッシュしました</string>
     <string name="text_app_name_alipay">アリペイ</string>
     <string name="text_app_name_amap">アマップ</string>
     <string name="text_app_name_baidumap">バイドゥマップ</string>
@@ -746,8 +746,8 @@
     <string name="text_loading_a_fallback_solution_with_dots" tools:ignore="TypographyEllipsis">バックアップ策を試しています...</string>
     <string name="text_loading_completed">読み込み完了</string>
     <string name="text_local_network_permission">ローカルネットワーク権限</string>
-    <string name="text_local_network_permission_revoke">Android では, 許可済みの権限をアプリがすぐに取り消すことはできません. AutoJs6 は終了時にローカルネットワークへのアクセスを放棄でき, その際に実行中のスクリプトは停止します. システム設定のアプリ権限で付近のデバイスをオフにすることもできます.</string>
-    <string name="text_local_network_permission_revoke_exiting">ローカルネットワークへのアクセスを放棄するため, AutoJs6 はまもなく終了します</string>
+    <string name="text_local_network_permission_revoke">Android では, 許可済みの権限をアプリがすぐに取り消すことはできません. SystemHelper は終了時にローカルネットワークへのアクセスを放棄でき, その際に実行中のスクリプトは停止します. システム設定のアプリ権限で付近のデバイスをオフにすることもできます.</string>
+    <string name="text_local_network_permission_revoke_exiting">ローカルネットワークへのアクセスを放棄するため, SystemHelper はまもなく終了します</string>
     <string name="text_local_network_permission_settings">ローカルネットワークへのアクセスが許可されていません. システム設定のアプリ権限で付近のデバイスを許可し, 戻って再試行してください.</string>
     <string name="text_location_estimated">推定</string>
     <string name="text_location_from_time_zone">タイムゾーンから推定 (%1$s)</string>
@@ -766,7 +766,7 @@
     <string name="text_memory_leakcanary_not_analyzing">LeakCanary は残留オブジェクト %1$d 個を監視していますが, 自動ダンプがオフのため解析しません. Leaks アプリの \"Dump Heap Now\" で解析できます</string>
     <string name="text_memory_leakcanary_off">LeakCanary はオフです</string>
     <string name="text_memory_runtime_not_reclaimed">スクリプト %1$s の終了後もランタイムが回収されていません. %2$s を参照してください</string>
-    <string name="text_memory_runtime_not_reclaimed_packaged_app">スクリプト %1$s の終了後もランタイムが回収されていません. AutoJs6 で同じスクリプトを実行するとメモリ診断を確認できます</string>
+    <string name="text_memory_runtime_not_reclaimed_packaged_app">スクリプト %1$s の終了後もランタイムが回収されていません. SystemHelper で同じスクリプトを実行するとメモリ診断を確認できます</string>
     <string name="text_min_version">最小バージョン</string>
     <string name="text_min_version_of_jetbrains_plugin">JetBrains プラグインの最小バージョン</string>
     <string name="text_min_version_of_vscode_vsc_ext">VSCode 拡張機能の最小バージョン</string>
@@ -791,7 +791,7 @@
     <string name="text_node_audio_recording">スクリプトが録音中</string>
     <string name="text_node_audio_recording_channel">スクリプトの録音</string>
     <string name="text_node_workspace_write_back_skipped">次のファイルは実行中に外部で変更されたため, 書き戻していません: %1$s</string>
-    <string name="text_nodejs_runtime_required_for_packaged_app">AutoJs6 Node.js Runtime をインストールまたは更新してから, このアプリを再実行してください.</string>
+    <string name="text_nodejs_runtime_required_for_packaged_app">SystemHelper Node.js Runtime をインストールまたは更新してから, このアプリを再実行してください.</string>
     <string name="text_none">なし</string>
     <string name="text_not_granted">未許可</string>
     <string name="text_not_running">実行されていません</string>
@@ -810,7 +810,7 @@
     <string name="text_override_extended">%1$s (前 %2$d 日 / 後 %3$d 日)</string>
     <string name="text_override_range_once">%1$s (%2$d 年のみ)</string>
     <string name="text_package_name">パッケージ名</string>
-    <string name="text_packaged_app_alternative_apk_builder">代わりに AutoJs6 で APK をビルドしてください.</string>
+    <string name="text_packaged_app_alternative_apk_builder">代わりに SystemHelper で APK をビルドしてください.</string>
     <string name="text_packaged_app_alternative_r8_compiler">jar をプロジェクトに入れて runtime.loadJar で読み込んでください. プロジェクト内の jar はパッケージ化の際に DEX に変換されます.</string>
     <string name="text_packaged_app_alternative_typescript_compilation">TypeScript はパッケージ化の際にコンパイルしてください. プロジェクト内の TypeScript はパッケージ化の際に JavaScript にコンパイルされます.</string>
     <string name="text_packaged_app_alternative_zxing">ZXing を使うには, コア jar (com.google.zxing:core) をプロジェクトに入れて runtime.loadJar で読み込んでください. プロジェクト内の jar はパッケージ化の際に DEX に変換されます.</string>
@@ -864,7 +864,7 @@
     <string name="text_plugin_variant_priority_title_with_plugin">%1$s 優先度</string>
     <string name="text_pointer_location_toggle_failed_with_hint">トグル [ポインターの位置] に失敗しました.\nroot 権限が必要です</string>
     <string name="text_post_notifications_permission">通知の送信</string>
-    <string name="text_post_notifications_permission_rationale">AutoJs6 のフォアグラウンドサービス等が正常に動作し, スクリプトが通知を投稿できるようにするため, AutoJs6 には \"通知の送信\" 権限を付与する必要があります.</string>
+    <string name="text_post_notifications_permission_rationale">SystemHelper のフォアグラウンドサービス等が正常に動作し, スクリプトが通知を投稿できるようにするため, SystemHelper には \"通知の送信\" 権限を付与する必要があります.</string>
     <string name="text_prepare_completed">準備完了</string>
     <string name="text_preparing_assets_dir">assets ディレクトリを準備中</string>
     <string name="text_preparing_build_config">ビルド設定を準備中</string>

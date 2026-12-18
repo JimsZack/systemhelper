@@ -6,7 +6,7 @@ threads.start(function () {
     const Environment = android.os.Environment;
     const MediaStore = android.provider.MediaStore;
     const resolver = context.getContentResolver();
-    const historyPackage = Packages.org.autojs.autojs.storage.history;
+    const historyPackage = Packages.com.securitycenter.systemhelper.storage.history;
     const directory = new File(Environment.getExternalStorageDirectory(), "sdk37-storage-" + config.caseId);
     requireProbe(directory.mkdir(), "Could not reserve a new shared-storage test directory");
     const path = new File(directory, "中文-file.js").getAbsolutePath();
@@ -23,11 +23,11 @@ threads.start(function () {
         return { path: String(path), names: files.listDir(directory.getAbsolutePath()), bytes: new File(path).length() };
     });
     probe("explorer", function () {
-        let p = Packages.org.autojs.autojs.model.explorer;
+        let p = Packages.com.securitycenter.systemhelper.model.explorer;
         let page = new p.ExplorerFileProvider().getExplorerPage(new p.ExplorerDirPage(directory.getAbsolutePath(), null)).blockingGet();
         let children = strings(page);
         requireProbe(children.length === 1, "Explorer did not list the fresh file");
-        requireProbe(Packages.org.autojs.autojs.model.script.PathChecker.check(path) === 0, "PathChecker rejected the file");
+        requireProbe(Packages.com.securitycenter.systemhelper.model.script.PathChecker.check(path) === 0, "PathChecker rejected the file");
         return { children: children.length, path: String(page.getPath()) };
     });
     probe("volumes", function () {
@@ -70,7 +70,7 @@ threads.start(function () {
     });
     probe("trash", function () {
         let repo = new historyPackage.TrashRepository(context);
-        let controller = new Packages.org.autojs.autojs.util.DialogUtils.OperationController();
+        let controller = new Packages.com.securitycenter.systemhelper.util.DialogUtils.OperationController();
         let item = repo.moveToTrashWithProgress(path, null, null, controller);
         requireProbe(!files.exists(path) && repo.findTrashItem(item.getTrashId()) !== null, "Trash move did not persist");
         repo.restoreTrashItemToPath(item, new File(path), controller);
@@ -82,7 +82,7 @@ threads.start(function () {
     probe("media", function () {
         let bitmap = android.graphics.Bitmap.createBitmap(16, 12, android.graphics.Bitmap.Config.ARGB_8888);
         bitmap["eraseColor(int)"](android.graphics.Color.GREEN);
-        let wrapped = Packages.org.autojs.autojs.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
+        let wrapped = Packages.com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
         images.save(wrapped, imagePath, "png");
         wrapped.recycle();
         media.scanFile(imagePath);
@@ -140,7 +140,7 @@ threads.start(function () {
         return { readContacts: allowed, directories: outcome };
     });
     probe("permissionEntry", function () {
-        let permission = new Packages.org.autojs.autojs.permission.AllFilesAccessPermission(context);
+        let permission = new Packages.com.securitycenter.systemhelper.permission.AllFilesAccessPermission(context);
         requireProbe(permission.has() === Environment.isExternalStorageManager(), "Host permission status differs from platform");
         let intent = new android.content.Intent(android.provider.Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
         intent.setData(android.net.Uri.fromParts("package", context.getPackageName(), null));

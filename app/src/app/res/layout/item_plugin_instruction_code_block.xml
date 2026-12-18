@@ -15,7 +15,7 @@
     android:paddingEnd="@dimen/md_dialog_frame_margin"
     android:paddingBottom="6dp">
 
-    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
         android:id="@+id/code_block_checkbox"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

@@ -15,7 +15,7 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
 $providerApplicationId = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
-$hostApplicationId = "org.autojs.autojs6"
+$hostApplicationId = "com.securitycenter.systemhelper"
 $providerNativeEntry = "lib/arm64-v8a/libautojs_yolo.so"
 $supportedAbi = "arm64-v8a"
 $apkSignerDigestPattern = '(?im)^(?:Signer #[0-9]+|V[0-9.]+ Signer(?: #[0-9]+)?)\s*:?\s*certificate SHA-256 digest:\s*([0-9a-f]{64})\s*$'

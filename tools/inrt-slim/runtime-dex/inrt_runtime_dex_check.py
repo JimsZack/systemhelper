@@ -13,9 +13,9 @@ Build first (an isolated clone keeps the shared workspace free):
 Usage:
   py -3.12 -I tools/inrt-slim/runtime-dex/inrt_runtime_dex_check.py -s SERIAL [-s SERIAL ...] [--root DIR] [--class NAME ...]
 
-The inrt app (org.autojs.autojs6.inrt) and its test package are installed for the run. Whatever was installed under these
+The inrt app (com.securitycenter.systemhelper.inrt) and its test package are installed for the run. Whatever was installed under these
 two names before is pulled into a temporary directory first and installed back afterwards (md5 compared); a package that
-was not installed is uninstalled again. The host (org.autojs.autojs6) is not touched.
+was not installed is uninstalled again. The host (com.securitycenter.systemhelper) is not touched.
 
 zh-CN: inrt debug APK 中类文件转换器的设备用例 (docs/inrt-slim/ROADMAP.md P2.2 / P2.3). P2.3 起 inrt 风味不带 D8, 即未勾选 "运行时 DEX 编译"
 的打包应用的状态. 本脚本从 inrt 测试包运行 ClassFileDexerDeviceTest (或 --class 指定的类): `withoutD8...` 用例在那里面对真实状态
@@ -35,10 +35,10 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-INRT = "org.autojs.autojs6.inrt"
+INRT = "com.securitycenter.systemhelper.inrt"
 INRT_TEST = INRT + ".test"
 RUNNER = f"{INRT_TEST}/androidx.test.runner.AndroidJUnitRunner"
-DEFAULT_CLASSES = ["org.autojs.autojs.rhino.ClassFileDexerDeviceTest"]
+DEFAULT_CLASSES = ["com.securitycenter.systemhelper.rhino.ClassFileDexerDeviceTest"]
 STATUS = {0: "PASS", -2: "FAIL", -1: "ERROR", -3: "SKIP", -4: "SKIP"}
 
 
@@ -157,7 +157,7 @@ def check_device(serial, root, classes):
     library, helpers = r8_class_count(apk)
     print(f"== {serial} (API {sdk}) {apk.name} md5 {md5(apk)}, R8 library classes in the APK: {library} "
           f"(+{helpers} D8 desugaring helpers); "
-          f"host md5 {remote_md5(serial, 'org.autojs.autojs6') or 'not installed'}")
+          f"host md5 {remote_md5(serial, 'com.securitycenter.systemhelper') or 'not installed'}")
     failed = 0
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp)

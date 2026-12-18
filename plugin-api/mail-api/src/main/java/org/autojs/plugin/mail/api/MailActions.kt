@@ -35,5 +35,5 @@ object MailActions {
      * `MailContract.KEY_CONTRACT_VERSION`, `KEY_TRIGGER_ID` and `KEY_EVENT_JSON` (the same
      * document as `IMailTriggerCallback.onMail`, generation 0).
      */
-    const val HOST_TRIGGER_ACTION = "org.autojs.autojs6.action.MAIL_TRIGGER"
+    const val HOST_TRIGGER_ACTION = "com.securitycenter.systemhelper.action.MAIL_TRIGGER"
 }

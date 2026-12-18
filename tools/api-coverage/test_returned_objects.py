@@ -5,12 +5,12 @@ import unittest
 
 from returned_objects import Sources, attach, class_members, prototype_members
 
-PACKAGE = 'app/src/main/java/org/autojs/autojs/sample'
+PACKAGE = 'app/src/main/java/com/securitycenter/systemhelper/sample'
 
-KOTLIN = '''package org.autojs.autojs.sample
+KOTLIN = '''package com.securitycenter.systemhelper.sample
 
 import android.view.View
-import org.autojs.autojs.sample.base.Base
+import com.securitycenter.systemhelper.sample.base.Base
 
 open class Widget(val id: String, private val secret: Int, @JvmField var count: Int = 0) : Base<Widget>(), Shape, View.OnClickListener {
 
@@ -51,7 +51,7 @@ interface Shape {
 }
 '''
 
-BASE = '''package org.autojs.autojs.sample.base
+BASE = '''package com.securitycenter.systemhelper.sample.base
 
 abstract class Base<T> {
     fun baseName() = "base"
@@ -59,7 +59,7 @@ abstract class Base<T> {
 }
 '''
 
-JAVA = '''package org.autojs.autojs.sample;
+JAVA = '''package com.securitycenter.systemhelper.sample;
 
 public class Legacy extends java.lang.Object implements java.io.Closeable {
     public int code;
@@ -76,7 +76,7 @@ public class Legacy extends java.lang.Object implements java.io.Closeable {
 }
 '''
 
-NATIVE = '''package org.autojs.autojs.sample
+NATIVE = '''package com.securitycenter.systemhelper.sample
 
 class Handle(runtime: Any) : NativeObject() {
     init {
@@ -106,7 +106,7 @@ class Handle(runtime: Any) : NativeObject() {
 }
 '''
 
-ACTIONS = '''package org.autojs.autojs.sample
+ACTIONS = '''package com.securitycenter.systemhelper.sample
 
 object Actions {
     const val BACK = "back"
@@ -114,7 +114,7 @@ object Actions {
 }
 '''
 
-READABLE = '''package org.autojs.autojs.sample
+READABLE = '''package com.securitycenter.systemhelper.sample
 
 interface StringReadable {
     companion object {
@@ -124,7 +124,7 @@ interface StringReadable {
 }
 '''
 
-TABLES = '''package org.autojs.autojs.sample
+TABLES = '''package com.securitycenter.systemhelper.sample
 
 internal class BookTable {
     companion object {
@@ -142,7 +142,7 @@ internal class PageTable {
 }
 '''
 
-PAGE = '''package org.autojs.autojs.sample
+PAGE = '''package com.securitycenter.systemhelper.sample
 
 class Page(runtime: Any) : NativeObject() {
     init {
@@ -179,7 +179,7 @@ class KotlinClassTests(unittest.TestCase):
     def test_public_members_properties_overloads_and_host_supertypes(self):
         directory, root = host()
         with directory:
-            members, external, scriptable, source = class_members(Sources(root), 'org.autojs.autojs.sample.Widget')
+            members, external, scriptable, source = class_members(Sources(root), 'com.securitycenter.systemhelper.sample.Widget')
             by_name = {m['name']: m for m in members}
             self.assertEqual(f'{PACKAGE}/Widget.kt', source)
             self.assertFalse(scriptable)
@@ -192,20 +192,20 @@ class KotlinClassTests(unittest.TestCase):
             self.assertEqual([{'min': 1, 'max': 1, 'basis': 'params'}, {'min': 3, 'max': 3, 'basis': 'params'}], by_name['area']['arity']['overloads'])
             self.assertEqual([{'min': 1, 'max': 2, 'basis': 'params'}], by_name['move']['arity']['overloads'])
             self.assertEqual([{'min': 0, 'max': None, 'basis': 'params'}], by_name['all']['arity']['overloads'])
-            self.assertEqual('org.autojs.autojs.sample.Shape', by_name['sides']['inheritedFrom'])
-            self.assertEqual('org.autojs.autojs.sample.base.Base', by_name['baseName']['inheritedFrom'])
+            self.assertEqual('com.securitycenter.systemhelper.sample.Shape', by_name['sides']['inheritedFrom'])
+            self.assertEqual('com.securitycenter.systemhelper.sample.base.Base', by_name['baseName']['inheritedFrom'])
 
     def test_java_public_members_varargs_and_records(self):
         directory, root = host()
         with directory:
             sources = Sources(root)
-            members, external, _, _ = class_members(sources, 'org.autojs.autojs.sample.Legacy')
+            members, external, _, _ = class_members(sources, 'com.securitycenter.systemhelper.sample.Legacy')
             by_name = {m['name']: m for m in members}
             self.assertEqual({'code', 'TAG', 'read', 'log', 'close'}, set(by_name))
             self.assertEqual(['java.lang.Object', 'java.io.Closeable'], external)
             self.assertEqual([{'min': 1, 'max': 1, 'basis': 'params'}, {'min': 0, 'max': 0, 'basis': 'params'}], by_name['read']['arity']['overloads'])
             self.assertEqual([{'min': 0, 'max': None, 'basis': 'params'}], by_name['log']['arity']['overloads'])
-            record, _, _, _ = class_members(sources, 'org.autojs.autojs.sample.Legacy.Options')
+            record, _, _, _ = class_members(sources, 'com.securitycenter.systemhelper.sample.Legacy.Options')
             self.assertEqual(['width', 'height'], [m['name'] for m in record])
 
 
@@ -213,7 +213,7 @@ class PrototypeTests(unittest.TestCase):
     def test_literal_registrations_aliases_collections_and_leftovers(self):
         directory, root = host()
         with directory:
-            members, dynamic, source = prototype_members(Sources(root), {'class': 'org.autojs.autojs.sample.Handle', 'skipFunctions': ['folder'],
+            members, dynamic, source = prototype_members(Sources(root), {'class': 'com.securitycenter.systemhelper.sample.Handle', 'skipFunctions': ['folder'],
                                                                           'helperSuffixes': {'defineOp': ['Async']}})
             by_name = {m['name']: m for m in members}
             self.assertEqual({'pid', 'mode', 'path', 'toString', 'kill', 'hide', 'dismiss', 'send', 'sendAsync', 'click', 'back', 'on', 'off',
@@ -230,7 +230,7 @@ class PrototypeTests(unittest.TestCase):
         directory, root = host()
         with directory:
             members, dynamic, _ = prototype_members(Sources(root), {
-                'class': 'org.autojs.autojs.sample.Page', 'ignoreComputed': ['key'],
+                'class': 'com.securitycenter.systemhelper.sample.Page', 'ignoreComputed': ['key'],
                 'nameArrays': [{'array': 'PageTable.METHODS', 'suffixes': ['Async']}, {'array': 'PageTable.PROPERTIES', 'kind': 'Getters'}]})
             by_name = {m['name']: m for m in members}
             # PageTable.METHODS, not the first METHODS of Tables.kt (BookTable).
@@ -247,17 +247,17 @@ class AttachTests(unittest.TestCase):
         with directory:
             metadata = root / 'script-modules.json'
             metadata.write_text(json.dumps({'format': 1, 'modules': [{
-                'class': 'org.autojs.autojs.sample.SampleModule', 'name': 'sample', 'accessors': [{'name': 'current', 'type': 'org.autojs.autojs.sample.Widget?'}],
-                'functions': [{'name': 'make', 'aliases': ['build'], 'overloads': [{'returns': 'org.autojs.autojs.sample.Widget'}]},
+                'class': 'com.securitycenter.systemhelper.sample.SampleModule', 'name': 'sample', 'accessors': [{'name': 'current', 'type': 'com.securitycenter.systemhelper.sample.Widget?'}],
+                'functions': [{'name': 'make', 'aliases': ['build'], 'overloads': [{'returns': 'com.securitycenter.systemhelper.sample.Widget'}]},
                               {'name': 'uri', 'aliases': [], 'overloads': [{'returns': 'android.net.Uri'}]}]}]}), encoding='utf-8')
             config = root / 'returned-objects.json'
             config.write_text(json.dumps({'objects': [
-                {'object': 'Widget', 'class': 'org.autojs.autojs.sample.Widget', 'memberSource': 'kotlin-class', 'producers': ['sample.()', 'sample.missing'],
+                {'object': 'Widget', 'class': 'com.securitycenter.systemhelper.sample.Widget', 'memberSource': 'kotlin-class', 'producers': ['sample.()', 'sample.missing'],
                  'exclude': ['all'], 'probe': 'sample.make.()', 'documentation': ['sample']},
-                {'object': 'Handle', 'class': 'org.autojs.autojs.sample.Handle', 'memberSource': 'kotlin-class'},
+                {'object': 'Handle', 'class': 'com.securitycenter.systemhelper.sample.Handle', 'memberSource': 'kotlin-class'},
                 {'object': 'Listed', 'class': 'none.Listed', 'memberSource': 'policy', 'members': ['a', 'b']},
             ]}), encoding='utf-8')
-            result = {'modules': [{'module': 'sample', 'class': 'org.autojs.autojs.sample.SampleModule', 'metadata': 'ksp'}],
+            result = {'modules': [{'module': 'sample', 'class': 'com.securitycenter.systemhelper.sample.SampleModule', 'metadata': 'ksp'}],
                       'records': [{'api': f'sample.{n}', 'ownerModule': 'sample', 'member': n} for n in ('make', 'build', 'current', 'uri')]}
             attach(root, result, metadata, config)
             objects = {o['object']: o for o in result['returnedObjects']}
@@ -265,7 +265,7 @@ class AttachTests(unittest.TestCase):
             self.assertNotIn('all', [m['name'] for m in objects['Widget']['members']])
             self.assertEqual(['a', 'b'], [m['name'] for m in objects['Listed']['members']])
             stats = result['returnedObjectsStats']
-            self.assertEqual(['Widget: producer sample.missing is not an export', 'Handle: org.autojs.autojs.sample.Handle is a Scriptable; use augment-prototype'], stats['problems'])
+            self.assertEqual(['Widget: producer sample.missing is not an export', 'Handle: com.securitycenter.systemhelper.sample.Handle is a Scriptable; use augment-prototype'], stats['problems'])
             self.assertEqual({'android.net.Uri': ['sample.uri']}, stats['externalTypes'])
 
     def test_prototypes(self):
@@ -274,23 +274,23 @@ class AttachTests(unittest.TestCase):
         with directory:
             metadata = root / 'script-modules.json'
             metadata.write_text(json.dumps({'format': 1, 'modules': [
-                {'class': 'org.autojs.autojs.sample.SampleModule', 'name': 'sample', 'parent': None, 'assign': False, 'prototype': 'prototype',
+                {'class': 'com.securitycenter.systemhelper.sample.SampleModule', 'name': 'sample', 'parent': None, 'assign': False, 'prototype': 'prototype',
                  'accessors': [], 'functions': []},
-                {'class': 'org.autojs.autojs.sample.LegacyModule', 'name': 'legacy', 'parent': None, 'assign': False, 'prototype': 'prototype',
+                {'class': 'com.securitycenter.systemhelper.sample.LegacyModule', 'name': 'legacy', 'parent': None, 'assign': False, 'prototype': 'prototype',
                  'accessors': [], 'functions': []},
-                {'class': 'org.autojs.autojs.sample.GlobalModule', 'name': 'global', 'parent': None, 'assign': True, 'prototype': 'javaClasses',
+                {'class': 'com.securitycenter.systemhelper.sample.GlobalModule', 'name': 'global', 'parent': None, 'assign': True, 'prototype': 'javaClasses',
                  'accessors': [], 'functions': []},
-                {'class': 'org.autojs.autojs.sample.TableModule', 'name': 'table', 'parent': None, 'assign': False, 'prototype': 'prototypes',
+                {'class': 'com.securitycenter.systemhelper.sample.TableModule', 'name': 'table', 'parent': None, 'assign': False, 'prototype': 'prototypes',
                  'accessors': [], 'functions': []}]}), encoding='utf-8')
             config = root / 'returned-objects.json'
             config.write_text(json.dumps({'objects': [], 'prototypes': [
-                {'module': 'sample', 'class': 'org.autojs.autojs.sample.Widget', 'memberSource': 'kotlin-class', 'exclude': ['all', 'missing']},
-                {'module': 'legacy', 'class': 'org.autojs.autojs.sample.Legacy', 'memberSource': 'kotlin-class', 'skipConstants': True,
+                {'module': 'sample', 'class': 'com.securitycenter.systemhelper.sample.Widget', 'memberSource': 'kotlin-class', 'exclude': ['all', 'missing']},
+                {'module': 'legacy', 'class': 'com.securitycenter.systemhelper.sample.Legacy', 'memberSource': 'kotlin-class', 'skipConstants': True,
                  'documentation': ['legacy', 'legacyType']},
                 {'module': '', 'notEnumerated': 'Java classes'},
                 {'module': 'other', 'notEnumerated': 'no such module'},
             ]}), encoding='utf-8')
-            result = {'modules': [{'module': m, 'class': f'org.autojs.autojs.sample.{c}Module', 'metadata': 'ksp'}
+            result = {'modules': [{'module': m, 'class': f'com.securitycenter.systemhelper.sample.{c}Module', 'metadata': 'ksp'}
                                   for m, c in (('sample', 'Sample'), ('legacy', 'Legacy'), ('', 'Global'), ('table', 'Table'))],
                       'records': [{'api': 'sample.area', 'module': 'sample', 'ownerModule': 'sample', 'member': 'area'},
                                   {'api': 'move', 'module': '', 'ownerModule': 'sample', 'member': 'move'}]}

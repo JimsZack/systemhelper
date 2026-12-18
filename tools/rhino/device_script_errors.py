@@ -26,8 +26,8 @@ import time
 from urllib.parse import unquote
 import zlib
 
-HOST = "org.autojs.autojs6"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+HOST = "com.securitycenter.systemhelper"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-q116"
 MARK = "Q116"
 

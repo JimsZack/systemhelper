@@ -74,7 +74,7 @@ INSTALL_JS = p1.OPEN_JS + """
 var url = '%URL%';
 var sha = %SHA%;
 var block = new Packages.kotlin.jvm.functions.Function2({ invoke: function (scope, cont) {
-    return org.autojs.autojs.core.plugin.center.PluginInstaller.INSTANCE.installFromUrlWithPrompt(act, url, sha, cont);
+    return com.securitycenter.systemhelper.core.plugin.center.PluginInstaller.INSTANCE.installFromUrlWithPrompt(act, url, sha, cont);
 } });
 Packages.kotlinx.coroutines.BuildersKt.launch(
     Packages.androidx.lifecycle.LifecycleOwnerKt.getLifecycleScope(act),

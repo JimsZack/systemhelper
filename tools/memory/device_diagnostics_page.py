@@ -28,10 +28,10 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-memory-diag"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
-DEVELOPER_OPTIONS = "org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
-DIAGNOSTICS = "org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
+DEVELOPER_OPTIONS = "com.securitycenter.systemhelper.ui.settings.DeveloperOptionsActivity"
+DIAGNOSTICS = "com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsActivity"
 WARNING_KEY = "key_$_memory_unreclaimed_warning"
 MARK = "AJ6DIAG"
 WARN_TAG = "MemoryDiagnostics"
@@ -112,7 +112,7 @@ def open_page(serial, activity, scroll, tag):
         "var shown = null;",
         "for (var i = 0; i < 40 && shown == null; i++) {",
         "    sleep(150);",
-        "    var a = org.autojs.autojs.AutoJs.getInstance().getAppUtils().getCurrentActivity();",
+        "    var a = com.securitycenter.systemhelper.AutoJs.getInstance().getAppUtils().getCurrentActivity();",
         f"    if (a != null && String(a.getClass().getName()) == '{activity}') shown = a;",
         "}",
         f"if (shown == null) {{ console.log('{MARK} {tag} not-shown'); exit(); }}",
@@ -175,7 +175,7 @@ def a_lines(b_remote, pin_s):
 
 
 PROBE_LINES = [
-    "var d = org.autojs.autojs.runtime.memory.MemoryDiagnostics.INSTANCE;",
+    "var d = com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics.INSTANCE;",
     "var s = d.collect(10000);",
     "var names = [];",
     "var r = d.retained();",
@@ -192,7 +192,7 @@ def warning_lines(serial, since):
 def warning_check(serial, pin_s, quiet_s, out):
     ok = True
     pref = run_script(serial, "aj6_pref.js", [
-        f"console.log('{MARK} pref ' + org.autojs.autojs.core.pref.Pref.INSTANCE.getBoolean('{WARNING_KEY}', true));",
+        f"console.log('{MARK} pref ' + com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.getBoolean('{WARNING_KEY}', true));",
     ], "pref")
     print(f"{'PASS' if pref == 'true' else 'FAIL'} warning switch: {pref}")
     ok &= pref == "true"

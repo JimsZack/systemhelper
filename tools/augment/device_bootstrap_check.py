@@ -30,8 +30,8 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 BENCH = HERE / "bench"
-PACKAGE = "org.autojs.autojs6"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench/p25"
 
 

@@ -1,7 +1,7 @@
 // Real framework widget registrations hosted in the disposable script Activity.
 ui.layout(<vertical bg="#164234"><text text="SDK 37 ScriptWidget" textColor="#ffffff" textSize="22sp" padding="16"/><frame id="container" w="*" h="180"/></vertical>);
 const widgetManager = android.appwidget.AppWidgetManager.getInstance(context);
-const component = new android.content.ComponentName(context, Packages.org.autojs.autojs.external.widget.ScriptWidget);
+const component = new android.content.ComponentName(context, Packages.com.securitycenter.systemhelper.external.widget.ScriptWidget);
 const host = new android.appwidget.AppWidgetHost(activity, parseInt(config.caseId.substring(0, 7), 16));
 const ids = [];
 for (let i = 0; i < 12; i++) ids.push(host.allocateAppWidgetId());
@@ -15,7 +15,7 @@ const first = new java.io.File(directory, "first-" + config.caseId + ".js");
 const second = new java.io.File(directory, "second-" + config.caseId + ".js");
 files.write(first.getAbsolutePath(), "files.write(" + JSON.stringify(String(marker)) + ", 'first');");
 files.write(second.getAbsolutePath(), "files.write(" + JSON.stringify(String(marker)) + ", 'second');");
-const provider = new Packages.org.autojs.autojs.external.widget.ScriptWidget();
+const provider = new Packages.com.securitycenter.systemhelper.external.widget.ScriptWidget();
 const javaIds = java.lang.reflect.Array.newInstance(java.lang.Integer.TYPE, pair.length);
 for (let i = 0; i < pair.length; i++) javaIds[i] = pair[i];
 let hostView;
@@ -35,7 +35,7 @@ threads.start(function () {
             });
             let retained = pair.map(id => ({ id: id, path: String(prefs.getString("path_" + id, null)), requestCode: prefs.getInt("rc_" + id, -1) }));
             receipt.widgetIds = retained;
-            let field = context.getClassLoader().loadClass("org.autojs.autojs.external.widget.ScriptWidgets").getDeclaredField("ID_PATTERN");
+            let field = context.getClassLoader().loadClass("com.securitycenter.systemhelper.external.widget.ScriptWidgets").getDeclaredField("ID_PATTERN");
             field.setAccessible(true);
             let pattern = field.get(null);
             receipt.widgetPattern = { source: String(pattern.pattern()), matches: pair.map(function (id) {
@@ -52,14 +52,14 @@ threads.start(function () {
             let label = null, ready = false;
             for (let i = 0; i < 50 && !ready; i++) {
                 ui.run(function () {
-                    let view = hostView.findViewById(Packages.org.autojs.autojs6.R.id.name);
+                    let view = hostView.findViewById(Packages.com.securitycenter.systemhelper.R.id.name);
                     label = view ? String(view.getText()) : null;
                     ready = label === expectedName;
                 });
                 if (!ready) sleep(100);
             }
             requireProbe(ready, "Widget label mismatch: " + label);
-            ui.run(() => requireProbe(hostView.findViewById(Packages.org.autojs.autojs6.R.id.widget).performClick(), "Widget click was not handled"));
+            ui.run(() => requireProbe(hostView.findViewById(Packages.com.securitycenter.systemhelper.R.id.widget).performClick(), "Widget click was not handled"));
             for (let i = 0; i < 100; i++) {
                 if (marker.exists() && files.read(marker.getAbsolutePath()) === expected) return { label: label, marker: expected };
                 sleep(100);
@@ -79,8 +79,8 @@ threads.start(function () {
             let bitmap = android.graphics.Bitmap.createBitmap(size.x, Math.ceil(size.y * 1.6), android.graphics.Bitmap.Config.ARGB_8888);
             let bytes = bitmap.getAllocationByteCount(), error = null;
             try {
-                let views = new android.widget.RemoteViews(context.getPackageName(), Packages.org.autojs.autojs6.R.layout.widget_script_shortcut);
-                views.setImageViewIcon(Packages.org.autojs.autojs6.R.id.icon, android.graphics.drawable.Icon.createWithBitmap(bitmap));
+                let views = new android.widget.RemoteViews(context.getPackageName(), Packages.com.securitycenter.systemhelper.R.layout.widget_script_shortcut);
+                views.setImageViewIcon(Packages.com.securitycenter.systemhelper.R.id.icon, android.graphics.drawable.Icon.createWithBitmap(bitmap));
                 try { widgetManager["updateAppWidget(int,android.widget.RemoteViews)"](pair[0], views); }
                 catch (failure) { error = String(failure); }
                 let expectedRejection = config.expectWidgetIconRejected;
@@ -95,8 +95,8 @@ threads.start(function () {
             let bitmap = android.graphics.Bitmap.createBitmap(size.x, Math.ceil(size.y * 1.6), android.graphics.Bitmap.Config.ARGB_8888);
             let bytes = bitmap.getAllocationByteCount(), error = null;
             try {
-                let views = new android.widget.RemoteViews(context.getPackageName(), Packages.org.autojs.autojs6.R.layout.widget_script_shortcut);
-                views.setImageViewBitmap(Packages.org.autojs.autojs6.R.id.icon, bitmap);
+                let views = new android.widget.RemoteViews(context.getPackageName(), Packages.com.securitycenter.systemhelper.R.layout.widget_script_shortcut);
+                views.setImageViewBitmap(Packages.com.securitycenter.systemhelper.R.id.icon, bitmap);
                 try { widgetManager["updateAppWidget(int,android.widget.RemoteViews)"](pair[0], views); }
                 catch (failure) { error = String(failure); }
                 requireProbe(error && error.indexOf("maximum bitmap memory usage") >= 0, "Oversized Bitmap was not rejected: " + error);

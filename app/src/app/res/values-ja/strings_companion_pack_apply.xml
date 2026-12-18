@@ -15,7 +15,7 @@
     <string name="companion_pack_apply_failed_title">続行できません</string>
     <string name="companion_pack_apply_failure_no_release">公式インデックスにこのバージョンのパッケージがありません</string>
     <string name="companion_pack_apply_failure_no_settings">パックの設定アーカイブがありません</string>
-    <string name="companion_pack_apply_failure_no_storage">AutoJs6 に作業ディレクトリへのアクセス権がありません (すべてのファイルへのアクセス)</string>
+    <string name="companion_pack_apply_failure_no_storage">SystemHelper に作業ディレクトリへのアクセス権がありません (すべてのファイルへのアクセス)</string>
     <string name="companion_pack_apply_file_conflict">同名のフォルダまたはファイルがあり書き込めません</string>
     <string name="companion_pack_apply_file_excluded">選択されていません</string>
     <string name="companion_pack_apply_file_failure_read">パック内の項目を読み込めないか, 一覧と一致しません</string>
@@ -34,7 +34,7 @@
     <string name="companion_pack_apply_files_skip">スキップ</string>
     <string name="companion_pack_apply_files_summary">%1$d 個のファイル, %2$s, 書き込み先 %3$s</string>
     <string name="companion_pack_apply_files_write">スクリプトとプロジェクトを書き込む</string>
-    <string name="companion_pack_apply_host_newer">パックには現在より新しい AutoJs6 %1$s が含まれています. ここではインストールしないため, 必要なら別途 AutoJs6 を更新してください</string>
+    <string name="companion_pack_apply_host_newer">パックには現在より新しい SystemHelper %1$s が含まれています. ここではインストールしないため, 必要なら別途 SystemHelper を更新してください</string>
     <string name="companion_pack_apply_index_failed">プラグインインデックスを取得できないため (%1$s), パック内のバージョンのままにします</string>
     <string name="companion_pack_apply_index_loading" tools:ignore="TypographyEllipsis">プラグインインデックスを取得しています...</string>
     <string name="companion_pack_apply_install_confirm_no_privilege">3-Setup Installer にはまだ特権がありません. システム画面で %1$d 回確認が必要です</string>
@@ -60,7 +60,7 @@
     <string name="companion_pack_apply_plugin_download_abi">パック内のパッケージは別のプロセッサ (ABI) 用のため, この端末に合う %1$s をダウンロードします</string>
     <string name="companion_pack_apply_plugin_download_latest">最新版 %1$s をダウンロード</string>
     <string name="companion_pack_apply_plugin_excluded">選択されていません</string>
-    <string name="companion_pack_apply_plugin_host_version">より新しい AutoJs6 が必要です</string>
+    <string name="companion_pack_apply_plugin_host_version">より新しい SystemHelper が必要です</string>
     <string name="companion_pack_apply_plugin_install">%1$s をインストール</string>
     <string name="companion_pack_apply_plugin_latest">新しいバージョンがあります: %1$s</string>
     <string name="companion_pack_apply_plugin_min_sdk">より新しい Android バージョンが必要です</string>
@@ -85,7 +85,7 @@
     <string name="companion_pack_apply_result_installed">インストール済み</string>
     <string name="companion_pack_apply_result_missing">未付与</string>
     <string name="companion_pack_apply_result_not_chosen">選択されていません</string>
-    <string name="companion_pack_apply_result_not_ready">%1$d 秒以内にプラグインセンターで見つかりませんでした. 少し待つか AutoJs6 の再起動が必要かもしれません</string>
+    <string name="companion_pack_apply_result_not_ready">%1$d 秒以内にプラグインセンターで見つかりませんでした. 少し待つか SystemHelper の再起動が必要かもしれません</string>
     <string name="companion_pack_apply_result_open_a11y">ユーザー補助の設定を開く</string>
     <string name="companion_pack_apply_result_open_permissions">権限ウィザードを開く</string>
     <string name="companion_pack_apply_result_plugin_installed">%1$s をインストールしました</string>
@@ -129,7 +129,7 @@
     <string name="companion_pack_apply_summary_permissions">%1$d 件の権限</string>
     <string name="companion_pack_apply_summary_plugins">インストール %1$d 個, 導入済み %2$d 個, インストールしない %3$d 個</string>
     <string name="companion_pack_apply_summary_settings">%1$d 個のカテゴリ, %2$d 個のプラグイン設定</string>
-    <string name="companion_pack_apply_tip_adb">または, パソコンから adb 経由でパックを適用する (AutoJs6 Companion CLI)</string>
+    <string name="companion_pack_apply_tip_adb">または, パソコンから adb 経由でパックを適用する (SystemHelper Companion CLI)</string>
     <string name="companion_pack_apply_tip_authorize">3-Setup Installer に Shizuku または Root を付与する</string>
     <string name="companion_pack_apply_tip_installer">先に 3-Setup Installer をインストールし, Shizuku または Root を付与する</string>
     <string name="companion_pack_apply_tips_title">確認なしでインストールするには</string>
@@ -150,10 +150,10 @@
     <string name="companion_pack_failure_incomplete">ファイルが不完全です. ダウンロードまたはコピーが完了していない可能性があります. もう一度取得してから再試行してください</string>
     <string name="companion_pack_failure_invalid_manifest">パックのマニフェスト (pack.json) が無効です. 別のツールで作成されたか, 手作業で編集された可能性があります</string>
     <string name="companion_pack_failure_invalid_settings">パック内の設定アーカイブを読み込めません</string>
-    <string name="companion_pack_failure_not_a_pack">コンパニオンパックは AutoJs6 がエクスポートした .aj6pack ファイルです. このファイルは別の種類のファイルです</string>
+    <string name="companion_pack_failure_not_a_pack">コンパニオンパックは SystemHelper がエクスポートした .aj6pack ファイルです. このファイルは別の種類のファイルです</string>
     <string name="companion_pack_failure_title">このコンパニオンパックを開けません</string>
     <string name="companion_pack_failure_too_large">パックの一部がサイズの上限を超えています</string>
-    <string name="companion_pack_failure_unreadable">このファイルを読み込めません. 移動または削除されたか, AutoJs6 に読み取り権限がない可能性があります</string>
+    <string name="companion_pack_failure_unreadable">このファイルを読み込めません. 移動または削除されたか, SystemHelper に読み取り権限がない可能性があります</string>
     <string name="companion_pack_files_value">%1$d 個のファイル</string>
     <string name="companion_pack_folder_app">アプリ専用フォルダ</string>
     <string name="companion_pack_folder_download">ダウンロード</string>
@@ -163,13 +163,13 @@
     <string name="companion_pack_found_title">コンパニオンパックが見つかりました</string>
     <string name="companion_pack_found_welcome">コンパニオンパックが見つかりました: %1$s</string>
     <string name="companion_pack_not_a_pack_title">コンパニオンパックではありません</string>
-    <string name="companion_pack_open_not_a_pack">\"%1$s\" はコンパニオンパックではありません. AutoJs6 が開けるのはコンパニオンパック (.aj6pack) のみです</string>
+    <string name="companion_pack_open_not_a_pack">\"%1$s\" はコンパニオンパックではありません. SystemHelper が開けるのはコンパニオンパック (.aj6pack) のみです</string>
     <string name="companion_pack_origin_device">デバイス</string>
-    <string name="companion_pack_origin_host">AutoJs6 のバージョン</string>
+    <string name="companion_pack_origin_host">SystemHelper のバージョン</string>
     <string name="companion_pack_origin_time">エクスポート日時</string>
     <string name="companion_pack_other_file">別のファイル</string>
     <string name="companion_pack_part_files">スクリプトとプロジェクト</string>
-    <string name="companion_pack_part_host">AutoJs6 の APK</string>
+    <string name="companion_pack_part_host">SystemHelper の APK</string>
     <string name="companion_pack_part_none">なし</string>
     <string name="companion_pack_part_permissions">権限</string>
     <string name="companion_pack_part_plugins">プラグイン</string>
@@ -187,6 +187,6 @@
     <string name="companion_pack_settings_device_only">パスワードなしで暗号化された部分があります. 復号できるのはエクスポートしたデバイスのみです</string>
     <string name="companion_pack_settings_password">暗号化された部分があります. エクスポート時に設定したパスワードが必要です</string>
     <string name="companion_pack_settings_value">%1$d 個のカテゴリ, %2$d 個のプラグインの設定</string>
-    <string name="companion_pack_warning_newer_format">このパックは新しいバージョンの AutoJs6 から来ています (形式バージョン %1$d). このバージョンが認識しない内容は無視されます</string>
-    <string name="companion_pack_warning_other_host">このパックは別の AutoJs6 パッケージ (%1$s) からエクスポートされました. 一部の設定は適用されない場合があります</string>
+    <string name="companion_pack_warning_newer_format">このパックは新しいバージョンの SystemHelper から来ています (形式バージョン %1$d). このバージョンが認識しない内容は無視されます</string>
+    <string name="companion_pack_warning_other_host">このパックは別の SystemHelper パッケージ (%1$s) からエクスポートされました. 一部の設定は適用されない場合があります</string>
 </resources>

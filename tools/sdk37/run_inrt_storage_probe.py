@@ -18,9 +18,9 @@ import uuid
 import xml.etree.ElementTree as ET
 import zipfile
 
-PACKAGE = 'org.autojs.autojs6.inrt'
-SPLASH = 'org.autojs.autojs.inrt.SplashActivity'
-LOG = 'org.autojs.autojs.inrt.LogActivity'
+PACKAGE = 'com.securitycenter.systemhelper.inrt'
+SPLASH = 'com.securitycenter.systemhelper.inrt.SplashActivity'
+LOG = 'com.securitycenter.systemhelper.inrt.LogActivity'
 
 
 def main():
@@ -164,7 +164,7 @@ def main():
         assert shell('am', 'get-current-user') == '0'
         assert re.findall(r'UserInfo\{(\d+):', shell('pm', 'list', 'users')) == ['0']
         # The template shares signature permissions with the host; never remove a preexisting host.
-        assert not shell('pm', 'list', 'packages', '-u', 'org.autojs.autojs6')
+        assert not shell('pm', 'list', 'packages', '-u', 'com.securitycenter.systemhelper')
         assert shell('getprop', 'persist.sys.locale').startswith('en')
         metadata = json.loads((args.fixtures / 'fixtures.json').read_text(encoding='utf-8'))
         assert metadata['runOnBoot'] is False and metadata['sharedFile'] == args.shared_file
@@ -363,7 +363,7 @@ def main():
         assert SPLASH not in launcher()
         record('log-entry-checks-grant-and-hides-launcher', receipt=row)
 
-        start('org.autojs.autojs.inrt.SettingsActivity')
+        start('com.securitycenter.systemhelper.inrt.SettingsActivity')
         root = wait_ui('settings-run-entry', lambda r: any(n.get('text') == 'Run script' for n in r.iter('node')))
         run = next(n for n in root.iter('node') if n.get('text') == 'Run script')
         tap(run)

@@ -433,7 +433,7 @@ lists the rules under "最低 API 标注". New rules come from device evidence
 
 ```jsonc
 "returnedObjects": [{
-  "object": "UiObject", "class": "org.autojs.autojs.core.automator.UiObject",
+  "object": "UiObject", "class": "com.securitycenter.systemhelper.core.automator.UiObject",
   "producers": ["selector.findOne", "findOne"],   // row ids returning the object
   "memberSource": "kotlin-class",                 // or "augment-prototype" / "policy"
   "members": [{"name": "click", "kind": "Functions", "source": "...", "line": 42, "arity": null}]

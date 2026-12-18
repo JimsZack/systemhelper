@@ -60,10 +60,10 @@ for (const name of ['Color', 'open', 'axios', 'dayjs', 'pangu', 'cheerio', 'i18n
 // mediainfo: the registered exports, the host's Node bridge methods and the grant.
 const mediainfo = exported.names('mediainfo');
 assert.deepEqual(sorted(Object.keys(host.mediainfo)), mediainfo, 'host.mediainfo differs from the Rhino mediainfo exports');
-const protocol = read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine/NodeBridgeProtocol.kt'));
+const protocol = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgeProtocol.kt'));
 const methods = sorted([...protocol.match(/val mediainfoMethods = setOf\(([^)]*)\)/)[1].matchAll(/"(\w+)"/g)].map(match => match[1]));
 assert.deepEqual(sorted(HOST_API_METHODS['mediainfo.control']), methods, 'mediainfo.control: Bun client / host drift');
-const grants = read(resolve(root, 'app/src/main/java/org/autojs/autojs/core/plugin/bun/BunHostCapabilityGrants.kt'));
+const grants = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 assert(grants.includes('const val MEDIAINFO_CONTROL = "mediainfo.control"'), 'BunHostCapabilityGrants lacks mediainfo.control');
 assert((grants.match(/MEDIAINFO_CONTROL/g) || []).length >= 5, 'mediainfo.control is not granted, listed and validated like the other grants');
 const settings = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));

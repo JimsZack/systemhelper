@@ -27,7 +27,7 @@ if (-not (Test-Path -LiteralPath $sharedRunner -PathType Leaf)) {
     -PluginApkSha256 $PluginApkSha256 `
     -AndroidTestApkSha256 $AndroidTestApkSha256 `
     -ExpectedSignerSha256 $ExpectedSignerSha256 `
-    -Selector "org.autojs.autojs.engine.PythonR4ProjectSmokeInstrumentationTest#projectLauncherRunsImportedModuleAndRelativeDataInPythonWorkspaceWithoutFallback" `
+    -Selector "com.securitycenter.systemhelper.engine.PythonR4ProjectSmokeInstrumentationTest#projectLauncherRunsImportedModuleAndRelativeDataInPythonWorkspaceWithoutFallback" `
     -EnableArgument "autojs.python.r4p2.smoke.enabled" `
     -EvidenceLevel "R4_PROJECT_WORKSPACE_EXACT_DEVICE_SMOKE" `
     -ConfirmDeviceMutation:$ConfirmDeviceMutation

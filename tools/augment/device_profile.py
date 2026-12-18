@@ -5,7 +5,7 @@ Usage: py -3.12 -I tools/augment/device_profile.py -s SERIAL [--seconds 8] EXPRE
 Each EXPRESSION (for example "base64.encode()" or "isNullish(null)") runs in a try / catch loop in its own script
 for --seconds plus a margin; `simpleperf record --app` samples the host process meanwhile (the debug host is
 debuggable, so interpreted and JIT-compiled Java frames carry method names). Printed per expression: the time per
-iteration measured by the script, and the frames of the module layer (org.autojs.autojs.runtime.api.modules) and of
+iteration measured by the script, and the frames of the module layer (com.securitycenter.systemhelper.runtime.api.modules) and of
 Rhino (org.mozilla.javascript) that ran from the dex file, i.e. in the ART interpreter, with their inclusive share of
 the samples. A warmed process should list none of the module layer; P2.4 found a long-running process where the
 module layer's hot path stayed interpreted, which made failing calls 1.13-1.46 times Rhino's own errors.
@@ -25,7 +25,7 @@ MARK = "AJ6PROF"
 PERF_DATA = "/data/local/tmp/aj6_profile.data"
 # A frame line of `simpleperf report --children --sort dso,symbol`: children%, self%, dso, symbol.
 FRAME_RE = re.compile(r"^\s*([\d.]+)%\s+([\d.]+)%\s+(\S+)\s+(.+?)\s*$")
-PACKAGES = ("org.autojs.autojs.runtime.api.modules.", "org.mozilla.javascript.")
+PACKAGES = ("com.securitycenter.systemhelper.runtime.api.modules.", "org.mozilla.javascript.")
 
 
 def script_for(expression, run_ms):

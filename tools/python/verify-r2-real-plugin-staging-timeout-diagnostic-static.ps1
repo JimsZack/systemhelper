@@ -30,7 +30,7 @@ $requiredRunner = @(
     '$expectedDeviceAbi = ''arm64-v8a''',
     '$expectedUserIds = @(''0'', ''10'')',
     '$expectedSignerSha256 = ''2e64822e13a6c80c12e1c4b47e8fb32d1e9334526289da75777b7a79145de4b8''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginStagingTimeoutDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginStagingTimeoutDiagnosticTest''',
     '''stagingDeadlineFailsBeforeOldBinderDeathThenExactRebindRunsFiniteReliablePipeOnce''',
     '''autojs.python.r2.stagingTimeout.enabled''',
     '@(''-s'', $script:ExactSerial) + $AdbArguments',

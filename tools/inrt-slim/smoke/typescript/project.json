@@ -1,6 +1,6 @@
 {
   "name": "inrt-slim typescript",
-  "packageName": "org.autojs.autojs6.inrtslim.typescript",
+  "packageName": "com.securitycenter.systemhelper.inrtslim.typescript",
   "versionName": "1.0.0",
   "versionCode": 1,
   "main": "main.ts",

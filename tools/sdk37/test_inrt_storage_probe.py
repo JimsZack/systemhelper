@@ -50,7 +50,7 @@ class PhysicalStorageProbeTest(unittest.TestCase):
             output = '0'
         elif command == ('shell', 'pm', 'list', 'users'):
             output = self.users
-        elif command == ('shell', 'pm', 'list', 'packages', '-u', 'org.autojs.autojs6'):
+        elif command == ('shell', 'pm', 'list', 'packages', '-u', 'com.securitycenter.systemhelper'):
             output = self.existing
         elif command == ('shell', 'getprop', 'persist.sys.locale'):
             output = 'en-US'
@@ -112,7 +112,7 @@ class PhysicalStorageProbeTest(unittest.TestCase):
         self.assert_no_mutation()
 
     def test_preexisting_host_is_not_uninstalled(self):
-        self.existing = 'package:org.autojs.autojs6'
+        self.existing = 'package:com.securitycenter.systemhelper'
         with self.assertRaises(AssertionError):
             self.run_probe()
         self.assert_no_mutation()

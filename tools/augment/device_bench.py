@@ -20,8 +20,8 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
 
 TIMING_RE = re.compile(r"(runtime-init-prologue|script-init|runtime-init-epilogue): (\d+)")
 # The end line of a script run in the app language: "... 用时 N 秒" (Chinese) or "... finished in N seconds" (English).

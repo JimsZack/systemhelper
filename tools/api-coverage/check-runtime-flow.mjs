@@ -42,7 +42,7 @@ assert.equal(names.length,52);
 assert.equal(flow.pending, 0); assert.equal(flow.workers, 0);
 assert(flow.FlowError('TIMEOUT','wait') instanceof flow.FlowError);
 for (const method of ['flowProbe','flowForeground']) {
-  assert(read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine/NodeBridgeProtocol.kt')).includes('"'+method+'"'));
-  assert(read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine/BunAutomationBridge.kt')).includes('"'+method+'"'));
+  assert(read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgeProtocol.kt')).includes('"'+method+'"'));
+  assert(read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine/BunAutomationBridge.kt')).includes('"'+method+'"'));
 }
 console.log(JSON.stringify({flowRegisteredRootNames:names.length,nodeActions:actions.length,scopeAndGestureMethods:scopedActions.length,mainBunWorkerFactory:true,eventReadiness:true,portableScopes:true,rhinoSyncParity:false}));

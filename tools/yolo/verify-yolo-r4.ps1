@@ -12,12 +12,12 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $testPackage = "$hostPackage.test"
 $providerComponent = "$providerPackage/.provider.YoloProviderService"
 $runner = "androidx.test.runner.AndroidJUnitRunner"
-$testClass = "org.autojs.autojs.runtime.api.modules.yolo.YoloRhinoR4AndroidTest"
+$testClass = "com.securitycenter.systemhelper.runtime.api.modules.yolo.YoloRhinoR4AndroidTest"
 $testMethod = "publicYoloApiImportsOfficialAndCustomModelsThroughExactRemoteProvider"
 $protectedQv710 = "QV710AF65F"
 $fixturePrivateDirectory = "files/yolo-r4-fixture"
@@ -447,7 +447,7 @@ try {
     Assert-YoloR4Condition ([int]$deviceResult.schemaVersion -eq 1 -and $deviceResult.status -eq "PASS") "R4 device result did not report PASS"
     Assert-YoloR4Condition ($deviceResult.component -eq $providerComponent) "R4 used an unexpected provider component"
     Assert-YoloR4Condition ([bool]$deviceResult.productionRhino) "R4 did not run the production Rhino engine"
-    Assert-YoloR4Condition ($deviceResult.engineClass -eq "org.autojs.autojs.engine.LoopBasedJavaScriptEngine") "R4 started an unexpected script engine"
+    Assert-YoloR4Condition ($deviceResult.engineClass -eq "com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine") "R4 started an unexpected script engine"
     Assert-YoloR4Condition ([bool]$deviceResult.sameSigner -and [bool]$deviceResult.separateProviderUid) "R4 provider identity isolation failed"
     Assert-YoloR4Condition ([bool]$deviceResult.defaultOffObserved) "R4 did not observe default-off before explicit opt-in"
     Assert-YoloR4Condition ([bool]$deviceResult.publicApiPresent) "R4 public yolo API was absent"

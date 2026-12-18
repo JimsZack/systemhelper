@@ -52,7 +52,7 @@ sys.path.insert(0, str(HERE))
 import device_sample_a as sample  # noqa: E402
 
 HOST = sample.HOST
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-bun-js-tools"
 CASES = "tools/host-client/js-tools/cases.js"
 GRANTS_FILE = "bun-js-tools-grants.json"
@@ -202,7 +202,7 @@ self.onmessage = async () => {
 
 
 GRANT_JS = r"""
-var key = org.autojs.autojs.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(AJ6_GRANT);
+var key = com.securitycenter.systemhelper.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(AJ6_GRANT);
 var before = key.storedOrNull();
 if (AJ6_VALUE === 'absent') key.set(null, true); else key.set(java.lang.Boolean.valueOf(AJ6_VALUE === 'true'), true);
 var after = key.storedOrNull();

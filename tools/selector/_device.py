@@ -20,9 +20,9 @@ HOST = HERE.parents[1]
 BASELINE = HERE / "baseline"
 WORK = HERE / "__pycache__"
 DEVICE_DIR = "/sdcard/Download/aj6-selector"
-PACKAGE = "org.autojs.autojs6"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-MAIN_ACTIVITY = "org.autojs.autojs.ui.main.MainActivity"
+PACKAGE = "com.securitycenter.systemhelper"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
+MAIN_ACTIVITY = "com.securitycenter.systemhelper.ui.main.MainActivity"
 SWITCH_KEY = "key_$_new_script_module_layer"
 SWITCH_MARK = "AJ6SWITCH"
 MARK = "AJ6SEL"
@@ -178,7 +178,7 @@ def pref_value_js(key):
     """JS expression of the value scripts get for the boolean preference [key] (tools/augment/device_bench.py)."""
     if key != SWITCH_KEY:
         return f"pref.getBoolean('{key}', false)"
-    return ("(function () { try { return String(org.autojs.autojs.core.pref.keys.DeveloperKeys.NEW_SCRIPT_MODULE_LAYER.get()) === 'true'; }"
+    return ("(function () { try { return String(com.securitycenter.systemhelper.core.pref.keys.DeveloperKeys.NEW_SCRIPT_MODULE_LAYER.get()) === 'true'; }"
             f" catch (e) {{ return pref.getBoolean('{key}', false); }} }})()")
 
 
@@ -187,7 +187,7 @@ def new_modules(serial, value=None):
     WORK.mkdir(exist_ok=True)
     script = WORK / "aj6sel_switch.js"
     lines = [
-        "var pref = org.autojs.autojs.core.pref.Pref.INSTANCE;",
+        "var pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;",
         f"var before = {pref_value_js(SWITCH_KEY)};",
     ]
     if value is not None:

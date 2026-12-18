@@ -32,8 +32,8 @@ import sys
 import time
 
 HERE = pathlib.Path(__file__).resolve().parent
-PACKAGE = "org.autojs.autojs6"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-companion-check"
 MARK = "AJ6CMP"
 RESULT_FILE = "aj6cmp-result.txt"

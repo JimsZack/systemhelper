@@ -1,6 +1,6 @@
 package org.mozilla.javascript;
 
-import org.autojs.autojs.engine.RhinoJavaScriptEngine;
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
 import org.junit.Test;
 
 import java.lang.reflect.Proxy;

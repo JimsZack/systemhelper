@@ -50,12 +50,12 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE_DIR = ROOT / "app/src/main/java/org/autojs/autojs/storage/database"
-DEFAULT_PACKAGE = "org.autojs.autojs6"
+DEFAULT_PACKAGE = "com.securitycenter.systemhelper"
 DEVICE_TMP = "/data/local/tmp/aj6-db-downgrade"
 # Marker rows point at a script that never exists and run once in 2099, so no scheduler ever starts them.
 # zh-CN: 标记行指向不存在的脚本, 只在 2099 年运行一次, 调度器不会启动它们.
 MARKER_PREFIX = "/sdcard/aj6-db-downgrade/marker-"
-MARKER_ACTION = "org.autojs.autojs6.dbdowngrade.NOOP"
+MARKER_ACTION = "com.securitycenter.systemhelper.dbdowngrade.NOOP"
 FAR_FUTURE_MILLIS = 4070908800000
 FUTURE_COLUMN = "roundtrip_future_note"
 FUTURE_TABLE = "roundtrip_future_extra"
@@ -71,7 +71,7 @@ DOWNGRADE_TEXT = "Can't downgrade database"
 # zh-CN: --start broadcast: 每个构建都有的导出接收器 (权限 DUMP, shell 持有) 与它忽略的 action, 只拉起进程 (App.onCreate),
 # 与后台被 provider 或广播拉起时相同.
 START_RECEIVER = "androidx.profileinstaller.ProfileInstallReceiver"
-START_ACTION = "org.autojs.autojs6.dbdowngrade.START"
+START_ACTION = "com.securitycenter.systemhelper.dbdowngrade.START"
 SHIZUKU_PACKAGE = "moe.shizuku.privileged.api"
 DEFAULT_START_SH = f"/sdcard/Android/data/{SHIZUKU_PACKAGE}/start.sh"
 SERVER_NAME = "shizuku_server"
@@ -959,7 +959,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("command", choices=("make-future", "check", "inject-fail", "restore-check", "future-build", "wake", "suite", "forensics"))
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default=DEFAULT_PACKAGE, help="org.autojs.autojs6 (host) or org.autojs.autojs6.inrt")
+    parser.add_argument("--package", default=DEFAULT_PACKAGE, help="com.securitycenter.systemhelper (host) or com.securitycenter.systemhelper.inrt")
     parser.add_argument("--report-dir", default="docs/db-downgrade/evidence", help="relative paths start at the repository root")
     parser.add_argument("--label", default="", help="report name suffix, e.g. before-fix")
     parser.add_argument("--start", choices=("launcher", "broadcast"), default="launcher",

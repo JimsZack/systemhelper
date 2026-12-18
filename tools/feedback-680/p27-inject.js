@@ -67,8 +67,8 @@
         for (var s = 0; s < plugin.splitSourceDirs.length; s++) codePaths.push(String(plugin.splitSourceDirs[s]));
     }
 
-    var Policy = Packages.org.autojs.autojs.core.plugin.opencv.OpenCvProcessAbiPolicy.INSTANCE;
-    var Stager = Packages.org.autojs.autojs.core.plugin.opencv.OpenCvNativeLibraryStager.INSTANCE;
+    var Policy = Packages.com.securitycenter.systemhelper.core.plugin.opencv.OpenCvProcessAbiPolicy.INSTANCE;
+    var Stager = Packages.com.securitycenter.systemhelper.core.plugin.opencv.OpenCvNativeLibraryStager.INSTANCE;
     var root = new java.io.File(context.getCodeCacheDir(), 'p27-inject');
     var readOnly = new Packages.kotlin.jvm.functions.Function1({
         invoke: function (f) { return java.lang.Boolean.valueOf(f.setReadOnly()); },

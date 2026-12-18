@@ -181,7 +181,7 @@ BUN_TAIL = "await bigArgs(host.pdf, line => console.log(line)).catch(e => consol
 GRANT_JS = """
 Object.keys(AJ6_GRANTS).forEach(function (capability) {
     var value = AJ6_GRANTS[capability];
-    var key = org.autojs.autojs.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(capability);
+    var key = com.securitycenter.systemhelper.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(capability);
     var before = key.storedOrNull();
     if (value === 'absent') key.set(null, true); else key.set(java.lang.Boolean.valueOf(value === 'true'), true);
     var after = key.storedOrNull();

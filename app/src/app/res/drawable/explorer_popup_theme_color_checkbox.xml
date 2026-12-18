@@ -3,4 +3,4 @@
 <!-- zh-CN: multi-column P7.2: 文件管理器弹出菜单中的复选框使用主题色. -->
 <drawable
     xmlns:android="http://schemas.android.com/apk/res/android"
-    class="org.autojs.autojs.ui.explorer.ExplorerThemeColorCheckBoxDrawable" />
+    class="com.securitycenter.systemhelper.ui.explorer.ExplorerThemeColorCheckBoxDrawable" />

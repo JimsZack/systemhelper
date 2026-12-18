@@ -38,9 +38,9 @@ import threading
 import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-PKG = 'org.autojs.autojs6'
-RUNNER = 'org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner'
-TEST_CLASS = 'org.autojs.autojs.core.accessibility.codegen.store.ModelFontDownloadDeviceTest'
+PKG = 'com.securitycenter.systemhelper'
+RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
+TEST_CLASS = 'com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelFontDownloadDeviceTest'
 MODEL = ROOT / 'app/src/test/resources/codegen/models/tiny-test-v1.ajcgm'
 CATALOG = ROOT / 'app/src/test/resources/codegen/catalog/codegen_model_catalog_v1.json'
 CUT_FRACTION = 0.4

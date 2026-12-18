@@ -14,7 +14,7 @@
 # and mode: <runId>-<S>-<mode>.log (this script's lines around the `am instrument -w -r` output), .json (the
 # report the test wrote under the host's memory-gate directory), .logcat (AJ6MEM lines), .crash (the crash
 # buffer) and .done (written last).
-PKG=org.autojs.autojs6
+PKG=com.securitycenter.systemhelper
 RUN=$1
 SC=$2
 METHOD=$3
@@ -35,7 +35,7 @@ if [ "$CAPTURE" = "on" ]; then
   echo "projection_before=$(appops get "$PKG" PROJECT_MEDIA | head -1)" >> "$BASE.log"
   appops set "$PKG" PROJECT_MEDIA allow
 fi
-am instrument -w -r -e class "org.autojs.autojs.memory.RuntimeLeakGateDeviceTest#$METHOD" -e memoryGateRunId "$RUN" -e memoryGateModes "$MODE" -e memoryGateWarmups 2 -e memoryGateIterations 20 -e memoryGatePollMs 10000 -e memoryGateForceDelayMs 1000 -e memoryGateKeepHprof false -e memoryGateAnalyze true -e memoryGateCapture "$CAPTURE" -e memoryGateAccessibilityWaitMs 0 -e memoryGateMeminfo phases "$PKG.test/androidx.test.runner.AndroidJUnitRunner" >> "$BASE.log" 2>&1
+am instrument -w -r -e class "com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest#$METHOD" -e memoryGateRunId "$RUN" -e memoryGateModes "$MODE" -e memoryGateWarmups 2 -e memoryGateIterations 20 -e memoryGatePollMs 10000 -e memoryGateForceDelayMs 1000 -e memoryGateKeepHprof false -e memoryGateAnalyze true -e memoryGateCapture "$CAPTURE" -e memoryGateAccessibilityWaitMs 0 -e memoryGateMeminfo phases "$PKG.test/androidx.test.runner.AndroidJUnitRunner" >> "$BASE.log" 2>&1
 echo "rc=$?" >> "$BASE.log"
 if [ "$CAPTURE" = "on" ]; then
   appops set "$PKG" PROJECT_MEDIA default

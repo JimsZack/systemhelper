@@ -59,7 +59,7 @@ TAG = 'PluginIndexRepository'
 
 OPEN_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Center = ctx.getClassLoader().loadClass('org.autojs.autojs.core.plugin.center.PluginCenterActivity');
+var Center = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity');
 function center() {
     var a = runtime.app.getCurrentActivity();
     return a != null && a.getClass() == Center ? a : null;
@@ -76,7 +76,7 @@ if (act == null) throw new Error('Plugin Center did not come to the front');
 
 WIZARD_JS = OPEN_JS + """
 act.runOnUiThread(new java.lang.Runnable({ run: function () {
-    org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardDialog.INSTANCE.show(
+    com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardDialog.INSTANCE.show(
         act, Packages.androidx.lifecycle.LifecycleOwnerKt.getLifecycleScope(act), false,
         new Packages.kotlin.jvm.functions.Function0({ invoke: function () { return Packages.kotlin.Unit.INSTANCE; } }));
 } }));
@@ -86,7 +86,7 @@ sleep(1500);
 INSTALL_JS = OPEN_JS + """
 var url = '%URL%';
 var block = new Packages.kotlin.jvm.functions.Function2({ invoke: function (scope, cont) {
-    return org.autojs.autojs.core.plugin.center.PluginInstaller.INSTANCE.installFromUrlWithPrompt(act, url, null, cont);
+    return com.securitycenter.systemhelper.core.plugin.center.PluginInstaller.INSTANCE.installFromUrlWithPrompt(act, url, null, cont);
 } });
 Packages.kotlinx.coroutines.BuildersKt.launch(
     Packages.androidx.lifecycle.LifecycleOwnerKt.getLifecycleScope(act),

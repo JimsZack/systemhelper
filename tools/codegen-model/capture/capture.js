@@ -10,7 +10,7 @@ let config = JSON.parse(files.read(control + "config.json"));
 if (config.format !== 1 || !/^[A-Za-z0-9._-]+$/.test(config.runId) ||
     config.fixturePackage !== "org.autojs.test.codegen.fixture" ||
     control.slice(-config.runId.length - 1) !== config.runId + "/") throw new Error("Invalid worker configuration");
-let serviceApi = org.autojs.autojs.core.accessibility;
+let serviceApi = com.securitycenter.systemhelper.core.accessibility;
 let accessibilityTool = new serviceApi.AccessibilityTool(context);
 let requestPath = control + "request.json";
 let responsePath = control + "response.json";
@@ -41,17 +41,17 @@ try {
             if (!/^[A-Za-z0-9._-]+$/.test(String(request.requestId)) ||
                 !/^[A-Za-z0-9._-]+$/.test(String(request.stateId))) throw new Error("Invalid capture identity");
             if (request.command === "prepare-inspector") {
-                let inspector = org.autojs.autojs.AutoJs.getInstance().getLayoutInspector();
+                let inspector = com.securitycenter.systemhelper.AutoJs.getInstance().getLayoutInspector();
                 inspector.clearCapture();
-                menuWasShowing = org.autojs.autojs.ui.floating.FloatyWindowManger.isCircularMenuShowing();
-                ui.run(function () { org.autojs.autojs.ui.floating.FloatyWindowManger.showCircularMenuIfNeeded(context); });
+                menuWasShowing = com.securitycenter.systemhelper.ui.floating.FloatyWindowManger.isCircularMenuShowing();
+                ui.run(function () { com.securitycenter.systemhelper.ui.floating.FloatyWindowManger.showCircularMenuIfNeeded(context); });
                 response.ok = true;
                 atomicJson(responsePath, response);
                 continue;
             }
             if (request.command === "read-inspector") {
                 // Read the result of a real layout-inspector UI capture; do not synthesize one here.
-                let captured = org.autojs.autojs.AutoJs.getInstance().getLayoutInspector().getCapture();
+                let captured = com.securitycenter.systemhelper.AutoJs.getInstance().getLayoutInspector().getCapture();
                 if (!captured || String(captured.getRoot().getPackageName()) !== config.fixturePackage) {
                     throw new Error("Capture the fixture using the layout-inspector menu first");
                 }
@@ -93,7 +93,7 @@ try {
     }
 } finally {
     if (menuWasShowing === false) {
-        ui.run(function () { org.autojs.autojs.ui.floating.FloatyWindowManger.hideCircularMenuIfNeeded(); });
+        ui.run(function () { com.securitycenter.systemhelper.ui.floating.FloatyWindowManger.hideCircularMenuIfNeeded(); });
     }
     atomicJson(control + "worker-stopped.json", { format: 1, runId: config.runId, requested: stopped });
 }

@@ -1,8 +1,8 @@
 package org.mozilla.javascript;
 
 import android.util.Log;
-import org.autojs.autojs.engine.RhinoJavaScriptEngine;
-import org.autojs.autojs.rhino.AutoJsContext;
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
+import com.securitycenter.systemhelper.rhino.AutoJsContext;
 import org.mozilla.javascript.jdk18.VMBridge_jdk18;
 
 import java.lang.ref.WeakReference;
@@ -11,7 +11,7 @@ import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-import static org.autojs.autojs.util.RhinoUtils.isUiThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isUiThread;
 
 @SuppressWarnings("unused")
 public class VMBridge_custom extends VMBridge_jdk18 {

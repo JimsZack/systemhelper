@@ -210,7 +210,7 @@ def evaluate(key, lines, first, second, consents, crashes, table, state):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--scenarios", default="R,Y,Y2", help="comma separated, from R, Y, Y2, S, C (S needs a person)")
     parser.add_argument("--grant", action="store_true")
     parser.add_argument("--timeout", type=int, default=120, help="seconds per scenario (S adds 10 minutes)")

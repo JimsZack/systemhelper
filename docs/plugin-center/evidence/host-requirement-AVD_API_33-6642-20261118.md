@@ -26,7 +26,7 @@
 | `PluginHostVersionPromptDeviceTest`, 英文界面 | 3 / 3 通过 (5.1 s) |
 | `PluginHostVersionPromptDeviceTest`, 中文界面 | 3 / 3 通过 (15.5 s), 取证用例按设计跳过 |
 | `holdsThePromptOnScreenForAScreenshot` (`-e hostPromptHoldMs 26000`), 中文界面 | 1 / 1 通过 |
-| 单测 `org.autojs.autojs.core.plugin.center.*` + `StaticReferenceGuardTest` | 81 类 448 例, 0 失败 (新增 9 例) |
+| 单测 `com.securitycenter.systemhelper.core.plugin.center.*` + `StaticReferenceGuardTest` | 81 类 448 例, 0 失败 (新增 9 例) |
 | `check_translations.py`, `generate_markdown.py --check`, `ascii_punctuation_check.py` | 通过 |
 
 设备测试断言: 未安装且要求高于当前宿主时出现对话框, 内容与格式化后的文案一致, "取消" 后不继续, "继续" 后继续一次; 已安装, 要求已满足或没有要求时不出现对话框并立即继续; 向导行的副标题, 复选框与勾选结果如上.

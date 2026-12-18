@@ -116,7 +116,7 @@ assert.equal(typeof host.global.wait.async, 'function', 'host.global.wait.async'
 assert.deepEqual(hostCalls, [], 'Reading the family must not call the host');
 
 // Host routes: what the factory calls is on the host's white lists; the recognition tables equal the host's.
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const protocol = engine('NodeBridgeProtocol.kt'), automation = engine('RuntimeAutomationBridge.kt'), bridge = engine('BunAutomationBridge.kt');
 const names = body => [...body.matchAll(/"(\w+)"/g)].map(match => match[1]);
 const registry = (text, pattern) => { const body = text.match(pattern)?.[1]; assert(body, `${pattern}`); return names(body); };
@@ -137,7 +137,7 @@ for (const pattern of [/Grants\.OCR_CONTROL to NodeBridgeModules\.ocrMethods/, /
   /Grants\.ACCESSIBILITY_CONTROL to mapOf\(RuntimeAutomationBridge\.AUTOMATOR to [^\n]*\n\s*RuntimeAutomationBridge\.AUTO to /,
   /Grants\.ACCESSIBILITY_SERVICE in grants\) add\(NodeBridgePermissionManifest\.ACCESSIBILITY_SERVICE\)/,
   /Grants\.SCREEN_CAPTURE in grants\) add\(NodeBridgePermissionManifest\.SCREEN_CAPTURE\)/]) assert(pattern.test(bridge), `BunAutomationBridge ${pattern}`);
-const grantsFile = read(resolve(root, 'app/src/main/java/org/autojs/autojs/core/plugin/bun/BunHostCapabilityGrants.kt'));
+const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
 const strings = read(resolve(root, 'app/src/main/res/values/strings_bun_automation_family.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];

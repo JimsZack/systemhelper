@@ -54,7 +54,7 @@
             <van-tab title="关于">
                 <van-cell
                     value="运行环境"
-                    :title="appVersionName ? `AutoJs6 ${appVersionName}` : `AutoJs6`"
+                    :title="appVersionName ? `SystemHelper ${appVersionName}` : `SystemHelper`"
                     label="WebView + Android"
                     @click="showDeviceInfoDialog"
                 />

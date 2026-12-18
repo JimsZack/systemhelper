@@ -228,7 +228,7 @@
     }
   ],
   "unitTests": {
-    "name": "org.autojs.autojs.core.http.LocalNetworkDiagnosticsTest",
+    "name": "com.securitycenter.systemhelper.core.http.LocalNetworkDiagnosticsTest",
     "tests": 5,
     "failures": 0,
     "errors": 0,
@@ -241,7 +241,7 @@
       "publicIpv4BoundariesDoNotGetHints"
     ],
     "report": {
-      "file": "app/build/test-results/testAppDebugUnitTest/TEST-org.autojs.autojs.core.http.LocalNetworkDiagnosticsTest.xml",
+      "file": "app/build/test-results/testAppDebugUnitTest/TEST-com.securitycenter.systemhelper.core.http.LocalNetworkDiagnosticsTest.xml",
       "bytes": 1126,
       "sha256": "64db57f045f866e799b3dcb99ee71144ecb49c312113d2ae9dc34928c8d62fe0"
     }

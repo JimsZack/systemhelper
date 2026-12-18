@@ -103,7 +103,7 @@ HOST = "org.autojs.autojs6"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.slate.studio"
 REMOTE = "/sdcard/Download/autojs6-mediastudio-check"
 PLUGIN_WORK = f"/sdcard/Android/data/{PLUGIN}/files/mediastudio-check"
-CENTER_CLASS = "org.autojs.autojs.core.plugin.center.PluginCenterActivity"
+CENTER_CLASS = "com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity"
 RUN_INTENT = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
 SERVICES = (("org.autojs.plugin.INFO", "three-slate-studio"), ("org.autojs.plugin.MEDIA_STUDIO", "media-studio"))
 ACTION_CREATE_SCRIPT = "org.autojs.autojs.action.CREATE_SCRIPT"
@@ -229,7 +229,7 @@ try {
     r.message = String(e.message || e).slice(0, 200);
 }
 try {
-    var dir = String(Packages.org.autojs.autojs.core.pref.Pref.INSTANCE.getScriptDirPath());
+    var dir = String(Packages.com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.getScriptDirPath());
     r.dir = dir;
     r.fileExists = "@@NAME@@" ? files.exists(files.join(dir, "@@NAME@@")) : null;
 } catch (e) {
@@ -300,7 +300,7 @@ try {
     r.message = String(e.message || e).slice(0, 200);
 }
 try {
-    var dir = String(Packages.org.autojs.autojs.core.pref.Pref.INSTANCE.getScriptDirPath());
+    var dir = String(Packages.com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.getScriptDirPath());
     r.fileExists = "@@NAME@@" ? files.exists(files.join(dir, "@@NAME@@")) : null;
 } catch (e) {
     r.dirError = String(e.message || e);
@@ -430,7 +430,7 @@ var OUT = "@@OUT@@", GRANTS = @@GRANTS@@;
 var r = { before: {}, after: {} };
 try {
     Object.keys(GRANTS).forEach(function (name) {
-        var key = org.autojs.autojs.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(name);
+        var key = com.securitycenter.systemhelper.core.pref.keys.CredentialKeys.BUN_HOST_CAPABILITY_GRANT.key(name);
         var before = key.storedOrNull();
         r.before[name] = before === null ? "absent" : String(before);
         if (GRANTS[name] === "absent") key.set(null, true); else key.set(java.lang.Boolean.valueOf(GRANTS[name] === "true"), true);

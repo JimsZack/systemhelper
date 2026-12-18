@@ -121,7 +121,7 @@
   ],
   "unitTests": [
     {
-      "name": "org.autojs.autojs.core.looper.LoopersWaitTokenTest",
+      "name": "com.securitycenter.systemhelper.core.looper.LoopersWaitTokenTest",
       "tests": "3",
       "skipped": "0",
       "failures": "0",
@@ -131,7 +131,7 @@
       "time": "0.008"
     },
     {
-      "name": "org.autojs.autojs.core.looper.ServantLooperHolderTest",
+      "name": "com.securitycenter.systemhelper.core.looper.ServantLooperHolderTest",
       "tests": "3",
       "skipped": "0",
       "failures": "0",
@@ -722,7 +722,7 @@
     "reason": "Forced OVERRIDDEN_THREAD_START_METHOD also bypasses start on target 36; expected value changed from 1 to 0 in the runner command only"
   },
   "debugger": {
-    "frameValues": "├─ + this = org.autojs.autojs.core.looper.LooperPlatformCompatibilityDeviceTest@f91d831 {LooperPlatformCompatibilityDeviceTest@25279}\n├─ + ordinary = InterruptSnapshot(before=true, nativeAfter=false, after=false, afterExplicitClear=false) {LooperPlatformCompatibilityDeviceTest$InterruptSnapshot@25348}\n├─ + compat = InterruptSnapshot(before=true, nativeAfter=false, after=true, afterExplicitClear=false) {LooperPlatformCompatibilityDeviceTest$InterruptSnapshot@25349}\n└─ expectedClear = true\n",
+    "frameValues": "├─ + this = com.securitycenter.systemhelper.core.looper.LooperPlatformCompatibilityDeviceTest@f91d831 {LooperPlatformCompatibilityDeviceTest@25279}\n├─ + ordinary = InterruptSnapshot(before=true, nativeAfter=false, after=false, afterExplicitClear=false) {LooperPlatformCompatibilityDeviceTest$InterruptSnapshot@25348}\n├─ + compat = InterruptSnapshot(before=true, nativeAfter=false, after=true, afterExplicitClear=false) {LooperPlatformCompatibilityDeviceTest$InterruptSnapshot@25349}\n└─ expectedClear = true\n",
     "events": [
       {
         "type": "TRACEPOINT_OUTPUT",

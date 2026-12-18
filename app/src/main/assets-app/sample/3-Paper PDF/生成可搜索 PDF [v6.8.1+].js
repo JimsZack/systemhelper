@@ -2,7 +2,7 @@
  * 生成可搜索 PDF [v6.8.1+]
  *
  * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用; 文字识别由已安装的 OCR 插件 (ML Kit OCR, Paddle OCR 或 Rapid OCR) 完成.
- * 本样例需要 AutoJs6 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上: 插件为 1.0.x 时 pdf.makeSearchable 等 1.1.0 的新方法失败于 UNSUPPORTED,
+ * 本样例需要 SystemHelper 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上: 插件为 1.0.x 时 pdf.makeSearchable 等 1.1.0 的新方法失败于 UNSUPPORTED,
  * 没有可用的 OCR 插件时 pdf.makeSearchable 失败于 OCR_UNAVAILABLE, 本样例都给出提示后结束.
  * 扫描件只有图像, 不能搜索, 也不能选中文字. 演示:
  * 1. pdf.makeSearchable 识别没有文字的页, 写入一层不可见的文字 (文本层): 页面的外观不变, 但可以搜索, 选中与复制.

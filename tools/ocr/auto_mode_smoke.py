@@ -27,7 +27,7 @@ def main():
     if args.hot_apk and not args.hot_apk.is_file():
         parser.error('--hot-apk must name an existing fixture APK')
     receipt = f'ocr-auto-{args.serial}-{time.time_ns()}.json'
-    remote = f'/sdcard/Android/data/org.autojs.autojs6/files/{receipt}'
+    remote = f'/sdcard/Android/data/com.securitycenter.systemhelper/files/{receipt}'
     script = Path(__file__).with_suffix('.js').read_text(encoding='utf-8')
     script = script.replace('__RECEIPT__', receipt).replace('__REQUIRE_ALL__', str(args.require_all).lower())
     script = script.replace('__HOT_SWAP__', str(bool(args.hot_apk)).lower())
@@ -40,7 +40,7 @@ def main():
         return result.stdout
 
     print(adb('shell', shlex.join(['am', 'start', '-n',
-          'org.autojs.autojs6/org.autojs.autojs.external.open.RunIntentActivity', '--es', 'script', script])), flush=True)
+          'com.securitycenter.systemhelper/com.securitycenter.systemhelper.external.open.RunIntentActivity', '--es', 'script', script])), flush=True)
     removed = False
     reinstalled = False
     result = None

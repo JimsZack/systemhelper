@@ -9,7 +9,7 @@ Version 2" below lists what version 2 adds. Version 1 was frozen with the host c
 `XlsxIds`, `XlsxContract`, `XlsxCapabilityKeys`, `XlsxErrorCodes` and `XlsxOps`; `XlsxAidlOrderTest` freezes the
 transaction order and the `oneway` markers, `XlsxContractTest` snapshots the literals. Transactions are numbered in
 declaration order, so a later contract version may only append methods and optional keys. The host side (discovery,
-binding, handles, row transport, viewer launch) is roadmap P1.2 and lives in `org.autojs.autojs.core.plugin.xlsx`; the
+binding, handles, row transport, viewer launch) is roadmap P1.2 and lives in `com.securitycenter.systemhelper.core.plugin.xlsx`; the
 script module `xlsx` (roadmap P1.3, P1.4) is documented in AutoJs6-Documentation, not here; the file manager entry
 (roadmap P1.5) is described in "File Manager Previewer" below.
 
@@ -492,7 +492,7 @@ grants, the guidance dialog and the plugin center state on a device.
 
 ## Script Capability Declarations
 
-`org.autojs.autojs.core.plugin.xlsx.XlsxScriptCapabilities` maps every script method of the `xlsx` module to the
+`com.securitycenter.systemhelper.core.plugin.xlsx.XlsxScriptCapabilities` maps every script method of the `xlsx` module to the
 capability names of `NodeBridgePermissionManifest`: every `xlsx.*` method (`xlsx.isAvailable` included, D32) and every
 method of `Workbook`, `Sheet` and `Writer` needs `files`; `xlsx.view`, `xlsx.viewAsync` and the methods of the
 `SheetViewSession` they return need `files` and `ui`. Rhino does not enforce declarations; the Node / Bun module mapping

@@ -24,7 +24,7 @@ def main():
     parser.add_argument("--runtime-timeout", type=int, default=360, help="Seconds allowed for first model initialization and inference")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    package = "org.autojs.autojs6.nativepagesmoke"
+    package = "com.securitycenter.systemhelper.nativepagesmoke"
 
     def adb(*command, check=True):
         result = subprocess.run([args.adb, "-s", args.serial, *command], text=True,
@@ -41,15 +41,15 @@ def main():
     receipt["rapidVersion"] = args.rapid_version
     try:
         producer = adb("shell", "am", "instrument", "-w", "-r", "-e", "class",
-                       "org.autojs.autojs.apkbuilder.template.NativePageAlignmentApkProducerDeviceTest",
+                       "com.securitycenter.systemhelper.apkbuilder.template.NativePageAlignmentApkProducerDeviceTest",
                        "-e", "autojs.nativeAlignment.produceApk", "true",
                        "-e", "autojs.nativeAlignment.includeOpenCv", str(not args.without_opencv_plugin).lower(),
                        "-e", "autojs.nativeAlignment.rapidVersion", args.rapid_version,
-                       "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner")
+                       "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner")
         (args.out / "producer.log").write_text(producer, encoding="utf-8")
         assert "OK (1 test)" in producer and "INSTRUMENTATION_STATUS_CODE: -3" not in producer, producer
         apk = args.out / "native-page-alignment-smoke.apk"
-        print(adb("pull", "/sdcard/Android/data/org.autojs.autojs6/files/native-page-alignment-smoke.apk", str(apk)), flush=True)
+        print(adb("pull", "/sdcard/Android/data/com.securitycenter.systemhelper/files/native-page-alignment-smoke.apk", str(apk)), flush=True)
         rows = scan_alignment.scan_apk(apk)
         info = scan_alignment.aapt2_info(apk)
         assert rows and not scan_alignment.strict_failures(rows), rows

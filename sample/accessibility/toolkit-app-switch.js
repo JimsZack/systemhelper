@@ -24,7 +24,7 @@ const settingsList = scrollable().packageName(settingsPackage);
 
 /* Another activity in a task of its own on top of Settings: one back press uncovers Settings whatever else this app has open. zh-CN: 设置之上, 自成一个任务的另一个活动: 无论本应用还开着什么, 按一次返回即露出设置. */
 function coverSettings() {
-    app.startActivity({ packageName: selfPackage, className: "org.autojs.autojs.ui.settings.AboutActivity", flags: ["activity_new_task", "activity_multiple_task"] });
+    app.startActivity({ packageName: selfPackage, className: "com.securitycenter.systemhelper.ui.settings.AboutActivity", flags: ["activity_new_task", "activity_multiple_task"] });
     waitAsync(() => currentPackage() === selfPackage, 6000).sync();
     sleep(1000);
 }

@@ -2,7 +2,7 @@
 # run ScriptSurfaceGateTest, then `py -3.12 -I tools/augment/surface_gate.py --update`
 $ai	EW-	function name='ai' length=1
 $alarms	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 $audio	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $auto	EW-	function name='auto' length=0
 $autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -10,31 +10,31 @@ $automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.p
 $barcode	EW-	function name='barcode' length=0
 $base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $camera	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 $compose	error
 $console	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 $cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $debugging	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $device	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $engines	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 $epub	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
-$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
+$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 $floaty	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $flow	EW-	function name='flow' length=0
 $fmt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $gallery	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 $images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 $imgui	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $installer	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $jsox	EW-	function name='jsox' length=0
 $keys	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $mail	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 $mediainfo	EW-	function name='mediainfo' length=1
 $memory	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $mime	EW-	function name='mime' length=1
@@ -52,7 +52,7 @@ $qrcode	EW-	function name='qrcode' length=0
 $recorder	EW-	function name='recorder' length=0
 $s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $selector	E--	function name='selector' length=0
-$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 $settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $shell	EW-	function name='shell' length=1
 $shizuku	EW-	function name='shizuku' length=1
@@ -63,11 +63,11 @@ $storages	EW-	object [object Object] proto=[object Object] ctor=Object Object.pr
 $sysprops	EW-	function name='sysprops' length=1
 $tasks	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $terminal	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 $toast	EW-	function name='toast' length=0
 $tts	EW-	function name='tts' length=1
-$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 $video	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $web	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $workManager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -150,155 +150,155 @@ $zip	EW-	function name='zip' length=1
 @alias.$xlsx	same
 @alias.$yolo	same
 @alias.$zip	same
-@lookup.AccessibilityBridge	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.accessibility.AccessibilityBridge]
-@lookup.AndroidUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.AndroidUtils]
-@lookup.ApkBuilder	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.apkbuilder.ApkBuilder]
-@lookup.App	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.App]
-@lookup.AppUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.runtime.api.AppUtils]
-@lookup.ArrayUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.ArrayUtils]
+@lookup.AccessibilityBridge	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.accessibility.AccessibilityBridge]
+@lookup.AndroidUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.AndroidUtils]
+@lookup.ApkBuilder	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.apkbuilder.ApkBuilder]
+@lookup.App	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.App]
+@lookup.AppUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.runtime.api.AppUtils]
+@lookup.ArrayUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.ArrayUtils]
 @lookup.AtomicLong	in=false own=false	bare=undefined function [JavaClass java.util.concurrent.atomic.AtomicLong]
 @lookup.Base64	in=false own=false	bare=undefined function [JavaClass android.util.Base64]
 @lookup.BigTextStyle	in=false own=false	bare=undefined function [JavaClass androidx.core.app.NotificationCompat$BigTextStyle]
 @lookup.Bitmap	in=false own=false	bare=undefined function [JavaClass android.graphics.Bitmap]
 @lookup.BitmapFactory	in=false own=false	bare=undefined function [JavaClass android.graphics.BitmapFactory]
 @lookup.Build	in=false own=false	bare=undefined function [JavaClass android.os.Build]
-@lookup.BuildConfig	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs6.BuildConfig]
+@lookup.BuildConfig	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.BuildConfig]
 @lookup.ByteArrayOutputStream	in=false own=false	bare=undefined function [JavaClass java.io.ByteArrayOutputStream]
 @lookup.Callback	in=false own=false	bare=undefined function [JavaClass okhttp3.Callback]
-@lookup.ColorDetector	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.image.ColorDetector]
+@lookup.ColorDetector	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.image.ColorDetector]
 @lookup.ColorDrawable	in=false own=false	bare=undefined function [JavaClass android.graphics.drawable.ColorDrawable]
 @lookup.ColorStateList	in=false own=false	bare=undefined function [JavaClass android.content.res.ColorStateList]
-@lookup.ColorTable	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.image.ColorTable]
-@lookup.ColorUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.ColorUtils]
+@lookup.ColorTable	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.image.ColorTable]
+@lookup.ColorUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.ColorUtils]
 @lookup.ComponentName	in=false own=false	bare=undefined function [JavaClass android.content.ComponentName]
-@lookup.ConsoleUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.ConsoleUtils]
+@lookup.ConsoleUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.ConsoleUtils]
 @lookup.Context	in=false own=false	bare=undefined function [JavaClass android.content.Context]
 @lookup.ContextThemeWrapper	in=false own=false	bare=undefined function [JavaClass android.view.ContextThemeWrapper]
-@lookup.ContinuationCreator	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.runtime.api.modules.continuation.Creator]
-@lookup.ContinuationResult	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.rhino.continuation.Continuation$Result]
-@lookup.Crypto	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.crypto.Crypto]
+@lookup.ContinuationCreator	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.runtime.api.modules.continuation.Creator]
+@lookup.ContinuationResult	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.rhino.continuation.Continuation$Result]
+@lookup.Crypto	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.crypto.Crypto]
 @lookup.CvType	in=false own=false	bare=undefined function [JavaClass org.opencv.core.CvType]
-@lookup.DeviceUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.DeviceUtils]
-@lookup.DisplayUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.DisplayUtils]
-@lookup.DynamicLayoutInflater	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.inflater.DynamicLayoutInflater]
+@lookup.DeviceUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.DeviceUtils]
+@lookup.DisplayUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.DisplayUtils]
+@lookup.DynamicLayoutInflater	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater]
 @lookup.EvaluatorException	in=false own=false	bare=undefined function [JavaClass org.mozilla.javascript.EvaluatorException]
-@lookup.EventEmitter	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.eventloop.EventEmitter]
+@lookup.EventEmitter	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.eventloop.EventEmitter]
 @lookup.File	in=false own=false	bare=undefined function [JavaClass java.io.File]
 @lookup.FileProvider	in=false own=false	bare=undefined function [JavaClass androidx.core.content.FileProvider]
 @lookup.FormBody	in=false own=false	bare=undefined function [JavaClass okhttp3.FormBody]
 @lookup.GestureResultCallback	in=false own=false	bare=undefined function [JavaClass android.accessibilityservice.AccessibilityService$GestureResultCallback]
-@lookup.GlobalAppContext	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.app.GlobalAppContext]
+@lookup.GlobalAppContext	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.app.GlobalAppContext]
 @lookup.Gravity	in=false own=false	bare=undefined function [JavaClass android.view.Gravity]
 @lookup.Handler	in=false own=false	bare=undefined function [JavaClass android.os.Handler]
-@lookup.Image	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.image.ImageWrapper]
+@lookup.Image	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.image.ImageWrapper]
 @lookup.ImageViewCompat	in=false own=false	bare=undefined function [JavaClass androidx.core.widget.ImageViewCompat]
-@lookup.ImageWrapper	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.image.ImageWrapper]
+@lookup.ImageWrapper	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.image.ImageWrapper]
 @lookup.Imgcodecs	in=false own=false	bare=undefined function [JavaClass org.opencv.imgcodecs.Imgcodecs]
 @lookup.Imgproc	in=false own=false	bare=undefined function [JavaClass org.opencv.imgproc.Imgproc]
 @lookup.InputType	in=false own=false	bare=undefined function [JavaClass android.text.InputType]
 @lookup.Intent	in=false own=false	bare=undefined function [JavaClass android.content.Intent]
-@lookup.IntentUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.IntentUtils]
-@lookup.JavaScriptEngine	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.engine.JavaScriptEngine]
-@lookup.JavaScriptSource	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.script.JavaScriptSource]
-@lookup.JavaUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.JavaUtils]
-@lookup.JsAppBarLayout	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsAppBarLayout]
-@lookup.JsButton	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsButton]
-@lookup.JsCanvasView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsCanvasView]
-@lookup.JsCardView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsCardView]
-@lookup.JsCheckBox	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsCheckBox]
-@lookup.JsConsoleView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsConsoleView]
-@lookup.JsDatePicker	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsDatePicker]
-@lookup.JsDrawerLayout	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsDrawerLayout]
-@lookup.JsEditText	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsEditText]
-@lookup.JsFloatingActionButton	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsFloatingActionButton]
-@lookup.JsFrameLayout	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsFrameLayout]
-@lookup.JsGridView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsGridView]
-@lookup.JsImageButton	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsImageButton]
-@lookup.JsImageView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsImageView]
-@lookup.JsLinearLayout	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsLinearLayout]
-@lookup.JsListView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsListView]
-@lookup.JsProgressBar	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsProgressBar]
-@lookup.JsRadioButton	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsRadioButton]
-@lookup.JsRadioGroup	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsRadioGroup]
-@lookup.JsRatingBar	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsRatingBar]
-@lookup.JsRelativeLayout	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsRelativeLayout]
-@lookup.JsScrollView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsScrollView]
-@lookup.JsSeekBar	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsSeekBar]
-@lookup.JsSpinner	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsSpinner]
-@lookup.JsSwitch	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsSwitch]
-@lookup.JsTabLayout	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsTabLayout]
-@lookup.JsTextClock	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsTextClock]
-@lookup.JsTextView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsTextView]
-@lookup.JsTimePicker	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsTimePicker]
-@lookup.JsToggleButton	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsToggleButton]
-@lookup.JsToolbar	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsToolbar]
-@lookup.JsViewPager	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsViewPager]
-@lookup.JsWebView	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.ui.widget.JsWebView]
+@lookup.IntentUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.IntentUtils]
+@lookup.JavaScriptEngine	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.engine.JavaScriptEngine]
+@lookup.JavaScriptSource	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.script.JavaScriptSource]
+@lookup.JavaUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.JavaUtils]
+@lookup.JsAppBarLayout	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsAppBarLayout]
+@lookup.JsButton	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsButton]
+@lookup.JsCanvasView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsCanvasView]
+@lookup.JsCardView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsCardView]
+@lookup.JsCheckBox	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsCheckBox]
+@lookup.JsConsoleView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsConsoleView]
+@lookup.JsDatePicker	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsDatePicker]
+@lookup.JsDrawerLayout	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsDrawerLayout]
+@lookup.JsEditText	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsEditText]
+@lookup.JsFloatingActionButton	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsFloatingActionButton]
+@lookup.JsFrameLayout	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsFrameLayout]
+@lookup.JsGridView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsGridView]
+@lookup.JsImageButton	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsImageButton]
+@lookup.JsImageView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsImageView]
+@lookup.JsLinearLayout	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsLinearLayout]
+@lookup.JsListView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsListView]
+@lookup.JsProgressBar	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsProgressBar]
+@lookup.JsRadioButton	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsRadioButton]
+@lookup.JsRadioGroup	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsRadioGroup]
+@lookup.JsRatingBar	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsRatingBar]
+@lookup.JsRelativeLayout	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsRelativeLayout]
+@lookup.JsScrollView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsScrollView]
+@lookup.JsSeekBar	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsSeekBar]
+@lookup.JsSpinner	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsSpinner]
+@lookup.JsSwitch	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsSwitch]
+@lookup.JsTabLayout	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsTabLayout]
+@lookup.JsTextClock	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsTextClock]
+@lookup.JsTextView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsTextView]
+@lookup.JsTimePicker	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsTimePicker]
+@lookup.JsToggleButton	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsToggleButton]
+@lookup.JsToolbar	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsToolbar]
+@lookup.JsViewPager	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsViewPager]
+@lookup.JsWebView	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.ui.widget.JsWebView]
 @lookup.KeyEvent	in=false own=false	bare=undefined function [JavaClass android.view.KeyEvent]
 @lookup.LayoutParams	in=false own=false	bare=undefined function [JavaClass android.view.WindowManager$LayoutParams]
-@lookup.Level	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.console.log.Level]
+@lookup.Level	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.console.log.Level]
 @lookup.Linkify	in=false own=false	bare=undefined function [JavaClass android.text.util.Linkify]
 @lookup.Locale	in=false own=false	bare=undefined function [JavaClass java.util.Locale]
 @lookup.Log	in=false own=false	bare=undefined function [JavaClass android.util.Log]
-@lookup.LogConfigurator	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.console.log.LogConfigurator]
-@lookup.LogManager	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.console.log.LogManager]
+@lookup.LogConfigurator	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.console.log.LogConfigurator]
+@lookup.LogManager	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.console.log.LogManager]
 @lookup.Looper	in=false own=false	bare=undefined function [JavaClass android.os.Looper]
 @lookup.Manifest	in=false own=false	bare=undefined function [JavaClass android.Manifest]
-@lookup.Mat	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.opencv.Mat]
+@lookup.Mat	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.opencv.Mat]
 @lookup.MaterialDialog	in=false own=false	bare=undefined function [JavaClass com.afollestad.materialdialogs.MaterialDialog]
 @lookup.MediaType	in=false own=false	bare=undefined function [JavaClass okhttp3.MediaType]
 @lookup.MimeTypeMap	in=false own=false	bare=undefined function [JavaClass android.webkit.MimeTypeMap]
 @lookup.MotionEvent	in=false own=false	bare=undefined function [JavaClass android.view.MotionEvent]
 @lookup.MultipartBody	in=false own=false	bare=undefined function [JavaClass okhttp3.MultipartBody]
-@lookup.MutableOkHttp	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.http.MutableOkHttp]
-@lookup.NetworkUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.NetworkUtils]
+@lookup.MutableOkHttp	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.http.MutableOkHttp]
+@lookup.NetworkUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.NetworkUtils]
 @lookup.Notification	in=false own=false	bare=undefined function [JavaClass android.app.Notification]
 @lookup.NotificationCompat	in=false own=false	bare=undefined function [JavaClass androidx.core.app.NotificationCompat]
 @lookup.NotificationManager	in=false own=false	bare=undefined function [JavaClass android.app.NotificationManager]
-@lookup.NotificationUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.NotificationUtils]
+@lookup.NotificationUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.NotificationUtils]
 @lookup.OkHttpClient	in=false own=false	bare=undefined function [JavaClass okhttp3.OkHttpClient]
-@lookup.PFile	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.pio.PFile]
+@lookup.PFile	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.pio.PFile]
 @lookup.PackageManager	in=false own=false	bare=undefined function [JavaClass android.content.pm.PackageManager]
 @lookup.Paint	in=false own=false	bare=undefined function [JavaClass android.graphics.Paint]
 @lookup.PendingIntent	in=false own=false	bare=undefined function [JavaClass android.app.PendingIntent]
 @lookup.PorterDuff	in=false own=false	bare=undefined function [JavaClass android.graphics.PorterDuff]
-@lookup.Pref	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.pref.Pref]
-@lookup.ProxyJavaObject	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.rhino.ProxyJavaObject]
-@lookup.ProxyObject	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.rhino.ProxyObject]
+@lookup.Pref	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.pref.Pref]
+@lookup.ProxyJavaObject	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.rhino.ProxyJavaObject]
+@lookup.ProxyObject	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.rhino.ProxyObject]
 @lookup.ReentrantLock	in=false own=false	bare=undefined function [JavaClass java.util.concurrent.locks.ReentrantLock]
 @lookup.Request	in=false own=false	bare=undefined function [JavaClass okhttp3.Request]
 @lookup.RequestBody	in=false own=false	bare=undefined function [JavaClass okhttp3.RequestBody]
-@lookup.RhinoUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.RhinoUtils]
-@lookup.RootMode	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.RootUtils$RootMode]
-@lookup.RootUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.RootUtils]
+@lookup.RhinoUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.RhinoUtils]
+@lookup.RootMode	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.RootUtils$RootMode]
+@lookup.RootUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.RootUtils]
 @lookup.Runnable	in=false own=false	bare=undefined function [JavaClass java.lang.Runnable]
 @lookup.ScaleGestureDetector	in=false own=false	bare=undefined function [JavaClass android.view.ScaleGestureDetector]
-@lookup.ScreenMetrics	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.runtime.api.ScreenMetrics]
-@lookup.ScriptEngineService	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.engine.ScriptEngineService]
-@lookup.ScriptInterruptedException	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.runtime.exception.ScriptInterruptedException]
-@lookup.ScriptRuntime	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.runtime.ScriptRuntime]
+@lookup.ScreenMetrics	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.runtime.api.ScreenMetrics]
+@lookup.ScriptEngineService	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.engine.ScriptEngineService]
+@lookup.ScriptInterruptedException	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException]
+@lookup.ScriptRuntime	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.runtime.ScriptRuntime]
 @lookup.SecurityException	in=false own=false	bare=undefined function [JavaClass java.lang.SecurityException]
 @lookup.Settings	in=false own=false	bare=undefined function [JavaClass android.provider.Settings]
-@lookup.Shell	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.runtime.api.Shell]
+@lookup.Shell	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.runtime.api.Shell]
 @lookup.Snackbar	in=false own=false	bare=undefined function [JavaClass com.google.android.material.snackbar.Snackbar]
 @lookup.StandardCharsets	in=false own=false	bare=undefined function [JavaClass java.nio.charset.StandardCharsets]
-@lookup.StringUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.StringUtils]
+@lookup.StringUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.StringUtils]
 @lookup.System	in=false own=false	bare=undefined function [JavaClass java.lang.System]
 @lookup.TextToSpeech	in=false own=false	bare=undefined function [JavaClass android.speech.tts.TextToSpeech]
-@lookup.TextUtils	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.util.TextUtils]
+@lookup.TextUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.TextUtils]
 @lookup.TextWatcher	in=false own=false	bare=undefined function [JavaClass android.text.TextWatcher]
-@lookup.ThemeColor	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.theme.ThemeColor]
+@lookup.ThemeColor	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.theme.ThemeColor]
 @lookup.Thread	in=false own=false	bare=undefined function [JavaClass java.lang.Thread]
 @lookup.Throwable	in=false own=false	bare=undefined function [JavaClass java.lang.Throwable]
 @lookup.TimeUnit	in=false own=false	bare=undefined function [JavaClass java.util.concurrent.TimeUnit]
 @lookup.Toast	in=false own=false	bare=undefined function [JavaClass android.widget.Toast]
-@lookup.TopLevelScope	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.rhino.TopLevelScope]
+@lookup.TopLevelScope	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.rhino.TopLevelScope]
 @lookup.TypedValue	in=false own=false	bare=undefined function [JavaClass android.util.TypedValue]
 @lookup.Typeface	in=false own=false	bare=undefined function [JavaClass android.graphics.Typeface]
 @lookup.URI	in=false own=false	bare=undefined function [JavaClass java.net.URI]
-@lookup.UiObject	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.automator.UiObject]
-@lookup.UiObjectCollection	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.automator.UiObjectCollection]
-@lookup.UiSelector	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.core.accessibility.UiSelector]
+@lookup.UiObject	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.automator.UiObject]
+@lookup.UiObjectCollection	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.automator.UiObjectCollection]
+@lookup.UiSelector	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.core.accessibility.UiSelector]
 @lookup.Uri	in=false own=false	bare=undefined function [JavaClass android.net.Uri]
 @lookup.Version	in=false own=false	bare=undefined function [JavaClass io.github.g00fy2.versioncompare.Version]
 @lookup.VolatileBox	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.concurrent.VolatileBox]
@@ -2132,7 +2132,7 @@ algorithm.length	--C	number '0'
 algorithm.name	--C	string 'algorithm'
 android	EWC	object [object JavaPackage] 
 androidx	-WC	object [object JavaPackage] 
-app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 app.autojs.R	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 app.autojs.canDisplayOverOtherApps	EW-	function name='canDisplayOverOtherApps' length=0
@@ -3152,7 +3152,7 @@ collectList	EW-	function name='collectList' length=0
 collectList.arity	--C	number '0'
 collectList.length	--C	number '0'
 collectList.name	--C	string 'collectList'
-colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 colors.__augmented_custom_to_string__.arity	--C	number '0'
 colors.__augmented_custom_to_string__.length	--C	number '0'
@@ -3709,7 +3709,7 @@ colors.alphaDouble	EW-	function name='alphaDouble' length=1
 colors.alphaDouble.arity	--C	number '1'
 colors.alphaDouble.length	--C	number '1'
 colors.alphaDouble.name	--C	string 'alphaDouble'
-colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 colors.argb	EW-	function name='argb' length=1
 colors.argb.arity	--C	number '1'
 colors.argb.length	--C	number '1'
@@ -3734,7 +3734,7 @@ colors.contrast	EW-	function name='contrast' length=2
 colors.contrast.arity	--C	number '2'
 colors.contrast.length	--C	number '2'
 colors.contrast.name	--C	string 'contrast'
-colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 colors.derive	EW-	function name='derive' length=1
 colors.derive.arity	--C	number '1'
 colors.derive.length	--C	number '1'
@@ -3827,7 +3827,7 @@ colors.luminance	EW-	function name='luminance' length=1
 colors.luminance.arity	--C	number '1'
 colors.luminance.length	--C	number '1'
 colors.luminance.name	--C	string 'luminance'
-colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 colors.nightVariant	EW-	function name='nightVariant' length=1
 colors.nightVariant.arity	--C	number '1'
 colors.nightVariant.length	--C	number '1'
@@ -4015,7 +4015,7 @@ colors.tones	EW-	function name='tones' length=1
 colors.tones.arity	--C	number '1'
 colors.tones.length	--C	number '1'
 colors.tones.name	--C	string 'tones'
-colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 column	EWC	function name='column' length=0
 column.arity	--C	number '0'
 column.length	--C	number '0'
@@ -4081,7 +4081,7 @@ copy	EWC	function name='copy' length=0
 copy.arity	--C	number '0'
 copy.length	--C	number '0'
 copy.name	--C	string 'copy'
-crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 crypto.Key	EW-	error
 crypto.KeyPair	EW-	error
 currentActivity	EW-	function name='currentActivity' length=0
@@ -4479,7 +4479,7 @@ eval	-WC	function name='eval' length=1
 eval.arity	--C	number '1'
 eval.length	--C	number '1'
 eval.name	--C	string 'eval'
-events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 events.__asEmitter__	---	function name='__asEmitter__' length=0
 events.__asEmitter__.arity	--C	number '0'
 events.__asEmitter__.length	--C	number '0'
@@ -4505,7 +4505,7 @@ expand.arity	--C	number '0'
 expand.length	--C	number '0'
 expand.name	--C	string 'expand'
 ezy	-WC	object [object JavaPackage] 
-files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 files.batchRename	EW-	function name='batchRename' length=0
 files.batchRename.BatchRenameError	EW-	function name='BatchRenameError' length=2
 files.batchRename.apply	EW-	function name='apply' length=0
@@ -4970,7 +4970,7 @@ home	EW-	function name='home' length=0
 home.arity	--C	number '0'
 home.length	--C	number '0'
 home.name	--C	string 'home'
-http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 http.__okhttp__	---	null
 http.buildRequest	EW-	function name='buildRequest' length=2
 http.buildRequest.arity	--C	number '2'
@@ -8169,7 +8169,7 @@ maxWidth	EWC	function name='maxWidth' length=0
 maxWidth.arity	--C	number '0'
 maxWidth.length	--C	number '0'
 maxWidth.name	--C	string 'maxWidth'
-media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 mediainfo	EW-	function name='mediainfo' length=1
 mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -8872,16 +8872,16 @@ pickup.arity	--C	number '0'
 pickup.length	--C	number '0'
 pickup.name	--C	string 'pickup'
 pinyin	EW-	function name='pinyin' length=1
-pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
-pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
-pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
-pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
-pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
+pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
+pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
+pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
+pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinMode
+pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.modules.pinyin.PinyinOptions$PinyinStyle
 pinyin.arity	--C	number '1'
 pinyin.compact	EW-	function name='compact' length=1
 pinyin.compact.arity	--C	number '1'
@@ -9179,7 +9179,7 @@ sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=1
 sendLocalBroadcastSync.arity	--C	number '1'
 sendLocalBroadcastSync.length	--C	number '1'
 sendLocalBroadcastSync.name	--C	string 'sendLocalBroadcastSync'
-sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 setClip	EW-	function name='setClip' length=1
 setClip.arity	--C	number '1'
 setClip.length	--C	number '1'
@@ -9876,7 +9876,7 @@ textStartsWith	EWC	function name='textStartsWith' length=0
 textStartsWith.arity	--C	number '0'
 textStartsWith.length	--C	number '0'
 textStartsWith.name	--C	string 'textStartsWith'
-threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 threads.disposable	EW-	function name='disposable' length=0
 threads.disposable.arity	--C	number '0'
 threads.disposable.length	--C	number '0'
@@ -9893,7 +9893,7 @@ threads.start	EW-	function name='start' length=1
 threads.start.arity	--C	number '1'
 threads.start.length	--C	number '1'
 threads.start.name	--C	string 'start'
-timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 timers.addDailyTask	EW-	function name='addDailyTask' length=0
 timers.addDailyTask.arity	--C	number '0'
 timers.addDailyTask.length	--C	number '0'
@@ -10167,7 +10167,7 @@ unwrapJavaObject	EW-	function name='unwrapJavaObject' length=1
 unwrapJavaObject.arity	--C	number '1'
 unwrapJavaObject.length	--C	number '1'
 unwrapJavaObject.name	--C	string 'unwrapJavaObject'
-util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 util.__assignFunctions__	---	function name='__assignFunctions__' length=3
 util.__assignFunctions__.arity	--C	number '3'
 util.__assignFunctions__.length	--C	number '3'

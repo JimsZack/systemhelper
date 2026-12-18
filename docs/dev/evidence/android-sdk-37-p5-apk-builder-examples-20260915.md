@@ -37,11 +37,11 @@
 | install | True | Performing Streamed Install
 Success |
 | a11y-service-enabled-by-runner | True | bound on attempt 1 |
-| launcher-activity | True | org.autojs.autojs6.sdk37.a11y/org.autojs.autojs.inrt.SplashActivity |
-| launch | True | utojs6.sdk37.a11y/org.autojs.autojs.inrt.SplashActivity }
+| launcher-activity | True | org.autojs.autojs6.sdk37.a11y/com.securitycenter.systemhelper.inrt.SplashActivity |
+| launch | True | utojs6.sdk37.a11y/com.securitycenter.systemhelper.inrt.SplashActivity }
 Status: ok
 LaunchState: WARM
-Activity: org.autojs.autojs6.sdk37.a11y/org.autojs.autojs.inrt.LogActivity
+Activity: org.autojs.autojs6.sdk37.a11y/com.securitycenter.systemhelper.inrt.LogActivity
 TotalTime: 992
 WaitTime: 1007
 Complete |
@@ -68,11 +68,11 @@ Complete |
 | badging | True | package org.autojs.autojs6.sdk37.ui, target 37, LAN permission True |
 | install | True | Performing Streamed Install
 Success |
-| launcher-activity | True | org.autojs.autojs6.sdk37.ui/org.autojs.autojs.inrt.SplashActivity |
-| launch | True | utojs6.sdk37.ui/org.autojs.autojs.inrt.SplashActivity }
+| launcher-activity | True | org.autojs.autojs6.sdk37.ui/com.securitycenter.systemhelper.inrt.SplashActivity |
+| launch | True | utojs6.sdk37.ui/com.securitycenter.systemhelper.inrt.SplashActivity }
 Status: ok
 LaunchState: COLD
-Activity: org.autojs.autojs6.sdk37.ui/org.autojs.autojs.inrt.SplashActivity
+Activity: org.autojs.autojs6.sdk37.ui/com.securitycenter.systemhelper.inrt.SplashActivity
 TotalTime: 1072
 WaitTime: 1084
 Complete |
@@ -100,11 +100,11 @@ Complete |
 | badging | True | package org.autojs.autojs6.sdk37.timer, target 37, LAN permission True |
 | install | True | Performing Streamed Install
 Success |
-| launcher-activity | True | org.autojs.autojs6.sdk37.timer/org.autojs.autojs.inrt.SplashActivity |
-| launch | True | s6.sdk37.timer/org.autojs.autojs.inrt.SplashActivity }
+| launcher-activity | True | org.autojs.autojs6.sdk37.timer/com.securitycenter.systemhelper.inrt.SplashActivity |
+| launch | True | s6.sdk37.timer/com.securitycenter.systemhelper.inrt.SplashActivity }
 Status: ok
 LaunchState: COLD
-Activity: org.autojs.autojs6.sdk37.timer/org.autojs.autojs.inrt.SplashActivity
+Activity: org.autojs.autojs6.sdk37.timer/com.securitycenter.systemhelper.inrt.SplashActivity
 TotalTime: 721
 WaitTime: 739
 Complete |

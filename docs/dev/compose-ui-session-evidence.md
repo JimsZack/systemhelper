@@ -83,10 +83,10 @@ test-owned counters and accessibility observations, not a claimed debugger trace
 ## Reproduction and limits
 
 Use the isolated host flag -PcomposeUiSpike=true, and suppress automatic build/time increments.
-Run :app:testAppDebugUnitTest --tests org.autojs.autojs.core.plugin.compose.*,
+Run :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.core.plugin.compose.*,
 :plugin-api:compose-ui-api:testDebugUnitTest, :app:assembleAppDebug and
 :app:assembleAppDebugAndroidTest. Install the plugin debug APK before executing
-org.autojs.autojs.core.plugin.compose.ComposeUiLoaderTest from the dedicated host test package.
+com.securitycenter.systemhelper.core.plugin.compose.ComposeUiLoaderTest from the dedicated host test package.
 For a release plugin, run activityCounterUsesV1TransactionsHostOwnersAndClosesComposition and
 standaloneInfoStillRunsWithoutTheHostProvidedApiClasses from that class. Always specify a serial.
 

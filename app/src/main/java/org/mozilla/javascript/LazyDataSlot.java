@@ -3,7 +3,7 @@ package org.mozilla.javascript;
 import java.util.function.Supplier;
 
 /**
- * A data property whose value is built on its first read (AutoJs6 script module layer, docs/augment/ROADMAP.md T3).
+ * A data property whose value is built on its first read (SystemHelper script module layer, docs/augment/ROADMAP.md T3).
  *
  * <p>The property is a plain data property from the start: its attributes (enumerable / writable / configurable) are
  * the final ones, `hasOwnProperty`, `in` and `Object.keys` see it without building the value, and its descriptor

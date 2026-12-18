@@ -42,7 +42,7 @@ PLUGIN = base.PLUGIN
 SDCARD_DIR = base.SDCARD_DIR
 TAG = 'F680P16'
 PREFIX = 'org.autojs.f680p16.'
-A11Y_SERVICE = 'org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
+A11Y_SERVICE = 'com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
 DEFAULT_PERMISSIONS = [
     'android.permission.' + name for name in (
         'WAKE_LOCK', 'INTERNET', 'READ_EXTERNAL_STORAGE', 'WRITE_EXTERNAL_STORAGE', 'MANAGE_EXTERNAL_STORAGE',

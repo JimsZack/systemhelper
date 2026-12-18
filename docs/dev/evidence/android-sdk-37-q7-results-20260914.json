@@ -428,20 +428,20 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -504,20 +504,20 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -580,20 +580,20 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -656,20 +656,20 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -732,20 +732,20 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -808,20 +808,20 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -879,24 +879,24 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -958,14 +958,14 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1017,24 +1017,24 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1096,14 +1096,14 @@
         "-s",
         "emulator-5594",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1160,17 +1160,17 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": false,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer"
       ],
       "statusCodes": [
         1,
@@ -1229,17 +1229,17 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": false,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer"
       ],
       "statusCodes": [
         1,
@@ -1298,20 +1298,20 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -1361,20 +1361,20 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -1424,20 +1424,20 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -1487,20 +1487,20 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -1550,20 +1550,20 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -1613,20 +1613,20 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer,com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy' org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
-        "org.autojs.autojs.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#githubHttpIsRejectedBeforeAnyRequestReachesTheServer",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#rhinoHttpUsesTheInstalledPolicy",
+        "com.securitycenter.systemhelper.core.http.CleartextTrafficDeviceTest#httpToAnOrdinaryHostnameReceivesTheFixtureResponse"
       ],
       "statusCodes": [
         1,
@@ -1671,24 +1671,24 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1737,14 +1737,14 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1783,24 +1783,24 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1849,14 +1849,14 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1895,24 +1895,24 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,
@@ -1961,24 +1961,24 @@
         "-s",
         "emulator-5598",
         "shell",
-        "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
+        "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 127.0.0.1 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.inrt.test/androidx.test.runner.AndroidJUnitRunner"
       ],
       "success": true,
       "expected": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
       ],
       "finished": [
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-        "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+        "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
       ],
       "statusCodes": [
         1,

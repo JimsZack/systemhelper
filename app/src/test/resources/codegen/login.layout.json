@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generator": "AutoJs6",
+  "generator": "SystemHelper",
   "capturedAt": "2026-10-03T00:00:00+0800",
   "root": {
     "packageName": "org.autojs.test.codegen.fixture",

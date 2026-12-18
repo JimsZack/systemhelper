@@ -13,7 +13,7 @@
 # the host's memory-gate directory), .logcat (AJ6MEM and TestRunner lines), .crash (the crash buffer) and .done.
 export MSYS_NO_PATHCONV=1
 CMD=$1; S=$2; DIR=$3; RUN=$4; SC=$5
-PKG=org.autojs.autojs6
+PKG=com.securitycenter.systemhelper
 RUNNER="$PKG.test/androidx.test.runner.AndroidJUnitRunner"
 cr=$(printf '\r')
 dsh() { adb -s "$S" shell "$@" | tr -d "$cr"; }
@@ -39,7 +39,7 @@ case "$CMD" in
       dsh appops set $PKG PROJECT_MEDIA allow
       echo "projection_set=$(dsh appops get $PKG PROJECT_MEDIA | head -1)" >> "$LOG"
     fi
-    adb -s "$S" shell am instrument -e class "org.autojs.autojs.memory.RuntimeLeakGateDeviceTest#$METHOD" \
+    adb -s "$S" shell am instrument -e class "com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest#$METHOD" \
       -e memoryGateRunId "$RUN" -e memoryGateModes "$MODE" -e memoryGateWarmups 2 -e memoryGateIterations 20 \
       -e memoryGatePollMs 10000 -e memoryGateForceDelayMs 1000 -e memoryGateKeepHprof false -e memoryGateAnalyze true \
       -e memoryGateCapture "$CAPTURE" -e memoryGateAccessibilityWaitMs 0 -e memoryGateMeminfo phases "$RUNNER" >> "$LOG" 2>&1

@@ -59,7 +59,7 @@ PLUGIN_NAME = "3-Prism Camera"
 WIZARD_TITLES = ("3-Prism Camera", "Three Prism Camera")
 REMOTE = "/sdcard/Download/autojs6-camera-registration"
 ROOT = Path(__file__).resolve().parents[2]
-CENTER_CLASS = "org.autojs.autojs.core.plugin.center.PluginCenterActivity"
+CENTER_CLASS = "com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity"
 SERVICES = (("org.autojs.plugin.INFO", "three-prism-camera"), ("org.autojs.plugin.CAMERA", "camera"))
 
 SCRIPT = """
@@ -71,7 +71,7 @@ function attempt(name, fn) {
 }
 var Intent = android.content.Intent;
 function wizardStore() {
-    return Packages.org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardProfileStore.INSTANCE.getStore();
+    return Packages.com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardProfileStore.INSTANCE.getStore();
 }
 if (%(show_installed)s !== null) {
     attempt("setShowInstalled", function () {
@@ -85,14 +85,14 @@ if (%(probe)s) {
         return { versionCode: Number(info.versionCode), sdk: Number(android.os.Build.VERSION.SDK_INT) };
     });
     attempt("cameraServices", function () {
-        return { count: Number(Packages.org.autojs.autojs.core.plugin.camera.CameraPluginHost.INSTANCE.queryServiceCount(context)) };
+        return { count: Number(Packages.com.securitycenter.systemhelper.core.plugin.camera.CameraPluginHost.INSTANCE.queryServiceCount(context)) };
     });
     attempt("packageVisible", function () {
         var info = context.getPackageManager().getPackageInfo(pkg, 0);
         return { visible: true, versionCode: Number(info.versionCode) };
     });
     attempt("wizardEntry", function () {
-        var entry = Packages.org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCatalog.INSTANCE.find(pkg);
+        var entry = Packages.com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCatalog.INSTANCE.find(pkg);
         if (entry == null) return { found: false };
         return { found: true, category: String(entry.getCategory().name()), title: String(entry.getFallbackTitle()) };
     });

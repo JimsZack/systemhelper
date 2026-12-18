@@ -62,12 +62,12 @@ threads.start(function () {
     }
     try {
         if (CONFIG.priority) {
-            var priority = org.autojs.autojs.core.plugin.center.PluginVariantPriorityStore.INSTANCE;
+            var priority = com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityStore.INSTANCE;
             result.storedOrder = texts(priority.getOrder("paddle-ocr"));
         }
         CONFIG.runs.forEach(function (run) {
             var entry = { id: run.id, times: [], disabled: {} };
-            var store = run.disable && run.disable.length ? org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE : null;
+            var store = run.disable && run.disable.length ? com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE : null;
             var previous = {};
             try {
                 if (store) {

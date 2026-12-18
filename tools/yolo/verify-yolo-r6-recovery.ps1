@@ -55,11 +55,11 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
 $protectedSerial = "QV710AF65F"
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $testPackage = "$hostPackage.test"
 $runner = "androidx.test.runner.AndroidJUnitRunner"
-$testClass = "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR6RecoveryAndroidTest"
+$testClass = "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR6RecoveryAndroidTest"
 $testMethod = "providerDeathFailsPinnedSessionWithoutRetryThenExplicitReopenSucceeds"
 $repositoryRoot = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot "..\.."))
 $reportDirectory = Join-Path $repositoryRoot "build\reports\yolo"

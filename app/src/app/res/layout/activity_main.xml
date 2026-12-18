@@ -6,7 +6,7 @@
     android:id="@+id/drawer_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context="org.autojs.autojs.ui.main.MainActivity">
+    tools:context="com.securitycenter.systemhelper.ui.main.MainActivity">
 
     <androidx.coordinatorlayout.widget.CoordinatorLayout
         android:layout_width="match_parent"
@@ -22,7 +22,7 @@
             android:fitsSystemWindows="true"
             app:theme="@style/AppTheme.AppBarOverlay">
 
-            <org.autojs.autojs.theme.widget.ThemeColorToolbar
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
                 android:id="@+id/toolbar"
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
@@ -40,7 +40,7 @@
 
         </com.google.android.material.appbar.AppBarLayout>
 
-        <org.autojs.autojs.ui.pager.ScrollControllableViewPager
+        <com.securitycenter.systemhelper.ui.pager.ScrollControllableViewPager
             android:id="@+id/viewpager"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -56,17 +56,17 @@
             在 CoordinatorLayout 每次 pre-draw 中都会被移回锚点再上移, 使主页在显示提示条 (如欢迎提示) 期间持续出帧.
             分页总是延伸到布局底部, 因此按 gravity 与外边距放置的位置不变.
         -->
-        <org.autojs.autojs.theme.widget.ThemeColorFloatingActionButton
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorFloatingActionButton
             android:id="@+id/fab"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="end|bottom"
             android:layout_margin="16dp"
             android:src="@drawable/ic_add_white_48dp"
-            app:layout_behavior="org.autojs.autojs.ui.widget.ScrollAwareFABBehavior"
+            app:layout_behavior="com.securitycenter.systemhelper.ui.widget.ScrollAwareFABBehavior"
             android:alpha="0.9" />
 
-        <org.autojs.autojs.ui.main.FloatingActionMenu
+        <com.securitycenter.systemhelper.ui.main.FloatingActionMenu
             android:id="@+id/floating_action_menu"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -78,7 +78,7 @@
             app:layout_anchor="@id/viewpager"
             app:layout_anchorGravity="bottom|end"/>
 
-        <org.autojs.autojs.ui.main.plugin.PluginFloatingActionMenu
+        <com.securitycenter.systemhelper.ui.main.plugin.PluginFloatingActionMenu
             android:id="@+id/plugin_floating_action_menu"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -94,7 +94,7 @@
 
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/fragment_drawer"
-        android:name="org.autojs.autojs.ui.main.drawer.DrawerFragment"
+        android:name="com.securitycenter.systemhelper.ui.main.drawer.DrawerFragment"
         android:layout_width="288dp"
         android:layout_height="match_parent"
         android:layout_gravity="start"

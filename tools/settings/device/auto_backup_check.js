@@ -37,11 +37,11 @@ function check(name, ok, detail) {
     out((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' ' + detail : ''));
 }
 
-var pref = Packages.org.autojs.autojs.core.pref;
+var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
 var keys = pref.keys;
 var stores = pref.store.SettingsStores.INSTANCE;
-var R = Packages.org.autojs.autojs6.R;
+var R = Packages.com.securitycenter.systemhelper.R;
 var File = java.io.File;
 var WorkManager = Packages.androidx.work.WorkManager;
 var TimeUnit = java.util.concurrent.TimeUnit;
@@ -309,7 +309,7 @@ function notify() {
     cancelNotification();
     BLOCKED.getParentFile().mkdirs();
     files.write(BLOCKED.getPath(), 'x');
-    Packages.org.autojs.autojs.util.WorkingDirectoryUtils.setAbsolutePath(new File(BLOCKED, 'Scripts').getPath());
+    Packages.com.securitycenter.systemhelper.util.WorkingDirectoryUtils.setAbsolutePath(new File(BLOCKED, 'Scripts').getPath());
     var target = String(directory().getPath());
     try {
         check('working directory moved under a file', target.indexOf(String(BLOCKED.getPath())) === 0, target);

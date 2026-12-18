@@ -64,23 +64,23 @@ accessor keys.volume_up	kind="property" writable=false attributes=4 global="NONE
 accessor mail.default	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
 accessor notice.builder	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
 accessor ocr.mode	kind="getter" writable=true attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.code	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.date	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.name	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes.AUTO	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes.IEC_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes.SI_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes.UNITS	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.BatchRenameError	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes.AUTO	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes.IEC_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes.SI_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes.UNITS	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.enabled	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.paused	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.util.UtilModule.inspect.colors	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.util.UtilModule.inspect.styles	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
-accessor org.autojs.autojs.runtime.api.modules.util.UtilModule.version.sdkInt	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.code	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.date	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.name	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes.AUTO	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes.IEC_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes.SI_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes.UNITS	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.BatchRenameError	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes.AUTO	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes.IEC_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes.SI_DIV	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes.UNITS	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.enabled	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.paused	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.inspect.colors	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.inspect.styles	kind="getter" writable=false attributes=4 global="NONE" builtIn=[]
+accessor com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.version.sdkInt	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
 accessor plugins.extend	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
 accessor plugins.extendAll	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
 accessor plugins.extendAllBut	kind="property" writable=false attributes=4 global="NONE" builtIn=[]
@@ -821,127 +821,127 @@ fn opencc.twi2jp	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] built
 fn opencc.twi2s	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
 fn opencc.twi2t	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
 fn opencc.twi2tw	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.info	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.isHoliday	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-2(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.isWorkday	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-2(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.refresh	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.refreshAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays.regions	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.ringtones.getDefault	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.ringtones.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch.lap	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch.pause	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch.reset	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch.resume	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch.start	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch.state	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.dismissAlarm	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.dismissTimer	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.handlers	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.next	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.setAlarm	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.setTimer	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.showAlarms	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.showTimers	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system.snoozeAlarm	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.addTime	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.cancel	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.get	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.pause	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.reset	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.resume	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers.start	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.isAtLeast	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.isEqual	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.isHigherThan	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version.isLowerThan	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.activate	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.current	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.deactivate	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.get	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.libraries	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.next	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.reset	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.set	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme.state	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes.loose	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
-fn org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes.strict	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.apply	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.applyAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.clearHistory	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.deleteHistory	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.history	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.importPresets	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.importPresetsAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.isAvailable	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.plan	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.planAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.presets	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.presetsAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.preview	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.previewAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.undo	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename.undoAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes.loose	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
-fn org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes.strict	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
-fn org.autojs.autojs.runtime.api.modules.mediastudio.VideoModule.subtitles.parse	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.mediastudio.VideoModule.subtitles.parseAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.mediastudio.VideoModule.subtitles.write	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
-fn org.autojs.autojs.runtime.api.modules.mediastudio.VideoModule.subtitles.writeAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
-fn org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel.contains	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel.create	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel.createIfNeeded	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel.get	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel.getAll	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel.remove	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.ocr.OcrModule.mlkit.detect	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.ocr.OcrModule.mlkit.recognizeText	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.ocr.OcrModule.paddle.detect	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.ocr.OcrModule.paddle.recognizeText	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.ocr.OcrModule.rapid.detect	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.ocr.OcrModule.rapid.recognizeText	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
-fn org.autojs.autojs.runtime.api.modules.plugins.PluginsModule.tools.call	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(roo)
-fn org.autojs.autojs.runtime.api.modules.plugins.PluginsModule.tools.callAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-3(v)
-fn org.autojs.autojs.runtime.api.modules.plugins.PluginsModule.tools.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.plugins.PluginsModule.tools.providers	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.getDefault	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.importFile	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.install	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.installAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.refreshCatalog	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.remove	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models.setDefault	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.disable	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.enable	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.get	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.off	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.on	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.pause	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.resume	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident.set	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.enroll	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.enrollAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.identify	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.identifyAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.remove	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.verify	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
-fn org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker.verifyAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.java.array	attributes=4 global="NONE" length=2 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(rrv)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.java.instanceof	attributes=4 global="NONE" length=2 aliases=["instanceOf"] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(rr)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.java.mapToObject	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.java.objectToMap	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.java.toJsArray	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.morseCode.getCode	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.morseCode.getPattern	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.morseCode.vibrate	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.versionCodes.search	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.versionCodes.searchAll	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.versionCodes.summary	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(o)
-fn org.autojs.autojs.runtime.api.modules.util.UtilModule.versionCodes.toString	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="LITERAL" overloads=-(o)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.info	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.isHoliday	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.isWorkday	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.refresh	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.refreshAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays.regions	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.ringtones.getDefault	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.ringtones.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch.lap	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch.pause	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch.reset	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch.resume	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch.start	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch.state	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.dismissAlarm	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.dismissTimer	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.handlers	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.next	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.setAlarm	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.setTimer	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.showAlarms	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.showTimers	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system.snoozeAlarm	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.addTime	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.cancel	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.get	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.pause	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.reset	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.resume	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers.start	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.isAtLeast	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.isEqual	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.isHigherThan	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version.isLowerThan	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.activate	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.current	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.deactivate	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.get	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.libraries	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.next	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.reset	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.set	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme.state	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes.loose	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
+fn com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes.strict	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.apply	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.applyAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.clearHistory	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.deleteHistory	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.history	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.importPresets	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.importPresetsAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.isAvailable	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.plan	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.planAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.presets	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.presetsAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.preview	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.previewAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.undo	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename.undoAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes.loose	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
+fn com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes.strict	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-4(rv)
+fn com.securitycenter.systemhelper.runtime.api.modules.mediastudio.VideoModule.subtitles.parse	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.mediastudio.VideoModule.subtitles.parseAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.mediastudio.VideoModule.subtitles.write	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.mediastudio.VideoModule.subtitles.writeAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel.contains	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel.create	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel.createIfNeeded	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel.get	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel.getAll	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel.remove	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.mlkit.detect	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.mlkit.recognizeText	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.paddle.detect	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.paddle.recognizeText	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.rapid.detect	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.rapid.recognizeText	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(oo)
+fn com.securitycenter.systemhelper.runtime.api.modules.plugins.PluginsModule.tools.call	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(roo)
+fn com.securitycenter.systemhelper.runtime.api.modules.plugins.PluginsModule.tools.callAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.plugins.PluginsModule.tools.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.plugins.PluginsModule.tools.providers	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-()
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.getDefault	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.importFile	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.install	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.installAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.refreshCatalog	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.remove	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models.setDefault	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.disable	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.enable	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.get	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.off	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.on	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.pause	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.resume	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident.set	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.enroll	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.enrollAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.identify	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.identifyAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-2(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.list	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=0-0(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.remove	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-1(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.verify	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker.verifyAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-3(v)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.java.array	attributes=4 global="NONE" length=2 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(rrv)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.java.instanceof	attributes=4 global="NONE" length=2 aliases=["instanceOf"] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(rr)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.java.mapToObject	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.java.objectToMap	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.java.toJsArray	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.morseCode.getCode	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.morseCode.getPattern	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.morseCode.vibrate	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(ro)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.versionCodes.search	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.versionCodes.searchAll	attributes=4 global="NONE" length=1 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(r)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.versionCodes.summary	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=-(o)
+fn com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.versionCodes.toString	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="LITERAL" overloads=-(o)
 fn pdf.addTextLayer	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-4(v)
 fn pdf.addTextLayerAsync	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=2-4(v)
 fn pdf.compress	attributes=4 global="NONE" length=0 aliases=[] builtIn=[] builtInOnly=false toStringRole="NONE" overloads=1-3(v)
@@ -2095,9 +2095,9 @@ install terminal:TerminalError	kind="property" attributes=4 global="NONE" target
 install terminal:npm	kind="property" attributes=4 global="NONE" target=null arity=null
 install video:MediaStudioError	kind="property" attributes=4 global="NONE" target=null arity=null
 install xlsx:XlsxError	kind="property" attributes=4 global="NONE" target=null arity=null
-javaClass crypto.Key	type="org.autojs.autojs.core.crypto.Crypto.Key" global="NONE" attributes=4
-javaClass crypto.KeyPair	type="org.autojs.autojs.core.crypto.Crypto.KeyPair" global="NONE" attributes=4
-javaClass images.ObjectFrame	type="org.autojs.autojs.runtime.api.modules.images.ObjectFrame" global="NONE" attributes=4
+javaClass crypto.Key	type="com.securitycenter.systemhelper.core.crypto.Crypto.Key" global="NONE" attributes=4
+javaClass crypto.KeyPair	type="com.securitycenter.systemhelper.core.crypto.Crypto.KeyPair" global="NONE" attributes=4
+javaClass images.ObjectFrame	type="com.securitycenter.systemhelper.runtime.api.modules.images.ObjectFrame" global="NONE" attributes=4
 javaClass web.ByteString	type="okio.ByteString" global="NONE" attributes=4
 module Arrayx	names=["Arrayx"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn="Array" prototype=null install=null invoke=false construct=false installsComputed=false
 module Canvas	names=["Canvas"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=true installsComputed=false
@@ -2151,30 +2151,30 @@ module nanoid	names=["nanoid","$nanoid"] aliases=[] attributes=4 dollarPrefix=tr
 module notice	names=["notice","$notice"] aliases=[] attributes=4 dollarPrefix=true eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
 module ocr	names=["ocr","$ocr"] aliases=[] attributes=4 dollarPrefix=true eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
 module opencc	names=["opencc","$opencc"] aliases=[] attributes=4 dollarPrefix=true eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.holidays	names=["holidays"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.ringtones	names=["ringtones"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.stopwatch	names=["stopwatch"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.system	names=["system"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.alarms.AlarmsModule.timers	names=["timers"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.autojs.AutojsModule.version	names=["version"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.colors.ColorsModule.theme	names=["theme"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.cvt.CvtModule.bytes	names=["bytes"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.files.FilesModule.batchRename	names=["batchRename"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.fmt.FmtModule.bytes	names=["bytes"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.mediastudio.VideoModule.subtitles	names=["subtitles"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.notice.NoticeModule.channel	names=["channel"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.ocr.OcrModule.mlkit	names=["mlkit"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.ocr.OcrModule.paddle	names=["paddle"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.ocr.OcrModule.rapid	names=["rapid"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.plugins.PluginsModule.tools	names=["tools"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.speech.SpeechModule.models	names=["models"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.speech.SpeechModule.resident	names=["resident"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.speech.SpeechModule.speaker	names=["speaker"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.util.UtilModule.inspect	names=["inspect"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.util.UtilModule.java	names=["java"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.util.UtilModule.morseCode	names=["morseCode"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.util.UtilModule.version	names=["version"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
-module org.autojs.autojs.runtime.api.modules.util.UtilModule.versionCodes	names=["versionCodes"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype="prototype" install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.holidays	names=["holidays"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.ringtones	names=["ringtones"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.stopwatch	names=["stopwatch"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.system	names=["system"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.alarms.AlarmsModule.timers	names=["timers"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.autojs.AutojsModule.version	names=["version"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsModule.theme	names=["theme"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.cvt.CvtModule.bytes	names=["bytes"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.files.FilesModule.batchRename	names=["batchRename"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.fmt.FmtModule.bytes	names=["bytes"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.mediastudio.VideoModule.subtitles	names=["subtitles"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.notice.NoticeModule.channel	names=["channel"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.mlkit	names=["mlkit"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.paddle	names=["paddle"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrModule.rapid	names=["rapid"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.plugins.PluginsModule.tools	names=["tools"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.models	names=["models"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.resident	names=["resident"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.speech.SpeechModule.speaker	names=["speaker"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.inspect	names=["inspect"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.java	names=["java"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.morseCode	names=["morseCode"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.version	names=["version"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=false construct=false installsComputed=false
+module com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule.versionCodes	names=["versionCodes"] aliases=[] attributes=4 dollarPrefix=false eager=false emitter=false assign=false proxy=false builtIn=null prototype="prototype" install=null invoke=false construct=false installsComputed=false
 module pdf	names=["pdf","$pdf"] aliases=[] attributes=4 dollarPrefix=true eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install="install" invoke=false construct=false installsComputed=false
 module pinyin	names=["pinyin","$pinyin"] aliases=[] attributes=4 dollarPrefix=true eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install="install" invoke=true construct=false installsComputed=false
 module pinyin4j	names=["pinyin4j","$pinyin4j"] aliases=[] attributes=4 dollarPrefix=true eager=false emitter=false assign=false proxy=false builtIn=null prototype=null install=null invoke=true construct=false installsComputed=false

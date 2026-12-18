@@ -6,7 +6,7 @@
 
 ## 11:18:06 foreground org.autojs.autojs6 FAIL
 
-- 桌面入口启动 (org.autojs.autojs6/org.autojs.autojs.launcher.AdaptiveIconAlias), 首个 Activity 恢复后 3 s 主线程抛出 (注入), 观察 45 s
+- 桌面入口启动 (org.autojs.autojs6/com.securitycenter.systemhelper.launcher.AdaptiveIconAlias), 首个 Activity 恢复后 3 s 主线程抛出 (注入), 观察 45 s
 
 | 项 | 结果 | 数值 |
 | --- | --- | --- |
@@ -24,7 +24,7 @@
 | 项 | 结果 | 数值 |
 | --- | --- | --- |
 | bad mark before | PASS | none |
-| crashes | PASS | 5 of 5 start(s) crashed; java.lang.RuntimeException: Unable to create application org.autojs.autojs.App: java.lang.IllegalStateException: db-downgrade P1.5 injected startup crash |
+| crashes | PASS | 5 of 5 start(s) crashed; java.lang.RuntimeException: Unable to create application com.securitycenter.systemhelper.App: java.lang.IllegalStateException: db-downgrade P1.5 injected startup crash |
 | am_crash | FAIL | 0 |
 | crashed too many times | FAIL | am_process_crashed_too_much 0, log 0; - |
 | bad process | FAIL | am_proc_bad 0, listed at the end no |

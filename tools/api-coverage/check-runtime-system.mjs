@@ -105,7 +105,7 @@ const implied = part('  function __autojs6_bridge_declares_capability(');
 for (const name of ['autojs.control', 'settings.write', 'memory.dump', 'installer.mutate']) assert(implied.includes(`"${name}"`), `${name} never implied`);
 
 // Host routes and capabilities (Q133 (b)) in the host and the plugin.
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const bridge = engine('RuntimeSystemBridge.kt'), manifest = engine('NodeBridgePermissionManifest.kt');
 for (const module of ['autojs', 'settings', 'sysprops', 'memory', 'installer', 'notice', 'power_manager']) assert(bridge.includes(`"${module}"`), `Host system route ${module}`);
 const pluginManifest = read(resolve(node, 'app/src/main/java/io/github/supermonster003/autojs6/plugin/nodejs/NodeBridgePermissionManifest.java'));

@@ -34,7 +34,7 @@ fun resolveSigningStoreFile(path: String): File {
 }
 
 android {
-    namespace = "org.autojs.plugin.apkbuilder.template.impl"
+    namespace = "org.autojs.plugin.apkbuilder.template.app"
     compileSdk = versions.sdkVersionCompile
 
     defaultConfig {
@@ -45,12 +45,12 @@ android {
         versionName = versions.appVersionName
 
         buildConfigField("String", "PLUGIN_ID", "\"autojs6-apk-builder-template\"")
-        buildConfigField("String", "HOST_PACKAGE_NAME", "\"org.autojs.autojs6\"")
+        buildConfigField("String", "HOST_PACKAGE_NAME", "\"com.securitycenter.systemhelper\"")
         buildConfigField("String", "HOST_VERSION_NAME", "\"${versions.appVersionName}\"")
         buildConfigField("long", "HOST_VERSION_CODE", "${versions.appVersionCode}L")
         buildConfigField("int", "PROTOCOL_VERSION", "2")
         buildConfigField("int", "REMOTE_BUILD_PROTOCOL_VERSION", "2")
-        buildConfigField("String", "TEMPLATE_PACKAGE_NAME", "\"org.autojs.autojs6.inrt\"")
+        buildConfigField("String", "TEMPLATE_PACKAGE_NAME", "\"com.securitycenter.systemhelper.inrt\"")
     }
 
     sourceSets {
@@ -103,15 +103,7 @@ androidComponents {
 }
 
 dependencies {
-    implementation(project(":plugin-api:apk-builder-template"))
-    implementation(project(":plugin-api:common-plugin-api"))
-    implementation(project(":modules:android-axml"))
-    implementation(project(":modules:android-arsc-editor"))
-    implementation(project(":modules:apk-signer"))
-    implementation(libs.arsclib)
-    implementation(libs.prov)
-
-    testImplementation(libs.junit)
+    implementation(project(":plugins:apk-builder-template-impl"))
 }
 
 fun File.sha256String(): String {

@@ -16,7 +16,7 @@ def main():
     parser.add_argument('--adb', default='adb')
     parser.add_argument('--serial', required=True)
     parser.add_argument('--physical-device', action='store_true', help='Use the explicitly selected lab phone for installation probes')
-    parser.add_argument('--package', choices=('org.autojs.autojs6', 'org.autojs.autojs6.inrt'), default='org.autojs.autojs6')
+    parser.add_argument('--package', choices=('com.securitycenter.systemhelper', 'com.securitycenter.systemhelper.inrt'), default='com.securitycenter.systemhelper')
     parser.add_argument('--route', choices=('install', 'install-ui', 'install-recovery'), required=True)
     parser.add_argument('--apk-name', default='sdk37-bal-install.apk', help='Existing APK filename in the app files directory')
     parser.add_argument('--background', action='store_true', help='Return to Home before the delayed submission')
@@ -48,7 +48,7 @@ def main():
     (output / 'package-before.txt').write_text(package, encoding='utf-8')
     case = f'recovery_{time.time_ns()}'
     command = ['shell', 'am', 'start', '-n',
-               f'{args.package}/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity',
+               f'{args.package}/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity',
                '-f', '0x18000000', '--es', 'case', case, '--es', 'route', args.route,
                '--es', 'apkName', args.apk_name, '--ez', 'background', str(args.background).lower()]
     report = {'case': case, 'command': prefix + command, 'startedAt': time.time()}

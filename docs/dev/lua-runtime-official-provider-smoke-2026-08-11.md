@@ -41,7 +41,7 @@ session，并在同一个 `LuaPluginScriptEngine` 中依次得到 `Int64(7)` 和
 精确测试 selector：
 
 ```text
-org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
+com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
 ```
 
 instrumentation 参数：

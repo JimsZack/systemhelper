@@ -106,7 +106,7 @@
             var left = seed % (width - 8), top = (seed >> 4) % (height - 8);
             canvas.drawRect(left, top, left + 6 + seed % 40, top + 6 + (seed >> 12) % 30, paint);
         }
-        return org.autojs.autojs.core.image.ImageWrapper.ofBitmap(bitmap);
+        return com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(bitmap);
     }
 
     var info = context.getPackageManager().getPackageInfo(context.getPackageName(), 0);
@@ -120,10 +120,10 @@
     add('ro.dalvik.vm.native.bridge', safe(function () { return getprop('ro.dalvik.vm.native.bridge'); }));
     add('process ABIs', safe(function () {
         // 6.8.1+ (feedback-680 P31.2). zh-CN: 6.8.1+ (feedback-680 P31.2).
-        return org.autojs.autojs.util.AndroidUtils.getProcessAbiList();
+        return com.securitycenter.systemhelper.util.AndroidUtils.getProcessAbiList();
     }));
     add('plugin center ABI order', safe(function () {
-        return org.autojs.autojs.util.AndroidUtils.getProcessPreferredAbiList();
+        return com.securitycenter.systemhelper.util.AndroidUtils.getProcessPreferredAbiList();
     }));
 
     section('opencv');
@@ -149,7 +149,7 @@
     section('imagequant');
     try {
         guarded(function () {
-            var runtime = org.autojs.autojs.core.plugin.imagequant.ImageQuantPluginHost.ensureLoaded(context);
+            var runtime = com.securitycenter.systemhelper.core.plugin.imagequant.ImageQuantPluginHost.ensureLoaded(context);
             add('origin', runtime.getOrigin());
             add('plugin version code', runtime.getPackageVersionCode());
             add('abi', runtime.getAbi());
@@ -170,7 +170,7 @@
     var host = null, loaded = null;
     try {
         guarded(function () {
-            host = new org.autojs.autojs.core.plugin.compose.ComposeUiPluginHost(context);
+            host = new com.securitycenter.systemhelper.core.plugin.compose.ComposeUiPluginHost(context);
             loaded = host.load();
             add('native path', redact(loaded.getNativePath()));
             var library = loaded.getLoader().findLibrary('androidx.graphics.path');

@@ -7,6 +7,6 @@ time("ok array-push-pop", () => { try { benchArray.push(1); benchArray.pop(); } 
 time("ok array-splice", () => { try { benchArray.splice(0, 0, 1); benchArray.splice(0, 1); } catch (e) { } });
 time("ok __exitIfError__", () => { try { __exitIfError__(() => 1); } catch (e) { } });
 time("ok structuredClone", () => { try { structuredClone({ a: [1, 2], b: "x" }); } catch (e) { } });
-time("ok ResultAdapter.promise", () => { try { ResultAdapter.promise(new org.autojs.autojs.runtime.api.ScriptPromiseAdapter()); } catch (e) { } });
+time("ok ResultAdapter.promise", () => { try { ResultAdapter.promise(new com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter()); } catch (e) { } });
 var benchObserve = typeof Object.observe;
 time("ok array-push-pop-observed", () => { try { benchArray.push(1); benchArray.pop(); } catch (e) { } });

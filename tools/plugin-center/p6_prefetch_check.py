@@ -55,7 +55,7 @@ PREFETCH_WORK = 'plugin_update_prefetch'
 
 # Runs BODY with ctx in the host and writes the value of `result` as JSON to %OUT%. zh-CN: 在宿主中以 ctx 运行 BODY, 把 result 的值以 JSON 写入 %OUT%.
 SCRIPT_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var result = {};
 try {
 %BODY%
@@ -78,19 +78,19 @@ var wm = androidx.work.WorkManager.getInstance(ctx);
 """
 
 SET_PREFETCH_JS = """
-var keys = org.autojs.autojs.core.pref.keys.PluginCenterKeys.INSTANCE;
+var keys = com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys.INSTANCE;
 keys.PLUGIN_CENTER_PREFETCH_UPDATES.set(java.lang.Boolean.valueOf(%ON%), true);
 keys.PLUGIN_CENTER_AUTO_CHECK_UPDATES.set(java.lang.Boolean.TRUE, true);
 result.prefetch = String(keys.PLUGIN_CENTER_PREFETCH_UPDATES.get()) == 'true';
 """
 
 ENQUEUE_JS = """
-org.autojs.autojs.core.plugin.center.update.PluginUpdatePrefetchWorker.Companion.enqueue(ctx);
+com.securitycenter.systemhelper.core.plugin.center.update.PluginUpdatePrefetchWorker.Companion.enqueue(ctx);
 result.enqueued = true;
 """
 
 OPEN_SETTINGS_JS = """
-var Settings = ctx.getClassLoader().loadClass('org.autojs.autojs.core.plugin.center.PluginCenterSettingsActivity');
+var Settings = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterSettingsActivity');
 var open = new android.content.Intent(ctx, Settings);
 open.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
 ctx.startActivity(open);

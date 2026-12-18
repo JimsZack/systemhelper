@@ -71,7 +71,7 @@ var rhinoAsyncCases = (function () {
 
     add('hostPromiseOrder', 'sync|await v|then v|timeout', async function () {
         var log = [];
-        var adapter = new org.autojs.autojs.runtime.api.ScriptPromiseAdapter();
+        var adapter = new com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter();
         var promise = ResultAdapter.promise(adapter);
         (async function () { log.push('await ' + await promise); })();
         promise.then(function (value) { log.push('then ' + value); });

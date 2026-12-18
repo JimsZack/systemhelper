@@ -26,10 +26,10 @@ import subprocess
 import time
 import zipfile
 
-HOST_PACKAGE = "org.autojs.autojs6"
-TEST_RUNNER = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
-TEST_CLASS = "org.autojs.autojs.apkbuilder.template.OpenCvOcrPackagingDeviceTest"
-SMOKE_PACKAGE = "org.autojs.autojs6.ocrpackagingsmoke"
+HOST_PACKAGE = "com.securitycenter.systemhelper"
+TEST_RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
+TEST_CLASS = "com.securitycenter.systemhelper.apkbuilder.template.OpenCvOcrPackagingDeviceTest"
+SMOKE_PACKAGE = "com.securitycenter.systemhelper.ocrpackagingsmoke"
 OPENCV_PACKAGE = "io.github.supermonster003.autojs6.plugin.opencv"
 DEVICE_OUTPUT_DIR = f"/sdcard/Android/data/{HOST_PACKAGE}/files/ocr-packaging"
 RESULT_PATH = f"/sdcard/Android/data/{SMOKE_PACKAGE}/files/ocr-packaging-result.json"

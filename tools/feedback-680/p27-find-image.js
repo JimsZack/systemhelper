@@ -50,7 +50,7 @@
     var image = null, template = null;
     started = java.lang.System.currentTimeMillis();
     try {
-        image = org.autojs.autojs.core.image.ImageWrapper.ofBitmap(bitmap);
+        image = com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(bitmap);
         template = images.clip(image, X, Y, TW, TH);
         var point = images.findImage(image, template, { threshold: 0.9 });
         var cost = java.lang.System.currentTimeMillis() - started;

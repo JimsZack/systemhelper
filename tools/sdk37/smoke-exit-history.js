@@ -4,7 +4,7 @@ const config = __SDK37_EXIT_HISTORY_CONFIG__;
 const app = context.getApplicationContext();
 const output = new java.io.File(context.getFilesDir(), "sdk37-exit-" + config.caseId + ".json");
 const commandFile = new java.io.File(context.getFilesDir(), "sdk37-exit-" + config.caseId + ".command");
-const R = Packages.org.autojs.autojs6.R;
+const R = Packages.com.securitycenter.systemhelper.R;
 const receipt = { caseId: config.caseId, pid: android.os.Process.myPid(), target: context.getApplicationInfo().targetSdkVersion,
     ready: false, events: [], commands: [], errors: [] };
 let current = null, interval = null, lastCommand = 0;
@@ -37,7 +37,7 @@ const lifecycle = new android.app.Application.ActivityLifecycleCallbacks({
 });
 function execute(command) {
     let value = { id: command.id, action: command.action };
-    if (command.action === "settings") open("org.autojs.autojs.ui.settings.PreferencesActivity");
+    if (command.action === "settings") open("com.securitycenter.systemhelper.ui.settings.PreferencesActivity");
     else if (command.action === "scroll-entry") {
         const fragment = current.getSupportFragmentManager().findFragmentById(R.id.fragment_preferences);
         const pref = fragment.findPreference("process_exit_history");
@@ -49,7 +49,7 @@ function execute(command) {
         current.findViewById(R.id.copy).performClick();
         value.clipboard = String(current.getSystemService(android.content.Context.CLIPBOARD_SERVICE).getPrimaryClip().getItemAt(0).getText());
     } else if (command.action === "recreate") current.recreate();
-    else if (command.action === "crash-report") open("org.autojs.autojs.ui.error.CrashReportActivity", true);
+    else if (command.action === "crash-report") open("com.securitycenter.systemhelper.ui.error.CrashReportActivity", true);
     else if (command.action === "self-exit") {
         receipt.selfExitRequested = { pid: android.os.Process.myPid(), time: Date.now() };
         save();

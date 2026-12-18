@@ -219,7 +219,7 @@
 # 在宿主仓库 (或隔离克隆) 根目录, 测试源码放回 app/src/test/java/org/autojs/autojs/rhino/debug/
 CP="spike-build;libs/org-mozilla-rhino-2_0_0-SNAPSHOT.jar;<junit-4.12.jar>;<hamcrest-core-1.3.jar>"
 javac -encoding UTF-8 -d spike-build -cp "$CP" app/src/test/java/org/autojs/autojs/rhino/debug/DebugCallbackSpikeTest.java
-java -cp "$CP" org.junit.runner.JUnitCore org.autojs.autojs.rhino.debug.DebugCallbackSpikeTest
+java -cp "$CP" org.junit.runner.JUnitCore com.securitycenter.systemhelper.rhino.debug.DebugCallbackSpikeTest
 ```
 
 - 在 Windows 的 Git Bash 下要先 `export MSYS_NO_PATHCONV=1`, 类路径用绝对路径, 否则会报 `NoClassDefFoundError: org/hamcrest/SelfDescribing`.

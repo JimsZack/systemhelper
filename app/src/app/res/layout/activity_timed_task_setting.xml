@@ -13,7 +13,7 @@
         android:fitsSystemWindows="true"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
@@ -61,7 +61,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content">
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/daily_task_radio"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -86,7 +86,7 @@
 
                         </com.github.aakira.expandablelayout.ExpandableRelativeLayout>
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/disposable_task_radio"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -114,7 +114,7 @@
                                 android:paddingTop="6dp"
                                 android:paddingBottom="6dp">
 
-                                <org.autojs.autojs.theme.widget.ThemeColorImageViewCompat
+                                <com.securitycenter.systemhelper.theme.widget.ThemeColorImageViewCompat
                                     android:layout_width="24dp"
                                     android:layout_height="24dp"
                                     android:layout_gravity="center_vertical"
@@ -143,7 +143,7 @@
                                 android:orientation="horizontal"
                                 android:paddingTop="6dp">
 
-                                <org.autojs.autojs.theme.widget.ThemeColorImageViewCompat
+                                <com.securitycenter.systemhelper.theme.widget.ThemeColorImageViewCompat
                                     android:id="@+id/disposable_task_date_icon"
                                     android:layout_width="24dp"
                                     android:layout_height="24dp"
@@ -164,7 +164,7 @@
 
                         </com.github.aakira.expandablelayout.ExpandableRelativeLayout>
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/countdown_task_radio"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -188,7 +188,7 @@
                                 android:paddingTop="6dp"
                                 android:paddingBottom="6dp">
 
-                                <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                                <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                     android:id="@+id/countdown_task_hours_container"
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
@@ -205,9 +205,9 @@
                                         android:selectAllOnFocus="true"
                                         android:text="0" />
 
-                                </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                                </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                                <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                                <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                     android:id="@+id/countdown_task_minutes_container"
                                     android:layout_width="0dp"
                                     android:layout_height="wrap_content"
@@ -225,13 +225,13 @@
                                         android:selectAllOnFocus="true"
                                         android:text="1" />
 
-                                </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                                </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                             </LinearLayout>
 
                         </com.github.aakira.expandablelayout.ExpandableRelativeLayout>
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/weekly_task_radio"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -266,26 +266,26 @@
                                     android:orientation="horizontal"
                                     android:weightSum="4">
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
                                         android:text="@string/text_day1"
                                         tools:ignore="TooDeepLayout" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
                                         android:text="@string/text_day2" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
                                         android:text="@string/text_day3" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
@@ -299,19 +299,19 @@
                                     android:orientation="horizontal"
                                     android:weightSum="4">
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
                                         android:text="@string/text_day5" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
                                         android:text="@string/text_day6" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                         android:layout_width="0dp"
                                         android:layout_height="wrap_content"
                                         android:layout_weight="1"
@@ -323,7 +323,7 @@
 
                         </com.github.aakira.expandablelayout.ExpandableRelativeLayout>
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/monthly_task_radio"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -361,7 +361,7 @@
                                     android:paddingTop="6dp"
                                     android:paddingBottom="6dp">
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorImageViewCompat
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorImageViewCompat
                                         android:layout_width="24dp"
                                         android:layout_height="24dp"
                                         android:layout_gravity="center_vertical"
@@ -383,7 +383,7 @@
 
                         </com.github.aakira.expandablelayout.ExpandableRelativeLayout>
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/yearly_task_radio"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -421,7 +421,7 @@
                                     android:paddingTop="6dp"
                                     android:paddingBottom="6dp">
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorImageViewCompat
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorImageViewCompat
                                         android:layout_width="24dp"
                                         android:layout_height="24dp"
                                         android:layout_gravity="center_vertical"
@@ -443,7 +443,7 @@
 
                         </com.github.aakira.expandablelayout.ExpandableRelativeLayout>
 
-                        <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                        <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                             android:id="@+id/run_on_broadcast"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -471,7 +471,7 @@
                                     android:layout_height="wrap_content"
                                     android:orientation="vertical">
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_startup"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -480,7 +480,7 @@
                                         android:text="@string/text_run_on_startup"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_boot"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -489,7 +489,7 @@
                                         android:text="@string/text_run_on_boot"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_screen_on"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -498,7 +498,7 @@
                                         android:text="@string/text_run_on_screen_on"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_screen_off"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -507,7 +507,7 @@
                                         android:text="@string/text_run_on_screen_off"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_screen_unlock"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -516,7 +516,7 @@
                                         android:text="@string/text_run_on_screen_unlock"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_battery_change"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -525,7 +525,7 @@
                                         android:text="@string/text_run_on_battery_change"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_power_connect"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -534,7 +534,7 @@
                                         android:text="@string/text_run_on_power_connect"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_power_disconnect"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -543,7 +543,7 @@
                                         android:text="@string/text_run_on_power_disconnect"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_conn_change"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -552,7 +552,7 @@
                                         android:text="@string/text_run_on_conn_change"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_package_install"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -561,7 +561,7 @@
                                         android:text="@string/text_run_on_package_install"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_package_uninstall"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -570,7 +570,7 @@
                                         android:text="@string/text_run_on_package_uninstall"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_package_update"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -579,7 +579,7 @@
                                         android:text="@string/text_run_on_package_update"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_headset_plug"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -588,7 +588,7 @@
                                         android:text="@string/text_run_on_headset_plug"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_config_change"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -597,7 +597,7 @@
                                         android:text="@string/text_run_on_config_change"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_time_tick"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -606,7 +606,7 @@
                                         android:text="@string/text_run_on_time_tick"
                                         tools:ignore="RtlSymmetry" />
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_mail_arrived"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -621,7 +621,7 @@
                                         android:layout_marginStart="36dp"
                                         android:orientation="vertical">
 
-                                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                                        <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                             android:layout_width="match_parent"
                                             android:layout_height="wrap_content"
                                             android:layout_marginTop="6dp"
@@ -638,9 +638,9 @@
                                                 android:inputType="none"
                                                 android:maxLines="1" />
 
-                                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                                        </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                                        <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                             android:layout_width="match_parent"
                                             android:layout_height="wrap_content"
                                             android:layout_marginTop="6dp"
@@ -654,9 +654,9 @@
                                                 android:inputType="textEmailAddress|textMultiLine"
                                                 android:maxLines="3" />
 
-                                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                                        </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                                        <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                             android:layout_width="match_parent"
                                             android:layout_height="wrap_content"
                                             android:layout_marginTop="6dp"
@@ -670,7 +670,7 @@
                                                 android:inputType="text|textMultiLine"
                                                 android:maxLines="3" />
 
-                                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                                        </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                                         <TextView
                                             android:layout_width="match_parent"
@@ -681,7 +681,7 @@
 
                                     </LinearLayout>
 
-                                    <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                                    <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                         android:id="@+id/run_on_custom_broadcast"
                                         android:layout_width="match_parent"
                                         android:layout_height="wrap_content"
@@ -692,7 +692,7 @@
 
                                 </RadioGroup>
 
-                                <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                                <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                     android:layout_width="match_parent"
                                     android:layout_height="wrap_content"
                                     android:layout_marginStart="36dp"
@@ -707,7 +707,7 @@
                                         android:maxLines="2"
                                         android:text="@string/text_broadcast_action_prefix" />
 
-                                </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                                </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                             </LinearLayout>
 
@@ -738,7 +738,7 @@
                             android:layout_height="wrap_content"
                             android:orientation="vertical">
 
-                            <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                 android:id="@+id/repeat_end_forever"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -746,7 +746,7 @@
                                 android:text="@string/text_repeat_forever"
                                 tools:ignore="RtlSymmetry" />
 
-                            <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                 android:id="@+id/repeat_end_until_date"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -766,7 +766,7 @@
                                 android:paddingTop="6dp"
                                 android:paddingBottom="6dp">
 
-                                <org.autojs.autojs.theme.widget.ThemeColorImageViewCompat
+                                <com.securitycenter.systemhelper.theme.widget.ThemeColorImageViewCompat
                                     android:layout_width="24dp"
                                     android:layout_height="24dp"
                                     android:layout_gravity="center_vertical"
@@ -784,7 +784,7 @@
 
                             </LinearLayout>
 
-                            <org.autojs.autojs.theme.widget.ThemeColorRadioButton
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorRadioButton
                                 android:id="@+id/repeat_end_count"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -793,7 +793,7 @@
                                 android:text="@string/text_repeat_for_number_of_events"
                                 tools:ignore="RtlSymmetry" />
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                 android:id="@+id/repeat_count_container"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -810,7 +810,7 @@
                                     android:maxLines="1"
                                     android:text="1" />
 
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                         </RadioGroup>
 

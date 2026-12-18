@@ -15,7 +15,7 @@ import org.autojs.plugin.ai.provider.api.AiTargetControlId
 import org.autojs.plugin.ai.provider.api.AiTargetInfo
 
 object FakeAiProviderFixture {
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
     const val PROVIDER_ID = "fake.local"
     const val PROVIDER_VERSION_NAME = "1.0.0"
     const val PROVIDER_VERSION_CODE = 1L

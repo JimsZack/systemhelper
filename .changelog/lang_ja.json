@@ -1,5 +1,51 @@
 {
   "$data": {
+    "v6.9.2": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.2",
+      "feature": [
+        "継承していた Android ロボットのアイコンを,SystemHelper 独自の盾とプラス記号のアイコンに置き換えました."
+      ],
+      "improvement": [
+        "翻訳版 README で上流マニュアルと別途保守される VSCode 拡張機能を区別し,Plugin Center の一覧が外部パッケージを指すことを説明し,SystemHelper のビルド手順を追加しました.",
+        "バージョン付きプロトコルのスナップショットを docs/upstream-protocol/ に移し,出典とライセンス表記を保持しました."
+      ],
+      "dependency": [
+        "新しい外部依存関係はありません."
+      ]
+    },
+    "v6.9.1": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.1",
+      "feature": [
+        "Plugin Center の設定に File Inspector の組み込みソースを選ぶスイッチを追加. デフォルトではオフ; 有効にすると SystemHelper に同梱された実装を使い, 無効にするとスタンドアロンプラグインへのフォールバックを維持."
+      ],
+      "improvement": [
+        "File Inspector はユーザーが選択した content URI のみを読み取り専用で扱い, 上限付きストリーミングで読み取る. ソースは MPL-2.0 の下で統合し, 上流の出所と通知を NOTICE に保持."
+      ],
+      "dependency": [
+        "組み込み統合ではプラグイン APK と上流のバイナリ AAR を同梱せず, ホストで検証済みのプロジェクト API を使用."
+      ]
+    },
+    "v6.9.0": {
+      "released_date": "2026/12/10",
+      "released_hint": "SystemHelper 6.9.0",
+      "hint": [
+        "SystemHelper 6.9.0 は独自のアプリ識別子で AutoJs6 6.8.1 のソースを引き継ぎます."
+      ],
+      "feature": [
+        "Plugin Center の設定に APK Builder Template の組み込みソースを使うスイッチを追加しました. 既定ではオフです; オンにすると SystemHelper に同梱された実装を使い, オフの場合は独立プラグインを引き続き使います."
+      ],
+      "fix": [
+        "ホストのリリース APK に組み込みテンプレートと既定の署名キーストアを一緒に格納し, CI で両方のアセットを検証します."
+      ],
+      "improvement": [
+        "APK Builder の実装をホストと独立プラグインプロジェクトで共有します; ソース一覧にインデックスの出所と各項目のレビュー状態を記録します."
+      ],
+      "dependency": [
+        "組み込み APK Builder の利用にダウンロードしたプラグイン APK や新しい外部 Maven 依存関係は不要です."
+      ]
+    },
     "v6.8.1": {
       "released_date": "2026/12/05",
       "released_hint": "最終バージョン, プロジェクトはメンテナンス終了",

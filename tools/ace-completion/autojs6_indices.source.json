@@ -729,8 +729,8 @@
         {
           "name": "fileProviderAuthority",
           "kind": "variable",
-          "doc": "fileProviderAuthority: 'org.autojs.autojs6.fileprovider' | string;",
-          "signature": "fileProviderAuthority: 'org.autojs.autojs6.fileprovider' | string;"
+          "doc": "fileProviderAuthority: 'com.securitycenter.systemhelper.fileprovider' | string;",
+          "signature": "fileProviderAuthority: 'com.securitycenter.systemhelper.fileprovider' | string;"
         },
         {
           "name": "intent",
@@ -791,8 +791,8 @@
         {
           "name": "getAppByAlias",
           "kind": "function",
-          "doc": "getAppByAlias(alias: App.Alias | string): org.autojs.autojs.util.App | null;",
-          "signature": "getAppByAlias(alias: App.Alias | string): org.autojs.autojs.util.App | null;"
+          "doc": "getAppByAlias(alias: App.Alias | string): com.securitycenter.systemhelper.util.App | null;",
+          "signature": "getAppByAlias(alias: App.Alias | string): com.securitycenter.systemhelper.util.App | null;"
         },
         {
           "name": "getInstalledApps",
@@ -1036,8 +1036,8 @@
         {
           "name": "R",
           "kind": "variable",
-          "doc": "R: typeof org.autojs.autojs6.R;",
-          "signature": "R: typeof org.autojs.autojs6.R;"
+          "doc": "R: typeof com.securitycenter.systemhelper.R;",
+          "signature": "R: typeof com.securitycenter.systemhelper.R;"
         },
         {
           "name": "rotation",
@@ -1078,8 +1078,8 @@
         {
           "name": "getRootMode",
           "kind": "function",
-          "doc": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;",
-          "signature": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;"
+          "doc": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;",
+          "signature": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;"
         },
         {
           "name": "isRootAvailable",
@@ -1132,8 +1132,8 @@
         {
           "name": "themeColor",
           "kind": "variable",
-          "doc": "themeColor: org.autojs.autojs.theme.ThemeColor;",
-          "signature": "themeColor: org.autojs.autojs.theme.ThemeColor;"
+          "doc": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;",
+          "signature": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;"
         },
         {
           "name": "requestHandlers",
@@ -1613,8 +1613,8 @@
         {
           "name": "service",
           "kind": "variable",
-          "doc": "service: org.autojs.autojs.core.accessibility.AccessibilityService | null;",
-          "signature": "service: org.autojs.autojs.core.accessibility.AccessibilityService | null;"
+          "doc": "service: com.securitycenter.systemhelper.core.accessibility.AccessibilityService | null;",
+          "signature": "service: com.securitycenter.systemhelper.core.accessibility.AccessibilityService | null;"
         },
         {
           "name": "services",
@@ -2025,8 +2025,8 @@
         {
           "name": "R",
           "kind": "variable",
-          "doc": "R: typeof org.autojs.autojs6.R;",
-          "signature": "R: typeof org.autojs.autojs6.R;"
+          "doc": "R: typeof com.securitycenter.systemhelper.R;",
+          "signature": "R: typeof com.securitycenter.systemhelper.R;"
         },
         {
           "name": "rotation",
@@ -2067,8 +2067,8 @@
         {
           "name": "getRootMode",
           "kind": "function",
-          "doc": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;",
-          "signature": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;"
+          "doc": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;",
+          "signature": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;"
         },
         {
           "name": "isRootAvailable",
@@ -2121,8 +2121,8 @@
         {
           "name": "themeColor",
           "kind": "variable",
-          "doc": "themeColor: org.autojs.autojs.theme.ThemeColor;",
-          "signature": "themeColor: org.autojs.autojs.theme.ThemeColor;"
+          "doc": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;",
+          "signature": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;"
         },
         {
           "name": "requestHandlers",
@@ -2645,11 +2645,11 @@
         {
           "name": "waitForNotification",
           "kind": "function",
-          "doc": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): org.autojs.autojs.core.notification.Notification;",
-          "signature": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): org.autojs.autojs.core.notification.Notification;",
+          "doc": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): com.securitycenter.systemhelper.core.notification.Notification;",
+          "signature": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): com.securitycenter.systemhelper.core.notification.Notification;",
           "signatures": [
-            "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): org.autojs.autojs.core.notification.Notification;",
-            "waitForNotification(timeout: number): org.autojs.autojs.core.notification.Notification;"
+            "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): com.securitycenter.systemhelper.core.notification.Notification;",
+            "waitForNotification(timeout: number): com.securitycenter.systemhelper.core.notification.Notification;"
           ]
         }
       ]
@@ -3966,26 +3966,26 @@
         {
           "name": "web",
           "kind": "variable",
-          "doc": "web: typeof org.autojs.autojs.core.image.ColorTable.Web;",
-          "signature": "web: typeof org.autojs.autojs.core.image.ColorTable.Web;"
+          "doc": "web: typeof com.securitycenter.systemhelper.core.image.ColorTable.Web;",
+          "signature": "web: typeof com.securitycenter.systemhelper.core.image.ColorTable.Web;"
         },
         {
           "name": "css",
           "kind": "variable",
-          "doc": "css: typeof org.autojs.autojs.core.image.ColorTable.Css;",
-          "signature": "css: typeof org.autojs.autojs.core.image.ColorTable.Css;"
+          "doc": "css: typeof com.securitycenter.systemhelper.core.image.ColorTable.Css;",
+          "signature": "css: typeof com.securitycenter.systemhelper.core.image.ColorTable.Css;"
         },
         {
           "name": "material",
           "kind": "variable",
-          "doc": "material: typeof org.autojs.autojs.core.image.ColorTable.Material;",
-          "signature": "material: typeof org.autojs.autojs.core.image.ColorTable.Material;"
+          "doc": "material: typeof com.securitycenter.systemhelper.core.image.ColorTable.Material;",
+          "signature": "material: typeof com.securitycenter.systemhelper.core.image.ColorTable.Material;"
         },
         {
           "name": "android",
           "kind": "variable",
-          "doc": "android: typeof org.autojs.autojs.core.image.ColorTable.Android;",
-          "signature": "android: typeof org.autojs.autojs.core.image.ColorTable.Android;"
+          "doc": "android: typeof com.securitycenter.systemhelper.core.image.ColorTable.Android;",
+          "signature": "android: typeof com.securitycenter.systemhelper.core.image.ColorTable.Android;"
         },
         {
           "name": "all",
@@ -3996,8 +3996,8 @@
         {
           "name": "themeColor",
           "kind": "variable",
-          "doc": "themeColor: org.autojs.autojs.theme.ThemeColor;",
-          "signature": "themeColor: org.autojs.autojs.theme.ThemeColor;"
+          "doc": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;",
+          "signature": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;"
         },
         {
           "name": "theme",
@@ -8505,8 +8505,8 @@
         {
           "name": "build",
           "kind": "function",
-          "doc": "build(options?: Console.BuildOptions): org.autojs.autojs.core.console.ConsoleImpl.Configurator;",
-          "signature": "build(options?: Console.BuildOptions): org.autojs.autojs.core.console.ConsoleImpl.Configurator;"
+          "doc": "build(options?: Console.BuildOptions): com.securitycenter.systemhelper.core.console.ConsoleImpl.Configurator;",
+          "signature": "build(options?: Console.BuildOptions): com.securitycenter.systemhelper.core.console.ConsoleImpl.Configurator;"
         },
         {
           "name": "setSize",
@@ -9781,20 +9781,20 @@
         {
           "name": "brands",
           "kind": "variable",
-          "doc": "brands: org.autojs.autojs.util.RomUtils.Brand;",
-          "signature": "brands: org.autojs.autojs.util.RomUtils.Brand;"
+          "doc": "brands: com.securitycenter.systemhelper.util.RomUtils.Brand;",
+          "signature": "brands: com.securitycenter.systemhelper.util.RomUtils.Brand;"
         },
         {
           "name": "manufacturers",
           "kind": "variable",
-          "doc": "manufacturers: org.autojs.autojs.runtime.api.Device.Manufacturers;",
-          "signature": "manufacturers: org.autojs.autojs.runtime.api.Device.Manufacturers;"
+          "doc": "manufacturers: com.securitycenter.systemhelper.runtime.api.Device.Manufacturers;",
+          "signature": "manufacturers: com.securitycenter.systemhelper.runtime.api.Device.Manufacturers;"
         },
         {
           "name": "roms",
           "kind": "variable",
-          "doc": "roms: org.autojs.autojs.util.RomUtils;",
-          "signature": "roms: org.autojs.autojs.util.RomUtils;"
+          "doc": "roms: com.securitycenter.systemhelper.util.RomUtils;",
+          "signature": "roms: com.securitycenter.systemhelper.util.RomUtils;"
         },
         {
           "name": "ensureReadPhoneStatePermission",
@@ -10401,20 +10401,20 @@
         {
           "name": "getEngines",
           "kind": "function",
-          "doc": "getEngines(): java.util.Set<org.autojs.autojs.engine.ScriptEngine<org.autojs.autojs.script.ScriptSource>>;",
-          "signature": "getEngines(): java.util.Set<org.autojs.autojs.engine.ScriptEngine<org.autojs.autojs.script.ScriptSource>>;"
+          "doc": "getEngines(): java.util.Set<com.securitycenter.systemhelper.engine.ScriptEngine<com.securitycenter.systemhelper.script.ScriptSource>>;",
+          "signature": "getEngines(): java.util.Set<com.securitycenter.systemhelper.engine.ScriptEngine<com.securitycenter.systemhelper.script.ScriptSource>>;"
         },
         {
           "name": "myEngine",
           "kind": "function",
-          "doc": "myEngine(): org.autojs.autojs.engine.RhinoJavaScriptEngine;",
-          "signature": "myEngine(): org.autojs.autojs.engine.RhinoJavaScriptEngine;"
+          "doc": "myEngine(): com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;",
+          "signature": "myEngine(): com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;"
         },
         {
           "name": "all",
           "kind": "function",
-          "doc": "all(): org.autojs.autojs.engine.ScriptEngine<any>[];",
-          "signature": "all(): org.autojs.autojs.engine.ScriptEngine<any>[];"
+          "doc": "all(): com.securitycenter.systemhelper.engine.ScriptEngine<any>[];",
+          "signature": "all(): com.securitycenter.systemhelper.engine.ScriptEngine<any>[];"
         },
         {
           "name": "stopAll",
@@ -10431,20 +10431,20 @@
         {
           "name": "execScript",
           "kind": "function",
-          "doc": "execScript(name: string, script: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;",
-          "signature": "execScript(name: string, script: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;"
+          "doc": "execScript(name: string, script: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;",
+          "signature": "execScript(name: string, script: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;"
         },
         {
           "name": "execScriptFile",
           "kind": "function",
-          "doc": "execScriptFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;",
-          "signature": "execScriptFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;"
+          "doc": "execScriptFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;",
+          "signature": "execScriptFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;"
         },
         {
           "name": "execAutoFile",
           "kind": "function",
-          "doc": "execAutoFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;",
-          "signature": "execAutoFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;"
+          "doc": "execAutoFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;",
+          "signature": "execAutoFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;"
         }
       ]
     },
@@ -10634,8 +10634,8 @@
         {
           "name": "getTimer",
           "kind": "function",
-          "doc": "getTimer(): org.autojs.autojs.core.looper.Timer;",
-          "signature": "getTimer(): org.autojs.autojs.core.looper.Timer;"
+          "doc": "getTimer(): com.securitycenter.systemhelper.core.looper.Timer;",
+          "signature": "getTimer(): com.securitycenter.systemhelper.core.looper.Timer;"
         },
         {
           "name": "listenerCount",
@@ -10706,8 +10706,8 @@
         {
           "name": "broadcast",
           "kind": "variable",
-          "doc": "broadcast: org.autojs.autojs.core.broadcast.BroadcastEmitter;",
-          "signature": "broadcast: org.autojs.autojs.core.broadcast.BroadcastEmitter;"
+          "doc": "broadcast: com.securitycenter.systemhelper.core.broadcast.BroadcastEmitter;",
+          "signature": "broadcast: com.securitycenter.systemhelper.core.broadcast.BroadcastEmitter;"
         },
         {
           "name": "emitter",
@@ -10717,7 +10717,7 @@
           "signatures": [
             "emitter(): EventEmitter$;",
             "emitter(thread: java.lang.Thread): EventEmitter$;",
-            "emitter(thread: org.autojs.autojs.core.looper.MainThreadProxy): EventEmitter$;"
+            "emitter(thread: com.securitycenter.systemhelper.core.looper.MainThreadProxy): EventEmitter$;"
           ]
         },
         {
@@ -10759,74 +10759,74 @@
         {
           "name": "onceKeyDown",
           "kind": "function",
-          "doc": "onceKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onceKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;"
+          "doc": "onceKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onceKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "onceKeyUp",
           "kind": "function",
-          "doc": "onceKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onceKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;"
+          "doc": "onceKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onceKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "onKeyDown",
           "kind": "function",
-          "doc": "onKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;"
+          "doc": "onKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onKeyDown(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "onKeyUp",
           "kind": "function",
-          "doc": "onKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): org.autojs.autojs.runtime.api.Events;"
+          "doc": "onKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onKeyUp(keyName: Keys.Name, listener: (event: android.view.KeyEvent) => void): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "onNotification",
           "kind": "function",
-          "doc": "onNotification(listener: (notification: org.autojs.autojs.core.notification.Notification) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onNotification(listener: (notification: org.autojs.autojs.core.notification.Notification) => void): org.autojs.autojs.runtime.api.Events;",
+          "doc": "onNotification(listener: (notification: com.securitycenter.systemhelper.core.notification.Notification) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onNotification(listener: (notification: com.securitycenter.systemhelper.core.notification.Notification) => void): com.securitycenter.systemhelper.runtime.api.Events;",
           "signatures": [
-            "onNotification(listener: (notification: org.autojs.autojs.core.notification.Notification) => void): org.autojs.autojs.runtime.api.Events;",
-            "onNotification(notification: org.autojs.autojs.core.notification.Notification): void;"
+            "onNotification(listener: (notification: com.securitycenter.systemhelper.core.notification.Notification) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+            "onNotification(notification: com.securitycenter.systemhelper.core.notification.Notification): void;"
           ]
         },
         {
           "name": "onToast",
           "kind": "function",
-          "doc": "onToast(listener: (toast: org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver.Toast) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onToast(listener: (toast: org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver.Toast) => void): org.autojs.autojs.runtime.api.Events;",
+          "doc": "onToast(listener: (toast: com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver.Toast) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onToast(listener: (toast: com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver.Toast) => void): com.securitycenter.systemhelper.runtime.api.Events;",
           "signatures": [
-            "onToast(listener: (toast: org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver.Toast) => void): org.autojs.autojs.runtime.api.Events;",
-            "onToast(toast: org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver.Toast): void;"
+            "onToast(listener: (toast: com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver.Toast) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+            "onToast(toast: com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver.Toast): void;"
           ]
         },
         {
           "name": "onTouch",
           "kind": "function",
-          "doc": "onTouch(listener: (point: android.graphics.Point) => void): org.autojs.autojs.runtime.api.Events;",
-          "signature": "onTouch(listener: (point: android.graphics.Point) => void): org.autojs.autojs.runtime.api.Events;",
+          "doc": "onTouch(listener: (point: android.graphics.Point) => void): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "onTouch(listener: (point: android.graphics.Point) => void): com.securitycenter.systemhelper.runtime.api.Events;",
           "signatures": [
-            "onTouch(listener: (point: android.graphics.Point) => void): org.autojs.autojs.runtime.api.Events;",
+            "onTouch(listener: (point: android.graphics.Point) => void): com.securitycenter.systemhelper.runtime.api.Events;",
             "onTouch(x: number, y: number): void;"
           ]
         },
         {
           "name": "removeAllKeyDownListeners",
           "kind": "function",
-          "doc": "removeAllKeyDownListeners(keyName: Keys.Name): org.autojs.autojs.runtime.api.Events;",
-          "signature": "removeAllKeyDownListeners(keyName: Keys.Name): org.autojs.autojs.runtime.api.Events;"
+          "doc": "removeAllKeyDownListeners(keyName: Keys.Name): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "removeAllKeyDownListeners(keyName: Keys.Name): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "removeAllKeyUpListeners",
           "kind": "function",
-          "doc": "removeAllKeyUpListeners(keyName: Keys.Name): org.autojs.autojs.runtime.api.Events;",
-          "signature": "removeAllKeyUpListeners(keyName: Keys.Name): org.autojs.autojs.runtime.api.Events;"
+          "doc": "removeAllKeyUpListeners(keyName: Keys.Name): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "removeAllKeyUpListeners(keyName: Keys.Name): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "removeAllTouchListeners",
           "kind": "function",
-          "doc": "removeAllTouchListeners(): org.autojs.autojs.runtime.api.Events;",
-          "signature": "removeAllTouchListeners(): org.autojs.autojs.runtime.api.Events;"
+          "doc": "removeAllTouchListeners(): com.securitycenter.systemhelper.runtime.api.Events;",
+          "signature": "removeAllTouchListeners(): com.securitycenter.systemhelper.runtime.api.Events;"
         },
         {
           "name": "setKeyInterceptionEnabled",
@@ -10970,8 +10970,8 @@
         {
           "name": "listDir",
           "kind": "function",
-          "doc": "listDir(path: string, filter?: org.autojs.autojs.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];",
-          "signature": "listDir(path: string, filter?: org.autojs.autojs.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];"
+          "doc": "listDir(path: string, filter?: com.securitycenter.systemhelper.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];",
+          "signature": "listDir(path: string, filter?: com.securitycenter.systemhelper.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];"
         },
         {
           "name": "move",
@@ -10982,11 +10982,11 @@
         {
           "name": "open",
           "kind": "function",
-          "doc": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PReadableTextFile;",
-          "signature": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PReadableTextFile;",
+          "doc": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PReadableTextFile;",
+          "signature": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PReadableTextFile;",
           "signatures": [
-            "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PReadableTextFile;",
-            "open(path: string, mode: 'w' | 'a', encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PWritableTextFile;"
+            "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PReadableTextFile;",
+            "open(path: string, mode: 'w' | 'a', encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PWritableTextFile;"
           ]
         },
         {
@@ -11201,14 +11201,14 @@
         {
           "name": "window",
           "kind": "function",
-          "doc": "window(layout: string | XML): org.autojs.autojs.runtime.api.Floaty.JsResizableWindow;",
-          "signature": "window(layout: string | XML): org.autojs.autojs.runtime.api.Floaty.JsResizableWindow;"
+          "doc": "window(layout: string | XML): com.securitycenter.systemhelper.runtime.api.Floaty.JsResizableWindow;",
+          "signature": "window(layout: string | XML): com.securitycenter.systemhelper.runtime.api.Floaty.JsResizableWindow;"
         },
         {
           "name": "rawWindow",
           "kind": "function",
-          "doc": "rawWindow(layout: string | XML): org.autojs.autojs.runtime.api.Floaty.JsRawWindow;",
-          "signature": "rawWindow(layout: string | XML): org.autojs.autojs.runtime.api.Floaty.JsRawWindow;"
+          "doc": "rawWindow(layout: string | XML): com.securitycenter.systemhelper.runtime.api.Floaty.JsRawWindow;",
+          "signature": "rawWindow(layout: string | XML): com.securitycenter.systemhelper.runtime.api.Floaty.JsRawWindow;"
         },
         {
           "name": "hasPermission",
@@ -11622,11 +11622,11 @@
         {
           "name": "waitForNotification",
           "kind": "function",
-          "doc": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): Flow<org.autojs.autojs.core.notification.Notification>;",
-          "signature": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): Flow<org.autojs.autojs.core.notification.Notification>;",
+          "doc": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): Flow<com.securitycenter.systemhelper.core.notification.Notification>;",
+          "signature": "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): Flow<com.securitycenter.systemhelper.core.notification.Notification>;",
           "signatures": [
-            "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): Flow<org.autojs.autojs.core.notification.Notification>;",
-            "waitForNotification(timeout: number): Flow<org.autojs.autojs.core.notification.Notification>;"
+            "waitForNotification(filter?: Automator.NotificationFilter | null, timeout?: number): Flow<com.securitycenter.systemhelper.core.notification.Notification>;",
+            "waitForNotification(timeout: number): Flow<com.securitycenter.systemhelper.core.notification.Notification>;"
           ]
         }
       ]
@@ -12267,31 +12267,31 @@
         {
           "name": "ofBitmap",
           "kind": "function",
-          "doc": "ofBitmap(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
-          "signature": "ofBitmap(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
+          "doc": "ofBitmap(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
+          "signature": "ofBitmap(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
           "signatures": [
-            "ofBitmap(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
+            "ofBitmap(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
             "ofBitmap(bitmap: android.graphics.Bitmap): ImageWrapper;"
           ]
         },
         {
           "name": "ofImage",
           "kind": "function",
-          "doc": "ofImage(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
-          "signature": "ofImage(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
+          "doc": "ofImage(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
+          "signature": "ofImage(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
           "signatures": [
-            "ofImage(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
+            "ofImage(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
             "ofImage(image: android.media.Image): ImageWrapper;"
           ]
         },
         {
           "name": "ofMat",
           "kind": "function",
-          "doc": "ofMat(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
-          "signature": "ofMat(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
+          "doc": "ofMat(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
+          "signature": "ofMat(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
           "signatures": [
-            "ofMat(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
-            "ofMat(mat: org.autojs.autojs.core.opencv.Mat): ImageWrapper;",
+            "ofMat(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
+            "ofMat(mat: com.securitycenter.systemhelper.core.opencv.Mat): ImageWrapper;",
             "ofMat(mat: org.opencv.core.Mat): ImageWrapper;"
           ]
         }
@@ -12442,8 +12442,8 @@
         {
           "name": "imread",
           "kind": "function",
-          "doc": "imread(path: string): org.autojs.autojs.core.opencv.Mat;",
-          "signature": "imread(path: string): org.autojs.autojs.core.opencv.Mat;"
+          "doc": "imread(path: string): com.securitycenter.systemhelper.core.opencv.Mat;",
+          "signature": "imread(path: string): com.securitycenter.systemhelper.core.opencv.Mat;"
         },
         {
           "name": "copy",
@@ -12602,8 +12602,8 @@
         {
           "name": "matToImage",
           "kind": "function",
-          "doc": "matToImage(mat: org.autojs.autojs.core.opencv.Mat | org.opencv.core.Mat): ImageWrapper;",
-          "signature": "matToImage(mat: org.autojs.autojs.core.opencv.Mat | org.opencv.core.Mat): ImageWrapper;"
+          "doc": "matToImage(mat: com.securitycenter.systemhelper.core.opencv.Mat | org.opencv.core.Mat): ImageWrapper;",
+          "signature": "matToImage(mat: com.securitycenter.systemhelper.core.opencv.Mat | org.opencv.core.Mat): ImageWrapper;"
         },
         {
           "name": "medianBlur",
@@ -12648,8 +12648,8 @@
         {
           "name": "getScreenCaptureOptions",
           "kind": "function",
-          "doc": "getScreenCaptureOptions(): org.autojs.autojs.core.image.capture.ScreenCapturer.Options | null;",
-          "signature": "getScreenCaptureOptions(): org.autojs.autojs.core.image.capture.ScreenCapturer.Options | null;"
+          "doc": "getScreenCaptureOptions(): com.securitycenter.systemhelper.core.image.capture.ScreenCapturer.Options | null;",
+          "signature": "getScreenCaptureOptions(): com.securitycenter.systemhelper.core.image.capture.ScreenCapturer.Options | null;"
         },
         {
           "name": "resize",
@@ -12840,8 +12840,8 @@
             "on(eventName: string, listener: any): Internal.Images;",
             "on(eventName: \"key\" | \"key_down\" | \"key_up\", listener: (keyCode: number, event: android.view.KeyEvent) => void): Internal.Images;",
             "on(eventName: \"touch\", listener: (point: android.graphics.Point) => void): Internal.Images;",
-            "on(eventName: \"notification\", listener: (notification: org.autojs.autojs.core.notification.Notification) => void): Internal.Images;",
-            "on(eventName: \"toast\", listener: (toast: org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver.Toast) => void): Internal.Images;",
+            "on(eventName: \"notification\", listener: (notification: com.securitycenter.systemhelper.core.notification.Notification) => void): Internal.Images;",
+            "on(eventName: \"toast\", listener: (toast: com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver.Toast) => void): Internal.Images;",
             "on(eventName: \"gesture\", listener: (gestureString: string) => void): Internal.Images;",
             "on(eventName: \"exit\", listener: () => void): Internal.Images;",
             "on(eventName: \"accuracy_change\", listener: (accuracy: number) => void): Internal.Images;",
@@ -12857,8 +12857,8 @@
             "once(eventName: string, listener: any): Internal.Images;",
             "once(eventName: \"key\" | \"key_down\" | \"key_up\", listener: (keyCode: number, event: android.view.KeyEvent) => void): Internal.Images;",
             "once(eventName: \"touch\", listener: (point: android.graphics.Point) => void): Internal.Images;",
-            "once(eventName: \"notification\", listener: (notification: org.autojs.autojs.core.notification.Notification) => void): Internal.Images;",
-            "once(eventName: \"toast\", listener: (toast: org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver.Toast) => void): Internal.Images;",
+            "once(eventName: \"notification\", listener: (notification: com.securitycenter.systemhelper.core.notification.Notification) => void): Internal.Images;",
+            "once(eventName: \"toast\", listener: (toast: com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver.Toast) => void): Internal.Images;",
             "once(eventName: \"gesture\", listener: (gestureString: string) => void): Internal.Images;",
             "once(eventName: \"exit\", listener: () => void): Internal.Images;"
           ]
@@ -12937,31 +12937,31 @@
         {
           "name": "ofBitmap",
           "kind": "function",
-          "doc": "ofBitmap(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
-          "signature": "ofBitmap(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
+          "doc": "ofBitmap(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
+          "signature": "ofBitmap(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
           "signatures": [
-            "ofBitmap(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
+            "ofBitmap(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, bitmap: android.graphics.Bitmap): ImageWrapper;",
             "ofBitmap(bitmap: android.graphics.Bitmap): ImageWrapper;"
           ]
         },
         {
           "name": "ofImage",
           "kind": "function",
-          "doc": "ofImage(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
-          "signature": "ofImage(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
+          "doc": "ofImage(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
+          "signature": "ofImage(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
           "signatures": [
-            "ofImage(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
+            "ofImage(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, image: android.media.Image): ImageWrapper;",
             "ofImage(image: android.media.Image): ImageWrapper;"
           ]
         },
         {
           "name": "ofMat",
           "kind": "function",
-          "doc": "ofMat(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
-          "signature": "ofMat(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
+          "doc": "ofMat(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
+          "signature": "ofMat(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
           "signatures": [
-            "ofMat(scriptRuntime: org.autojs.autojs.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
-            "ofMat(mat: org.autojs.autojs.core.opencv.Mat): ImageWrapper;",
+            "ofMat(scriptRuntime: com.securitycenter.systemhelper.runtime.ScriptRuntime, mat: org.opencv.core.Mat): ImageWrapper;",
+            "ofMat(mat: com.securitycenter.systemhelper.core.opencv.Mat): ImageWrapper;",
             "ofMat(mat: org.opencv.core.Mat): ImageWrapper;"
           ]
         }
@@ -35351,32 +35351,32 @@
         {
           "name": "images",
           "kind": "variable",
-          "doc": "images: org.autojs.autojs.runtime.api.Images;",
-          "signature": "images: org.autojs.autojs.runtime.api.Images;"
+          "doc": "images: com.securitycenter.systemhelper.runtime.api.Images;",
+          "signature": "images: com.securitycenter.systemhelper.runtime.api.Images;"
         },
         {
           "name": "rootShell",
           "kind": "variable",
-          "doc": "rootShell: org.autojs.autojs.runtime.api.AbstractShell;",
-          "signature": "rootShell: org.autojs.autojs.runtime.api.AbstractShell;"
+          "doc": "rootShell: com.securitycenter.systemhelper.runtime.api.AbstractShell;",
+          "signature": "rootShell: com.securitycenter.systemhelper.runtime.api.AbstractShell;"
         },
         {
           "name": "screenMetrics",
           "kind": "variable",
-          "doc": "screenMetrics: org.autojs.autojs.runtime.api.ScreenMetrics;",
-          "signature": "screenMetrics: org.autojs.autojs.runtime.api.ScreenMetrics;"
+          "doc": "screenMetrics: com.securitycenter.systemhelper.runtime.api.ScreenMetrics;",
+          "signature": "screenMetrics: com.securitycenter.systemhelper.runtime.api.ScreenMetrics;"
         },
         {
           "name": "topLevelScope",
           "kind": "variable",
-          "doc": "topLevelScope: org.autojs.autojs.rhino.TopLevelScope;",
-          "signature": "topLevelScope: org.autojs.autojs.rhino.TopLevelScope;"
+          "doc": "topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope;",
+          "signature": "topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope;"
         },
         {
           "name": "createContinuation",
           "kind": "function",
-          "doc": "createContinuation(scope?: org.mozilla.javascript.Scriptable): org.autojs.autojs.rhino.continuation.Continuation;",
-          "signature": "createContinuation(scope?: org.mozilla.javascript.Scriptable): org.autojs.autojs.rhino.continuation.Continuation;"
+          "doc": "createContinuation(scope?: org.mozilla.javascript.Scriptable): com.securitycenter.systemhelper.rhino.continuation.Continuation;",
+          "signature": "createContinuation(scope?: org.mozilla.javascript.Scriptable): com.securitycenter.systemhelper.rhino.continuation.Continuation;"
         },
         {
           "name": "exit",
@@ -35397,8 +35397,8 @@
         {
           "name": "getImages",
           "kind": "function",
-          "doc": "getImages(): org.autojs.autojs.runtime.api.Images;",
-          "signature": "getImages(): org.autojs.autojs.runtime.api.Images;"
+          "doc": "getImages(): com.securitycenter.systemhelper.runtime.api.Images;",
+          "signature": "getImages(): com.securitycenter.systemhelper.runtime.api.Images;"
         },
         {
           "name": "isStopped",
@@ -35471,14 +35471,14 @@
         {
           "name": "setTopLevelScope",
           "kind": "function",
-          "doc": "setTopLevelScope(topLevelScope: org.autojs.autojs.rhino.TopLevelScope): void;",
-          "signature": "setTopLevelScope(topLevelScope: org.autojs.autojs.rhino.TopLevelScope): void;"
+          "doc": "setTopLevelScope(topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope): void;",
+          "signature": "setTopLevelScope(topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope): void;"
         },
         {
           "name": "shell",
           "kind": "function",
-          "doc": "shell(cmd: string, root: number): org.autojs.autojs.runtime.api.AbstractShell.Result;",
-          "signature": "shell(cmd: string, root: number): org.autojs.autojs.runtime.api.AbstractShell.Result;"
+          "doc": "shell(cmd: string, root: number): com.securitycenter.systemhelper.runtime.api.AbstractShell.Result;",
+          "signature": "shell(cmd: string, root: number): com.securitycenter.systemhelper.runtime.api.AbstractShell.Result;"
         },
         {
           "name": "sleep",
@@ -35819,8 +35819,8 @@
         {
           "name": "delay",
           "kind": "variable",
-          "doc": "delay: org.autojs.autojs.runtime.api.Sensors.Delay;",
-          "signature": "delay: org.autojs.autojs.runtime.api.Sensors.Delay;"
+          "doc": "delay: com.securitycenter.systemhelper.runtime.api.Sensors.Delay;",
+          "signature": "delay: com.securitycenter.systemhelper.runtime.api.Sensors.Delay;"
         },
         {
           "name": "addListener",
@@ -35861,8 +35861,8 @@
         {
           "name": "getTimer",
           "kind": "function",
-          "doc": "getTimer(): org.autojs.autojs.core.looper.Timer;",
-          "signature": "getTimer(): org.autojs.autojs.core.looper.Timer;"
+          "doc": "getTimer(): com.securitycenter.systemhelper.core.looper.Timer;",
+          "signature": "getTimer(): com.securitycenter.systemhelper.core.looper.Timer;"
         },
         {
           "name": "listenerCount",
@@ -36015,8 +36015,8 @@
         {
           "name": "kill",
           "kind": "function",
-          "doc": "kill(app: org.autojs.autojs.util.App | string): boolean;",
-          "signature": "kill(app: org.autojs.autojs.util.App | string): boolean;"
+          "doc": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;",
+          "signature": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;"
         },
         {
           "name": "currentPackage",
@@ -36110,8 +36110,8 @@
         {
           "name": "kill",
           "kind": "function",
-          "doc": "kill(app: org.autojs.autojs.util.App | string): boolean;",
-          "signature": "kill(app: org.autojs.autojs.util.App | string): boolean;"
+          "doc": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;",
+          "signature": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;"
         },
         {
           "name": "currentPackage",
@@ -37112,8 +37112,8 @@
         {
           "name": "start",
           "kind": "function",
-          "doc": "start(runnable: java.lang.Runnable | Func): org.autojs.autojs.runtime.api.Threads.Companion.TimerThread | undefined;",
-          "signature": "start(runnable: java.lang.Runnable | Func): org.autojs.autojs.runtime.api.Threads.Companion.TimerThread | undefined;"
+          "doc": "start(runnable: java.lang.Runnable | Func): com.securitycenter.systemhelper.runtime.api.Threads.Companion.TimerThread | undefined;",
+          "signature": "start(runnable: java.lang.Runnable | Func): com.securitycenter.systemhelper.runtime.api.Threads.Companion.TimerThread | undefined;"
         },
         {
           "name": "pool",
@@ -37148,8 +37148,8 @@
         {
           "name": "interrupt",
           "kind": "function",
-          "doc": "interrupt(thread: org.autojs.autojs.core.looper.TimerThread | any): void;",
-          "signature": "interrupt(thread: org.autojs.autojs.core.looper.TimerThread | any): void;"
+          "doc": "interrupt(thread: com.securitycenter.systemhelper.core.looper.TimerThread | any): void;",
+          "signature": "interrupt(thread: com.securitycenter.systemhelper.core.looper.TimerThread | any): void;"
         }
       ]
     },
@@ -37207,26 +37207,26 @@
         {
           "name": "addDailyTask",
           "kind": "function",
-          "doc": "addDailyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;",
-          "signature": "addDailyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;"
+          "doc": "addDailyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;",
+          "signature": "addDailyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;"
         },
         {
           "name": "addWeeklyTask",
           "kind": "function",
-          "doc": "addWeeklyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;",
-          "signature": "addWeeklyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;"
+          "doc": "addWeeklyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;",
+          "signature": "addWeeklyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;"
         },
         {
           "name": "addDisposableTask",
           "kind": "function",
-          "doc": "addDisposableTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;",
-          "signature": "addDisposableTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;"
+          "doc": "addDisposableTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;",
+          "signature": "addDisposableTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;"
         },
         {
           "name": "addIntentTask",
           "kind": "function",
-          "doc": "addIntentTask<TResult = org.autojs.autojs.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;",
-          "signature": "addIntentTask<TResult = org.autojs.autojs.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;"
+          "doc": "addIntentTask<TResult = com.securitycenter.systemhelper.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;",
+          "signature": "addIntentTask<TResult = com.securitycenter.systemhelper.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;"
         },
         {
           "name": "getTimedTask",
@@ -37504,8 +37504,8 @@
         {
           "name": "layoutInflater",
           "kind": "variable",
-          "doc": "layoutInflater: org.autojs.autojs.core.ui.inflater.DynamicLayoutInflater;",
-          "signature": "layoutInflater: org.autojs.autojs.core.ui.inflater.DynamicLayoutInflater;"
+          "doc": "layoutInflater: com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater;",
+          "signature": "layoutInflater: com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater;"
         },
         {
           "name": "bindingContext",
@@ -37516,8 +37516,8 @@
         {
           "name": "R",
           "kind": "variable",
-          "doc": "R: org.autojs.autojs6.R;",
-          "signature": "R: org.autojs.autojs6.R;"
+          "doc": "R: com.securitycenter.systemhelper.R;",
+          "signature": "R: com.securitycenter.systemhelper.R;"
         },
         {
           "name": "Widget",
@@ -38962,20 +38962,20 @@
         {
           "name": "newInjectableWebView",
           "kind": "function",
-          "doc": "newInjectableWebView(context?: android.content.Context | string, url?: string): org.autojs.autojs.core.web.InjectableWebView;",
-          "signature": "newInjectableWebView(context?: android.content.Context | string, url?: string): org.autojs.autojs.core.web.InjectableWebView;"
+          "doc": "newInjectableWebView(context?: android.content.Context | string, url?: string): com.securitycenter.systemhelper.core.web.InjectableWebView;",
+          "signature": "newInjectableWebView(context?: android.content.Context | string, url?: string): com.securitycenter.systemhelper.core.web.InjectableWebView;"
         },
         {
           "name": "newInjectableWebClient",
           "kind": "function",
-          "doc": "newInjectableWebClient(): org.autojs.autojs.core.web.InjectableWebClient;",
-          "signature": "newInjectableWebClient(): org.autojs.autojs.core.web.InjectableWebClient;"
+          "doc": "newInjectableWebClient(): com.securitycenter.systemhelper.core.web.InjectableWebClient;",
+          "signature": "newInjectableWebClient(): com.securitycenter.systemhelper.core.web.InjectableWebClient;"
         },
         {
           "name": "newWebSocket",
           "kind": "function",
-          "doc": "newWebSocket(url: string, options?: Web.NewWebSocketOptions): org.autojs.autojs.core.web.WebSocket;",
-          "signature": "newWebSocket(url: string, options?: Web.NewWebSocketOptions): org.autojs.autojs.core.web.WebSocket;"
+          "doc": "newWebSocket(url: string, options?: Web.NewWebSocketOptions): com.securitycenter.systemhelper.core.web.WebSocket;",
+          "signature": "newWebSocket(url: string, options?: Web.NewWebSocketOptions): com.securitycenter.systemhelper.core.web.WebSocket;"
         }
       ]
     },

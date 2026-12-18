@@ -12,12 +12,12 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $testPackage = "$hostPackage.test"
 $providerComponent = "$providerPackage/$providerPackage.provider.YoloProviderService"
 $runner = "androidx.test.runner.AndroidJUnitRunner"
-$testClass = "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR2AndroidTest"
+$testClass = "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR2AndroidTest"
 $testMethod = "productionHostUsesRemoteBinderOwnsPfdAndReopensAfterIdempotentClose"
 $protectedQv710 = "QV710AF65F"
 $fixturePrivateDirectory = "files/yolo-r2-fixture"

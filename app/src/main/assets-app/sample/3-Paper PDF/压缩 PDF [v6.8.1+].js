@@ -1,7 +1,7 @@
 /**
  * 压缩 PDF [v6.8.1+]
  *
- * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用. 本样例需要 AutoJs6 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上:
+ * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用. 本样例需要 SystemHelper 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上:
  * 插件为 1.0.x 时 pdf.compress 失败于 UNSUPPORTED, 本样例给出提示后结束.
  * pdf.compress 减小 PDF 的体积, 主要依靠降低图片的分辨率: 有效分辨率高于 imageDpi 的图片缩小后以 JPEG (质量 imageQuality) 重新编码,
  * 重新编码后不比原图小时保留原图; 另外压缩未压缩的数据流, 丢弃不再引用的对象, 并以对象流写出 (objectStreams, 默认 true).

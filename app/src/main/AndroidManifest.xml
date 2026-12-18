@@ -44,8 +44,8 @@
     <uses-permission android:name="android.permission.QUERY_ADVANCED_PROTECTION_MODE" />
 
     <queries>
-        <package android:name="org.autojs.autojs6" />
-        <provider android:authorities="org.autojs.autojs6.agent.runtime" />
+        <package android:name="com.securitycenter.systemhelper" />
+        <provider android:authorities="com.securitycenter.systemhelper.agent.runtime" />
         <!-- Apps with a launcher entry stay visible to app.launch / launchApp / getPackageName in packaged apps without QUERY_ALL_PACKAGES (feedback-680 P16.2). -->
         <!-- zh-CN: 打包应用不勾 QUERY_ALL_PACKAGES 时, app.launch / launchApp / getPackageName 也能看到有桌面入口的应用 (feedback-680 P16.2). -->
         <intent>
@@ -396,7 +396,7 @@
     <!-- https://stackoverflow.com/questions/27396892/what-are-advantages-of-setting-largeheap-to-true -->
     <!-- However, "largeHeap" may be helpful for prevent LeakCanary from OOM when analyzing detected memory leaks. -->
     <application
-        android:name="org.autojs.autojs.App"
+        android:name="com.securitycenter.systemhelper.App"
         android:allowBackup="false"
         android:hardwareAccelerated="true"
         android:icon="${icon}"
@@ -467,7 +467,7 @@
 
 
         <activity
-            android:name="org.autojs.autojs.ui.error.CrashReportActivity"
+            android:name="com.securitycenter.systemhelper.ui.error.CrashReportActivity"
             android:process=":crash_report"
             android:exported="false"
             android:launchMode="singleTask"
@@ -475,7 +475,7 @@
             android:excludeFromRecents="true" />
 
         <activity
-            android:name="org.autojs.autojs.ui.error.ErrorDialogActivity"
+            android:name="com.securitycenter.systemhelper.ui.error.ErrorDialogActivity"
             android:theme="@style/AppTheme.Transparent"
             android:exported="false" />
 
@@ -496,10 +496,10 @@
 
 
 
-        <service android:name="org.autojs.autojs.ui.enhancedfloaty.FloatyService" />
+        <service android:name="com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService" />
 
         <service
-            android:name="org.autojs.autojs.external.foreground.AppForegroundService"
+            android:name="com.securitycenter.systemhelper.external.foreground.AppForegroundService"
             android:foregroundServiceType="specialUse">
 
             <property
@@ -508,58 +508,58 @@
         </service>
 
         <service
-            android:name="org.autojs.autojs.core.media.ScriptMusicService"
+            android:name="com.securitycenter.systemhelper.core.media.ScriptMusicService"
             android:exported="false"
             android:foregroundServiceType="mediaPlayback" />
 
         <service
-            android:name="org.autojs.autojs.engine.NodeBridgeEngineDispatchService"
+            android:name="com.securitycenter.systemhelper.engine.NodeBridgeEngineDispatchService"
             android:exported="false" />
 
         <service
-            android:name="org.autojs.autojs.engine.NodeBridgeRhinoExecutionService"
+            android:name="com.securitycenter.systemhelper.engine.NodeBridgeRhinoExecutionService"
             android:exported="false" />
 
         <service
-            android:name="org.autojs.autojs.engine.NodeBridgeUiDispatchService"
+            android:name="com.securitycenter.systemhelper.engine.NodeBridgeUiDispatchService"
             android:exported="false" />
 
         <service
-            android:name="org.autojs.autojs.engine.NodeAudioRecordingService"
+            android:name="com.securitycenter.systemhelper.engine.NodeAudioRecordingService"
             android:exported="false"
             android:foregroundServiceType="microphone" />
 
         <service
-            android:name="org.autojs.autojs.engine.RuntimeWebMediaService"
+            android:name="com.securitycenter.systemhelper.engine.RuntimeWebMediaService"
             android:exported="false"
             android:foregroundServiceType="camera|microphone" />
 
         <activity
-            android:name="org.autojs.autojs.engine.RuntimeComposeActivity"
+            android:name="com.securitycenter.systemhelper.engine.RuntimeComposeActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@style/ScriptTheme" />
 
         <activity
-            android:name="org.autojs.autojs.engine.RuntimeInteropActivity"
+            android:name="com.securitycenter.systemhelper.engine.RuntimeInteropActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@style/ScriptTheme" />
 
         <activity
-            android:name="org.autojs.autojs.engine.RuntimeWebActionActivity"
+            android:name="com.securitycenter.systemhelper.engine.RuntimeWebActionActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@style/ScriptTheme.Transparent" />
 
         <activity
-            android:name="org.autojs.autojs.engine.NodeBridgeUiActivity"
+            android:name="com.securitycenter.systemhelper.engine.NodeBridgeUiActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@style/AppTheme" />
 
         <activity
-            android:name="org.autojs.autojs.engine.NodeDialogActivity"
+            android:name="com.securitycenter.systemhelper.engine.NodeDialogActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
@@ -568,7 +568,7 @@
 
 
         <receiver
-            android:name="org.autojs.autojs.external.receiver.StaticBroadcastReceiver"
+            android:name="com.securitycenter.systemhelper.external.receiver.StaticBroadcastReceiver"
             android:exported="false">
 
             <intent-filter>
@@ -618,7 +618,7 @@
 
 
         <service
-            android:name="org.autojs.autojs.core.notification.NotificationListenerService"
+            android:name="com.securitycenter.systemhelper.core.notification.NotificationListenerService"
             android:exported="false"
             android:label="@string/app_name"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
@@ -629,7 +629,7 @@
         </service>
 
         <receiver
-            android:name="org.autojs.autojs.timing.TaskReceiver"
+            android:name="com.securitycenter.systemhelper.timing.TaskReceiver"
             android:exported="false">
 
             <intent-filter>
@@ -640,7 +640,7 @@
 
 
         <!--<receiver-->
-        <!--        android:name="org.autojs.autojs.ui.main.drawer.DrawerFragment.BatteryChangedReceiver"-->
+        <!--        android:name="com.securitycenter.systemhelper.ui.main.drawer.DrawerFragment.BatteryChangedReceiver"-->
         <!--        android:exported="true">-->
         <!--    <intent-filter>-->
         <!--        <action android:name="android.intent.action.ACTION_BATTERY_CHANGED" />-->
@@ -650,13 +650,13 @@
         <!--</receiver>-->
 
         <receiver
-            android:name="org.autojs.autojs.timing.TimedTaskAlarmReceiver"
+            android:name="com.securitycenter.systemhelper.timing.TimedTaskAlarmReceiver"
             android:exported="false" />
 
 
 
         <receiver
-            android:name="org.autojs.autojs.timing.BootCompletedReceiver"
+            android:name="com.securitycenter.systemhelper.timing.BootCompletedReceiver"
             android:enabled="true"
             android:exported="true">
 
@@ -667,7 +667,7 @@
         </receiver>
 
         <receiver
-            android:name="org.autojs.autojs.inrt.InrtBootCompletedReceiver"
+            android:name="com.securitycenter.systemhelper.inrt.InrtBootCompletedReceiver"
             android:enabled="true"
             android:exported="true">
 
@@ -679,7 +679,7 @@
         </receiver>
 
         <receiver
-            android:name="org.autojs.autojs.inrt.InrtPackageReplacedReceiver"
+            android:name="com.securitycenter.systemhelper.inrt.InrtPackageReplacedReceiver"
             android:exported="false">
 
             <intent-filter>
@@ -704,26 +704,27 @@
         <!-- Keep the running script and its view tree when split-screen changes size classes. -->
         <!-- zh-CN: 分屏改变窗口尺寸类别时, 保留正在运行的脚本及其视图树. -->
         <activity
-            android:name="org.autojs.autojs.execution.ScriptExecuteActivity"
+            android:name="com.securitycenter.systemhelper.execution.ScriptExecuteActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout|locale"
             android:theme="@style/ScriptTheme" />
 
         <activity
-            android:name="org.autojs.autojs.core.permission.PermissionRequestActivity"
+            android:name="com.securitycenter.systemhelper.core.permission.PermissionRequestActivity"
             android:excludeFromRecents="true"
-            android:taskAffinity="org.autojs.autojs.core.permission.PermissionRequestActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.core.permission.PermissionRequestActivity"
             android:theme="@style/ScriptTheme.Transparent" />
 
         <activity
-            android:name="org.autojs.autojs.core.activity.StartForResultActivity"
+            android:name="com.securitycenter.systemhelper.core.activity.StartForResultActivity"
             android:excludeFromRecents="true"
-            android:taskAffinity="org.autojs.autojs.core.activity.StartForResultActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.core.activity.StartForResultActivity"
             android:theme="@style/ScriptTheme.Transparent" />
 
         <service
-            android:name="org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+            android:name="com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
-            android:exported="true">
+            android:exported="true"
+            android:isAccessibilityTool="true">
 
             <intent-filter>
                 <action android:name="android.accessibilityservice.AccessibilityService" />
@@ -735,7 +736,7 @@
         </service>
 
         <service
-            android:name="org.autojs.autojs.core.image.capture.ScreenCapturerForegroundService"
+            android:name="com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService"
             android:foregroundServiceType="mediaProjection" />
 
         <service
@@ -751,7 +752,7 @@
         <service android:name="org.eclipse.paho.android.service.MqttService" />
 
         <activity
-            android:name="org.autojs.autojs.inrt.SplashActivity"
+            android:name="com.securitycenter.systemhelper.inrt.SplashActivity"
             android:exported="true"
             android:theme="@style/AppTheme.Splash">
 
@@ -766,12 +767,12 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.inrt.LogActivity"
+            android:name="com.securitycenter.systemhelper.inrt.LogActivity"
             android:exported="true"
             android:theme="@style/AppTheme.NoActionBarInrt" />
 
         <activity
-            android:name="org.autojs.autojs.inrt.SettingsActivity"
+            android:name="com.securitycenter.systemhelper.inrt.SettingsActivity"
             android:exported="true"
             android:theme="@style/AppTheme.NoActionBarInrt" />
 
@@ -789,7 +790,7 @@
             android:value="true" />
 
         <provider
-            android:name="org.autojs.autojs.deviceid.DeviceIdProvider"
+            android:name="com.securitycenter.systemhelper.manager.deviceid.DeviceIdProvider"
             android:authorities="${applicationId}.deviceid.provider"
             android:exported="true" />
     </application>

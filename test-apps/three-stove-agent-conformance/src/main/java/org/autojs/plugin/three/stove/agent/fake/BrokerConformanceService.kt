@@ -109,7 +109,7 @@ class BrokerConformanceService : Service() {
             val completion = IHostCapabilityCallback.Stub.asInterface(completionBinder)
             require(identityMode in setOf("missing", "wrong-type", "foreign"))
             val request = Intent(ThreeStoveAgentActions.ACTION_ATTACH_REQUEST).setPackage(HOST)
-                .setComponent(ComponentName(HOST, "org.autojs.autojs.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver"))
+                .setComponent(ComponentName(HOST, "com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver"))
                 // Neither a claimed package nor a well-formed config is identity evidence.
                 .putExtra("packageName", ThreeStoveAgentIds.DEFAULT_PACKAGE_NAME)
                 .putExtra(ThreeStoveAgentContract.KEY_LINK_CONFIG_JSON, "{\"scriptRoots\":[]}")
@@ -131,5 +131,5 @@ class BrokerConformanceService : Service() {
     override fun onBind(intent: Intent): IBinder = binder
     override fun onDestroy() { fakeAgent.close(); worker.shutdownNow(); super.onDestroy() }
 
-    companion object { private const val HOST = "org.autojs.autojs6" }
+    companion object { private     const val HOST = "com.securitycenter.systemhelper" }
 }

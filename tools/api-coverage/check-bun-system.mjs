@@ -33,7 +33,7 @@ async function client(capabilities, calls = []) {
     if (url.endsWith('/info')) return Response.json({ok: true, bridgeVersion: 1, capabilities, limits: {}});
     const request = JSON.parse(init.body);
     calls.push([url.slice(url.lastIndexOf('/') + 1), request]);
-    if (request.action === 'identity') return Response.json({ok: true, capability: 'app.control', result: {value: {packageName: 'org.autojs.autojs6', versionName: '6.8.0', versionCode: 5935}}});
+    if (request.action === 'identity') return Response.json({ok: true, capability: 'app.control', result: {value: {packageName: 'com.securitycenter.systemhelper', versionName: '6.8.0', versionCode: 5935}}});
     throw Error(`Coverage inspection must not call the host: ${url} ${init.body}`);
   }});
 }
@@ -107,7 +107,7 @@ assert(!Object.keys(host.global).includes('install') && /\binstall\(target\?: ob
 
 // Method tables: client == host white list, every route a real host route; notice / powerManager are the host's second
 // modules of their grants; the family's grants are host grants with plugin center switches.
-const engineDir = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engineDir = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const systemBridge = engineDir('RuntimeSystemBridge.kt'), protocol = engineDir('NodeBridgeProtocol.kt'), bridge = engineDir('BunAutomationBridge.kt');
 const names = text => [...text.matchAll(/"(\w+)"/g)].map(match => match[1]).sort();
 const routes = key => names(systemBridge.match(new RegExp(`\\n\\s+${key} to setOf\\(([\\s\\S]*?)\\),?\\n`))[1]);
@@ -120,7 +120,7 @@ for (const [capability, key] of [['engines.control', 'engines'], ['plugintools.c
 }
 assert(/Grants\.ENGINES_CONTROL to NodeBridgeModules\.enginesMethods/.test(bridge) && /Grants\.PLUGIN_TOOLS_CONTROL to NodeBridgeModules\.pluginToolsMethods/.test(bridge), 'engines / plugin tools white lists');
 assert(/NOTIFICATIONS_POST to mapOf\(RuntimeSystemBridge\.NOTICE/.test(bridge) && /DEVICE_CONTROL to mapOf\(RuntimeSystemBridge\.POWER_MANAGER/.test(bridge), 'notice / powerManager second modules');
-const grantsFile = read(resolve(root, 'app/src/main/java/org/autojs/autojs/core/plugin/bun/BunHostCapabilityGrants.kt'));
+const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
 const strings = read(resolve(root, 'app/src/main/res/values/strings_bun_system.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];

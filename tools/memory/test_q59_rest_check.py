@@ -15,7 +15,7 @@ SERVICES = """ACTIVITY MANAGER SERVICES (dumpsys activity services)
     intent={act=org.autojs.plugin.explorer.action cmp=io.github.supermonster003.autojs6.plugin.archivemanager/.ExplorerActionService}
     * IntentBindRecord{f63d9d1 CREATE}:
       requested=true received=true hasBound=true doRebind=false
-      * Client AppBindRecord{d1a2737 ProcessRecord{67801dc 2450:org.autojs.autojs6/u0a778}}
+      * Client AppBindRecord{d1a2737 ProcessRecord{67801dc 2450:com.securitycenter.systemhelper/u0a778}}
         Per-process Connections:
           ConnectionRecord{b4e8f3e u0 CR io.github.supermonster003.autojs6.plugin.archivemanager/.ExplorerActionService:@7c213f9}
           ConnectionRecord{6696d96 u0 CR io.github.supermonster003.autojs6.plugin.archivemanager/.ExplorerActionService:@10e94b1}
@@ -28,7 +28,7 @@ SERVICES = """ACTIVITY MANAGER SERVICES (dumpsys activity services)
       ConnectionRecord{77aa001 u0 CR io.github.supermonster003.autojs6.plugin.archivemanager/.ExplorerActionService:@1}
   * ServiceRecord{5e5e5e5 u0 io.github.supermonster003.autojs6.plugin.archivemanager/.ArchiveSessionService}
     * IntentBindRecord{0f0f0f0 CREATE}:
-      * Client AppBindRecord{0a0a0a0 ProcessRecord{67801dc 2450:org.autojs.autojs6/u0a778}}
+      * Client AppBindRecord{0a0a0a0 ProcessRecord{67801dc 2450:com.securitycenter.systemhelper/u0a778}}
         Per-process Connections:
           ConnectionRecord{c0ffee1 u0 CR io.github.supermonster003.autojs6.plugin.archivemanager/.ArchiveSessionService:@2}
     All Connections:

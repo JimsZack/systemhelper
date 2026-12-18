@@ -349,7 +349,7 @@ assertDocIncludes(
 );
 assertHoverIncludes(
   completer,
-  'app.launch("org.autojs.autojs6");',
+  'app.launch("com.securitycenter.systemhelper");',
   "launch",
   "app.launch",
   "launch(app: App.Preset | App.Alias | App.PackageName): boolean;",

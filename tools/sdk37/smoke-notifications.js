@@ -5,7 +5,7 @@ threads.start(function () {
     const channel = "sdk37-" + config.caseId;
     const baseId = parseInt(config.caseId.substring(0, 7), 16);
     receipt.notificationIds = { standard: baseId, custom: baseId + 1, oversized: baseId + 2, foreground: 191 };
-    const serviceIntent = new android.content.Intent(context, Packages.org.autojs.autojs.external.foreground.AppForegroundService);
+    const serviceIntent = new android.content.Intent(context, Packages.com.securitycenter.systemhelper.external.foreground.AppForegroundService);
     function findActive(id) {
         let found = null;
         for (let n of manager.getActiveNotifications()) if (n.getId() === id) found = n.getNotification();
@@ -19,13 +19,13 @@ threads.start(function () {
     function customViews(size, copies) {
         let bitmap = android.graphics.Bitmap.createBitmap(size, size, android.graphics.Bitmap.Config.ARGB_8888);
         bitmap["eraseColor(int)"](android.graphics.Color.GREEN);
-        let views = new android.widget.RemoteViews(context.getPackageName(), Packages.org.autojs.autojs6.R.layout.widget_script_shortcut);
-        views.removeAllViews(Packages.org.autojs.autojs6.R.id.widget);
+        let views = new android.widget.RemoteViews(context.getPackageName(), Packages.com.securitycenter.systemhelper.R.layout.widget_script_shortcut);
+        views.removeAllViews(Packages.com.securitycenter.systemhelper.R.id.widget);
         for (let i = 0; i < copies; i++) {
-            let child = new android.widget.RemoteViews(context.getPackageName(), Packages.org.autojs.autojs6.R.layout.widget_script_shortcut);
-            child.setImageViewIcon(Packages.org.autojs.autojs6.R.id.icon, android.graphics.drawable.Icon.createWithBitmap(bitmap));
-            child.setTextViewText(Packages.org.autojs.autojs6.R.id.name, "SDK37 " + i);
-            views.addView(Packages.org.autojs.autojs6.R.id.widget, child);
+            let child = new android.widget.RemoteViews(context.getPackageName(), Packages.com.securitycenter.systemhelper.R.layout.widget_script_shortcut);
+            child.setImageViewIcon(Packages.com.securitycenter.systemhelper.R.id.icon, android.graphics.drawable.Icon.createWithBitmap(bitmap));
+            child.setTextViewText(Packages.com.securitycenter.systemhelper.R.id.name, "SDK37 " + i);
+            views.addView(Packages.com.securitycenter.systemhelper.R.id.widget, child);
         }
         return { views: views, bytesPerImage: bitmap.getAllocationByteCount(), copies: copies };
     }

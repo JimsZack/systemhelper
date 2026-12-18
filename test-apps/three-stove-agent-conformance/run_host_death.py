@@ -19,9 +19,9 @@ def main():
     if not args.serial.startswith('emulator-'):
         parser.error('An emulator serial is required; real phones must not be killed')
     adb = [args.adb, '-s', args.serial]
-    host = 'org.autojs.autojs6'
+    host = 'com.securitycenter.systemhelper'
     plugin = 'io.github.supermonster003.autojs6.plugin.three.stove.agent'
-    test = 'org.autojs.autojs.core.plugin.agent.ThreeStoveAgentPluginRoundTripTest'
+    test = 'com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentPluginRoundTripTest'
 
     def command(*parts):
         return subprocess.check_output(adb + list(parts), text=True, encoding='utf-8', errors='replace', timeout=20).strip()

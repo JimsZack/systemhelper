@@ -4,7 +4,7 @@ const config = __SDK37_CONFIGURATION_CONFIG__;
 const application = context.getApplicationContext();
 const output = new java.io.File(context.getFilesDir(), "sdk37-config-" + config.caseId + ".json");
 const commandFile = new java.io.File(context.getFilesDir(), "sdk37-config-" + config.caseId + ".command");
-const R = Packages.org.autojs.autojs6.R;
+const R = Packages.com.securitycenter.systemhelper.R;
 const receipt = { caseId: config.caseId, target: context.getApplicationInfo().targetSdkVersion,
     sdk: android.os.Build.VERSION.SDK_INT, ready: false, events: [], commands: [], errors: [] };
 let current = null, interval = null, lastCommand = 0;
@@ -115,8 +115,8 @@ function launch() {
         engines.execScript("SDK37 configuration " + config.caseId, script);
     } else {
         if (config.route.indexOf("edit-") === 0) {
-            const types = Packages.org.autojs.autojs.ui.edit.editor.engine.EditorEngineType;
-            Packages.org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences.set(config.route === "edit-ace" ? types.ACE : types.NATIVE);
+            const types = Packages.com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEngineType;
+            Packages.com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEnginePreferences.set(config.route === "edit-ace" ? types.ACE : types.NATIVE);
         }
         const intent = new android.content.Intent().setClassName(context.getPackageName(), config.activityClass).addFlags(0x10008000);
         if (config.route.indexOf("edit-") === 0) {

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="summary_bun_accessibility_service_grant">Разрешает запуск, остановку и настройку службы доступности AutoJs6 (режим и флаги); не входит в управление доступностью.</string>
+    <string name="summary_bun_accessibility_service_grant">Разрешает запуск, остановку и настройку службы доступности SystemHelper (режим и флаги); не входит в управление доступностью.</string>
     <string name="summary_bun_barcode_control_grant">Разрешает распознавать штрихкоды и QR-коды на изображениях плагином ML Kit Barcode.</string>
     <string name="summary_bun_events_key_intercept_grant">Разрешает перехватывать клавиши, чтобы они не доходили до других приложений; не входит в наблюдение за нажатиями клавиш.</string>
     <string name="summary_bun_events_touch_grant">Разрешает наблюдать за касаниями экрана через root или Shizuku; не входит в наблюдение за системными событиями.</string>

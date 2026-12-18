@@ -6,9 +6,9 @@
 // 引擎打开示例脚本. 首次运行输出引擎, 选择模式与字号的快照; 带 AJ6_RESTORE 时改为写回快照.
 
 var MARK = 'AJ6SET';
-var sp = org.autojs.autojs.core.pref.Pref.INSTANCE.get();
-var K = org.autojs.autojs.core.pref.keys.EditorKeys;
-var Engines = org.autojs.autojs.ui.edit.editor.engine;
+var sp = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.get();
+var K = com.securitycenter.systemhelper.core.pref.keys.EditorKeys;
+var Engines = com.securitycenter.systemhelper.ui.edit.editor.engine;
 var SIZE = String(K.EDITOR_TEXT_SIZE.getName());
 var NAMES = [String(K.EDITOR_ENGINE.getName()), String(K.EDITOR_ENGINE_SELECTION_MODE.getName()), SIZE];
 
@@ -56,8 +56,8 @@ if (typeof AJ6_RESTORE !== 'undefined') {
     K.EDITOR_TEXT_SIZE.remove(true);
     try {
         var sizes = onMain(function () {
-            var themed = new android.view.ContextThemeWrapper(context, org.autojs.autojs6.R.style.AppTheme);
-            var native = new org.autojs.autojs.ui.edit.editor.CodeEditor(themed);
+            var themed = new android.view.ContextThemeWrapper(context, com.securitycenter.systemhelper.R.style.AppTheme);
+            var native = new com.securitycenter.systemhelper.ui.edit.editor.CodeEditor(themed);
             var sp2px = context.getResources().getDisplayMetrics().scaledDensity;
             return [native.getLastTextSize(), Math.round(native.getCodeEditText().getTextSize() / sp2px)];
         });
@@ -69,7 +69,7 @@ if (typeof AJ6_RESTORE !== 'undefined') {
     Engines.EditorEnginePreferences.set(type);
     var demo = new java.io.File(files.cwd(), 'aj6_editor_demo.js');
     files.write(demo.getPath(), '// AutoJs6 settings check (docs/settings/ROADMAP.md P2.3)\nconsole.log("text size " + 14);\n');
-    org.autojs.autojs.ui.edit.EditActivity.editFile(context, demo.getPath(), true);
+    com.securitycenter.systemhelper.ui.edit.EditActivity.editFile(context, demo.getPath(), true);
     report('opened-' + AJ6_ENGINE, true, 'effective engine ' + Engines.EditorEnginePreferences.get() + ', stored text size ' + sp.getAll().get(SIZE));
 }
 console.log(MARK + ' done');

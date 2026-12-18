@@ -26,7 +26,7 @@ def report(failures=(), baseline=True):
 class ParseReportTest(unittest.TestCase):
 
     def test_the_status_line_of_raw_instrumentation_output_is_read(self):
-        output = ('INSTRUMENTATION_STATUS: class=org.autojs.autojs.core.debug.DebugOffGateDeviceTest\n'
+        output = ('INSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.core.debug.DebugOffGateDeviceTest\n'
                   'INSTRUMENTATION_STATUS: p72_json=' + json.dumps(report()) + '\n'
                   'INSTRUMENTATION_STATUS_CODE: 2\nINSTRUMENTATION_CODE: -1\n')
         self.assertEqual(0, p72_gate.parse_report(output)['hooks']['hookedRuns'])
@@ -72,12 +72,12 @@ class JunitSummaryTest(unittest.TestCase):
 
     def test_counts_and_missing_results(self):
         with tempfile.TemporaryDirectory() as directory:
-            suite = 'org.autojs.autojs.core.debug.DebugResidueTest'
+            suite = 'com.securitycenter.systemhelper.core.debug.DebugResidueTest'
             Path(directory, f'TEST-{suite}.xml').write_text(
                 f'<testsuite name="{suite}" tests="2" skipped="0" failures="1" errors="0" timestamp="2026-11-16T10:00:00"/>',
                 encoding='utf-8')
             self.assertEqual((2, 1, 0, '2026-11-16T10:00:00'), p72_gate.junit_summary(directory, suite))
-            self.assertIsNone(p72_gate.junit_summary(directory, 'org.autojs.autojs.memory.StaticReferenceGuardTest'))
+            self.assertIsNone(p72_gate.junit_summary(directory, 'com.securitycenter.systemhelper.memory.StaticReferenceGuardTest'))
             items = dict((name, ok) for name, ok, _ in p72_gate.run_jvm(directory))
             self.assertEqual({'jvm DebugResidueTest': False, 'jvm StaticReferenceGuardTest': False}, items)
 

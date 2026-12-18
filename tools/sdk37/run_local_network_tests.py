@@ -38,7 +38,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--adb", default=os.environ.get("ADB", "adb"))
     parser.add_argument("--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6", choices=["org.autojs.autojs6", "org.autojs.autojs6.inrt"])
+    parser.add_argument("--package", default="com.securitycenter.systemhelper", choices=["com.securitycenter.systemhelper", "com.securitycenter.systemhelper.inrt"])
     parser.add_argument("--expect", required=True, choices=["granted", "denied"])
     parser.add_argument("--suite", default="transports", choices=["transports", *UI_SUITES])
     parser.add_argument("--host", default="10.0.2.2", type=ipaddress.IPv4Address,
@@ -64,7 +64,7 @@ def main():
     if not re.search(r"(?:pkgFlags|flags)=\[[^\]]*DEBUGGABLE", package):
         raise RuntimeError("Install the matching debuggable target and instrumentation APKs first")
     methods = TRANSPORTS if args.suite == "transports" else UI_SUITES[args.suite]
-    classes = ",".join("org.autojs.autojs.permission.LocalNetworkPermissionDeviceTest#" + method for method in methods)
+    classes = ",".join("com.securitycenter.systemhelper.permission.LocalNetworkPermissionDeviceTest#" + method for method in methods)
     command = ["shell", "am", "instrument", "-w", "-r", "-e", "class", classes,
                "-e", "sdk37.lanAllowed", str(args.expect == "granted").lower(),
                "-e", "sdk37.lanHost", str(args.host),

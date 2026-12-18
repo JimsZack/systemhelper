@@ -42,11 +42,11 @@ import sys
 import tempfile
 import time
 
-PACKAGE = "org.autojs.autojs6"
-SERVICE = PACKAGE + "/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+PACKAGE = "com.securitycenter.systemhelper"
+SERVICE = PACKAGE + "/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 TEST_PACKAGE = PACKAGE + ".test"
-FIXTURE_ACTIVITY = TEST_PACKAGE + "/org.autojs.autojs.engine.BunAutomationFixtureActivity"
-RUN_ACTIVITY = PACKAGE + "/org.autojs.autojs.external.open.RunIntentActivity"
+FIXTURE_ACTIVITY = TEST_PACKAGE + "/com.securitycenter.systemhelper.engine.BunAutomationFixtureActivity"
+RUN_ACTIVITY = PACKAGE + "/com.securitycenter.systemhelper.external.open.RunIntentActivity"
 REMOTE_DIR = "/sdcard/Download/issue590"
 RECEIPT_DIR = f"/sdcard/Android/data/{PACKAGE}/files"
 RECLAIM_WORDS = ("未被回收", "not reclaimed")

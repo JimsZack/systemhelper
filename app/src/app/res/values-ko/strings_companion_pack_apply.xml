@@ -15,7 +15,7 @@
     <string name="companion_pack_apply_failed_title">계속할 수 없습니다</string>
     <string name="companion_pack_apply_failure_no_release">공식 인덱스에 이 버전의 패키지가 없습니다</string>
     <string name="companion_pack_apply_failure_no_settings">팩의 설정 아카이브가 없습니다</string>
-    <string name="companion_pack_apply_failure_no_storage">AutoJs6 에 작업 디렉터리 접근 권한이 없습니다 (모든 파일 접근)</string>
+    <string name="companion_pack_apply_failure_no_storage">SystemHelper 에 작업 디렉터리 접근 권한이 없습니다 (모든 파일 접근)</string>
     <string name="companion_pack_apply_file_conflict">같은 이름의 폴더나 파일이 있어 쓸 수 없습니다</string>
     <string name="companion_pack_apply_file_excluded">선택하지 않음</string>
     <string name="companion_pack_apply_file_failure_read">팩의 항목을 읽을 수 없거나 목록과 일치하지 않습니다</string>
@@ -34,7 +34,7 @@
     <string name="companion_pack_apply_files_skip">건너뛰기</string>
     <string name="companion_pack_apply_files_summary">파일 %1$d 개, %2$s, 저장 위치 %3$s</string>
     <string name="companion_pack_apply_files_write">스크립트와 프로젝트 쓰기</string>
-    <string name="companion_pack_apply_host_newer">팩에 현재보다 새로운 AutoJs6 %1$s 이 포함되어 있습니다. 여기서는 설치하지 않으므로 필요하면 AutoJs6 을 따로 업데이트하세요</string>
+    <string name="companion_pack_apply_host_newer">팩에 현재보다 새로운 SystemHelper %1$s 이 포함되어 있습니다. 여기서는 설치하지 않으므로 필요하면 SystemHelper 을 따로 업데이트하세요</string>
     <string name="companion_pack_apply_index_failed">플러그인 인덱스를 가져올 수 없어 (%1$s) 팩의 버전을 유지합니다</string>
     <string name="companion_pack_apply_index_loading" tools:ignore="TypographyEllipsis">플러그인 인덱스를 가져오는 중...</string>
     <string name="companion_pack_apply_install_confirm_no_privilege">3-Setup Installer 에 아직 권한이 없습니다. 시스템 화면에서 %1$d 번 확인해야 합니다</string>
@@ -60,7 +60,7 @@
     <string name="companion_pack_apply_plugin_download_abi">팩의 패키지는 다른 프로세서 (ABI) 용이므로 이 기기에 맞는 %1$s 을(를) 다운로드합니다</string>
     <string name="companion_pack_apply_plugin_download_latest">최신 버전 %1$s 다운로드</string>
     <string name="companion_pack_apply_plugin_excluded">선택하지 않음</string>
-    <string name="companion_pack_apply_plugin_host_version">더 높은 버전의 AutoJs6 이 필요합니다</string>
+    <string name="companion_pack_apply_plugin_host_version">더 높은 버전의 SystemHelper 이 필요합니다</string>
     <string name="companion_pack_apply_plugin_install">%1$s 설치</string>
     <string name="companion_pack_apply_plugin_latest">새 버전 있음: %1$s</string>
     <string name="companion_pack_apply_plugin_min_sdk">더 높은 Android 버전이 필요합니다</string>
@@ -85,7 +85,7 @@
     <string name="companion_pack_apply_result_installed">설치됨</string>
     <string name="companion_pack_apply_result_missing">부여되지 않음</string>
     <string name="companion_pack_apply_result_not_chosen">선택하지 않음</string>
-    <string name="companion_pack_apply_result_not_ready">%1$d 초 안에 플러그인 센터에서 발견되지 않았습니다. 잠시 기다리거나 AutoJs6 을 재시작해야 할 수 있습니다</string>
+    <string name="companion_pack_apply_result_not_ready">%1$d 초 안에 플러그인 센터에서 발견되지 않았습니다. 잠시 기다리거나 SystemHelper 을 재시작해야 할 수 있습니다</string>
     <string name="companion_pack_apply_result_open_a11y">접근성 설정 열기</string>
     <string name="companion_pack_apply_result_open_permissions">권한 마법사 열기</string>
     <string name="companion_pack_apply_result_plugin_installed">%1$s 설치됨</string>
@@ -129,7 +129,7 @@
     <string name="companion_pack_apply_summary_permissions">권한 %1$d 개</string>
     <string name="companion_pack_apply_summary_plugins">설치 %1$d 개, 이미 있음 %2$d 개, 설치 안 함 %3$d 개</string>
     <string name="companion_pack_apply_summary_settings">카테고리 %1$d 개, 플러그인 설정 %2$d 개</string>
-    <string name="companion_pack_apply_tip_adb">또는 컴퓨터에서 adb 로 팩 적용하기 (AutoJs6 Companion CLI)</string>
+    <string name="companion_pack_apply_tip_adb">또는 컴퓨터에서 adb 로 팩 적용하기 (SystemHelper Companion CLI)</string>
     <string name="companion_pack_apply_tip_authorize">3-Setup Installer 에 Shizuku 또는 Root 를 부여하기</string>
     <string name="companion_pack_apply_tip_installer">먼저 3-Setup Installer 를 설치하고 Shizuku 또는 Root 를 부여하기</string>
     <string name="companion_pack_apply_tips_title">확인 없이 설치하려면</string>
@@ -150,10 +150,10 @@
     <string name="companion_pack_failure_incomplete">파일이 불완전합니다. 다운로드 또는 복사가 끝나지 않았을 수 있습니다. 다시 받은 후 시도하세요</string>
     <string name="companion_pack_failure_invalid_manifest">팩의 매니페스트 (pack.json) 가 올바르지 않습니다. 다른 도구로 만들었거나 직접 수정했을 수 있습니다</string>
     <string name="companion_pack_failure_invalid_settings">팩 안의 설정 아카이브를 읽을 수 없습니다</string>
-    <string name="companion_pack_failure_not_a_pack">컴패니언 팩은 AutoJs6 에서 내보낸 .aj6pack 파일입니다. 이 파일은 다른 종류의 파일입니다</string>
+    <string name="companion_pack_failure_not_a_pack">컴패니언 팩은 SystemHelper 에서 내보낸 .aj6pack 파일입니다. 이 파일은 다른 종류의 파일입니다</string>
     <string name="companion_pack_failure_title">이 컴패니언 팩을 열 수 없습니다</string>
     <string name="companion_pack_failure_too_large">팩의 일부가 크기 상한을 넘었습니다</string>
-    <string name="companion_pack_failure_unreadable">이 파일을 읽을 수 없습니다. 이동 또는 삭제되었거나 AutoJs6 에 읽기 권한이 없을 수 있습니다</string>
+    <string name="companion_pack_failure_unreadable">이 파일을 읽을 수 없습니다. 이동 또는 삭제되었거나 SystemHelper 에 읽기 권한이 없을 수 있습니다</string>
     <string name="companion_pack_files_value">파일 %1$d개</string>
     <string name="companion_pack_folder_app">앱 전용 폴더</string>
     <string name="companion_pack_folder_download">다운로드</string>
@@ -163,13 +163,13 @@
     <string name="companion_pack_found_title">컴패니언 팩을 찾았습니다</string>
     <string name="companion_pack_found_welcome">컴패니언 팩을 찾았습니다: %1$s</string>
     <string name="companion_pack_not_a_pack_title">컴패니언 팩이 아닙니다</string>
-    <string name="companion_pack_open_not_a_pack">\"%1$s\" 은(는) 컴패니언 팩이 아닙니다. AutoJs6 는 컴패니언 팩 (.aj6pack) 만 열 수 있습니다</string>
+    <string name="companion_pack_open_not_a_pack">\"%1$s\" 은(는) 컴패니언 팩이 아닙니다. SystemHelper 는 컴패니언 팩 (.aj6pack) 만 열 수 있습니다</string>
     <string name="companion_pack_origin_device">기기</string>
-    <string name="companion_pack_origin_host">AutoJs6 버전</string>
+    <string name="companion_pack_origin_host">SystemHelper 버전</string>
     <string name="companion_pack_origin_time">내보낸 시간</string>
     <string name="companion_pack_other_file">다른 파일</string>
     <string name="companion_pack_part_files">스크립트와 프로젝트</string>
-    <string name="companion_pack_part_host">AutoJs6 APK</string>
+    <string name="companion_pack_part_host">SystemHelper APK</string>
     <string name="companion_pack_part_none">없음</string>
     <string name="companion_pack_part_permissions">권한</string>
     <string name="companion_pack_part_plugins">플러그인</string>
@@ -187,6 +187,6 @@
     <string name="companion_pack_settings_device_only">비밀번호 없이 암호화된 부분이 있습니다. 내보낸 기기에서만 복호화할 수 있습니다</string>
     <string name="companion_pack_settings_password">암호화된 부분이 있습니다. 내보낼 때 설정한 비밀번호가 필요합니다</string>
     <string name="companion_pack_settings_value">카테고리 %1$d개, 플러그인 %2$d개의 설정</string>
-    <string name="companion_pack_warning_newer_format">이 팩은 더 새로운 AutoJs6 에서 만들어졌습니다 (형식 버전 %1$d). 이 버전이 모르는 내용은 무시됩니다</string>
-    <string name="companion_pack_warning_other_host">이 팩은 다른 AutoJs6 패키지 (%1$s) 에서 내보냈습니다. 일부 설정은 적용되지 않을 수 있습니다</string>
+    <string name="companion_pack_warning_newer_format">이 팩은 더 새로운 SystemHelper 에서 만들어졌습니다 (형식 버전 %1$d). 이 버전이 모르는 내용은 무시됩니다</string>
+    <string name="companion_pack_warning_other_host">이 팩은 다른 SystemHelper 패키지 (%1$s) 에서 내보냈습니다. 일부 설정은 적용되지 않을 수 있습니다</string>
 </resources>

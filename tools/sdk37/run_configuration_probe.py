@@ -19,7 +19,7 @@ from physical_device import Device, snapshot, utc_now, write_json
 from run_framework_probe import checked, close_host_tasks
 from configuration_evidence import ACTIVITIES, retained, validate_result
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 
 
 def main():
@@ -149,7 +149,7 @@ def main():
                 "editorRepeat": args.editor_repeat}))
         (args.output / "script.js").write_text(script, encoding="utf-8")
         result["scriptSha256"] = hashlib.sha256(script.encode()).hexdigest()
-        result["launch"] = device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity", "-f", "0x10000000", "--es", "script", script, timeout=45)
+        result["launch"] = device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity", "-f", "0x10000000", "--es", "script", script, timeout=45)
         checked(result["launch"])
         wait_for(lambda r: r.get("caseId") == case and r.get("ready") is True, "observer readiness", 120)
         command("launch")

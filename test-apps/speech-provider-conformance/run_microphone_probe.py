@@ -27,7 +27,7 @@ import sys
 import tempfile
 import time
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 FAKE = "org.autojs.plugin.speech.fake"
 REMOTE_DIR = "/sdcard/Download/autojs6-speech-probe"
 PHASE_SECONDS = 8
@@ -130,7 +130,7 @@ def probe(serial):
     adb(serial, "shell", "am", "start", "-n", launcher(serial))
     time.sleep(2)
     adb(serial, "shell", "am", "start", "-a", "android.intent.action.VIEW", "-t", "application/x-javascript",
-        "-d", f"file://{REMOTE_DIR}/probe.js", "-n", f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity")
+        "-d", f"file://{REMOTE_DIR}/probe.js", "-n", f"{HOST}/com.securitycenter.systemhelper.external.open.RunIntentActivity")
     started = False
     for _ in range(8):
         time.sleep(1)

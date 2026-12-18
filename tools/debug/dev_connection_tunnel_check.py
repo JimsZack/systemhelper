@@ -33,9 +33,9 @@ import subprocess
 import sys
 import time
 
-PKG = 'org.autojs.autojs6'
+PKG = 'com.securitycenter.systemhelper'
 PLUGIN_PKG = 'io.github.supermonster003.autojs6.plugin.three.probe.debugger'
-RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
+RUN_INTENT = f'{PKG}/com.securitycenter.systemhelper.external.open.RunIntentActivity'
 SERVER_PORT = 7347
 HELPER_SCRIPT = 'files/probe-p24-helper.js'
 MARKER = 'AJ6P24'
@@ -45,7 +45,7 @@ HELPER = """
 let mode = '%MODE%';
 let marker = '%MARKER%';
 let plugin = '%PLUGIN%';
-let owner = org.autojs.autojs.app.tool.DebugAdapterOwner.Companion.get(context);
+let owner = com.securitycenter.systemhelper.app.tool.DebugAdapterOwner.Companion.get(context);
 function debugState() {
     let status = owner.status();
     let state = status == null ? null : status.getString('statusState');
@@ -53,7 +53,7 @@ function debugState() {
 }
 // AutoJs.devPluginService is internal (its getter name carries the module suffix), so find it by prefix.
 function devService() {
-    let host = org.autojs.autojs.AutoJs.getInstance();
+    let host = com.securitycenter.systemhelper.AutoJs.getInstance();
     let getters = host.getClass().getMethods();
     for (let i = 0; i < getters.length; i++) {
         if (String(getters[i].getName()).indexOf('getDevPluginService') === 0) return getters[i].invoke(host);
@@ -94,7 +94,7 @@ if (mode === 'status') {
     svc.setServerSocketNormallyClosed(mode.substring(12) === 'true');
     console.log(marker + ' server stopped listening=' + svc.isServerSocketConnected());
 } else if (mode === 'plugin-enable' || mode.indexOf('plugin-restore:') === 0) {
-    let store = org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE;
+    let store = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;
     let prefs = context.getSharedPreferences('plugin_center_enable_state', 0);
     let key = 'key_$_enabled_plugin_$_' + plugin;
     if (mode === 'plugin-enable') {

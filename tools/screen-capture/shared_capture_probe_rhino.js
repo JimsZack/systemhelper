@@ -164,7 +164,7 @@
     }
 
     // Segment timing of the host (docs/screen-capture/ROADMAP.md P6.1): switched through Java interop, no script API.
-    var Timing = Packages.org.autojs.autojs.core.image.capture.ScreenCaptureTiming;
+    var Timing = Packages.com.securitycenter.systemhelper.core.image.capture.ScreenCaptureTiming;
 
     function sessionLog() {
         var lease = rtImages.getScreenCaptureLease();

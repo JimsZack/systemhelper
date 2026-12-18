@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- A form page of the export wizard of a companion pack (ROADMAP P2.4): the AutoJs6 package, the name, the done page. -->
-<!-- zh-CN: 伴生包导出向导的表单页 (ROADMAP P2.4): AutoJs6 安装包, 名称, 完成页. -->
+<!-- A form page of the export wizard of a companion pack (ROADMAP P2.4): the SystemHelper package, the name, the done page. -->
+<!-- zh-CN: 伴生包导出向导的表单页 (ROADMAP P2.4): SystemHelper 安装包, 名称, 完成页. -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
@@ -41,7 +41,7 @@
             android:textSize="15sp"
             tools:text="@string/companion_export_host_include" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/companion_form_toggle_check"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

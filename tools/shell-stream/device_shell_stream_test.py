@@ -5,7 +5,7 @@ cleanup on script exit. Modes run where available: sh always, adb when Shizuku i
 Results come back through logcat (tag AJ6ShellStream) filtered by a run id; logcat is never cleared.
 
 Usage:
-    python -I tools/shell-stream/device_shell_stream_test.py -s SERIAL [--package org.autojs.autojs6] [--touch SECONDS]
+    python -I tools/shell-stream/device_shell_stream_test.py -s SERIAL [--package com.securitycenter.systemhelper] [--touch SECONDS]
 
 --touch also runs the exact getevent command of the original request; someone has to touch the screen when asked.
 --touch-only runs just that check, counting from the start.
@@ -21,7 +21,7 @@ import time
 TAG = "AJ6ShellStream"
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-shell-stream"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 
 
 def adb(serial, *args, check=False):
@@ -101,7 +101,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser()
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--touch", type=int, default=0, metavar="SECONDS")
     parser.add_argument("--touch-only", type=int, default=0, metavar="SECONDS", help="run only the getevent check")
     args = parser.parse_args()

@@ -1,7 +1,7 @@
 """Screenshot regression of the host pages (docs/ui-theme/ROADMAP.md P0.5, T13).
 
 `capture` puts one device (an emulator started by the caller, for example with avd.sh) into a fixed state, runs
-`org.autojs.autojs.ui.theme.UiThemeScreenshotDeviceTest` once per style x language x mode with the pages of
+`com.securitycenter.systemhelper.ui.theme.UiThemeScreenshotDeviceTest` once per style x language x mode with the pages of
 `tools/ui-theme/pages.json`, pulls the pictures into `<out>/<style>/<language>/<mode>/<page>.png` and writes
 `<out>/manifest.json` (device, rendering, APKs, page results) and `<out>/SHA256SUMS`. By default a picture is the window
 buffer of the page (PixelCopy, before composition); --capture screen takes the whole display instead (UiAutomation, with the
@@ -28,7 +28,7 @@ Usage:
 
 zh-CN: 宿主页面的截图回归 (docs/ui-theme/ROADMAP.md P0.5, T13).
 `capture` 把一台设备 (由调用者启动的模拟器, 例如用 avd.sh) 置于固定状态, 按 `tools/ui-theme/pages.json` 的页面, 对每种 风格 x 语言 x 明暗
-运行一次 `org.autojs.autojs.ui.theme.UiThemeScreenshotDeviceTest`, 把图片拉到 `<out>/<风格>/<语言>/<明暗>/<页面>.png`, 并写出
+运行一次 `com.securitycenter.systemhelper.ui.theme.UiThemeScreenshotDeviceTest`, 把图片拉到 `<out>/<风格>/<语言>/<明暗>/<页面>.png`, 并写出
 `<out>/manifest.json` (设备, 渲染方式, APK, 每页结果) 与 `<out>/SHA256SUMS`. 图片默认是页面的窗口缓冲区 (PixelCopy, 合成之前);
 --capture screen 改为截取整个屏幕 (UiAutomation, 状态栏处于演示模式), 用于对话框等独立窗口或需要看系统栏时. 两种方式在每次截取前都让窗口
 重绘一帧 (否则偶尔截到被缩放到窗口大小的旧缓冲区, 页面每条边缘相差几个色阶), 所以两次运行之间都能做到 0 差异. 结束后恢复设备状态: 动画, 字体缩放, 保持唤醒, 时区,
@@ -54,10 +54,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PAGES_FILE = HERE / "pages.json"
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 TEST = f"{HOST}.test"
 RUNNER = f"{TEST}/androidx.test.runner.AndroidJUnitRunner"
-TEST_CLASS = "org.autojs.autojs.ui.theme.UiThemeScreenshotDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.ui.theme.UiThemeScreenshotDeviceTest"
 REMOTE_ROOT = f"/sdcard/Android/data/{HOST}/files/ui-theme-shots"
 NAME = re.compile(r"[A-Za-z0-9._-]+")
 

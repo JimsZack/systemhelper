@@ -33,12 +33,12 @@ F19 (红米 K90, HyperOS 4.0.5.0, Android 17 / API 37): 抽屉 "服务端模式"
 W/P7Probe: toggle(true) failed on RxSingleScheduler-1
 W/P7Probe: java.lang.IllegalStateException: Method addObserver must be called on the main thread
 W/P7Probe:     at org.autojs.autojs.permission.LocalNetworkPermission.request(LocalNetworkPermission.kt:51)
-W/P7Probe:     at org.autojs.autojs.app.tool.JsonSocketServerTool.connect(JsonSocketServerTool.kt:27)
-W/P7Probe:     at org.autojs.autojs.ui.main.drawer.SocketItemHelper.toggle(SocketItemHelper.kt:33)
+W/P7Probe:     at com.securitycenter.systemhelper.app.tool.JsonSocketServerTool.connect(JsonSocketServerTool.kt:27)
+W/P7Probe:     at com.securitycenter.systemhelper.ui.main.drawer.SocketItemHelper.toggle(SocketItemHelper.kt:33)
 E/CrashHandler: io.reactivex.exceptions.CompositeException: 2 exceptions occurred.
 E/CrashHandler:     java.net.BindException: bind failed: EADDRINUSE (Address already in use)
 E/CrashHandler:     Caused by: java.lang.IllegalStateException: Cannot call this method while RecyclerView is computing a layout or scrolling ... app:id/drawer_menu
-E/CrashHandler:         at org.autojs.autojs.app.tool.JsonSocketServerTool.subscribeServer$lambda$0(JsonSocketServerTool.kt:54)
+E/CrashHandler:         at com.securitycenter.systemhelper.app.tool.JsonSocketServerTool.subscribeServer$lambda$0(JsonSocketServerTool.kt:54)
 E/CrashHandler:     java.lang.IllegalStateException: P7 probe: forced NSD register failure   (H3, 其余同上)
 ```
 

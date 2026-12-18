@@ -12,7 +12,7 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$hostPackage = "org.autojs.autojs6"
+$hostPackage = "com.securitycenter.systemhelper"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.yolo.ncnn"
 $fakeProviderPackage = "org.autojs.plugin.yolo.fake"
 $testPackage = "$hostPackage.test"
@@ -20,15 +20,15 @@ $providerComponent = "$providerPackage/$providerPackage.provider.YoloProviderSer
 $runner = "androidx.test.runner.AndroidJUnitRunner"
 $protectedQv710 = "QV710AF65F"
 
-$hostileClass = "org.autojs.autojs.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest"
+$hostileClass = "com.securitycenter.systemhelper.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest"
 $hostileMethods = @(
     "duplicateAndLateTerminalsFailClosedWithoutCompletingAnotherRequest",
     "busyAndBothTimeoutCancellationOutcomesAreDeterministic",
     "wrongCallbackUidAndProviderDeathInvalidateThePinnedSession"
 )
-$descriptorClass = "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR5DescriptorAndroidTest"
+$descriptorClass = "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR5DescriptorAndroidTest"
 $descriptorMethod = "hostileRegularDescriptorsFailVersionedThenProductionHostDetectsAndReopens"
-$resourceClass = "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR5ResourceAndroidTest"
+$resourceClass = "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR5ResourceAndroidTest"
 $resourceMethod = "productionHostMaintainsBoundedResourcesAcrossTwoHundredFrames"
 
 $descriptorFixtureDirectory = "files/yolo-r5-fixture"

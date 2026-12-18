@@ -56,11 +56,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -68,14 +68,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S1 F: 2 exited runtimes in the dump, dump 2001 ms, analysis 8841 ms
@@ -88,11 +88,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -100,14 +100,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S2 N: 22 exited runtimes in the dump, dump 2385 ms, analysis 24984 ms
@@ -123,11 +123,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
-  org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread.target
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -135,11 +135,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -147,13 +147,13 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -161,13 +161,13 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -175,11 +175,11 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S2 F: 22 exited runtimes in the dump, dump 2447 ms, analysis 14305 ms
@@ -188,12 +188,12 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
 
 ```
 THREAD_OBJECT
-  org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.mLooper
+  com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread.mLooper
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S3 N: 22 exited runtimes in the dump, dump 2419 ms, analysis 23888 ms
@@ -208,11 +208,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
-  org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread.target
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -220,11 +220,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -232,13 +232,13 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -246,11 +246,11 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S3 F: 22 exited runtimes in the dump, dump 2399 ms, analysis 24343 ms
@@ -265,11 +265,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
-  org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread.target
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -277,11 +277,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -289,13 +289,13 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -303,11 +303,11 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4a N: 2 exited runtimes in the dump, dump 1994 ms, analysis 9921 ms
@@ -320,11 +320,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -332,14 +332,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4a F: 2 exited runtimes in the dump, dump 1999 ms, analysis 9560 ms
@@ -352,11 +352,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -364,14 +364,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4b N: 2 exited runtimes in the dump, dump 2005 ms, analysis 8579 ms
@@ -384,11 +384,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -396,14 +396,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4b F: 2 exited runtimes in the dump, dump 2002 ms, analysis 9821 ms
@@ -416,11 +416,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -428,14 +428,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4c N: 2 exited runtimes in the dump, dump 2012 ms, analysis 9185 ms
@@ -448,11 +448,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -460,14 +460,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4c F: 2 exited runtimes in the dump, dump 2030 ms, analysis 9232 ms
@@ -480,11 +480,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -492,14 +492,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4d N: 2 exited runtimes in the dump, dump 2006 ms, analysis 8798 ms
@@ -512,11 +512,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -524,14 +524,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4d F: 2 exited runtimes in the dump, dump 1981 ms, analysis 10552 ms
@@ -544,11 +544,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -556,14 +556,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4e N: 22 exited runtimes in the dump, dump 2462 ms, analysis 24987 ms
@@ -578,11 +578,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
-  org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread.target
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -590,11 +590,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -602,13 +602,13 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -616,11 +616,11 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S4e F: 22 exited runtimes in the dump, dump 2400 ms, analysis 25214 ms
@@ -634,11 +634,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
-  org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.Threads$Companion$TimerThread.target
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -646,13 +646,13 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
+  com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   android.os.Looper.mQueue
   android.os.MessageQueue.mIdleHandlers
   java.util.ArrayList[]
-  org.autojs.autojs.core.looper.Loopers.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.looper.Loopers.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -660,11 +660,11 @@ THREAD_OBJECT (second pass ignoring java.lang.Thread.target)
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S5 N: 2 exited runtimes in the dump, dump 1997 ms, analysis 14722 ms
@@ -677,11 +677,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -689,14 +689,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S5 F: 2 exited runtimes in the dump, dump 2127 ms, analysis 11729 ms
@@ -709,11 +709,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -721,14 +721,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S6 N: 2 exited runtimes in the dump, dump 2050 ms, analysis 10205 ms
@@ -741,11 +741,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -753,14 +753,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S6 F: 2 exited runtimes in the dump, dump 2062 ms, analysis 10296 ms
@@ -773,11 +773,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -785,14 +785,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S7 N: 2 exited runtimes in the dump, dump 2153 ms, analysis 11503 ms
@@ -805,11 +805,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -817,14 +817,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S7 F: 2 exited runtimes in the dump, dump 2352 ms, analysis 10524 ms
@@ -837,11 +837,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -849,14 +849,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S8 N: 2 exited runtimes in the dump, dump 2142 ms, analysis 9633 ms
@@ -869,11 +869,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -881,14 +881,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S8 F: 2 exited runtimes in the dump, dump 2134 ms, analysis 11829 ms
@@ -901,11 +901,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -913,14 +913,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S9 N: 2 exited runtimes in the dump, dump 1999 ms, analysis 9760 ms
@@ -933,11 +933,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -945,14 +945,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S9 F: 2 exited runtimes in the dump, dump 1891 ms, analysis 9681 ms
@@ -965,11 +965,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -977,14 +977,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S10 N: 2 exited runtimes in the dump, dump 1812 ms, analysis 10226 ms
@@ -997,11 +997,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1009,14 +1009,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S10 F: 20 exited runtimes in the dump, dump 2365 ms, analysis 21665 ms
@@ -1029,11 +1029,11 @@ THREAD_OBJECT
 THREAD_OBJECT
   java.lang.Thread <local>
   okhttp3.internal.ws.RealWebSocket.listener
-  org.autojs.autojs.core.web.WebSocket$WebSocketMessageListener.this$0
-  org.autojs.autojs.core.web.WebSocket.mBridges
-  org.autojs.autojs.runtime.ScriptBridges.engine
-  org.autojs.autojs.engine.LoopBasedJavaScriptEngine.mRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.web.WebSocket$WebSocketMessageListener.this$0
+  com.securitycenter.systemhelper.core.web.WebSocket.mBridges
+  com.securitycenter.systemhelper.runtime.ScriptBridges.engine
+  com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine.mRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1041,11 +1041,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1053,14 +1053,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S11 N: 2 exited runtimes in the dump, dump 1983 ms, analysis 9048 ms
@@ -1073,11 +1073,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1085,14 +1085,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S11 F: 2 exited runtimes in the dump, dump 1986 ms, analysis 8528 ms
@@ -1105,11 +1105,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1117,14 +1117,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S12 N: 22 exited runtimes in the dump, dump 2637 ms, analysis 25558 ms
@@ -1137,15 +1137,15 @@ THREAD_OBJECT
 JNI_GLOBAL
   android.app.LoadedApk$ServiceDispatcher$DeathMonitor.this$0
   android.app.LoadedApk$ServiceDispatcher.mConnection
-  org.autojs.autojs.core.plugin.Plugin.pluginInstance
+  com.securitycenter.systemhelper.core.plugin.Plugin.pluginInstance
   io.github.supermonster003.autojs6.plugin.imgui.ImGuiPluginConnection.runtime
-  org.autojs.autojs.runtime.api.Plugins$PluginRuntime.topLevelScope
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.runtime.api.Plugins$PluginRuntime.topLevelScope
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1153,11 +1153,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1165,14 +1165,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S12 F: 22 exited runtimes in the dump, dump 2769 ms, analysis 25472 ms
@@ -1185,15 +1185,15 @@ THREAD_OBJECT
 JNI_GLOBAL
   android.app.LoadedApk$ServiceDispatcher$DeathMonitor.this$0
   android.app.LoadedApk$ServiceDispatcher.mConnection
-  org.autojs.autojs.core.plugin.Plugin.pluginInstance
+  com.securitycenter.systemhelper.core.plugin.Plugin.pluginInstance
   io.github.supermonster003.autojs6.plugin.imgui.ImGuiPluginConnection.runtime
-  org.autojs.autojs.runtime.api.Plugins$PluginRuntime.topLevelScope
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.runtime.api.Plugins$PluginRuntime.topLevelScope
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1201,11 +1201,11 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.core.accessibility.AccessibilityService.defaultBridge (static)
-  org.autojs.autojs.core.accessibility.AccessibilityBridgeImpl.tap
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
-  org.autojs.autojs.core.accessibility.SimpleActionAutomator.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityService.defaultBridge (static)
+  com.securitycenter.systemhelper.core.accessibility.AccessibilityBridgeImpl.tap
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator$$ExternalSyntheticLambda4.f$0
+  com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ```
@@ -1213,14 +1213,14 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.runtime.api.augment.util.VersionCodesInfo.obj (static)
+  com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 

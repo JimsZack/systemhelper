@@ -40,7 +40,7 @@
     <string name="config_lib_options_contains_unavailable">Config \"lib\" contains unavailable options</string>
     <string name="confirm_overwrite_directory">Folder already exists. Overwrite?</string>
     <string name="confirm_overwrite_file">File already exists. Overwrite?</string>
-    <string name="content_about_app_tips">1. Press and hold the application name (AutoJs6) on the home page to jump to the settings page\n2. Press and hold a certain settings option on the settings page to view detailed information</string>
+    <string name="content_about_app_tips">1. Press and hold the application name (SystemHelper) on the home page to jump to the settings page\n2. Press and hold a certain settings option on the settings page to view detailed information</string>
     <string name="content_clear_plugin_center_cache">These caches will be cleared and fetched again when needed:\n\n%1$s\n\nThe image cache is also used by images in script UIs. Plugin center fetches the index and icons again the next time it opens.</string>
     <string name="content_current_theme_color_configured_by_palette">Current theme color %1$s is configured by the color palette</string>
     <string name="content_description_fab_for_display_manifest">A Floating Action Button widget for displaying the manifest</string>
@@ -50,9 +50,11 @@
     <string name="content_plugin_package_cache_clear">Delete the packages Plugin Center keeps (%1$s)? They are downloaded again when needed.</string>
     <string name="content_way_of_output_for_recorded_script">Select a way of output for recorded script</string>
     <string name="current_available_abi_options">Current available \"abi\" options</string>
-    <string name="description_about_app_and_developer_preference">AutoJs6 is a JavaScript automated tool for android, which is open-source and cloned from \"hyb1996/Auto.js\".\n\nThis project is no longer maintained. Its source code and past discussions remain available in the GitHub repository.</string>
-    <string name="description_about_app_tips_preference">1. Press and hold the app icon on the \"About app and developer\" page to jump to AutoJs6 developer options page</string>
-    <string name="description_accessibility_service">The accessibility service is AutoJs6\'s core capability for automation. It is used to read on-screen widget information and simulate interactions such as [ click / swipe / input ].\n\nMost automation-related functions, as well as tools like layout analysis, require the accessibility service to be enabled to work properly.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper is an open-source JavaScript automation tool for Android. It provides accessibility-based automation, script editing and packaging, and a plugin ecosystem.
+
+Learn more at https://systemhelper.010124.xyz.</string>
+    <string name="description_about_app_tips_preference">1. Press and hold the app icon on the \"About app and developer\" page to jump to SystemHelper developer options page</string>
+    <string name="description_accessibility_service">The accessibility service is SystemHelper\'s core capability for automation. It is used to read on-screen widget information and simulate interactions such as [ click / swipe / input ].\n\nMost automation-related functions, as well as tools like layout analysis, require the accessibility service to be enabled to work properly.</string>
     <string name="description_ace_action_favorites">Action favorites records editor actions you use often, such as run, save, formatting, menu actions, long-press actions, and editor setting actions. Tap the star button to open this list, tap an item to repeat the action, long-press the star button to repeat the most recent action, drag items to reorder them, swipe right to pin or unpin, and swipe left to delete.</string>
     <string name="description_ace_custom_scrollbar_enabled_preference">Use the editor\'s own scrollbars instead of the system ones. They mark the positions of errors and warnings, and you can drag the thumb or tap the track to jump. When disabled, the system scrollbars are used.</string>
     <string name="description_ace_editor_font_dialog">Nerd/NF fonts include extra programming and icon glyphs. Var means variable font. CN/SC indicates Simplified Chinese glyph coverage.\n\nTap an installed font to select it. Tap a font that is not installed to open its download prompt. Swipe right to download or update and swipe left to delete.\n\nIn preview, use List and Filter to choose fonts, Previous and Next to browse, Exit to restore the original font, and Use to keep the previewed font. For a font that is not installed, Use becomes Download; while downloading it becomes Stop. The preview is applied as soon as downloading finishes. Preview filters are remembered and can be reset to their defaults.</string>
@@ -73,18 +75,18 @@
     <string name="description_ace_touch_magnifier_enabled_preference">While you drag the cursor or a selection handle, show an enlarged view of the nearby text above your finger, so you can place it precisely.</string>
     <string name="description_ace_whitespaces_in_selection_enabled_preference">Show spaces as dots and tabs as lines inside selected text, so they can be told apart. This only changes how code is displayed.</string>
     <string name="description_ace_word_wrap_enabled_preference">Enable editor wrap mode for long lines. This does not modify file contents.</string>
-    <string name="description_all_files_access" tools:ignore="TypographyEllipsis">The \"manage all files\" (or \"all files access\") permission allows AutoJs6 to directly [ create / read / modify / delete ] files in shared storage via normal file paths, allowing scripts to access \"Internal Storage\" and enabling the file manager to display and manage files properly.\n\nOn Android 11+ devices, this is the primary way to achieve full file read/write access.</string>
-    <string name="description_app_language_preference">Preference for changing the display language of AutoJs6, including exception messages from running scripts.\n\nNote: an app restart may be needed to make language applied as expected.</string>
-    <string name="description_auto_night_mode">When auto night mode is enabled, AutoJs6 will automatically switch night mode based on system settings.\n\nNote: the auto night mode toggle and the night mode toggle are linked and affect each other.</string>
-    <string name="description_background_popup_permission" tools:ignore="TypographyEllipsis">The \"background pop-up\" permission (also known as \"background activity launch\" or \"launch UI from background\") allows AutoJs6 to proactively start an Activity or open specific settings pages even when the app is in the background or no UI is currently visible. It is useful for scenarios such as [ opening UI when a scheduled task is triggered / resuming interaction after the device is locked or idle / opening a script configuration page from a notification or shortcut ].\n\nNote: on systems like Xiaomi (MIUI/HyperOS) and Vivo (OriginOS/Funtouch OS), this permission may be disabled by default. Without it, attempts to open pages from the background may be blocked by the system, which can appear as [ no response / running in background only without showing UI / navigation failed ].\n\nEven after granting it, the behavior may still be affected by other system policies such as [ battery optimizations / auto-start restrictions / background freezing / app standby ]. Consider adjusting it together with related permissions or whitelist settings.</string>
+    <string name="description_all_files_access" tools:ignore="TypographyEllipsis">The \"manage all files\" (or \"all files access\") permission allows SystemHelper to directly [ create / read / modify / delete ] files in shared storage via normal file paths, allowing scripts to access \"Internal Storage\" and enabling the file manager to display and manage files properly.\n\nOn Android 11+ devices, this is the primary way to achieve full file read/write access.</string>
+    <string name="description_app_language_preference">Preference for changing the display language of SystemHelper, including exception messages from running scripts.\n\nNote: an app restart may be needed to make language applied as expected.</string>
+    <string name="description_auto_night_mode">When auto night mode is enabled, SystemHelper will automatically switch night mode based on system settings.\n\nNote: the auto night mode toggle and the night mode toggle are linked and affect each other.</string>
+    <string name="description_background_popup_permission" tools:ignore="TypographyEllipsis">The \"background pop-up\" permission (also known as \"background activity launch\" or \"launch UI from background\") allows SystemHelper to proactively start an Activity or open specific settings pages even when the app is in the background or no UI is currently visible. It is useful for scenarios such as [ opening UI when a scheduled task is triggered / resuming interaction after the device is locked or idle / opening a script configuration page from a notification or shortcut ].\n\nNote: on systems like Xiaomi (MIUI/HyperOS) and Vivo (OriginOS/Funtouch OS), this permission may be disabled by default. Without it, attempts to open pages from the background may be blocked by the system, which can appear as [ no response / running in background only without showing UI / navigation failed ].\n\nEven after granting it, the behavior may still be affected by other system policies such as [ battery optimizations / auto-start restrictions / background freezing / app standby ]. Consider adjusting it together with related permissions or whitelist settings.</string>
     <string name="description_change_working_dir_preference">Change the path of the directory containing scripts</string>
-    <string name="description_check_for_updates_preference">AutoJs6 gets and downloads updates from GitHub.</string>
-    <string name="description_client_mode">Client mode allows AutoJs6 to actively connect to a remote server for [ script transfer / log printing / remote control ].\n\nTypically, the device and the server need to be on the same LAN or on a network where they can reach each other.</string>
+    <string name="description_check_for_updates_preference">SystemHelper gets and downloads updates from GitHub.</string>
+    <string name="description_client_mode">Client mode allows SystemHelper to actively connect to a remote server for [ script transfer / log printing / remote control ].\n\nTypically, the device and the server need to be on the same LAN or on a network where they can reach each other.</string>
     <string name="description_designer_changed_file_reload_or_keep">3-Block Compose saved this file. Reloading replaces the editor text with the saved file and discards the unsaved changes made here; cancel keeps the editor text.</string>
     <string name="description_dex_compiler_experimental_preference">Disabled by default. When enabled, runtime.loadJar prefers the explicitly selected exact-component provider signed like the host for raw JAR files. Provider failures fall back once to built-in D8/dx; cancellation does not fall back. AAR loading always uses the built-in path.</string>
-    <string name="description_display_over_other_app">The \"display over other apps\" permission allows AutoJs6 to show floating windows or a floating button above other apps, enabling quick actions or information viewing on any screen.\n\nNote: without this permission, floating windows and the floating button may not be shown or may not work properly.</string>
-    <string name="description_documentation_source_preference">Offline docs: Provided by the separately installed official Offline Docs plugin. No network connection is required.\nOnline docs: Uses the online documentation site and requires a network connection.\n\nNote: AutoJs6 is no longer maintained, and the documentation is no longer updated.\nNote: To maximize the reading experience of online documents, it is recommended to use a widescreen display device such as a desktop monitor.</string>
-    <string name="description_documentation_source_preference_more">The following conditions must be met for dark theme support on document pages:\n1. AutoJs6 has night mode enabled\n2. Android System WebView (or browsers like Google Chrome):\n- Android API Level 29 (Android 10) [Q] and above: version >= 76\n- Android API Level 28 (Android 9) [P] and below: version >= 105</string>
+    <string name="description_display_over_other_app">The \"display over other apps\" permission allows SystemHelper to show floating windows or a floating button above other apps, enabling quick actions or information viewing on any screen.\n\nNote: without this permission, floating windows and the floating button may not be shown or may not work properly.</string>
+    <string name="description_documentation_source_preference">Offline docs: Provided by the separately installed official Offline Docs plugin. No network connection is required.\nOnline docs: Uses the online documentation site and requires a network connection.\n\nNote: SystemHelper is no longer maintained, and the documentation is no longer updated.\nNote: To maximize the reading experience of online documents, it is recommended to use a widescreen display device such as a desktop monitor.</string>
+    <string name="description_documentation_source_preference_more">The following conditions must be met for dark theme support on document pages:\n1. SystemHelper has night mode enabled\n2. Android System WebView (or browsers like Google Chrome):\n- Android API Level 29 (Android 10) [Q] and above: version >= 76\n- Android API Level 28 (Android 9) [P] and below: version >= 105</string>
     <string name="description_editor_breakpoint_markers_enabled_preference">Show or hide breakpoint markers in the editor gutter. Breakpoint data and debug menu actions remain available.</string>
     <string name="description_editor_code_highlight_threshold">Determines whether syntax highlighting is enabled based on file size.\nFor large files, disabling syntax highlighting can improve file loading efficiency to some extent.</string>
     <string name="description_editor_encoding_convert_persists_replacement_characters">Saving after Convert will overwrite the original invalid bytes and permanently preserve the replacement characters currently shown in the editor.</string>
@@ -100,53 +102,53 @@
     <string name="description_editor_large_file_mode_threshold">Determines whether large file mode is used to load files based on file size.\nLarge file mode can improve file loading efficiency and stability to some extent, but the \"Undo\" and \"Redo\" features will be disabled in large file mode.</string>
     <string name="description_editor_log_button_behavior_preference">Controls how the \"Logs\" button in the code editor menu opens logs.\n\nBottom log panel: Opens the bottom log panel. You can enter the fullscreen log page by tapping the \"Maximize\" button or dragging the handle upward near the top.\nFullscreen log page: Opens the fullscreen log page directly.</string>
     <string name="description_editor_theme_dialog">Editor themes control syntax colors and the editing surface. In preview, use List to choose a theme, All/Dark/Light to cycle the theme filter, Previous and Next to browse, Exit to restore the original theme, and Use to keep the previewed theme.</string>
-    <string name="description_editor_theme_mode_preference">Choose whether the editor remembers separate themes for AutoJs6 light and dark modes, or uses one shared theme in both modes.</string>
+    <string name="description_editor_theme_mode_preference">Choose whether the editor remembers separate themes for SystemHelper light and dark modes, or uses one shared theme in both modes.</string>
     <string name="description_editor_word_wrap_indent_style_preference">Continuation indent keeps wrapped visual lines aligned with the original indentation. Flush continuation starts wrapped visual lines at the viewport edge.</string>
-    <string name="description_explorer_columns_preference">Sets the number of columns of the main file page of AutoJs6 file explorer, separately for portrait and landscape.\n\nAuto: one column per 300dp once the list is 600dp wide; a single column otherwise.\nA fixed count is at most the number of columns the screen holds (at least 90dp each) and drops when the list is narrower, such as in split screen.\nA list wider than high counts as landscape, also in split screen.\nFile choosers and the floating script list are not affected and keep the automatic columns.\n\nIn narrow columns, row buttons move to the More menu, then the icon, date and size hide in turn. The file name always stays.</string>
-    <string name="description_explorer_pane_start_directory_preference">Sets the directories panes 2 and up of the main file page of AutoJs6 file explorer open when AutoJs6 starts anew, in the split modes of Multi-column.\n\nWorking directory: every pane opens the working directory.\nLast directory: each pane opens the directory it was in last.\nCustom directory: set a directory for each pane; a pane without one opens the working directory.\n\nA pane whose directory is gone or cannot be read opens the working directory. Pane 1 always opens the working directory. When the page is recreated, such as on rotation, every pane stays where it was.</string>
+    <string name="description_explorer_columns_preference">Sets the number of columns of the main file page of SystemHelper file explorer, separately for portrait and landscape.\n\nAuto: one column per 300dp once the list is 600dp wide; a single column otherwise.\nA fixed count is at most the number of columns the screen holds (at least 90dp each) and drops when the list is narrower, such as in split screen.\nA list wider than high counts as landscape, also in split screen.\nFile choosers and the floating script list are not affected and keep the automatic columns.\n\nIn narrow columns, row buttons move to the More menu, then the icon, date and size hide in turn. The file name always stays.</string>
+    <string name="description_explorer_pane_start_directory_preference">Sets the directories panes 2 and up of the main file page of SystemHelper file explorer open when SystemHelper starts anew, in the split modes of Multi-column.\n\nWorking directory: every pane opens the working directory.\nLast directory: each pane opens the directory it was in last.\nCustom directory: set a directory for each pane; a pane without one opens the working directory.\n\nA pane whose directory is gone or cannot be read opens the working directory. Pane 1 always opens the working directory. When the page is recreated, such as on rotation, every pane stays where it was.</string>
     <string name="description_explorer_shortcut_click_action_preference">What tapping an item in Favorites or Recent does. Default action: a folder opens, a file does what tapping it in the file list does. Go to file location: opens the folder that holds the item and highlights it. Ask every time: choose on each tap, check \"Don\'t ask again\" to keep the choice.</string>
     <string name="description_extending_js_build_in_objects">Extending JavaScript built-in objects can increase code flexibility and enable richer functionality, but can cause conflicts and even breakage.\nAll scripts have built-in extensions enabled by default when the option is turned on.\nBuilt-in extensions are often insecure, and are not recommended unless the principles and risks of built-in extensions are clearly understood.\nWhen the option is turned off, built-in extensions can still be enabled through the plugins global object, as described in the project documentation.</string>
-    <string name="description_file_extensions_preference">Used to set whether to show file extensions in AutoJs6 file explorer.</string>
+    <string name="description_file_extensions_preference">Used to set whether to show file extensions in SystemHelper file explorer.</string>
     <string name="description_floating_button">The floating button shows a draggable quick-entry on the screen edge, and can be used for [ starting or stopping scripts / layout analysis / viewing recent package name or activity name / showing pointer location ].\n\nNote: this feature typically requires the \"display over other apps\" permission.</string>
-    <string name="description_foreground_service">Foreground service is used to keep AutoJs6 running more stably in the background, suitable for scenarios like [ long-running scripts / keeping connections / continuous listening ].\n\nAndroid 17 may block background audio. Before playing audio in the background, open AutoJs6 and enable this service. If the service started in the background, disable and re-enable it here, then run the audio script again. Playback triggered by schedules or boot may require this step.\n\nAfter enabling it, the system will display a \"foreground service notification\" to inform the user that AutoJs6 is continuously running. This notification typically stays visible until the service stops.\n\nSetting the notification to \"Silent\" or \"Minimize\" only reduces the prominence and generally does not affect foreground service functionality.\n\nIf the notification channel is disabled or AutoJs6 is prevented from posting notifications, it may affect foreground service startup and stability.</string>
+    <string name="description_foreground_service">Foreground service is used to keep SystemHelper running more stably in the background, suitable for scenarios like [ long-running scripts / keeping connections / continuous listening ].\n\nAndroid 17 may block background audio. Before playing audio in the background, open SystemHelper and enable this service. If the service started in the background, disable and re-enable it here, then run the audio script again. Playback triggered by schedules or boot may require this step.\n\nAfter enabling it, the system will display a \"foreground service notification\" to inform the user that SystemHelper is continuously running. This notification typically stays visible until the service stops.\n\nSetting the notification to \"Silent\" or \"Minimize\" only reduces the prominence and generally does not affect foreground service functionality.\n\nIf the notification channel is disabled or SystemHelper is prevented from posting notifications, it may affect foreground service startup and stability.</string>
     <string name="description_github_token_preference">Used only for GitHub API requests to reduce rate limits. The token is stored locally and hidden in this UI.</string>
-    <string name="description_hang_auto_restart">When the main thread of AutoJs6 (which runs the interface and floating windows) does not respond for the selected time, AutoJs6 writes a hang report and then restarts itself; tasks triggered by \"On AutoJs6 started up\" run again after the restart.\n\nWhatever this setting is, a report is written when the main thread does not respond for 10 seconds. Reports are in \"Developer options &gt; Hang reports\".\n\nTo avoid restarting over and over, AutoJs6 restarts at most 2 times within 10 minutes and only writes reports after that.\n\nNote: if AutoJs6 is frozen by the system (for example by power saving after the screen turns off), it cannot recover by itself, and the freeze is only recorded in the hang reports. In that case, remove the power saving restrictions on AutoJs6 in system settings (for example, set battery usage to \"Unrestricted\") and allow it to run in the background and to start automatically.</string>
-    <string name="description_hidden_files_preference">Used to set whether to show hidden files and folders (usually starting with \".\") in AutoJs6 file explorer.</string>
-    <string name="description_ignore_battery_optimizations">Ignoring battery optimizations can reduce system background restrictions on AutoJs6, helping scheduled tasks or long-running scripts run relatively more stably while the device is idle.\n\nNote: different OEM systems may still apply additional power-saving policies, such as auto-start restrictions or background freezing.</string>
-    <string name="description_keep_screen_on_when_in_foreground">Used to control whether the screen stays on while AutoJs6 is in the foreground.</string>
-    <string name="description_keep_screen_on_when_in_foreground_preference">Preference for keeping the device\'s screen turned on and bright when AutoJs6 is in the foreground.\nTo make it happen only on the homepage among all pages of the AutoJs6 application, choose \"homepage only\" option.</string>
+    <string name="description_hang_auto_restart">When the main thread of SystemHelper (which runs the interface and floating windows) does not respond for the selected time, SystemHelper writes a hang report and then restarts itself; tasks triggered by \"On SystemHelper started up\" run again after the restart.\n\nWhatever this setting is, a report is written when the main thread does not respond for 10 seconds. Reports are in \"Developer options &gt; Hang reports\".\n\nTo avoid restarting over and over, SystemHelper restarts at most 2 times within 10 minutes and only writes reports after that.\n\nNote: if SystemHelper is frozen by the system (for example by power saving after the screen turns off), it cannot recover by itself, and the freeze is only recorded in the hang reports. In that case, remove the power saving restrictions on SystemHelper in system settings (for example, set battery usage to \"Unrestricted\") and allow it to run in the background and to start automatically.</string>
+    <string name="description_hidden_files_preference">Used to set whether to show hidden files and folders (usually starting with \".\") in SystemHelper file explorer.</string>
+    <string name="description_ignore_battery_optimizations">Ignoring battery optimizations can reduce system background restrictions on SystemHelper, helping scheduled tasks or long-running scripts run relatively more stably while the device is idle.\n\nNote: different OEM systems may still apply additional power-saving policies, such as auto-start restrictions or background freezing.</string>
+    <string name="description_keep_screen_on_when_in_foreground">Used to control whether the screen stays on while SystemHelper is in the foreground.</string>
+    <string name="description_keep_screen_on_when_in_foreground_preference">Preference for keeping the device\'s screen turned on and bright when SystemHelper is in the foreground.\nTo make it happen only on the homepage among all pages of the SystemHelper application, choose \"homepage only\" option.</string>
     <string name="description_launcher_icon_preference">Launcher icon supports both adaptive icon or legacy transparent background icon display modes. The actual display effect may vary on different Android systems. It may take a few seconds to take effect after switching display modes.</string>
-    <string name="description_launcher_shortcuts">Shortcuts can perform specific actions in AutoJs6. Users can display these shortcuts in a supported launcher and quickly start some tasks or launch an activity, such as reading AutoJs6 application documentation, launching AutoJs6 settings page, and so on.</string>
+    <string name="description_launcher_shortcuts">Shortcuts can perform specific actions in SystemHelper. Users can display these shortcuts in a supported launcher and quickly start some tasks or launch an activity, such as reading SystemHelper application documentation, launching SystemHelper settings page, and so on.</string>
     <string name="description_manage_ignored_updates_preference">Click to view or manage list items.\nLong press to remove the list item.</string>
     <string name="description_mcp_server">Allow paired AI clients to automate this device through the MCP Server plugin. Open Settings to choose the port, network access, token, and tool groups.</string>
-    <string name="description_night_mode">Used to control and reflect AutoJs6\'s night mode strategy.\n\nNote: the night mode toggle and the auto night mode toggle are linked and affect each other.</string>
-    <string name="description_night_mode_preference">Night mode (also known as Dark theme) applies to both the Android system UI and apps running on the device, which improves visibility for users with low vision and those who are sensitive to bright light, and makes it easier for anyone to use a device in a low-light environment.\n\nFollow system: AutoJs6 has Night mode settings same as Android system\nAlways on: AutoJs6 keeps Night mode on (regardless of Android system settings)\nAlways off: AutoJs6 keeps Night mode off (regardless of Android system settings)\n\nNote: Follow system option is only for Android API Level 28 (Android 9) [P] and above.</string>
-    <string name="description_night_mode_preference_more">To enable Night mode in Android system:\n- Android API Level 29 (Android 10) [Q] and above: Settings -> Display -> Theme.\n- Android API Level 28 (Android 9) [P]: Developer options -> Night mode.\n\nThe following conditions must to met for applying a Night mode (Dark theme) to web-based content using a WebView component (like AutoJs6 documentation page):\n1. Android System WebView (or browsers like Google Chrome):\n- Android API Level 29 (Android 10) [Q] and above: version >= 76\n- Android API Level 28 (Android 9) [P]: version >= 105\n2. Web-based content in WebView component is adapted to Dark theme (by CSS or Android XML resources and so forth)</string>
+    <string name="description_night_mode">Used to control and reflect SystemHelper\'s night mode strategy.\n\nNote: the night mode toggle and the auto night mode toggle are linked and affect each other.</string>
+    <string name="description_night_mode_preference">Night mode (also known as Dark theme) applies to both the Android system UI and apps running on the device, which improves visibility for users with low vision and those who are sensitive to bright light, and makes it easier for anyone to use a device in a low-light environment.\n\nFollow system: SystemHelper has Night mode settings same as Android system\nAlways on: SystemHelper keeps Night mode on (regardless of Android system settings)\nAlways off: SystemHelper keeps Night mode off (regardless of Android system settings)\n\nNote: Follow system option is only for Android API Level 28 (Android 9) [P] and above.</string>
+    <string name="description_night_mode_preference_more">To enable Night mode in Android system:\n- Android API Level 29 (Android 10) [Q] and above: Settings -> Display -> Theme.\n- Android API Level 28 (Android 9) [P]: Developer options -> Night mode.\n\nThe following conditions must to met for applying a Night mode (Dark theme) to web-based content using a WebView component (like SystemHelper documentation page):\n1. Android System WebView (or browsers like Google Chrome):\n- Android API Level 29 (Android 10) [Q] and above: version >= 76\n- Android API Level 28 (Android 9) [P]: version >= 105\n2. Web-based content in WebView component is adapted to Dark theme (by CSS or Android XML resources and so forth)</string>
     <string name="description_nodejs_doctor_report_preference">Exports external runtime-plugin discovery and probe status, contract and Node versions, ABI, host policy flags, capability profile, and last-error status. User script contents and sensitive environment values are not included.</string>
-    <string name="description_notification_access">The \"notification access\" (or \"notification reading\") permission allows AutoJs6 to read system notification content, so scripts can listen for notifications or retrieve notification text, etc.</string>
+    <string name="description_notification_access">The \"notification access\" (or \"notification reading\") permission allows SystemHelper to read system notification content, so scripts can listen for notifications or retrieve notification text, etc.</string>
     <string name="description_plugin_center_columns_preference">Sets the number of columns of the plugin lists, separately for portrait and landscape. The plugin center, the \"Plugins\" tab of the home page and the plugin install wizard share this setting.\n\nAuto: one column per %2$ddp once the list is %1$ddp wide; a single column otherwise.\nA fixed count is at most the number of columns the screen holds (at least %3$ddp each) and drops when the list is narrower, such as in split screen.\nA list wider than high counts as landscape, also in split screen.\nThe install wizard counts with the width of the list in its dialog, so a narrow dialog keeps a single column.</string>
     <string name="description_pointer_location">\"Pointer location\" is a debugging feature in Android Developer options.\nWhen enabled, the system will display information about touch point(s) on the screen, such as [coordinates/movement trajectory/count/size/movement speed/pressure], which helps with [writing/debugging/verification] of related scripts.</string>
-    <string name="description_post_notifications">The \"post notifications\" permission allows AutoJs6 to publish notifications to the system, so scripts can post and manage custom notifications in the notification shade.\n\nNote: on Android 13+ devices, if this permission is not granted, some notifications may not show, and it may affect foreground service startup and stability.</string>
+    <string name="description_post_notifications">The \"post notifications\" permission allows SystemHelper to publish notifications to the system, so scripts can post and manage custom notifications in the notification shade.\n\nNote: on Android 13+ devices, if this permission is not granted, some notifications may not show, and it may affect foreground service startup and stability.</string>
     <string name="description_project_media_access">With project media access, security warning for screen recording will not prompt.</string>
     <string name="description_r8_compiler_explicit_preference">Disabled by default. Only runtime.loadJarWithR8 uses this exact-component R8 provider signed like the host. The entry requires explicit keep rules and performs full shrinking, optimization, and obfuscation. Any selection, provider, compilation, artifact, cache, or load failure remains an R8 error and never falls back to D8/dx. runtime.loadJar and runtime.loadJarWithClasspath are unchanged.</string>
-    <string name="description_release_history_preference">View the release history and key category statistics of AutoJs6 on GitHub.</string>
+    <string name="description_release_history_preference">View the release history and key category statistics of SystemHelper on GitHub.</string>
     <string name="description_restart_strategy">The restart strategy only affects the restart button in the home page drawer.\n\nQuick restart: Quickly restarts the app. If the restart fails or unexpected situations occur, try switching to \"Scheduled restart\".\nScheduled restart: Sets up a short-timed task in advance. After the app stops, it will start again on schedule to achieve app restart.</string>
-    <string name="description_rhino_java_primitive_wrap">Switch ON (default): results of Java methods that are instances of Number/Boolean/Character are wrapped as Java objects and exposed to scripts (String excluded). typeof is \"object\", species is \"JavaObject\"; Java methods remain accessible, which helps retain precise Java type traits and overload resolution.\n\nSwitch OFF: the above types are no longer wrapped and are exposed directly as JavaScript primitives (number/boolean/one-character string). typeof is the corresponding JavaScript type, aligning better with JavaScript semantics and ecosystem. You can still explicitly create a Java wrapper via new, e.g. new java.lang.Boolean(true).\n\nSee: https://github.com/SuperMonster003/AutoJs6/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">Switch ON (default): results of Java methods that are instances of Number/Boolean/Character are wrapped as Java objects and exposed to scripts (String excluded). typeof is \"object\", species is \"JavaObject\"; Java methods remain accessible, which helps retain precise Java type traits and overload resolution.\n\nSwitch OFF: the above types are no longer wrapped and are exposed directly as JavaScript primitives (number/boolean/one-character string). typeof is the corresponding JavaScript type, aligning better with JavaScript semantics and ecosystem. You can still explicitly create a Java wrapper via new, e.g. new java.lang.Boolean(true).\n\nSee: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">Installed apps that may manage root access. Open an app to review its authorization settings, or add a candidate manually.</string>
     <string name="description_root_mode_preference">If the device uses a nonstandard rooting method or Root permission detection gives an incorrect result, choose \"Force set root mode\" or \"Force set non-root mode\".</string>
     <string name="description_root_record_out_file_type_preference">Binary type: non-editable, with the file extension \"auto\"\nJavaScript type: can be edited or copied directly, with the file extension \"js\"</string>
     <string name="description_screen_capture_request_delay">When requesting screen capture permission, the permission request window may include a fade-out animation when it disappears. If `images.captureScreen` is called immediately, the captured screenshot may contain the permission request window content and be obstructed.\n\nThe current option value adds a delay (in milliseconds) before capturing the screen immediately after permission is granted, which can be used to avoid the obstruction issue described above.\n\nThis option only applies to the first screenshot after screen capture permission is granted; subsequent screenshots are not affected by this value.</string>
     <string name="description_screen_capture_scope">On Android 14 and later, capture the entire screen by default, or let the system permission dialog offer a choice of a single app or the entire screen.\n\nSingle-app capture can exclude floating windows from other apps. Its image coordinates may differ from screen coordinates, and frames may stop updating when the shared app is hidden.\n\nChanges take effect on the next permission request; an active capture session is not changed.</string>
     <string name="description_screen_color_picker">Use the installed Screen Color Picker plugin to sample and copy colors anywhere on the screen</string>
-    <string name="description_server_mode">Server mode allows AutoJs6 to start a service on the current device and wait for external client connections for [ script transfer / log printing / remote control ].\n\nAutoJs6 server mode supports two connection methods:\n1. LAN\n2. Android Debug Bridge (ADB)</string>
+    <string name="description_server_mode">Server mode allows SystemHelper to start a service on the current device and wait for external client connections for [ script transfer / log printing / remote control ].\n\nSystemHelper server mode supports two connection methods:\n1. LAN\n2. Android Debug Bridge (ADB)</string>
     <string name="description_shizuku_access">Shizuku makes it possible to uses system API with ADB privileges</string>
     <string name="description_terminal">Provided by the 3-Shell Terminal plugin: run commands in separate shell sessions that keep running in the background. The switch shows the running sessions; turning it off ends all of them.</string>
-    <string name="description_theme_color_preference">Theme color is applied to widgets including but not limited to the following ones:\nStatus bar\nAppbar\nFile icon\nTask item icon\nFAB\nSettings category title\nSwitch button\n\nNote: As of AutoJs6 version 6.2.0, there has been no difference between primary color, primary dark color and accent color yet.</string>
+    <string name="description_theme_color_preference">Theme color is applied to widgets including but not limited to the following ones:\nStatus bar\nAppbar\nFile icon\nTask item icon\nFAB\nSettings category title\nSwitch button\n\nNote: As of SystemHelper version 6.2.0, there has been no difference between primary color, primary dark color and accent color yet.</string>
     <string name="description_timed_task_backend">Controls the underlying mechanism for triggering scripts on a schedule.\n\nAlarmManager: With the \"Allow setting alarms and reminders\" permission granted, scheduled tasks can fire closer to the exact time.\nWorkManager: System-friendly; suitable for non-critical tasks that can tolerate some delay.\nJobScheduler: Legacy implementation kept for compatibility; higher chance of delays.</string>
     <string name="description_timed_task_backend_more" tools:ignore="TypographyEllipsis">Use cases and differences:\n\n1. AlarmManager\nBest for time-sensitive tasks, e.g., [reminders/strictly scheduled scripts/...].\nOn Android 12+ with the \"Allow setting alarms and reminders\" permission, tasks can run more on time even when the screen is off or the device is idle.\nWithout it, the system may degrade exactness or delay execution.\n\n2. WorkManager\nBest for tasks that don\'t require strict timing, e.g., [non-critical sync/cleanup/statistics/...].\nScheduling depends on [battery/network/charging/idle policies/...], so execution may be postponed when the screen is off or idle.\nWhile it can\'t guarantee exact timing, it excels at [reliable completion/retries/chaining/unique work de-duplication].\n\n3. JobScheduler\nHistorical implementation for compatibility.\nOn newer Android versions, tasks may be delayed more noticeably.\nGenerally not recommended unless required for compatibility.</string>
     <string name="description_usage_stats_access">Provides access to device usage history and statistics which results in currentPackage() a more accurate result</string>
     <string name="description_write_secure_settings">Secure system settings, containing system preferences that applications can read but are not allowed to write.\nThese are for preferences that the user must explicitly modify through the UI of a system app.\nWith secure system settings permission, normal applications can directly modify the secure settings (such as accessibility service).</string>
-    <string name="description_write_system_settings">The \"write system settings\" permission allows AutoJs6 to modify some system settings, so scripts can change system parameters such as [ screen brightness / auto-rotate / screen timeout ].</string>
+    <string name="description_write_system_settings">The \"write system settings\" permission allows SystemHelper to modify some system settings, so scripts can change system parameters such as [ screen brightness / auto-rotate / screen timeout ].</string>
     <string name="dialog_button_abort">Abort</string>
     <string name="dialog_button_abort_connection">Abort</string>
     <string name="dialog_button_advanced_settings">Advanced</string>
@@ -268,14 +270,14 @@
     <string name="error_ace_editor_unavailable">Ace editor is unavailable; JsDroidEditor is still active</string>
     <string name="error_an_error_occurred">An error occurred</string>
     <string name="error_android_package_archive_invalid">Invalid Android package: %1$s</string>
-    <string name="error_apk_builder_remote_build_not_supported_by_plugin">The installed APK Builder plugin does not declare a compatible APK build capability. Install a plugin build that matches this AutoJs6 version.</string>
-    <string name="error_apk_builder_template_host_version_outside_range">The installed APK Builder plugin supports AutoJs6 host versionCode %1$d-%2$d, but the current host is %3$d. Install the matching plugin version.</string>
+    <string name="error_apk_builder_remote_build_not_supported_by_plugin">The installed APK Builder plugin does not declare a compatible APK build capability. Install a plugin build that matches this SystemHelper version.</string>
+    <string name="error_apk_builder_template_host_version_outside_range">The installed APK Builder plugin supports SystemHelper host versionCode %1$d-%2$d, but the current host is %3$d. Install the matching plugin version.</string>
     <string name="error_apk_builder_template_untrusted_signing_certificate">The installed APK Builder plugin is not signed with a trusted official certificate, so building was blocked. Package: %1$s. SHA-256: %2$s</string>
     <string name="error_apk_native_cxx_runtime_too_old">%1$s from %2$s needs a newer C++ runtime than libc++_shared.so from %3$s. %4$d symbols are missing, such as %5$s. Update the plugin that provides the older runtime.</string>
     <string name="error_apk_native_library_conflict">Native library %1$s differs between %2$s and %3$s. A packaged APK can contain only one copy. Update one of the plugins or deselect one of the libraries.</string>
     <string name="error_apk_native_opencv_runtime_conflict">%2$s ships its own %1$s, which differs from the copy of the OpenCV plugin. Update %2$s to a version that links OpenCV privately, or deselect one of the libraries.</string>
     <string name="error_apk_paddle_ocr_onnx_runtime_requires_opencv_plugin">Packaging Paddle OCR (ONNX Runtime) also needs the OpenCV plugin, which provides its native runtime. Install and enable the OpenCV plugin and try again. (%1$s)</string>
-    <string name="error_apk_paddle_ocr_requires_pp_ocrv3_plugin">Packaged applications support only the Paddle OCR (PP-OCRv3) plugin. PP-OCRv4 / PP-OCRv5 / PP-OCRv6 plugins can only be used in AutoJs6 itself. Install and enable the PP-OCRv3 plugin and try again.</string>
+    <string name="error_apk_paddle_ocr_requires_pp_ocrv3_plugin">Packaged applications support only the Paddle OCR (PP-OCRv3) plugin. PP-OCRv4 / PP-OCRv5 / PP-OCRv6 plugins can only be used in SystemHelper itself. Install and enable the PP-OCRv3 plugin and try again.</string>
     <string name="error_apk_project_jar_dex_conversion_failed">Cannot convert %1$s in the project to DEX: %2$s</string>
     <string name="error_apk_signature_scheme_v1_only_not_installable">An APK signed with V1 only cannot be installed on Android 11 or later (the packaged app targets SDK %1$d, which requires at least a V2 signature). In \"Signature Scheme\", choose a scheme that includes V2, such as \"V1 + V2\".</string>
     <string name="error_archive_extraction_requires_interaction">This selection needs a password or confirmation. Use the Extract to action from the archive file menu.</string>
@@ -285,23 +287,23 @@
     <string name="error_autojs4_project_main_missing">project.json of the project has no runnable main script</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">AutoJs4 runtime exited unexpectedly</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime lacks the permission \"%1$s\", grant it in the plugin settings</string>
-    <string name="error_cannot_connect_to_github">Cannot connect to GitHub</string>
+    <string name="error_cannot_connect_to_update_service">Cannot connect to the update service</string>
     <string name="error_cannot_find_editor_view_from_child_view">Cannot find EditorView from child view: %s</string>
     <string name="error_check_for_update">Failed to check for updates</string>
     <string name="error_color_library_file_malformed">The file is not valid JSON</string>
-    <string name="error_color_library_file_newer_schema">The file uses format version %1$s and needs a newer version of AutoJs6</string>
+    <string name="error_color_library_file_newer_schema">The file uses format version %1$s and needs a newer version of SystemHelper</string>
     <string name="error_color_library_file_no_libraries">The file contains no color libraries that can be imported</string>
     <string name="error_color_library_file_too_large">The file is too large (more than %1$s)</string>
     <string name="error_color_library_file_too_many_libraries">The file contains more than %1$d color libraries</string>
     <string name="error_color_library_too_many_items">The color library \"%1$s\" has more than %2$d colors or groups</string>
     <string name="error_conditions_not_met_for_record">Script recording requires at least one of the following conditions:\n- Root access\n- Shizuku access</string>
     <string name="error_connection_failed_with_host">Failed to connect to \"%1$s\".</string>
-    <string name="error_corresponding_github_release_may_not_published">Corresponding GitHub release may have not been published yet</string>
+    <string name="error_corresponding_release_may_not_published">The corresponding release may not be published yet</string>
     <string name="error_document_preview_file_too_large">The file exceeds the preview limit (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">File encoding validation is incomplete. Choose File encoding and use Reload or Convert before saving.</string>
     <string name="error_editor_engine_not_responding">The editor engine is not responding. The save or run has been cancelled, please try again</string>
     <string name="error_empty_broadcast_selection">At least one broadcast must be selected</string>
-    <string name="error_empty_github_release_assets">No GitHub release assets to download</string>
+    <string name="error_empty_release_assets">No release assets to download</string>
     <string name="error_explorer_action_archive_busy">Another archive operation is still running. Try again later.</string>
     <string name="error_explorer_action_archive_changed">The archive was changed, moved or deleted. Open it again.</string>
     <string name="error_explorer_action_archive_connection_lost">Lost the connection to the archive plugin. Open the archive again.</string>
@@ -347,12 +349,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">Saving is blocked because invalid source bytes were replaced. Use File encoding to Reload or Convert explicitly.</string>
     <string name="error_file_state_unknown_reload_required">The original file state is unknown. Reload the file before continuing.</string>
     <string name="error_gallery_plugin_unavailable">3-Maple Image plugin is unavailable. Install, enable or update it in Plugin Center, then try again.</string>
-    <string name="error_get_github_latest_release">Cannot get latest GitHub release</string>
+    <string name="error_get_latest_release">Cannot get the latest release from the update service</string>
     <string name="error_illegal_url_argument" formatted="false">URL must starts with a protocol like \"https://\" and so forth</string>
     <string name="error_input_fields_check_failed">Input fields check failed</string>
     <string name="error_installer_plugin_required_for_package_format">Packages in the %1$s format can only be installed with the %2$s plugin. Install or enable it in Plugin Center.</string>
     <string name="error_invalid_color">Invalied color</string>
-    <string name="error_invalid_github_repo">Invalid GitHub repository: %s</string>
+    <string name="error_invalid_update_repository">Invalid update repository: %s</string>
     <string name="error_invalid_ip_address">Invalid IP address</string>
     <string name="error_invalid_number_input">Enter a whole number of 0 or more</string>
     <string name="error_invalid_path">Invalid path: %1$s</string>
@@ -363,13 +365,13 @@
     <string name="error_ipv6_port_requires_brackets">IPv6 port must be specified as \"[ipv6]:port\".</string>
     <string name="error_lua_runtime_ambiguous">Multiple compatible Lua runtime plugins are enabled. Disable extra Lua runtime providers in Plugin Center, then try again.</string>
     <string name="error_lua_runtime_identity_or_bind">Lua Runtime changed or could not be started. Try again; if the problem persists, update or re-enable the plugin in Plugin Center.</string>
-    <string name="error_lua_runtime_incompatible">The installed Lua Runtime is incompatible with this AutoJs6 version or device. Update AutoJs6 or the Lua Runtime plugin, then try again.</string>
+    <string name="error_lua_runtime_incompatible">The installed Lua Runtime is incompatible with this SystemHelper version or device. Update SystemHelper or the Lua Runtime plugin, then try again.</string>
     <string name="error_lua_runtime_unavailable">Lua Runtime is unavailable. Install, enable, or authorize the official Lua Runtime plugin in Plugin Center, then try again.</string>
     <string name="error_no_applications_available_for_installing_this_file">No applications available for installing this file</string>
     <string name="error_no_available_url_provided_for_current_plugin">No available URL provided for current plugin</string>
     <string name="error_no_enabled_plugin_for_module_label">No enabled plugin for \"%1$s\". Please enable a plugin and try again.</string>
     <string name="error_no_saved_server_address">No server address has been saved</string>
-    <string name="error_not_a_color_library_file">The file is not an AutoJs6 color library file</string>
+    <string name="error_not_a_color_library_file">The file is not an SystemHelper color library file</string>
     <string name="error_only_one_child_for_scroll_view">ScrollView can host only one direct child</string>
     <string name="error_parse_github_release_assets">Failed to parse GitHub release assets</string>
     <string name="error_parse_version_info">Failed to parse version information</string>
@@ -405,7 +407,7 @@
     <string name="error_unknown_exception">Unknown exception</string>
     <string name="error_unknown_operation">Unknown operation</string>
     <string name="file_not_exist_or_readable">File does not exist or readable</string>
-    <string name="hint_apk_builder_template_patch_compatible_host">This APK Builder Runtime Kit was built for AutoJs6 host versionCode %1$d and declares the current host %2$d compatible within %3$d-%4$d. Packaging may continue, but verify the generated APK.</string>
+    <string name="hint_apk_builder_template_patch_compatible_host">This APK Builder Runtime Kit was built for SystemHelper host versionCode %1$d and declares the current host %2$d compatible within %3$d-%4$d. Packaging may continue, but verify the generated APK.</string>
     <string name="hint_archive_password">Archive password</string>
     <string name="hint_find_with_regex">Regex is supported. Use \"$1\" - \"$9\" for captured groups.</string>
     <string name="hint_github_token">Paste a GitHub personal access token</string>
@@ -415,7 +417,7 @@
     <string name="hint_m3u_player_plugin_unavailable">No available player was found for this M3U playlist. Choose 3-Amber or 3-Terra to install, enable or authorize it in Plugin Center. 3-Amber is preferred.</string>
     <string name="hint_pc_server_address_supported_formats">IPv4, IPv6 and domain are supported.</string>
     <string name="hint_plugin_process_failed_to_start">The plugin process could not start reliably. Update or reinstall the plugin; if the problem persists, contact the plugin developer.</string>
-    <string name="hint_plugin_upgrade_required_due_to_protocol_mismatch">Plugin protocol is incompatible with current AutoJs6, plugin version upgrade required.</string>
+    <string name="hint_plugin_upgrade_required_due_to_protocol_mismatch">Plugin protocol is incompatible with current SystemHelper, plugin version upgrade required.</string>
     <string name="hint_try_clicking_the_activate_button_to_activate_the_plugin">Try clicking the \"Activate\" button to activate the plugin once.\nIf activation is successful, the button will automatically turn on within a certain period of time.</string>
     <string name="image_info_modified_label">Modified</string>
     <string name="image_info_orientation_label">Orientation</string>
@@ -446,7 +448,7 @@
     <string name="mcp_server_state_bind_blocked">Connection blocked by the system</string>
     <string name="mcp_server_state_disabled">Plugin disabled</string>
     <string name="mcp_server_state_failed">Start failed. Open settings to check the port.</string>
-    <string name="mcp_server_state_host_unavailable">Waiting for AutoJs6</string>
+    <string name="mcp_server_state_host_unavailable">Waiting for SystemHelper</string>
     <string name="mcp_server_state_incompatible">Incompatible version</string>
     <string name="mcp_server_state_not_installed">Plugin not installed</string>
     <string name="mcp_server_state_running">Running</string>
@@ -466,7 +468,7 @@
     <string name="media_info_track_name_label">Title</string>
     <string name="media_info_video_format_label">Video</string>
     <string name="mt_color_picker_title">Color picker</string>
-    <string name="no_root_access_for_record">AutoJs6 has no root access to record a script</string>
+    <string name="no_root_access_for_record">SystemHelper has no root access to record a script</string>
     <string name="plugin_item_info_author">Author</string>
     <string name="plugin_item_info_chosen_abi">Chosen ABI</string>
     <string name="plugin_item_info_collaborators">Collaborators</string>
@@ -485,36 +487,36 @@
     <string name="prompt_add_ignored_app_version">Are you sure to ignore current update version?\nYou can manage all ignored versions by app settings.</string>
     <string name="prompt_add_ignored_plugin_version">Are you sure to ignore current update version?\nYou can manage all ignored versions by plugin settings.</string>
     <string name="prompt_file_may_not_be_a_valid_plugin_package_with_uri">The current file may not be a valid plugin package, do you want to continue with installation?\n\nURI: \"%1$s\"</string>
-    <string name="prompt_mcp_server_activate">MCP Server is installed but Android has not activated it yet. Activate it now to allow AutoJs6 to connect.</string>
+    <string name="prompt_mcp_server_activate">MCP Server is installed but Android has not activated it yet. Activate it now to allow SystemHelper to connect.</string>
     <string name="prompt_mcp_server_application_disabled">Android has disabled MCP Server. Enable the app in its system settings, then try again.</string>
     <string name="prompt_mcp_server_authorize">This plugin needs authorization in the Plugin Center before it can provide MCP access to this device.</string>
-    <string name="prompt_mcp_server_bind_blocked">Android did not allow AutoJs6 to connect to the MCP Server plugin. Systems such as vivo and ColorOS block one app from starting another: in the system settings, allow MCP Server to be started by other apps (association start) and to run in the background, then try again. On Flyme, open \"Phone Manager > Permission management > Background management\" and set MCP Server to \"Allow background running\" (the \"Settings\" button below opens that page directly).</string>
-    <string name="prompt_mcp_server_enable">Enable the MCP Server plugin in AutoJs6 and start the server?</string>
+    <string name="prompt_mcp_server_bind_blocked">Android did not allow SystemHelper to connect to the MCP Server plugin. Systems such as vivo and ColorOS block one app from starting another: in the system settings, allow MCP Server to be started by other apps (association start) and to run in the background, then try again. On Flyme, open \"Phone Manager > Permission management > Background management\" and set MCP Server to \"Allow background running\" (the \"Settings\" button below opens that page directly).</string>
+    <string name="prompt_mcp_server_enable">Enable the MCP Server plugin in SystemHelper and start the server?</string>
     <string name="prompt_mcp_server_failed">Cannot connect to the plugin. Check its status in the Plugin Center and try again.</string>
-    <string name="prompt_mcp_server_incompatible">This plugin requires AutoJs6 build %1$d or later. Install compatible versions of AutoJs6 and MCP Server.</string>
+    <string name="prompt_mcp_server_incompatible">This plugin requires SystemHelper build %1$d or later. Install compatible versions of SystemHelper and MCP Server.</string>
     <string name="prompt_mcp_server_install">Install MCP Server from the official Plugin Center, then enable it to use this switch.</string>
     <string name="prompt_mcp_server_settings_unavailable">This MCP Server version does not provide the settings page. Update the plugin in the Plugin Center.</string>
-    <string name="prompt_mcp_server_stopped_by_system">MCP Server was force-stopped (for example when the system cleared background apps or recent tasks), and AutoJs6 could not bring it back automatically. Activate it now to allow AutoJs6 to connect. To keep it running, allow MCP Server and AutoJs6 to start automatically and run in the background in the system settings.</string>
-    <string name="prompt_mcp_server_trust">You authorized this plugin manually, but its signer is not in the official or trusted list. Allow it to expose AutoJs6 device capabilities to paired MCP clients?</string>
+    <string name="prompt_mcp_server_stopped_by_system">MCP Server was force-stopped (for example when the system cleared background apps or recent tasks), and SystemHelper could not bring it back automatically. Activate it now to allow SystemHelper to connect. To keep it running, allow MCP Server and SystemHelper to start automatically and run in the background in the system settings.</string>
+    <string name="prompt_mcp_server_trust">You authorized this plugin manually, but its signer is not in the official or trusted list. Allow it to expose SystemHelper device capabilities to paired MCP clients?</string>
     <string name="prompt_plugin_abi_mismatch_before_download">The plugin ABI list has no intersection with the current device ABI list.\n\nPlugin ABIs: %1$s\nDevice ABIs: %2$s\n\nContinue downloading anyway?</string>
     <string name="prompt_plugin_abi_mismatch_before_enable">The plugin ABI list has no intersection with the current device ABI list.\n\nPlugin ABIs: %1$s\nDevice ABIs: %2$s\n\nContinue enabling anyway?</string>
-    <string name="prompt_plugin_abi_mismatch_in_process_before_download">This plugin is loaded into the AutoJs6 process, but its ABI list has no intersection with the ABI of the AutoJs6 process.\n\nPlugin ABIs: %1$s\nABI of the AutoJs6 process: %2$s\n\nContinue downloading anyway?</string>
-    <string name="prompt_plugin_abi_mismatch_in_process_before_enable">This plugin is loaded into the AutoJs6 process, but its ABI list has no intersection with the ABI of the AutoJs6 process.\n\nPlugin ABIs: %1$s\nABI of the AutoJs6 process: %2$s\n\nContinue enabling anyway?</string>
+    <string name="prompt_plugin_abi_mismatch_in_process_before_download">This plugin is loaded into the SystemHelper process, but its ABI list has no intersection with the ABI of the SystemHelper process.\n\nPlugin ABIs: %1$s\nABI of the SystemHelper process: %2$s\n\nContinue downloading anyway?</string>
+    <string name="prompt_plugin_abi_mismatch_in_process_before_enable">This plugin is loaded into the SystemHelper process, but its ABI list has no intersection with the ABI of the SystemHelper process.\n\nPlugin ABIs: %1$s\nABI of the SystemHelper process: %2$s\n\nContinue enabling anyway?</string>
     <string name="prompt_plugin_batch_hide">Hide the selected plugins (%1$d)? They will no longer appear in Plugin Center list. You can manage hidden plugins in Plugin Center global settings.</string>
     <string name="prompt_plugin_batch_uninstall">Uninstall the selected plugins (%1$d)? The system then asks you to confirm each of them.</string>
     <string name="prompt_plugin_hide_from_center">After hiding, this plugin will no longer appear in Plugin Center list. You can manage hidden plugins in Plugin Center global settings.</string>
-    <string name="prompt_plugin_matched_version_requires_reinstall">The plugin version matched to this AutoJs6 build is lower than the installed version. Android cannot install a lower version over an existing app.\n\nInstalled: %1$s\nMatched: %2$s\n\nThe matched version is downloaded and checked first, then the plugin is uninstalled. Once the uninstallation is done, Plugin Center installs the matched version while it is shown. This also holds after AutoJs6 restarts; cancelling the uninstallation ends the reinstall. Plugin app data will be removed.</string>
+    <string name="prompt_plugin_matched_version_requires_reinstall">The plugin version matched to this SystemHelper build is lower than the installed version. Android cannot install a lower version over an existing app.\n\nInstalled: %1$s\nMatched: %2$s\n\nThe matched version is downloaded and checked first, then the plugin is uninstalled. Once the uninstallation is done, Plugin Center installs the matched version while it is shown. This also holds after SystemHelper restarts; cancelling the uninstallation ends the reinstall. Plugin app data will be removed.</string>
     <string name="prompt_plugin_mount_conflict_override">Target \"%1$s\" already exists (type: %2$s). Continue to override it?</string>
     <string name="prompt_plugin_mount_occupied_by_plugin">Target \"%1$s\" is already occupied by plugin \"%2$s\" (%3$s). Disable that plugin\'s auto mount or change this mount target.</string>
     <string name="prompt_plugin_native_page_alignment">The native libraries in plugin %1$s are not aligned for 16 KB pages. This plugin may fail on this device. Upgrade the plugin before using it. Continue anyway?</string>
-    <string name="prompt_plugin_requires_higher_host_version_before_install">Plugin %1$s requires a higher version of AutoJs6 (required versionCode: %2$d, current versionCode: %3$d). Once installed, it cannot be enabled until AutoJs6 is upgraded.\n\nInstall anyway?</string>
+    <string name="prompt_plugin_requires_higher_host_version_before_install">Plugin %1$s requires a higher version of SystemHelper (required versionCode: %2$d, current versionCode: %3$d). Once installed, it cannot be enabled until SystemHelper is upgraded.\n\nInstall anyway?</string>
     <string name="prompt_terminal_plugin_application_disabled">Android has disabled 3-Shell Terminal. Enable the app in its system settings, then try again.</string>
     <string name="prompt_terminal_plugin_enable_required">3-Shell Terminal is disabled or not authorized in Plugin Center. Enable and authorize it before using the terminal.</string>
     <string name="prompt_terminal_plugin_install_required">Install 3-Shell Terminal from Plugin Center to use the terminal. The built-in terminal has moved into this plugin.</string>
-    <string name="prompt_terminal_plugin_requires_host">3-Shell Terminal requires AutoJs6 build %1$d or later. Update AutoJs6, or install a compatible plugin version from Plugin Center.</string>
-    <string name="prompt_terminal_plugin_update_required">The installed 3-Shell Terminal does not provide the terminal entry this AutoJs6 build expects. Update the plugin from Plugin Center.</string>
+    <string name="prompt_terminal_plugin_requires_host">3-Shell Terminal requires SystemHelper build %1$d or later. Update SystemHelper, or install a compatible plugin version from Plugin Center.</string>
+    <string name="prompt_terminal_plugin_update_required">The installed 3-Shell Terminal does not provide the terminal entry this SystemHelper build expects. Update the plugin from Plugin Center.</string>
     <string name="prompt_three_stove_agent_launcher_unavailable">The 3-Stove Agent task page is unavailable. Check whether the app is enabled and up to date in the Plugin Center.</string>
-    <string name="prompt_three_stove_agent_trust">You authorized this plugin manually, but its signer is not official or trusted. Allow this signer to use AutoJs6 model and device capabilities?</string>
+    <string name="prompt_three_stove_agent_trust">You authorized this plugin manually, but its signer is not official or trusted. Allow this signer to use SystemHelper model and device capabilities?</string>
     <string name="python_long_running_notification_channel_description">Status and stop controls for user-started long-running Python projects</string>
     <string name="python_long_running_notification_channel_name">Python long-running tasks</string>
     <string name="python_long_running_notification_preparing" tools:ignore="TypographyEllipsis">Preparing the Python runtime...</string>
@@ -541,7 +543,7 @@
     <string name="settings_transfer_category_not_resettable">Not restored to defaults</string>
     <string name="settings_transfer_category_password">Protected by a password, tap to enter it</string>
     <string name="settings_transfer_category_refined">%1$d of %2$d entries chosen</string>
-    <string name="settings_transfer_credentials_warning">Credentials and authorizations (the GitHub token, the authorizations of the plugin center, the trusted clients of MCP Server and 3-Stove Agent, the grants of the Bun host) are encrypted with a key of this device. Without a password, only AutoJs6 on this device can import them, not another device, and not after a factory reset; the next page lets you set a password for importing them elsewhere. The encryption can be broken offline, so keep the file safe all the same.</string>
+    <string name="settings_transfer_credentials_warning">Credentials and authorizations (the GitHub token, the authorizations of the plugin center, the trusted clients of MCP Server and 3-Stove Agent, the grants of the Bun host) are encrypted with a key of this device. Without a password, only SystemHelper on this device can import them, not another device, and not after a factory reset; the next page lets you set a password for importing them elsewhere. The encryption can be broken offline, so keep the file safe all the same.</string>
     <string name="settings_transfer_credentials_warning_title">Export credentials?</string>
     <string name="settings_transfer_deploy_cancel_rest">Cancel the rest</string>
     <string name="settings_transfer_deploy_cancelled">Cancelled</string>
@@ -553,7 +555,7 @@
     <string name="settings_transfer_deploy_failure_declined">The plugin was not installed or enabled; its settings were not imported</string>
     <string name="settings_transfer_deploy_failure_io">The directory cannot be created; the setting keeps its current value</string>
     <string name="settings_transfer_deploy_failure_network">The download failed; the setting keeps its current value</string>
-    <string name="settings_transfer_deploy_failure_permission">AutoJs6 lacks \"All files access\"; the setting keeps its current value</string>
+    <string name="settings_transfer_deploy_failure_permission">SystemHelper lacks \"All files access\"; the setting keeps its current value</string>
     <string name="settings_transfer_deploy_failure_unavailable">This version does not offer the font; the setting keeps its current value</string>
     <string name="settings_transfer_deploy_install_ace" tools:ignore="TypographyEllipsis">Install...</string>
     <string name="settings_transfer_deploy_install_plugin">Install the plugin</string>
@@ -562,11 +564,11 @@
     <string name="settings_transfer_deploy_running">In progress</string>
     <string name="settings_transfer_deploy_waiting">Waiting</string>
     <string name="settings_transfer_description">Settings are exported by category into a zip file, which can be imported on this or another device.</string>
-    <string name="settings_transfer_error_interrupted">AutoJs6 was closed while the settings were being changed. Check the settings, or undo the last import.</string>
+    <string name="settings_transfer_error_interrupted">SystemHelper was closed while the settings were being changed. Check the settings, or undo the last import.</string>
     <string name="settings_transfer_error_invalid_file">A category file in the settings file is damaged</string>
     <string name="settings_transfer_error_invalid_manifest">The manifest.json of the settings file is damaged or of another format</string>
     <string name="settings_transfer_error_io">Cannot access the file: %1$s</string>
-    <string name="settings_transfer_error_locked">The credentials in this file were encrypted on another device or by another build of AutoJs6, so this device cannot decrypt them</string>
+    <string name="settings_transfer_error_locked">The credentials in this file were encrypted on another device or by another build of SystemHelper, so this device cannot decrypt them</string>
     <string name="settings_transfer_error_missing_file">The settings file lacks a file that its manifest.json lists</string>
     <string name="settings_transfer_error_not_an_archive">Not a settings file (not a zip archive)</string>
     <string name="settings_transfer_error_too_large">The settings file would exceed %1$s, the largest size allowed. Choose fewer categories.</string>
@@ -577,9 +579,9 @@
     <string name="settings_transfer_export_done_title">Settings exported</string>
     <string name="settings_transfer_export_failed_title">Export failed</string>
     <string name="settings_transfer_export_plugin_failed">%1$s: not exported (%2$s)</string>
-    <string name="settings_transfer_export_plugins_sealed">The settings of %1$s contain keys or tokens and are encrypted with a key of this device; only AutoJs6 on this device can import them</string>
+    <string name="settings_transfer_export_plugins_sealed">The settings of %1$s contain keys or tokens and are encrypted with a key of this device; only SystemHelper on this device can import them</string>
     <string name="settings_transfer_export_plugins_sealed_password">The settings of %1$s contain keys or tokens and are encrypted with a key of this device and with the password you set. On another device, enter the password to import them</string>
-    <string name="settings_transfer_export_sealed">Credentials are encrypted with a key of this device and can only be imported by AutoJs6 on this device</string>
+    <string name="settings_transfer_export_sealed">Credentials are encrypted with a key of this device and can only be imported by SystemHelper on this device</string>
     <string name="settings_transfer_export_sealed_password">Credentials are encrypted with a key of this device and with the password you set. On another device, enter the password to import them</string>
     <string name="settings_transfer_export_summary">Choose categories and save them to a zip file</string>
     <string name="settings_transfer_export_unexportable">%1$d values were left out because they cannot be written (such as NaN)</string>
@@ -588,19 +590,19 @@
     <string name="settings_transfer_import">Import settings</string>
     <string name="settings_transfer_import_applying" tools:ignore="TypographyEllipsis">Importing the settings...</string>
     <string name="settings_transfer_import_canceled">Import canceled, no setting was changed</string>
-    <string name="settings_transfer_import_credentials_locked">The credentials in this file were encrypted on another device or by another build of AutoJs6. This device cannot decrypt them, so they cannot be imported.</string>
+    <string name="settings_transfer_import_credentials_locked">The credentials in this file were encrypted on another device or by another build of SystemHelper. This device cannot decrypt them, so they cannot be imported.</string>
     <string name="settings_transfer_import_credentials_password">The credentials in this file are protected by a password. To import them, tap \"Credentials and authorizations\" on the next page and enter the password set when exporting.</string>
     <string name="settings_transfer_import_done_title">Settings imported</string>
     <string name="settings_transfer_import_failed_title">Import failed</string>
-    <string name="settings_transfer_import_file">File: %1$s\nExported at: %2$s\nExported by: AutoJs6 %3$s (%4$d)\nDevice: %5$s (API %6$d)\nCategories: %7$d\nEntries: %8$d</string>
-    <string name="settings_transfer_import_newer_format">The file has format version %1$d, newer than version %2$d of this AutoJs6. You can go on: entries this version does not know are skipped.</string>
+    <string name="settings_transfer_import_file">File: %1$s\nExported at: %2$s\nExported by: SystemHelper %3$s (%4$d)\nDevice: %5$s (API %6$d)\nCategories: %7$d\nEntries: %8$d</string>
+    <string name="settings_transfer_import_newer_format">The file has format version %1$d, newer than version %2$d of this SystemHelper. You can go on: entries this version does not know are skipped.</string>
     <string name="settings_transfer_import_other_file">Other file</string>
     <string name="settings_transfer_import_other_host">The file was exported by %1$s, not by this app (%2$s). You can go on: entries with the same names are imported, the others are skipped.</string>
     <string name="settings_transfer_import_reading" tools:ignore="TypographyEllipsis">Reading the settings file...</string>
     <string name="settings_transfer_import_summary">Choose a settings file and the categories to import</string>
     <string name="settings_transfer_import_unknown_categories">Categories unknown to this version (skipped): %1$d</string>
-    <string name="settings_transfer_locked_no_password">These credentials were exported without a password, so only AutoJs6 on the device that exported them can import them</string>
-    <string name="settings_transfer_locked_no_password_plugin">These plugin settings were exported without a password, so only AutoJs6 on the device that exported them can import them</string>
+    <string name="settings_transfer_locked_no_password">These credentials were exported without a password, so only SystemHelper on the device that exported them can import them</string>
+    <string name="settings_transfer_locked_no_password_plugin">These plugin settings were exported without a password, so only SystemHelper on the device that exported them can import them</string>
     <string name="settings_transfer_password">Password</string>
     <string name="settings_transfer_password_checking" tools:ignore="TypographyEllipsis">Checking the password...</string>
     <string name="settings_transfer_password_confirm">Repeat the password</string>
@@ -626,7 +628,7 @@
     <string name="settings_transfer_plugin_failure_timeout">timed out</string>
     <string name="settings_transfer_plugin_missing">%1$s, not available on this device yet</string>
     <string name="settings_transfer_plugin_sensitive">%1$s, contains keys or tokens</string>
-    <string name="settings_transfer_plugin_sensitive_warning">The settings of %1$s contain keys or tokens, which are encrypted with a key of this device. Without a password, only AutoJs6 on this device can import them, not another device, and not after a factory reset; the next page lets you set a password for importing them elsewhere. The encryption can be broken offline, so keep the file safe all the same.</string>
+    <string name="settings_transfer_plugin_sensitive_warning">The settings of %1$s contain keys or tokens, which are encrypted with a key of this device. Without a password, only SystemHelper on this device can import them, not another device, and not after a factory reset; the next page lets you set a password for importing them elsewhere. The encryption can be broken offline, so keep the file safe all the same.</string>
     <string name="settings_transfer_plugin_sensitive_warning_title">Export plugin keys?</string>
     <string name="settings_transfer_plugin_unavailable">Unavailable: %1$s</string>
     <string name="settings_transfer_plugins_group">Official plugins</string>
@@ -651,28 +653,28 @@
     <string name="settings_transfer_result_data_removed">%1$s: %2$d removed</string>
     <string name="settings_transfer_result_deployments">Deployments succeeded: %1$d, failed: %2$d</string>
     <string name="settings_transfer_result_effects_failed">Not applied yet (applied after a restart): %1$s</string>
-    <string name="settings_transfer_result_launcher_icon">The launcher icon changes when this page closes. AutoJs6 may leave the screen then; open it again from its new icon.</string>
+    <string name="settings_transfer_result_launcher_icon">The launcher icon changes when this page closes. SystemHelper may leave the screen then; open it again from its new icon.</string>
     <string name="settings_transfer_result_notification_permission">The foreground service needs the permission to post notifications</string>
     <string name="settings_transfer_result_plugin_backup_failed">could not back up its settings first: %1$s</string>
     <string name="settings_transfer_result_plugin_imported">%1$s: %2$d written, %3$d skipped</string>
     <string name="settings_transfer_result_plugin_not_undone">Undoing this import does not restore the settings of %1$s: they are not in the internal backup</string>
     <string name="settings_transfer_result_plugin_restart">Some imported settings take effect after the plugin restarts: %1$s</string>
-    <string name="settings_transfer_result_restart">Some settings take effect after AutoJs6 restarts</string>
+    <string name="settings_transfer_result_restart">Some settings take effect after SystemHelper restarts</string>
     <string name="settings_transfer_result_restore_shortcuts">Restore shortcuts</string>
     <string name="settings_transfer_result_shortcuts_kept">Shortcuts kept on the home screen: %1$d</string>
     <string name="settings_transfer_result_shortcuts_restore">Imported shortcuts that are not on the home screen can be restored in Settings > Config > Shortcut backup</string>
     <string name="settings_transfer_result_skipped">Skipped (current values kept):</string>
     <string name="settings_transfer_setup_wizard">Settings import wizard</string>
     <string name="settings_transfer_setup_wizard_choose">Choose file</string>
-    <string name="settings_transfer_setup_wizard_content">If the settings of AutoJs6 were exported before, on another device or before reinstalling, choose that settings file to import them: tick the categories to import, and undo the import later if needed. Without such a file, skip this wizard. The import is also available in Settings > Config > Manage AutoJs6 settings.</string>
+    <string name="settings_transfer_setup_wizard_content">If the settings of SystemHelper were exported before, on another device or before reinstalling, choose that settings file to import them: tick the categories to import, and undo the import later if needed. Without such a file, skip this wizard. The import is also available in Settings > Config > Manage SystemHelper settings.</string>
     <string name="settings_transfer_skip_declined">Deployments declined: %1$d</string>
     <string name="settings_transfer_skip_invalid_value">Invalid values: %1$d</string>
     <string name="settings_transfer_skip_newer_format">From a newer version: %1$d</string>
     <string name="settings_transfer_skip_target_missing">Plugins not installed: %1$d</string>
     <string name="settings_transfer_skip_type_mismatch">Wrong types: %1$d</string>
     <string name="settings_transfer_skip_unknown_key">Unknown entries: %1$d</string>
-    <string name="settings_transfer_summary">Export, import and back up the settings of AutoJs6 by category</string>
-    <string name="settings_transfer_title">Manage AutoJs6 settings</string>
+    <string name="settings_transfer_summary">Export, import and back up the settings of SystemHelper by category</string>
+    <string name="settings_transfer_title">Manage SystemHelper settings</string>
     <string name="settings_transfer_undo_applying" tools:ignore="TypographyEllipsis">Undoing the last import...</string>
     <string name="settings_transfer_undo_confirm">The %1$d categories that the import of %2$s changed get back the values they had before it. This undo cannot be undone.</string>
     <string name="settings_transfer_undo_done_title">Last import undone</string>
@@ -688,7 +690,7 @@
     <string name="shortcut_backup_default_icons">Use default icons in bulk</string>
     <string name="shortcut_backup_default_icons_applied">Backup icons completed with defaults: %1$d</string>
     <string name="shortcut_backup_default_icons_summary">Fill only missing backup icons. Saved and manually chosen icons are kept.</string>
-    <string name="shortcut_backup_description">New and existing system-pinned AutoJs6 shortcuts are saved automatically. Complete any unreadable icons before restoration. Export before uninstalling. Backups contain settings and icons; save scripts separately. Restore scripts and storage permissions first. Removed or ignored shortcuts are not selected by default.</string>
+    <string name="shortcut_backup_description">New and existing system-pinned SystemHelper shortcuts are saved automatically. Complete any unreadable icons before restoration. Export before uninstalling. Backups contain settings and icons; save scripts separately. Restore scripts and storage permissions first. Removed or ignored shortcuts are not selected by default.</string>
     <string name="shortcut_backup_empty">No shortcuts need to be restored</string>
     <string name="shortcut_backup_error">Shortcut backup: %1$s</string>
     <string name="shortcut_backup_exported">Backup exported</string>
@@ -720,7 +722,7 @@
     <string name="summary_ace_indent_guides_enabled">Show vertical guides for code indentation</string>
     <string name="summary_ace_inline_completion_preview_enabled">Preview the first suggestion in gray after the cursor</string>
     <string name="summary_ace_line_numbers_enabled">Show line numbers in the editor gutter</string>
-    <string name="summary_ace_lsp_declaration_groups">Choose optional AutoJs6 declaration groups</string>
+    <string name="summary_ace_lsp_declaration_groups">Choose optional SystemHelper declaration groups</string>
     <string name="summary_ace_lsp_declaration_groups_disabled">Off</string>
     <string name="summary_ace_lsp_enabled">Enable LSP-powered editor assistance</string>
     <string name="summary_ace_lsp_file_types">Choose file types that can use LSP features</string>
@@ -738,7 +740,7 @@
     <string name="summary_ace_word_wrap_enabled">Wrap long lines inside the editor viewport</string>
     <string name="summary_auto_reconnect">Reconnect automatically after an unexpected disconnect. An explicit disconnect on either side is respected</string>
     <string name="summary_bun_device_info_grant">Let Bun scripts read the device brand, model and Android version through the capability bridge (device.info, no identifiers); applies from the next run</string>
-    <string name="summary_bun_host_info_grant">Offer Bun scripts a read-only snapshot of the AutoJs6 version and language through AUTOJS6_HOST_INFO_FILE; applies from the next run</string>
+    <string name="summary_bun_host_info_grant">Offer Bun scripts a read-only snapshot of the SystemHelper version and language through AUTOJS6_HOST_INFO_FILE; applies from the next run</string>
     <string name="summary_bun_ui_compose_grant">Allow scripts to render Compose windows, dialogs and overlays</string>
     <string name="summary_bun_ui_layout_grant">Allow scripts to open and update native layout windows</string>
     <string name="summary_bun_ui_toast_grant">Let Bun scripts show short toast messages through the capability bridge (ui.toast); applies from the next run</string>
@@ -753,7 +755,7 @@
     <string name="summary_dex_compiler_experimental_disabled_with_selection">Built-in D8/dx only; retained provider: %1$s</string>
     <string name="summary_dex_compiler_experimental_selected">Raw runtime.loadJar JARs prefer %1$s; failures fall back to built-in D8/dx</string>
     <string name="summary_dex_compiler_last_failure_details">Last provider failure: %1$s</string>
-    <string name="summary_dex_compiler_last_path_builtin">Last JAR load: AutoJs6 built-in compiler</string>
+    <string name="summary_dex_compiler_last_path_builtin">Last JAR load: SystemHelper built-in compiler</string>
     <string name="summary_dex_compiler_last_path_cache_hit">Last JAR load: reused a verified cached result</string>
     <string name="summary_dex_compiler_last_path_plugin">Last JAR load: compiled by the selected plugin</string>
     <string name="summary_editor_auto_show_log_bottom_sheet_on_run">Automatically open the bottom log panel after the editor Run button starts a script</string>
@@ -772,7 +774,7 @@
     <string name="summary_extending_js_build_in_objects">Increase code flexibility and enable richer functionality by extending JavaScript built-in objects</string>
     <string name="summary_github_token_not_set">Not set. GitHub API requests are anonymous.</string>
     <string name="summary_github_token_set">Set. Hidden for privacy; ending in %1$s.</string>
-    <string name="summary_guard_mode">Prevent automation actions from scripts when AutoJs6 is in the foreground</string>
+    <string name="summary_guard_mode">Prevent automation actions from scripts when SystemHelper is in the foreground</string>
     <string name="summary_hang_reports">View and share the thread dumps written when the main thread stopped responding, and the freeze records</string>
     <string name="summary_lan_discovery">Advertise this device as _autojs6._tcp so VSCode (extension 1.1.0+) or JetBrains IDEs (plugin 1.0.0+) list it when connecting over LAN</string>
     <string name="summary_leakcanary">Watch the objects of finished scripts (engines, runtimes, threads, floating windows) and of destroyed pages, and dump the heap with a notification when they are not collected. Debug builds only</string>
@@ -804,7 +806,7 @@
     <string name="summary_plugin_settings_page_terminal">Text size, terminal colors and font, Node.js integration, command completion notifications</string>
     <string name="summary_plugin_settings_page_three_stove_agent">Default preset, access mode, tool groups, limits, voice input, floating ball, alerts</string>
     <string name="summary_plugin_show_official_plugins">Display online-installable plugins from the official repositories</string>
-    <string name="summary_plugin_show_third_party_plugins">Display online-installable plugins collected in Auto.js-SDK-Plugins-Garage</string>
+    <string name="summary_plugin_show_third_party_plugins">Display online-installable plugins collected in the SystemHelper plugin catalog</string>
     <string name="summary_plugin_variant_priority_manage">When multiple variants exist for the same plugin engine, available plugins can be used in order by adjusting variant priority</string>
     <string name="summary_plugin_visibility_hidden">This plugin is hidden from Plugin Center list</string>
     <string name="summary_pre_execute_script">Execute before the script file</string>
@@ -950,17 +952,17 @@
     <string name="text_apk_services_none_declared">None declared</string>
     <string name="text_apk_services_not_declared">Not declared: %1$s</string>
     <string name="text_apk_services_summary">An unchecked service is not declared by the app: the app is not listed in the system\'s accessibility settings or notification access settings, and scripts get an error when they use automation (auto, selectors, gestures) or notification events.</string>
-    <string name="text_apk_template_plugin_risk_prompt">The installed APK Builder template plugin is not fully compatible with the current AutoJs6 version. Continuing may cause the packaged app to fail to start, use mismatched APIs, or miss some modules.</string>
+    <string name="text_apk_template_plugin_risk_prompt">The installed APK Builder template plugin is not fully compatible with the current SystemHelper version. Continuing may cause the packaged app to fail to start, use mismatched APIs, or miss some modules.</string>
     <string name="text_apk_template_unavailable">APK Builder template is unavailable</string>
-    <string name="text_apk_template_unavailable_prompt">No usable APK Builder template was found. This AutoJs6 build does not include built-in template.apk, and no readable APK Builder template plugin is available. Install and enable a matching template plugin, then try again.</string>
+    <string name="text_apk_template_unavailable_prompt">No usable APK Builder template was found. This SystemHelper build does not include built-in template.apk, and no readable APK Builder template plugin is available. Install and enable a matching template plugin, then try again.</string>
     <string name="text_app_language">Language</string>
     <string name="text_app_name">App name</string>
-    <string name="text_app_shortcut_docs_long_label">AutoJs6 Docs</string>
+    <string name="text_app_shortcut_docs_long_label">SystemHelper Docs</string>
     <string name="text_app_shortcut_docs_short_label">Docs</string>
-    <string name="text_app_shortcut_log_long_label">AutoJs6 Log</string>
-    <string name="text_app_shortcut_plugin_center_long_label">AutoJs6 Plugins</string>
+    <string name="text_app_shortcut_log_long_label">SystemHelper Log</string>
+    <string name="text_app_shortcut_plugin_center_long_label">SystemHelper Plugins</string>
     <string name="text_app_shortcut_plugin_center_short_label">Plugins</string>
-    <string name="text_app_shortcut_settings_long_label">AutoJs6 Settings</string>
+    <string name="text_app_shortcut_settings_long_label">SystemHelper Settings</string>
     <string name="text_app_update_problem_not_newer">The package version (%1$d) is not higher than the installed version (%2$d).</string>
     <string name="text_app_update_problem_package_mismatch">The package name is not %1$s (got %2$s). The file may have been replaced.</string>
     <string name="text_app_update_problem_signer_mismatch">The package is not signed with a certificate of the installed %1$s. The file may have been replaced.</string>
@@ -982,7 +984,7 @@
     <string name="text_auto_rename">Auto rename</string>
     <string name="text_autojs4_comparison">AutoJs4 comparison</string>
     <string name="text_autojs4_comparison_different">%1$d differences in console output</string>
-    <string name="text_autojs4_comparison_duration">Duration: AutoJs6 %1$s, AutoJs4 %2$s</string>
+    <string name="text_autojs4_comparison_duration">Duration: SystemHelper %1$s, AutoJs4 %2$s</string>
     <string name="text_autojs4_comparison_failed">%1$s failed: %2$s</string>
     <string name="text_autojs4_comparison_identical">Console output is identical</string>
     <string name="text_autojs4_comparison_running_with" tools:ignore="TypographyEllipsis">Running with %1$s...</string>
@@ -1044,7 +1046,7 @@
     <string name="text_choose_restore_path">Choose restore path</string>
     <string name="text_choose_scheme">Choose a scheme</string>
     <string name="text_choose_seed_color">Choose a seed color</string>
-    <string name="text_choose_window_background_as_theme_color">Use an AutoJs6 window background color as the theme color</string>
+    <string name="text_choose_window_background_as_theme_color">Use an SystemHelper window background color as the theme color</string>
     <string name="text_city_or_locality">City or Locality</string>
     <string name="text_class_or_package_name">Class / Package name</string>
     <string name="text_clean">Clean</string>
@@ -1177,13 +1179,13 @@
     <string name="text_codegen_model_installed_notice">Model installed</string>
     <string name="text_codegen_model_keep_both">Keep both</string>
     <string name="text_codegen_model_loading" tools:ignore="TypographyEllipsis">Loading...</string>
-    <string name="text_codegen_model_needs_host_update">Update AutoJs6 required</string>
+    <string name="text_codegen_model_needs_host_update">Update SystemHelper required</string>
     <string name="text_codegen_model_no_available">No models available to download</string>
     <string name="text_codegen_model_no_installed">No models installed</string>
     <string name="text_codegen_model_offline">Installed models remain available offline</string>
     <string name="text_codegen_model_operation_failed">Could not complete the operation</string>
     <string name="text_codegen_model_reason_catalog_changed">The model catalog has changed. Check for updates and try again</string>
-    <string name="text_codegen_model_reason_incompatible">The model is incompatible with this version of AutoJs6</string>
+    <string name="text_codegen_model_reason_incompatible">The model is incompatible with this version of SystemHelper</string>
     <string name="text_codegen_model_reason_invalid_package">The model file is invalid or damaged</string>
     <string name="text_codegen_model_reason_missing">The model file is missing or damaged</string>
     <string name="text_codegen_model_reason_network">Could not connect to the model source. Check your connection and retry</string>
@@ -1370,9 +1372,9 @@
     <string name="text_designer_changed_file_title">File changed by the designer</string>
     <string name="text_destination">Destination</string>
     <string name="text_deuteranopia">Deuteranopia (green-blind)</string>
-    <string name="text_dex_compiler_hint_busy">The plugin was busy. AutoJs6 used its built-in compiler; retry after a moment if needed.</string>
-    <string name="text_dex_compiler_hint_fallback">The plugin path could not finish safely. AutoJs6 used its built-in compiler once for the same request.</string>
-    <string name="text_dex_compiler_hint_timeout">The plugin timed out. AutoJs6 used its built-in compiler and bypasses the provider for the rest of this process.</string>
+    <string name="text_dex_compiler_hint_busy">The plugin was busy. SystemHelper used its built-in compiler; retry after a moment if needed.</string>
+    <string name="text_dex_compiler_hint_fallback">The plugin path could not finish safely. SystemHelper used its built-in compiler once for the same request.</string>
+    <string name="text_dex_compiler_hint_timeout">The plugin timed out. SystemHelper used its built-in compiler and bypasses the provider for the rest of this process.</string>
     <string name="text_dex_compiler_no_eligible_providers">No eligible same-signed DEX compiler provider is installed. Cancel to preserve the current selection, or confirm the built-in compiler.</string>
     <string name="text_dex_compiler_provider">Raw JAR compiler provider</string>
     <string name="text_dex_compiler_provider_discovery_failed">Provider discovery failed. Cancel to preserve the current selection, or confirm the built-in compiler.</string>
@@ -1389,8 +1391,8 @@
     <string name="text_documentation">Documents</string>
     <string name="text_documentation_source">Documentation source</string>
     <string name="text_download_all">Download all</string>
-    <string name="text_download_and_install_autojs6_including_above_abi">Download and install the version of AutoJs6 that includes the above ABI (the file name contains \"%s\")</string>
-    <string name="text_download_and_install_autojs6_including_all_abis">Download and install the version of AutoJs6 that includes all ABIs (the file name contains \"universal\")</string>
+    <string name="text_download_and_install_autojs6_including_above_abi">Download and install the version of SystemHelper that includes the above ABI (the file name contains \"%s\")</string>
+    <string name="text_download_and_install_autojs6_including_all_abis">Download and install the version of SystemHelper that includes all ABIs (the file name contains \"universal\")</string>
     <string name="text_download_cancelled">Download cancelled</string>
     <string name="text_download_continues_in_background">The download continues in the background</string>
     <string name="text_download_failure_downloaded">Downloaded: %1$s / %2$s</string>
@@ -1398,7 +1400,7 @@
     <string name="text_download_failure_http_status">HTTP status: %1$d</string>
     <string name="text_download_failure_retries">Automatic retries: %1$d</string>
     <string name="text_download_interruption_warning">Current downloading will be interrupted if continue</string>
-    <string name="text_download_link_for_autojs6">Download link for AutoJs6</string>
+    <string name="text_download_link_for_autojs6">Download link for SystemHelper</string>
     <string name="text_download_retrying">Download failed, retrying in %1$d s (%2$d/%3$d)</string>
     <string name="text_download_with_browser">Download with browser</string>
     <string name="text_download_with_system_download_manager">Download with the system download manager</string>
@@ -1746,9 +1748,9 @@
     <string name="text_hang_duration_seconds">%d s</string>
     <string name="text_hang_freeze_record">Frozen for %2$s from %1$s, running scripts: %3$d</string>
     <string name="text_hang_freeze_records">Freeze records (%d)</string>
-    <string name="text_hang_freeze_records_hint">AutoJs6 was frozen or suspended by the system during the periods below (deep sleep of the device is not included). Long freezes are usually caused by the power saving or background policies of the system.</string>
-    <string name="text_hang_notice_restart_content">At %1$s, the main thread of AutoJs6 did not respond for %2$s, so AutoJs6 restarted automatically and the tasks triggered by \"On AutoJs6 started up\" ran again.\n\nThe report can be viewed and shared in \"Settings &gt; Developer options &gt; Hang reports\".</string>
-    <string name="text_hang_notice_restart_title">AutoJs6 restarted automatically</string>
+    <string name="text_hang_freeze_records_hint">SystemHelper was frozen or suspended by the system during the periods below (deep sleep of the device is not included). Long freezes are usually caused by the power saving or background policies of the system.</string>
+    <string name="text_hang_notice_restart_content">At %1$s, the main thread of SystemHelper did not respond for %2$s, so SystemHelper restarted automatically and the tasks triggered by \"On SystemHelper started up\" ran again.\n\nThe report can be viewed and shared in \"Settings &gt; Developer options &gt; Hang reports\".</string>
+    <string name="text_hang_notice_restart_title">SystemHelper restarted automatically</string>
     <string name="text_hang_report_kind_restart">Restarted automatically</string>
     <string name="text_hang_report_kind_restart_skipped">Not restarted (already restarted 2 times in 10 minutes)</string>
     <string name="text_hang_report_kind_unresponsive">Not responding</string>
@@ -1873,7 +1875,7 @@
     <string name="text_launch_splash_visible">Show splash screen on launch</string>
     <string name="text_launcher_icon_title">Launcher icon</string>
     <string name="text_launcher_shortcuts">Launcher shortcuts</string>
-    <string name="text_launcher_shortcuts_may_be_lost_after_launcher_icon_changed">Switching launcher icons on some devices may cause all existing AutoJs6 shortcuts to be lost, please proceed with caution</string>
+    <string name="text_launcher_shortcuts_may_be_lost_after_launcher_icon_changed">Switching launcher icons on some devices may cause all existing SystemHelper shortcuts to be lost, please proceed with caution</string>
     <string name="text_licenses">Open Sources Licenses</string>
     <string name="text_lines_and_size">%1$d lines, %2$s</string>
     <string name="text_listeners">Listeners</string>
@@ -2162,9 +2164,9 @@
     <string name="text_plugin_abi_choice_auto">Automatic (currently %s)</string>
     <string name="text_plugin_abi_choice_fell_back">The chosen ABI %1$s has no package in this version, %2$s is used automatically this time</string>
     <string name="text_plugin_abi_label_device">Preferred ABI of the device</string>
-    <string name="text_plugin_abi_label_process">ABI of the AutoJs6 process</string>
+    <string name="text_plugin_abi_label_process">ABI of the SystemHelper process</string>
     <string name="text_plugin_abi_labeled">%1$s (%2$s)</string>
-    <string name="text_plugin_abi_reason_in_process">The plugin is loaded in the AutoJs6 process and must match the ABI of the AutoJs6 process</string>
+    <string name="text_plugin_abi_reason_in_process">The plugin is loaded in the SystemHelper process and must match the ABI of the SystemHelper process</string>
     <string name="text_plugin_abi_reason_not_provided">Not provided by this version</string>
     <string name="text_plugin_abi_reason_unsupported">Not supported by the device</string>
     <string name="text_plugin_abi_universal">Universal package</string>
@@ -2201,11 +2203,11 @@
     <string name="text_plugin_choose_abi_to_install">Choose ABI to download and install</string>
     <string name="text_plugin_deferred_empty_hint">No deferred plugins at the moment</string>
     <string name="text_plugin_deferred_installed_version">Installed: %1$s</string>
-    <string name="text_plugin_deferred_notice">The latest releases of these plugins need a higher version of AutoJs6, so they cannot be installed from Plugin Center. AutoJs6 is no longer maintained, and no new version will be published.</string>
-    <string name="text_plugin_deferred_notice_with_published_host">The latest releases of these plugins need a higher version of AutoJs6 than the published %1$s (versionCode: %2$d), so they cannot be installed from Plugin Center. AutoJs6 is no longer maintained, and no new version will be published.</string>
+    <string name="text_plugin_deferred_notice">The latest releases of these plugins need a higher version of SystemHelper, so they cannot be installed from Plugin Center. SystemHelper is no longer maintained, and no new version will be published.</string>
+    <string name="text_plugin_deferred_notice_with_published_host">The latest releases of these plugins need a higher version of SystemHelper than the published %1$s (versionCode: %2$d), so they cannot be installed from Plugin Center. SystemHelper is no longer maintained, and no new version will be published.</string>
     <string name="text_plugin_deferred_plugins">Deferred plugins</string>
     <string name="text_plugin_deferred_plugins_with_count">Deferred plugins (%1$d)</string>
-    <string name="text_plugin_deferred_requires_host_version">Requires AutoJs6 versionCode: %1$d</string>
+    <string name="text_plugin_deferred_requires_host_version">Requires SystemHelper versionCode: %1$d</string>
     <string name="text_plugin_download_again">Download again</string>
     <string name="text_plugin_download_and_install">Download and install</string>
     <string name="text_plugin_download_cd_cancel">Cancel the download of %1$s</string>
@@ -2227,7 +2229,7 @@
     <string name="text_plugin_downloaded">Downloaded</string>
     <string name="text_plugin_hidden_manage">Manage hidden plugins</string>
     <string name="text_plugin_install_wizard_all_installed">All selected plugins are installed (%1$d)</string>
-    <string name="text_plugin_install_wizard_allow_unknown_apps">Allow AutoJs6 to install unknown apps, then return to continue</string>
+    <string name="text_plugin_install_wizard_allow_unknown_apps">Allow SystemHelper to install unknown apps, then return to continue</string>
     <string name="text_plugin_install_wizard_cancel_remaining">Stop installing</string>
     <string name="text_plugin_install_wizard_choose_failed_download">Choose a plugin whose download failed</string>
     <string name="text_plugin_install_wizard_confirm_in_system_installer">Confirm the installation in the system installer. The next plugin starts automatically afterwards</string>
@@ -2236,7 +2238,7 @@
     <string name="text_plugin_install_wizard_hint">Tick the plugins you need and install them in one batch. Every plugin stays available in the Plugin Center later</string>
     <string name="text_plugin_install_wizard_incompatible_confirm">The following plugins may be incompatible with this device (ABI or native page size). Continue anyway?\n\n%1$s</string>
     <string name="text_plugin_install_wizard_incompatible_hint">May be incompatible with this device</string>
-    <string name="text_plugin_install_wizard_incompatible_host_hint">Requires a higher version of AutoJs6</string>
+    <string name="text_plugin_install_wizard_incompatible_host_hint">Requires a higher version of SystemHelper</string>
     <string name="text_plugin_install_wizard_index_unavailable">The plugin index could not be loaded: %1$s</string>
     <string name="text_plugin_install_wizard_index_unavailable_hosts_tried">The plugin index could not be loaded. Domains tried:\n%1$s</string>
     <string name="text_plugin_install_wizard_install_not_confirmed">The installation was not confirmed</string>
@@ -2521,7 +2523,7 @@
     <string name="text_run_on_screen_off">On screen turned off</string>
     <string name="text_run_on_screen_on">On screen turned on</string>
     <string name="text_run_on_screen_unlock">On screen unlocked</string>
-    <string name="text_run_on_startup">On AutoJs6 started up</string>
+    <string name="text_run_on_startup">On SystemHelper started up</string>
     <string name="text_run_on_time_tick">On every minute</string>
     <string name="text_run_on_user_defined_broadcast">On custom broadcast</string>
     <string name="text_run_simplified">Run</string>
@@ -2544,7 +2546,7 @@
     <string name="text_saved_to_download">Saved to Download: %1$s</string>
     <string name="text_saving" tools:ignore="TypographyEllipsis">Saving...</string>
     <string name="text_scan_qr_code">Scan QR code</string>
-    <string name="text_scan_qr_code_to_connect_hint">Point the camera at the QR code shown by the AutoJs6 VSCode extension or JetBrains plugin</string>
+    <string name="text_scan_qr_code_to_connect_hint">Point the camera at the QR code shown by the SystemHelper VSCode extension or JetBrains plugin</string>
     <string name="text_scheduled_restart_backend">Backend</string>
     <string name="text_scheduled_restart_start_delay">Start delay</string>
     <string name="text_screen_capture_request_delay">Screen capture permission request delay</string>
@@ -2687,15 +2689,15 @@
     <string name="text_theme_preview_previous">Prev</string>
     <string name="text_theme_preview_use">Use</string>
     <string name="text_theme_previewer">Theme previewer</string>
-    <string name="text_three_stove_agent_link_unavailable">3-Stove Agent could not connect to AutoJs6 (%1$s). %2$s</string>
+    <string name="text_three_stove_agent_link_unavailable">3-Stove Agent could not connect to SystemHelper (%1$s). %2$s</string>
     <string name="text_three_stove_agent_unavailable_disabled">Enable 3-Stove Agent in the Plugin Center, and check that the app is not disabled in the system settings.</string>
-    <string name="text_three_stove_agent_unavailable_incompatible">3-Stove Agent and this version of AutoJs6 are incompatible. Update both to the latest version.</string>
+    <string name="text_three_stove_agent_unavailable_incompatible">3-Stove Agent and this version of SystemHelper are incompatible. Update both to the latest version.</string>
     <string name="text_three_stove_agent_unavailable_no_response">The 3-Stove Agent service did not respond. Allow 3-Stove Agent to start automatically and run in the background in the system settings, then try again.</string>
     <string name="text_three_stove_agent_unavailable_not_activated">Open the 3-Stove Agent app once, then try again.</string>
     <string name="text_three_stove_agent_unavailable_not_installed">Install 3-Stove Agent from the Plugin Center.</string>
-    <string name="text_three_stove_agent_unavailable_not_trusted">Authorize 3-Stove Agent in the Plugin Center. If its signature is not recognized, open AutoJs6 from 3-Stove Agent to confirm it.</string>
+    <string name="text_three_stove_agent_unavailable_not_trusted">Authorize 3-Stove Agent in the Plugin Center. If its signature is not recognized, open SystemHelper from 3-Stove Agent to confirm it.</string>
     <string name="text_three_stove_agent_unavailable_request_dropped">The connection request failed verification or had invalid script directory settings. Update 3-Stove Agent to the latest version and try again.</string>
-    <string name="text_three_stove_agent_unavailable_roots_rejected">The script directories set in 3-Stove Agent were not accepted: each directory must exist in shared storage (not in a hidden directory or under Android/data or Android/obb) and must not be a parent of the AutoJs6 working directory. Change the script directories in the 3-Stove Agent settings and try again.</string>
+    <string name="text_three_stove_agent_unavailable_roots_rejected">The script directories set in 3-Stove Agent were not accepted: each directory must exist in shared storage (not in a hidden directory or under Android/data or Android/obb) and must not be a parent of the SystemHelper working directory. Change the script directories in the 3-Stove Agent settings and try again.</string>
     <string name="text_time_count_limit">At most %1$d times</string>
     <string name="text_time_list_hint">Tap a time to change it, long press to remove it</string>
     <string name="text_timed_task_backend_title">Timed task scheduling engine</string>
@@ -2720,7 +2722,7 @@
     <string name="text_typescript_project_rename">Rename project symbol</string>
     <string name="text_typescript_project_rename_applied">Project symbol renamed in all affected files</string>
     <string name="text_typescript_project_rename_preview">Rename \"%1$s\" to \"%2$s\" in %3$d files (%4$d references)? All affected files will be saved as one transaction.</string>
-    <string name="text_unable_to_build_apk_as_autojs6_does_not_include_selected_abi">The selected ABI \"%s\" cannot be used to create a packaged application, because the current version of AutoJs6 does not include the above ABI.</string>
+    <string name="text_unable_to_build_apk_as_autojs6_does_not_include_selected_abi">The selected ABI \"%s\" cannot be used to create a packaged application, because the current version of SystemHelper does not include the above ABI.</string>
     <string name="text_unavailable">Unavailable</string>
     <string name="text_unavailable_abi_for">ABI \"%s\" is unavailable</string>
     <string name="text_unbound">Unbound</string>
@@ -2755,7 +2757,7 @@
     <string name="text_use_canonical_keys">Use canonical keys</string>
     <string name="text_use_canonical_keys_content">These keys in project.json will be renamed to their canonical keys. The settings stay the same (a reversed key gets the opposite value).</string>
     <string name="text_use_canonical_keys_done">Canonical keys are used now</string>
-    <string name="text_use_canonical_keys_note">From now on, saving and building write canonical keys only. Earlier versions of AutoJs6, AutoJs4 and AutoX do not recognize some canonical keys.</string>
+    <string name="text_use_canonical_keys_note">From now on, saving and building write canonical keys only. Earlier versions of SystemHelper, AutoJs4 and AutoX do not recognize some canonical keys.</string>
     <string name="text_use_canonical_keys_unchanged">project.json already uses canonical keys only</string>
     <string name="text_use_canonical_keys_unreadable">project.json cannot be read normally. Fix it before using canonical keys</string>
     <string name="text_use_default_icon">Use default icon</string>
@@ -2822,6 +2824,6 @@
     <string name="warn_continue_operation_without_saving_settings">The settings has not been saved, are you sure to continue the operation?</string>
     <string name="warn_exit_without_saving_settings">The settings has not been saved, are you sure to exit?</string>
     <string name="warning_apk_build_locales_not_in_template">Languages ignored in \"%1$s\": %2$s. The template has no resources for these languages.</string>
-    <string name="warning_apk_build_runtime_dex_addon_missing">\"%1$s\" was not packaged: the Runtime Kit of the template has no DEX compiler add-on, so the app was packaged as if it was not selected. Update the template plugin in AutoJs6 > Plugin center, then build again.</string>
+    <string name="warning_apk_build_runtime_dex_addon_missing">\"%1$s\" was not packaged: the Runtime Kit of the template has no DEX compiler add-on, so the app was packaged as if it was not selected. Update the template plugin in SystemHelper > Plugin center, then build again.</string>
     <string name="warning_apk_native_page_alignment_unsupported">Native library %1$s has %2$d byte alignment. The generated APK may not run on devices with 16 KB pages. Update the library or plugin.</string>
 </resources>

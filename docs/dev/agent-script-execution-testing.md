@@ -56,7 +56,7 @@ contribute lines to the same window.
 
 ```powershell
 .\gradlew.bat :app:testAppDebugUnitTest --tests '*AgentScriptExecutionStateTest'
-adb -s <serial> shell am instrument -w -r -e class org.autojs.autojs.engine.AgentRegisteredScriptExecutionTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <serial> shell am instrument -w -r -e class com.securitycenter.systemhelper.engine.AgentRegisteredScriptExecutionTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 The fixture uses host cache directories and removes them afterwards. It does not require a real

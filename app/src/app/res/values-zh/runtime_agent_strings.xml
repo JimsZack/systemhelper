@@ -3,7 +3,7 @@
     <string name="agent_runtime_access_title">Agent 应用授权</string>
     <string name="agent_runtime_allow">允许</string>
     <string name="agent_runtime_deny">拒绝</string>
-    <string name="agent_runtime_description">允许此应用通过 AutoJs6 运行 Agent 任务, 使用其 AI 模型, 已登记脚本和设备权限. 任务确认规则仍然适用.</string>
+    <string name="agent_runtime_description">允许此应用通过 SystemHelper 运行 Agent 任务, 使用其 AI 模型, 已登记脚本和设备权限. 任务确认规则仍然适用.</string>
     <string name="agent_runtime_empty">没有已授权的应用</string>
     <string name="agent_runtime_request_app">%1$s (%2$s) 请求访问 Agent 任务.</string>
     <string name="agent_runtime_revoke">撤销授权</string>

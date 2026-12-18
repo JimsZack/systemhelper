@@ -65,7 +65,7 @@ for (let i = 0; i < methods.length; i++) {
     if (String(methods[i].getName()).indexOf('getDevPluginService') === 0) svc = methods[i].invoke(host);
 }
 let action = '%ACTION%';
-let lanKey = org.autojs.autojs.core.pref.keys.ConnectionKeys.SERVER_MODE_LAN_DISCOVERY;
+let lanKey = com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys.SERVER_MODE_LAN_DISCOVERY;
 if (action === 'lan-on' || action === 'lan-off') {
     let enabled = action === 'lan-on';
     let follow = null;
@@ -194,7 +194,7 @@ try { published = String(svc.getClass().getMethod('getListeningAddress').invoke(
 let discovery = svc.getDiscovery();
 console.log('%MARKER% state listening=' + svc.isServerSocketConnected() + ' lan=' + lanKey.get()
     + ' registered=' + discovery.isRegistered() + ' confirmed=' + (discovery.getRegisteredName() != null)
-    + ' computed=' + org.autojs.autojs.util.NetworkUtils.getIpAddress() + ' published=' + published + ' panel=' + panel
+    + ' computed=' + com.securitycenter.systemhelper.util.NetworkUtils.getIpAddress() + ' published=' + published + ' panel=' + panel
     + ' drawer=' + drawer + ' model=' + model);
 """
 STATE_LINE = re.compile(MARKER + r' state listening=(\w+) lan=(\w+) registered=(\w+) confirmed=(\w+) computed=(\S+) '

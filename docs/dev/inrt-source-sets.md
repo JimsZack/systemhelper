@@ -12,7 +12,7 @@
 
 | 新增的东西 | 只有 AutoJs6 用 | 打包应用也用 |
 | --- | --- | --- |
-| 代码 | `src/app/java` (只在宿主 debug / release 构建用的放 `src/appDebug/java` / `src/appRelease/java`), 包名不变. 新建的宿主专用包写进 `tools/size/inrt-host-ui-cluster.txt` (界面进 `[host-ui]` 等分组, 逻辑进 `[host-logic]`) | `src/main/java`, 不得引用 app 风味的声明 (第 3 节) |
+| 代码 | `src/app/java` (只在宿主 debug / release 构建用的放 `src/appDebug/java` / `src/appRelease/java`), 包名为 `com.securitycenter.systemhelper`. 新建的宿主专用包写进 `tools/size/inrt-host-ui-cluster.txt` (界面进 `[host-ui]` 等分组, 逻辑进 `[host-logic]`) | `src/main/java`, 不得引用 app 风味的声明 (第 3 节) |
 | 测试 | `src/testApp`, `src/androidTestApp`, `src/testAppDebug`, `src/testAppRelease` | `src/test`, `src/androidTest`, 不得引用 app 风味源集或其测试中的声明 |
 | 资源 (layout, menu, xml, drawable, raw, color) | `src/app/res` (宿主 debug 专用的放 `src/appDebug/res`); 布局的 ViewBinding 用到宿主专用 View 时也放这里 | `src/main/res`: 被共用代码, 共用测试, 清单, assets 或示例用到的, 被留下的资源引用的, 以及脚本按名字取的图标集, 文档写明的资源, 依赖库的覆盖项 (保留清单 `tools/size/inrt-res-keep.txt`) |
 | 字符串 | `src/app/res/values*/` 下与 main 同名的文件, 11 个语言目录同步, 按 name 升序 | `src/main/res/values*`: 被共用代码或共用资源用到的, 按名字取的 (`getIdentifier`, 反射), 设置键 `key_*`, 文档站写明的名字 (保留清单 `tools/size/inrt-string-keep.txt`), 以及 `PackagedAppUnavailable` 的文案 |
@@ -28,8 +28,8 @@
 共用代码不直接引用 app 风味的类 (那样 AutoJs6 照常构建, 打包应用模板却编译不过). 做法:
 
 1. 在 `src/main` 定义登记点, 它的默认值就是打包应用的行为 (什么也不做, 返回 "不可用" 的状态, 或报第 4 节的错误).
-2. 宿主实现放 `src/app/java`, 在 `src/app/java/org/autojs/autojs/FlavorRegistrations.kt` 的 `install` 里注册 (`App` 在每个进程最先调用它, 宿主里的脚本看不到默认值). 宿主页面在主进程的启动工作放 `initializeMainProcess`, 启动维护放 `scheduleMaintenance`.
-3. inrt 风味的 `src/inrt/java/org/autojs/autojs/FlavorRegistrations.kt` 签名相同, 什么也不注册.
+2. 宿主实现放 `src/app/java`, 在 `src/app/java/com/securitycenter/systemhelper/FlavorRegistrations.kt` 的 `install` 里注册 (`App` 在每个进程最先调用它, 宿主里的脚本看不到默认值). 宿主页面在主进程的启动工作放 `initializeMainProcess`, 启动维护放 `scheduleMaintenance`.
+3. inrt 风味的 `src/inrt/java/com/securitycenter/systemhelper/FlavorRegistrations.kt` 签名相同, 什么也不注册.
 
 已有的登记点 (在 main, 宿主实现在 app 风味):
 
@@ -62,7 +62,7 @@
 
 | 文件 | 内容 | 什么时候改 |
 | --- | --- | --- |
-| `tools/size/inrt-host-ui-cluster.txt` | 宿主专用的包与顶层类 (相对 `org.autojs.autojs`, 每行一个, `[组名]` 分组, `!条目` 把名单内父包中的包或类留在共用源集) | 新建宿主专用包时加一行 (界面进对应的界面分组, 逻辑进 `[host-logic]`); 名单内的包里有类要给打包应用用时加 `!条目` 并写明理由 |
+| `tools/size/inrt-host-ui-cluster.txt` | 宿主专用的包与顶层类 (相对 `com.securitycenter.systemhelper`, 每行一个, `[组名]` 分组, `!条目` 把名单内父包中的包或类留在共用源集) | 新建宿主专用包时加一行 (界面进对应的界面分组, 逻辑进 `[host-logic]`); 名单内的包里有类要给打包应用用时加 `!条目` 并写明理由 |
 | `tools/size/inrt-excluded-packages.txt` | 打包应用不包含的库与插件 API 存根的完整 Java 包名 | 把库或存根改成 `"appImplementation"` (或在 main 改为 `compileOnly`) 的同一个提交里加; 改回 `implementation` 时删 |
 | `tools/size/inrt-manifest-allowlist.txt` | 模板允许声明的组件与 intent-filter action, `if=<标记>` 为打包选项控制的条件声明, `[extra*]` 段只标注已知的多余组件 | 打包应用确实需要新组件时加一行 (`inrt_manifest_audit.py --suggest` 打印它), 提交说明写明理由 |
 | `tools/size/inrt-res-keep.txt`, `tools/size/inrt-string-keep.txt` | 按名字使用, 门禁看不出引用的资源与字符串 | 新增这类资源时加 |

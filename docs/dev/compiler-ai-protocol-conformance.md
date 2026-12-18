@@ -128,7 +128,7 @@ four opt-in arguments; a temporary transaction script is not a protocol or
 conformance entry point.
 
 ```powershell
-adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.publicAskSmoke.enabled true -e autojs.aiProvider.publicAskSmoke.serial QV710AF65F -e autojs.aiProvider.publicAskSmoke.modelId litertlm.ab7838cdfc8f77e54d8ca45eadceb204 -e autojs.aiProvider.publicAskSmoke.timeoutMillis 600000 -e class 'org.autojs.autojs.core.plugin.ai.AiPluginPublicAskSmokeTest#publicRhinoAiAskCompletesThroughExactRealPlugin' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.publicAskSmoke.enabled true -e autojs.aiProvider.publicAskSmoke.serial QV710AF65F -e autojs.aiProvider.publicAskSmoke.modelId litertlm.ab7838cdfc8f77e54d8ca45eadceb204 -e autojs.aiProvider.publicAskSmoke.timeoutMillis 600000 -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiPluginPublicAskSmokeTest#publicRhinoAiAskCompletesThroughExactRealPlugin' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Future runs must retain the following fixed record field names so that a result
@@ -144,7 +144,7 @@ evidence_schema=ai-public-ask-smoke-v1
 tested_source_commit=ceb44b8ba272a958bad37ec4f1aae2fd4b29dcbd
 integration_commit=7ce26ceea3f5458e347cb46078005885d1e8f807
 tested_and_integration_app_tree_byte_identical=true
-test_class_method=org.autojs.autojs.core.plugin.ai.AiPluginPublicAskSmokeTest#publicRhinoAiAskCompletesThroughExactRealPlugin
+test_class_method=com.securitycenter.systemhelper.core.plugin.ai.AiPluginPublicAskSmokeTest#publicRhinoAiAskCompletesThroughExactRealPlugin
 device_serial=QV710AF65F
 device_api=31
 device_abi=arm64-v8a
@@ -429,7 +429,7 @@ remained unchanged.
 The durable method-level entry is:
 
 ```powershell
-adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.realModelSelection.conformance.enabled true -e autojs.aiProvider.realModelSelection.conformance.serial QV710AF65F -e autojs.aiProvider.realModelSelection.conformance.initialModelId litertlm.85515105bf0e6b25b0ed8ce1cc3801ab -e autojs.aiProvider.realModelSelection.conformance.targetModelId litertlm.808c1f662212f7efb70b16956fb784a7 -e autojs.aiProvider.realModelSelection.conformance.catalogGeneration litertlm-catalog-v2-08e6ec0aff29d234cbdf6acb07be8916 -e class 'org.autojs.autojs.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactRealPluginSelectionPersistsAcrossManagerProcessRestartWithoutChangingBinderCatalog' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.realModelSelection.conformance.enabled true -e autojs.aiProvider.realModelSelection.conformance.serial QV710AF65F -e autojs.aiProvider.realModelSelection.conformance.initialModelId litertlm.85515105bf0e6b25b0ed8ce1cc3801ab -e autojs.aiProvider.realModelSelection.conformance.targetModelId litertlm.808c1f662212f7efb70b16956fb784a7 -e autojs.aiProvider.realModelSelection.conformance.catalogGeneration litertlm-catalog-v2-08e6ec0aff29d234cbdf6acb07be8916 -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactRealPluginSelectionPersistsAcrossManagerProcessRestartWithoutChangingBinderCatalog' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 The final transaction strictly admitted exact `OK (1 test)`, instrumentation
@@ -541,10 +541,10 @@ Their artifact and installed `base.apk` SHA-256 values matched exactly:
 The exact method-level entries were:
 
 ```text
-adb -s emulator-5962 shell am instrument -w -r -e autojs.aiProvider.realTargetListing.conformance.enabled true -e autojs.aiProvider.realTargetListing.conformance.serial EMULATOR37X2X13X0 -e autojs.aiProvider.realTargetListing.conformance.modelIds litertlm.262da7cd85da5620a24df1c666660541,litertlm.dabe6fde21d3d1581446295c01b6e01e,litertlm.ef0447e5515a106454956302ccaa6d6a -e class 'org.autojs.autojs.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactRealPluginListsExternallyProvisionedThreeModelCatalogAcrossStablePages' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
-adb -s emulator-5962 shell am instrument -w -r -e autojs.aiProvider.realDefaultTarget.conformance.enabled true -e autojs.aiProvider.realDefaultTarget.conformance.serial EMULATOR37X2X13X0 -e autojs.aiProvider.realDefaultTarget.conformance.initialDefaultTargetId local:litertlm.262da7cd85da5620a24df1c666660541 -e autojs.aiProvider.realDefaultTarget.conformance.chosenTargetId local:litertlm.ef0447e5515a106454956302ccaa6d6a -e class 'org.autojs.autojs.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactRealPluginDefaultTargetPersistsAcrossManagerProcessRestartAndOnlyMovesBinderDefault' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
-adb -s emulator-5962 shell am instrument -w -r -e class org.autojs.autojs.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
-adb -s emulator-5962 shell am instrument -w -r -e autojs.aiProvider.targetListing.conformance.enabled true -e class 'org.autojs.autojs.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactComponentTargetListingRevalidatesAndCollectsAllFakeModels' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5962 shell am instrument -w -r -e autojs.aiProvider.realTargetListing.conformance.enabled true -e autojs.aiProvider.realTargetListing.conformance.serial EMULATOR37X2X13X0 -e autojs.aiProvider.realTargetListing.conformance.modelIds litertlm.262da7cd85da5620a24df1c666660541,litertlm.dabe6fde21d3d1581446295c01b6e01e,litertlm.ef0447e5515a106454956302ccaa6d6a -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactRealPluginListsExternallyProvisionedThreeModelCatalogAcrossStablePages' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5962 shell am instrument -w -r -e autojs.aiProvider.realDefaultTarget.conformance.enabled true -e autojs.aiProvider.realDefaultTarget.conformance.serial EMULATOR37X2X13X0 -e autojs.aiProvider.realDefaultTarget.conformance.initialDefaultTargetId local:litertlm.262da7cd85da5620a24df1c666660541 -e autojs.aiProvider.realDefaultTarget.conformance.chosenTargetId local:litertlm.ef0447e5515a106454956302ccaa6d6a -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactRealPluginDefaultTargetPersistsAcrossManagerProcessRestartAndOnlyMovesBinderDefault' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5962 shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5962 shell am instrument -w -r -e autojs.aiProvider.targetListing.conformance.enabled true -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactComponentTargetListingRevalidatesAndCollectsAllFakeModels' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 In an earlier attempt with the same host, plugin, and fake artifacts, a
@@ -675,8 +675,8 @@ py -3.12 -I tools/ai-provider/real_plugin_target_gate.py -s emulator-5964 --case
 The class-level entries it adds are:
 
 ```text
-adb -s emulator-5964 shell am instrument -w -r -e autojs.aiProvider.conformance.enabled true -e class org.autojs.autojs.core.plugin.ai.AiProviderAndroidConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
-adb -s emulator-5964 shell am instrument -w -r -e autojs.aiProvider.session.conformance.enabled true -e class org.autojs.autojs.core.plugin.ai.AiProviderSessionAndroidConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5964 shell am instrument -w -r -e autojs.aiProvider.conformance.enabled true -e class com.securitycenter.systemhelper.core.plugin.ai.AiProviderAndroidConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5964 shell am instrument -w -r -e autojs.aiProvider.session.conformance.enabled true -e class com.securitycenter.systemhelper.core.plugin.ai.AiProviderSessionAndroidConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Every opt-in method of the three classes ran; none needs a real model or an
@@ -718,8 +718,8 @@ Two separate exact `Class#method` instrumentation invocations returned
 The exact commands were:
 
 ```text
-adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.conformance.enabled true -e class 'org.autojs.autojs.core.plugin.ai.AiProviderAndroidConformanceTest#exactComponentHandshakeDecodesAndPinsFakeProviderMetadata' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
-adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.targetListing.conformance.enabled true -e class 'org.autojs.autojs.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactComponentTargetListingRevalidatesAndCollectsAllFakeModels' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.conformance.enabled true -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderAndroidConformanceTest#exactComponentHandshakeDecodesAndPinsFakeProviderMetadata' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.targetListing.conformance.enabled true -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderTargetListingAndroidConformanceTest#exactComponentTargetListingRevalidatesAndCollectsAllFakeModels' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 The host, instrumentation, and fake-provider APKs all verified with APK
@@ -767,7 +767,7 @@ Two separate exact `Class#method` instrumentation invocations each returned
 The invocation shape was:
 
 ```text
-adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.session.conformance.enabled true -e class 'org.autojs.autojs.core.plugin.ai.AiProviderSessionAndroidConformanceTest#<method>' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s QV710AF65F shell am instrument -w -r -e autojs.aiProvider.session.conformance.enabled true -e class 'com.securitycenter.systemhelper.core.plugin.ai.AiProviderSessionAndroidConformanceTest#<method>' org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Before installation, all three packages--`org.autojs.autojs6`,
@@ -928,7 +928,7 @@ observe a stale busy gate. Every invocation returned `OK (1 test)`:
 The exact invocation shape was:
 
 ```text
-adb -s emulator-5556 shell am instrument --user 0 -w -r -e class org.autojs.autojs.core.plugin.dex.DexCompilerAndroidConformanceTest#<method> -e autojs.dexCompiler.conformance.enabled true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5556 shell am instrument --user 0 -w -r -e class com.securitycenter.systemhelper.core.plugin.dex.DexCompilerAndroidConformanceTest#<method> -e autojs.dexCompiler.conformance.enabled true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 The host x86 APK, instrumentation APK, and fake APK were built together in an

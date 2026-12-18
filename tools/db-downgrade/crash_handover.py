@@ -40,7 +40,7 @@ from roundtrip import (ROOT, START_ACTION, START_RECEIVER, App, Device, RoundTri
 
 STARTUP_FLAG = "files/db-downgrade-crash-startup"
 FOREGROUND_FLAG = "files/db-downgrade-crash-foreground"
-REPORT_ACTIVITY = "org.autojs.autojs.ui.error.CrashReportActivity"
+REPORT_ACTIVITY = "com.securitycenter.systemhelper.ui.error.CrashReportActivity"
 REPORT_PROCESS_SUFFIX = ":crash_report"
 DROPBOX_HEAD = re.compile(r"^(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) data_app_crash", re.M)
 START_EVENT = re.compile(r"^(\d\d-\d\d \d\d:\d\d:\d\d\.\d+).*?\sam_proc_start\s*:\s*\[(.*)\]")
@@ -295,7 +295,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("command", choices=("foreground", "background"))
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", action="append", help="org.autojs.autojs6 (default) and / or org.autojs.autojs6.inrt")
+    parser.add_argument("--package", action="append", help="com.securitycenter.systemhelper (default) and / or com.securitycenter.systemhelper.inrt")
     parser.add_argument("--report-dir", default="docs/db-downgrade/evidence", help="relative paths start at the repository root")
     parser.add_argument("--label", default="crash-handover", help="report name suffix (default crash-handover)")
     parser.add_argument("--observe", type=float, help="seconds to watch (default 30 for foreground, 60 for background)")
@@ -308,7 +308,7 @@ def main():
     check = Check(args)
     run = foreground if args.command == "foreground" else background
     try:
-        results = [run(check, package) for package in (args.package or ["org.autojs.autojs6"])]
+        results = [run(check, package) for package in (args.package or ["com.securitycenter.systemhelper"])]
     except (RoundTripError, subprocess.TimeoutExpired) as error:
         print(f"ERROR: {error}")
         return 2

@@ -10,7 +10,7 @@
  },
  "scenarios": {
   "main": {
-   "rootPackage": "org.autojs.autojs6",
+   "rootPackage": "com.securitycenter.systemhelper",
    "nodes": 151,
    "items": {
     "full": {
@@ -345,7 +345,7 @@
    }
   },
   "overlay": {
-   "rootPackage": "org.autojs.autojs6",
+   "rootPackage": "com.securitycenter.systemhelper",
    "nodes": 305,
    "items": {
     "full": {

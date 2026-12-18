@@ -6,7 +6,7 @@
 
 ## 实际界面与证据口径
 
-测试类为 `org.autojs.autojs.core.plugin.installer.InstallerHostEntryDeviceTest`, 位于宿主 `app/src/androidTest`. 测试可以把真实文件管理器导航到自有夹具目录, 安装动作则来自生产页面上的实际按钮. 它不直接调用 `PackageInstallRouter`, 不替换调用 UID, 不使用插件内部测试 Binder 入口.
+测试类为 `com.securitycenter.systemhelper.core.plugin.installer.InstallerHostEntryDeviceTest`, 位于宿主 `app/src/androidTest`. 测试可以把真实文件管理器导航到自有夹具目录, 安装动作则来自生产页面上的实际按钮. 它不直接调用 `PackageInstallRouter`, 不替换调用 UID, 不使用插件内部测试 Binder 入口.
 
 | 入口 | 本轮最终使用的真实 UI 路径 | 无安装器插件 | 有安装器插件 |
 | --- | --- | --- | --- |

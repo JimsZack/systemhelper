@@ -155,7 +155,7 @@ From the host root, with JDK 21 and the configured Android SDK:
 
 ```powershell
 $env:CODEGEN_DOWNLOAD_INTEGRATION = '1'
-.\gradlew.bat --offline :app:assembleAppDebug :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.accessibility.codegen.*' --tests 'org.autojs.autojs.ui.settings.codegen.*' --tests 'org.autojs.autojs.ui.floating.codegen.*'
+.\gradlew.bat --offline :app:assembleAppDebug :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.*' --tests 'com.securitycenter.systemhelper.ui.settings.codegen.*' --tests 'com.securitycenter.systemhelper.ui.floating.codegen.*'
 .\gradlew.bat --offline :app:assembleAppDebugAndroidTest
 ```
 
@@ -163,7 +163,7 @@ For distribution device cases, explicitly enable USE_DISTRIBUTION_TEST_CATALOG i
 source, rebuild/install the host and test APKs, and use:
 
 ```text
-adb -s <device> shell am instrument -w -r -e codegenModelsDevice true -e class org.autojs.autojs.ui.floating.codegen.ModelDialogsDeviceTest,org.autojs.autojs.ui.settings.codegen.CodeGenModelsDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <device> shell am instrument -w -r -e codegenModelsDevice true -e class com.securitycenter.systemhelper.ui.floating.codegen.ModelDialogsDeviceTest,com.securitycenter.systemhelper.ui.settings.codegen.CodeGenModelsDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Overlay permission and an unlocked device are required for the dialog cases. The runner uses

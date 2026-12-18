@@ -4,7 +4,7 @@
   "launchConfig": {
     "logsVisible": false,
     "splashVisible": true,
-    "slug": "Powered by AutoJs6"
+    "slug": "Powered by SystemHelper"
   },
   "main": "main.js",
   "name": "专注时光",

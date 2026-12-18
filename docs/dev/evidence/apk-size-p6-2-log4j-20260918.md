@@ -66,5 +66,5 @@
 
 ## 后续
 
-- P7.2: 文档 `console.md` 的 `filePattern` 默认值写为 `'%d - [%p::%c::%C] - %m%n'` 而 `console.setGlobalLogConfig` 实际默认为 `%m%n` (历史即如此), PatternLayout 链接可改为指向本实现支持的子集; `global.md` "OkHttp 和 Log4j 类代理" 一节的三个代理改为自有实现说明; d.ts `aj6-int-init.d.ts` 的 `Level` / `LogConfigurator` / `LogManager` 基类与 `aj6-int-console.d.ts` 示例改为 `org.autojs.autojs.core.console.log.*`.
+- P7.2: 文档 `console.md` 的 `filePattern` 默认值写为 `'%d - [%p::%c::%C] - %m%n'` 而 `console.setGlobalLogConfig` 实际默认为 `%m%n` (历史即如此), PatternLayout 链接可改为指向本实现支持的子集; `global.md` "OkHttp 和 Log4j 类代理" 一节的三个代理改为自有实现说明; d.ts `aj6-int-init.d.ts` 的 `Level` / `LogConfigurator` / `LogManager` 基类与 `aj6-int-console.d.ts` 示例改为 `com.securitycenter.systemhelper.core.console.log.*`.
 - `tools/size/apk_size_report.py` 的关注包列表保留 `org.apache.log4j` 以便报告持续显示 0.

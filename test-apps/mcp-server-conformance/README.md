@@ -37,7 +37,7 @@ Every status bundle also carries what the session observed, so the host test can
 `app/src/androidTest/java/org/autojs/autojs/core/plugin/mcp/McpServerAndroidConformanceTest.kt` binds each component directly (the strict `McpServerPluginHost` pins the production package and must keep the fixture invisible) and checks `McpServerPluginHost.validatePluginInfo`, the `McpServerBundles` caps and the real `McpHostCapabilityBroker` with the default grant against the five scenarios. It is opt-in:
 
 ```
-adb shell am instrument -w -r -e class org.autojs.autojs.core.plugin.mcp.McpServerAndroidConformanceTest \
+adb shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.mcp.McpServerAndroidConformanceTest \
     -e autojs.mcpServer.conformance.enabled true \
     org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```

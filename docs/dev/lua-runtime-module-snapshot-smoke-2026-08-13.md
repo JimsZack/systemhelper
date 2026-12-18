@@ -45,7 +45,7 @@ SAF URI、普通外部存储别名或 API/ABI 全矩阵已经通过。
 selector：
 
 ```text
-org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
+com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
 ```
 
 同一个 engine 依次验证既有基础执行、console/arguments、`device.info`，并新增第三个本地

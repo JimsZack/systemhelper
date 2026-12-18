@@ -11,7 +11,7 @@
     <string name="companion_export_done_title">Paquete complementario exportado</string>
     <string name="companion_export_empty">El paquete aún no tiene contenido. Vuelva a los pasos anteriores para elegir plugins, ajustes, permisos o archivos.</string>
     <string name="companion_export_entry">Exportar un paquete complementario</string>
-    <string name="companion_export_entry_summary">Reunir plugins, ajustes, el perfil de permisos y archivos de proyecto en un solo archivo .aj6pack para configurar en un paso un AutoJs6 recién instalado</string>
+    <string name="companion_export_entry_summary">Reunir plugins, ajustes, el perfil de permisos y archivos de proyecto en un solo archivo .aj6pack para configurar en un paso un SystemHelper recién instalado</string>
     <string name="companion_export_estimate">Tamaño estimado: %1$s</string>
     <string name="companion_export_failed_title">Error al exportar el paquete complementario</string>
     <string name="companion_export_failure_cancelled">La escritura se canceló.</string>
@@ -35,9 +35,9 @@
     <string name="companion_export_files_symlink">Enlace simbólico, no se puede llevar</string>
     <string name="companion_export_files_unreadable">No se puede leer el directorio de trabajo. Compruebe el permiso de almacenamiento.</string>
     <string name="companion_export_files_up">Subir un nivel</string>
-    <string name="companion_export_host_hint">Con el APK en el paquete, la herramienta de línea de comandos del ordenador puede instalar AutoJs6 antes que los plugins. Al aplicar el paquete en un dispositivo no se instala.</string>
-    <string name="companion_export_host_include">Incluir el APK de AutoJs6 de este dispositivo</string>
-    <string name="companion_export_host_split">AutoJs6 está instalado como APK divididos en este dispositivo, por lo que su APK no se puede incluir.</string>
+    <string name="companion_export_host_hint">Con el APK en el paquete, la herramienta de línea de comandos del ordenador puede instalar SystemHelper antes que los plugins. Al aplicar el paquete en un dispositivo no se instala.</string>
+    <string name="companion_export_host_include">Incluir el APK de SystemHelper de este dispositivo</string>
+    <string name="companion_export_host_split">SystemHelper está instalado como APK divididos en este dispositivo, por lo que su APK no se puede incluir.</string>
     <string name="companion_export_installer_missing">3-Setup Installer no está instalado en este dispositivo. Instálelo desde el centro de plugins e inclúyalo, para que el dispositivo de destino pueda instalar los demás plugins en silencio una vez autorizado.</string>
     <string name="companion_export_installer_tick">Marcar</string>
     <string name="companion_export_installer_unticked">3-Setup Installer no está marcado. Sin él, el dispositivo de destino pide una confirmación en una página del sistema por cada plugin que instala.</string>
@@ -49,9 +49,9 @@
     <string name="companion_export_loading">Leyendo los plugins y permisos de este dispositivo...</string>
     <string name="companion_export_location_canceled">No se eligió ninguna ubicación</string>
     <string name="companion_export_name_hint">Nombre (opcional, solo para mostrar)</string>
-    <string name="companion_export_name_note">A continuación se elige dónde guardar el paquete. Conserve el sufijo .aj6pack para que AutoJs6 pueda abrir el archivo en otros dispositivos.</string>
+    <string name="companion_export_name_note">A continuación se elige dónde guardar el paquete. Conserve el sufijo .aj6pack para que SystemHelper pueda abrir el archivo en otros dispositivos.</string>
     <string name="companion_export_part_files">Archivos</string>
-    <string name="companion_export_part_host">AutoJs6</string>
+    <string name="companion_export_part_host">SystemHelper</string>
     <string name="companion_export_part_permissions">Permisos</string>
     <string name="companion_export_part_plugins">Plugins</string>
     <string name="companion_export_part_settings">Ajustes</string>

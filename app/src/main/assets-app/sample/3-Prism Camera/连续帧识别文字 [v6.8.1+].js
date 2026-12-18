@@ -2,17 +2,17 @@
  * 连续帧识别文字 [v6.8.1+]
  *
  * camera 模块由 3-Prism Camera 插件提供: 先在插件中心安装并启用, 首次使用时按提示授予相机权限. 文字识别用 ocr 模块.
- * 本示例打开相机做连续分析 (未指定 facing, 即插件设置页选定的相机, 默认为后置), 每一帧识别一次文字: 识别到目标文本 (默认 "AutoJs6") 即停, 并把命中的那一帧存为 PNG; 最长 60 秒.
+ * 本示例打开相机做连续分析 (未指定 facing, 即插件设置页选定的相机, 默认为后置), 每一帧识别一次文字: 识别到目标文本 (默认 "SystemHelper") 即停, 并把命中的那一帧存为 PNG; 最长 60 秒.
  *
  * 帧的生命周期:
- * - 分析回调里的 img 只在回调执行期间有效. 回调返回后 AutoJs6 立即回收它并把缓冲还给插件, 之后再访问会抛 "图像已回收".
+ * - 分析回调里的 img 只在回调执行期间有效. 回调返回后 SystemHelper 立即回收它并把缓冲还给插件, 之后再访问会抛 "图像已回收".
  * - 要在回调之外使用这一帧, 调 img.clone() 得到独立副本, 用完自己 recycle().
  * - 识别比帧间隔慢时, 新帧被丢弃而不是排队, 所以总能拿到较新的画面. 丢帧数见 meta.dropped 与 session.state().dropped.
  * 可选参数 (engines.execScriptFile 的 arguments): text 为目标文本, file 为命中帧的 PNG 文件, output 为写入结果摘要 (JSON) 的文件.
  */
 
 let args = engines.myEngine().execArgv;
-let target = args.text ? String(args.text) : 'AutoJs6';
+let target = args.text ? String(args.text) : 'SystemHelper';
 let path = args.file ? String(args.file) : files.join(files.getSdcardPath(), 'Pictures', 'prism-ocr-hit.png');
 let limitMillis = 60000;
 
@@ -33,7 +33,7 @@ let started = Date.now();
 /* resolution: 分析帧的尺寸, 识别文字用 1280x720 足够; 帧默认按设备方向旋正 (upright: true). */
 let session = camera.open({ resolution: '1280x720' });
 
-/* 脚本因任何原因结束时都关闭会话, 把相机还给其他应用 (AutoJs6 在脚本退出时也会代为关闭). */
+/* 脚本因任何原因结束时都关闭会话, 把相机还给其他应用 (SystemHelper 在脚本退出时也会代为关闭). */
 events.on('exit', () => {
     session.close();
     finish('exit');

@@ -46,7 +46,7 @@ from pathlib import Path
 
 PKG = 'org.autojs.autojs6'
 RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
-A11Y_SERVICE = f'{PKG}/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
+A11Y_SERVICE = f'{PKG}/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
 PLAY_STORE = 'com.android.vending'
 FILES = f'/data/user/0/{PKG}/files'
 PREFIX = 'f680p20_'

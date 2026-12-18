@@ -18,7 +18,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 CHECKLIST = ROOT / "docs/dev/android-sdk-37-physical-device-tests.md"
-PREFIX = "org.autojs.autojs."
+PREFIX = "com.securitycenter.systemhelper."
 SUITES = {
     "coordinate-api": [PREFIX + "runtime.api.modules.global.CoordinateScaleDeviceTest#" + method for method in (
         "publicFunctionsTrackRealRotationAndIndependentBaseConfigurations",
@@ -189,7 +189,7 @@ def main():
             command.add_argument("--adb", default="adb")
         if name in ("snapshot", "instrument"):
             command.add_argument("--serial", required=True)
-            command.add_argument("--package", type=package_name, default="org.autojs.autojs6")
+            command.add_argument("--package", type=package_name, default="com.securitycenter.systemhelper")
         if name == "snapshot":
             command.add_argument("--include-logs", action="store_true", help="Save a bounded diagnostic log tail; not per-case pass evidence")
         if name == "instrument":

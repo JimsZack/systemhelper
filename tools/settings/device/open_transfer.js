@@ -12,7 +12,7 @@
 var MARK = 'AJ6SET';
 
 function rememberedKey() {
-    return Packages.org.autojs.autojs.core.pref.keys.MiscStateKeys.SETTINGS_EXPORT_CATEGORIES;
+    return Packages.com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys.SETTINGS_EXPORT_CATEGORIES;
 }
 
 try {
@@ -23,7 +23,7 @@ try {
         rememberedKey().setStoredText(JSON.stringify(remembered.before), true);
         console.log(MARK + ' PASS remembered-before ' + remembered.before.join(','));
     } else if (remembered && remembered.after) {
-        var all = Packages.org.autojs.autojs.core.pref.SettingCategory.ALL;
+        var all = Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL;
         var complement = [];
         for (var i = 0; i < all.size(); i++) {
             var category = all.get(i);

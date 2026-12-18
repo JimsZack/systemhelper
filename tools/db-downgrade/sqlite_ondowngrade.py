@@ -34,7 +34,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 PROBE = Path(__file__).resolve().parent / "sqlite_ondowngrade_probe.js"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 TMP = "/data/local/tmp/aj6-db-downgrade-p3.js"
 APP_DIR = "files/aj6-db-downgrade-p3"
 
@@ -104,7 +104,7 @@ def check(cases):
     item("callback: onDowngrade 参数与顺序", callback,
          callback.get("events") == ["downgrade 3->2", "open"] and callback.get("argCount") == 3
          and callback.get("argTypes") == ["number", "number"]
-         and callback.get("databaseClass") == "org.autojs.autojs.core.database.Database"
+         and callback.get("databaseClass") == "com.securitycenter.systemhelper.core.database.Database"
          and callback.get("versionInside") == 3 and callback.get("inTransaction") is True
          and callback.get("versionInOpen") == 2 and callback.get("version") == 2 and callback.get("rows") == 3,
          f"事件 {callback.get('events')}, 参数 {callback.get('argCount')} 个 {callback.get('argTypes')}, "
@@ -155,7 +155,7 @@ def write_report(args, dev, items, meta):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--label", default="sqlite")
     parser.add_argument("--report-dir", default="docs/db-downgrade/evidence")
     parser.add_argument("--wait", type=int, default=90, help="seconds to wait for result.json")

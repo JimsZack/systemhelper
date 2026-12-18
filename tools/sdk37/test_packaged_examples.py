@@ -65,7 +65,7 @@ class MarkdownTest(unittest.TestCase):
                                       "runnerChecks": [("install", True, "Success")]}}}
         text = examples.markdown(report)
         self.assertIn("| host | PASS | ok |", text)
-        self.assertIn("## ui (`org.autojs.autojs6.sdk37.ui`)", text)
+        self.assertIn("## ui (`com.securitycenter.systemhelper.sdk37.ui`)", text)
         self.assertIn("| ui-edge-to-edge | True |", text)
         self.assertIn("| install | True | Success |", text)
         self.assertIn("Runtime Kit `kit`", text)

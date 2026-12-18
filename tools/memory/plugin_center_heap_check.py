@@ -24,8 +24,8 @@ import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-PACKAGE = "org.autojs.autojs6"
-LAUNCH_ACTIVITY = "org.autojs.autojs.launcher.AdaptiveIconAlias"
+PACKAGE = "com.securitycenter.systemhelper"
+LAUNCH_ACTIVITY = "com.securitycenter.systemhelper.launcher.AdaptiveIconAlias"
 TAB_STRING = "text_plugins"
 RES = Path(__file__).resolve().parents[2] / "app" / "src" / "main" / "res"
 APP_RES = RES.parents[1] / "app" / "res"

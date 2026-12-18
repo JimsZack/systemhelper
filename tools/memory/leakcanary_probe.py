@@ -34,8 +34,8 @@ import tempfile
 import time
 
 DEVICE_DIR = "/sdcard/Download/aj6-memory-probe"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
 PLUGIN_PREFIX = "io.github.supermonster003.autojs6.plugin."
 
 # Ordinary-script versions of the gate scenarios (the normal mode of app/src/androidTest/.../GateScenarios.kt).

@@ -56,7 +56,7 @@ RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
 FILES = f'/data/user/0/{PKG}/files'
 PREFIX = 'f680-p14-'
 STARTUP_ACTION = 'org.autojs.autojs.action.startup'
-A11Y_SERVICE = f'{PKG}/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
+A11Y_SERVICE = f'{PKG}/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
 REPORTS = 'hang-reports'
 NL = chr(10)
 RESTART_SLACK = 15
@@ -122,7 +122,7 @@ SETTING = r"""'use strict';
     let result;
     try {
         let key = context.getString(org.autojs.autojs6.R.string['key_hang_auto_restart_' + value]);
-        let keys = org.autojs.autojs.core.pref.keys.RunningKeys;
+        let keys = com.securitycenter.systemhelper.core.pref.keys.RunningKeys;
         keys.HANG_AUTO_RESTART.set(key);
         result = 'setting ' + value + ' ' + keys.hangAutoRestartMillis();
     } catch (e) {
@@ -138,7 +138,7 @@ STATS = r"""'use strict';
     let dir = String(context.getFilesDir().getAbsolutePath()) + '/%PREFIX%';
     let result;
     try {
-        result = 'stats ' + android.os.Process.myPid() + ' ' + org.autojs.autojs.tool.hang.MainThreadWatchdog.INSTANCE.statsLine();
+        result = 'stats ' + android.os.Process.myPid() + ' ' + com.securitycenter.systemhelper.tool.hang.MainThreadWatchdog.INSTANCE.statsLine();
     } catch (e) {
         result = 'stats unsupported';
     }

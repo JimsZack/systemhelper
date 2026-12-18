@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "sdk37"))
 import physical_device  # noqa: E402
 
-TEST_CLASS = "org.autojs.autojs.memory.RuntimeLeakGateDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest"
 STATUS_KEY = "aj6mem_json"
 LOG_TAG = "AJ6MEM"
 SCENARIOS = {
@@ -72,7 +72,7 @@ CAPTURE_SCENARIOS = {"S4a", "S4f", "S4g", "S4h"}
 SCENARIO_PARAMS = {"S4f": {"warmups": 1, "iterations": 3}}
 DEVICE_DIR = "/sdcard/Android/data/{package}/files/memory-gate"
 
-BRIDGE_TEST_CLASS = "org.autojs.autojs.memory.bridge.BridgeLeakGateDeviceTest"
+BRIDGE_TEST_CLASS = "com.securitycenter.systemhelper.memory.bridge.BridgeLeakGateDeviceTest"
 BRIDGE_SCENARIOS = {
     "ND1": "nd01EmptyScript",
     "ND2": "nd02HostCapabilities",
@@ -770,7 +770,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("-s", "--serial", required=True)
     parser.add_argument("--adb", default="adb")
-    parser.add_argument("--package", type=physical_device.package_name, default="org.autojs.autojs6")
+    parser.add_argument("--package", type=physical_device.package_name, default="com.securitycenter.systemhelper")
     parser.add_argument("--suite", choices=tuple(SUITES), default="runtime",
                         help="runtime: the first gate S1-S18 (docs/memory); bridge: the bridge gate ND1-ND13 / BN1-BN5 / QJ1-QJ5 (docs/memory-phase2)")
     parser.add_argument("--scenarios", help="Comma list, e.g. S1,S2 or ND1,ND7a (default all of the suite)")

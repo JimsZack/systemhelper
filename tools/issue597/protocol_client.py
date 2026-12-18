@@ -39,7 +39,7 @@ for (let i = 0; i < getters.length; i++) {
 }
 let mode = '%MODE%';
 let warn = 'unknown';
-try { warn = String(org.autojs.autojs.runtime.memory.MemoryDiagnostics.INSTANCE.isUnreclaimedWarningEnabled()); } catch (e) {}
+try { warn = String(com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics.INSTANCE.isUnreclaimedWarningEnabled()); } catch (e) {}
 if (mode === 'start') {
     let before = svc.isServerSocketConnected();
     if (!before) {

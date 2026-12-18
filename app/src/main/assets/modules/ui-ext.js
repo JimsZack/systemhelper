@@ -123,7 +123,7 @@
     })();
 
     /**
-     * @param {org.autojs.autojs.core.ui.widget.JsWebView} webview
+     * @param {com.securitycenter.systemhelper.core.ui.widget.JsWebView} webview
      */
     function initWebView(webview) {
         webview.jsBridge = new JsBridge(webview);

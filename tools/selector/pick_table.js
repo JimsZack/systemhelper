@@ -26,7 +26,7 @@
 // AJ6SEL.out.
 
 var CFG = typeof AJ6SEL === 'object' ? AJ6SEL : {};
-var PKG = 'org.autojs.autojs6';
+var PKG = 'com.securitycenter.systemhelper';
 var OUT = CFG.out || '/sdcard/Download/aj6-selector/pick_table.out.json';
 
 // PickResultType spellings (core/automator/pick/PickResultType.kt groups, in order).
@@ -101,13 +101,13 @@ function shape(v, depth) {
     }
     if (isJava(v)) {
         var cls = String(v.getClass().getName());
-        if (v instanceof org.autojs.autojs.core.automator.UiObject) return { t: 'UiObject', node: node(v) };
-        if (v instanceof org.autojs.autojs.core.automator.UiObjectCollection) {
+        if (v instanceof com.securitycenter.systemhelper.core.automator.UiObject) return { t: 'UiObject', node: node(v) };
+        if (v instanceof com.securitycenter.systemhelper.core.automator.UiObjectCollection) {
             var items = [];
             for (var i = 0; i < Math.min(4, v.size()); i++) items.push(v.get(i) ? node(v.get(i)) : null);
             return { t: 'UiObjectCollection', n: Number(v.size()), items: items };
         }
-        if (v instanceof org.autojs.autojs.core.accessibility.UiSelector) return { t: 'UiSelector', v: clip(v.toString()) };
+        if (v instanceof com.securitycenter.systemhelper.core.accessibility.UiSelector) return { t: 'UiSelector', v: clip(v.toString()) };
         if (cls === 'org.opencv.core.Point') return { t: 'Point', v: [Math.round(v.x), Math.round(v.y)] };
         if (v instanceof android.graphics.Rect) return { t: 'Rect', v: String(v.toShortString()) };
         if (v instanceof java.lang.CharSequence) return { t: 'CharSequence', v: clip(v) };
@@ -116,7 +116,7 @@ function shape(v, depth) {
         return { t: cls };
     }
     if (t === 'object') {
-        if (v instanceof org.autojs.autojs.core.automator.UiObjectCollection) return { t: 'UiObjectCollection', n: Number(v.size()) };
+        if (v instanceof com.securitycenter.systemhelper.core.automator.UiObjectCollection) return { t: 'UiObjectCollection', n: Number(v.size()) };
         if (typeof v.size === 'function' && typeof v.get === 'function') {
             var list = [];
             for (var k = 0; k < Math.min(4, v.size()); k++) list.push(v.get(k) ? node(v.get(k)) : null);
@@ -467,7 +467,7 @@ var SWEEP_EXCLUDED = /^(recycle|wait.*|notify.*|getClass|hashCode|equals|toStrin
 function sweepNames() {
     // Class.forName from the script sees no app classes; start from a node and walk up to UiObject itself.
     var cls = desc('aj6pt-row').findOnce().getClass();
-    while (cls !== null && String(cls.getName()) !== 'org.autojs.autojs.core.automator.UiObject') cls = cls.getSuperclass();
+    while (cls !== null && String(cls.getName()) !== 'com.securitycenter.systemhelper.core.automator.UiObject') cls = cls.getSuperclass();
     var methods = cls.getMethods();
     var names = {};
     for (var i = 0; i < methods.length; i++) {
@@ -524,7 +524,7 @@ function sectionExists() {
 // class yet, this call initializes it correctly.
 function collectionSpelling() {
     try {
-        var type = org.autojs.autojs.core.automator.pick.PickResultType.Companion.of('{}');
+        var type = com.securitycenter.systemhelper.core.automator.pick.PickResultType.Companion.of('{}');
         return String(type.getClass().getSimpleName());
     } catch (e) {
         return errorText(e);

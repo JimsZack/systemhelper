@@ -37,7 +37,7 @@ for (const [name, api] of [['speech', speech], ['speech.models', speech.models],
 }
 assert(speech.SpeechError('test', 'MODEL_MISSING') instanceof speech.SpeechError);
 assert(source.includes('for(const id of speechClients)closeSpeech(id)'));
-const host = read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine/RuntimeSpeechBridge.kt'));
+const host = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeSpeechBridge.kt'));
 for (const route of ['recognizeFile', 'detectVoiceFile', 'openSession', 'openWakeSession', 'installModel', 'importModel', 'refreshCatalog', 'synthesizeToFile',
   'diarizeFile', 'detectLanguage', 'tagAudio', 'enrollSpeaker', 'verifySpeaker', 'identifySpeaker', 'listSpeakers', 'removeSpeaker',
   'prepare', 'release', 'getResident', 'setResident', 'setResidentEnabled', 'watchResident'])
@@ -55,6 +55,6 @@ assert(packaged.includes('android:name="'+literal('PACKAGED_SPEECH')+'"'));
 const appManifest=read(resolve(root,'app/src/main/AndroidManifest.xml'));
 assert(appManifest.includes('<uses-permission android:name="'+literal('PACKAGED_PERMISSION')+'"'));
 assert(appManifest.includes('<action android:name="'+literal('PACKAGED_SPEECH')+'"'));
-const prepare=read(resolve(root,'app/src/main/java/org/autojs/autojs/apkbuilder/template/RemoteApkBuildRequestPreparer.kt'));
+const prepare=read(resolve(root,'app/src/app/java/com/securitycenter/systemhelper/apkbuilder/template/RemoteApkBuildRequestPreparer.kt'));
 assert.equal(prepare.split('SpeechPluginActions.PACKAGED_PERMISSION').length-1,2,'Both Node and Bun package preparation must retain speech permission');
 console.log(JSON.stringify({rhinoSpeechMethods: count, nodeBunWorker: true, sharedPlugin: true, packagedEntry: true}));

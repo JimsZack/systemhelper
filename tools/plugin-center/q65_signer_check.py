@@ -131,7 +131,7 @@ def cmd_resign(args):
 # ---- probe ----
 
 PROBE_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var pm = ctx.getPackageManager();
 var dir = new java.io.File(ctx.getFilesDir(), 'q65');
 var sdk = android.os.Build.VERSION.SDK_INT;
@@ -164,7 +164,7 @@ for (var n = 0; n < names.length; n++) {
         }
         var b = pm.getPackageArchiveInfo(file.getPath(), 0x40);
         item.signatures = b == null ? null : list(b.signatures);
-        var facts = org.autojs.autojs.core.plugin.center.PluginPackageVerifier.INSTANCE.readArchive(ctx, file);
+        var facts = com.securitycenter.systemhelper.core.plugin.center.PluginPackageVerifier.INSTANCE.readArchive(ctx, file);
         item.packageName = facts.getPackageName() == null ? null : String(facts.getPackageName());
         var signers = facts.getSignerSha256().toArray();
         item.readArchive = [];

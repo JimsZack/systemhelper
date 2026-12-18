@@ -87,7 +87,7 @@ import sys
 import time
 
 HERE = pathlib.Path(__file__).resolve().parent
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 NODE_PLUGIN = "io.github.supermonster003.autojs6.plugin.nodejs"
 PRIVATE_DIR = "files/aj6-shared-capture"
 CONSENT_RE = re.compile(r"wm_create_activity.*?([\w.]+/[\w.$]*MediaProjectionPermissionActivity)")
@@ -580,7 +580,7 @@ def appops_mode(serial, package, op="PROJECT_MEDIA"):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--scenarios", default="ABCD")
     parser.add_argument("--expect", default="after", choices=["before", "after"])
     parser.add_argument("--rerequests", type=int, default=1)

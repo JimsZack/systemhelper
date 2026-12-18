@@ -64,7 +64,7 @@ from zombie_probe import DEVICE_DIR, ROOT, Device, Probe, ProbeError  # noqa: E4
 
 TEST_PACKAGE = "org.autojs.autojs6.test"
 RUNNER = "androidx.test.runner.AndroidJUnitRunner"
-USHER = "org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+USHER = "com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 SETTINGS_PACKAGE = "com.android.settings"
 ITEMS = ("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12")
 SERVER_UIDS = {"shell": 2000, "root": 0}
@@ -78,7 +78,7 @@ FILE_MANAGER_TESTS = (
     "org.autojs.autojs.ui.edit.editor.PrivilegedEditorSaveDeviceTest#editorWritesBackToAnUnreadableOriginalAndCanSaveAgain",
 )
 TOP_ACTIVITY_TESTS = (
-    "org.autojs.autojs.runtime.api.WrappedShizukuTopActivityInstrumentationTest",
+    "com.securitycenter.systemhelper.runtime.api.WrappedShizukuTopActivityInstrumentationTest",
     "org.autojs.autojs.ui.floating.CircularMenuMoreDialogInstrumentationTest#rowsKeepTheirPositionsAfterTheMenuAppears",
 )
 # AndroidJUnitRunner status codes. zh-CN: AndroidJUnitRunner 的状态码.
@@ -123,8 +123,8 @@ JS_SHELL = r"""
 """
 
 JS_A11Y = r"""
-var store = new org.autojs.autojs.core.accessibility.control.ShizukuEnabledServicesStore(context, function (m) { out.log = String(m).slice(0, 160); });
-var tool = new org.autojs.autojs.core.accessibility.AccessibilityTool(context);
+var store = new com.securitycenter.systemhelper.core.accessibility.control.ShizukuEnabledServicesStore(context, function (m) { out.log = String(m).slice(0, 160); });
+var tool = new com.securitycenter.systemhelper.core.accessibility.AccessibilityTool(context);
 var usher = context.getPackageName() + '/' + USHER;
 var raw = store.read();
 var list = raw == null || String(raw) == 'null' ? [] : String(raw).split(':').filter(function (e) { return e; });
@@ -170,13 +170,13 @@ out.afterDisable = tool.getPointerLocationResult(context);
 """
 
 JS_LAUNCHER = r"""
-var controller = org.autojs.autojs.core.plugin.center.PluginLauncherIconController.INSTANCE;
+var controller = com.securitycenter.systemhelper.core.plugin.center.PluginLauncherIconController.INSTANCE;
 var method = controller.getClass().getDeclaredMethods().filter(function (m) {
     return String(m.getName()).indexOf('command') == 0 && m.getParameterTypes().length == 3;
 })[0];
 method.setAccessible(true);
 var command = method.invoke(controller, context, context.getPackageName(), new java.util.HashMap());
-var r = org.autojs.autojs.runtime.api.WrappedShizuku.INSTANCE.execCommand(context, command);
+var r = com.securitycenter.systemhelper.runtime.api.WrappedShizuku.INSTANCE.execCommand(context, command);
 out.code = r.code;
 out.ok = String(r.result).indexOf('AUTOJS_LAUNCHER_OK') >= 0;
 """
@@ -198,8 +198,8 @@ out.topAfter = String(shizuku.currentPackage());
 # commit (a force-stop right after an apply may lose it). zh-CN: 读取两项音量键控制设置, 给出 VALUES 时以 commit 写入
 # (apply 后立即强停可能丢失写入).
 JS_VOLUME_SETTINGS = r"""
-var keys = [org.autojs.autojs.core.pref.keys.RunningKeys.USE_VOLUME_CONTROL_RUNNING,
-    org.autojs.autojs.core.pref.keys.RecordKeys.USE_VOLUME_CONTROL_RECORD];
+var keys = [com.securitycenter.systemhelper.core.pref.keys.RunningKeys.USE_VOLUME_CONTROL_RUNNING,
+    com.securitycenter.systemhelper.core.pref.keys.RecordKeys.USE_VOLUME_CONTROL_RECORD];
 function read() { return keys.map(function (k) { return String(k.get()) == 'true'; }); }
 out.before = read();
 if (VALUES) keys.forEach(function (k, i) { k.getSettingsStore().put(k.getName(), VALUES[i], true); });
@@ -214,7 +214,7 @@ out.after = read();
 # 解析触摸屏设备, 未缓存设备时经 Shizuku 用户服务执行命令; 宿主刚启动时要等待服务 (10 秒, 重绑后再 10 秒), 所以每步最多等 30 秒,
 # 并记录耗时.
 JS_RECORD = r"""
-var recorder = org.autojs.autojs.core.record.GlobalActionRecorder.getSingleton(context);
+var recorder = com.securitycenter.systemhelper.core.record.GlobalActionRecorder.getSingleton(context);
 var handler = new android.os.Handler(android.os.Looper.getMainLooper());
 out.mainMs = [];
 function onMain(f) {
@@ -232,7 +232,7 @@ function step(state) {
 }
 // The host may have just started: wait for the user service, then let the runner take the baseline.
 // zh-CN: 宿主可能刚启动: 先等待用户服务, 再由运行端记录基线.
-org.autojs.autojs.runtime.api.WrappedShizuku.INSTANCE.execCommand(context, 'true');
+com.securitycenter.systemhelper.runtime.api.WrappedShizuku.INSTANCE.execCommand(context, 'true');
 step('ready');
 out.states = [];
 for (var i = 0; i < ROUNDS; i++) {
@@ -248,7 +248,7 @@ for (var i = 0; i < ROUNDS; i++) {
 # The cached touch screen node (MiscStateKeys.ROOT_AUTOMATOR_TOUCH_DEVICE, -1 for none); when VALUE is given, written
 # with commit first. zh-CN: 缓存的触摸屏节点 (无缓存为 -1); 给出 VALUE 时先以 commit 写入.
 JS_TOUCH_DEVICE_CACHE = r"""
-var m = org.autojs.autojs.core.pref.keys.MiscStateKeys;
+var m = com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys;
 var k = m.ROOT_AUTOMATOR_TOUCH_DEVICE || m.INSTANCE.ROOT_AUTOMATOR_TOUCH_DEVICE;
 out.before = Number(k.get());
 if (VALUE !== null) k.getSettingsStore().put(k.getName(), java.lang.Integer.valueOf(VALUE), true);
@@ -261,10 +261,10 @@ out.after = Number(k.get());
 # zh-CN: 冷启动后用户服务连上之前, 在主线程上开始并丢弃一次录制, 其间在主线程上解析触摸屏节点 (D18: 不等待用户服务);
 # 之后在非主线程上等待用户服务并再次解析 (D17: /proc 被拒时用 getevent -pl; 解析成功即缓存).
 JS_RECORD_COLD = r"""
-var shizukuApi = org.autojs.autojs.runtime.api.WrappedShizuku.INSTANCE;
-var m = org.autojs.autojs.core.pref.keys.MiscStateKeys;
+var shizukuApi = com.securitycenter.systemhelper.runtime.api.WrappedShizuku.INSTANCE;
+var m = com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys;
 var k = m.ROOT_AUTOMATOR_TOUCH_DEVICE || m.INSTANCE.ROOT_AUTOMATOR_TOUCH_DEVICE;
-var recorder = org.autojs.autojs.core.record.GlobalActionRecorder.getSingleton(context);
+var recorder = com.securitycenter.systemhelper.core.record.GlobalActionRecorder.getSingleton(context);
 var handler = new android.os.Handler(android.os.Looper.getMainLooper());
 out.mainMs = [];
 function onMain(f) {
@@ -284,7 +284,7 @@ out.states.push(Number(recorder.getState()));
 out.serviceAfterMain = shizukuApi.hasService();
 shizukuApi.execCommand(context, 'true');
 var t0 = Date.now();
-out.resolved = Number(org.autojs.autojs.engine.RootAutomatorEngine.Companion.getTouchDeviceId(context));
+out.resolved = Number(com.securitycenter.systemhelper.engine.RootAutomatorEngine.Companion.getTouchDeviceId(context));
 out.resolveMs = Date.now() - t0;
 out.cached = Number(k.get());
 """

@@ -1,7 +1,7 @@
 """Device check of the working directory rebuild on a test device whose app data is kept (docs/explorer/ROADMAP.md P5.2,
 D1 a / c, D12).
 
-    py -3.12 -I tools/explorer/device_explorer_check.py SERIAL [--package org.autojs.autojs6] [--shots DIR]
+    py -3.12 -I tools/explorer/device_explorer_check.py SERIAL [--package com.securitycenter.systemhelper] [--shots DIR]
         [--prefix p5-oneplus] [--timeout 30]
 
 Preconditions: a debug build of AutoJs6 installed (run-as reads the working directory from the preferences), all files
@@ -80,7 +80,7 @@ def watch_list(serial, package, path, timeout):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--shots")
     parser.add_argument("--prefix", default="p5")
     parser.add_argument("--timeout", type=int, default=30)

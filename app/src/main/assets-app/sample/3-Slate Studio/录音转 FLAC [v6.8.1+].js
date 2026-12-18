@@ -1,7 +1,7 @@
 /**
  * 录音转 FLAC [v6.8.1+]
  *
- * audio.record 由 AutoJs6 自己录制, 不经插件; audio.convert 由 3-Slate Studio 插件加工: 先在插件中心安装并启用.
+ * audio.record 由 SystemHelper 自己录制, 不经插件; audio.convert 由 3-Slate Studio 插件加工: 先在插件中心安装并启用.
  * 演示:
  * 1. audio.record 用麦克风录音 (默认单声道 48 kHz, 128 kbps 的 M4A; 首次运行时按提示授予录音权限),
  *    maxDuration 为保险上限, 到时自动停止; onStop 在录音结束时运行一次 (失败时 reason 为 'recorder-error', error 为原因);
@@ -16,7 +16,7 @@ let seconds = args.seconds ? Number(args.seconds) : 5;
 let summary = { ok: false };
 
 try {
-    /* 省略路径时保存到 Music/AutoJs6/audio-<日期>-<时间>.m4a; 显式路径以 .m4a 或 .wav 结尾, format 随扩展名. */
+    /* 省略路径时保存到 Music/SystemHelper/audio-<日期>-<时间>.m4a; 显式路径以 .m4a 或 .wav 结尾, format 随扩展名. */
     let recording = audio.record({
         source: 'mic',
         maxDuration: 60 * 1000,

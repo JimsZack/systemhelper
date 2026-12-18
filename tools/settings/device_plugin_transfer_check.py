@@ -324,7 +324,7 @@ def timing(run, args):
 
 
 def backup_dir(run):
-    lines = base.run_script(run.serial, "var d = Packages.org.autojs.autojs.core.pref.archive.AndroidSettingsAutoBackup.directory();"
+    lines = base.run_script(run.serial, "var d = Packages.com.securitycenter.systemhelper.core.pref.archive.AndroidSettingsAutoBackup.directory();"
                             "console.log('AJ6SET dir ' + d.getPath()); console.log('AJ6SET done');", 30)
     for line in lines:
         if line.startswith("dir "):
@@ -394,12 +394,12 @@ def bearer(run, args):
 def crash(run, args):
     since = args.since or base.device_epoch(run.serial)
     text = base.adb(run.serial, "logcat", "-d", "-v", "epoch", "-T", f"{since}.000", "-b", "crash,main,system").stdout
-    names = ["org.autojs.autojs6"] + PILOTS
+    names = ["com.securitycenter.systemhelper"] + PILOTS
     fatal = [l for l in text.splitlines() if ("FATAL EXCEPTION" in l or "ANR in" in l or "Process: " in l) and any(n in l for n in names)]
     run.check("no crash or ANR", not [l for l in fatal if "FATAL" in l or "ANR in" in l], f"{len(fatal)} lines since {since}")
     for line in fatal[:5]:
         print(f"INFO crash-line {line[:160]}")
-    run.info("host-pid", run.shell("pidof", "org.autojs.autojs6").stdout.strip() or "-")
+    run.info("host-pid", run.shell("pidof", "com.securitycenter.systemhelper").stdout.strip() or "-")
 
 
 def screen(run, args):

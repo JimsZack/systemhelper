@@ -2,7 +2,7 @@
 official plugins that declare menuGroupLabel in their Explorer Action catalog show their actions in a submenu named
 after the plugin.
 
-    py -3.12 -I tools/explorer/device_plugin_menu_check.py SERIAL [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_plugin_menu_check.py SERIAL [--package com.securitycenter.systemhelper]
         [--plugins amber,folio,maple,shell,stack,terra] [--labels LABELS.json] [--shots DIR] [--prefix p8b]
 
 Preconditions: a debug build with P7.5 installed (run-as reads the working directory), all files access granted, no
@@ -136,7 +136,7 @@ def selection_more(serial, rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--values", default="values-zh")
     parser.add_argument("--plugins", default=",".join(PLUGINS))
     parser.add_argument("--labels")

@@ -2,7 +2,7 @@
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
-rootProject.name = "AutoJs6"
+rootProject.name = "SystemHelper"
 
 // Remove stale PASS receipts before project build scripts are compiled. This
 // covers root-script compilation/configuration failures which occur before a
@@ -151,6 +151,8 @@ private val pluginApi = listOf(
 
 private val plugins = listOf(
     "apk-builder-template",
+    "apk-builder-template-impl",
+    "file-inspector",
 )
 
 private val pluginConformanceTestApps = listOf(

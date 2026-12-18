@@ -8,9 +8,9 @@
 // files/companion-p6/result-<phase>.json. 不写入任何设置值与口令 (R4).
 
 var app = context.getApplicationContext();
-var center = Packages.org.autojs.autojs.core.plugin.center;
-var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
-var keys = Packages.org.autojs.autojs.core.pref.keys;
+var center = Packages.com.securitycenter.systemhelper.core.plugin.center;
+var transfer = Packages.com.securitycenter.systemhelper.ui.settings.transfer;
+var keys = Packages.com.securitycenter.systemhelper.core.pref.keys;
 var OUT_DIR = new java.io.File(app.getFilesDir(), 'companion-p6');
 OUT_DIR.mkdirs();
 var result = { phase: AJ6.phase, checks: [], data: {} };
@@ -20,7 +20,7 @@ function check(name, ok, detail) {
 }
 
 function enabledOf(name) {
-    var installed = Packages.org.autojs.autojs.core.plugin.installer.PackageChangeObserver.INSTANCE.isPackageInstalled(app, name);
+    var installed = Packages.com.securitycenter.systemhelper.core.plugin.installer.PackageChangeObserver.INSTANCE.isPackageInstalled(app, name);
     if (String(installed) !== 'true') return null;
     var byDefault = center.PluginDefaultEnabledPolicy.INSTANCE.isEnabledByDefault(app, null, name);
     return String(center.PluginEnableStore.INSTANCE.isEnabled(app, name, byDefault)) === 'true';

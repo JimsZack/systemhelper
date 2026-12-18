@@ -1,6 +1,6 @@
 """Device checks for plugin-center P17 (the plugin settings page wired up and bridged): the "Release history" and
 "About plugin and developer" rows (P17.1, P17.2), no overflow menu (Q119) and returning without stacking through the
-"Open plugin settings" row (P17.3, T66), the exported entry org.autojs.autojs6.action.PLUGIN_SETTINGS (P17.4, T58, red
+"Open plugin settings" row (P17.3, T66), the exported entry com.securitycenter.systemhelper.action.PLUGIN_SETTINGS (P17.4, T58, red
 line 16), every row from both ways of opening the page (P17.5) and greyed disabled items of overflow menus (Q107).
 
 Usage: py -3.12 -I -u tools/plugin-center/p17_bridge_check.py -s SERIAL [--work DIR] COMMAND [ARG ...]
@@ -20,7 +20,7 @@ screenshots. Only for a temporary AVD or a device whose owner agreed: "theme" an
   pull                                         copies the screenshots to WORK and removes them from the device
 
 zh-CN: plugin-center P17 (通用设置页接线与桥接) 设备检查: "发行历史" 与 "关于插件与开发者" 两行, 没有溢出菜单 (Q119), 经 "打开插件设置页" 一行来回不叠加,
-导出入口 org.autojs.autojs6.action.PLUGIN_SETTINGS (T58, 红线 16), 两种入口下各行可用, 溢出菜单禁用项置灰 (Q107). 检查本身是两个设备测试类,
+导出入口 com.securitycenter.systemhelper.action.PLUGIN_SETTINGS (T58, 红线 16), 两种入口下各行可用, 溢出菜单禁用项置灰 (Q107). 检查本身是两个设备测试类,
 本工具负责安装, 运行, 逐项输出结果并取回截图. 只用于临时 AVD 或机主同意的设备 (theme 与 locale 会改宿主外观).
 """
 
@@ -30,12 +30,12 @@ import re
 import subprocess
 import sys
 
-HOST = 'org.autojs.autojs6'
-ACTION = 'org.autojs.autojs6.action.PLUGIN_SETTINGS'
+HOST = 'com.securitycenter.systemhelper'
+ACTION = 'com.securitycenter.systemhelper.action.PLUGIN_SETTINGS'
 PERMISSION = 'org.autojs.permission.PLUGIN'
 CLASSES = {
-    'bridge': 'org.autojs.autojs.core.plugin.center.PluginSettingsBridgeDeviceTest',
-    'popup': 'org.autojs.autojs.core.plugin.center.PopupOverlayDisabledItemsDeviceTest',
+    'bridge': 'com.securitycenter.systemhelper.core.plugin.center.PluginSettingsBridgeDeviceTest',
+    'popup': 'com.securitycenter.systemhelper.core.plugin.center.PopupOverlayDisabledItemsDeviceTest',
 }
 SHOTS_DIR = f'/sdcard/Android/data/{HOST}/files/plugin-center-p17'
 
@@ -111,7 +111,7 @@ def deny(serial: str, package: str) -> int:
 def resolve(serial: str) -> int:
     out = adb(serial, 'shell', 'cmd', 'package', 'query-activities', '--components', '-a', ACTION, HOST)
     components = [line.strip() for line in out.splitlines() if line.strip().startswith(HOST + '/')]
-    ok = components == [f'{HOST}/org.autojs.autojs.core.plugin.center.PluginSettingsBridgeActivity']
+    ok = components == [f'{HOST}/com.securitycenter.systemhelper.core.plugin.center.PluginSettingsBridgeActivity']
     print(('PASS' if ok else 'FAIL') + f' resolve: {components}')
     dump = adb(serial, 'shell', 'dumpsys', 'package', HOST)
     block = dump[dump.find('PluginSettingsBridgeActivity'):][:2000] if 'PluginSettingsBridgeActivity' in dump else ''

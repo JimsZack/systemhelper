@@ -89,7 +89,7 @@ playbackError = null
 设备用例位于 `app/src/androidTest/java/org/autojs/autojs/core/media/ScriptMusicDeviceTest.kt`. 对已安装的对应 debug / androidTest APK, 可选择明确设备后运行:
 
 ```powershell
-adb -s <selected-serial> shell am instrument -w -r -e class org.autojs.autojs.core.media.ScriptMusicDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <selected-serial> shell am instrument -w -r -e class com.securitycenter.systemhelper.core.media.ScriptMusicDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 inrt 的 runner 包名改为 `org.autojs.autojs6.inrt.test`. 用例会打开 LogActivity 并申请 / 释放媒体焦点, 执行前应确认设备当前没有需要保留的音频任务. 本轮原始构建 / 安装 / JUnit / Manifest / 调试输出位于忽略目录 `build/sdk37-media3-20260914/`.

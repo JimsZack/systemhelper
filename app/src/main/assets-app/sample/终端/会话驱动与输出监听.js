@@ -1,7 +1,7 @@
 // 自动回答一个 shell 提示, 等待输出, 再接收退出事件.
 (function () {
     if (!terminal.isAvailable()) {
-        toastLog('请先在 AutoJs6 插件中心安装并启用 3-Shell Terminal');
+        toastLog('请先在 SystemHelper 插件中心安装并启用 3-Shell Terminal');
         return;
     }
     let session;
@@ -11,7 +11,7 @@
         });
         session.on('output', function (line) {
             console.log('output: ' + line);
-            if (line.indexOf('name?') >= 0) session.write('AutoJs6\n');
+            if (line.indexOf('name?') >= 0) session.write('SystemHelper\n');
         });
         session.on('overflow', function (bytes) {
             console.warn('输出读取不及时, 丢弃了 ' + bytes + ' 字节');
@@ -20,7 +20,7 @@
             toastLog('终端会话退出码: ' + code);
         });
         // 同步等待期间, 上面的 output 监听器仍在脚本线程处理提示并写入回答.
-        let matched = session.waitFor(/received:AutoJs6/, 15000);
+        let matched = session.waitFor(/received:SystemHelper/, 15000);
         console.log('匹配输出: ' + matched);
     } catch (e) {
         if (session) session.removeAllListeners();

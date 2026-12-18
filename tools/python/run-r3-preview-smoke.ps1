@@ -7,7 +7,7 @@ param(
     [Parameter(Mandatory = $true)][string]$PluginApkSha256,
     [Parameter(Mandatory = $true)][string]$AndroidTestApkSha256,
     [string]$ExpectedSignerSha256 = "2e64822e13a6c80c12e1c4b47e8fb32d1e9334526289da75777b7a79145de4b8",
-    [string]$Selector = "org.autojs.autojs.engine.PythonR3PreviewSmokeInstrumentationTest#localPyUsesPythonEngineForOutputFailureForceStopAndRecoveryWithoutFallback",
+    [string]$Selector = "com.securitycenter.systemhelper.engine.PythonR3PreviewSmokeInstrumentationTest#localPyUsesPythonEngineForOutputFailureForceStopAndRecoveryWithoutFallback",
     [string]$EnableArgument = "autojs.python.r3p.smoke.enabled",
     [string]$EvidenceLevel = "R3_DEVELOPER_PREVIEW_EXACT_DEVICE_SMOKE",
     [Parameter(Mandatory = $true)][switch]$ConfirmDeviceMutation
@@ -21,7 +21,7 @@ $sdkDir = "E:\.android\sdk"
 $adb = Join-Path $sdkDir "platform-tools\adb.exe"
 $aapt2 = Join-Path $sdkDir "build-tools\37.0.0\aapt2.exe"
 $apkSigner = Join-Path $sdkDir "build-tools\37.0.0\apksigner.bat"
-$runner = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+$runner = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
 $newLine = [Environment]::NewLine
 $temporaryRoot = Join-Path ([IO.Path]::GetTempPath()) ("autojs6-python-r3p-" + [guid]::NewGuid().ToString("N"))
 $createdFiles = [System.Collections.Generic.List[string]]::new()
@@ -36,7 +36,7 @@ $deviceMutexOwned = $false
 $artifacts = @(
     [pscustomobject]@{
         Role = "host"
-        Package = "org.autojs.autojs6"
+        Package = "com.securitycenter.systemhelper"
         Source = $HostApkPath
         SnapshotName = "host-arm64.apk"
         Sha256 = $HostApkSha256.ToLowerInvariant()
@@ -54,7 +54,7 @@ $artifacts = @(
     },
     [pscustomobject]@{
         Role = "test"
-        Package = "org.autojs.autojs6.test"
+        Package = "com.securitycenter.systemhelper.test"
         Source = $AndroidTestApkPath
         SnapshotName = "host-androidTest.apk"
         Sha256 = $AndroidTestApkSha256.ToLowerInvariant()

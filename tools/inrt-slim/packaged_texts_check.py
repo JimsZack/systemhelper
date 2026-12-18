@@ -60,7 +60,7 @@ import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ACTIVITY = "org.autojs.autojs.inrt."
+ACTIVITY = "com.securitycenter.systemhelper.inrt."
 DUMP = "/data/local/tmp/packaged-texts.xml"
 LOCALE_DEX = "/data/local/tmp/packaged-texts-set-system-locale.dex"
 REGIONS = {"en": "en-US", "ar": "ar-EG", "zh": "zh-CN"}

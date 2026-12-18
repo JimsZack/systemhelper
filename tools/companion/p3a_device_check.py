@@ -64,7 +64,7 @@ ID_PREFIX = HOST + ':id/'
 SAVED_MEMBERS = 'notification_access,ignore_battery_optimizations'
 
 WIZARD_JS = p1.OPEN_JS + """
-var P = org.autojs.autojs.ui.wizard.permission;
+var P = com.securitycenter.systemhelper.ui.wizard.permission;
 var store = P.PermissionWizardDialog.INSTANCE.getStore();
 function probe() {
     var customs = store.getCustomProfiles(ctx);
@@ -75,13 +75,13 @@ function probe() {
 var previousLast = store.getLastProfileId(ctx);
 var members = new java.util.LinkedHashSet();
 '%SAVED%'.split(',').forEach(function (id) { members.add(id); });
-var W = org.autojs.autojs.ui.wizard;
+var W = com.securitycenter.systemhelper.ui.wizard;
 var saved = W.WizardProfile.Companion.custom('p3a saved', members, W.WizardProfile.Companion.newCustomId());
 store.addCustomProfile(ctx, saved);
 store.setLastProfileId(ctx, saved.getId());
 var out = { before: probe(), titles: {}, visible: [], grantedIds: [], showDone: store.isShowDone(ctx),
-    granted: String(ctx.getString(org.autojs.autojs6.R.string.text_granted)),
-    notGranted: String(ctx.getString(org.autojs.autojs6.R.string.text_not_granted)) };
+    granted: String(ctx.getString(com.securitycenter.systemhelper.R.string.text_granted)),
+    notGranted: String(ctx.getString(com.securitycenter.systemhelper.R.string.text_not_granted)) };
 var entries = P.PermissionWizardEntry.values();
 for (var i = 0; i < entries.length; i++) {
     var id = String(entries[i].getId());
@@ -106,7 +106,7 @@ files.write(new java.io.File(ctx.getFilesDir(), '%RESULT%').getPath(), JSON.stri
 """
 
 LOCAL_JS = p1.OPEN_JS + """
-var Wz = org.autojs.autojs.core.plugin.center.wizard;
+var Wz = com.securitycenter.systemhelper.core.plugin.center.wizard;
 var dir = new java.io.File(ctx.getFilesDir(), 'companion-p3a');
 var src = new java.io.File(dir, '%NAME%.apk');
 var resultFile = new java.io.File(dir, 'result-%NAME%.json');

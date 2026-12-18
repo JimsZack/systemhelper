@@ -105,7 +105,7 @@ def run_ui(device, args, ui):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("-s", "--serial", required=True)
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--ui", default="flowing,still")
     parser.add_argument("--gaps", default="0,33,100,300,1000")
     parser.add_argument("--samples", type=int, default=30)

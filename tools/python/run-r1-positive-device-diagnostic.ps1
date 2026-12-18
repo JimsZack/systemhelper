@@ -52,11 +52,11 @@ $PSNativeCommandUseErrorActionPreference = $false
 
 # This runner is deliberately diagnostic-only. It exercises only the enumerated R1
 # instrumentation cases and never creates the named R1 device acceptance receipt.
-$hostPackage = 'org.autojs.autojs6'
-$testPackage = 'org.autojs.autojs6.test'
+$hostPackage = 'com.securitycenter.systemhelper'
+$testPackage = 'com.securitycenter.systemhelper.test'
 $fakePackage = 'org.autojs.plugin.python.runtime.fake'
 $runnerComponent = "$testPackage/androidx.test.runner.AndroidJUnitRunner"
-$testClass = 'org.autojs.autojs.core.plugin.python.PythonRuntimeAndroidConformanceTest'
+$testClass = 'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeAndroidConformanceTest'
 $optInArgument = 'autojs.python.r1.conformance.enabled'
 $methods = @(
     'exactActionDiscoveryBindsWithNullActionAndReturnsValidatedMetadata',

@@ -41,7 +41,7 @@ PLUGIN_CLASS = "com.google.android.accessibility.selecttospeak.SelectToSpeakServ
 PLUGIN_SERVICE = PLUGIN + "/" + PLUGIN_CLASS
 PLUGIN_MAIN = PLUGIN + "/.MainActivity"
 HOST = "org.autojs.autojs6"
-HOST_CLASS = "org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+HOST_CLASS = "com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 HOST_SERVICE = HOST + "/" + HOST_CLASS
 HOST_MAIN = HOST + "/org.autojs.autojs.ui.main.MainActivity"
 RUN_ACTIVITY = HOST + "/org.autojs.autojs.external.open.RunIntentActivity"
@@ -65,7 +65,7 @@ function hostService() {
     var s = null;
     try { s = auto.service; } catch (e) {}
     if (!s) {
-        try { s = Packages.org.autojs.autojs.core.accessibility.AccessibilityService.Companion.getInstance(); } catch (e) {}
+        try { s = Packages.com.securitycenter.systemhelper.core.accessibility.AccessibilityService.Companion.getInstance(); } catch (e) {}
     }
     return s;
 }

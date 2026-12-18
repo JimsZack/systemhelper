@@ -13,7 +13,7 @@ const host = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const workspace = path.dirname(host);
 const nodeRoot = path.resolve(process.argv[2] || path.join(workspace, 'AutoJs6-Plugin-NodeJs-Runtime'));
 const bunRoot = path.resolve(process.argv[3] || path.join(workspace, 'AutoJs6-Plugin-Bun-Runtime'));
-const engine = path.join(host, 'app/src/main/java/org/autojs/autojs/engine');
+const engine = path.join(host, 'app/src/main/java/com/securitycenter/systemhelper/engine');
 const read = file => fs.readFileSync(file, 'utf8');
 const source = read(path.join(nodeRoot, 'app/src/main/cpp/node_bridge_sources.cpp'));
 const sorted = values => [...new Set(values)].sort();
@@ -85,7 +85,7 @@ const nativeNames = [...nativeAll[1].matchAll(/\b[A-Z][A-Z0-9_]*\b/g)].map(item 
   assert(nativeConstants[item[0]],`Unresolved OpenCC type: ${item[0]}`);
   return nativeConstants[item[0]];
 });
-const plans = read(path.join(host,'app/src/main/java/org/autojs/autojs/runtime/api/modules/opencc/OpenccConversionPlan.kt'));
+const plans = read(path.join(host,'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/opencc/OpenccConversionPlan.kt'));
 const planNames = [...plans.matchAll(/"([a-z0-9]+)" to listOf\(/g)].map(item => item[1]);
 assert.deepEqual(sorted([...nativeNames,...planNames]),conversionTypes,'Host conversion plans differ from Rhino exports');
 assert.match(read(path.join(engine,'NodeOpenccBridge.kt')),/val METHODS[^=]*= setOf\("convert"\) \+ OpenccConversionPlan\.supportedNames/);

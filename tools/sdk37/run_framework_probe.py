@@ -17,7 +17,7 @@ import xml.etree.ElementTree as ET
 
 from physical_device import Device, snapshot, utc_now, write_json
 
-HOST = "org.autojs.autojs6"
+HOST = "com.securitycenter.systemhelper"
 ROWS = {
     "storage": {"files", "explorer", "volumes", "history", "trash", "media", "mediaTrash", "contacts", "permissionEntry"},
     "widgets": {"widgetMappings", "widgetFirstClick", "widgetUpdateClick", "widgetLargeIcon", "widgetLargeBitmap"},
@@ -261,7 +261,7 @@ def main():
         if result["removedHostTasks"]:
             time.sleep(0.5)
         checked(device.shell("am", "force-stop", HOST))
-        launch = device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        launch = device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                               "-f", "0x10008000", "--es", "script", script)
         write_json(args.output / "launch.json", launch)
         checked(launch)

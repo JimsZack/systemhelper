@@ -48,7 +48,7 @@ try {
     });
     receipt.defaultSms = String(android.provider.Telephony.Sms.getDefaultSmsPackage(context));
     if (receipt.defaultSms === String(context.getPackageName())) throw new Error("Host must not be the default SMS app");
-    let listener = Packages.org.autojs.autojs.core.notification.NotificationListenerService.getInstance();
+    let listener = Packages.com.securitycenter.systemhelper.core.notification.NotificationListenerService.getInstance();
     if (listener == null || !listener.getConnected()) throw new Error("Notification listener is not connected");
     events.observeNotification();
     events.on("notification", function (notification) {

@@ -6,7 +6,7 @@ import unittest
 import kotlin_types
 from kotlin_types import Mapper, attach, load_map, node_reviewed, report, split_generic, strict_failures, summarize
 
-RETURNED = {'objects': [{'object': 'ImageWrapper', 'class': 'org.autojs.autojs.core.image.ImageWrapper', 'probe': 'images.read.()'}]}
+RETURNED = {'objects': [{'object': 'ImageWrapper', 'class': 'com.securitycenter.systemhelper.core.image.ImageWrapper', 'probe': 'images.read.()'}]}
 
 
 def mapper():
@@ -38,7 +38,7 @@ class MapperTests(unittest.TestCase):
     def test_unmapped_types(self):
         m = mapper()
         self.assertEqual(m('kotlin.Any?', param=True), {'unmapped': 'kotlin.Any?'})
-        self.assertEqual(m('org.autojs.autojs.rhino.ProxyObject'), {'unmapped': 'org.autojs.autojs.rhino.ProxyObject'})
+        self.assertEqual(m('com.securitycenter.systemhelper.rhino.ProxyObject'), {'unmapped': 'com.securitycenter.systemhelper.rhino.ProxyObject'})
         self.assertEqual(m('kotlin.collections.Set<kotlin.String>'), {'unmapped': 'kotlin.collections.Set'})
         self.assertEqual(m('kotlin.Throwable'), {'unmapped': 'kotlin.Throwable'})
 
@@ -52,7 +52,7 @@ class MapperTests(unittest.TestCase):
 
     def test_classes(self):
         m = mapper()
-        self.assertEqual(m('org.autojs.autojs.core.image.ImageWrapper?'), {'object': 'ImageWrapper', 'probe': 'images.read.()', 'nullable': True})
+        self.assertEqual(m('com.securitycenter.systemhelper.core.image.ImageWrapper?'), {'object': 'ImageWrapper', 'probe': 'images.read.()', 'nullable': True})
         self.assertEqual(m('org.opencv.core.Point?'), {'java': 'org.opencv.core.Point', 'nullable': True})
         self.assertEqual(m('androidx.core.app.NotificationCompat.Builder'), {'java': 'androidx.core.app.NotificationCompat.Builder', 'nullable': False})
 
@@ -68,7 +68,7 @@ class AttachTests(unittest.TestCase):
     def test_rows_of_functions_accessors_and_calls(self):
         meta = {'format': 1, 'modules': [{
             'class': 'a.SampleModule', 'name': 'sample',
-            'functions': [{'name': 'read', 'aliases': ['load'], 'overloads': [overload([param('path', 'kotlin.String')], 'org.autojs.autojs.core.image.ImageWrapper?')]}],
+            'functions': [{'name': 'read', 'aliases': ['load'], 'overloads': [overload([param('path', 'kotlin.String')], 'com.securitycenter.systemhelper.core.image.ImageWrapper?')]}],
             'accessors': [{'name': 'size', 'type': 'kotlin.Int', 'kind': 'getter'}],
             'invoke': overload([param('x', 'kotlin.Any?', vararg=True)], 'kotlin.String'), 'construct': None}]}
         modules = [{'module': 'sample', 'class': 'a.SampleModule', 'metadata': 'ksp'}]

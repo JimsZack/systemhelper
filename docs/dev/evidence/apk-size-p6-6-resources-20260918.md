@@ -70,7 +70,7 @@ lint 报告取自 `app/build/reports/lint-results-appDebug.xml` (2026-09-14 19:3
 ### 其它
 
 - `:app:assembleAppRelease` 通过 (转换与删除后无残留引用).
-- `:app:testAppDebugUnitTest`: 全量 2952 项, 2 失败均在并行会话未提交的 `org.autojs.autojs.core.plugin.mail` 单测 (`MailAttachmentSinkTest` / `MailSessionClientTest`, 与本项无关, 该会话已认领), 其余 0 失败, 5 跳过. 首轮因该会话的 `MailSessionClient.kt` 编译错误未能运行, 稍后重跑通过编译.
+- `:app:testAppDebugUnitTest`: 全量 2952 项, 2 失败均在并行会话未提交的 `com.securitycenter.systemhelper.core.plugin.mail` 单测 (`MailAttachmentSinkTest` / `MailSessionClientTest`, 与本项无关, 该会话已认领), 其余 0 失败, 5 跳过. 首轮因该会话的 `MailSessionClient.kt` 编译错误未能运行, 稍后重跑通过编译.
 - 体积 ([apk-size-p6-6-20260918.md](apk-size-p6-6-20260918.md)):
 
 | 指标 | P6.5 | P6.6 | 差 |

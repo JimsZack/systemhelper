@@ -17,9 +17,9 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
-PACKAGE = "org.autojs.autojs6"
-ACTIVITY = "org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
+PACKAGE = "com.securitycenter.systemhelper"
+ACTIVITY = "com.securitycenter.systemhelper.ui.settings.DeveloperOptionsActivity"
 MARK = "AJ6OPEN"
 KEYS = {
     "debug_print": "key_$_script_module_debug_print",
@@ -81,7 +81,7 @@ def main():
         value = getattr(args, option)
         if value:
             result = run_script(s, "aj6_pref.js", [
-                "var pref = org.autojs.autojs.core.pref.Pref.INSTANCE;",
+                "var pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;",
                 f"pref.putBooleanSync('{key}', {'true' if value == 'on' else 'false'});",
                 f"console.log('{MARK} ' + pref.getBoolean('{key}', false));",
             ])

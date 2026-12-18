@@ -51,7 +51,7 @@ p1.DEVICE_DIR = '/sdcard/Download/aj6-pc3-p16'
 p1.TMP = '/data/local/tmp/aj6-pc3-p16.tmp'
 
 PREFIX = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 function cls(name) { return ctx.getClassLoader().loadClass(name); }
 function current(name) {
@@ -96,17 +96,17 @@ var result = {};
 OPEN_JS = PREFIX + """
 var kind = '%KIND%', pkg = '%PKG%', title = '%TITLE%', source = '%SOURCE%', hard = %HARD%;
 var names = {
-    instruction: 'org.autojs.autojs.core.plugin.center.PluginInstructionActivity',
-    about: 'org.autojs.autojs.core.plugin.center.PluginAboutActivity',
-    history: 'org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity',
-    'own-history': 'org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity',
+    instruction: 'com.securitycenter.systemhelper.core.plugin.center.PluginInstructionActivity',
+    about: 'com.securitycenter.systemhelper.core.plugin.center.PluginAboutActivity',
+    history: 'com.securitycenter.systemhelper.ui.settings.DisplayReleaseHistoryActivity',
+    'own-history': 'com.securitycenter.systemhelper.ui.settings.DisplayReleaseHistoryActivity',
 };
 var intent = new android.content.Intent(ctx, cls(names[kind]));
 intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
 if (kind == 'history') {
-    intent.putExtra('org.autojs.autojs.ui.settings.extra.PLUGIN_PACKAGE_NAME', pkg);
-    intent.putExtra('org.autojs.autojs.ui.settings.extra.PLUGIN_TITLE', title);
-    intent.putExtra('org.autojs.autojs.ui.settings.extra.PLUGIN_SOURCE', source);
+    intent.putExtra('com.securitycenter.systemhelper.ui.settings.extra.PLUGIN_PACKAGE_NAME', pkg);
+    intent.putExtra('com.securitycenter.systemhelper.ui.settings.extra.PLUGIN_TITLE', title);
+    intent.putExtra('com.securitycenter.systemhelper.ui.settings.extra.PLUGIN_SOURCE', source);
 } else if (kind != 'own-history') {
     intent.putExtra('extra_package_name', pkg);
     intent.putExtra('extra_title', title);
@@ -168,9 +168,9 @@ if (kind == 'code') {
     }
 }
 var markdown = String(field(act, 'markdownContent'));
-var blocks = org.autojs.autojs.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.extract(markdown);
+var blocks = com.securitycenter.systemhelper.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.extract(markdown);
 result.markdown = markdown;
-result.expectedCode = String(org.autojs.autojs.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.join(blocks));
+result.expectedCode = String(com.securitycenter.systemhelper.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.join(blocks));
 result.blocks = blocks.size();
 var got = clip();
 result.clipboard = got == marker ? null : got;
@@ -299,10 +299,10 @@ write(result);
 
 THIRD_PARTY_JS = PREFIX + """
 var on = %ON%;
-var key = org.autojs.autojs.core.pref.keys.PluginCenterKeys.PLUGIN_CENTER_SHOW_THIRD_PARTY_PLUGINS;
+var key = com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys.PLUGIN_CENTER_SHOW_THIRD_PARTY_PLUGINS;
 key.set(java.lang.Boolean.valueOf(on), true);
-var sources = org.autojs.autojs.core.plugin.center.PluginOnlineSettingsStore.INSTANCE.selectedSources();
-var repo = new org.autojs.autojs.core.plugin.center.PluginIndexRepository();
+var sources = com.securitycenter.systemhelper.core.plugin.center.PluginOnlineSettingsStore.INSTANCE.selectedSources();
+var repo = new com.securitycenter.systemhelper.core.plugin.center.PluginIndexRepository();
 var block = new Packages.kotlin.jvm.functions.Function2({ invoke: function (scope, cont) {
     return repo.fetchOnlineIndex(ctx, true, sources, null, cont);
 } });

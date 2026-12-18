@@ -24,7 +24,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 SERIAL = os.environ.get("ANDROID_SERIAL", "")
-HOST_PKG = "org.autojs.autojs6"
+HOST_PKG = "com.securitycenter.systemhelper"
 SAMPLE_ROOT = Path(__file__).resolve().parents[2] / "app/src/main/assets-app/sample"
 DEVICE_ROOT = "/sdcard/Scripts/autojs4-compare"
 OUT = Path(__file__).resolve().parent / "compare"
@@ -144,7 +144,7 @@ def tap_menu_item(text):
 def go_home_folder():
     """Return to the Scripts root of the file manager."""
     adb("shell", f"am force-stop {HOST_PKG}")
-    adb("shell", f"am start -n {HOST_PKG}/org.autojs.autojs.ui.main.MainActivity")
+    adb("shell", f"am start -n {HOST_PKG}/com.securitycenter.systemhelper.ui.main.MainActivity")
     time.sleep(4)
     tap_first(desc="文件")
     time.sleep(1)

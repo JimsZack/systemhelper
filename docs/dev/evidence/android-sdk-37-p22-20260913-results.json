@@ -113,7 +113,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=PROC_STATE_TOP",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)",
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)",
         "targetSdkVersion=36",
         "mAllowWiu_noBinding=DENIED",
         "mAllowWiu_inBindService=PROC_STATE_TOP",
@@ -167,7 +167,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:41:49:656 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4",
-        "09-13 12:41:50:077 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dorg.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 1 exemption: 6",
+        "09-13 12:41:50:077 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dcom.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 1 exemption: 6",
         "09-13 12:41:50:311 AudioHardening background playback would be muted for org.autojs.autojs6 (10340), level: full, reason: 6, usage: USAGE_MEDIA",
         "09-13 12:41:52:324 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4"
       ],
@@ -180,7 +180,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "3f5b604988840666dcb84a957e508451aeb6de28324fe94041cf8e2b12915631",
@@ -224,7 +224,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:42:24:184 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4",
-        "09-13 12:42:24:585 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e521609org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@fa0500e, level: partial usage: 1 exemption: 6",
+        "09-13 12:42:24:585 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e521609com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@fa0500e, level: partial usage: 1 exemption: 6",
         "09-13 12:42:24:754 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: partial, reason: 6, usage: USAGE_MEDIA",
         "09-13 12:42:26:302 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4"
       ],
@@ -274,7 +274,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:43:06:567 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4",
-        "09-13 12:43:06:957 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dorg.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 4 exemption: 4",
+        "09-13 12:43:06:957 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dcom.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 4 exemption: 4",
         "09-13 12:43:07:270 AudioHardening background playback would be muted for org.autojs.autojs6 (10340), level: full, reason: 4, usage: USAGE_ALARM",
         "09-13 12:43:09:079 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4"
       ],
@@ -287,7 +287,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "c33203bdc0942187a5b96e8c1dcebe484a05c08b51d9b4f9dcd72cced1f9817d",
@@ -384,7 +384,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=PROC_STATE_TOP",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "aefec863fe69bace17ef9631913921f8e568a19fb826f5c6b33f0dd2bd5b9365",
@@ -428,7 +428,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:45:33:640 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4",
-        "09-13 12:45:34:264 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e0de840org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@a2f9379, level: full usage: 1 exemption: 0",
+        "09-13 12:45:34:264 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e0de840com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@a2f9379, level: full usage: 1 exemption: 0",
         "09-13 12:45:34:593 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: full, reason: 0, usage: USAGE_MEDIA",
         "09-13 12:45:36:651 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4"
       ],
@@ -441,7 +441,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "bc6adbd634ef99af0826cf4a9cd76f8589a893f0d27babe5851d138065290029",
@@ -493,7 +493,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "d8088a303e79ece0c24e4170fc695761b67e0c6eac34c5ca04d6bd0ec7e0bfd9",
@@ -537,7 +537,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:46:54:835 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4",
-        "09-13 12:46:55:985 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@928b772org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@26707c3, level: partial usage: 1 exemption: 0",
+        "09-13 12:46:55:985 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@928b772com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@26707c3, level: partial usage: 1 exemption: 0",
         "09-13 12:46:59:690 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: partial, reason: 0, usage: USAGE_MEDIA",
         "09-13 12:47:04:434 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4"
       ],
@@ -595,7 +595,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "a909624b4de7d7eaabaacf6fd53390ccca2a1553b7e39f03c828b5766e3da564",
@@ -658,7 +658,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "760377ca6102b3e36fb2fa6b1fb540a0f0322687657036341f802ccfd0e3382f",
@@ -702,7 +702,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:53:10:721 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4",
-        "09-13 12:53:11:131 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@3a97d41org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@49a52e6, level: partial usage: 1 exemption: 0",
+        "09-13 12:53:11:131 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@3a97d41com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@49a52e6, level: partial usage: 1 exemption: 0",
         "09-13 12:53:11:692 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: partial, reason: 0, usage: USAGE_MEDIA",
         "09-13 12:53:13:244 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4"
       ],

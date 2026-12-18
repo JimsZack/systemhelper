@@ -44,7 +44,7 @@ let timeline = {
     ],
     overlays: [
         /* from / to 是叠加层在时间线上的显示区间. */
-        { type: 'text', text: 'AutoJs6', from: 1000, to: 4000, x: '50%', y: '10%', fontSize: 48, color: '#FFFFFF', stroke: '#000000' },
+        { type: 'text', text: 'SystemHelper', from: 1000, to: 4000, x: '50%', y: '10%', fontSize: 48, color: '#FFFFFF', stroke: '#000000' },
     ],
 };
 

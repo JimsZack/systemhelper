@@ -23,8 +23,8 @@ import sys
 import threading
 import time
 
-HOST = "org.autojs.autojs6"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+HOST = "com.securitycenter.systemhelper"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-q126"
 MARK = "Q126"
 TIMEOUT_CODE = "ERR_AUTOJS6_SCRIPT_TIMEOUT"

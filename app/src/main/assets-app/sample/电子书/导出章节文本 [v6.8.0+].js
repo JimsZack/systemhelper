@@ -3,7 +3,7 @@
  *
  * epub 模块由 Readium EPUB Reader 插件提供, 需先在插件中心安装并启用.
  * 本示例列出目录供选择, 把所选章节的文本 (或全书文本) 导出为 .txt, 同时把封面另存为图片, 并演示 search 与 Async 形态.
- * 输出目录: 内部存储的 AutoJs6/epub/.
+ * 输出目录: 内部存储的 SystemHelper/epub/.
  */
 
 if (!epub.isAvailable()) {
@@ -17,7 +17,7 @@ let path = findFirstEpub([
 ]) || dialogs.rawInput('输入 EPUB 文件路径');
 if (!path) exit();
 
-let outDir = files.join(files.getSdcardPath(), 'AutoJs6', 'epub');
+let outDir = files.join(files.getSdcardPath(), 'SystemHelper', 'epub');
 files.ensureDir(outDir + '/');
 
 let book = epub.open(path);

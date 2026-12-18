@@ -10,7 +10,7 @@ import org.autojs.plugin.python.runtime.api.PythonRuntimeInfo
 import org.autojs.plugin.python.runtime.api.PythonRuntimeResourceLimits
 
 object FakePythonFixture {
-    const val HOST_PACKAGE_NAME = "org.autojs.autojs6"
+    const val HOST_PACKAGE_NAME = "com.securitycenter.systemhelper"
     const val PYTHON_VERSION = "3.13.0"
     const val FIRST_OUTPUT_SEQUENCE = 100L
     const val RUNTIME_GENERATION = 1L

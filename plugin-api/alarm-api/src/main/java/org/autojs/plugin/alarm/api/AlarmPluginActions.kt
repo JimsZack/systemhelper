@@ -35,7 +35,7 @@ object AlarmPluginActions {
      * Manifest 中声明, 以 [PLUGIN_PERMISSION] 保护导出; 任何动态接收器都不注册此 action. extras 见 [AlarmEventKeys] 的 `EXTRA_*`, 应答见其
      * `RESULT_*` 键.
      */
-    const val HOST_TRIGGER = "org.autojs.autojs6.action.ALARM_TRIGGER"
+    const val HOST_TRIGGER = "com.securitycenter.systemhelper.action.ALARM_TRIGGER"
 
     /**
      * Activity action the host starts (explicit package) for `alarms.openPlugin(page)`; the optional string extra

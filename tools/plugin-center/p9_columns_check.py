@@ -72,7 +72,7 @@ p1.DEVICE_DIR = '/sdcard/Download/aj6-pc2-p9'
 p3.PROBE_OUT = p1.DEVICE_DIR + '/rows.json'
 
 FIND_LIST_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 var act = null, list = null;
 for (var i = 0; i < 100 && list == null; i++) {
@@ -126,8 +126,8 @@ if (list != null) {
     var latch = new java.util.concurrent.CountDownLatch(1);
     act.runOnUiThread(new java.lang.Runnable({ run: function () {
         try {
-            var keys = Packages.org.autojs.autojs.core.pref.keys.PluginCenterKeys;
-            var policy = Packages.org.autojs.autojs.core.plugin.center.PluginCenterColumns.INSTANCE.getPolicy();
+            var keys = Packages.com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys;
+            var policy = Packages.com.securitycenter.systemhelper.core.plugin.center.PluginCenterColumns.INSTANCE.getPolicy();
             var density = ctx.getResources().getDisplayMetrics().density;
             var manager = list.getLayoutManager();
             var w = list.getWidth(), h = list.getHeight();
@@ -224,7 +224,7 @@ out.close();
 """
 
 COLUMNS_JS = FIND_LIST_JS + """
-var keys = Packages.org.autojs.autojs.core.pref.keys.PluginCenterKeys;
+var keys = Packages.com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys;
 keys.setColumnsSetting(false, %PORTRAIT%);
 keys.setColumnsSetting(true, %LANDSCAPE%);
 var result = { found: list != null, settings: [keys.columnsSetting(false), keys.columnsSetting(true)] };
@@ -238,8 +238,8 @@ out.close();
 """
 
 TAB_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Main = ctx.getClassLoader().loadClass('org.autojs.autojs.ui.main.MainActivity');
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
+var Main = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.ui.main.MainActivity');
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 var act = null;
 for (var i = 0; i < 100 && act == null; i++) {
@@ -256,7 +256,7 @@ out.close();
 """
 
 WIZARD_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 var act = runtime.app.getCurrentActivity();
 var result = { activity: act != null ? String(act.getClass().getSimpleName()) : null, opened: false };
@@ -300,7 +300,7 @@ COLUMN_MIN_DP, COLUMN_FLOOR_DP, WIDE_MIN_DP, STORED_MAX = 320, 180, 600, 16
 # zh-CN: grid 最多等待列表加载这么久, 各行保持不变这么久即视为加载完成.
 LOAD_TIMEOUT_MS, LOADED_MS = 30000, 1000
 # The activity of the home page, as p1.top_activity shows it. zh-CN: 主页的活动, 即 p1.top_activity 所显示的.
-HOME_ACTIVITY = '/org.autojs.autojs.ui.main.MainActivity'
+HOME_ACTIVITY = '/com.securitycenter.systemhelper.ui.main.MainActivity'
 
 
 def setting_value(text):

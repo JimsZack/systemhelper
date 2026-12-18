@@ -70,12 +70,12 @@ import zipfile
 HERE = pathlib.Path(__file__).resolve().parent
 TOOLS = HERE.parent
 ROOT = TOOLS.parent
-HOST = 'org.autojs.autojs6'
-RUNNER = 'org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner'
-TEST = 'org.autojs.autojs.ui.companion.apply.CompanionPackDeviceTest'
+HOST = 'com.securitycenter.systemhelper'
+RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
+TEST = 'com.securitycenter.systemhelper.ui.companion.apply.CompanionPackDeviceTest'
 PREFIX = 'io.github.supermonster003.autojs6.plugin.'
-ACCESSIBILITY_SERVICE = 'org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
-NOTIFICATION_LISTENER = 'org.autojs.autojs.core.notification.NotificationListenerService'
+ACCESSIBILITY_SERVICE = 'com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
+NOTIFICATION_LISTENER = 'com.securitycenter.systemhelper.core.notification.NotificationListenerService'
 DEVICE_DIR = '/sdcard/Download/aj6-companion-p5'
 PACK_NAME = 'p5-sample.aj6pack'
 OUT_DIR = 'files/companion-p5'

@@ -3,20 +3,23 @@ name: Script API coverage
 on:
   pull_request:
     paths:
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/augment/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/modules/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/runtime/api/modules/**'
       - 'build-logic/ksp-script-modules-*/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/tts/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/speech/**'
-      - 'app/src/main/java/org/autojs/autojs/core/plugin/speech/**'
-      - 'app/src/main/java/org/autojs/autojs/core/plugin/epub/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/epub/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/tts/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/speech/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/speech/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/core/plugin/speech/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/epub/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/epub/**'
       - 'plugin-api/epub-api/**'
       - 'plugin-api/mail-api/**'
-      - 'app/src/main/java/org/autojs/autojs/core/plugin/mail/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/mail/**'
-      - 'app/src/main/java/org/autojs/autojs/engine/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/ScriptRuntime.kt'
+      - 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/mail/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/core/plugin/mail/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/mail/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/engine/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/engine/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/ScriptRuntime.kt'
       - 'tools/api-coverage/**'
       - 'docs/api-coverage/MATRIX.md'
       - 'tools/ace-completion/**'
@@ -24,20 +27,23 @@ on:
   push:
     branches: [master]
     paths:
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/augment/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/modules/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/runtime/api/modules/**'
       - 'build-logic/ksp-script-modules-*/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/tts/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/speech/**'
-      - 'app/src/main/java/org/autojs/autojs/core/plugin/speech/**'
-      - 'app/src/main/java/org/autojs/autojs/core/plugin/epub/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/epub/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/tts/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/speech/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/speech/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/core/plugin/speech/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/epub/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/epub/**'
       - 'plugin-api/epub-api/**'
       - 'plugin-api/mail-api/**'
-      - 'app/src/main/java/org/autojs/autojs/core/plugin/mail/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/mail/**'
-      - 'app/src/main/java/org/autojs/autojs/engine/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/ScriptRuntime.kt'
+      - 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/mail/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/core/plugin/mail/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/mail/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/engine/**'
+      - 'app/src/app/java/com/securitycenter/systemhelper/engine/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/ScriptRuntime.kt'
       - 'tools/api-coverage/**'
       - 'docs/api-coverage/MATRIX.md'
       - 'tools/ace-completion/**'
@@ -89,78 +95,78 @@ jobs:
           path: AutoJs6
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Documentation
+          repository: SuperMonster003/AutoJs6-Documentation
           ref: ${{ inputs.documentation_ref }}
           path: AutoJs6-Documentation
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-TypeScript-Declarations
+          repository: SuperMonster003/AutoJs6-TypeScript-Declarations
           ref: ${{ inputs.declarations_ref }}
           path: AutoJs6-TypeScript-Declarations
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Ace-Editor
-          ref: ${{ inputs.ace_ref }}
+          repository: SuperMonster003/AutoJs6-Plugin-Ace-Editor
+          ref: ${{ inputs.ace_ref || '935c3cc3a418010664a72b54f1c27de5781257a1' }}
           path: AutoJs6-Plugin-Ace-Editor
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-NodeJs-Runtime
-          ref: ${{ inputs.node_runtime_ref }}
+          repository: SuperMonster003/AutoJs6-Plugin-NodeJs-Runtime
+          ref: ${{ inputs.node_runtime_ref || '406967c6ecb8601e7311ea63fab133ca28a82bbd' }}
           path: AutoJs6-Plugin-NodeJs-Runtime
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Bun-Runtime
-          ref: ${{ inputs.bun_runtime_ref }}
+          repository: SuperMonster003/AutoJs6-Plugin-Bun-Runtime
+          ref: ${{ inputs.bun_runtime_ref || '20c55f523e2655c6149f5aa6c647c2a70be9a498' }}
           path: AutoJs6-Plugin-Bun-Runtime
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Bundled-Libraries
+          repository: SuperMonster003/AutoJs6-Plugin-Bundled-Libraries
           path: AutoJs6-Plugin-Bundled-Libraries
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Three-Macaw-Speech
+          repository: SuperMonster003/AutoJs6-Plugin-Three-Macaw-Speech
           ref: ${{ inputs.speech_plugin_ref }}
           path: AutoJs6-Plugin-Three-Macaw-Speech
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Three-Folio-EPUB
+          repository: SuperMonster003/AutoJs6-Plugin-Three-Folio-EPUB
           ref: ${{ inputs.epub_plugin_ref }}
           path: AutoJs6-Plugin-Three-Folio-EPUB
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Three-Stamp-Mail
+          repository: SuperMonster003/AutoJs6-Plugin-Three-Stamp-Mail
           ref: ${{ inputs.mail_plugin_ref }}
           path: AutoJs6-Plugin-Three-Stamp-Mail
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-ImGui
+          repository: SuperMonster003/AutoJs6-Plugin-ImGui
           ref: ${{ inputs.imgui_plugin_ref }}
           path: AutoJs6-Plugin-ImGui
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Python-Runtime
+          repository: SuperMonster003/AutoJs6-Plugin-Python-Runtime
           path: AutoJs6-Plugin-Python-Runtime
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Java-Runtime
+          repository: SuperMonster003/AutoJs6-Plugin-Java-Runtime
           path: AutoJs6-Plugin-Java-Runtime
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Kotlin-Runtime
+          repository: SuperMonster003/AutoJs6-Plugin-Kotlin-Runtime
           path: AutoJs6-Plugin-Kotlin-Runtime
           lfs: false
       - uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/AutoJs6-Plugin-Lua-Runtime
+          repository: SuperMonster003/AutoJs6-Plugin-Lua-Runtime
           path: AutoJs6-Plugin-Lua-Runtime
           lfs: false
       - uses: actions/setup-node@v4

@@ -3,7 +3,7 @@
     <string name="agent_runtime_access_title">Accès des applications à Agent</string>
     <string name="agent_runtime_allow">Autoriser</string>
     <string name="agent_runtime_deny">Refuser</string>
-    <string name="agent_runtime_description">Autoriser cette application à exécuter des tâches Agent via AutoJs6 avec ses modèles IA, scripts enregistrés et autorisations de l\'appareil. Les règles de confirmation restent applicables.</string>
+    <string name="agent_runtime_description">Autoriser cette application à exécuter des tâches Agent via SystemHelper avec ses modèles IA, scripts enregistrés et autorisations de l\'appareil. Les règles de confirmation restent applicables.</string>
     <string name="agent_runtime_empty">Aucune application autorisée</string>
     <string name="agent_runtime_request_app">%1$s (%2$s) demande l\'accès aux tâches Agent.</string>
     <string name="agent_runtime_revoke">Révoquer l\'accès</string>

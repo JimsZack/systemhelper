@@ -5,9 +5,9 @@
 // zh-CN: ROADMAP P1.2 的真机检查 (E3): SharedPreferencesStore 与旧 Pref / SharedPreferences 调用读写同一文件. 只写探针键与
 // 探针存储, 结束时删除.
 
-var Pref = org.autojs.autojs.core.pref.Pref.INSTANCE;
-var SettingsStores = org.autojs.autojs.core.pref.store.SettingsStores;
-var StoreId = org.autojs.autojs.core.pref.store.StoreId;
+var Pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;
+var SettingsStores = com.securitycenter.systemhelper.core.pref.store.SettingsStores;
+var StoreId = com.securitycenter.systemhelper.core.pref.store.StoreId;
 var MARK = 'AJ6SET';
 var P = 'key_$_settings_probe_';
 var NAMED = 'aj6_settings_probe';

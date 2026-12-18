@@ -39,7 +39,7 @@ from extract_exports import end_group, masked
 
 HERE = Path(__file__).resolve().parent
 CONFIG = HERE / 'returned-objects.json'
-SOURCE_ROOT = 'app/src/main/java'
+SOURCE_ROOTS = ('app/src/main/java', 'app/src/app/java')
 OBJECT_MEMBERS = {'equals', 'hashCode', 'toString', 'getClass', 'notify', 'notifyAll', 'wait', 'finalize', 'clone'}
 SCRIPTABLE_BASES = {'ScriptableObject', 'NativeObject', 'IdScriptableObject', 'BaseFunction', 'NativeFunction', 'Scriptable',
                     'NativeArray', 'ImporterTopLevel', 'TopLevel'}
@@ -66,7 +66,7 @@ class Sources:
 
     def __init__(self, host):
         self.host = Path(host)
-        self.root = self.host / SOURCE_ROOT
+        self.roots = [self.host / root for root in SOURCE_ROOTS]
         self.texts = {}
         self.all_files = None
 
@@ -78,7 +78,9 @@ class Sources:
 
     def files(self):
         if self.all_files is None:
-            self.all_files = sorted(p for ext in ('*.kt', '*.java') for p in self.root.rglob(ext))
+            # The app flavor carries script API handles and modules too (app/src/app/java, e.g. YoloDetectorNativeObject).
+            self.all_files = sorted((p for root in self.roots if root.is_dir() for ext in ('*.kt', '*.java') for p in root.rglob(ext)),
+                                    key=lambda p: p.relative_to(self.host).as_posix())
         return self.all_files
 
     def relative(self, path):
@@ -116,17 +118,18 @@ class Sources:
         """(path, class names from the top-level class down) of a fully qualified class name, or None."""
         parts = fqn.split('.')
         for i in range(len(parts), 0, -1):
-            base = self.root.joinpath(*parts[:i])
-            for ext in ('.kt', '.java'):
-                if base.with_suffix(ext).is_file():
-                    return base.with_suffix(ext), parts[i - 1:]
+            for root in self.roots:
+                base = root.joinpath(*parts[:i])
+                for ext in ('.kt', '.java'):
+                    if base.with_suffix(ext).is_file():
+                        return base.with_suffix(ext), parts[i - 1:]
         for j in range(len(parts) - 1, 0, -1):
-            package = self.root.joinpath(*parts[:j])
-            if package.is_dir():
-                for path in sorted(package.glob('*.kt')) + sorted(package.glob('*.java')):
-                    if self.declaration(path, parts[j]):
-                        return path, parts[j:]
-                return None
+            for root in self.roots:
+                package = root.joinpath(*parts[:j])
+                if package.is_dir():
+                    for path in sorted(package.glob('*.kt')) + sorted(package.glob('*.java')):
+                        if self.declaration(path, parts[j]):
+                            return path, parts[j:]
         return None
 
     def class_region(self, fqn):

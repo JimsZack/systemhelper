@@ -38,7 +38,7 @@ sample = base.sample
 BUN_GRANTS = ["engines.control", "engines.exec", "events.observe"]
 NODE_PERMISSIONS = ["engines", "engines.exec", "events"]
 # JavaScriptSource.ENGINE, the engine name of Rhino scripts.
-RHINO_ENGINE = "org.autojs.autojs.script.JavaScriptSource.Engine"
+RHINO_ENGINE = "com.securitycenter.systemhelper.script.JavaScriptSource.Engine"
 OVERLAY_POLL_SECONDS = 0.6
 WINDOW_GONE_SECONDS = 6
 

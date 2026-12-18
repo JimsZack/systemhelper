@@ -8,11 +8,11 @@
 // key helpers with the raw stored values instead.
 // zh-CN: P14.1 删除了 Pref 的旧读取入口, P5.2 删除了旧的 *Prefs 对象; "*-readers" 检查改为比较键的帮助函数与原始存储值.
 
-var Pref = org.autojs.autojs.core.pref.Pref.INSTANCE;
-var Keys = org.autojs.autojs.core.pref.keys;
-var Registry = org.autojs.autojs.core.pref.SettingsRegistry;
-var SettingDefault = org.autojs.autojs.core.pref.SettingDefault;
-var Json = org.autojs.autojs.core.pref.SettingsJson;
+var Pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;
+var Keys = com.securitycenter.systemhelper.core.pref.keys;
+var Registry = com.securitycenter.systemhelper.core.pref.SettingsRegistry;
+var SettingDefault = com.securitycenter.systemhelper.core.pref.SettingDefault;
+var Json = com.securitycenter.systemhelper.core.pref.SettingsJson;
 var MARK = 'AJ6SET';
 var sp = Pref.get();
 var res = context.getResources();
@@ -84,22 +84,22 @@ function restore() {
 // run-time expression of OLD_EXPRESSIONS (the same expressions the old readers wrote).
 var OLD_EXPRESSIONS = {
     'AutoNightMode.isFunctional()': function () { return android.os.Build.VERSION.SDK_INT >= 28; },
-    'ThemeColorManager.defaultThemeColor.colorPrimary': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorPrimary(); },
-    'ThemeColorManager.defaultThemeColor.colorPrimaryDark': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorPrimaryDark(); },
-    'ThemeColorManager.defaultThemeColor.colorAccent': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorAccent(); },
-    'if (!isInrt) NetworkUtils.getGatewayAddress() else NetworkUtils.DEFAULT_IP_ADDRESS': function () { return org.autojs.autojs.util.NetworkUtils.INSTANCE.getGatewayAddress(); },
-    'AceEditorFont.IOSEVKA.preferenceValue': function () { return org.autojs.autojs.ui.edit.editor.ace.AceEditorFont.IOSEVKA.getPreferenceValue(); },
+    'ThemeColorManager.defaultThemeColor.colorPrimary': function () { return com.securitycenter.systemhelper.theme.ThemeColorManager.defaultThemeColor.getColorPrimary(); },
+    'ThemeColorManager.defaultThemeColor.colorPrimaryDark': function () { return com.securitycenter.systemhelper.theme.ThemeColorManager.defaultThemeColor.getColorPrimaryDark(); },
+    'ThemeColorManager.defaultThemeColor.colorAccent': function () { return com.securitycenter.systemhelper.theme.ThemeColorManager.defaultThemeColor.getColorAccent(); },
+    'if (!isInrt) NetworkUtils.getGatewayAddress() else NetworkUtils.DEFAULT_IP_ADDRESS': function () { return com.securitycenter.systemhelper.util.NetworkUtils.INSTANCE.getGatewayAddress(); },
+    'AceEditorFont.IOSEVKA.preferenceValue': function () { return com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFont.IOSEVKA.getPreferenceValue(); },
     'DEFAULT_FILE_TYPES': function () { return lspList('getDEFAULT_FILE_TYPES'); },
     'DEFAULT_DECLARATION_GROUPS': function () { return lspList('getDEFAULT_DECLARATION_GROUPS'); },
 };
 ['typescript', 'python', 'lua', 'java', 'kotlin'].forEach(function (language) {
     OLD_EXPRESSIONS['DEFAULT_SEMANTIC_LANGUAGES[' + language + ']'] = function () {
-        return org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE.getDEFAULT_SEMANTIC_LANGUAGES().get(language);
+        return com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE.getDEFAULT_SEMANTIC_LANGUAGES().get(language);
     };
 });
 
 function lspList(getter) {
-    var list = org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE[getter]();
+    var list = com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE[getter]();
     var items = [];
     for (var i = 0; i < list.size(); i++) items.push(String(list.get(i)));
     return items.join(',');
@@ -153,7 +153,7 @@ function jsonText(value) {
 }
 
 function readValue(k) {
-    if (k instanceof org.autojs.autojs.core.pref.SettingKey.Enum) return k.storedKeyOrDefault();
+    if (k instanceof com.securitycenter.systemhelper.core.pref.SettingKey.Enum) return k.storedKeyOrDefault();
     // A java.lang.Float may reach the script wrapped, whose String() is "0.0" rather than "0".
     // zh-CN: java.lang.Float 可能以包装对象到达脚本, 其 String() 为 "0.0" 而不是 "0".
     var value = k.getOrNull();
@@ -195,9 +195,9 @@ function checkDomain(domainName) {
 var CALLERS = {
     AppearanceKeys: function () {
         var A = Keys.AppearanceKeys;
-        var Language = org.autojs.autojs.core.pref.Language;
-        var ViewUtils = org.autojs.autojs.util.ViewUtils.INSTANCE;
-        var ThemeColor = org.autojs.autojs.theme.ThemeColor;
+        var Language = com.securitycenter.systemhelper.core.pref.Language;
+        var ViewUtils = com.securitycenter.systemhelper.util.ViewUtils.INSTANCE;
+        var ThemeColor = com.securitycenter.systemhelper.theme.ThemeColor;
         check('appearance-language', function () {
             touch(A.APP_LANGUAGE);
             A.APP_LANGUAGE.set(key('key_app_language_ja'), true);
@@ -236,7 +236,7 @@ var CALLERS = {
     },
     GeneralKeys: function () {
         var G = Keys.GeneralKeys;
-        var DocsUtils = org.autojs.autojs.util.DocsUtils;
+        var DocsUtils = com.securitycenter.systemhelper.util.DocsUtils;
         check('general-restart-strategy', function () {
             touch(G.RESTART_STRATEGY);
             G.RESTART_STRATEGY.set(key('key_restart_strategy_scheduled'), true);
@@ -294,7 +294,7 @@ var CALLERS = {
         });
         check('explorer-working-directory', function () {
             var stored = sp.getString(E.WORKING_DIRECTORY.getName(), null);
-            var path = String(org.autojs.autojs.util.WorkingDirectoryUtils.getPath());
+            var path = String(com.securitycenter.systemhelper.util.WorkingDirectoryUtils.getPath());
             info('working directory stored ' + stored + ', path ' + path);
             return path.length > 0 && same(E.WORKING_DIRECTORY.get(), stored === null ? context.getString(res.getIdentifier('default_value_working_directory', 'string', pkg)) : stored) || 'path ' + path;
         });
@@ -308,7 +308,7 @@ var CALLERS = {
     },
     HistoryKeys: function () {
         var H = Keys.HistoryKeys;
-        var Retention = org.autojs.autojs.ui.settings.RetentionLimitSettings.INSTANCE;
+        var Retention = com.securitycenter.systemhelper.ui.settings.RetentionLimitSettings.INSTANCE;
         check('history-readers', function () {
             var pairs = [
                 [H.HISTORY_MAX_FILE_SIZE_TO_TRACK_BYTES.get(), sp.getLong(H.HISTORY_MAX_FILE_SIZE_TO_TRACK_BYTES.getName(), 20 * 1024 * 1024)],
@@ -340,10 +340,10 @@ var CALLERS = {
     },
     EditorKeys: function () {
         var K = Keys.EditorKeys;
-        var Display = org.autojs.autojs.ui.edit.editor.EditorDisplayPreferences.INSTANCE;
-        var Lsp = org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences;
-        var Font = org.autojs.autojs.ui.edit.editor.ace.AceEditorFontPreferences;
-        var Themes = org.autojs.autojs.ui.edit.theme.Themes;
+        var Display = com.securitycenter.systemhelper.ui.edit.editor.EditorDisplayPreferences.INSTANCE;
+        var Lsp = com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences;
+        var Font = com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontPreferences;
+        var Themes = com.securitycenter.systemhelper.ui.edit.theme.Themes;
         check('editor-text-size', function () {
             touch(K.EDITOR_TEXT_SIZE);
             var stored = sp.contains(K.EDITOR_TEXT_SIZE.getName());
@@ -447,18 +447,18 @@ var CALLERS = {
             var raw = sp.getString(U.IGNORED_UPDATES.getName(), null);
             var set = U.ignoredUpdates();
             if (raw === null) return set.size() === 0 || 'missing key is not empty';
-            var encoded = org.autojs.autojs.core.pref.SettingsJson.INSTANCE.encodeStringList(set);
+            var encoded = com.securitycenter.systemhelper.core.pref.SettingsJson.INSTANCE.encodeStringList(set);
             return expect(encoded, raw, 'text written back');
         });
     },
     ConsoleKeys: function () {
         check('console-time-settings', function () {
-            var entries = org.autojs.autojs.core.console.ConsoleTimeSettings.values();
+            var entries = com.securitycenter.systemhelper.core.console.ConsoleTimeSettings.values();
             var bad = [];
             for (var i = 0; i < entries.length; i++) {
                 var e = entries[i];
                 if (!same(e.isTimeVisible(), sp.getBoolean(e.getVisibleKey().getName(), e.getDefaultVisible()))) bad.push(e + ' visible');
-                var pattern = org.autojs.autojs.core.console.ConsoleLogFormat.INSTANCE.normalizeTimePattern(sp.getString(e.getFormatKey().getName(), 'HH:mm:ss.SSS'));
+                var pattern = com.securitycenter.systemhelper.core.console.ConsoleLogFormat.INSTANCE.normalizeTimePattern(sp.getString(e.getFormatKey().getName(), 'HH:mm:ss.SSS'));
                 if (!same(e.getTimeFormat(), pattern)) bad.push(e + ' format');
             }
             return bad.length === 0 || bad.join(' ');
@@ -471,7 +471,7 @@ var CALLERS = {
                 C.SERVER_MODE_RESTORE_ON_LAUNCH, C.SERVER_MODE_NOTIFY_CONNECTION_CHANGES, C.SERVER_MODE_LAN_DISCOVERY];
             var bad = keys.filter(function (k) { return !same(k.get(), sp.getBoolean(k.getName(), String(k.defaultOrNull()) === 'true')); }).map(function (k) { return String(k.getName()); });
             if (bad.length) return bad.join(' ');
-            var gateway = org.autojs.autojs.util.NetworkUtils.INSTANCE.getGatewayAddress();
+            var gateway = com.securitycenter.systemhelper.util.NetworkUtils.INSTANCE.getGatewayAddress();
             return expect(C.SERVER_ADDRESS.get(), sp.getString(C.SERVER_ADDRESS.getName(), gateway), 'server address');
         });
     },
@@ -479,7 +479,7 @@ var CALLERS = {
         var L = Keys.LayoutInspectorKeys;
         check('layout-inspector-query-mode', function () {
             touch(L.LAYOUT_INSPECTOR_QUERY_MODE);
-            var Store = org.autojs.autojs.ui.floating.layoutinspector.search.QueryModeStore.INSTANCE;
+            var Store = com.securitycenter.systemhelper.ui.floating.layoutinspector.search.QueryModeStore.INSTANCE;
             L.LAYOUT_INSPECTOR_QUERY_MODE.set('REMOVED_MODE', true);
             if (!same(Store.load(), 'KEYWORD')) return 'unknown mode read as ' + Store.load();
             L.LAYOUT_INSPECTOR_QUERY_MODE.remove(true);
@@ -489,7 +489,7 @@ var CALLERS = {
     PluginCenterKeys: function () {
         var P = Keys.PluginCenterKeys;
         check('plugin-center-online-settings', function () {
-            var S = org.autojs.autojs.core.plugin.center.PluginOnlineSettingsStore.INSTANCE;
+            var S = com.securitycenter.systemhelper.core.plugin.center.PluginOnlineSettingsStore.INSTANCE;
             return same(S.isOfficialEnabled(), P.PLUGIN_CENTER_SHOW_OFFICIAL_PLUGINS.get())
                 && same(S.isThirdPartyEnabled(), P.PLUGIN_CENTER_SHOW_THIRD_PARTY_PLUGINS.get())
                 && same(S.isAutoCheckUpdatesEnabled(), P.PLUGIN_CENTER_AUTO_CHECK_UPDATES.get()) || 'online settings';
@@ -498,7 +498,7 @@ var CALLERS = {
     MiscStateKeys: function () {
         // inrt/Pref reads the default preferences through the store layer now (T13); read-only calls only.
         check('inrt-pref-through-the-store', function () {
-            var I = org.autojs.autojs.inrt.Pref.INSTANCE;
+            var I = com.securitycenter.systemhelper.inrt.Pref.INSTANCE;
             var pairs = [
                 [I.shouldEnableAccessibilityServiceByRoot(), sp.getBoolean(key('key_enable_a11y_service_with_root_access'), true)],
                 [I.shouldHideLogs(), sp.getBoolean(key('key_not_showing_main_activity'), false)],

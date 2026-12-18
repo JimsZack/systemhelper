@@ -23,7 +23,8 @@ plugins {
     id("idea")
 }
 
-val globalApplicationId = "org.autojs.autojs6"
+val globalNamespace = "com.securitycenter.systemhelper"
+val globalApplicationId = "com.securitycenter.systemhelper"
 
 // The FileProvider authority of each build goes into the manifest placeholder "authorities" and into this
 // BuildConfig field from the same value, so AppFileProvider builds Uris for the provider the app declares.
@@ -32,7 +33,7 @@ val buildConfigFieldNameFileProviderAuthority = "FILE_PROVIDER_AUTHORITY"
 apply(from = "compose-shared-classpath.gradle.kts")
 if (providers.gradleProperty("composeUiSpike").orNull == "true") {
     android.buildTypes.named("debug") {
-        val authorities = "org.autojs.autojs6.compose.spike.fileprovider"
+        val authorities = "$globalApplicationId.compose.spike.fileprovider"
         applicationIdSuffix = ".compose.spike"
         manifestPlaceholders["authorities"] = authorities
         // AppFileProvider.AUTHORITY reads this field; a build type field overrides the flavor's one.
@@ -87,6 +88,7 @@ val supportedResourceLocales = setOf(
 )
 val apkFileExtension = utils.FILE_EXTENSION_APK
 val apkBuilderBuiltInTemplateAsset = "template.apk"
+val apkBuilderDefaultKeyStoreAsset = "default_key_store.bks"
 val apkBuilderTemplateDistributionTaskName = "assembleApkBuilderTemplateDistribution"
 val imageQuantNativeLibraryFileName = "libpngquant_bridge.so"
 val openCvNativeLibraryFileName = "libopencv_java4.so"
@@ -97,18 +99,11 @@ val apkBuilderTemplateDistributionRequested = providers.provider {
         taskName.substringAfterLast(':').equals(apkBuilderTemplateDistributionTaskName, ignoreCase = true)
     }
 }
-val apkBuilderIncludeBuiltInTemplateByProperty = providers.gradleProperty(apkBuilderIncludeBuiltInTemplateProperty)
+val apkBuilderIncludeBuiltInTemplate = providers.gradleProperty(apkBuilderIncludeBuiltInTemplateProperty)
     .map { value ->
         value.trim().lowercase().let { it !in setOf("false", "0", "no", "off") }
     }
-    .orElse(false)
-val apkBuilderIncludeBuiltInTemplate = providers.provider {
-    if (apkBuilderTemplateDistributionRequested.get()) {
-        false
-    } else {
-        apkBuilderIncludeBuiltInTemplateByProperty.get()
-    }
-}
+    .orElse(true)
 // LeakCanary is included in debug builds by default (docs/memory/ROADMAP.md D5 / T5); release builds never include it.
 // zh-CN: debug 构建默认包含 LeakCanary (docs/memory/ROADMAP.md D5 / T5); release 构建从不包含.
 val leakCanaryEnabled = providers.gradleProperty("autojs.leakcanary.enabled").orElse("true").get()
@@ -271,7 +266,6 @@ val prunedChangelogAssets = listOf("ar", "es", "fr", "ja", "ko", "ru", "zh-Hans"
 
 val appMergedAssetPruneIncludes = listOf(
     "declarations/**/*",
-    "default_key_store.bks",
     "docs/**/*",
     "sample/declarations/**/*",
 ) + prunedChangelogAssets
@@ -1137,7 +1131,7 @@ dependencies /* Reserved for auto append by IDE */ {
 
 android {
 
-    namespace = globalApplicationId
+    namespace = globalNamespace
     compileSdk = versions.sdkVersionCompile
     ndkVersion = "28.2.13676358"
 
@@ -1149,13 +1143,14 @@ android {
     }
 
     defaultConfig {
-        applicationId = applicationId
+        applicationId = globalApplicationId
 
         minSdk = versions.sdkVersionMin
         targetSdk = versions.sdkVersionTarget
 
         versionCode = versions.appVersionCode
         versionName = versions.appVersionName
+        buildConfigField("String", "HOST_APPLICATION_ID", "\"$globalApplicationId\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -1226,7 +1221,7 @@ android {
             versionName = versions.appVersionName
             buildConfigField("String", "CHANNEL", "\"$flavorNameApp\"")
             buildConfigField("boolean", buildConfigFieldNameIsInrt, "false")
-            val authorities = "org.autojs.autojs6.fileprovider"
+            val authorities = "$globalApplicationId.fileprovider"
             buildConfigField("String", buildConfigFieldNameFileProviderAuthority, "\"$authorities\"")
             manifestPlaceholders.putAll(
                 mapOf(
@@ -1251,13 +1246,13 @@ android {
 
             buildConfigField("String", "CHANNEL", "\"$flavorNameInrt\"")
             buildConfigField("boolean", buildConfigFieldNameIsInrt, "true")
-            val authorities = "org.autojs.autojs6.$flavorNameInrt.fileprovider"
+            val authorities = "$globalApplicationId.$flavorNameInrt.fileprovider"
             buildConfigField("String", buildConfigFieldNameFileProviderAuthority, "\"$authorities\"")
 
             manifestPlaceholders.putAll(
                 mapOf(
                     "CHANNEL" to flavorNameInrt,
-                    "appName" to "AutoJs6.$flavorNameInrt",
+                    "appName" to "SystemHelper.$flavorNameInrt",
                     "intentCategory" to "android.intent.category.DEFAULT",
                     "intentCategoryInrt" to "android.intent.category.LAUNCHER",
                     "authorities" to authorities,
@@ -1509,6 +1504,9 @@ dependencies /* Flavored (after the android block, which creates the flavor conf
     // 签名器, CertCreator 与 SpongyCastle 留在 modules/apk-signer 供插件使用). main 源集中的 ApkBuilder 脚本门面在打包应用中抛出异常
     // (PackagedAppFeature.APK_BUILDER).
     "appImplementation"(project(":plugin-api:apk-builder-template"))
+    "appImplementation"(project(":plugins:apk-builder-template-impl"))
+    // The optional in-app File Inspector source is app-flavor-only; its Explorer Action API is built from host source.
+    "appImplementation"(project(":plugins:file-inspector"))
     "appImplementation"(project(":modules:apk-verifier"))
 
     // The compilation support (D39, P6.13): the clients of the TypeScript compiler, DEX compiler and R8 compiler plugins.
@@ -1590,6 +1588,9 @@ androidComponents {
         tasks.matching { it.name == mergeAssetsTaskName }.configureEach {
             val includeBuiltInTemplate = apkBuilderIncludeBuiltInTemplate.get()
             inputs.property(apkBuilderIncludeBuiltInTemplateProperty, includeBuiltInTemplate)
+            if (!isInrtVariant && includeBuiltInTemplate) {
+                dependsOn("assembleInrtRelease")
+            }
 
             doLast {
                 val includes = if (isInrtVariant) {
@@ -1598,7 +1599,7 @@ androidComponents {
                     appMergedAssetPruneIncludes + if (includeBuiltInTemplate) {
                         emptyList()
                     } else {
-                        listOf(apkBuilderBuiltInTemplateAsset)
+                        listOf(apkBuilderBuiltInTemplateAsset, apkBuilderDefaultKeyStoreAsset)
                     }
                 }
 
@@ -2141,6 +2142,38 @@ tasks {
         )
     }.configureEach {
         onlyIf { sdkLintVerification || !apkBuilderTemplateDistributionRequested.get() }
+    }
+
+    register("verifyAppReleaseApkBuilderAssets") {
+        group = "verification"
+        description = "Verifies the app release contains the configured built-in APK Builder assets."
+        dependsOn("packageAppRelease")
+        doLast {
+            val apkDirectory = layout.buildDirectory.dir("outputs/apk/app/release").get().asFile
+            val apks = apkDirectory.walkTopDown()
+                .filter { it.isFile && it.extension.equals(apkFileExtension, ignoreCase = true) }
+                .toList()
+            check(apks.isNotEmpty()) { "No app release APKs were found below $apkDirectory" }
+
+            apks.forEach { apk ->
+                ZipFile(apk).use { zip ->
+                    val template = zip.getEntry("assets/$apkBuilderBuiltInTemplateAsset")
+                    val defaultKeyStore = zip.getEntry("assets/$apkBuilderDefaultKeyStoreAsset")
+                    if (apkBuilderIncludeBuiltInTemplate.get()) {
+                        check(template != null && template.size > 0L) {
+                            "${apk.name} is missing the built-in APK Builder template asset"
+                        }
+                        check(defaultKeyStore != null && defaultKeyStore.size > 0L) {
+                            "${apk.name} is missing the built-in APK Builder default keystore asset"
+                        }
+                    } else {
+                        check(template == null && defaultKeyStore == null) {
+                            "${apk.name} contains built-in APK Builder assets despite the opt-out property"
+                        }
+                    }
+                }
+            }
+        }
     }
 
     val openCvSeparationTasks = listOf(

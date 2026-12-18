@@ -19,7 +19,7 @@
             android:fitsSystemWindows="true"
             app:theme="@style/MtAppTheme.AppBarOverlay">
 
-            <org.autojs.autojs.ui.widget.AdaptiveTitleToolbar
+            <com.securitycenter.systemhelper.ui.widget.AdaptiveTitleToolbar
                 android:id="@+id/toolbar"
                 android:layout_width="match_parent"
                 android:layout_height="?attr/actionBarSize"
@@ -44,7 +44,7 @@
             android:orientation="vertical"
             android:paddingBottom="24dp">
 
-            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
@@ -62,7 +62,7 @@
                     android:maxLength="64"
                     android:singleLine="true" />
 
-            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+            </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
             <TextView
                 style="@style/IntelligentEditorSectionHeader"
@@ -87,17 +87,17 @@
                 style="@style/IntelligentEditorSectionHeader"
                 android:text="@string/text_rotation_triggers" />
 
-            <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                 android:id="@+id/rotation_state_change"
                 style="@style/IntelligentEditorCheckBox"
                 android:text="@string/text_rotation_state_change" />
 
-            <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                 android:id="@+id/rotation_app_start"
                 style="@style/IntelligentEditorCheckBox"
                 android:text="@string/text_rotation_app_start" />
 
-            <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                 android:id="@+id/rotation_script_start"
                 style="@style/IntelligentEditorCheckBox"
                 android:text="@string/text_rotation_script_start" />
@@ -108,7 +108,7 @@
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
 
-                <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                     android:id="@+id/rotation_interval"
                     style="@style/IntelligentEditorCheckBox"
                     android:layout_width="wrap_content"
@@ -137,7 +137,7 @@
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
 
-                <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                     android:id="@+id/rotation_daily"
                     style="@style/IntelligentEditorCheckBox"
                     android:layout_width="wrap_content"
@@ -194,7 +194,7 @@
 
             </LinearLayout>
 
-            <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+            <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                 android:id="@+id/order_descending"
                 style="@style/IntelligentEditorCheckBox"
                 android:text="@string/text_sort_descending" />

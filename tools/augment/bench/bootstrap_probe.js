@@ -112,7 +112,7 @@ rec('structuredClone', function () {
     return [c !== s, c.a[1].b, c.m.get(1), c.self === c];
 });
 rec('ResultAdapter.promise', function () {
-    return ResultAdapter.promise(new org.autojs.autojs.runtime.api.ScriptPromiseAdapter()) instanceof Promise;
+    return ResultAdapter.promise(new com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter()) instanceof Promise;
 });
 rec('ResultAdapter.instance', function () {
     var a = new ResultAdapter();
@@ -121,7 +121,7 @@ rec('ResultAdapter.instance', function () {
 });
 // Settled on another thread, as the images / automator callers do.
 rec('ResultAdapter.wait', function () {
-    var a = new org.autojs.autojs.runtime.api.ScriptPromiseAdapter();
+    var a = new com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter();
     threads.start(function () {
         sleep(200);
         a.resolve('waited');

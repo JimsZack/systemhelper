@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="summary_bun_accessibility_service_grant">Permite iniciar, detener y configurar el servicio de accesibilidad de AutoJs6 (su modo e indicadores); no está incluido en los controles de accesibilidad.</string>
+    <string name="summary_bun_accessibility_service_grant">Permite iniciar, detener y configurar el servicio de accesibilidad de SystemHelper (su modo e indicadores); no está incluido en los controles de accesibilidad.</string>
     <string name="summary_bun_barcode_control_grant">Permite reconocer códigos de barras y códigos QR en imágenes con el plugin ML Kit Barcode.</string>
     <string name="summary_bun_events_key_intercept_grant">Permite interceptar teclas para que no lleguen a otras aplicaciones; no está incluido en la observación de eventos de teclas.</string>
     <string name="summary_bun_events_touch_grant">Permite observar los toques en la pantalla mediante root o Shizuku; no está incluido en la observación de eventos del sistema.</string>

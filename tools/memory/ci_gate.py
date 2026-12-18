@@ -44,7 +44,7 @@ sys.path.remove(HERE)
 sys.path.insert(0, HERE)
 
 ROOT = run_gate.ROOT
-PACKAGE = "org.autojs.autojs6"
+PACKAGE = "com.securitycenter.systemhelper"
 # S1-S12 of ROADMAP T2 (S4 split into S4a-S4f, S7 with S7b); S13-S16 came later and run only when --scenarios names them.
 CI_SCENARIOS = list(run_gate.SCENARIOS)[:list(run_gate.SCENARIOS).index("S12") + 1]
 # Skips a fresh emulator cannot avoid; any other skip fails the gate, so a lost grant cannot pass silently.

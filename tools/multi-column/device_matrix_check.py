@@ -3,7 +3,7 @@ the theme, at one display size, optionally in Arabic, with the pass / skip / fai
 
     py -3.12 -I tools/multi-column/device_matrix_check.py SERIAL [--size phone|tablet|narrow|keep] [--rtl]
         [--group explorer|plugin-center|widget|p7|misc|split ...] [--class NAME ...] [--retry N]
-        [--install-apk PATH --install-test-apk PATH] [--markdown FILE] [--package org.autojs.autojs6]
+        [--install-apk PATH --install-test-apk PATH] [--markdown FILE] [--package com.securitycenter.systemhelper]
 
   1. setup: all files access for the host (the fixtures of the cross-pane tests lie in shared storage) and, on API 33+,
      the notification permission; on an emulator the system error dialogs are hidden (`hide_error_dialogs`: on a busy
@@ -188,7 +188,7 @@ def run_class(serial, package, cls, extras):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("serial")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--size", choices=["phone", "tablet", "narrow", "keep"], default="keep")
     parser.add_argument("--rtl", action="store_true")
     parser.add_argument("--group", dest="groups", action="append", choices=sorted(GROUPS))
@@ -202,7 +202,7 @@ def main():
     serial, package = args.serial, args.package
     groups = args.groups or ([] if args.classes else (["split"] if args.rtl else ALL_GROUPS))
     classes = [c for group in groups for c in GROUPS[group]] + (args.classes or [])
-    classes = [c if c.startswith("org.") else f"org.autojs.autojs.{c}" for c in dict.fromkeys(classes)]
+    classes = [c if c.startswith("com.") else f"com.securitycenter.systemhelper.{c}" for c in dict.fromkeys(classes)]
     extras = [("expectRtl", "true")] if args.rtl else []
 
     for apk in (args.install_apk, args.install_test_apk):

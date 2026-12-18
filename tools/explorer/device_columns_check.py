@@ -1,6 +1,6 @@
 """Device check of the column settings of the file manager (docs/explorer/ROADMAP.md P4.6 - P4.8, D13, T17, B Q17 / Q19).
 
-    py -3.12 -I tools/explorer/device_columns_check.py SERIAL [--apk PATH] [--package org.autojs.autojs6]
+    py -3.12 -I tools/explorer/device_columns_check.py SERIAL [--apk PATH] [--package com.securitycenter.systemhelper]
         [--values values-zh] [--orientations portrait,landscape] [--portrait 3] [--landscape 4] [--settings 2]
         [--floating] [--no-chooser] [--shots DIR] [--prefix p4b-tablet]
 
@@ -665,7 +665,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("serial")
     parser.add_argument("--apk")
-    parser.add_argument("--package", default="org.autojs.autojs6")
+    parser.add_argument("--package", default="com.securitycenter.systemhelper")
     parser.add_argument("--values", default="values")
     parser.add_argument("--orientations", default="portrait,landscape")
     numbers = [str(n) for n in range(1, wide.COLUMNS_STORED_MAX + 1)]

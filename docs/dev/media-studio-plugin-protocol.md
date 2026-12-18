@@ -396,7 +396,7 @@ P4.4). The constants are in `org.autojs.plugin.common.api.AutoJs6CreateScriptCon
 
 | Item | Value |
 | --- | --- |
-| Activity | `org.autojs.autojs.external.open.CreateScriptActivity` (exported, no history, transparent) |
+| Activity | `com.securitycenter.systemhelper.external.open.CreateScriptActivity` (exported, no history, transparent) |
 | Action | `org.autojs.autojs.action.CREATE_SCRIPT`, category `android.intent.category.DEFAULT` |
 | Permission | `org.autojs.permission.PLUGIN` (signature): callers without it are refused by the system (`SecurityException`) |
 | Extras | `code` (String, the source) or `codeUri` (`android.net.Uri`, see "URI mode"), `suggestedName` (String, optional), `source` (String, optional label shown to the user, e.g. "3-Slate Studio") |

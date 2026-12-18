@@ -32,7 +32,7 @@
 
 ### 2.1 Room 数据库
 
-数据库文件仍为 `color-history-database.db` (D8), `ColorHistoryDatabase` version 2, `exportSchema = true`, schema 位于 `app/schemas/org.autojs.autojs.theme.app.ColorHistoryDatabase/{1,2}.json`.
+数据库文件仍为 `color-history-database.db` (D8), `ColorHistoryDatabase` version 2, `exportSchema = true`, schema 位于 `app/schemas/com.securitycenter.systemhelper.theme.app.ColorHistoryDatabase/{1,2}.json`.
 
 | 表 | 内容 | 要点 |
 | --- | --- | --- |
@@ -194,7 +194,7 @@
 | 脚本 | `ColorsPerceptualTest` (以 Int 为输入的内部函数, 避开 `android.graphics.Color`) |
 | 迁移 | `androidTest/.../ColorHistoryDatabaseMigrationTest` (需设备) |
 
-JVM 环境只有 JUnit4, 没有 Robolectric, 因此任何新逻辑都应先放进纯对象再由胶水层调用. 运行: `:app:testAppDebugUnitTest --tests "org.autojs.autojs.theme.*"`. 设备冒烟脚本位于 `docs/dev/smoke/intelligent-color-library/`, 可经 `RunIntentActivity` 运行并读取 logcat 中的 `GlobalConsole`.
+JVM 环境只有 JUnit4, 没有 Robolectric, 因此任何新逻辑都应先放进纯对象再由胶水层调用. 运行: `:app:testAppDebugUnitTest --tests "com.securitycenter.systemhelper.theme.*"`. 设备冒烟脚本位于 `docs/dev/smoke/intelligent-color-library/`, 可经 `RunIntentActivity` 运行并读取 logcat 中的 `GlobalConsole`.
 
 ## 10. 扩展指南
 
