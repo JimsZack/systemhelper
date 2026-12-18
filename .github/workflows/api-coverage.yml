@@ -106,18 +106,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: SuperMonster003/AutoJs6-Plugin-Ace-Editor
-          ref: ${{ inputs.ace_ref || '935c3cc' }}
+          ref: ${{ inputs.ace_ref || '935c3cc3a418010664a72b54f1c27de5781257a1' }}
           path: AutoJs6-Plugin-Ace-Editor
       - uses: actions/checkout@v4
         with:
           repository: SuperMonster003/AutoJs6-Plugin-NodeJs-Runtime
-          ref: ${{ inputs.node_runtime_ref || '406967c' }}
+          ref: ${{ inputs.node_runtime_ref || '406967c6ecb8601e7311ea63fab133ca28a82bbd' }}
           path: AutoJs6-Plugin-NodeJs-Runtime
           lfs: false
       - uses: actions/checkout@v4
         with:
           repository: SuperMonster003/AutoJs6-Plugin-Bun-Runtime
-          ref: ${{ inputs.bun_runtime_ref || '20c55f5' }}
+          ref: ${{ inputs.bun_runtime_ref || '20c55f523e2655c6149f5aa6c647c2a70be9a498' }}
           path: AutoJs6-Plugin-Bun-Runtime
           lfs: false
       - uses: actions/checkout@v4
