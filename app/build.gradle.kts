@@ -1810,7 +1810,7 @@ tasks.register("generateRuntimeKit") {
     val runtimeApiSourceRoots = listOf(
         rootDir.resolve("app/src/main/assets/declarations"),
         rootDir.resolve("app/src/main/assets/modules"),
-        rootDir.resolve("app/src/main/java/org/autojs/autojs/runtime/api"),
+        rootDir.resolve("app/src/main/java/com/securitycenter/systemhelper/runtime/api"),
         rootDir.resolve("plugin-api/apk-builder-template/src/main"),
         rootDir.resolve("plugin-api/common-plugin-api/src/main"),
     )
@@ -1869,7 +1869,7 @@ tasks.register("generateRuntimeKit") {
             relativePaths = listOf(
                 "app/src/main/assets/declarations",
                 "app/src/main/assets/modules",
-                "app/src/main/java/org/autojs/autojs/runtime/api",
+                "app/src/main/java/com/securitycenter/systemhelper/runtime/api",
                 "plugin-api/apk-builder-template/src/main",
                 "plugin-api/common-plugin-api/src/main",
             ),

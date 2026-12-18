@@ -14,7 +14,14 @@ import {resolve, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {hostExports} from './host-exports.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..'), node = resolve(root, '../AutoJs6-Plugin-NodeJs-Runtime');
-const read = path => readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
+const read = (path, fallback) => {
+  if (fallback === undefined) return readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
+  try {
+    return readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
+  } catch {
+    return readFileSync(fallback, 'utf8').replace(/\r\n/g, '\n');
+  }
+};
 const source = read(resolve(node, 'app/src/main/cpp/node_bridge_sources.cpp'));
 const part = (first, last) => {
   const a = source.indexOf(first), z = source.indexOf(last, a);
@@ -157,7 +164,8 @@ for (const name of ['floaty', 'web', 'terminal', 'toast']) {
 for (const name of ['floaty', 'web', 'terminal']) assert(source.includes(`"autojs6:${name}": function() { return __autojs6_ui_family().${name}; }`), `factory autojs6:${name}`);
 
 // Host routes and capabilities (Q167 (a)) in the host, the plugin and the catalog.
-const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
+// RuntimeTerminalBridge lives in the app flavor (src/app/java); the rest stay in src/main/java.
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name), resolve(root, 'app/src/app/java/com/securitycenter/systemhelper/engine', name));
 const quoted = text => [...text.matchAll(/"(\w+)"/g)].map(match => match[1]);
 // The argument list of the call after `head` (setOf(...), linkedMapOf(...)), up to its balanced closing parenthesis.
 const block = (text, head) => {
@@ -170,7 +178,7 @@ const block = (text, head) => {
 const routes = {
   ui: [...quoted(block(engine('RuntimeUiWindowControls.kt'), 'val METHODS = setOf'))],
   console: [...quoted(block(engine('RuntimeConsoleBridge.kt'), 'val METHODS = setOf')), 'rawInput'],
-  terminal: [...block(engine('RuntimeTerminalBridge.kt'), 'val ARITY').matchAll(/"(\w+)" to/g)].map(match => match[1]),
+  terminal: [...block(engine('NodeBridgePluginModules.kt'), 'val TERMINAL_ARITY').matchAll(/"(\w+)" to/g)].map(match => match[1]),
   toast: ['dismissAll'],
 };
 assert(engine('RuntimeUiInterop.kt').includes('"floatyCloseAll" ->'), 'Host route ui.floatyCloseAll');

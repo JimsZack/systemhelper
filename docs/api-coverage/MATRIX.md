@@ -1,31 +1,29 @@
-<!-- runtime-matrix: schema=autojs6-runtime-matrix-v1 dataSource=ksp rows=4352 -->
+<!-- runtime-matrix: schema=autojs6-runtime-matrix-v1 dataSource=ksp rows=4343 -->
 # AutoJs6 脚本 API 运行时覆盖矩阵
 
 由 `tools/api-coverage/runtime_matrix.py` 生成 (`python tools/api-coverage/check.py --matrix`), 不要手改. 定义见 `docs/api-coverage/ROADMAP.md` 第 4 节, 机读版本是 CI 产物 `build/reports/api-coverage/runtime-matrix.json`, 人工标注 (别名映射, 排除理由, 等价写法) 只在 `tools/api-coverage/runtime-policy.json`; 排除规则已拍板 (D12 / Q1, ROADMAP 附录 D), 新增排除先登记待决; pending 只能减少 (`tools/api-coverage/pending-baseline.json`).
 
-数据源: ksp, 4352 行 (显式导出 2278, 原型成员 208, 返回对象成员 1866).
+数据源: ksp, 4343 行 (显式导出 2278, 原型成员 205, 返回对象成员 1860).
 
 ## 状态汇总
 
 | 列 | bridged | local-shim | capability-gated | not-portable | denied | pending |
 |---|---:|---:|---:|---:|---:|---:|
-| Node main | 2067 | 369 | 0 | 1913 | 0 | 3 |
-| Node Worker | 2067 | 366 | 0 | 1916 | 0 | 3 |
-| Bun | 0 | 377 | 2056 | 1916 | 0 | 3 |
+| Node main | 2067 | 369 | 0 | 1907 | 0 | 0 |
+| Node Worker | 2067 | 366 | 0 | 1910 | 0 | 0 |
+| Bun | 0 | 377 | 2056 | 1910 | 0 | 0 |
 
 | 列 | 取值 |
 |---|---|
-| doc | none 11 / mention 564 / heading 3777 / signature 0 / example 0 |
-| dts | none 15 / name 2872 / arity 525 / typed 940 |
-| ace | none 426 / semantic 1456 / static 2470 |
+| doc | none 9 / mention 564 / heading 3770 / signature 0 / example 0 |
+| dts | none 10 / name 2861 / arity 532 / typed 940 |
+| ace | none 414 / semantic 1456 / static 2473 |
 
-类型比对 (P2.4, ksp: script-modules.json 的参数 / 返回类型与 d.ts, 见 tools/api-coverage/type-map.json; 一致的行 dts 记 typed): typed 1023 / differs 0 / unmapped 488 / no-dts 3 行; 其余行没有 Kotlin 类型 (@ScriptInstall 名称, 原型成员, 返回对象成员).
+类型比对 (P2.4, ksp: script-modules.json 的参数 / 返回类型与 d.ts, 见 tools/api-coverage/type-map.json; 一致的行 dts 记 typed): typed 1023 / differs 0 / unmapped 491 / no-dts 0 行; 其余行没有 Kotlin 类型 (@ScriptInstall 名称, 原型成员, 返回对象成员).
 
 排除理由缺失: 0. Bun 缺能力名: 0. 策略冲突: 无.
 
 拒绝入口 (运行时声明只返回 never / Promise<never>, 记 pending, 排除须由规则给理由; Q26): Node main 2 / Node Worker 2 / Bun 2. 句柄类型 (runtime-policy.json returnedObjects, Q27) 的成员按运行时类型逐个比对.
-
-名称门禁暂缓 (policy.json deferredNameGate; doc / d.ts / Ace 列照实记录, 缺口不计入 check.py 失败): camera 8 行 (3-Prism Camera P1.4 / P1.5: 文档 / d.ts / Ace 由 3-Prism Camera P5.1 补).
 
 ## 排除规则
 
@@ -40,7 +38,7 @@
 | java-introspection | not-portable: java-prototype | 3 | 3 | 3 | java module handles (java.callInstance(handle, "getClass")) |
 | java-prototype | not-portable: java-prototype | 5 | 5 | 5 | java module handles (java.create / java.callInstance / java.callStatic) |
 | java-prototype-layout-inflater | not-portable: java-prototype | 1 | 1 | 1 | ui.inflate / ui.createView |
-| java-prototype-objects | not-portable: java-prototype | 881 | 881 | 881 |  |
+| java-prototype-objects | not-portable: java-prototype | 875 | 875 | 875 |  |
 | native-base64 | not-portable: runtime-native | 0 | 2 | 2 | Buffer.from(text).toString("base64") / Buffer.from(data, "base64"), atob / btoa |
 | native-crypto | not-portable: runtime-native | 8 | 8 | 8 | node:crypto KeyObject / generateKeyPair, WebCrypto (globalThis.crypto.subtle) |
 | native-http | not-portable: runtime-native | 16 | 16 | 18 | global fetch (Node / Bun), node:http; autojs6:fetch for host proxy / certificate policy |
@@ -112,7 +110,6 @@
 | ObjectFrame# | 15 | 15 | 15 | - | 15 | 0 / 15 / 0 | 0 / 15 / 0 | 0 / 15 / 0 |
 | OcrResult# | 6 | 6 | 6 | - | 6 | 4 / 2 / 0 | 4 / 2 / 0 | 4 / 2 / 0 |
 | PReadableTextFile# | 5 | 5 | 5 | - | 0 | 0 / 5 / 0 | 0 / 5 / 0 | 0 / 5 / 0 |
-| PWritableTextFile# | 6 | 6 | 6 | - | 0 | 0 / 6 / 0 | 0 / 6 / 0 | 0 / 6 / 0 |
 | PdfDocument# | 43 | 43 | 43 | - | 43 | 43 / 0 / 0 | 43 / 0 / 0 | 43 / 0 / 0 |
 | PdfViewSession# | 23 | 23 | 23 | - | 21 | 14 / 9 / 0 | 14 / 9 / 0 | 14 / 9 / 0 |
 | PngQuantizationFileResult# | 5 | 3 | 5 | - | 5 | 0 / 5 / 0 | 0 / 5 / 0 | 0 / 5 / 0 |
@@ -149,7 +146,7 @@
 | app | 43 | 43 | 43 | 41 / 41 | 43 | 43 / 0 / 0 | 43 / 0 / 0 | 43 / 0 / 0 |
 | audio | 20 | 20 | 20 | - | 20 | 20 / 0 / 0 | 20 / 0 / 0 | 20 / 0 / 0 |
 | auto | 38 | 38 | 38 | 35 / 35 | 38 | 38 / 0 / 0 | 38 / 0 / 0 | 38 / 0 / 0 |
-| autojs | 21 | 21 | 21 | 21 / 21 | 21 | 21 / 0 / 0 | 21 / 0 / 0 | 21 / 0 / 0 |
+| autojs | 21 | 21 | 21 | 20 / 20 | 21 | 21 / 0 / 0 | 21 / 0 / 0 | 21 / 0 / 0 |
 | autojs.version | 7 | 7 | 7 | 7 / 7 | 7 | 7 / 0 / 0 | 7 / 0 / 0 | 7 / 0 / 0 |
 | automator | 54 | 54 | 54 | 34 / 34 | 54 | 54 / 0 / 0 | 54 / 0 / 0 | 54 / 0 / 0 |
 | barcode | 4 | 4 | 4 | 2 / 2 | 4 | 4 / 0 / 0 | 4 / 0 / 0 | 4 / 0 / 0 |
@@ -158,7 +155,7 @@
 | colors | 82 | 82 | 82 | 81 / 81 | 82 | 82 / 0 / 0 | 82 / 0 / 0 | 82 / 0 / 0 |
 | colors.theme | 9 | 9 | 9 | 9 / 9 | 9 | 9 / 0 / 0 | 9 / 0 / 0 | 9 / 0 / 0 |
 | compose | 71 | 71 | 71 | - | 71 | 71 / 0 / 0 | 71 / 0 / 0 | 71 / 0 / 0 |
-| console | 59 | 57 | 57 | 15 / 15 | 56 | 56 / 0 / 3 | 56 / 0 / 3 | 56 / 0 / 3 |
+| console | 56 | 56 | 56 | 15 / 15 | 56 | 56 / 0 / 0 | 56 / 0 / 0 | 56 / 0 / 0 |
 | continuation | 4 | 3 | 4 | 2 / 2 | 4 | 4 / 0 / 0 | 4 / 0 / 0 | 4 / 0 / 0 |
 | crypto | 8 | 7 | 8 | - | 8 | 0 / 8 / 0 | 0 / 8 / 0 | 0 / 8 / 0 |
 | cvt.bytes | 6 | 6 | 6 | 6 / 6 | 6 | 6 / 0 / 0 | 6 / 0 / 0 | 6 / 0 / 0 |
@@ -1033,17 +1030,6 @@
 | `PReadableTextFile#readline` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
 | `PReadableTextFile#readlines` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
 
-### PWritableTextFile#
-
-| 行 id | Node main | Node Worker | Bun |
-|---|---|---|---|
-| `PWritableTextFile#close` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
-| `PWritableTextFile#flush` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
-| `PWritableTextFile#getPath` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
-| `PWritableTextFile#write` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
-| `PWritableTextFile#writeline` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
-| `PWritableTextFile#writelines` | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) | not-portable: java-prototype (java-prototype-objects) |
-
 ### PdfViewSession#
 
 | 行 id | Node main | Node Worker | Bun |
@@ -1757,14 +1743,6 @@
 |---|---|---|---|
 | `base64.decode` | local-shim | not-portable: runtime-native (native-base64) | not-portable: runtime-native (native-base64) |
 | `base64.encode` | local-shim | not-portable: runtime-native (native-base64) | not-portable: runtime-native (native-base64) |
-
-### console
-
-| 行 id | Node main | Node Worker | Bun |
-|---|---|---|---|
-| `console.copyEntries` | pending | pending | pending |
-| `console.restoredEntryCount` | pending | pending | pending |
-| `console.shareEntries` | pending | pending | pending |
 
 ### crypto
 

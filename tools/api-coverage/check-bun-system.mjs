@@ -121,8 +121,8 @@ for (const [capability, key] of [['engines.control', 'engines'], ['plugintools.c
 assert(/Grants\.ENGINES_CONTROL to NodeBridgeModules\.enginesMethods/.test(bridge) && /Grants\.PLUGIN_TOOLS_CONTROL to NodeBridgeModules\.pluginToolsMethods/.test(bridge), 'engines / plugin tools white lists');
 assert(/NOTIFICATIONS_POST to mapOf\(RuntimeSystemBridge\.NOTICE/.test(bridge) && /DEVICE_CONTROL to mapOf\(RuntimeSystemBridge\.POWER_MANAGER/.test(bridge), 'notice / powerManager second modules');
 const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
-const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
-const strings = read(resolve(root, 'app/src/main/res/values/strings_bun_system.xml'));
+const preferences = read(resolve(root, 'app/src/app/res/xml/fragment_plugin_settings_preferences_official.xml'));
+const strings = read(resolve(root, 'app/src/app/res/values/strings_bun_system.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];
 // Q162 (a): no second plugin tools grant; execution.control (Q139 (b)) is a capability of every broker, not a grant.
 assert(!grantsFile.includes('usergranted') && !preferences.includes('usergranted') && !strings.includes('usergranted') && !hostCapability.includes('usergranted'),

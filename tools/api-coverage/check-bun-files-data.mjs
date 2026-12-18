@@ -66,11 +66,11 @@ assert.deepEqual(sorted(HOST_API_METHODS['mediainfo.control']), methods, 'mediai
 const grants = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 assert(grants.includes('const val MEDIAINFO_CONTROL = "mediainfo.control"'), 'BunHostCapabilityGrants lacks mediainfo.control');
 assert((grants.match(/MEDIAINFO_CONTROL/g) || []).length >= 5, 'mediainfo.control is not granted, listed and validated like the other grants');
-const settings = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
+const settings = read(resolve(root, 'app/src/app/res/xml/fragment_plugin_settings_preferences_official.xml'));
 assert(settings.includes('plugin_bun_mediainfo_control_grant'), 'Plugin Center has no mediainfo.control switch');
 const languages = ['', '-ar', '-en', '-es', '-fr', '-ja', '-ko', '-ru', '-zh', '-zh-rHK', '-zh-rTW'];
 for (const language of languages) {
-  const file = resolve(root, `app/src/main/res/values${language}/strings_bun_mediainfo.xml`);
+  const file = resolve(root, `app/src/app/res/values${language}/strings_bun_mediainfo.xml`);
   assert(existsSync(file) && read(file).includes('text_bun_mediainfo_control_grant'), `values${language}: no mediainfo.control strings`);
 }
 
