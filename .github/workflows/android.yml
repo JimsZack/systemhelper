@@ -286,6 +286,18 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+      # Temporary: upload the inrt template APK so the size-gate baseline can be
+      # regenerated locally with inrt_size_gate.py --update (local build is not
+      # possible on the 8 GB dev machine). Remove after the baseline update.
+      - name: Upload inrt template APK (temporary, for baseline update)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: inrt-template-apk
+          path: app/build/outputs/apk/inrt/release/*universal*.apk
+          if-no-files-found: error
+          retention-days: 7
+
       - name: Upload Runtime Kit artifacts
         if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
