@@ -131,13 +131,13 @@ for (const name of ['newWebSocket', 'newInjectableWebView', 'newInjectableWebCli
 assert.deepEqual(hostCalls, [], 'Reading the family must not call the host');
 
 // Host routes: the client's window method lists equal the broker's; the facade's terminal methods are host terminal routes.
-const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name), resolve(root, 'app/src/app/java/com/securitycenter/systemhelper/engine', name));
 const broker = engine('BunHostCapabilityBroker.kt'), bridge = engine('BunAutomationBridge.kt');
 const strings = body => [...body.matchAll(/["'](\w+)["']/g)].map(match => match[1]).sort();
 const list = (text, pattern) => { const body = text.match(pattern)?.[1]; assert(body, `${pattern}`); return strings(body); };
 assert.deepEqual(list(clientText, /const FLOATY_METHODS = \[([^\]]*)\]/), list(broker, /val FLOATY_WINDOW_METHODS = setOf\(([^)]*)\)/), 'floaty window methods: client / host drift');
 assert.deepEqual(list(clientText, /ACTIVITY_METHODS = \[([^\]]*)\]/), list(broker, /val ACTIVITY_WINDOW_METHODS = setOf\(([^)]*)\)/), 'activity window methods: client / host drift');
-const terminalRoutes = [...engine('RuntimeTerminalBridge.kt').match(/val ARITY: Map<String, IntRange> = linkedMapOf\(([\s\S]*?)\n\s*\)/)[1]
+const terminalRoutes = [...engine('NodeBridgePluginModules.kt').match(/val TERMINAL_ARITY: Map<String, IntRange> = linkedMapOf\(([\s\S]*?)\n\s*\)/)[1]
   .matchAll(/"(\w+)" to/g)].map(match => match[1]);
 const terminalMethods = [...new Set([...portable.matchAll(/terminalCall\("(\w+)"/g)].map(match => match[1]))];
 assert(terminalMethods.length >= 14, 'facade terminal methods');
@@ -147,8 +147,8 @@ for (const pattern of [/Grants\.TERMINAL_CONTROL to NodeBridgeModules\.terminalM
 for (const pattern of [/BunHostCapabilityGrants\.FLOATY_CONTROL ->/, /if \(method in FLOATY_PERMISSION_METHODS\) awaitImageCall\(NodeBridgeModules\.UI_OVERLAY/, /NodeBridgeModules\.uiMethods - FLOATY_WINDOW_METHODS/,
   /NodeBridgeModules\.uiMethods - ACTIVITY_WINDOW_METHODS/]) assert(pattern.test(broker), `BunHostCapabilityBroker ${pattern}`);
 const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
-const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
-const resources = read(resolve(root, 'app/src/main/res/values/strings_bun_ui_family.xml'));
+const preferences = read(resolve(root, 'app/src/app/res/xml/fragment_plugin_settings_preferences_official.xml'));
+const resources = read(resolve(root, 'app/src/app/res/values/strings_bun_ui_family.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];
 for (const grant of ['terminal.control', 'floaty.control', 'floaty.raw', 'floaty.touch']) {
   const key = grant.replace(/\./g, '_');
