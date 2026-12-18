@@ -582,6 +582,7 @@
         "close",
         "flush",
         "getPath",
+        "open",
         "write",
         "writeline",
         "writelines"
