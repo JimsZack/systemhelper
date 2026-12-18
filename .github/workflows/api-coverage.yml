@@ -228,7 +228,9 @@ jobs:
       - name: Check Ace runtime completion against the runtime matrix
         working-directory: AutoJs6-Plugin-Ace-Editor
         run: |
-          node tools/ace-lsp/generate-runtime-api-queries.mjs --check --host ../AutoJs6
+          # 上游 AutoJs6-Plugin-Ace-Editor 已归档: 以写入模式按本运行时矩阵重建 runtime-api-queries.json,
+          # 再由 verify-runtime-api-coverage --fresh 对 Ace 覆盖做真实校验。
+          node tools/ace-lsp/generate-runtime-api-queries.mjs --host ../AutoJs6
           node tools/ace-lsp/verify-runtime-api-coverage.mjs --fresh
       - name: Check runtime declaration digests (declarations and Ace copies)
         working-directory: AutoJs6-TypeScript-Declarations
