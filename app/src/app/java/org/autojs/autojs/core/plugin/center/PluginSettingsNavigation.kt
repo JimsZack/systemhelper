@@ -9,11 +9,11 @@ import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 
 /**
- * Between the plugin settings page of AutoJs6 and a plugin's own settings page (plugin-center T58, T66): each side goes
+ * Between the plugin settings page of SystemHelper and a plugin's own settings page (plugin-center T58, T66): each side goes
  * back to a page of the other that is already open in the same task, closing the pages above it, instead of stacking a
  * new instance. Without one in the task the page opens as usual.
  *
- * zh-CN: AutoJs6 的插件通用设置页与插件自定义设置页之间的跳转 (plugin-center T58, T66): 同一任务中已打开对方的页面时回到那一页并关闭其上的页面,
+ * zh-CN: SystemHelper 的插件通用设置页与插件自定义设置页之间的跳转 (plugin-center T58, T66): 同一任务中已打开对方的页面时回到那一页并关闭其上的页面,
  * 不再叠加新的实例; 任务中没有时照常打开.
  */
 internal object PluginSettingsNavigation {

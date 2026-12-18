@@ -27,7 +27,7 @@ class NodeKeyObservationInstrumentationTest {
         activity = instrumentation.startActivitySync(Intent(instrumentation.targetContext, LogActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         val deadline = SystemClock.elapsedRealtime() + 20_000
         while (!AccessibilityService.registry.isOperational && SystemClock.elapsedRealtime() < deadline) SystemClock.sleep(50)
-        assertTrue("Enable AutoJs6 accessibility first", AccessibilityService.registry.isOperational)
+        assertTrue("Enable SystemHelper accessibility first", AccessibilityService.registry.isOperational)
         val keyCode = KeyEvent.KEYCODE_VOLUME_UP
         val ready = CountDownLatch(1)
         val executor = Executors.newSingleThreadExecutor()

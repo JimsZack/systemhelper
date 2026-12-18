@@ -198,7 +198,7 @@ class MemoryModuleTest {
         val path = rhino.evalKt("memory.dumpHeap()").toString()
         val file = File(path)
         assertEquals(platform.cwd.canonicalFile, file.parentFile.canonicalFile)
-        assertTrue(file.name, Regex("""AutoJs6-heap-\d{8}-\d{6}\.hprof""").matches(file.name))
+        assertTrue(file.name, Regex("""SystemHelper-heap-\d{8}-\d{6}\.hprof""").matches(file.name))
         assertEquals(Memory.heapDumpFileName(EPOCH + 5_000L), file.name)
         assertEquals(listOf(file), platform.dumps)
         assertTrue(file.isFile)

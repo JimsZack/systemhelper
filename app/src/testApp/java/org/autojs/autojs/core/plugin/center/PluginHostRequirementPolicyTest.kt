@@ -7,12 +7,12 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * [PluginHostRequirementPolicy] (maintainer 2026-11-18): the AutoJs6 version the index states for an entry describes the
+ * [PluginHostRequirementPolicy] (maintainer 2026-11-18): the SystemHelper version the index states for an entry describes the
  * releases the entry lists, so it holds for a listed release and for the installed version only when the entry lists that
  * very version, never for a release the compatibility matrix matched; a plugin that is not installed asks before an
  * installation it could not be enabled after.
  *
- * zh-CN: [PluginHostRequirementPolicy] (维护者 2026-11-18): 索引为条目给出的 AutoJs6 版本描述的是条目列出的发行, 因此适用于列出的发行,
+ * zh-CN: [PluginHostRequirementPolicy] (维护者 2026-11-18): 索引为条目给出的 SystemHelper 版本描述的是条目列出的发行, 因此适用于列出的发行,
  * 对已安装的版本只在条目列出该版本时适用, 对兼容矩阵选中的发行不适用; 未安装的插件在安装后无法启用时, 安装前先询问.
  */
 class PluginHostRequirementPolicyTest {

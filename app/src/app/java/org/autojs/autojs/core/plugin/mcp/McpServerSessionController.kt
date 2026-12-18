@@ -245,7 +245,7 @@ class McpServerSessionController(
         publish(
             McpServerStatus.stopped(
                 McpServerContract.REASON_PLUGIN_DIED,
-                "MCP Server was stopped outside AutoJs6; turn the switch on to activate it again",
+                "MCP Server was stopped outside SystemHelper; turn the switch on to activate it again",
             ),
         )
     }

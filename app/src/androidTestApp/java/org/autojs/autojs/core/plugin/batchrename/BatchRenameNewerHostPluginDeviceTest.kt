@@ -48,12 +48,12 @@ import java.util.concurrent.atomic.AtomicReference
  * A Batch Rename plugin that requires a newer host than the installed one (plugin roadmap P6.6, D40), installed as a
  * test build of the plugin with a raised `requiresHostVersion`: scripts get `PLUGIN_INCOMPATIBLE` with the upgrade
  * hint, the file manager offers none of its actions, and the "Batch rename..." guidance of the rename dialog asks for an
- * AutoJs6 upgrade and leads to the Plugin Center. Skipped unless such a plugin is installed. With the instrumentation
+ * SystemHelper upgrade and leads to the Plugin Center. Skipped unless such a plugin is installed. With the instrumentation
  * argument `batchRename.screenshots=true` the guidance and the Plugin Center are saved under the app's external files
  * directory (`screenshots/`).
  *
  * zh-CN: 要求比已安装宿主更新版本的 Batch Rename 插件 (插件路线图 P6.6, D40), 以调高 `requiresHostVersion` 的插件测试构建安装: 脚本得到带升级
- * 提示的 `PLUGIN_INCOMPATIBLE`, 文件管理器不提供它的任何动作, 重命名对话框的 "批量重命名..." 引导提示升级 AutoJs6 并通往插件中心. 未安装
+ * 提示的 `PLUGIN_INCOMPATIBLE`, 文件管理器不提供它的任何动作, 重命名对话框的 "批量重命名..." 引导提示升级 SystemHelper 并通往插件中心. 未安装
  * 这样的插件时跳过. 传入 instrumentation 参数 `batchRename.screenshots=true` 时, 引导与插件中心会保存到应用外部文件目录 (`screenshots/`).
  */
 class BatchRenameNewerHostPluginDeviceTest {
@@ -110,7 +110,7 @@ class BatchRenameNewerHostPluginDeviceTest {
     }
 
     @Test
-    fun theGuidanceAsksForAnAutoJs6UpgradeAndLeadsToThePluginCenter() {
+    fun theGuidanceAsksForAnSystemHelperUpgradeAndLeadsToThePluginCenter() {
         context.startActivity(Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         var main: MainActivity? = null
         awaitMain {

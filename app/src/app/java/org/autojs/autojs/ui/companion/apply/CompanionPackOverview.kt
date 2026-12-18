@@ -4,11 +4,11 @@ import org.autojs.autojs.core.companion.CompanionPackManifest
 
 /**
  * What the overview page of a companion pack shows (docs/companion/ROADMAP.md P3.1): the name, the export time, the
- * device and the AutoJs6 that exported it, the count and size of each part, and the warnings of a newer format or of
+ * device and the SystemHelper that exported it, the count and size of each part, and the warnings of a newer format or of
  * another host package (pack-format-v1.md 3.4). Built from the manifest alone, so the page appears as soon as
  * `pack.json` is read, before the first pass checks the rest. Pure JVM; the page turns it into text.
  *
- * zh-CN: 伴生包概览页显示的内容 (ROADMAP P3.1): 名称, 导出时间, 导出所在的设备与 AutoJs6, 各部分的数量与体积, 以及更高格式与其他宿主
+ * zh-CN: 伴生包概览页显示的内容 (ROADMAP P3.1): 名称, 导出时间, 导出所在的设备与 SystemHelper, 各部分的数量与体积, 以及更高格式与其他宿主
  * 包名的警告 (pack-format-v1.md 3.4). 只依据清单生成, 因此读到 `pack.json` 即可显示概览, 不必等第一遍校验其余条目. 纯 JVM, 文字由页面生成.
  */
 data class CompanionPackOverview(
@@ -28,7 +28,7 @@ data class CompanionPackOverview(
 
     data class Device(val model: String, val sdk: Int, val abis: List<String>)
 
-    /** The AutoJs6 that exported the pack, and its package when the pack embeds it (T18). */
+    /** The SystemHelper that exported the pack, and its package when the pack embeds it (T18). */
     data class Host(val packageName: String, val versionName: String, val versionCode: Long, val apkBytes: Long?)
 
     /** Plugins: [embedded] carry their package (D3), the others are listed only and are downloaded on apply. */
@@ -53,7 +53,7 @@ data class CompanionPackOverview(
     val contentBytes: Long
         get() = plugins.embeddedBytes + (host.apkBytes ?: 0L) + (settings?.bytes ?: 0L) + (files?.bytes ?: 0L)
 
-    /** Whether the pack holds nothing to apply (no plugin, settings, permissions, files or AutoJs6 package). */
+    /** Whether the pack holds nothing to apply (no plugin, settings, permissions, files or SystemHelper package). */
     val isEmpty: Boolean
         get() = plugins.count == 0 && settings == null && (permissions == null || permissions.entries == 0 && !permissions.accessibilityService) &&
             (files == null || files.count == 0) && host.apkBytes == null
@@ -61,9 +61,9 @@ data class CompanionPackOverview(
     companion object {
 
         /**
-         * The overview of [manifest] read by the AutoJs6 package [hostPackageName] (the warning of another host
+         * The overview of [manifest] read by the SystemHelper package [hostPackageName] (the warning of another host
          * package compares with it).
-         * zh-CN: 由包名为 [hostPackageName] 的 AutoJs6 读取 [manifest] 时的概览 (其他宿主包名的警告与它比较).
+         * zh-CN: 由包名为 [hostPackageName] 的 SystemHelper 读取 [manifest] 时的概览 (其他宿主包名的警告与它比较).
          */
         @JvmStatic
         fun of(manifest: CompanionPackManifest, hostPackageName: String): CompanionPackOverview {

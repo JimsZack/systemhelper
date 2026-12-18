@@ -53,7 +53,7 @@ class NodeBridgeWorkingDirectoryTest {
         assertEquals(NodeBridgeErrorCategory.PROVIDER_FAILED, error.category)
         assertEquals("engines", error.module)
         assertEquals("execScript", error.method)
-        assertTrue(error.message, error.message.startsWith("engines.execScript: the AutoJs6 working directory $missing does not exist"))
+        assertTrue(error.message, error.message.startsWith("engines.execScript: the SystemHelper working directory $missing does not exist"))
     }
 
     private fun withTempRoot(block: (File) -> Unit) {

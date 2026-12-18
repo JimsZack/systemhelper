@@ -50,7 +50,9 @@
     <string name="content_plugin_package_cache_clear">Delete the packages Plugin Center keeps (%1$s)? They are downloaded again when needed.</string>
     <string name="content_way_of_output_for_recorded_script">Select a way of output for recorded script</string>
     <string name="current_available_abi_options">Current available \"abi\" options</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper is a JavaScript automated tool for android, which is open-source and cloned from \"hyb1996/Auto.js\".\n\nThis project is no longer maintained. Its source code and past discussions remain available in the GitHub repository.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper is an open-source JavaScript automation tool for Android. It provides accessibility-based automation, script editing and packaging, and a plugin ecosystem.
+
+Learn more at https://systemhelper.010124.xyz.</string>
     <string name="description_about_app_tips_preference">1. Press and hold the app icon on the \"About app and developer\" page to jump to SystemHelper developer options page</string>
     <string name="description_accessibility_service">The accessibility service is SystemHelper\'s core capability for automation. It is used to read on-screen widget information and simulate interactions such as [ click / swipe / input ].\n\nMost automation-related functions, as well as tools like layout analysis, require the accessibility service to be enabled to work properly.</string>
     <string name="description_ace_action_favorites">Action favorites records editor actions you use often, such as run, save, formatting, menu actions, long-press actions, and editor setting actions. Tap the star button to open this list, tap an item to repeat the action, long-press the star button to repeat the most recent action, drag items to reorder them, swipe right to pin or unpin, and swipe left to delete.</string>
@@ -131,7 +133,7 @@
     <string name="description_r8_compiler_explicit_preference">Disabled by default. Only runtime.loadJarWithR8 uses this exact-component R8 provider signed like the host. The entry requires explicit keep rules and performs full shrinking, optimization, and obfuscation. Any selection, provider, compilation, artifact, cache, or load failure remains an R8 error and never falls back to D8/dx. runtime.loadJar and runtime.loadJarWithClasspath are unchanged.</string>
     <string name="description_release_history_preference">View the release history and key category statistics of SystemHelper on GitHub.</string>
     <string name="description_restart_strategy">The restart strategy only affects the restart button in the home page drawer.\n\nQuick restart: Quickly restarts the app. If the restart fails or unexpected situations occur, try switching to \"Scheduled restart\".\nScheduled restart: Sets up a short-timed task in advance. After the app stops, it will start again on schedule to achieve app restart.</string>
-    <string name="description_rhino_java_primitive_wrap">Switch ON (default): results of Java methods that are instances of Number/Boolean/Character are wrapped as Java objects and exposed to scripts (String excluded). typeof is \"object\", species is \"JavaObject\"; Java methods remain accessible, which helps retain precise Java type traits and overload resolution.\n\nSwitch OFF: the above types are no longer wrapped and are exposed directly as JavaScript primitives (number/boolean/one-character string). typeof is the corresponding JavaScript type, aligning better with JavaScript semantics and ecosystem. You can still explicitly create a Java wrapper via new, e.g. new java.lang.Boolean(true).\n\nSee: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">Switch ON (default): results of Java methods that are instances of Number/Boolean/Character are wrapped as Java objects and exposed to scripts (String excluded). typeof is \"object\", species is \"JavaObject\"; Java methods remain accessible, which helps retain precise Java type traits and overload resolution.\n\nSwitch OFF: the above types are no longer wrapped and are exposed directly as JavaScript primitives (number/boolean/one-character string). typeof is the corresponding JavaScript type, aligning better with JavaScript semantics and ecosystem. You can still explicitly create a Java wrapper via new, e.g. new java.lang.Boolean(true).\n\nSee: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">Installed apps that may manage root access. Open an app to review its authorization settings, or add a candidate manually.</string>
     <string name="description_root_mode_preference">If the device uses a nonstandard rooting method or Root permission detection gives an incorrect result, choose \"Force set root mode\" or \"Force set non-root mode\".</string>
     <string name="description_root_record_out_file_type_preference">Binary type: non-editable, with the file extension \"auto\"\nJavaScript type: can be edited or copied directly, with the file extension \"js\"</string>
@@ -285,7 +287,7 @@
     <string name="error_autojs4_project_main_missing">project.json of the project has no runnable main script</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">AutoJs4 runtime exited unexpectedly</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime lacks the permission \"%1$s\", grant it in the plugin settings</string>
-    <string name="error_cannot_connect_to_github">Cannot connect to GitHub</string>
+    <string name="error_cannot_connect_to_update_service">Cannot connect to the update service</string>
     <string name="error_cannot_find_editor_view_from_child_view">Cannot find EditorView from child view: %s</string>
     <string name="error_check_for_update">Failed to check for updates</string>
     <string name="error_color_library_file_malformed">The file is not valid JSON</string>
@@ -296,12 +298,12 @@
     <string name="error_color_library_too_many_items">The color library \"%1$s\" has more than %2$d colors or groups</string>
     <string name="error_conditions_not_met_for_record">Script recording requires at least one of the following conditions:\n- Root access\n- Shizuku access</string>
     <string name="error_connection_failed_with_host">Failed to connect to \"%1$s\".</string>
-    <string name="error_corresponding_github_release_may_not_published">Corresponding GitHub release may have not been published yet</string>
+    <string name="error_corresponding_release_may_not_published">The corresponding release may not be published yet</string>
     <string name="error_document_preview_file_too_large">The file exceeds the preview limit (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">File encoding validation is incomplete. Choose File encoding and use Reload or Convert before saving.</string>
     <string name="error_editor_engine_not_responding">The editor engine is not responding. The save or run has been cancelled, please try again</string>
     <string name="error_empty_broadcast_selection">At least one broadcast must be selected</string>
-    <string name="error_empty_github_release_assets">No GitHub release assets to download</string>
+    <string name="error_empty_release_assets">No release assets to download</string>
     <string name="error_explorer_action_archive_busy">Another archive operation is still running. Try again later.</string>
     <string name="error_explorer_action_archive_changed">The archive was changed, moved or deleted. Open it again.</string>
     <string name="error_explorer_action_archive_connection_lost">Lost the connection to the archive plugin. Open the archive again.</string>
@@ -347,12 +349,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">Saving is blocked because invalid source bytes were replaced. Use File encoding to Reload or Convert explicitly.</string>
     <string name="error_file_state_unknown_reload_required">The original file state is unknown. Reload the file before continuing.</string>
     <string name="error_gallery_plugin_unavailable">3-Maple Image plugin is unavailable. Install, enable or update it in Plugin Center, then try again.</string>
-    <string name="error_get_github_latest_release">Cannot get latest GitHub release</string>
+    <string name="error_get_latest_release">Cannot get the latest release from the update service</string>
     <string name="error_illegal_url_argument" formatted="false">URL must starts with a protocol like \"https://\" and so forth</string>
     <string name="error_input_fields_check_failed">Input fields check failed</string>
     <string name="error_installer_plugin_required_for_package_format">Packages in the %1$s format can only be installed with the %2$s plugin. Install or enable it in Plugin Center.</string>
     <string name="error_invalid_color">Invalied color</string>
-    <string name="error_invalid_github_repo">Invalid GitHub repository: %s</string>
+    <string name="error_invalid_update_repository">Invalid update repository: %s</string>
     <string name="error_invalid_ip_address">Invalid IP address</string>
     <string name="error_invalid_number_input">Enter a whole number of 0 or more</string>
     <string name="error_invalid_path">Invalid path: %1$s</string>
@@ -804,7 +806,7 @@
     <string name="summary_plugin_settings_page_terminal">Text size, terminal colors and font, Node.js integration, command completion notifications</string>
     <string name="summary_plugin_settings_page_three_stove_agent">Default preset, access mode, tool groups, limits, voice input, floating ball, alerts</string>
     <string name="summary_plugin_show_official_plugins">Display online-installable plugins from the official repositories</string>
-    <string name="summary_plugin_show_third_party_plugins">Display online-installable plugins collected in Auto.js-SDK-Plugins-Garage</string>
+    <string name="summary_plugin_show_third_party_plugins">Display online-installable plugins collected in the SystemHelper plugin catalog</string>
     <string name="summary_plugin_variant_priority_manage">When multiple variants exist for the same plugin engine, available plugins can be used in order by adjusting variant priority</string>
     <string name="summary_plugin_visibility_hidden">This plugin is hidden from Plugin Center list</string>
     <string name="summary_pre_execute_script">Execute before the script file</string>

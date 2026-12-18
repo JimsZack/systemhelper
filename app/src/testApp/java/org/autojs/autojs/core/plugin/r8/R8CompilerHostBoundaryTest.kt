@@ -73,7 +73,7 @@ class R8CompilerHostBoundaryTest {
         }.firstOrNull {
             it.resolve("settings.gradle.kts").isFile && it.resolve("app").isDirectory
         }
-        assertNotNull("Unable to locate the AutoJs6 root", root)
+        assertNotNull("Unable to locate the SystemHelper root", root)
         return checkNotNull(root)
     }
 

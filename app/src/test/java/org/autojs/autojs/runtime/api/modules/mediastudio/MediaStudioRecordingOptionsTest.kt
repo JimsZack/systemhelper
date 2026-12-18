@@ -144,12 +144,12 @@ class MediaStudioRecordingOptionsTest {
         val utc = TimeZone.getTimeZone("UTC")
         val at = 1_793_926_923_000L
         assertEquals(
-            "/storage/emulated/0/Movies/AutoJs6/screen-20261106-010203.mp4",
+            "/storage/emulated/0/Movies/SystemHelper/screen-20261106-010203.mp4",
             MediaStudioRecordingOptions.defaultOutput("/storage/emulated/0/", null, at, utc) { false },
         )
-        val taken = "/storage/emulated/0/Music/AutoJs6/audio-20261106-010203.wav"
+        val taken = "/storage/emulated/0/Music/SystemHelper/audio-20261106-010203.wav"
         assertEquals(
-            "/storage/emulated/0/Music/AutoJs6/audio-20261106-010203-1.wav",
+            "/storage/emulated/0/Music/SystemHelper/audio-20261106-010203-1.wav",
             MediaStudioRecordingOptions.defaultOutput("/storage/emulated/0", AudioOutputFormat.WAV, at, utc) { it == taken },
         )
     }

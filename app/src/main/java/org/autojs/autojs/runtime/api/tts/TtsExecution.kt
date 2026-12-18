@@ -77,7 +77,7 @@ internal object AndroidTtsBlockingCallRunner : TtsBlockingCallRunner {
                         }
                     }
                 },
-                "AutoJs6-TTS-Native-${nextThreadId.incrementAndGet()}",
+                "SystemHelper-TTS-Native-${nextThreadId.incrementAndGet()}",
             ).apply { isDaemon = true }
         } catch (_: Throwable) {
             synchronized(lock) { activeWorkers -= 1 }
@@ -114,7 +114,7 @@ internal class DefaultTtsDeadlineScheduler : TtsDeadlineScheduler {
     private val executor = ScheduledThreadPoolExecutor(1) { action ->
         ThreadCompat(
             action,
-            "AutoJs6-TTS-Deadline-${nextThreadId.incrementAndGet()}",
+            "SystemHelper-TTS-Deadline-${nextThreadId.incrementAndGet()}",
         ).apply { isDaemon = true }
     }.apply {
         removeOnCancelPolicy = true

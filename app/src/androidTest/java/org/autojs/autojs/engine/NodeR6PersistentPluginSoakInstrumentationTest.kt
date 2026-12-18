@@ -795,7 +795,7 @@ class NodeR6PersistentPluginSoakInstrumentationTest {
                 val values = ContentValues().apply {
                     put(MediaStore.MediaColumns.DISPLAY_NAME, fileName)
                     put(MediaStore.MediaColumns.MIME_TYPE, "application/json")
-                    put(MediaStore.MediaColumns.RELATIVE_PATH, "Download/AutoJs6/nodejs/r6-soak")
+                    put(MediaStore.MediaColumns.RELATIVE_PATH, "Download/SystemHelper/nodejs/r6-soak")
                     put(MediaStore.MediaColumns.IS_PENDING, 1)
                 }
                 val resolver = context.contentResolver
@@ -810,7 +810,7 @@ class NodeR6PersistentPluginSoakInstrumentationTest {
             } else {
                 val reportDir = File(
                     Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),
-                    "AutoJs6/nodejs/r6-soak",
+                    "SystemHelper/nodejs/r6-soak",
                 ).apply { mkdirs() }
                 File(reportDir, fileName).writeText(reportText)
                 true
@@ -924,7 +924,7 @@ class NodeR6PersistentPluginSoakInstrumentationTest {
 
     private companion object {
         private const val REPORT_SCHEMA = "autojs6-node-r6-persistent-plugin-soak-v1"
-        private const val DEVICE_REPORT_DIR = "/sdcard/Download/AutoJs6/nodejs/r6-soak"
+        private const val DEVICE_REPORT_DIR = "/sdcard/Download/SystemHelper/nodejs/r6-soak"
         private const val MILLIS_PER_HOUR = 3_600_000L
         private const val QUICK_DURATION_MS = 8L * MILLIS_PER_HOUR
         private const val FINAL_DURATION_MS = 24L * MILLIS_PER_HOUR

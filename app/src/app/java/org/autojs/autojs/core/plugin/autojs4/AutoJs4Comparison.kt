@@ -23,18 +23,18 @@ import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
 
 /**
- * "Run with AutoJs4 and compare" (roadmap P6.1): runs the same file or project first with the AutoJs6
+ * "Run with AutoJs4 and compare" (roadmap P6.1): runs the same file or project first with the SystemHelper
  * engine and then through the AutoJs4 Runtime plugin, captures the host console lines of both runs and
  * shows a line diff with the durations in [AutoJs4ComparisonActivity]. Each run is given
  * [TIMEOUT_SECONDS]; a run that does not finish in time is force-stopped and reported as timed out.
  *
- * zh-CN: "使用 AutoJs4 运行并对照" (roadmap P6.1): 同一文件或项目先用 AutoJs6 引擎运行, 再经 AutoJs4 Runtime 插件
+ * zh-CN: "使用 AutoJs4 运行并对照" (roadmap P6.1): 同一文件或项目先用 SystemHelper 引擎运行, 再经 AutoJs4 Runtime 插件
  * 运行, 采集两次运行回到宿主控制台的行, 在 [AutoJs4ComparisonActivity] 中显示逐行差异与用时. 每次运行最多等待
  * [TIMEOUT_SECONDS] 秒, 超时的运行被强制停止并标记为超时.
  */
 object AutoJs4Comparison {
 
-    const val ENGINE_AUTOJS6 = "AutoJs6"
+    const val ENGINE_AUTOJS6 = "SystemHelper"
     const val ENGINE_AUTOJS4 = "AutoJs4"
     const val TIMEOUT_SECONDS = 120L
 
@@ -54,7 +54,7 @@ object AutoJs4Comparison {
         val detail: String?,
     )
 
-    /** One diff line: [tag] is ' ' (same), '-' (AutoJs6 only) or '+' (AutoJs4 only). */
+    /** One diff line: [tag] is ' ' (same), '-' (SystemHelper only) or '+' (AutoJs4 only). */
     class DiffLine(val tag: Char, val text: String)
 
     class Result(

@@ -33,7 +33,7 @@ class SettingsDataEntriesTest {
         ShortcutBackupState(
             listOf(
                 ShortcutBackupEntry("copy-1", "脚本", "Script label", "script", "/sdcard/scripts/a.py", icon = null),
-                ShortcutBackupEntry("copy-2", "Settings", "AutoJs6 settings", "settings", icon = null, status = ShortcutBackupEntry.Status.MISSING),
+                ShortcutBackupEntry("copy-2", "Settings", "SystemHelper settings", "settings", icon = null, status = ShortcutBackupEntry.Status.MISSING),
                 ShortcutBackupEntry("copy-3", "Docs", "Documentation", "docs", icon = null),
             ),
         ),

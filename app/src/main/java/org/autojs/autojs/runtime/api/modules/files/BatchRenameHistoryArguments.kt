@@ -6,10 +6,10 @@ import com.google.gson.JsonPrimitive
 
 /**
  * The argument checks of the history members of `files.batchRename` (`undo`, `history`, `deleteHistory`, `clearHistory`),
- * which the packaged app part makes as AutoJs6 does before it answers (docs/inrt-slim/ROADMAP.md P6.26, Q216);
+ * which the packaged app part makes as SystemHelper does before it answers (docs/inrt-slim/ROADMAP.md P6.26, Q216);
  * `BatchRenameScriptArguments` hands its own checks to these.
  *
- * zh-CN: `files.batchRename` 历史成员 (`undo`, `history`, `deleteHistory`, `clearHistory`) 的参数检查, 打包应用部分在应答之前与 AutoJs6 一样
+ * zh-CN: `files.batchRename` 历史成员 (`undo`, `history`, `deleteHistory`, `clearHistory`) 的参数检查, 打包应用部分在应答之前与 SystemHelper 一样
  * 做这些检查 (docs/inrt-slim/ROADMAP.md P6.26, Q216); `BatchRenameScriptArguments` 的同名检查交给这里.
  */
 object BatchRenameHistoryArguments {
@@ -59,9 +59,9 @@ object BatchRenameHistoryArguments {
     }
 
     /**
-     * The failure of `undo(batchId)` for a batch the journal does not keep, as in AutoJs6 once the batch is gone; in a
+     * The failure of `undo(batchId)` for a batch the journal does not keep, as in SystemHelper once the batch is gone; in a
      * packaged app, where no batch can be journaled, for every batch.
-     * zh-CN: 日志中没有保留该批次时 `undo(batchId)` 的失败, 与 AutoJs6 中批次已不在时相同; 在打包应用中, 因为不会记录任何批次, 对每个批次都是如此.
+     * zh-CN: 日志中没有保留该批次时 `undo(batchId)` 的失败, 与 SystemHelper 中批次已不在时相同; 在打包应用中, 因为不会记录任何批次, 对每个批次都是如此.
      */
     fun notKept(batchId: String): BatchRenameScriptException =
         BatchRenameScriptException(BatchRenameScriptCodes.UNDO_UNAVAILABLE, "no rename batch $batchId is kept (the journal keeps the newest batches of each source)")

@@ -25,12 +25,12 @@ import org.junit.Test
 
 /**
  * "Choose ABI to download and install" on a real device (docs/feedback-680/ROADMAP.md P31.2 / P31.3, Q175 / Q176 / Q178),
- * judged by the ABIs of the device and of the AutoJs6 process the test runs in: the items, their labels ("Recommended" when
+ * judged by the ABIs of the device and of the SystemHelper process the test runs in: the items, their labels ("Recommended" when
  * the process ABI and the preferred ABI of the device are the same, otherwise one label each), the greyed items with their
  * reason, a plugin loaded into the process, the start of the download after choosing, the remembered choice with the
  * preselection, the "Chosen ABI" row and "Automatic", updates reusing the choice, and the fallback with its notice.
  *
- * zh-CN: 真机上的 "选择 ABI 下载安装" (docs/feedback-680/ROADMAP.md P31.2 / P31.3, Q175 / Q176 / Q178), 按设备与运行测试的 AutoJs6 进程的 ABI 判断:
+ * zh-CN: 真机上的 "选择 ABI 下载安装" (docs/feedback-680/ROADMAP.md P31.2 / P31.3, Q175 / Q176 / Q178), 按设备与运行测试的 SystemHelper 进程的 ABI 判断:
  * 各项及其标注 (进程的 ABI 与设备首选 ABI 相同时标 "推荐", 否则各标一项), 灰显项及原因, 加载进进程的插件, 选中后开始下载,
  * 记住的选择与预选, "所选 ABI" 一行与 "自动", 更新沿用所选 ABI, 以及回落与说明.
  */

@@ -14,9 +14,17 @@ class ModelCatalogConfiguration internal constructor(
     val publicKeySha256: String,
     private val cacheDirectoryName: String,
 ) {
-    val catalogUrl = "https://raw.githubusercontent.com/$expectedRepository/main/codegen-models/catalogs/catalog-v1.json"
-    val signatureUrl = "https://raw.githubusercontent.com/$expectedRepository/main/codegen-models/catalogs/catalog-v1.sig.json"
     val isProduction: Boolean get() = expectedRepository == ModelCatalogParser.OFFICIAL_REPOSITORY
+    val catalogUrl = if (isProduction) {
+        ModelCatalogRepository.DEFAULT_CATALOG_URL
+    } else {
+        "https://raw.githubusercontent.com/$expectedRepository/main/codegen-models/catalogs/catalog-v1.json"
+    }
+    val signatureUrl = if (isProduction) {
+        ModelCatalogRepository.DEFAULT_SIGNATURE_URL
+    } else {
+        "https://raw.githubusercontent.com/$expectedRepository/main/codegen-models/catalogs/catalog-v1.sig.json"
+    }
 
     init {
         require(Regex("[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+").matches(expectedRepository)) { "Invalid catalog repository" }

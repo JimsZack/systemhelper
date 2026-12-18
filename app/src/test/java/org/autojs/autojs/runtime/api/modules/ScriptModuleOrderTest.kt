@@ -94,7 +94,7 @@ class ScriptModuleOrderTest {
 
     /**
      * P6.24 (D54): `mountInOrder` installs every top-level name of ORDER, from the registry of the flavor or, for a module
-     * the flavor does not have (the AutoJs6-only modules in a packaged app), from the placeholder table; the table only lists
+     * the flavor does not have (the SystemHelper-only modules in a packaged app), from the placeholder table; the table only lists
      * paths of ORDER, and a sub-module placeholder hangs on a top-level module.
      */
     @Test

@@ -39,7 +39,7 @@ data class CompanionPackFailure(val kind: Kind, val code: String, val detail: St
         UNREADABLE,
     }
 
-    /** Whether the file is no companion pack at all, which the entry of "Open with AutoJs6" only notes before it ends (P4.1). */
+    /** Whether the file is no companion pack at all, which the entry of "Open with SystemHelper" only notes before it ends (P4.1). */
     val isNotAPack: Boolean
         get() = kind == Kind.NOT_A_PACK
 

@@ -244,7 +244,7 @@ internal class RuntimeSystemBridge(
             POWER_MANAGER to setOf("isIgnoringBatteryOptimizations", "requestIgnoreBatteryOptimizations"),
         )
 
-        /** Q133 (b): the module capability, plus the state-changing one where the call changes AutoJs6 or Android state. */
+        /** Q133 (b): the module capability, plus the state-changing one where the call changes SystemHelper or Android state. */
         fun capabilities(module: String, method: String): List<String> = when (module) {
             AUTOJS -> if (method in setOf("setRootMode", "restart", "exit")) listOf(NodeBridgePermissionManifest.AUTOJS, NodeBridgePermissionManifest.AUTOJS_CONTROL)
             else listOf(NodeBridgePermissionManifest.AUTOJS)

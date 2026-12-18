@@ -1789,7 +1789,7 @@ public class BuildActivity extends BaseActivity {
                         "- " + getString(R.string.text_download_and_install_autojs6_including_above_abi, abiText) + "\n" +
                         "- " + getString(R.string.text_download_and_install_autojs6_including_all_abis) + " [" + getString(R.string.text_recommended) + "]\n\n" +
                         getString(R.string.text_download_link_for_autojs6) + getString(R.string.symbol_colon_with_blank) + "\n" +
-                        getString(R.string.uri_autojs6_download_link));
+                        getString(R.string.uri_systemhelper_download_link));
         builder.positiveText(R.string.dialog_button_dismiss);
         builder.positiveColorRes(R.color.dialog_button_hint);
         DialogUtils.widgetThemeColor(builder);

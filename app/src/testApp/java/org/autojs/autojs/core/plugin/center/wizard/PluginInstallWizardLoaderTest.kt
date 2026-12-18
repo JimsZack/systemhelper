@@ -129,9 +129,9 @@ class PluginInstallWizardLoaderTest {
         assertFalse(ace.isPossiblyIncompatible)
     }
 
-    // A plugin that needs a higher AutoJs6 version could not be enabled once installed: its row says so and cannot be
-    // ticked; installed plugins, satisfied requirements and an unknown AutoJs6 version change nothing (maintainer 2026-11-18).
-    // zh-CN: 需要更高 AutoJs6 版本的插件安装后无法启用: 其所在行给出说明且不能勾选; 已安装的插件, 已满足的要求以及未知的 AutoJs6 版本不改变任何行为.
+    // A plugin that needs a higher SystemHelper version could not be enabled once installed: its row says so and cannot be
+    // ticked; installed plugins, satisfied requirements and an unknown SystemHelper version change nothing (maintainer 2026-11-18).
+    // zh-CN: 需要更高 SystemHelper 版本的插件安装后无法启用: 其所在行给出说明且不能勾选; 已安装的插件, 已满足的要求以及未知的 SystemHelper 版本不改变任何行为.
     @Test
     fun pluginsThatNeedAHigherHostVersionCannotBeTicked() {
         val entries = listOf(

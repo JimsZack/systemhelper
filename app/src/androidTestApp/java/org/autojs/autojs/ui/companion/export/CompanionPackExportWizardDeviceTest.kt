@@ -41,7 +41,7 @@ import java.util.concurrent.CopyOnWriteArrayList
 
 /**
  * The export wizard of a companion pack on a device (ROADMAP P2.4 / P2.5), driven through its dialogs over "Manage
- * AutoJs6 settings" with clicks on their views (no system page is tapped, the page "create document" is only left with
+ * SystemHelper settings" with clicks on their views (no system page is tapped, the page "create document" is only left with
  * Back):
  *
  * - every page keeps its step and choices when the page is recreated (in the process, and through the system server
@@ -49,7 +49,7 @@ import java.util.concurrent.CopyOnWriteArrayList
  * - the write of a state whose document is a file: done page with the size and counts, the pack reads back; cancelled
  *   midway it leaves no document and goes back to the name page; recreated midway it is written again and completes.
  *
- * zh-CN: 伴生包导出向导的设备测试 (ROADMAP P2.4 / P2.5), 在 "管理 AutoJs6 设置" 之上经对话框的视图点击驱动 (不点按任何系统页面, "创建文档"
+ * zh-CN: 伴生包导出向导的设备测试 (ROADMAP P2.4 / P2.5), 在 "管理 SystemHelper 设置" 之上经对话框的视图点击驱动 (不点按任何系统页面, "创建文档"
  * 页面只用返回键离开): 每页在页面重建 (进程内, 以及经系统服务的 "不保留活动") 后保持步骤与选择, 每页都能返回上一页, 预计大小随选择变化; 文档为
  * 文件的状态写出: 完成页显示大小与计数, 包可读回; 中途取消不留下文档并回到名称页; 中途重建会重新写出并完成.
  */
@@ -162,7 +162,7 @@ class CompanionPackExportWizardDeviceTest {
         dialog = awaitPage(activity, Step.FILES)
         assertEquals(listOf(fixtureName), state(activity).files)
 
-        // 5. AutoJs6 package: off at first; ticked it survives a recreation.
+        // 5. SystemHelper package: off at first; ticked it survives a recreation.
         support.waitUntil("Next") { support.onMain { dialog.getActionButton(DialogAction.POSITIVE).isEnabled } }
         press(dialog, DialogAction.POSITIVE)
         dialog = awaitPage(activity, Step.HOST)

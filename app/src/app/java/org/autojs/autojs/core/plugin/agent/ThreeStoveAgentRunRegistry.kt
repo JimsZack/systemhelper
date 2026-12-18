@@ -133,7 +133,7 @@ internal class ThreeStoveAgentRunRegistry(private val controller: ThreeStoveAgen
     private fun rejected(goal: String, detached: Boolean, interaction: String, code: String, hint: String?) =
         ThreeStoveAgentRunRecord(UUID.randomUUID().toString(), goal, System.currentTimeMillis(), detached, interaction).apply {
             fail(code, "3-Stove Agent could not accept the task", hint ?: if (code == C.ERROR_PLUGIN_UNAVAILABLE)
-                "Check 3-Stove Agent in AutoJs6 Plugin Center; initial connection requires a script worker thread" else null)
+                "Check 3-Stove Agent in SystemHelper Plugin Center; initial connection requires a script worker thread" else null)
         }
 
     private inner class Channel(private val ownerUid: Int) : IThreeStoveAgentRunCallback.Stub() {

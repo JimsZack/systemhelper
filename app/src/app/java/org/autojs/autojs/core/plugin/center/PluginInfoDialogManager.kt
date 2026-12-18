@@ -167,10 +167,10 @@ object PluginInfoDialogManager {
     /**
      * The details of a row of the "Deferred plugins" page (plugin-center P23.2): the dialog of a plugin that is not installed,
      * without "Install" and without the options of downloaded packages. Its state names the installed version, if any, and
-     * the AutoJs6 versionCode the release needs; the neutral button opens the release history of the plugin (greyed out when
+     * the SystemHelper versionCode the release needs; the neutral button opens the release history of the plugin (greyed out when
      * there is none).
      * zh-CN: "暂缓的插件" 页面中一行的详情 (plugin-center P23.2): 未安装插件的对话框, 没有 "安装", 也没有已下载安装包的选项. 状态一行注明已安装的版本
-     * (若有) 与发行所需的 AutoJs6 versionCode; 中性按钮打开插件的发行历史 (没有时置灰).
+     * (若有) 与发行所需的 SystemHelper versionCode; 中性按钮打开插件的发行历史 (没有时置灰).
      */
     fun showDeferredPluginInfoDialog(context: Context, item: PluginCenterItem, row: PluginDeferredPage.Row?): InfoDialog {
         val deferred = row ?: PluginDeferredPage.Row(item.requiresHostVersion)

@@ -37,7 +37,7 @@ class ScriptLooperCompatibilityDeviceTest {
         val instrumentation = InstrumentationRegistry.getInstrumentation()
         instrumentation.getUiAutomation(UiAutomation.FLAG_DONT_SUPPRESS_ACCESSIBILITY_SERVICES)
         if (name == "shutdown-finder") {
-            assertTrue("Enable and bind AutoJs6 accessibility on the test device", AccessibilityService.waitForOperational(10_000L))
+            assertTrue("Enable and bind SystemHelper accessibility on the test device", AccessibilityService.waitForOperational(10_000L))
         }
         val soakMillis = InstrumentationRegistry.getArguments().getString("sdk37.soakMillis")?.toLong() ?: 5_000L
         require(soakMillis in 1_000L..300_000L)

@@ -34,7 +34,7 @@ import kotlin.coroutines.CoroutineContext
  * authorized; [UserRequest] lifts that condition for a call the user asked for, such as switching a plugin on,
  * [Rebind] keeps it but ignores the backoff for bounded rebinds of a session the user keeps open, and [Off] keeps a
  * call from waking at all (the Plugin Center list, which would otherwise start every plugin at once).
- * Starting the wake activity needs AutoJs6 in the foreground or the "display over other apps" permission; otherwise
+ * Starting the wake activity needs SystemHelper in the foreground or the "display over other apps" permission; otherwise
  * the system ignores it and the call fails as before. [PluginWakePolicy] backs off after wakes that did not help.
  *
  * zh-CN: 唤醒系统拒绝绑定其服务的插件, 使用户不再需要插件中心的 "激活" 操作. ColorOS 在插件进程未运行时一律拒绝绑定 (不只是首次运行前);
@@ -45,7 +45,7 @@ import kotlin.coroutines.CoroutineContext
  * 第三方插件不唤醒, 因为它的 SecurityException 通常意味着没有声明所需的权限.
  * 插件在插件中心已启用 (或只是因无法连接而被挂起) 且已授权时才会被唤醒; [UserRequest] 为用户主动发起的调用 (例如打开插件开关) 取消该条件,
  * [Rebind] 保留该条件但在重绑用户保持开启的会话时忽略退避 (次数有限), [Off] 让调用完全不唤醒 (插件中心列表, 否则会一次启动全部插件).
- * 启动唤醒 Activity 需要 AutoJs6 位于前台或拥有 "显示在其他应用上层" 权限, 否则系统会忽略, 调用照旧失败. [PluginWakePolicy] 在唤醒无效后退避.
+ * 启动唤醒 Activity 需要 SystemHelper 位于前台或拥有 "显示在其他应用上层" 权限, 否则系统会忽略, 调用照旧失败. [PluginWakePolicy] 在唤醒无效后退避.
  */
 object PluginAutoWake {
 

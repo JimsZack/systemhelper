@@ -69,7 +69,7 @@ class PluginIndexDeferredItemsTest {
 
     @Test
     fun aPackageInBothListsIsUpdatedToTheReleaseTheItemsList() {
-        // `items` holds the latest release the published AutoJs6 can use, `deferredItems` the latest release.
+        // `items` holds the latest release the published SystemHelper can use, `deferredItems` the latest release.
         val doc = document("""{"items":[${entry("x", 10, 6640)}],"deferredItems":[${entry("x", 12, 6641)}]}""")
         val item = doc.items.single()
         assertEquals(10L, item.releases.single().versionCode)

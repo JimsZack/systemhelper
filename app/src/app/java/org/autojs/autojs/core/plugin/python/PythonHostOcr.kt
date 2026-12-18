@@ -44,7 +44,7 @@ internal object PythonHostOcrPolicy {
     }
 }
 
-/** Bridges one execution-local decoded image into AutoJs6's configured external OCR plugin. */
+/** Bridges one execution-local decoded image into SystemHelper's configured external OCR plugin. */
 internal object PythonHostOcr {
     fun recognize(
         context: Context,

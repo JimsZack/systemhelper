@@ -14,16 +14,16 @@ import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsPageContract
 
 /**
- * The exported entry to the plugin settings page of AutoJs6 (plugin-center T58, P17.4, red line 16): a plugin with a
- * settings page of its own opens the page AutoJs6 keeps for it with [AutoJs6PluginSettingsPageContract.ACTION_PLUGIN_SETTINGS]
+ * The exported entry to the plugin settings page of SystemHelper (plugin-center T58, P17.4, red line 16): a plugin with a
+ * settings page of its own opens the page SystemHelper keeps for it with [AutoJs6PluginSettingsPageContract.ACTION_PLUGIN_SETTINGS]
  * and its package name. The manifest protects the entry with `org.autojs.permission.PLUGIN` (signature level). Only a
  * package that Plugin Center lists as an installed plugin (hidden and legacy ones included) is accepted; the page is built
  * from that item as from the Plugin Center row, and no other extra, component or page of the request is read.
  * [PluginSettingsActivity] itself stays private. When the latest plugin settings page of the caller's task belongs to the
  * same plugin, that page comes back (T66) instead of a new one.
  *
- * zh-CN: AutoJs6 插件通用设置页的导出入口 (plugin-center T58, P17.4, 红线 16): 有自定义设置页的插件以
- * [AutoJs6PluginSettingsPageContract.ACTION_PLUGIN_SETTINGS] 与自己的包名打开 AutoJs6 为它保留的设置页. 清单以 signature 级的
+ * zh-CN: SystemHelper 插件通用设置页的导出入口 (plugin-center T58, P17.4, 红线 16): 有自定义设置页的插件以
+ * [AutoJs6PluginSettingsPageContract.ACTION_PLUGIN_SETTINGS] 与自己的包名打开 SystemHelper 为它保留的设置页. 清单以 signature 级的
  * `org.autojs.permission.PLUGIN` 保护此入口. 只接受插件中心列为已安装插件的包 (含已隐藏与旧版插件); 页面按该条目构建, 与插件中心的行一致,
  * 不读取请求中的其他 extra, 组件或页面. [PluginSettingsActivity] 本身仍不导出. 调用方任务中最近的插件设置页属于同一插件时回到那一页 (T66),
  * 不新开.

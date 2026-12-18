@@ -7,7 +7,7 @@ import android.graphics.Paint
 /** QR matrix generated with qrcode 8.2, error correction M and a four-module quiet zone. */
 internal object NodeImageRecognitionFixture {
     const val TEXT = "ROADMAP 2026"
-    const val CODE = "AutoJs6 Node Roadmap 2026"
+    const val CODE = "SystemHelper Node Roadmap 2026"
     private val rows = arrayOf(
         "000000000000000000000000000000000",
         "000000000000000000000000000000000",

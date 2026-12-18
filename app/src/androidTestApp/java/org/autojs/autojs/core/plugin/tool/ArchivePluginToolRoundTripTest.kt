@@ -36,12 +36,12 @@ import java.util.zip.ZipOutputStream
 
 /**
  * The archive pilot of the plugin tool contract (MCP Server roadmap P12, D53 - D56): the Archive Manager plugin lists,
- * reads and extracts an archive; extraction goes through a directory output, which AutoJs6 stages and commits into the
+ * reads and extracts an archive; extraction goes through a directory output, which SystemHelper stages and commits into the
  * working directory, keeping files that are already there. Skipped unless the plugin with its tool service is
- * installed; needs AutoJs6 storage access.
+ * installed; needs SystemHelper storage access.
  *
- * zh-CN: 插件工具契约的压缩包试点: Archive Manager 插件列出, 读取与解压压缩包; 解压经目录输出, 由 AutoJs6 暂存后提交到工作目录, 已有的文件保留.
- * 未安装带工具服务的插件时跳过; 需要 AutoJs6 有存储权限.
+ * zh-CN: 插件工具契约的压缩包试点: Archive Manager 插件列出, 读取与解压压缩包; 解压经目录输出, 由 SystemHelper 暂存后提交到工作目录, 已有的文件保留.
+ * 未安装带工具服务的插件时跳过; 需要 SystemHelper 有存储权限.
  */
 class ArchivePluginToolRoundTripTest {
 
@@ -56,7 +56,7 @@ class ArchivePluginToolRoundTripTest {
         }.getOrDefault(false)
         assumeTrue("install the 3-Stack Archive plugin with its tool service to run this test", installed)
         fixtures.deleteRecursively()
-        assumeTrue("AutoJs6 needs storage access to ${fixtures.path}", fixtures.mkdirs())
+        assumeTrue("SystemHelper needs storage access to ${fixtures.path}", fixtures.mkdirs())
         ZipOutputStream(FileOutputStream(File(fixtures, "sample.zip"))).use { output ->
             listOf("readme.txt" to "Read me.", "docs/a.txt" to "alpha", "docs/b.txt" to "beta").forEach { (name, text) ->
                 output.putNextEntry(ZipEntry(name))

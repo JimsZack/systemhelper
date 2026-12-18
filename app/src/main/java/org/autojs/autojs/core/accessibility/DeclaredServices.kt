@@ -8,11 +8,11 @@ import org.autojs.autojs.core.notification.NotificationListenerService
 /**
  * Whether this app declares the accessibility service and the notification listener service. A packaged app may leave
  * them out (build page, "System services", docs/inrt-slim/ROADMAP.md P1.5, D7); its scripts then get a clear error
- * instead of being sent to a settings page that does not list the app. AutoJs6 itself always declares both.
+ * instead of being sent to a settings page that does not list the app. SystemHelper itself always declares both.
  * The manifest cannot change while the process runs, so each answer is read once.
  *
  * zh-CN: 本应用是否声明了无障碍服务与通知监听服务. 打包应用可以不声明它们 (打包页 "系统服务", docs/inrt-slim/ROADMAP.md P1.5, D7);
- * 此时脚本得到明确的错误, 而不是被引到一个不列出本应用的设置页. AutoJs6 本身始终声明两者. 进程运行期间清单不会变, 每项只读一次.
+ * 此时脚本得到明确的错误, 而不是被引到一个不列出本应用的设置页. SystemHelper 本身始终声明两者. 进程运行期间清单不会变, 每项只读一次.
  */
 object DeclaredServices {
 

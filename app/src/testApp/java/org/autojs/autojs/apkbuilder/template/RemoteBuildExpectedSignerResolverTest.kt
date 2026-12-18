@@ -102,7 +102,7 @@ class RemoteBuildExpectedSignerResolverTest {
         private const val DEFAULT_KEY_STORE_ASSET = "default_key_store.bks"
         private const val DEFAULT_DIGEST_ASSET =
             "apk_builder_default_signer_certificate_sha256.txt"
-        private const val DEFAULT_CREDENTIAL = "AutoJs6"
+        private const val DEFAULT_CREDENTIAL = "SystemHelper"
 
         // KeyStoreHelper reads BKS through the provider named "BC": the platform's BouncyCastle on Android,
         // the desktop BouncyCastle registered under the same name here.

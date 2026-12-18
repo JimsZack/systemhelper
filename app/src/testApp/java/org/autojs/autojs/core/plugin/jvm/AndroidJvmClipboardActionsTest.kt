@@ -28,7 +28,7 @@ class AndroidJvmClipboardActionsTest {
         }
 
         assertEquals(
-            "AutoJs6 must be in the foreground to access the system clipboard",
+            "SystemHelper must be in the foreground to access the system clipboard",
             error?.message,
         )
     }

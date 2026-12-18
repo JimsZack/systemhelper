@@ -15,11 +15,11 @@ import java.lang.reflect.InvocationTargetException
 
 /**
  * The answering `alarms` members of a packaged app (P6.26, Q220), `isAvailable()`, `currentEvent()` and `off()`, check their
- * arguments as the members of AutoJs6 do, before they answer. The members of AutoJs6 are the plugin part, so the comparison
+ * arguments as the members of SystemHelper do, before they answer. The members of SystemHelper are the plugin part, so the comparison
  * runs in the app flavor; the other rules of the packaged app are in `PackagedAppAlarmsTest`.
  *
- * zh-CN: 打包应用中作答的 `alarms` 成员 (P6.26, Q220) `isAvailable()`, `currentEvent()` 与 `off()` 在作答之前按 AutoJs6 成员的方式检查参数.
- * AutoJs6 的成员属于插件部分, 所以对照在 app 风味中进行; 打包应用的其他规则在 `PackagedAppAlarmsTest` 中.
+ * zh-CN: 打包应用中作答的 `alarms` 成员 (P6.26, Q220) `isAvailable()`, `currentEvent()` 与 `off()` 在作答之前按 SystemHelper 成员的方式检查参数.
+ * SystemHelper 的成员属于插件部分, 所以对照在 app 风味中进行; 打包应用的其他规则在 `PackagedAppAlarmsTest` 中.
  */
 class PackagedAppAlarmsParityTest {
 
@@ -52,9 +52,9 @@ class PackagedAppAlarmsParityTest {
 
     private fun Scriptable.prop(name: String): Any? = ScriptableObject.getProperty(this, name)
 
-    /** The answering members check their arguments as the members of AutoJs6 do, before they answer. */
+    /** The answering members check their arguments as the members of SystemHelper do, before they answer. */
     @Test
-    fun answeringMembersCheckTheArgumentsAsAutoJs6() {
+    fun answeringMembersCheckTheArgumentsAsSystemHelper() {
         val host = Alarms(runtime)
         val packaged = PackagedAppAlarms(runtime)
         val cases = listOf<Pair<String, (AlarmsBackend) -> Any?>>(

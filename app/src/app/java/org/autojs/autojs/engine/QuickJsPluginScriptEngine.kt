@@ -430,7 +430,7 @@ class QuickJsPluginScriptEngine(
     private fun requireSupportedMode(mode: Int) {
         val unsupported = mode and JavaScriptSource.EXECUTION_MODE_QUICKJS.inv()
         require(unsupported == JavaScriptSource.EXECUTION_MODE_NORMAL) {
-            "QuickJS Runtime does not support AutoJs6 execution-mode flags: 0x${unsupported.toString(16)}"
+            "QuickJS Runtime does not support SystemHelper execution-mode flags: 0x${unsupported.toString(16)}"
         }
     }
 

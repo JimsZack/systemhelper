@@ -117,8 +117,8 @@ object PluginInstallWizardLoader {
     /**
      * Catalog entries first (catalog order), then any featured official entry the
      * catalog does not know, sorted by title under [PluginInstallWizardCategory.OTHERS].
-     * [hostVersionCode] is the versionCode of this AutoJs6; null leaves the AutoJs6 version a plugin needs unchecked.
-     * zh-CN: [hostVersionCode] 为当前 AutoJs6 的 versionCode; 为 null 时不检查插件所需的 AutoJs6 版本.
+     * [hostVersionCode] is the versionCode of this SystemHelper; null leaves the SystemHelper version a plugin needs unchecked.
+     * zh-CN: [hostVersionCode] 为当前 SystemHelper 的 versionCode; 为 null 时不检查插件所需的 SystemHelper 版本.
      */
     fun buildItems(
         entries: List<PluginIndexEntry>,
@@ -256,8 +256,8 @@ object PluginInstallWizardLoader {
             firstInstallTime = installed?.firstInstallTime,
             lastUpdateTime = installed?.lastUpdateTime,
             source = entry?.source ?: PluginIndexSource.OFFICIAL,
-            // So that installing from the details asks first when the plugin needs a higher AutoJs6 version.
-            // zh-CN: 使得插件需要更高 AutoJs6 版本时, 从详情安装前会先询问.
+            // So that installing from the details asks first when the plugin needs a higher SystemHelper version.
+            // zh-CN: 使得插件需要更高 SystemHelper 版本时, 从详情安装前会先询问.
             requiresHostVersion = if (installed != null) {
                 PluginHostRequirementPolicy.ofInstalled(null, entry?.requiresHostVersion, entry?.releases.orEmpty(), versionCode)
             } else {

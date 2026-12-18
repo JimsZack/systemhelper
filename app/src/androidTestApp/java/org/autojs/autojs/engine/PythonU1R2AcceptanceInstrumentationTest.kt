@@ -91,7 +91,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
             InstrumentationRegistry.getArguments().getString(ARG_ENABLED).toBoolean(),
         )
         assumeTrue(
-            "U1-R2 acceptance requires the normal AutoJs6 host rather than an INRT package",
+            "U1-R2 acceptance requires the normal SystemHelper host rather than an INRT package",
             !BuildConfig.isInrt,
         )
         assertTrue("U1-R2 acceptance requires API 24 or newer", Build.VERSION.SDK_INT >= 24)
@@ -294,7 +294,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 clip.set(marker)
                 observed = clip.get()
                 launch_missing = app.launch("org.autojs6.m3.missing")
-                launch_app_missing = app.launch_app("AutoJs6 M3 Missing Application")
+                launch_app_missing = app.launch_app("SystemHelper M3 Missing Application")
 
                 try:
                     app.open_url("ftp://invalid-for-m3-acceptance.example")
@@ -531,7 +531,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 )
             }
             assumeTrue(
-                "The AutoJs6 accessibility service connected but did not become operational",
+                "The SystemHelper accessibility service connected but did not become operational",
                 AutoJsAccessibilityService.waitForOperational(AUTOMATOR_EVENT_TIMEOUT_MILLIS),
             )
             val buttonCenter = AtomicReference<IntArray>()
@@ -619,7 +619,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 )
             }
             assumeTrue(
-                "The AutoJs6 accessibility service connected but did not become operational",
+                "The SystemHelper accessibility service connected but did not become operational",
                 AutoJsAccessibilityService.waitForOperational(AUTOMATOR_EVENT_TIMEOUT_MILLIS),
             )
             writeSimpleProject(
@@ -636,7 +636,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                     description="${NodeAccessibilitySmokeActivity.SELECTOR_INPUT_DESC}",
                     editable=True,
                 )
-                missing = selector.find(text="AutoJs6 selector definitely missing") is None
+                missing = selector.find(text="SystemHelper selector definitely missing") is None
                 clicked = selector.click(button)
                 text_set = selector.set_text(editor, "${NodeAccessibilitySmokeActivity.SELECTOR_INPUT_UPDATED_TEXT}")
 
@@ -734,7 +734,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 )
             }
             assumeTrue(
-                "The AutoJs6 accessibility service connected but did not become operational",
+                "The SystemHelper accessibility service connected but did not become operational",
                 AutoJsAccessibilityService.waitForOperational(AUTOMATOR_EVENT_TIMEOUT_MILLIS),
             )
             val captureTarget = AtomicReference<IntArray>()
@@ -847,7 +847,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 )
             }
             assumeTrue(
-                "The AutoJs6 accessibility service connected but did not become operational",
+                "The SystemHelper accessibility service connected but did not become operational",
                 AutoJsAccessibilityService.waitForOperational(AUTOMATOR_EVENT_TIMEOUT_MILLIS),
             )
             val captureBounds = AtomicReference<IntArray>()
@@ -917,7 +917,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 )
             }
             assumeTrue(
-                "The AutoJs6 accessibility service connected but did not become operational",
+                "The SystemHelper accessibility service connected but did not become operational",
                 AutoJsAccessibilityService.waitForOperational(AUTOMATOR_EVENT_TIMEOUT_MILLIS),
             )
             val captureBounds = AtomicReference<IntArray>()
@@ -1096,7 +1096,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
     @Test
     fun automatorFailsClosedWithoutAccessibilityThroughPublicPythonEngine() {
         assumeFalse(
-            "This acceptance requires the AutoJs6 accessibility service to remain unavailable",
+            "This acceptance requires the SystemHelper accessibility service to remain unavailable",
             AutoJsAccessibilityService.hasInstance(),
         )
         val projectRoot = freshProjectRoot()
@@ -1131,7 +1131,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 val structured = JSONObject(requireNotNull(result.structuredJson))
                 assertEquals("CapabilityUnavailableError", structured.getString("error"))
                 assertEquals(
-                    "AutoJs6 accessibility service is unavailable",
+                    "SystemHelper accessibility service is unavailable",
                     structured.getString("message"),
                 )
                 assertPrivateTransportSnapshotsRemoved()
@@ -1146,7 +1146,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
     @Test
     fun selectorFailsClosedWithoutAccessibilityThroughPublicPythonEngine() {
         assumeFalse(
-            "This acceptance requires the AutoJs6 accessibility service to remain unavailable",
+            "This acceptance requires the SystemHelper accessibility service to remain unavailable",
             AutoJsAccessibilityService.hasInstance(),
         )
         val projectRoot = freshProjectRoot()
@@ -1181,7 +1181,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 val structured = JSONObject(requireNotNull(result.structuredJson))
                 assertEquals("CapabilityUnavailableError", structured.getString("error"))
                 assertEquals(
-                    "AutoJs6 accessibility service is unavailable",
+                    "SystemHelper accessibility service is unavailable",
                     structured.getString("message"),
                 )
                 assertPrivateTransportSnapshotsRemoved()
@@ -1200,7 +1200,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
             Build.VERSION.SDK_INT >= Build.VERSION_CODES.R,
         )
         assumeFalse(
-            "This acceptance requires the AutoJs6 accessibility service to remain unavailable",
+            "This acceptance requires the SystemHelper accessibility service to remain unavailable",
             AutoJsAccessibilityService.hasInstance(),
         )
         val projectRoot = freshProjectRoot()
@@ -1235,7 +1235,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 val structured = JSONObject(requireNotNull(result.structuredJson))
                 assertEquals("CapabilityUnavailableError", structured.getString("error"))
                 assertEquals(
-                    "AutoJs6 accessibility service is unavailable",
+                    "SystemHelper accessibility service is unavailable",
                     structured.getString("message"),
                 )
                 assertTrue(result.outputArtifacts.isEmpty())
@@ -1255,7 +1255,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
             Build.VERSION.SDK_INT >= Build.VERSION_CODES.R,
         )
         assumeFalse(
-            "This acceptance requires the AutoJs6 accessibility service to remain unavailable",
+            "This acceptance requires the SystemHelper accessibility service to remain unavailable",
             AutoJsAccessibilityService.hasInstance(),
         )
         val projectRoot = freshProjectRoot()
@@ -1290,7 +1290,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 val structured = JSONObject(requireNotNull(result.structuredJson))
                 assertEquals("CapabilityUnavailableError", structured.getString("error"))
                 assertEquals(
-                    "AutoJs6 accessibility service is unavailable",
+                    "SystemHelper accessibility service is unavailable",
                     structured.getString("message"),
                 )
                 assertTrue(result.outputArtifacts.isEmpty())
@@ -1310,7 +1310,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
             Build.VERSION.SDK_INT >= Build.VERSION_CODES.R,
         )
         assumeFalse(
-            "This acceptance requires the AutoJs6 accessibility service to remain unavailable",
+            "This acceptance requires the SystemHelper accessibility service to remain unavailable",
             AutoJsAccessibilityService.hasInstance(),
         )
         val projectRoot = freshProjectRoot()
@@ -1348,7 +1348,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
                 val structured = JSONObject(requireNotNull(result.structuredJson))
                 assertEquals("CapabilityUnavailableError", structured.getString("error"))
                 assertEquals(
-                    "AutoJs6 accessibility service is unavailable",
+                    "SystemHelper accessibility service is unavailable",
                     structured.getString("message"),
                 )
                 assertTrue(result.outputArtifacts.isEmpty())
@@ -2180,7 +2180,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
 
     private fun restoreHostForeground() {
         val launchIntent = requireNotNull(context.packageManager.getLaunchIntentForPackage(HOST_PACKAGE)) {
-            "Unable to resolve the canonical AutoJs6 launcher"
+            "Unable to resolve the canonical SystemHelper launcher"
         }
         context.startActivity(
             launchIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP),
@@ -2507,7 +2507,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
             }?.let { return it }
             SystemClock.sleep(CONSOLE_POLL_MILLIS)
         }
-        throw AssertionError("AutoJs6 Python notification did not become active for marker $marker")
+        throw AssertionError("SystemHelper Python notification did not become active for marker $marker")
     }
 
     private fun cancelPythonNotices(marker: String) {
@@ -2737,7 +2737,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
         ).orEmpty()
         val enabledServices = services.split(':').filter(String::isNotBlank)
         assertTrue(
-            "AutoJs6 accessibility service is not enabled for $description",
+            "SystemHelper accessibility service is not enabled for $description",
             AUTOJS_ACCESSIBILITY_SERVICE in enabledServices,
         )
         val servicesWithoutAutoJs = enabledServices
@@ -2750,7 +2750,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
         var detached = false
         try {
             assertTrue(
-                "Could not refresh the AutoJs6 accessibility service for $description",
+                "Could not refresh the SystemHelper accessibility service for $description",
                 Settings.Secure.putString(
                     context.contentResolver,
                     Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES,
@@ -2775,7 +2775,7 @@ class PythonU1R2AcceptanceInstrumentationTest {
             automation.dropShellPermissionIdentity()
         }
         assertTrue(
-            "AutoJs6 accessibility service did not start for $description",
+            "SystemHelper accessibility service did not start for $description",
             AutoJsAccessibilityService.waitForStarted(AUTOMATOR_SERVICE_TIMEOUT_MILLIS),
         )
     }

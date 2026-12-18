@@ -94,7 +94,7 @@ class MailScriptOptionsTest {
         val ok = inline(
             """{"address":"a@b.c","password":"p","receive":"pop3",""" +
                 """"imap":{"host":"imap.b.c","port":993,"tls":"ssl"},"pop3":{"host":"pop.b.c","port":995},"smtp":{"tls":"starttls"},""" +
-                """"timeout":{"connect":5000,"read":0,"write":null},"tls":{"trustAll":false},"clientId":{"name":"AutoJs6","version":"6.8.0"}}""",
+                """"timeout":{"connect":5000,"read":0,"write":null},"tls":{"trustAll":false},"clientId":{"name":"SystemHelper","version":"6.8.0"}}""",
         )
         assertEquals("pop3", ok.snapshot.get("receive").asString)
         assertEquals(993, ok.snapshot.getAsJsonObject("imap").get("port").asInt)

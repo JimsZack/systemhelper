@@ -690,7 +690,7 @@ class UiThemeScreenshotDeviceTest {
                     .put("forceIgnoreLocalIcon", false)
                     .put("title", entry.title)
                     .put("description", entry.description)
-                    .put("author", "AutoJs6")
+                    .put("author", "SystemHelper")
                     .put("collaborators", JSONArray())
                     .put("featured", true)
                     .put("supportedAbis", abis)
@@ -780,7 +780,7 @@ class UiThemeScreenshotDeviceTest {
         private val WORKING_DIRECTORY_FILES = listOf(
             "modules/strings.js" to "module.exports = { greeting: 'Hello' };\n",
             "modules/layout.js" to "module.exports = function () { return 'layout'; };\n",
-            "hello.js" to "console.log('Hello, AutoJs6');\n",
+            "hello.js" to "console.log('Hello, SystemHelper');\n",
             "click-helper.js" to "auto.waitFor();\nclick('OK');\n",
             "ui-demo.js" to "'ui';\nui.layout(<vertical><text text=\"Demo\"/></vertical>);\n",
             "notes.md" to "# Notes\n\nFixture of the screenshot regression.\n",

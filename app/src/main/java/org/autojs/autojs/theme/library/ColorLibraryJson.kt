@@ -16,9 +16,9 @@ import java.time.format.DateTimeFormatter
 import java.time.temporal.ChronoUnit
 
 /**
- * The AutoJs6 color library exchange format (roadmap D14, P2.1, appendix B): `format = "autojs6.color-library"`,
+ * The SystemHelper color library exchange format (roadmap D14, P2.1, appendix B): `format = "autojs6.color-library"`,
  * `schemaVersion = 1`, any number of plain and intelligent libraries per file.
- * zh-CN: AutoJs6 颜色库交换格式 (Roadmap D14, P2.1, 附录 B): `format = "autojs6.color-library"`, `schemaVersion = 1`,
+ * zh-CN: SystemHelper 颜色库交换格式 (Roadmap D14, P2.1, 附录 B): `format = "autojs6.color-library"`, `schemaVersion = 1`,
  * 一个文件可含任意个普通库与智能库.
  *
  * - Colors are written as opaque `#RRGGBB`; `#AARRGGBB` is accepted and made opaque.

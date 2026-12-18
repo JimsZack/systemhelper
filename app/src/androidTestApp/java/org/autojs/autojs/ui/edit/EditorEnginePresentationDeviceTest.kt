@@ -40,7 +40,7 @@ import java.util.concurrent.atomic.AtomicReference
  * The view of the Ace plugin has colors of its own until the host tells it the editor theme: light ones unless the system is
  * in night mode. A frame drawn in between is a flash, a white one over a dark theme. It was seen on a Xiaomi Pad
  * (968e9f18, HyperOS, system in day mode, a dark editor theme) on every opening of a file: the plugin had been reinstalled
- * while AutoJs6 was running, every editor opened afterwards took that old change for a new one, threw its fresh Ace session
+ * while SystemHelper was running, every editor opened afterwards took that old change for a new one, threw its fresh Ace session
  * away and attached a second one, whose theme came one frame late. A device in night mode reloads just the same and only
  * hides it, so the tests look at the color of the engine view before every frame instead of at pixels, with a theme whose
  * background is neither of the plugin's own.
@@ -48,7 +48,7 @@ import java.util.concurrent.atomic.AtomicReference
  * zh-CN: 编辑器在引擎就绪过程中逐帧显示的内容 (未安装 Ace 编辑器插件时跳过).
  *
  * Ace 插件的视图在宿主告知编辑器主题之前显示它自己的颜色: 系统不在夜间模式时是浅色. 其间画出的一帧就是一次闪烁, 在深色主题上是白闪.
- * 它出现在一台小米平板 (968e9f18, HyperOS, 系统日间模式, 深色编辑器主题) 每次打开文件时: 插件在 AutoJs6 运行期间被重装过,
+ * 它出现在一台小米平板 (968e9f18, HyperOS, 系统日间模式, 深色编辑器主题) 每次打开文件时: 插件在 SystemHelper 运行期间被重装过,
  * 此后打开的每个编辑器都把这次旧变更当成新变更, 丢弃刚建好的 Ace 会话并挂上第二个, 而后者的主题晚了一帧. 夜间模式的设备同样会重载,
  * 只是看不出来, 所以测试在每一帧之前检查引擎视图的颜色而不是像素, 并使用背景色与插件自带的两种颜色都不同的主题.
  */
@@ -142,10 +142,10 @@ class EditorEnginePresentationDeviceTest {
     }
 
     /**
-     * The plugin package was replaced while AutoJs6 was running and before the editor opened: the session of the editor was
+     * The plugin package was replaced while SystemHelper was running and before the editor opened: the session of the editor was
      * created from the replaced package already, so it stays, and Ace is loaded once.
      *
-     * zh-CN: 插件包在 AutoJs6 运行期间, 编辑器打开之前被替换: 编辑器的会话本来就是从替换后的包创建的, 因此保留它, Ace 只加载一次.
+     * zh-CN: 插件包在 SystemHelper 运行期间, 编辑器打开之前被替换: 编辑器的会话本来就是从替换后的包创建的, 因此保留它, Ace 只加载一次.
      */
     @Test
     fun anEditorOpenedAfterThePluginWasReplacedKeepsItsSessionAndItsTheme() {

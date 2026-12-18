@@ -633,10 +633,10 @@ open class DrawerFragment : Fragment() {
 
                 override fun onAnswered(granted: Boolean) = mShizukuAccessItem.sync()
 
-                // The switch is off both when AutoJs6 is not granted and when the binder of the Shizuku server has not been
+                // The switch is off both when SystemHelper is not granted and when the binder of the Shizuku server has not been
                 // received (Shizuku is not running, or has not connected to this process yet), while the Shizuku app may
-                // show AutoJs6 as granted; the subtitle tells the second apart (docs/feedback-680/ROADMAP.md D13).
-                // zh-CN: AutoJs6 未获授权时与尚未收到 Shizuku 服务端 binder 时 (Shizuku 未运行, 或尚未与本进程连接) 开关都是关闭的, 而后者 Shizuku
+                // show SystemHelper as granted; the subtitle tells the second apart (docs/feedback-680/ROADMAP.md D13).
+                // zh-CN: SystemHelper 未获授权时与尚未收到 Shizuku 服务端 binder 时 (Shizuku 未运行, 或尚未与本进程连接) 开关都是关闭的, 而后者 Shizuku
                 // 应用里可能显示已授权; 副标题用于区分后者 (docs/feedback-680/ROADMAP.md D13).
                 override fun refreshSubtitle(aimState: Boolean) {
                     val subtitle = when {
@@ -994,8 +994,8 @@ open class DrawerFragment : Fragment() {
         mScreenColorPickerTool.refresh()
         TerminalPluginStateMonitor.refresh()
         syncMenuItemStates()
-        // An MCP Server force-stopped while its switch was on is recovered once AutoJs6 is back in front (D20).
-        // zh-CN: 开关为开时被强行停止的 MCP Server 在 AutoJs6 回到前台时恢复 (D20).
+        // An MCP Server force-stopped while its switch was on is recovered once SystemHelper is back in front (D20).
+        // zh-CN: 开关为开时被强行停止的 MCP Server 在 SystemHelper 回到前台时恢复 (D20).
         mMcpServerTool?.connectIfNotNormallyClosed()
         mDebugAdapterTool?.connectIfNotNormallyClosed()
     }

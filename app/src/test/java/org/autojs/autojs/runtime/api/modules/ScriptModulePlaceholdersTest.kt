@@ -244,7 +244,7 @@ class ScriptModulePlaceholdersTest {
     /** P6.10 text, without an Android context: the default English. */
     @Test
     fun theMessageIsTheTextOfP610() {
-        assertEquals("camera.capture: only available in AutoJs6, not in packaged applications.", PackagedAppUnavailable.message("camera.capture") { null })
+        assertEquals("camera.capture: only available in SystemHelper, not in packaged applications.", PackagedAppUnavailable.message("camera.capture") { null })
     }
 
     /**

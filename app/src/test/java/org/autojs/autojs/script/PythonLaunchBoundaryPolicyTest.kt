@@ -108,8 +108,8 @@ class PythonLaunchBoundaryPolicyTest {
 
         calls.forEach { call ->
             val message = if (BuildConfig.isInrt) {
-                // A packaged app has no Python engine at all (inrt-slim P6.12, D40): the "only available in AutoJs6" message.
-                // zh-CN: 打包应用根本没有 Python 引擎 (inrt-slim P6.12, D40): 给出 "只在 AutoJs6 中可用" 的消息.
+                // A packaged app has no Python engine at all (inrt-slim P6.12, D40): the "only available in SystemHelper" message.
+                // zh-CN: 打包应用根本没有 Python 引擎 (inrt-slim P6.12, D40): 给出 "只在 SystemHelper 中可用" 的消息.
                 expectPackagedAppUnavailable(call).message
             } else {
                 val failure = expectBoundaryFailure(call)
@@ -137,8 +137,8 @@ class PythonLaunchBoundaryPolicyTest {
             Unit
         }
         if (BuildConfig.isInrt) {
-            // A packaged app has no Python engine at all (inrt-slim P6.12, D40): the "only available in AutoJs6" message.
-            // zh-CN: 打包应用根本没有 Python 引擎 (inrt-slim P6.12, D40): 给出 "只在 AutoJs6 中可用" 的消息.
+            // A packaged app has no Python engine at all (inrt-slim P6.12, D40): the "only available in SystemHelper" message.
+            // zh-CN: 打包应用根本没有 Python 引擎 (inrt-slim P6.12, D40): 给出 "只在 SystemHelper 中可用" 的消息.
             expectPackagedAppUnavailable(originLaunch)
         } else {
             assertEquals(PythonLaunchBoundaryError.RUNTIME_NOT_ACTIVATED, expectBoundaryFailure(originLaunch).error)

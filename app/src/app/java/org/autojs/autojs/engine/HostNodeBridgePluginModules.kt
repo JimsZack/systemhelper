@@ -7,7 +7,7 @@ import org.json.JSONObject
 import java.io.File
 
 /**
- * The Node / Bun bridge modules of AutoJs6 (docs/inrt-slim/ROADMAP.md D54, D56, P6.24): adapters over the existing bridges
+ * The Node / Bun bridge modules of SystemHelper (docs/inrt-slim/ROADMAP.md D54, D56, P6.24): adapters over the existing bridges
  * ([RuntimeCameraBridge], [RuntimeGalleryBridge], [RuntimeTerminalBridge], [NodeBridgePluginToolsBridge],
  * [RuntimeInstallerBridge], [RuntimeYoloBridge]) and the plugin parts of `video` / `audio`, `batch_rename` and `ai.agent`
  * ([RuntimeMediaStudioPluginProcessing], [RuntimeBatchRenameBridge], [RuntimeAgentPluginRuns], P6.26, D55), registered by
@@ -15,7 +15,7 @@ import java.io.File
  * flavors register it, so nothing changes; P6.25 moves it with the bridges to the app flavor and the inrt registration goes,
  * which leaves a packaged app with [NodeBridgePluginModules.PACKAGED_APP].
  *
- * zh-CN: AutoJs6 的 Node / Bun 桥模块 (docs/inrt-slim/ROADMAP.md D54, D56, P6.24): 对现有各桥 ([RuntimeCameraBridge], [RuntimeGalleryBridge],
+ * zh-CN: SystemHelper 的 Node / Bun 桥模块 (docs/inrt-slim/ROADMAP.md D54, D56, P6.24): 对现有各桥 ([RuntimeCameraBridge], [RuntimeGalleryBridge],
  * [RuntimeTerminalBridge], [NodeBridgePluginToolsBridge], [RuntimeInstallerBridge], [RuntimeYoloBridge]) 的适配, 以及 `video` / `audio`,
  * `batch_rename` 与 `ai.agent` 的插件部分 ([RuntimeMediaStudioPluginProcessing], [RuntimeBatchRenameBridge], [RuntimeAgentPluginRuns], P6.26, D55),
  * 由 `FlavorRegistrations.install` 登记. P6.24 中它在 main 且两个风味都登记, 因此行为不变; P6.25 把它连同各桥搬到 app 风味并删除 inrt 的登记, 打包应用随之使用

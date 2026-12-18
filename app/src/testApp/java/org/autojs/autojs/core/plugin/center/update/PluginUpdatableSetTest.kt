@@ -89,9 +89,9 @@ class PluginUpdatableSetTest {
 
     @Test
     fun aPluginLoadedInTheProcessHasToFitTheProcessAbi() {
-        // feedback-680 P31.4 (Q177): on an x86_64 emulator with ARM translation AutoJs6 runs as x86_64, so an arm64 update of
+        // feedback-680 P31.4 (Q177): on an x86_64 emulator with ARM translation SystemHelper runs as x86_64, so an arm64 update of
         // ImageQuant does not fit, while a plugin with its own process may use the translated ARM ABIs.
-        // zh-CN: feedback-680 P31.4 (Q177): 在带 ARM 转译的 x86_64 模拟器上 AutoJs6 以 x86_64 运行, 因此 ImageQuant 的 arm64 更新不适用, 而有自己进程的插件可以用转译的 ARM ABI.
+        // zh-CN: feedback-680 P31.4 (Q177): 在带 ARM 转译的 x86_64 模拟器上 SystemHelper 以 x86_64 运行, 因此 ImageQuant 的 arm64 更新不适用, 而有自己进程的插件可以用转译的 ARM ABI.
         val translated = listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")
         val items = listOf(
             updatable("own", abis = listOf("arm64-v8a")),

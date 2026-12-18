@@ -40,10 +40,10 @@ internal object R8RetraceProtocolGate {
             "R8 retrace protocol 1.1 is not supported"
         }
         require(info.minHostVersionCode == null || hostVersionCode >= info.minHostVersionCode!!) {
-            "AutoJs6 is older than the R8 retrace provider minimum"
+            "SystemHelper is older than the R8 retrace provider minimum"
         }
         require(info.maxHostVersionCode == null || hostVersionCode <= info.maxHostVersionCode!!) {
-            "AutoJs6 is newer than the R8 retrace provider maximum"
+            "SystemHelper is newer than the R8 retrace provider maximum"
         }
         return R8RetraceNegotiation(identity, info, capabilities)
     }

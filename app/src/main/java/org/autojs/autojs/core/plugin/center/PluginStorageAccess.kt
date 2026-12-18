@@ -14,10 +14,10 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 /**
  * Shared storage access of the runtime plugins (api-coverage Q228 (b)). A plugin process has its own UID, so its file I/O
- * does not use the grants of AutoJs6, and the plugin has no screen to ask for its own. Each execution watches the error
+ * does not use the grants of SystemHelper, and the plugin has no screen to ask for its own. Each execution watches the error
  * output of the script ([Prompt]): the first refused access to shared storage, while the plugin holds no grant, opens one prompt
  * that leads to the plugin's page in system settings. The error itself reaches the script unchanged.
- * zh-CN: 运行时插件的共享存储授权 (api-coverage Q228 (b)). 插件进程有自己的 UID, 其文件读写用不上 AutoJs6 的授权, 插件也没有界面可以申请. 每次执行观察脚本的
+ * zh-CN: 运行时插件的共享存储授权 (api-coverage Q228 (b)). 插件进程有自己的 UID, 其文件读写用不上 SystemHelper 的授权, 插件也没有界面可以申请. 每次执行观察脚本的
  * 错误输出 ([Prompt]): 插件未授权时, 共享存储上第一次被拒绝的访问打开一次提示, 通向系统设置里该插件的页面. 错误本身照常到达脚本.
  */
 object PluginStorageAccess {
@@ -42,8 +42,8 @@ object PluginStorageAccess {
 
     /**
      * All files access of the package from Android 11 on, the storage permission before. The system may keep the appop of
-     * another package from AutoJs6: that counts as no grant, so the worst case is a prompt for a granted plugin.
-     * zh-CN: Android 11 起是该包的所有文件访问权限, 之前是存储权限. 系统可能不让 AutoJs6 查询其他包的 appop: 此时按未授权处理, 最坏情况是对已授权的插件提示一次.
+     * another package from SystemHelper: that counts as no grant, so the worst case is a prompt for a granted plugin.
+     * zh-CN: Android 11 起是该包的所有文件访问权限, 之前是存储权限. 系统可能不让 SystemHelper 查询其他包的 appop: 此时按未授权处理, 最坏情况是对已授权的插件提示一次.
      */
     fun isGranted(context: Context, packageName: String): Boolean = when {
         Build.VERSION.SDK_INT >= Build.VERSION_CODES.R -> runCatching {

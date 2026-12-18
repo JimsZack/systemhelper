@@ -38,7 +38,7 @@ import kotlin.coroutines.ContinuationInterceptor
  * (plugin roadmap D36), `preview` (D37), the `Async` forms of `plan`, `apply`, `undo`, `presets`, `importPresets` and
  * `preview`, and the `BatchRenameError` constructor. `$files.batchRename` is the same object. The Batch Rename
  * plugin computes the names; the host enumerates the targets and performs, journals and undoes the renames
- * ([BatchRenameScriptService]). Only the Rhino conversion happens here. It is the [BatchRenameBackend] of AutoJs6;
+ * ([BatchRenameScriptService]). Only the Rhino conversion happens here. It is the [BatchRenameBackend] of SystemHelper;
  * packaged apps use [PackagedAppBatchRename] (docs/inrt-slim/ROADMAP.md P6.26, D55).
  *
  * The synchronous forms block the script thread with the script's job (stopping the script cancels the wait) and run
@@ -50,7 +50,7 @@ import kotlin.coroutines.ContinuationInterceptor
  * 以及 `plan`, `apply`, `undo`, `history`, `isAvailable`, `presets`, `importPresets` (插件路线图 D36), `preview` (D37), `plan` /
  * `apply` / `undo` / `presets` / `importPresets` / `preview` 的 `Async` 形态与 `BatchRenameError` 构造器.
  * `$files.batchRename` 为同一对象. 名称由所选的内置或插件方案器计算; 宿主负责枚举目标, 执行, 记录与撤销改名 ([BatchRenameScriptService]).
- * 这里只做 Rhino 转换, 是 AutoJs6 中的 [BatchRenameBackend]; 打包应用使用 [PackagedAppBatchRename] (docs/inrt-slim/ROADMAP.md P6.26, D55).
+ * 这里只做 Rhino 转换, 是 SystemHelper 中的 [BatchRenameBackend]; 打包应用使用 [PackagedAppBatchRename] (docs/inrt-slim/ROADMAP.md P6.26, D55).
  * 同步形态以脚本的 Job 阻塞脚本线程 (停止脚本即取消等待), 改名与 `onProgress` 回调都在该线程上运行. `Async`
  * 形态在脚本的协程作用域里运行, 进度与结果在脚本线程上送达. 抛出异常的 `onProgress` 不会中断批次: 批次完成并记入日志后, 调用再抛出
  * (或拒绝) 该回调的错误.

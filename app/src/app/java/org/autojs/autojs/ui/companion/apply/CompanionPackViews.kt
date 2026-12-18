@@ -245,8 +245,8 @@ internal class CompanionPackViews(private val context: Context, private val pare
                 attrs.recycle()
             }
         }
-        // A switch takes the theme color like the other switches of AutoJs6 (P5.2: it kept the default color).
-        // zh-CN: 开关与 AutoJs6 其他开关一样跟随主题色 (P5.2: 此前是默认颜色).
+        // A switch takes the theme color like the other switches of SystemHelper (P5.2: it kept the default color).
+        // zh-CN: 开关与 SystemHelper 其他开关一样跟随主题色 (P5.2: 此前是默认颜色).
         val control: android.widget.CompoundButton = if (switch) ThemeColorSwitch(context) else androidx.appcompat.widget.AppCompatCheckBox(context)
         control.isChecked = checked
         control.isEnabled = enabled

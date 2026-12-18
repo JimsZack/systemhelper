@@ -304,7 +304,7 @@ class ProjectConfigCanonicalKeysTest(private val case: Case) {
               "launchConfig": {
                 "displaySplash": true,
                 "hideLogs": true,
-                "splashText": "Powered by AutoJs6",
+                "splashText": "Powered by SystemHelper",
                 "stableMode": false
               },
               "main": "main.js",
@@ -359,7 +359,7 @@ class ProjectConfigCanonicalKeysTest(private val case: Case) {
                     mapOf(
                         "launchConfig.logsVisible" to JsonPrimitive(false),
                         "launchConfig.splashVisible" to JsonPrimitive(true),
-                        "launchConfig.slug" to JsonPrimitive("Powered by AutoJs6"),
+                        "launchConfig.slug" to JsonPrimitive("Powered by SystemHelper"),
                     ),
                     writeEvidence = index == 0,
                 )

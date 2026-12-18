@@ -140,7 +140,7 @@ class LocalNetworkPermission(override val context: Context) : PermissionItemHelp
         activity.revokeSelfPermissionOnKill(PERMISSION)
         ViewUtils.showToast(activity, R.string.text_local_network_permission_revoke_exiting)
         // The system registers the revocation asynchronously. Exiting at once outran it on a
-        // Samsung Android 17 device (the grant stayed until AutoJs6 later ran in the background),
+        // Samsung Android 17 device (the grant stayed until SystemHelper later ran in the background),
         // while exiting 3 s later revoked it right away. The exit itself is the drawer's Exit
         // path, which also stops the services that would keep the process alive.
         Handler(Looper.getMainLooper()).postDelayed({

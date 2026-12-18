@@ -405,10 +405,10 @@ class ScriptRuntime private constructor(builder: Builder) {
     /**
      * @Hint by SuperMonster003 on Apr 17, 2022.
      * Try using internal Rhino Promise instead.
-     * Legacy Promise may be ignored by AutoJs6 engine when Promise was placed at the end.
+     * Legacy Promise may be ignored by SystemHelper engine when Promise was placed at the end.
      * zh-CN:
      * 尝试使用 Rhino 内置的 Promise.
-     * 传统 Promise 可能在位于脚本末尾时被 AutoJs6 引擎忽略执行.
+     * 传统 Promise 可能在位于脚本末尾时被 SystemHelper 引擎忽略执行.
      *
      * @example Code for reappearance
      * let test = () => 'hello';
@@ -417,18 +417,18 @@ class ScriptRuntime private constructor(builder: Builder) {
     /**
      * @Hint by SuperMonster003 on May 24, 2022.
      * Use updated external Promise from Rhino instead of internal Rhino Promise.
-     * Rhino Promise is not compatible with AutoJs6 continuation and causes a suspension.
+     * Rhino Promise is not compatible with SystemHelper continuation and causes a suspension.
      * zh-CN:
      * 使用升级后的扩展 Promise 替代 Rhino 的内置 Promise.
-     * Rhino Promise 与 AutoJs6 的协程 (continuation) 机制不兼容, 且会造成假死.
+     * Rhino Promise 与 SystemHelper 的协程 (continuation) 机制不兼容, 且会造成假死.
      *
      * @example Code for reappearance
-     * AutoJs6/示例代码/协程/协程HelloWorld.js
+     * SystemHelper/示例代码/协程/协程HelloWorld.js
      */
     /**
-     * The global Promise is the built-in one of Rhino, the same as that of async functions (roadmap P9.5 of Rhino-For-AutoJs6,
+     * The global Promise is the built-in one of Rhino, the same as that of async functions (roadmap P9.5 of Rhino-For-SystemHelper,
      * which ended the replacement of docs/augment/ROADMAP.md P4.2); [PromiseSuspension] adds `await()` and `wait()` to it.
-     * zh-CN: 全局 Promise 就是 Rhino 内建的 Promise, 与 async 函数的相同 (Rhino-For-AutoJs6 ROADMAP P9.5, 结束了 docs/augment/ROADMAP.md P4.2 的替代方案);
+     * zh-CN: 全局 Promise 就是 Rhino 内建的 Promise, 与 async 函数的相同 (Rhino-For-SystemHelper ROADMAP P9.5, 结束了 docs/augment/ROADMAP.md P4.2 的替代方案);
      * [PromiseSuspension] 为它添加 await() 与 wait().
      */
     internal val js_Promise: BaseFunction by lazy {
@@ -550,7 +550,7 @@ class ScriptRuntime private constructor(builder: Builder) {
 
         if (ExtensibilityKeys.EXTENDING_JS_BUILD_IN_OBJECTS.get()) extendJsBuiltIns()
 
-        // @Hint by Stardust (https://github.com/hyb1996) on Feb 27, 2018
+        // @Hint by Stardust (https://systemhelper.010124.xyz) on Feb 27, 2018
         //  ! 重定向 require 以支持相对路径和 npm 模块.
         //  ! en-US (translated by SuperMonster003 on Jul 27, 2024):
         //  ! Redirect the "require" method to support relative paths and npm modules.

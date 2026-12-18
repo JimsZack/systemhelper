@@ -21,9 +21,9 @@ import java.io.IOException
 import java.io.OutputStream
 
 /**
- * What the export reads once per page (ROADMAP P2.1 - P2.3, T18): the offered plugins, the AutoJs6 package, the rows of
+ * What the export reads once per page (ROADMAP P2.1 - P2.3, T18): the offered plugins, the SystemHelper package, the rows of
  * the permission wizard and the accessibility service.
- * zh-CN: 导出在每个页面读取一次的内容 (ROADMAP P2.1 - P2.3, T18): 提供的插件, AutoJs6 安装包, 权限向导的各行与无障碍服务.
+ * zh-CN: 导出在每个页面读取一次的内容 (ROADMAP P2.1 - P2.3, T18): 提供的插件, SystemHelper 安装包, 权限向导的各行与无障碍服务.
  */
 data class CompanionExportFacts(
     val plugins: CompanionPluginCollector.Result,
@@ -56,12 +56,12 @@ data class CompanionExportFacts(
  * ([draft]), writes it to the document the user created (measuring the hashes and writing behind one progress, which
  * can be cancelled), and deletes the document when the pack is not complete: cancelled, storage full (checked before
  * writing where the free space can be read, and from the error otherwise), or a failed write. The settings archive was
- * written to the cache by the settings step; the plugin and AutoJs6 packages are read from their installed files, the
+ * written to the cache by the settings step; the plugin and SystemHelper packages are read from their installed files, the
  * project files from the working directory. Nothing logs a setting (R4).
  *
  * zh-CN: 写出导出向导的伴生包 (ROADMAP P2.5, R5): 由状态构造 [CompanionPackWriter.Draft] ([draft]), 写到用户创建的文档 (哈希预计算与写出共用
  * 一个可取消的进度), 伴生包不完整时删除该文档: 取消, 存储空间不足 (能读出可用空间时在写出前检查, 否则由错误判断), 或写出失败. 设置归档已由
- * 设置步骤写到缓存; 插件与 AutoJs6 的安装包读取其已安装文件, 项目文件读取工作目录. 不记录任何设置值 (R4).
+ * 设置步骤写到缓存; 插件与 SystemHelper 的安装包读取其已安装文件, 项目文件读取工作目录. 不记录任何设置值 (R4).
  */
 object CompanionPackExporter {
 
@@ -84,9 +84,9 @@ object CompanionPackExporter {
     /**
      * The draft for [state]: the ticked plugins in the order of the state (embedded ones with their installed APK as
      * `base.apk`), the settings archive of [CompanionPackExportState.settingsPart], the permission profile, the files
-     * [files] resolved, and the AutoJs6 package when ticked and carriable. A plugin no longer offered is left out.
+     * [files] resolved, and the SystemHelper package when ticked and carriable. A plugin no longer offered is left out.
      * zh-CN: [state] 对应的待写内容: 按状态顺序的已勾选插件 (内嵌的以已安装 APK 作为 `base.apk`), [CompanionPackExportState.settingsPart] 的设置
-     * 归档, 权限配置, 解析后的文件 [files], 以及勾选且可携带时的 AutoJs6 安装包. 已不再提供的插件略去.
+     * 归档, 权限配置, 解析后的文件 [files], 以及勾选且可携带时的 SystemHelper 安装包. 已不再提供的插件略去.
      */
     @JvmStatic
     fun draft(
@@ -124,9 +124,9 @@ object CompanionPackExporter {
     }
 
     /**
-     * The entry file name of the AutoJs6 package for [versionName], for example `autojs6-v6.8.1.apk` (characters the
+     * The entry file name of the SystemHelper package for [versionName], for example `autojs6-v6.8.1.apk` (characters the
      * format does not take become `-`).
-     * zh-CN: [versionName] 对应的 AutoJs6 安装包条目文件名, 例如 `autojs6-v6.8.1.apk` (格式不接受的字符换成 `-`).
+     * zh-CN: [versionName] 对应的 SystemHelper 安装包条目文件名, 例如 `autojs6-v6.8.1.apk` (格式不接受的字符换成 `-`).
      */
     @JvmStatic
     fun hostApkName(versionName: String): String =

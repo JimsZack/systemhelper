@@ -54,7 +54,7 @@ try {
 }
 
 /* 5. waitForNotification (Flow 形式): 先在后台开始等待, 再发一条通知触发它.
- * 需要 AutoJs6 的通知权限; API 26 之前静默通知不产生无障碍事件, 因此在那里带振动. */
+ * 需要 SystemHelper 的通知权限; API 26 之前静默通知不产生无障碍事件, 因此在那里带振动. */
 function postNotification(title, text) {
     if (device.sdkInt >= 26) {
         return notice(title, text);
@@ -73,7 +73,7 @@ try {
     const n = notification.sync();
     console.log('5. 通知:', n.getTitle(), '-', n.getText());
 } catch (e) {
-    console.log('5. 未等到通知 (' + e.code + '); 请检查 AutoJs6 是否允许发送通知');
+    console.log('5. 未等到通知 (' + e.code + '); 请检查 SystemHelper 是否允许发送通知');
 }
 
 /* 6. 链式: 等到通知后再等界面安静 300 毫秒, 然后取通知文本. */

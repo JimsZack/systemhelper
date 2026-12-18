@@ -155,7 +155,6 @@ object UpdateUtils {
 
         UpdateChecker.Builder(activity.findViewById(snackbarViewIdRes))
             .setPromptMode(PromptMode.SNACKBAR)
-            .setGitHubMainBranch("master")
             .build()
             .checkNow()
 

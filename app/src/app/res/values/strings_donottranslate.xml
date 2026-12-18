@@ -2,11 +2,21 @@
 
 <!DOCTYPE resources [
 
-    <!ENTITY url_github_autojs6 "https://github.com/SuperMonster003/AutoJs6">
+    <!ENTITY url_systemhelper_home "https://systemhelper.010124.xyz">
 
-    <!ENTITY url_github_autojs6_vscode_extension "https://github.com/SuperMonster003/AutoJs6-VSCode-Extension">
+    <!ENTITY url_systemhelper_docs "https://systemhelper.010124.xyz/docs">
 
-    <!ENTITY url_github_systemhelper "https://github.com/JimsZack/systemhelper">
+    <!ENTITY url_systemhelper_issues "https://systemhelper.010124.xyz/issues">
+
+    <!ENTITY url_systemhelper_releases "https://systemhelper.010124.xyz/releases">
+
+    <!ENTITY url_systemhelper_changelog "https://systemhelper.010124.xyz/changelog">
+
+    <!ENTITY url_systemhelper_plugins "https://systemhelper.010124.xyz/plugins">
+
+    <!ENTITY url_systemhelper_vscode "https://systemhelper.010124.xyz/tools/vscode">
+
+    <!ENTITY url_systemhelper_jetbrains "https://systemhelper.010124.xyz/tools/jetbrains">
 
     ]>
 
@@ -68,13 +78,18 @@
     <string name="text_sample_string" translatable="false">Sample string</string>
     <string name="text_str_colon_space_str_formatter" translatable="false">%s: %s</string>
     <string name="text_three_stove_agent" translatable="false">3-Stove Agent</string>
-    <string name="uri_autojs6_download_link" translatable="false">&url_github_systemhelper;/releases</string>
-    <string name="url_github_autojs6_issues" translatable="false">&url_github_systemhelper;/issues</string>
-    <string name="github_repository_owner" translatable="false">JimsZack</string>
-    <string name="github_repository_name" translatable="false">systemhelper</string>
-    <string name="github_repository_branch" translatable="false">master</string>
-    <string name="github_repository_url" translatable="false">&url_github_systemhelper;</string>
-    <string name="github_repository_issues_url" translatable="false">&url_github_systemhelper;/issues</string>
-    <string name="github_repository_releases_url" translatable="false">&url_github_systemhelper;/releases</string>
+    <string name="uri_systemhelper_download_link" translatable="false">&url_systemhelper_releases;</string>
+    <string name="url_systemhelper_issues" translatable="false">&url_systemhelper_issues;</string>
+    <string name="systemhelper_base_url" translatable="false">&url_systemhelper_home;</string>
+    <string name="systemhelper_version_properties_url" translatable="false">&url_systemhelper_home;/version.properties</string>
+    <string name="systemhelper_latest_release_url" translatable="false">&url_systemhelper_home;/releases/latest.json</string>
+    <string name="systemhelper_changelog_url" translatable="false">&url_systemhelper_changelog;</string>
+    <string name="systemhelper_docs_url" translatable="false">&url_systemhelper_docs;</string>
+    <string name="systemhelper_plugins_url" translatable="false">&url_systemhelper_plugins;</string>
+    <string name="systemhelper_vscode_extension_url" translatable="false">&url_systemhelper_vscode;</string>
+    <string name="systemhelper_jetbrains_plugin_url" translatable="false">&url_systemhelper_jetbrains;</string>
+    <string name="systemhelper_project_url" translatable="false">&url_systemhelper_home;</string>
+    <string name="systemhelper_issues_url" translatable="false">&url_systemhelper_issues;</string>
+    <string name="systemhelper_releases_url" translatable="false">&url_systemhelper_releases;</string>
 
 </resources>

@@ -9,9 +9,9 @@ object PluginReleaseTargetPolicy {
     )
 
     /**
-     * [isSupportedByHost] tells whether this AutoJs6 can use a release ([PluginHostRequirementPolicy.isSupported]): an update
-     * that needs a higher AutoJs6 version is not offered, because the updated plugin could not be enabled.
-     * zh-CN: [isSupportedByHost] 说明当前 AutoJs6 能否使用某个发行 ([PluginHostRequirementPolicy.isSupported]): 需要更高 AutoJs6 版本的更新不提供,
+     * [isSupportedByHost] tells whether this SystemHelper can use a release ([PluginHostRequirementPolicy.isSupported]): an update
+     * that needs a higher SystemHelper version is not offered, because the updated plugin could not be enabled.
+     * zh-CN: [isSupportedByHost] 说明当前 SystemHelper 能否使用某个发行 ([PluginHostRequirementPolicy.isSupported]): 需要更高 SystemHelper 版本的更新不提供,
      * 因为更新后的插件无法启用.
      */
     fun resolve(

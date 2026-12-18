@@ -255,11 +255,11 @@ class DebugSourcesTest {
         assertTrue(error.toString(), error is JavaScriptException)
     }
 
-    // A TypeScript text (3-Probe Debugger T305 / T306): a client names it `p16-text.ts` and AutoJs6 runs it as
+    // A TypeScript text (3-Probe Debugger T305 / T306): a client names it `p16-text.ts` and SystemHelper runs it as
     // `p16-text.ts.generated.js`, a name that is not a path. With justMyCode (the default) the entry stop and the steps stop in
     // its generated code at the .ts lines; before T305 they passed over all of it and the script ran to its end, and the entry
     // stop of a `.ts` file stopped at the unmapped helper line 1 of the generated code (T306).
-    // zh-CN: TypeScript 文本 (3-Probe Debugger T305 / T306): 客户端给它的名字是 `p16-text.ts`, AutoJs6 以 `p16-text.ts.generated.js` 运行它, 这个名字不是路径.
+    // zh-CN: TypeScript 文本 (3-Probe Debugger T305 / T306): 客户端给它的名字是 `p16-text.ts`, SystemHelper 以 `p16-text.ts.generated.js` 运行它, 这个名字不是路径.
     // 在 justMyCode (默认) 下, 入口停下与单步都在其生成代码中停在 .ts 的行上; T305 之前它们越过全部生成代码, 脚本一直运行到结束; `.ts` 文件的入口停下则停在
     // 生成代码中无映射的辅助行 1 上 (T306).
     @Test(timeout = 30_000)

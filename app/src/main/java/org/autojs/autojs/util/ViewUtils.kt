@@ -188,10 +188,10 @@ object ViewUtils {
     //  !
     // FIXME by Stardust on Jan 23, 2018.
     //  ! Not working in some devices.
-    //  ! https://github.com/hyb1996/Auto.js/issues/268
+    //  ! https://systemhelper.010124.xyz/issues/268
     //  ! zh-CN (translated by SuperMonster003 on Jul 29, 2024):
     //  ! 在一些设备上无法正常获取结果.
-    //  ! 参阅: https://github.com/hyb1996/Auto.js/issues/268
+    //  ! 参阅: https://systemhelper.010124.xyz/issues/268
     //  !
     //  # fun getStatusBarHeight(context: Context): Int {
     //  #     return context.resources.getIdentifier("status_bar_height", "dimen", "android").let { resourceId ->

@@ -11,7 +11,7 @@ import kotlin.math.min
  * (3-Probe Q148 A).
  *
  * ColorOS force-stops plugins when the user clears the recent apps from the home screen (`o-stop`), so the plugin
- * package comes back as stopped (activation required) although nobody turned the service off in AutoJs6. The host then
+ * package comes back as stopped (activation required) although nobody turned the service off in SystemHelper. The host then
  * tries to wake and reconnect the plugin once per stop ([Action.RECOVER]). Attempts back off ([delayAfter]) so that a
  * system that keeps stopping the plugin is not fought in a loop; in between, and when an attempt fails, the drawer
  * explains why the service stopped ([Action.EXPLAIN]). A quiet period ([QUIET_RESET_MS]) since the last attempt, or a
@@ -19,7 +19,7 @@ import kotlin.math.min
  *
  * zh-CN: 开关为开时被强行停止的插件服务的自动恢复, 由 MCP Server (docs/feedback-680/ROADMAP.md D20, P17.2, 经 `McpStopRecovery`)
  * 与 3-Probe Debugger 的调试服务 (3-Probe Q148 A) 共用.
- * ColorOS 在用户从桌面清理最近任务时会强行停止插件 (`o-stop`), 插件包因此回到 "已停止" 状态 (需要激活), 尽管没有人在 AutoJs6 中关闭服务.
+ * ColorOS 在用户从桌面清理最近任务时会强行停止插件 (`o-stop`), 插件包因此回到 "已停止" 状态 (需要激活), 尽管没有人在 SystemHelper 中关闭服务.
  * 此时宿主每次停止只尝试一次唤醒并重新连接插件 ([Action.RECOVER]). 尝试之间按 [delayAfter] 退避, 以免与反复停止插件的系统形成循环;
  * 退避期间以及尝试失败时, 抽屉说明服务停止的原因 ([Action.EXPLAIN]). 距上次尝试已过 [QUIET_RESET_MS], 或用户打开 / 关闭了开关
  * ([reset]) 时, 重新开始计算.
@@ -48,8 +48,8 @@ class PluginStopRecovery(private val now: () -> Long) {
 
     /**
      * What to do about a plugin that is [stopped] (its package needs activation) while the switch is [switchOn] (on, and
-     * not turned off by the user in AutoJs6).
-     * zh-CN: 开关状态为 [switchOn] (为开且不是用户在 AutoJs6 中关闭) 时, 插件 [stopped] (插件包需要激活) 应当如何处理.
+     * not turned off by the user in SystemHelper).
+     * zh-CN: 开关状态为 [switchOn] (为开且不是用户在 SystemHelper 中关闭) 时, 插件 [stopped] (插件包需要激活) 应当如何处理.
      */
     fun decide(stopped: Boolean, switchOn: Boolean): Action = when {
         !switchOn || !stopped -> Action.NONE
@@ -97,9 +97,9 @@ class PluginStopRecovery(private val now: () -> Long) {
         }
 
         /**
-         * Whether the system lets AutoJs6 start a plugin's wake activity now ([PluginAutoWake]): an AutoJs6 activity is
-         * resumed, or AutoJs6 may draw over other apps.
-         * zh-CN: 系统现在是否允许 AutoJs6 启动插件的唤醒 Activity ([PluginAutoWake]): 有 AutoJs6 的 Activity 处于前台, 或 AutoJs6
+         * Whether the system lets SystemHelper start a plugin's wake activity now ([PluginAutoWake]): an SystemHelper activity is
+         * resumed, or SystemHelper may draw over other apps.
+         * zh-CN: 系统现在是否允许 SystemHelper 启动插件的唤醒 Activity ([PluginAutoWake]): 有 SystemHelper 的 Activity 处于前台, 或 SystemHelper
          * 可以显示在其他应用上层.
          */
         fun canStartWake(context: Context): Boolean =

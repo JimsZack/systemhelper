@@ -35,7 +35,7 @@ import java.util.UUID
  * of the clients are the Rhino method names (`video.trim`, `video.trimAsync`, `audio.record`, ...), their arguments are mapped
  * with the Rhino rules and every failure rejects with a `MediaStudioError` code and the task id. The bridge answers the
  * recording methods itself ([MediaRecordingScriptArgs]) and gives the others to [processing]: the 3-Slate Studio plugin in
- * AutoJs6, [RuntimeMediaStudioProcessing.PACKAGED_APP] in packaged apps (docs/inrt-slim/ROADMAP.md P6.26, D55).
+ * SystemHelper, [RuntimeMediaStudioProcessing.PACKAGED_APP] in packaged apps (docs/inrt-slim/ROADMAP.md P6.26, D55).
  *
  * - A processing operation resolves with the result of Rhino (`frame` with an image handle of this execution). With
  *   `options.onProgress` it emits `progress` events `{percent, stage, etaMillis, taskId}` before the result; a slow reader
@@ -51,7 +51,7 @@ import java.util.UUID
  *
  * zh-CN: Node 与 Bun 运行时的 `video` / `audio` 宿主侧 (3-Slate Studio 路线图 P1.6, 看板 Q22 (B)): 客户端的操作名就是 Rhino 的方法名 (`video.trim`,
  * `video.trimAsync`, `audio.record` 等), 参数按 Rhino 规则映射, 每个失败都以 `MediaStudioError` 的错误码与任务号拒绝. 桥接自己应答录制方法
- * ([MediaRecordingScriptArgs]), 其他方法交给 [processing]: AutoJs6 中为 3-Slate Studio 插件, 打包应用中为 [RuntimeMediaStudioProcessing.PACKAGED_APP]
+ * ([MediaRecordingScriptArgs]), 其他方法交给 [processing]: SystemHelper 中为 3-Slate Studio 插件, 打包应用中为 [RuntimeMediaStudioProcessing.PACKAGED_APP]
  * (docs/inrt-slim/ROADMAP.md P6.26, D55).
  *
  * - 加工操作以 Rhino 的结果解析 (`frame` 为本次执行的图片句柄). 带 `options.onProgress` 时在结果之前发出 `progress` 事件 `{percent, stage, etaMillis,

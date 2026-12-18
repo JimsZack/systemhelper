@@ -77,7 +77,7 @@ class AutoJsProjectPersistedContextTest {
     private fun assertProjectContextInvalid(block: () -> Unit) {
         try {
             block()
-            fail("Expected persisted AutoJs6 project context rejection")
+            fail("Expected persisted SystemHelper project context rejection")
         } catch (failure: IllegalArgumentException) {
             assertTrue(failure.message.orEmpty().startsWith("AUTOJS_PROJECT_CONTEXT_INVALID:"))
         }

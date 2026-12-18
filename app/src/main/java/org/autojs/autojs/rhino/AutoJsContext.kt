@@ -140,11 +140,11 @@ class AutoJsContext(factory: ContextFactory?) : Context(factory) {
     }
 
     /**
-     * The microtask checkpoint of this thread (roadmap P9.5 of Rhino-For-AutoJs6): when the stack of a top call is empty
+     * The microtask checkpoint of this thread (roadmap P9.5 of Rhino-For-SystemHelper): when the stack of a top call is empty
      * ([EventLoopContextFactory]), and before a looper decides that nothing is left. Afterwards the rejections that nothing
      * handled are reported once to [loop] (appendix C Q6). Inside a checkpoint this does nothing: a task that calls a script
      * function makes a top call of its own, and the queue must wait for that task to end.
-     * zh-CN: 本线程的微任务检查点 (Rhino-For-AutoJs6 ROADMAP P9.5): 在顶层调用的调用栈清空时 ([EventLoopContextFactory]), 以及 Looper 判定无事可做之前. 之后向 [loop]
+     * zh-CN: 本线程的微任务检查点 (Rhino-For-SystemHelper ROADMAP P9.5): 在顶层调用的调用栈清空时 ([EventLoopContextFactory]), 以及 Looper 判定无事可做之前. 之后向 [loop]
      * 报告一次无人处理的拒绝 (附录 C Q6). 在检查点内调用时不做任何事: 任务调用脚本函数时会发起自己的顶层调用, 队列要等该任务结束.
      */
     fun microtaskCheckpoint(loop: ScriptEventLoop?) {
@@ -197,11 +197,11 @@ class AutoJsContext(factory: ContextFactory?) : Context(factory) {
      * Sends a settlement or the reaction of an `await` to a thread that runs it (appendix C Q64 and Q65). The settlement of a
      * Promise ([home] is null) stays here during a top call of a thread with a timer, whose checkpoint runs the reactions.
      * Without a timer (a binder thread, a thread of OkHttp) nobody runs them and they go to the main thread of the script, where
-     * the reactions of the Promise of AutoJs6 always went; without a top call (the UI thread enters a Context for each call)
+     * the reactions of the Promise of SystemHelper always went; without a top call (the UI thread enters a Context for each call)
      * they wait for the next turn of this thread. An `await` goes back to the thread of its function ([home]), as a coroutine does
      * (docs/augment/ROADMAP.md Q98), unless that thread has ended or has no timer.
      * zh-CN: 把 Promise 的落定或 await 的反应转交给能运行它的线程 (附录 C Q64 与 Q65). Promise 落定 ([home] 为 null) 时, 带 timer 的线程在顶层调用内留在本地, 由其检查点运行反应.
-     * 没有 timer 时 (binder 线程, OkHttp 线程) 无人运行, 转到脚本主线程, 这也是 AutoJs6 的 Promise 一直以来的去处; 没有顶层调用时 (UI 线程每次调用才进入 Context)
+     * 没有 timer 时 (binder 线程, OkHttp 线程) 无人运行, 转到脚本主线程, 这也是 SystemHelper 的 Promise 一直以来的去处; 没有顶层调用时 (UI 线程每次调用才进入 Context)
      * 留到本线程的下一回合. await 回到其函数所在线程 ([home]), 与协程相同 (docs/augment/ROADMAP.md Q98), 除非该线程已结束或没有 timer.
      */
     override fun forwardTask(home: Context?, owner: Scriptable, task: Runnable): Boolean {

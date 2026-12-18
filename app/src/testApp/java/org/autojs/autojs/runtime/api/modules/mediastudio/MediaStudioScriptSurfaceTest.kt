@@ -10,11 +10,11 @@ import org.junit.Test
 /**
  * The script surface the UI thread rule of `video` / `audio` applies to (3-Slate Studio roadmap P1.3): every processing
  * method of contract version 1 (except the plugin 1.1.0 `video.ffmpeg`, board Q27) has a synchronous form, refused on the
- * UI thread, and an `Async` form, allowed there. The modules of AutoJs6 are the plugin part, so the check runs in the app
+ * UI thread, and an `Async` form, allowed there. The modules of SystemHelper are the plugin part, so the check runs in the app
  * flavor (docs/inrt-slim/ROADMAP.md P6.26); the rule itself is in `MediaStudioScriptPolicyTest`.
  *
  * zh-CN: `video` / `audio` 的 UI 线程规则适用的脚本表面 (3-Slate Studio 路线图 P1.3): 契约版本 1 的每个加工方法 (插件 1.1.0 的 `video.ffmpeg`
- * 除外, 看板 Q27) 都有同步形态 (在 UI 线程上被拒绝) 与 `Async` 形态 (可在 UI 线程上调用). AutoJs6 的模块属于插件部分, 所以检查在 app 风味中进行
+ * 除外, 看板 Q27) 都有同步形态 (在 UI 线程上被拒绝) 与 `Async` 形态 (可在 UI 线程上调用). SystemHelper 的模块属于插件部分, 所以检查在 app 风味中进行
  * (docs/inrt-slim/ROADMAP.md P6.26); 规则本身在 `MediaStudioScriptPolicyTest` 中.
  */
 class MediaStudioScriptSurfaceTest {

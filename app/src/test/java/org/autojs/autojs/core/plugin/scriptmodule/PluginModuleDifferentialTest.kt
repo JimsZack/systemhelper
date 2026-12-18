@@ -154,8 +154,8 @@ class PluginModuleDifferentialTest {
         both(
             "message(function () { require('dayjs'); })",
             when {
-                BuildConfig.isInrt -> "\"Cannot find module 'dayjs': this app was packaged without the library \\\"dayjs\\\". Package the app again with AutoJs6 (select \\\"Bundled Libraries\\\" in \\\"Libraries\\\" if the module is loaded dynamically), or install the plugin \\\"Bundled Libraries\\\" on this device.\""
-                else -> "\"Cannot find module 'dayjs': it is provided by the official plugin \\\"Bundled Libraries\\\", which is not installed. Install the plugin in AutoJs6 > Plugin center.\""
+                BuildConfig.isInrt -> "\"Cannot find module 'dayjs': this app was packaged without the library \\\"dayjs\\\". Package the app again with SystemHelper (select \\\"Bundled Libraries\\\" in \\\"Libraries\\\" if the module is loaded dynamically), or install the plugin \\\"Bundled Libraries\\\" on this device.\""
+                else -> "\"Cannot find module 'dayjs': it is provided by the official plugin \\\"Bundled Libraries\\\", which is not installed. Install the plugin in SystemHelper > Plugin center.\""
             },
         )
         same("message(function () { dayjs; })", "message(function () { require('lodash'); })")

@@ -14,15 +14,15 @@ import org.mozilla.javascript.VarScope
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
 
 /**
- * The two non-standard methods of the AutoJs6 Promise, `await()` and `wait()`, for any thenable receiver. They are the host's
- * extension of the built-in Promise of Rhino (roadmap P9.5 of Rhino-For-AutoJs6, ROADMAP.md T12), written in the words of
+ * The two non-standard methods of the SystemHelper Promise, `await()` and `wait()`, for any thenable receiver. They are the host's
+ * extension of the built-in Promise of Rhino (roadmap P9.5 of Rhino-For-SystemHelper, ROADMAP.md T12), written in the words of
  * `assets/modules/promise.js` (docs/augment/ROADMAP.md P4.2). [await] is `continuation.await(this)`: the continuation module's
  * `await` (ContinuationPrototype) suspends the coroutine of the script frame that called it, so Kotlin code may call it
  * as well, which the module's `await` did not allow (its own script frame was a new top frame; Flow `await()`, appendix
  * C Q97). [wait] waits on `runtime.loopers.newSettlementLatch()`, running the microtasks and the due callbacks of its own
  * timer meanwhile (Q26).
  *
- * zh-CN: AutoJs6 Promise 的两个非标准方法 `await()` 与 `wait()`, 接收者可以是任意 thenable. 它们是宿主对 Rhino 内建 Promise 的扩展 (Rhino-For-AutoJs6 ROADMAP P9.5, T12),
+ * zh-CN: SystemHelper Promise 的两个非标准方法 `await()` 与 `wait()`, 接收者可以是任意 thenable. 它们是宿主对 Rhino 内建 Promise 的扩展 (Rhino-For-SystemHelper ROADMAP P9.5, T12),
  * 写法同 `assets/modules/promise.js` (docs/augment/ROADMAP.md P4.2). [await] 即 `continuation.await(this)`: continuation 模块的 await (ContinuationPrototype)
  * 挂起调用它的脚本帧所在的协程, 因此 Kotlin 代码也能调用它, 而原模块的 await 不行 (它自己的脚本帧成为新的顶层帧; Flow 的 `await()`, 附录 C Q97).
  * [wait] 在 `runtime.loopers.newSettlementLatch()` 上等待, 期间运行本线程的微任务与 timer 上已到期的回调 (Q26).

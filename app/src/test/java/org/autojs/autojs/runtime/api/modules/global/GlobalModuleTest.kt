@@ -104,7 +104,7 @@ class GlobalModuleTest {
     @Test
     fun propertiesAndToString() = check(
         listOf(
-            "isAutoJs6" to "true",
+            "isSystemHelper" to "true",
             "String(globalThis)" to "\"[object global]\"",
             "toString()" to "\"[object global]\"",
             "toString(1)" to "throws TypeError",
@@ -362,7 +362,7 @@ class GlobalModuleTest {
                 "waitForActivity(null, 1)" to "throws TypeError",
                 "waitForPackage('no.such.package', 1, 0, { else: function () { return 'no'; } })" to "\"no\"",
                 "waitForPackage('no.such.package', -1)" to "throws RangeError",
-                "toastLog('AutoJs6 P3.0 global check')" to "undefined",
+                "toastLog('SystemHelper P3.0 global check')" to "undefined",
                 "toastVerbose()" to "throws TypeError",
                 "toastError('a', false, false, 1)" to "throws TypeError",
                 "setScreenMetrics(1080, 2340)" to "undefined",

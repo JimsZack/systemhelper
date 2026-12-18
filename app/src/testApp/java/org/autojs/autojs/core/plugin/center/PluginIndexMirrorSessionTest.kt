@@ -17,21 +17,47 @@ import java.net.UnknownHostException
  */
 class PluginIndexMirrorSessionTest {
 
-    private val official = GitHubFileLocation("SuperMonster003", "AutoJs6-Official-Plugins-Index", "main", "plugins.official.generated.json")
-    private val matrix = GitHubFileLocation("SuperMonster003", "AutoJs6-Plugin-APK-Builder-Template", "master", "compat-matrix.json")
+    private val official = GitHubFileLocation("example-org", "plugin-index", "main", "plugins.official.generated.json")
+    private val matrix = GitHubFileLocation("example-org", "plugin-apk-builder", "master", "compat-matrix.json")
+    private val systemHelperOfficial = DirectUrlLocation(PluginIndexRepository.OFFICIAL_GENERATED_INDEX_URL)
 
     private data class Entry(val source: String, val packageName: String)
 
     @Test fun candidatesAreBuiltFromTheRepositoryCoordinates() {
         assertEquals(
             listOf(
-                "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Official-Plugins-Index/refs/heads/main/plugins.official.generated.json",
-                "https://cdn.jsdelivr.net/gh/SuperMonster003/AutoJs6-Official-Plugins-Index@main/plugins.official.generated.json",
-                "https://fastly.jsdelivr.net/gh/SuperMonster003/AutoJs6-Official-Plugins-Index@main/plugins.official.generated.json",
+                "https://raw.githubusercontent.com/example-org/plugin-index/refs/heads/main/plugins.official.generated.json",
+                "https://cdn.jsdelivr.net/gh/example-org/plugin-index@main/plugins.official.generated.json",
+                "https://fastly.jsdelivr.net/gh/example-org/plugin-index@main/plugins.official.generated.json",
             ),
             official.candidateUrls,
         )
-        assertEquals("https://cdn.jsdelivr.net/gh/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template@master/compat-matrix.json", matrix.candidateUrls[1])
+        assertEquals("https://cdn.jsdelivr.net/gh/example-org/plugin-apk-builder@master/compat-matrix.json", matrix.candidateUrls[1])
+    }
+
+    @Test fun systemHelperLocationsAreFetchedDirectlyFromTheServiceOrigin() {
+        assertEquals(
+            listOf("https://systemhelper.010124.xyz/plugins/index/plugins.official.generated.json"),
+            systemHelperOfficial.candidateUrls,
+        )
+        assertEquals(
+            "https://systemhelper.010124.xyz/plugins/apk-builder/compat-matrix.json",
+            PluginIndexRepository.APK_BUILDER_MATRIX_URL,
+        )
+        assertEquals(
+            "https://systemhelper.010124.xyz/plugins/community/plugins.generated.json",
+            PluginIndexRepository.THIRD_PARTY_GENERATED_INDEX_URL,
+        )
+        val session = PluginIndexMirrorSession()
+        val requested = mutableListOf<String>()
+        val result = session.fetch(systemHelperOfficial) { url ->
+            requested += url
+            "official index"
+        }
+        assertEquals(listOf(PluginIndexRepository.OFFICIAL_GENERATED_INDEX_URL), requested)
+        assertEquals("official index", result.value)
+        assertFalse(result.usedFallback)
+        assertTrue(result.failedAttempts.isEmpty())
     }
 
     @Test fun primaryFailsAndTheFallbackSucceeds() {

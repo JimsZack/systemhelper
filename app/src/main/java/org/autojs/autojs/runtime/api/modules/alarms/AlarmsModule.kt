@@ -13,12 +13,12 @@ import org.autojs.autojs.runtime.api.modules.ScriptPluginBackends
  * `alarms` / `$alarms` (functions; AlarmError as a data property; sub-modules `ringtones`, `AlarmsRingtonesModule`,
  * `system`, [AlarmsSystemModule], P1.5, `timers`, `AlarmsTimersModule`, and `stopwatch`, `AlarmsStopwatchModule`, P7.3,
  * and `holidays`, `AlarmsHolidaysModule`, P8.5) of 3-Chime Alarm (roadmap P1.4; Rhino only, Q7). Every member hands its
- * arguments to an [AlarmsBackend]: `Alarms` in AutoJs6, [PackagedAppAlarms] in packaged apps (docs/inrt-slim/ROADMAP.md
+ * arguments to an [AlarmsBackend]: `Alarms` in SystemHelper, [PackagedAppAlarms] in packaged apps (docs/inrt-slim/ROADMAP.md
  * P6.26).
  *
  * zh-CN: 3-Chime Alarm 的 `alarms` / `$alarms` (函数; AlarmError 为数据属性; 子模块 `ringtones`, 见 `AlarmsRingtonesModule`, `system`, 见
  * [AlarmsSystemModule], P1.5, `timers`, 见 `AlarmsTimersModule`, 与 `stopwatch`, 见 `AlarmsStopwatchModule`, P7.3, 以及 `holidays`, 见
- * `AlarmsHolidaysModule`, P8.5) (路线图 P1.4; 仅 Rhino, Q7). 每个成员把参数交给 [AlarmsBackend]: AutoJs6 中为 `Alarms`, 打包应用中为
+ * `AlarmsHolidaysModule`, P8.5) (路线图 P1.4; 仅 Rhino, Q7). 每个成员把参数交给 [AlarmsBackend]: SystemHelper 中为 `Alarms`, 打包应用中为
  * [PackagedAppAlarms] (docs/inrt-slim/ROADMAP.md P6.26).
  */
 @ScriptModule(name = "alarms")

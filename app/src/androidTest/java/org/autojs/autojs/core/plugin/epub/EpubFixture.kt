@@ -14,7 +14,7 @@ import java.util.zip.ZipOutputStream
 object EpubFixture {
 
     const val TITLE = "Host Round Trip"
-    const val AUTHOR = "AutoJs6 host tests"
+    const val AUTHOR = "SystemHelper host tests"
     const val CHAPTER1_HREF = "OEBPS/chapter1.xhtml"
     const val CHAPTER2_HREF = "OEBPS/chapter2.xhtml"
     const val IMAGE_HREF = "OEBPS/images/dot.png"

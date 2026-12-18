@@ -188,7 +188,7 @@ class ShizukuEntriesDeviceTest {
         )
         await("Shizuku runs") { WrappedShizuku.isInstalled(context) && WrappedShizuku.isRunning() }
         openDrawer()
-        assertFalse("Shizuku has no answer for AutoJs6 yet", ShizukuPermission(context).has())
+        assertFalse("Shizuku has no answer for SystemHelper yet", ShizukuPermission(context).has())
         assertFalse("The switch is off", isSwitchOn())
         repeat(2) { time ->
             toggle()

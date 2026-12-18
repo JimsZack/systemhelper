@@ -37,11 +37,11 @@ class CompanionRestoreState(
      * Replaces the known companions with the result of one discovery: [found] maps every package whose plugin info was
      * read to its companion (null when the info describes none); the packages in [unreachable] are installed but their
      * INFO service could not be bound (a stopped package on some systems) and keep what an earlier discovery found.
-     * An unreachable package without an earlier companion stays unseen: when AutoJs6 starts while a companion is
+     * An unreachable package without an earlier companion stays unseen: when SystemHelper starts while a companion is
      * stopped, the companion is found once it runs again. Returns the companions now known.
      * zh-CN: 用一次发现的结果替换已知伴生插件: [found] 把每个读到插件信息的包映射到其伴生描述 (信息不描述伴生时为 null);
      * [unreachable] 中的包已安装, 但其 INFO 服务无法绑定 (部分系统上处于停止状态的包), 沿用此前发现的结果.
-     * 此前没有伴生描述的无法绑定的包保持未知: AutoJs6 启动时伴生插件处于停止状态的, 待其再次运行后即可被发现. 返回当前已知的伴生插件.
+     * 此前没有伴生描述的无法绑定的包保持未知: SystemHelper 启动时伴生插件处于停止状态的, 待其再次运行后即可被发现. 返回当前已知的伴生插件.
      */
     @Synchronized
     fun update(found: Map<String, AccessibilityCompanionPolicy.Companion?>, unreachable: Collection<String>): List<AccessibilityCompanionPolicy.Companion> {

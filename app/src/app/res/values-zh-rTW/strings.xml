@@ -50,7 +50,9 @@
     <string name="content_plugin_package_cache_clear">刪除外掛中心保留的安裝包 (%1$s)? 需要時會重新下載.</string>
     <string name="content_way_of_output_for_recorded_script">選擇一個已錄製指令碼的輸出方式</string>
     <string name="current_available_abi_options">當前可用的 \"abi\" 選項</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper 是 Android 平臺支援無障礙服務的 JavaScript 自動化工具, 克隆 (clone) 自 \"hyb1996/Auto.js\" 且保持開源.\n\n本專案已停止維護, 原始碼與歷史討論可在專案的 GitHub 倉庫查閱.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper 是 Android 平台的開源 JavaScript 自動化工具, 提供基於無障礙服務的自動化, 腳本編輯與打包, 以及外掛生態.
+
+更多資訊請造訪 https://systemhelper.010124.xyz.</string>
     <string name="description_about_app_tips_preference">1. 在 \"關於應用與開發者\" 頁面長按應用圖示可跳轉至 SystemHelper 開發者選項頁面</string>
     <string name="description_accessibility_service">無障礙服務是 SystemHelper 實現自動化操作的核心能力, 用於讀取螢幕控制元件資訊並模擬 [ 點選 / 滑動 / 輸入 ] 等互動.\n\n自動化相關的大部分功能函式以及佈局分析工具等, 均需要啟用無障礙服務才能正常工作.</string>
     <string name="description_ace_action_favorites">動作收藏會記錄常用的編輯器動作, 例如執行/儲存/格式化/選單動作/長按動作及編輯器設定動作. 點選星號按鈕可開啟此清單, 點選項目可再次執行相應動作, 長按星號按鈕可重複最近一次動作, 拖曳項目可調整順序, 向右滑動可釘選或取消釘選, 向左滑動可刪除.</string>
@@ -131,7 +133,7 @@
     <string name="description_r8_compiler_explicit_preference">預設關閉. 只有 runtime.loadJarWithR8 會使用此精確元件且與主程式同簽章的 R8 provider. 此入口要求明確 keep rules, 並執行完整的 shrinking, optimization 與 obfuscation. 選擇, provider, 編譯, 產物, 快取或載入任何失敗都會保持為 R8 錯誤, 絕不降級至 D8/dx. runtime.loadJar 與 runtime.loadJarWithClasspath 的語義不變.</string>
     <string name="description_release_history_preference">檢視 SystemHelper 在 GitHub 發行版本的歷史更新記錄及重要分類的統計資料.</string>
     <string name="description_restart_strategy">重啟策略僅作用於主頁抽屜欄的重啟按鈕.\n\n快速重啟: 快速重啟應用, 如果重啟失敗或出現非預期情況, 可嘗試切換至 \"計劃重啟\".\n計劃重啟: 提前設定一個短時定時任務, 應用停止後會再次定時啟動, 以實現應用重啟.</string>
-    <string name="description_rhino_java_primitive_wrap">開關啟用 (預設): 將 Java 方法返回的 Number/Boolean/Character 包裝為 Java 物件暴露到指令碼 (String 除外). typeof 為 \"object\", species 為 \"JavaObject\", 可訪問這些物件的 Java 方法, 利於保留 Java 精確型別特徵與方法過載行為.\n\n開關禁用: 不再包裝上述型別, 直接作為 JavaScript 基元值 (number/boolean/單字元字串). typeof 為相應 JavaScript 型別, 更貼近 JavaScript 語義與生態. 但仍可透過 new 關鍵字顯式宣告一個 Java 包裝型別, 如 new java.lang.Boolean(true).\n\n參閱: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">開關啟用 (預設): 將 Java 方法返回的 Number/Boolean/Character 包裝為 Java 物件暴露到指令碼 (String 除外). typeof 為 \"object\", species 為 \"JavaObject\", 可訪問這些物件的 Java 方法, 利於保留 Java 精確型別特徵與方法過載行為.\n\n開關禁用: 不再包裝上述型別, 直接作為 JavaScript 基元值 (number/boolean/單字元字串). typeof 為相應 JavaScript 型別, 更貼近 JavaScript 語義與生態. 但仍可透過 new 關鍵字顯式宣告一個 Java 包裝型別, 如 new java.lang.Boolean(true).\n\n參閱: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">可能管理 root 權限的已安裝應用程式. 可開啟應用程式查看授權設定, 或手動新增候選應用程式.</string>
     <string name="description_root_mode_preference">如果裝置使用非常規 Root 方式或 Root 許可權檢測結果異常, 可設定 \"強制 Root 模式\" 或 \"強制非 Root 模式\".</string>
     <string name="description_root_record_out_file_type_preference">二進位制檔案: 不可編輯, 副檔名為 \"auto\"\nJavaScript 檔案: 可編輯或直接複製, 副檔名為 \"js\"</string>
@@ -285,7 +287,7 @@
     <string name="error_autojs4_project_main_missing">專案的 project.json 缺少可執行的 main 入口指令碼</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">AutoJs4 執行階段意外結束</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime 缺少權限 \"%1$s\", 請在外掛設定中授予</string>
-    <string name="error_cannot_connect_to_github">無法連線到 GitHub</string>
+    <string name="error_cannot_connect_to_update_service">無法連線到更新服務</string>
     <string name="error_cannot_find_editor_view_from_child_view">無法在子控制元件 %s 中找到 EditorView</string>
     <string name="error_check_for_update">檢查更新失敗</string>
     <string name="error_color_library_file_malformed">檔案不是有效的 JSON</string>
@@ -296,12 +298,12 @@
     <string name="error_color_library_too_many_items">顏色庫 \"%1$s\" 的顏色或組超過 %2$d 個</string>
     <string name="error_conditions_not_met_for_record">指令碼錄製需至少滿足以下條件之一:\n- Root 許可權\n- Shizuku 許可權</string>
     <string name="error_connection_failed_with_host">連線至 \"%1$s\" 失敗.</string>
-    <string name="error_corresponding_github_release_may_not_published">對應的 GitHub 發行版可能還未釋出</string>
+    <string name="error_corresponding_release_may_not_published">對應的發行版可能還未釋出</string>
     <string name="error_document_preview_file_too_large">檔案超出預覽限制 (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">檔案編碼驗證尚未完成. 儲存前請開啟檔案編碼並使用重新載入或轉換.</string>
     <string name="error_editor_engine_not_responding">編輯器引擎未回應, 已取消本次儲存或執行, 請重試</string>
     <string name="error_empty_broadcast_selection">需至少選擇一個廣播事件</string>
-    <string name="error_empty_github_release_assets">無可供下載的 GitHub 發行版資源</string>
+    <string name="error_empty_release_assets">無可供下載的發行版資源</string>
     <string name="error_explorer_action_archive_busy">另一項壓縮檔作業尚未結束. 請稍後再試.</string>
     <string name="error_explorer_action_archive_changed">壓縮檔已被修改, 移動或刪除. 請重新開啟.</string>
     <string name="error_explorer_action_archive_connection_lost">與壓縮檔外掛的連線已中斷. 請重新開啟壓縮檔.</string>
@@ -347,12 +349,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">由於無效來源位元組已被取代, 儲存已被阻止. 請開啟檔案編碼並明確使用重新載入或轉換.</string>
     <string name="error_file_state_unknown_reload_required">原始檔案狀態未知. 請先重新載入檔案再繼續.</string>
     <string name="error_gallery_plugin_unavailable">3-Maple Image 外掛不可用. 請在外掛中心安裝, 啟用或更新後再試一次.</string>
-    <string name="error_get_github_latest_release">無法獲取最新的 GitHub 發行版</string>
+    <string name="error_get_latest_release">無法獲取更新服務的最新發行版</string>
     <string name="error_illegal_url_argument" formatted="false">URL 需以協議標識開頭 (如 \"https://\" 等)</string>
     <string name="error_input_fields_check_failed">輸入欄位檢查未透過</string>
     <string name="error_installer_plugin_required_for_package_format">%1$s 格式的安裝套件只能由 %2$s 外掛安裝. 請在外掛中心安裝或啟用該外掛.</string>
     <string name="error_invalid_color">無效的顏色</string>
-    <string name="error_invalid_github_repo">無效的 GitHub 倉庫: %s</string>
+    <string name="error_invalid_update_repository">無效的更新倉庫: %s</string>
     <string name="error_invalid_ip_address">無效的 IP 地址</string>
     <string name="error_invalid_number_input">請輸入 0 或更大的整數</string>
     <string name="error_invalid_path">無效的路徑: %1$s</string>
@@ -804,7 +806,7 @@
     <string name="summary_plugin_settings_page_terminal">文字大小, 終端機配色與字型, Node.js 整合, 指令完成通知</string>
     <string name="summary_plugin_settings_page_three_stove_agent">新任務預設, 操作權限, 工具群組, 執行上限, 語音輸入, 懸浮球, 提醒</string>
     <string name="summary_plugin_show_official_plugins">展示官方倉庫中的可線上安裝外掛</string>
-    <string name="summary_plugin_show_third_party_plugins">展示 Auto.js-SDK-Plugins-Garage 中收錄的可線上安裝外掛</string>
+    <string name="summary_plugin_show_third_party_plugins">展示 SystemHelper 外掛目錄 中收錄的可線上安裝外掛</string>
     <string name="summary_plugin_variant_priority_manage">當同一外掛引擎存在多個變體時, 可透過調整變體優先順序按順序使用可用外掛</string>
     <string name="summary_plugin_visibility_hidden">此外掛已從外掛中心列表隱藏</string>
     <string name="summary_pre_execute_script">在指令碼檔案之前執行</string>

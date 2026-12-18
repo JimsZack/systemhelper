@@ -38,7 +38,7 @@ class NodeAccessibilityRealDeviceSmokeInstrumentationTest {
             accessibilitySmokeEnabled(),
         )
         assumeTrue(
-            "Enable the AutoJs6 Node accessibility service on the Sony test device before running this optional smoke.",
+            "Enable the SystemHelper Node accessibility service on the Sony test device before running this optional smoke.",
             AutoJsAccessibilityService.waitForOperational(3_000L),
         )
 

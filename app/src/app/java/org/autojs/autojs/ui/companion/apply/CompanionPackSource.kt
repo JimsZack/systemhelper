@@ -12,11 +12,11 @@ import java.io.InputStream
 
 /**
  * Where a companion pack is read from (docs/companion/ROADMAP.md P3.1, T3): a document `Uri` (the system page "open
- * document", "Open with AutoJs6") or a file (the scan of the setup wizards, a `file:` Uri). Every [open] gives a new
+ * document", "Open with SystemHelper") or a file (the scan of the setup wizards, a `file:` Uri). Every [open] gives a new
  * stream from the first byte, so [reader] can make its passes; a source that cannot be opened throws an
  * [IOException], which the reader reports as `IO_ERROR`. [toText] / [fromText] keep it with the state of a page.
  *
- * zh-CN: 伴生包的读取来源 (ROADMAP P3.1, T3): 文档 `Uri` (系统 "打开文档" 页面, "用 AutoJs6 打开") 或文件 (设置向导的扫描, `file:` Uri).
+ * zh-CN: 伴生包的读取来源 (ROADMAP P3.1, T3): 文档 `Uri` (系统 "打开文档" 页面, "用 SystemHelper 打开") 或文件 (设置向导的扫描, `file:` Uri).
  * 每次 [open] 都从第一个字节开始给出新的流, 因此 [reader] 可以多遍读取; 无法打开的来源抛出 [IOException], 读取器报告为 `IO_ERROR`.
  * [toText] / [fromText] 用于把来源保存在页面状态中.
  */

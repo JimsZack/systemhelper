@@ -37,7 +37,7 @@ class GitHubReleaseClientTest {
 
     private fun client(canned: Canned, token: String? = null) = GitHubReleaseClient(
         client = OkHttpClient.Builder().addInterceptor(canned).build(),
-        userAgent = "AutoJs6/6.8.0 (UpdateChecker)",
+        userAgent = "SystemHelper/6.8.0 (UpdateChecker)",
         token = token,
     )
 
@@ -49,7 +49,7 @@ class GitHubReleaseClientTest {
         val withToken = client(Canned(emptyMap()), token = "ghp_secret").buildRequest("https://api.github.com/x")
         assertEquals("application/vnd.github+json", withToken.header("Accept"))
         assertEquals("2022-11-28", withToken.header("X-GitHub-Api-Version"))
-        assertEquals("AutoJs6/6.8.0 (UpdateChecker)", withToken.header("User-Agent"))
+        assertEquals("SystemHelper/6.8.0 (UpdateChecker)", withToken.header("User-Agent"))
         assertEquals("Bearer ghp_secret", withToken.header("Authorization"))
         assertEquals("GET", withToken.method)
 
@@ -59,12 +59,12 @@ class GitHubReleaseClientTest {
 
     @Test
     fun `fetches and parses the latest release with a single request`() {
-        val canned = Canned(mapOf("/repos/SuperMonster003/AutoJs6/releases/latest" to (200 to fixture())))
-        val release = client(canned).getLatestRelease("SuperMonster003", "AutoJs6")
+        val canned = Canned(mapOf("/repos/example/systemhelper/releases/latest" to (200 to fixture())))
+        val release = client(canned).getLatestRelease("example", "systemhelper")
         assertEquals("v6.7.0", release.tagName)
         assertEquals(6, release.assets.size)
         assertEquals(1, canned.requests.size)
-        assertEquals("https://api.github.com/repos/SuperMonster003/AutoJs6/releases/latest", canned.requests[0].url.toString())
+        assertEquals("https://api.github.com/repos/example/systemhelper/releases/latest", canned.requests[0].url.toString())
     }
 
     @Test

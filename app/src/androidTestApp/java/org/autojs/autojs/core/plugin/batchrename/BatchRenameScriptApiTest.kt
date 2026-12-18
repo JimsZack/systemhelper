@@ -187,9 +187,9 @@ class BatchRenameScriptApiTest {
     /**
      * Presets from a script (plugin roadmap P6.2): import a document object and its JSON text, list the presets, plan
      * with a preset plus an override, and the error codes of an unknown preset and a foreign document. The test leaves
-     * the preset "AutoJs6 test preset" in the plugin, since scripts cannot delete presets.
+     * the preset "SystemHelper test preset" in the plugin, since scripts cannot delete presets.
      * zh-CN: 脚本中的预设 (插件路线图 P6.2): 导入文档对象及其 JSON 文本, 列出预设, 用预设加覆盖选项生成方案, 以及未知预设与非预设文档的
-     * 错误码. 脚本无法删除预设, 因此测试会在插件中留下预设 "AutoJs6 test preset".
+     * 错误码. 脚本无法删除预设, 因此测试会在插件中留下预设 "SystemHelper test preset".
      */
     @Test
     fun scriptsImportListAndPlanWithPresets() {
@@ -199,7 +199,7 @@ class BatchRenameScriptApiTest {
         val result = runScript(
             """
             var result = {};
-            var name = "AutoJs6 test preset";
+            var name = "SystemHelper test preset";
             var doc = { format: "autojs6-batch-rename-presets", version: 1, presets: [{ name: name, options: { search: "IMG_", replace: "Pic_", target: "name" } }] };
             result.imported = files.batchRename.importPresets(doc, { onConflict: "overwrite" }).imported;
             result.skipped = files.batchRename.importPresets(JSON.stringify(doc)).skipped;
@@ -222,15 +222,15 @@ class BatchRenameScriptApiTest {
             });
             """,
         )
-        assertEquals("""["AutoJs6 test preset"]""", result.getJSONArray("imported").toString())
-        assertEquals("""["AutoJs6 test preset"]""", result.getJSONArray("skipped").toString())
+        assertEquals("""["SystemHelper test preset"]""", result.getJSONArray("imported").toString())
+        assertEquals("""["SystemHelper test preset"]""", result.getJSONArray("skipped").toString())
         assertEquals("""["IMG_","Pic_","name","fail"]""", result.getJSONArray("listed").toString())
         assertEquals("Shot_1.jpg", result.getString("newName"))
         assertEquals("""["IMG_","Shot_","name",true]""", result.getJSONArray("planOptions").toString())
         assertEquals(BatchRenameScriptCodes.INVALID_OPTIONS, result.getString("missingCode"))
         assertEquals(BatchRenameScriptCodes.INVALID_OPTIONS, result.getString("foreignCode"))
         assertFalse(result.optString("asyncError"), result.has("asyncError"))
-        assertEquals("""["AutoJs6 test preset"]""", result.getJSONArray("asyncSkipped").toString())
+        assertEquals("""["SystemHelper test preset"]""", result.getJSONArray("asyncSkipped").toString())
         assertTrue(result.getBoolean("asyncListed"))
     }
 

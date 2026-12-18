@@ -13,7 +13,7 @@ import java.nio.ByteBuffer;
 import java.util.concurrent.atomic.AtomicLong;
 
 /**
- * A {@link org.opencv.core.Mat} whose lifecycle is owned by AutoJs6.
+ * A {@link org.opencv.core.Mat} whose lifecycle is owned by SystemHelper.
  * <p>
  * Invariant: every instance owns its own native {@code cv::Mat} header, it never shares the header
  * with another Java object. Data buffers may still be shared through OpenCV's reference counting,
@@ -23,7 +23,7 @@ import java.util.concurrent.atomic.AtomicLong;
  * <p>
  * zh-CN:
  * <p>
- * 由 AutoJs6 管理生命周期的 {@link org.opencv.core.Mat}.
+ * 由 SystemHelper 管理生命周期的 {@link org.opencv.core.Mat}.
  * 不变式: 每个实例都拥有独立的原生 {@code cv::Mat} 头部, 绝不与其他 Java 对象共享同一个头部
  * (数据缓冲区仍可通过 OpenCV 引用计数共享, {@link #from(org.opencv.core.Mat)} 正是基于此).
  * 因此 {@link #finalize()} 可以在对象不可达时安全删除头部, 避免脚本忘记 release 时原生内存永久泄漏.

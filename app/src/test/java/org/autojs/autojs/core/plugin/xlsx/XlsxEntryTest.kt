@@ -6,10 +6,10 @@ import org.junit.Assert.assertNotEquals
 import org.junit.Test
 
 /**
- * Entry selection of the XLSX host (3-Tally Sheet roadmap Q20 (b), D60): only AutoJs6 holding the signature permission binds
- * the signed entry; a packaged app, and AutoJs6 without the permission, bind the packaged entry with its own service action,
+ * Entry selection of the XLSX host (3-Tally Sheet roadmap Q20 (b), D60): only SystemHelper holding the signature permission binds
+ * the signed entry; a packaged app, and SystemHelper without the permission, bind the packaged entry with its own service action,
  * permission and viewer action.
- * zh-CN: XLSX 宿主的入口选择 (3-Tally Sheet 路线图 Q20 (b), D60): 只有持有签名权限的 AutoJs6 绑定签名入口; 打包应用, 以及没有该权限的 AutoJs6, 绑定
+ * zh-CN: XLSX 宿主的入口选择 (3-Tally Sheet 路线图 Q20 (b), D60): 只有持有签名权限的 SystemHelper 绑定签名入口; 打包应用, 以及没有该权限的 SystemHelper, 绑定
  * 打包入口, 使用其自己的服务 action, 权限与查看器 action.
  */
 class XlsxEntryTest {

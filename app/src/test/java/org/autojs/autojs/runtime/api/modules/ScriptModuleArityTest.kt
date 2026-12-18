@@ -281,13 +281,13 @@ class ScriptModuleArityTest {
         }
 
         /**
-         * The AutoJs6 backend of [receiver] when the module takes it from `ScriptPluginBackends` (`alarms`, `video`, `audio`,
+         * The SystemHelper backend of [receiver] when the module takes it from `ScriptPluginBackends` (`alarms`, `video`, `audio`,
          * `files.batchRename`, `ai.agent`; docs/inrt-slim/ROADMAP.md P6.26): the class `HostScriptPluginBackends` of the app
          * flavor gives. Its checks are the declared counts in both flavors; in packaged apps the members that need the
          * plugin throw `PACKAGED_APP_UNAVAILABLE` whatever the arguments.
          *
          * zh-CN: 模块从 `ScriptPluginBackends` 取后端时 (`alarms`, `video`, `audio`, `files.batchRename`, `ai.agent`; docs/inrt-slim/ROADMAP.md
-         * P6.26), [receiver] 在 AutoJs6 中的后端: app 风味的 `HostScriptPluginBackends` 给出的类. 两个风味都以它的检查为声明的个数; 打包应用中需要插件的
+         * P6.26), [receiver] 在 SystemHelper 中的后端: app 风味的 `HostScriptPluginBackends` 给出的类. 两个风味都以它的检查为声明的个数; 打包应用中需要插件的
          * 成员不论参数如何都抛出 `PACKAGED_APP_UNAVAILABLE`.
          */
         private fun pluginBackend(source: String, receiver: String): File? {

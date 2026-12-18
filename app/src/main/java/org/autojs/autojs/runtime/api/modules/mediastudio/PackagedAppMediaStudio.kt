@@ -7,26 +7,26 @@ import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
 /**
  * The failures of the `video` / `audio` members of a packaged app that need the 3-Slate Studio plugin
  * (docs/inrt-slim/ROADMAP.md P6.26, D55, Q221): `MediaStudioError` with the code `PACKAGED_APP_UNAVAILABLE` and the text
- * "only available in AutoJs6" (P6.10), whether or not the plugin is installed. [MediaStudioJsErrors] keeps the code, since
+ * "only available in SystemHelper" (P6.10), whether or not the plugin is installed. [MediaStudioJsErrors] keeps the code, since
  * the error is built here as it is, not normalized by [MediaStudioErrorMapper] (which knows the plugin codes only).
  *
  * zh-CN: 打包应用中需要 3-Slate Studio 插件的 `video` / `audio` 成员的失败 (docs/inrt-slim/ROADMAP.md P6.26, D55, Q221): 错误码为
- * `PACKAGED_APP_UNAVAILABLE`, 文字为 "只在 AutoJs6 中可用" (P6.10) 的 `MediaStudioError`, 与插件是否安装无关. [MediaStudioJsErrors] 保留这个
+ * `PACKAGED_APP_UNAVAILABLE`, 文字为 "只在 SystemHelper 中可用" (P6.10) 的 `MediaStudioError`, 与插件是否安装无关. [MediaStudioJsErrors] 保留这个
  * 错误码, 因为错误在这里原样构造, 不经 [MediaStudioErrorMapper] 归一 (它只认插件的错误码).
  */
 internal object PackagedAppMediaStudio {
 
-    /** The failure of [member], e.g. `video.trim: only available in AutoJs6, not in packaged applications.`. zh-CN: [member] 的失败. */
+    /** The failure of [member], e.g. `video.trim: only available in SystemHelper, not in packaged applications.`. zh-CN: [member] 的失败. */
     fun failure(member: String): MediaStudioPluginException = PackagedAppUnavailable.coded(member) { code, message -> MediaStudioPluginException(MediaStudioError(code, message)) }
 }
 
 /**
  * The `video` members of a packaged app (docs/inrt-slim/ROADMAP.md P6.26, D55, Q221). `record` runs the host's screen
- * recording kernel as in AutoJs6; `isAvailable()` is false and `cancelAll()` cancels nothing (0), since no processing task
+ * recording kernel as in SystemHelper; `isAvailable()` is false and `cancelAll()` cancels nothing (0), since no processing task
  * can start; `version`, `tasks` and the processing methods throw `MediaStudioError` with the code `PACKAGED_APP_UNAVAILABLE`,
  * and their `Async` forms return a Promise rejected with it.
  *
- * zh-CN: 打包应用的 `video` 成员 (docs/inrt-slim/ROADMAP.md P6.26, D55, Q221). `record` 与 AutoJs6 中一样运行宿主的录屏内核; `isAvailable()` 为
+ * zh-CN: 打包应用的 `video` 成员 (docs/inrt-slim/ROADMAP.md P6.26, D55, Q221). `record` 与 SystemHelper 中一样运行宿主的录屏内核; `isAvailable()` 为
  * false, `cancelAll()` 什么也不取消 (0), 因为加工任务无法开始; `version`, `tasks` 与加工方法抛出错误码为 `PACKAGED_APP_UNAVAILABLE` 的
  * `MediaStudioError`, 其 `Async` 形态返回以它拒绝的 Promise.
  */

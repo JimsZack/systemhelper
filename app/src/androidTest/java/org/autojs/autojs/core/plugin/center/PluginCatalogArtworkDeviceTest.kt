@@ -30,7 +30,7 @@ class PluginCatalogArtworkDeviceTest {
                 assertNotEquals(packageName, 0, id)
                 val local = themed.resources.openRawResource(id).use { BitmapFactory.decodeStream(it) }
                 val path = manifest.getJSONObject(packageName).getJSONObject(mode).getString("path")
-                val connection = URL("https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Official-Plugins-Index/main/$path")
+                val connection = URL("https://systemhelper.010124.xyz/plugins/index/$path")
                     .openConnection() as HttpURLConnection
                 connection.connectTimeout = 15_000
                 connection.readTimeout = 15_000

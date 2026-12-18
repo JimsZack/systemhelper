@@ -11,23 +11,23 @@ class A11ySettingsGuideMessageTest {
 
     @Test
     fun packagedAppIsNamedByItsOwnLabel() {
-        assertEquals("Please choose F680P16Auto", A11ySettingsGuideMessage.of("Please choose", "F680P16Auto", "AutoJs6"))
+        assertEquals("Please choose F680P16Auto", A11ySettingsGuideMessage.of("Please choose", "F680P16Auto", "SystemHelper"))
     }
 
     @Test
     fun hostKeepsItsName() {
-        assertEquals("请选择 AutoJs6", A11ySettingsGuideMessage.of("请选择", "AutoJs6", "AutoJs6"))
+        assertEquals("请选择 SystemHelper", A11ySettingsGuideMessage.of("请选择", "SystemHelper", "SystemHelper"))
     }
 
     @Test
     fun missingOrBlankLabelFallsBackToAppName() {
-        assertEquals("请选择 AutoJs6", A11ySettingsGuideMessage.of("请选择", null, "AutoJs6"))
-        assertEquals("请选择 AutoJs6", A11ySettingsGuideMessage.of("请选择", "  ", "AutoJs6"))
+        assertEquals("请选择 SystemHelper", A11ySettingsGuideMessage.of("请选择", null, "SystemHelper"))
+        assertEquals("请选择 SystemHelper", A11ySettingsGuideMessage.of("请选择", "  ", "SystemHelper"))
     }
 
     @Test
     fun labelIsTrimmed() {
-        assertEquals("Please choose My App", A11ySettingsGuideMessage.of("Please choose", " My App ", "AutoJs6"))
+        assertEquals("Please choose My App", A11ySettingsGuideMessage.of("Please choose", " My App ", "SystemHelper"))
     }
 
 }

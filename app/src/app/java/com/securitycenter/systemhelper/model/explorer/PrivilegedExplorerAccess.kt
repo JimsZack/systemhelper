@@ -76,7 +76,7 @@ object PrivilegedExplorerAccess {
     private fun readShizuku(path: String, allowReconnect: Boolean = true): PrivilegedExplorerListing {
         if (Thread.currentThread().isInterrupted) throw InterruptedException("Directory request cancelled")
         if (!WrappedShizuku.hasPermission()) {
-            throw PrivilegedExplorerAccessException(PrivilegedExplorerAccessException.Reason.PERMISSION_DENIED, "Grant AutoJs6 access in Shizuku before browsing this directory")
+            throw PrivilegedExplorerAccessException(PrivilegedExplorerAccessException.Reason.PERMISSION_DENIED, "Grant SystemHelper access in Shizuku before browsing this directory")
         }
         val service = WrappedShizuku.getServiceOrNull() ?: throw PrivilegedExplorerAccessException(
             PrivilegedExplorerAccessException.Reason.SERVICE_UNAVAILABLE, "Shizuku user service is unavailable",
@@ -92,7 +92,7 @@ object PrivilegedExplorerAccess {
             do {
                 if (Thread.currentThread().isInterrupted) throw InterruptedException("Directory request cancelled")
                 val response = service.listExplorerDirectory(path, token, offset)
-                    ?: throw invalidResponse("Missing directory response; restart the Shizuku user service after updating AutoJs6")
+                    ?: throw invalidResponse("Missing directory response; restart the Shizuku user service after updating SystemHelper")
                 receivedChars += response.length
                 if (response.length > PrivilegedExplorerProtocol.MAX_PAGE_CHARS + 16 * 1024 || receivedChars > PrivilegedExplorerProtocol.MAX_OUTPUT_BYTES) {
                     throw PrivilegedExplorerAccessException(PrivilegedExplorerAccessException.Reason.TOO_LARGE, "Shizuku directory response exceeds the safe output limit")

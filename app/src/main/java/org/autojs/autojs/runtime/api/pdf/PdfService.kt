@@ -381,9 +381,9 @@ class PdfService(
         return try {
             ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)
         } catch (e: FileNotFoundException) {
-            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "AutoJs6 cannot read '${file.path}'; check its storage access (${e.message.orEmpty()})", e)
+            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "SystemHelper cannot read '${file.path}'; check its storage access (${e.message.orEmpty()})", e)
         } catch (e: SecurityException) {
-            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "AutoJs6 cannot read '${file.path}'; check its storage access (${e.message.orEmpty()})", e)
+            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "SystemHelper cannot read '${file.path}'; check its storage access (${e.message.orEmpty()})", e)
         }
     }
 

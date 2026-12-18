@@ -5,7 +5,7 @@ import org.autojs.autojs.core.pref.SettingsJson
 
 /**
  * `pack.json` of a companion pack (docs/companion/pack-format-v1.md section 3, ROADMAP T2): the format and its version,
- * the creation time and name, the AutoJs6 that exported it (and its package when embedded), the device, the plugins
+ * the creation time and name, the SystemHelper that exported it (and its package when embedded), the device, the plugins
  * (each with its embedded package, or none for a manifest-only plugin, D3), the embedded settings archive, the
  * permission profile (D14) and the files (D13).
  *
@@ -15,7 +15,7 @@ import org.autojs.autojs.core.pref.SettingsJson
  * ([Reason.INVALID_MANIFEST], or [Reason.TOO_LARGE] for sizes beyond the limits). [toText] writes the text byte for
  * byte as the example of the format document.
  *
- * zh-CN: 伴生包的 `pack.json` (pack-format-v1.md 第 3 节, ROADMAP T2): 格式与版本, 创建时间与名称, 导出它的 AutoJs6 (内嵌时含其安装包),
+ * zh-CN: 伴生包的 `pack.json` (pack-format-v1.md 第 3 节, ROADMAP T2): 格式与版本, 创建时间与名称, 导出它的 SystemHelper (内嵌时含其安装包),
  * 设备, 插件 (各自的内嵌安装包, 仅清单的插件没有, D3), 内嵌设置归档, 权限配置 (D14) 与文件 (D13). 经 [SettingsJson] 读写 (拒绝重复键,
  * 非有限数与语法错误, T2). 在格式允许扩展处宽松读取: 忽略未知字段, 接受高于 [CompanionPack.FORMAT_VERSION] 的 [formatVersion] 并给出
  * [Warning.NEWER_FORMAT]; 应用所依赖的内容都要校验 (`INVALID_MANIFEST`, 超过大小上限时为 `TOO_LARGE`). [toText] 写出的文本与格式文档的
@@ -37,9 +37,9 @@ data class CompanionPackManifest @JvmOverloads constructor(
     data class Blob(val file: String, val sha256: String, val sizeBytes: Long)
 
     /**
-     * The AutoJs6 that exported the pack: [abis] and [signerSha256] describe its package, [apk] is that package when
+     * The SystemHelper that exported the pack: [abis] and [signerSha256] describe its package, [apk] is that package when
      * embedded (T18).
-     * zh-CN: 导出本包的 AutoJs6: [abis] 与 [signerSha256] 描述其安装包, 内嵌时 [apk] 为该安装包 (T18).
+     * zh-CN: 导出本包的 SystemHelper: [abis] 与 [signerSha256] 描述其安装包, 内嵌时 [apk] 为该安装包 (T18).
      */
     data class Host @JvmOverloads constructor(
         val packageName: String,
@@ -56,10 +56,10 @@ data class CompanionPackManifest @JvmOverloads constructor(
     /**
      * A plugin: an official one (D4), with its [apk] when embedded or none for a manifest-only plugin (D3). [abis] are
      * those of the package of the export device (empty: no native code), [minSdk] and [requiresHostVersion] (an
-     * AutoJs6 versionCode) its requirements when known; [signerSha256] is shown and warns early, the decision is
+     * SystemHelper versionCode) its requirements when known; [signerSha256] is shown and warns early, the decision is
      * taken on the package itself (T6).
      * zh-CN: 一个插件: 官方插件 (D4), 内嵌时 [apk] 为其安装包, 仅清单的插件没有 (D3). [abis] 为导出设备上该安装包的 ABI (空: 没有原生代码),
-     * [minSdk] 与 [requiresHostVersion] (AutoJs6 的 versionCode) 为已知的要求; [signerSha256] 用于显示与提前提示, 判定以安装包本身为准 (T6).
+     * [minSdk] 与 [requiresHostVersion] (SystemHelper 的 versionCode) 为已知的要求; [signerSha256] 用于显示与提前提示, 判定以安装包本身为准 (T6).
      */
     data class Plugin @JvmOverloads constructor(
         val packageName: String,
@@ -115,7 +115,7 @@ data class CompanionPackManifest @JvmOverloads constructor(
         /** [formatVersion] is above [CompanionPack.FORMAT_VERSION]: fields of the newer format are ignored. */
         NEWER_FORMAT,
 
-        /** The pack was exported by another AutoJs6 package (an `inrt` build, another application id). */
+        /** The pack was exported by another SystemHelper package (an `inrt` build, another application id). */
         OTHER_HOST_PACKAGE,
     }
 
@@ -131,9 +131,9 @@ data class CompanionPackManifest @JvmOverloads constructor(
     }
 
     /**
-     * The entries besides `pack.json` in the order of T1: the settings archive, the AutoJs6 package, the plugin
+     * The entries besides `pack.json` in the order of T1: the settings archive, the SystemHelper package, the plugin
      * packages in the order of [plugins], the files in the order of [files].
-     * zh-CN: `pack.json` 以外的条目, 按 T1 的顺序: 设置归档, AutoJs6 安装包, 按 [plugins] 顺序的插件安装包, 按 [files] 顺序的文件.
+     * zh-CN: `pack.json` 以外的条目, 按 T1 的顺序: 设置归档, SystemHelper 安装包, 按 [plugins] 顺序的插件安装包, 按 [files] 顺序的文件.
      */
     val listed: List<Listed>
         get() = buildList {

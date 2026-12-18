@@ -48,7 +48,7 @@ class HangReportFormatterTest {
         )
         val text = HangReportFormatter.format(snapshot(others + main, scripts = listOf(ScriptInfo(3, "hang.js (/sdcard/hang.js)")), lastLog = 1_762_899_998_000L))
         val lines = text.lines()
-        assertEquals("AutoJs6 hang report", lines[0])
+        assertEquals("SystemHelper hang report", lines[0])
         assertTrue(text.contains("time: 2025-11-11 22:26:40.000 +0000"))
         assertTrue(text.contains("main thread blocked: 10.0 s (report after 10.0 s, automatic restart after 1m 0s)"))
         assertTrue(text.contains("pid: 4321, process uptime: 1h 2m 3s"))

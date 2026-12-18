@@ -145,8 +145,8 @@ object AndroidSettingsAutoBackup {
 
     /**
      * Tells a failed periodic or change backup on the channel of the foreground service, the one channel of the app for
-     * its own notices; the notification opens "Manage AutoJs6 settings".
-     * zh-CN: 在前台服务的通知渠道 (应用自身提示所用的唯一渠道) 告知周期备份或变更后备份失败; 点按通知打开 "管理 AutoJs6 设置".
+     * its own notices; the notification opens "Manage SystemHelper settings".
+     * zh-CN: 在前台服务的通知渠道 (应用自身提示所用的唯一渠道) 告知周期备份或变更后备份失败; 点按通知打开 "管理 SystemHelper 设置".
      */
     private fun notifyFailure(context: Context, outcome: Outcome.Failed) {
         Log.w(TAG, "Automatic backup failed: ${outcome.error}")

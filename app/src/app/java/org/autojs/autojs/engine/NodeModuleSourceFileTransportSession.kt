@@ -50,12 +50,12 @@ internal class NodeModuleSourceFileTransportSession(
     private val lastFailure = java.util.concurrent.atomic.AtomicReference("")
     private val activeSourceDescriptors = ConcurrentHashMap.newKeySet<ParcelFileDescriptor>()
     private val sourceDeadlineExecutor = Executors.newSingleThreadScheduledExecutor { runnable ->
-        Thread(runnable, "AutoJs6NodeModuleSourceDeadline-${safeName(executionId)}").apply {
+        Thread(runnable, "SystemHelperNodeModuleSourceDeadline-${safeName(executionId)}").apply {
             isDaemon = true
         }
     }
     private val normalizedTimeoutMs = timeoutMs.coerceIn(MIN_TIMEOUT_MS, MAX_TIMEOUT_MS)
-    private val thread = Thread(::loop, "AutoJs6NodeModuleSource-${safeName(executionId)}").apply {
+    private val thread = Thread(::loop, "SystemHelperNodeModuleSource-${safeName(executionId)}").apply {
         isDaemon = true
     }
 
@@ -88,7 +88,7 @@ internal class NodeModuleSourceFileTransportSession(
         running.set(false)
         Thread(
             { runCatching { provider.cancel("Node.js module-source transport stopped.") } },
-            "AutoJs6NodeModuleCancel-${safeName(executionId)}",
+            "SystemHelperNodeModuleCancel-${safeName(executionId)}",
         ).apply {
             isDaemon = true
             start()
@@ -347,7 +347,7 @@ internal class NodeModuleSourceFileTransportSession(
             }
             response
         }
-        Thread(task, "AutoJs6NodeModuleBinder-${safeName(requestId)}").apply {
+        Thread(task, "SystemHelperNodeModuleBinder-${safeName(requestId)}").apply {
             isDaemon = true
             start()
         }
@@ -363,7 +363,7 @@ internal class NodeModuleSourceFileTransportSession(
                         provider.cancel("Module-source provider request timed out: $requestId")
                     }
                 },
-                "AutoJs6NodeModuleCancel-${safeName(requestId)}",
+                "SystemHelperNodeModuleCancel-${safeName(requestId)}",
             ).apply {
                 isDaemon = true
                 start()
@@ -377,7 +377,7 @@ internal class NodeModuleSourceFileTransportSession(
             task.cancel(true)
             Thread(
                 { runCatching { provider.cancel("Module-source provider transport was interrupted.") } },
-                "AutoJs6NodeModuleCancel-${safeName(requestId)}",
+                "SystemHelperNodeModuleCancel-${safeName(requestId)}",
             ).apply {
                 isDaemon = true
                 start()

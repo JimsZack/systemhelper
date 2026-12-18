@@ -97,7 +97,7 @@ class MediaStudioErrorMapperTest {
         assertEquals("slate-concat-20261106-010203.mp4", MediaStudioOutputPaths.defaultFileName(null, "concat", "mp4", at, utc))
         assertThrows(IllegalArgumentException::class.java) { MediaStudioOutputPaths.defaultFileName(null, "trim", "", at, utc) }
         assertEquals("/s/Music/3-Slate Studio", MediaStudioOutputPaths.defaultDirectory("/s/", audio = true))
-        assertEquals("/s/Movies/AutoJs6", MediaStudioOutputPaths.recordingDirectory("/s", audio = false))
+        assertEquals("/s/Movies/SystemHelper", MediaStudioOutputPaths.recordingDirectory("/s", audio = false))
         assertEquals("/d/x", MediaStudioOutputPaths.uniquePath("/d/x") { false })
         assertEquals("/d/x-2", MediaStudioOutputPaths.uniquePath("/d/x") { it == "/d/x" || it == "/d/x-1" })
         val full = assertThrows(MediaStudioPluginException::class.java) { MediaStudioOutputPaths.uniquePath("/d/x.mp4") { true } }

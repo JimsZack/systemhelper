@@ -107,7 +107,7 @@ class McpRemoteServerTest {
 
     private fun withStoppedServer(block: () -> Unit) {
         assumeFalse("Leave an existing user listener alone", service.isServerSocketConnected)
-        assumeTrue("Grant AutoJs6 local network access before the device test", LocalNetworkPermission.isGranted(context))
+        assumeTrue("Grant SystemHelper local network access before the device test", LocalNetworkPermission.isGranted(context))
         val normallyClosed = service.isServerSocketNormallyClosed
         try { block() } finally {
             service.disconnectJsonSocketServer()

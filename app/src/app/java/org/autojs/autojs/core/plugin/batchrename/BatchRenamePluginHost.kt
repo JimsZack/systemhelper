@@ -73,7 +73,7 @@ object BatchRenamePluginHost {
         val target = host.selectOrThrow(context, engine = BatchRenamePluginIds.ENGINE)
         val contractVersion = contractVersionOf(target.pluginInfo)
         check(BatchRenameContract.supportsContractVersion(contractVersion)) {
-            "Batch Rename plugin contract version $contractVersion is not supported by this AutoJs6 build"
+            "Batch Rename plugin contract version $contractVersion is not supported by this SystemHelper build"
         }
         host.call(context, target, retryOnRemoteException = false) { proxy ->
             checkNotNull(proxy.plan(request)) { "Batch Rename plugin returned no plan" }
@@ -173,7 +173,7 @@ object BatchRenamePluginHost {
         if (!BatchRenameContract.supportsContractVersion(contractVersion)) {
             throw BatchRenameScriptException(
                 BatchRenameScriptCodes.PLUGIN_INCOMPATIBLE,
-                "Batch Rename plugin contract version $contractVersion is not supported by this AutoJs6 build",
+                "Batch Rename plugin contract version $contractVersion is not supported by this SystemHelper build",
             )
         }
         return target

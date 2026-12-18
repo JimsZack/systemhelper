@@ -51,7 +51,7 @@ class NodeBridgeEngineDispatchService : Service() {
             startRegistered(intent, receiver, requestJson, startId)
             return START_NOT_STICKY
         }
-        thread(name = "AutoJs6NodeBridgeEngineDispatch-$startId", isDaemon = true) {
+        thread(name = "SystemHelperNodeBridgeEngineDispatch-$startId", isDaemon = true) {
             val response = runCatching {
                 handleRequest(NodeBridgeRequest.fromJson(requestJson))
             }.getOrElse { error ->
@@ -391,7 +391,7 @@ class NodeBridgeEngineDispatchService : Service() {
             ?.let { runCatching { File(it).canonicalFile }.getOrNull() }
             ?.takeIf { it.isDirectory }
             ?: throw ExecutionDenied(NodeBridgeWorkingDirectory.error(baseCwd, request.module, request.method)
-                ?: NodeBridgeError.permissionDenied("$label requires the scoped AutoJs6 working directory.", request.module, request.method))
+                ?: NodeBridgeError.permissionDenied("$label requires the scoped SystemHelper working directory.", request.module, request.method))
         val cwd = resolveScopedCwd(base.path, options.optString("cwd", "."))
             ?: deny("options.cwd must name an existing directory inside the working directory ${base.path} (a relative path without .. segments).")
         return ExecutionConfig(
@@ -572,7 +572,7 @@ class NodeBridgeEngineDispatchService : Service() {
         internal fun registeredExecutionCount(): Int = registeredExecutions.size
         private val registeredExecutor = ThreadPoolExecutor(2, 2, 0L, TimeUnit.MILLISECONDS,
             ArrayBlockingQueue(MAX_REGISTERED_DISPATCHES),
-            { Thread(it, "AutoJs6AgentRegisteredScript").apply { isDaemon = true } }, ThreadPoolExecutor.AbortPolicy())
+            { Thread(it, "SystemHelperAgentRegisteredScript").apply { isDaemon = true } }, ThreadPoolExecutor.AbortPolicy())
 
         /**
          * Dispatches a path and scalar parameters already authorized by the host's Agent catalog.

@@ -105,7 +105,7 @@ internal class NodeBridgePluginToolsBridge(
     private val destroyed = AtomicBoolean(false)
 
     fun dispatch(request: NodeBridgeRequest, callback: (NodeBridgeResponse) -> Unit) {
-        if (destroyed.get()) return callback(failure(request, NodeBridgeError.processDead("AutoJs6 plugin_tools bridge is closed.")))
+        if (destroyed.get()) return callback(failure(request, NodeBridgeError.processDead("SystemHelper plugin_tools bridge is closed.")))
         when (request.method) {
             "list" -> scope.launch { callback(list(request)) }
             "invoke" -> invoke(request, callback)
@@ -119,7 +119,7 @@ internal class NodeBridgePluginToolsBridge(
         if (!destroyed.compareAndSet(false, true)) return
         operations.values.concurrentSnapshot().forEach { operation ->
             operation.finish(
-                failure(operation.request, NodeBridgeError.processDead("AutoJs6 plugin_tools session closed while ${operation.toolName} was running.")),
+                failure(operation.request, NodeBridgeError.processDead("SystemHelper plugin_tools session closed while ${operation.toolName} was running.")),
                 cancelReason = PluginToolValues.CANCEL_REASON_HOST,
             )
         }

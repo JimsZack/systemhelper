@@ -263,10 +263,10 @@ class PdfEditArgumentsTest {
 
     @Test
     fun setInfoSetsClearsAndRefusesThePluginsKeys() {
-        val edit = PdfEditArguments.setInfo(json("""{ "title": "Guide", "keywords": null, "author": "AutoJs6" }"""), json("""{ "password": "pw" }"""))
+        val edit = PdfEditArguments.setInfo(json("""{ "title": "Guide", "keywords": null, "author": "SystemHelper" }"""), json("""{ "password": "pw" }"""))
         assertEquals(PdfOps.SET_INFO, edit.op)
         assertEquals("pw", edit.password)
-        assertEquals(json("""{ "info": { "title": "Guide", "keywords": null, "author": "AutoJs6" } }"""), payload(edit))
+        assertEquals(json("""{ "info": { "title": "Guide", "keywords": null, "author": "SystemHelper" } }"""), payload(edit))
         invalid("unknown key 'info.producer'") { PdfEditArguments.setInfo(json("""{ "producer": "x" }"""), null) }
         invalid("'info' must be an object") { PdfEditArguments.setInfo(json("\"Guide\""), null) }
         invalid("'info.title' must be a string") { PdfEditArguments.setInfo(json("""{ "title": 1 }"""), null) }

@@ -59,7 +59,7 @@ class RuntimeAndroidTasksNativeTest {
             val paint=JSONObject(ok(call(p,"android","createPaint",JSONArray().put(JSONObject().put("color",-65536).put("textSize",24)))))
             ok(call(p,"android","setPaintColor",JSONArray().put(paint.getString("id")).put(-16711936)))
             assertEquals(-16711936,JSONObject(ok(call(p,"android","getPaintInfo",JSONArray().put(paint.getString("id"))))).getInt("color"))
-            assertTrue(ok(call(p,"android","measureText",JSONArray().put(paint.getString("id")).put("AutoJs6"))).toDouble()>0)
+            assertTrue(ok(call(p,"android","measureText",JSONArray().put(paint.getString("id")).put("SystemHelper"))).toDouble()>0)
             val descriptor=JSONObject().put("states",JSONArray().put(JSONArray().put("pressed")).put(JSONArray())).put("colors",JSONArray().put(-65536).put(-16776961))
             val list=JSONObject(ok(call(p,"android","createColorStateList",JSONArray().put(descriptor))))
             assertEquals("-65536",ok(call(p,"android","getColorForState",JSONArray().put(list.getString("id")).put(JSONArray().put("pressed")))))

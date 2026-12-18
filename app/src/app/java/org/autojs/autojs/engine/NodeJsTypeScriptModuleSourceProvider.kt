@@ -558,7 +558,7 @@ internal class NodeJsTypeScriptModuleSourceProvider(
                 source.fill(0)
                 activePipeWrites -= writeDescriptor
             }
-        }, "AutoJs6TypeScriptModulePipe").apply {
+        }, "SystemHelperTypeScriptModulePipe").apply {
             isDaemon = true
             start()
         }

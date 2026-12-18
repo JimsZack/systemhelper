@@ -153,7 +153,7 @@ class McpServerPluginRoundTripTest {
             val info = McpServerPluginHost.probe(context, packageName)
             Log.i(TAG, "plugin ${info.versionName} (${info.versionCode}) capabilities: ${info.capabilities}")
 
-            val opened = controller.open(McpServerConfig(port = PORT, hostLabel = "AutoJs6 round trip"))
+            val opened = controller.open(McpServerConfig(port = PORT, hostLabel = "SystemHelper round trip"))
             Log.i(TAG, "openServer returned $opened")
             val running = withTimeout(30_000L) { controller.status.first { it.isRunning } }
             assertEquals(listOf("http://${McpServerContract.LOOPBACK_HOST}:$PORT${McpServerContract.ENDPOINT_PATH}"), running.endpoints)

@@ -31,11 +31,11 @@ import java.util.concurrent.TimeoutException
  * store executor; only JSON rows, URI strings and workspace file paths cross the bridge. Filters are
  * structured JSON compiled into parameterised selections, so scripts never submit raw SQL. Android's
  * own rules apply: on Android 10+ scripts read what the granted media permissions allow and may only
- * modify items AutoJs6 created; below Android 10 the storage permissions gate reads and writes.
+ * modify items SystemHelper created; below Android 10 the storage permissions gate reads and writes.
  */
 internal class NodeMediaStore(private val context: Context, private val resolveFile: (String) -> File?) {
     private val executor = Executors.newSingleThreadExecutor { task ->
-        Thread(task, "AutoJs6NodeMediaStore").apply { isDaemon = true }
+        Thread(task, "SystemHelperNodeMediaStore").apply { isDaemon = true }
     }
     @Volatile private var closed = false
     private val resolver: ContentResolver get() = context.contentResolver
@@ -537,14 +537,14 @@ internal class NodeMediaStore(private val context: Context, private val resolveF
         val normalized = raw.trim().replace('\\', '/').trimStart('/')
         val segments = normalized.split('/').filter { it.isNotBlank() }
         require(segments.isNotEmpty() && segments.none { it == "." || it == ".." || it.indexOf('\u0000') >= 0 }) {
-            "relativePath must be a relative directory such as Music/AutoJs6/."
+            "relativePath must be a relative directory such as Music/SystemHelper/."
         }
         return segments.joinToString("/") + "/"
     }
 
     private fun requireLegacyWrite() {
         if (Build.VERSION.SDK_INT < 29 && !granted(Manifest.permission.WRITE_EXTERNAL_STORAGE)) {
-            throw SecurityException("Grant AutoJs6 storage permission in Android app settings before modifying the media library on Android 9 and below.")
+            throw SecurityException("Grant SystemHelper storage permission in Android app settings before modifying the media library on Android 9 and below.")
         }
     }
 

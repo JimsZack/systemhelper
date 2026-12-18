@@ -57,7 +57,7 @@ class SplashActivity : BaseActivity() {
     private fun enterNextActivity() {
         if (!mAlreadyEnterNextActivity && !mPaused) {
             mAlreadyEnterNextActivity = true
-            // A launcher entry can carry the 3-Stove Agent "Open AutoJs6" request.
+            // A launcher entry can carry the 3-Stove Agent "Open SystemHelper" request.
             ThreeStoveAgentAttachRequestReceiver.forwardForegroundRequest(intent, MainActivity.getIntent(this)).startSafely(this)
             finish()
         }

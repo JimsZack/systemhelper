@@ -150,7 +150,7 @@ class RuntimeWebFilesDeviceTest {
     private fun cameraReady(future:Future<*>) {
         harness.await("System camera",45000) {
             if(future.isDone)fail(future.get().toString())
-            val hostPermission=find{it.text?.toString()?.contains("AutoJs6")==true}!=null
+            val hostPermission=find{it.text?.toString()?.contains("SystemHelper")==true}!=null
             var permission=if(hostPermission)find{it.viewIdResourceName?.endsWith(":id/permission_allow_foreground_only_button")==true || it.text?.toString() in listOf("仅在使用中允许","While using the app","WHILE USING THE APP")}else null
             if(permission!=null){while(!permission!!.isClickable&&permission!!.parent!=null)permission=permission!!.parent;permission!!.performAction(AccessibilityNodeInfo.ACTION_CLICK);return@await false}
             find(::isShutter)!=null

@@ -75,7 +75,7 @@ class App : Application(), WorkManagerConfiguration.Provider {
 
     private val deferredNodePluginPrewarm = Runnable {
         if (deferredNodePluginPrewarmScheduled.compareAndSet(true, false)) {
-            Thread(::prewarmNodePluginIfNeeded, "AutoJs6-Node-Plugin-StartupPrewarm").start()
+            Thread(::prewarmNodePluginIfNeeded, "SystemHelper-Node-Plugin-StartupPrewarm").start()
         }
     }
 
@@ -94,7 +94,7 @@ class App : Application(), WorkManagerConfiguration.Provider {
 
     private val deferredMaintenance = Runnable {
         if (deferredMaintenanceScheduled.compareAndSet(true, false)) {
-            Thread(::scheduleMaintenanceWork, "AutoJs6-startup-maintenance").start()
+            Thread(::scheduleMaintenanceWork, "SystemHelper-startup-maintenance").start()
         }
     }
 

@@ -39,7 +39,7 @@ object OpenCvPluginHost {
     private val loadLock = Any()
     private val preloadScheduled = AtomicBoolean(false)
     private val preloadExecutor = Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "AutoJs6-OpenCV-Preload")
+        Thread(runnable, "SystemHelper-OpenCV-Preload")
     }
 
     @Volatile
@@ -633,13 +633,13 @@ internal object OpenCvPluginPolicy {
  *
  * The ABI of the process instruction set comes first ([AndroidUtils.processInstructionSet] explains where it comes from).
  * `Build.SUPPORTED_64_BIT_ABIS` is the same for every process and may start with another ABI: x86_64 on an emulator where
- * AutoJs6 runs as a translated arm64 process, or arm64-v8a on an emulator where it runs as x86_64. The other ABIs of
+ * SystemHelper runs as a translated arm64 process, or arm64-v8a on an emulator where it runs as x86_64. The other ABIs of
  * the same bitness follow in the device's order, as fallbacks when the plugin has no library for the process ABI
  * (some emulators can still load them through the native bridge). An unknown instruction set keeps the device order.
  *
  * zh-CN: 排列可以加载进当前进程的 OpenCV 库的 ABI (docs/feedback-680/ROADMAP.md P27.2, T10). 进程指令集对应的 ABI 排在最前 (取法见 [AndroidUtils.processInstructionSet]).
- * `Build.SUPPORTED_64_BIT_ABIS` 对所有进程都相同, 首项可能是别的 ABI: AutoJs6 以转译的 arm64 进程运行的模拟器上是 x86_64,
- * AutoJs6 以 x86_64 运行的模拟器上也可能是 arm64-v8a. 同位数的其他 ABI 按设备顺序跟在后面, 作为插件没有进程 ABI 的库时的回退
+ * `Build.SUPPORTED_64_BIT_ABIS` 对所有进程都相同, 首项可能是别的 ABI: SystemHelper 以转译的 arm64 进程运行的模拟器上是 x86_64,
+ * SystemHelper 以 x86_64 运行的模拟器上也可能是 arm64-v8a. 同位数的其他 ABI 按设备顺序跟在后面, 作为插件没有进程 ABI 的库时的回退
  * (有的模拟器仍能经原生桥加载). 指令集未知时保持设备顺序.
  */
 internal object OpenCvProcessAbiPolicy {
@@ -684,7 +684,7 @@ internal object OpenCvNativeLoadDiagnosis {
         /** The plugin has no library for the process ABI, so the library of another ABI was tried. */
         PLUGIN_LACKS_PROCESS_ABI,
 
-        /** AutoJs6 runs through the native bridge: the process ABI and the CPU belong to different families. */
+        /** SystemHelper runs through the native bridge: the process ABI and the CPU belong to different families. */
         HOST_ABI_TRANSLATED,
     }
 

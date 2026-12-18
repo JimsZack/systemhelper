@@ -321,7 +321,7 @@ class NodeUiBridgeInstrumentationTest {
         }
         val manifest = NodeBridgePermissionManifest.fromDeclaredCapabilities(listOf("ui"))
         try {
-            thread(name = "AutoJs6NodeUiLiveJsTest", isDaemon = true) {
+            thread(name = "SystemHelperNodeUiLiveJsTest", isDaemon = true) {
                 resultRef.set(
                     NodePluginTestHarness.runPluginScript(
                         """

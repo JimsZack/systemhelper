@@ -1566,7 +1566,7 @@ class PythonHostCapabilityDispatcherTest {
             parentId = null,
             depth = 2,
             childCount = 0,
-            text = "AutoJs6 selector smoke",
+            text = "SystemHelper selector smoke",
             description = "Selector smoke description",
             resourceId = "com.securitycenter.systemhelper:id/selector_smoke",
             className = "android.widget.Button",
@@ -1619,6 +1619,6 @@ class PythonHostCapabilityDispatcherTest {
             height = 2,
         )
         val IMAGE_MATCH = PythonHostImageMatch.found(17, 29)
-        val OCR_LINES = listOf("AutoJs6", "Python OCR")
+        val OCR_LINES = listOf("SystemHelper", "Python OCR")
     }
 }

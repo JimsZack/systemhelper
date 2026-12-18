@@ -35,8 +35,8 @@ class WorkingDirectoryAutoCreatePolicyTest {
         assertEquals(listOf("$storage/Scripts"), disk.created)
         // Nested user-chosen directories are created as a whole.
         val nested = FakeDisk()
-        assertEquals(Outcome.CREATED, run("$storage/Projects//AutoJs6/scripts/", nested))
-        assertEquals(listOf("$storage/Projects/AutoJs6/scripts"), nested.created)
+        assertEquals(Outcome.CREATED, run("$storage/Projects//SystemHelper/scripts/", nested))
+        assertEquals(listOf("$storage/Projects/SystemHelper/scripts"), nested.created)
     }
 
     @Test

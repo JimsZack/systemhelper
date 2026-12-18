@@ -129,7 +129,7 @@ internal class AndroidKeyStoreSecretCipher @JvmOverloads constructor(
 }
 
 /**
- * A process-local lock cannot serialize first use of an AndroidKeyStore alias across AutoJs6's
+ * A process-local lock cannot serialize first use of an AndroidKeyStore alias across SystemHelper's
  * secondary processes. If generation loses that race, perform one fresh lookup and recover only
  * when the exact alias now resolves. Otherwise the original generation failure remains primary.
  *

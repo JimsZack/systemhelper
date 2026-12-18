@@ -90,7 +90,7 @@ object OfflineDocsPluginStateMonitor {
     private val nextChangeId = AtomicLong(0L)
     private val inspectionRequestGate = OfflineDocsInspectionRequestGate()
     private val inspectionExecutor = Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "AutoJs6-OfflineDocs-Verification")
+        Thread(runnable, "SystemHelper-OfflineDocs-Verification")
     }
 
     @Volatile

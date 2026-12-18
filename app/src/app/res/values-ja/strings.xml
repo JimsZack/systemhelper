@@ -54,7 +54,9 @@
     <string name="content_plugin_package_cache_clear">プラグインセンターが保持しているパッケージ (%1$s) を削除しますか? 必要なときに再ダウンロードされます.</string>
     <string name="content_way_of_output_for_recorded_script">回収したスクリプトの出力方法を選択する</string>
     <string name="current_available_abi_options">現在利用可能な \"abi\" オプション一覧</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper は, Android 用の JavaScript 自動化ツールで, [hyb1996/Auto.js] をクローンしたオープンソースです.\n\nこのプロジェクトはメンテナンスを終了しました. ソースコードと過去の議論は GitHub リポジトリで閲覧できます.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper は Android 向けのオープンソース JavaScript 自動化ツールです. アクセシビリティサービスによる自動化, スクリプトの編集とパッケージ化, プラグインエコシステムを提供します.
+
+詳細は https://systemhelper.010124.xyz をご覧ください.</string>
     <string name="description_about_app_tips_preference">1. アプリと開発者について ページでアプリのアイコンを長押しすると, SystemHelper の開発者向けオプションページにジャンプします</string>
     <string name="description_accessibility_service">アクセシビリティサービスは, SystemHelper が自動化を実現するための中核機能です. 画面上のウィジェット情報を読み取り, [ タップ / スワイプ / 入力 ] などの操作をシミュレートします.\n\n自動化関連の大半の機能やレイアウト解析ツールなどは, アクセシビリティサービスを有効にしないと正常に動作しません.</string>
     <string name="description_ace_action_favorites">アクションのお気に入りには, 実行, 保存, 整形, メニュー操作, 長押し操作, エディター設定操作など, よく使うエディター操作が記録されます. 星ボタンをタップすると一覧が開き, 項目をタップすると操作を繰り返せます. 星ボタンを長押しすると直前の操作を繰り返し, 項目をドラッグすると並べ替え, 右にスワイプすると固定または固定解除, 左にスワイプすると削除できます.</string>
@@ -135,7 +137,7 @@
     <string name="description_r8_compiler_explicit_preference">デフォルトでは無効です. runtime.loadJarWithR8 だけが, ホストと同じ署名を持つこの完全一致コンポーネントの R8 provider を使用します. この入口には明示的な keep rules が必要で, 完全な shrinking, optimization, obfuscation を実行します. 選択, provider, コンパイル, 生成物, キャッシュ, 読み込みのどの失敗も R8 エラーのままで, D8/dx には決してフォールバックしません. runtime.loadJar と runtime.loadJarWithClasspath は変更されません.</string>
     <string name="description_release_history_preference">GitHub 上の SystemHelper のリリース版変更履歴と主要カテゴリの統計データを確認する.</string>
     <string name="description_restart_strategy">再起動戦略はホームページのドロワーにある再起動ボタンにのみ適用されます.\n\nクイック再起動: アプリをすばやく再起動します. 再起動に失敗したり予期しない状況が発生した場合は, \"スケジュール再起動\" に切り替えてください.\nスケジュール再起動: あらかじめ短時間のタイマーを設定します. アプリが停止した後, スケジュールに従って再度起動し, アプリの再起動を実現します.</string>
-    <string name="description_rhino_java_primitive_wrap">スイッチ有効 (デフォルト): Java メソッドが返す Number/Boolean/Character は Java オブジェクトとしてラップされ, スクリプトに公開されます (String は除外). typeof は \"object\", species は \"JavaObject\". Java のメソッドを呼び出せるため, Java の厳密な型特性やオーバーロード解決を保持しやすくなります.\n\nスイッチ無効: 上記の型はラップされず, JavaScript のプリミティブ値 (number/boolean/1 文字の文字列) として直接公開されます. typeof は対応する JavaScript 型となり, JavaScript のセマンティクス/エコシステムにより沿います. 必要なら new によって明示的に Java ラッパーを生成できます (例: new java.lang.Boolean(true)).\n\n参照: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">スイッチ有効 (デフォルト): Java メソッドが返す Number/Boolean/Character は Java オブジェクトとしてラップされ, スクリプトに公開されます (String は除外). typeof は \"object\", species は \"JavaObject\". Java のメソッドを呼び出せるため, Java の厳密な型特性やオーバーロード解決を保持しやすくなります.\n\nスイッチ無効: 上記の型はラップされず, JavaScript のプリミティブ値 (number/boolean/1 文字の文字列) として直接公開されます. typeof は対応する JavaScript 型となり, JavaScript のセマンティクス/エコシステムにより沿います. 必要なら new によって明示的に Java ラッパーを生成できます (例: new java.lang.Boolean(true)).\n\n参照: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">root 権限を管理する可能性のあるインストール済みアプリです. アプリを開いて権限設定を確認するか, 候補を手動で追加できます.</string>
     <string name="description_root_mode_preference">端末で通常と異なる Root 化の方法を使用している場合や, Root 権限の検出結果が正しくない場合は, \"Root モードを強制\" または \"非 Root モードを強制\" を選択できます.</string>
     <string name="description_root_record_out_file_type_preference">バイナリタイプ: 編集不可, ファイル拡張子は \"auto\"\nJavaScript タイプ: 直接編集またはコピー可能, ファイル拡張子は \"js\"</string>
@@ -289,7 +291,7 @@
     <string name="error_autojs4_project_main_missing">プロジェクトの project.json に実行可能な main スクリプトがありません</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">AutoJs4 ランタイムが予期せず終了しました</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime に権限 \"%1$s\" がありません. プラグイン設定で許可してください</string>
-    <string name="error_cannot_connect_to_github">GitHub に接続できません</string>
+    <string name="error_cannot_connect_to_update_service">更新サービスに接続できません</string>
     <string name="error_cannot_find_editor_view_from_child_view">\"%s 子ビューから EditorView を見つけることができません</string>
     <string name="error_check_for_update">更新のチェックに失敗しました</string>
     <string name="error_color_library_file_malformed">ファイルが有効な JSON ではありません</string>
@@ -300,12 +302,12 @@
     <string name="error_color_library_too_many_items">カラーライブラリ \"%1$s\" の色またはグループが %2$d 個を超えています</string>
     <string name="error_conditions_not_met_for_record">スクリプト録画には次の条件のうち少なくとも1つが必要です:\n- Root 権限\n- Shizuku 権限</string>
     <string name="error_connection_failed_with_host">\"%1$s\" への接続に失敗しました.</string>
-    <string name="error_corresponding_github_release_may_not_published">対応する GitHub のリリースがまだ公開されていない可能性があります</string>
+    <string name="error_corresponding_release_may_not_published">対応するリリースはまだ公開されていない可能性があります</string>
     <string name="error_document_preview_file_too_large">ファイルがプレビュー上限 (%1$s) を超えています</string>
     <string name="error_editor_encoding_validation_incomplete">ファイルのエンコーディング検証が完了していません. 保存する前にファイルエンコーディングを開き, 再読み込みまたは変換を実行してください.</string>
     <string name="error_editor_engine_not_responding">エディターエンジンが応答しません. 今回の保存または実行をキャンセルしました. もう一度お試しください</string>
     <string name="error_empty_broadcast_selection">少なくとも一つのブロードキャストが選択されていなければならない</string>
-    <string name="error_empty_github_release_assets">ダウンロードする GitHub リリースアセットがない</string>
+    <string name="error_empty_release_assets">ダウンロードするリリースアセットがありません</string>
     <string name="error_explorer_action_archive_busy">別のアーカイブ操作が実行中です. しばらくしてから再試行してください.</string>
     <string name="error_explorer_action_archive_changed">アーカイブが変更, 移動または削除されました. もう一度開いてください.</string>
     <string name="error_explorer_action_archive_connection_lost">プラグインとの接続が切れました. アーカイブを開き直してください.</string>
@@ -351,12 +353,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">無効なソースバイトが置換されたため, 保存はブロックされました. ファイルエンコーディングを開き, 再読み込みまたは変換を明示的に実行してください.</string>
     <string name="error_file_state_unknown_reload_required">元のファイルの状態が不明です. 続行する前にファイルを再読み込みしてください.</string>
     <string name="error_gallery_plugin_unavailable">3-Maple Image プラグインを利用できません. プラグインセンターでインストール, 有効化または更新してから再試行してください.</string>
-    <string name="error_get_github_latest_release">最新の GitHub リリースを取得できません</string>
+    <string name="error_get_latest_release">更新サービスの最新リリースを取得できません</string>
     <string name="error_illegal_url_argument" formatted="false">URL は \"https://\" などのようにプロトコルで開始する必要があります</string>
     <string name="error_input_fields_check_failed">入力フィールドのチェックに失敗</string>
     <string name="error_installer_plugin_required_for_package_format">%1$s 形式のパッケージは %2$s プラグインでのみインストールできます. プラグインセンターでインストールまたは有効にしてください.</string>
     <string name="error_invalid_color">無効な色</string>
-    <string name="error_invalid_github_repo">無効な GitHub リポジトリ: %s</string>
+    <string name="error_invalid_update_repository">無効な更新リポジトリ: %s</string>
     <string name="error_invalid_ip_address">無効な IP アドレス</string>
     <string name="error_invalid_number_input">0 以上の整数を入力してください</string>
     <string name="error_invalid_path">無効なパス: %1$s</string>
@@ -808,7 +810,7 @@
     <string name="summary_plugin_settings_page_terminal">文字サイズ, 端末の配色とフォント, Node.js 連携, コマンド完了の通知</string>
     <string name="summary_plugin_settings_page_three_stove_agent">既定のプリセット, 操作権限, ツールグループ, 実行上限, 音声入力, フローティングボール, 通知</string>
     <string name="summary_plugin_show_official_plugins">公式リポジトリ内のオンラインインストール可能プラグインを表示します</string>
-    <string name="summary_plugin_show_third_party_plugins">Auto.js-SDK-Plugins-Garage に収録されたオンラインインストール可能プラグインを表示します</string>
+    <string name="summary_plugin_show_third_party_plugins">SystemHelper プラグインカタログ に収録されたオンラインインストール可能プラグインを表示します</string>
     <string name="summary_plugin_variant_priority_manage">同じプラグインエンジンに複数のバリアントがある場合, バリアント優先度を調整することで利用可能なプラグインを順番に使用できます</string>
     <string name="summary_plugin_visibility_hidden">このプラグインはプラグインセンターの一覧で非表示です</string>
     <string name="summary_pre_execute_script">スクリプトファイルの前に実行する</string>

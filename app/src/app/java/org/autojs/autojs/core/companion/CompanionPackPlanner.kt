@@ -16,7 +16,7 @@ import org.autojs.autojs.core.companion.CompanionPackManifest.FilePolicy
  * 3. The wanted version: with "use the latest versions" on (D11) the newest release of the index that fits the device
  *    when it is newer than the pack's, else the pack's version.
  * 4. An official package of at least the wanted version installed: [PluginAction.SKIP] (no downgrade, R7).
- * 5. Where the wanted version comes from: the package of the pack when it fits the device (ABI, API level, AutoJs6
+ * 5. Where the wanted version comes from: the package of the pack when it fits the device (ABI, API level, SystemHelper
  *    version); for other ABIs the same version from the index, else the newest that fits ([PluginReason.ABI_MISMATCH]);
  *    a manifest-only plugin from the index ([PluginReason.MANIFEST_ONLY]), [PluginAction.UNAVAILABLE] without index or
  *    when the index lacks the plugin; otherwise [PluginAction.NOT_APPLICABLE] with the first unmet requirement.
@@ -29,7 +29,7 @@ import org.autojs.autojs.core.companion.CompanionPackManifest.FilePolicy
  * 插件按以下顺序判定 (pack-format-v1.md 第 7 节): 1. 用户取消勾选: EXCLUDED. 2. 已装同名包的签名不是官方签名, 或清单列出的签名都不是
  * 官方签名: REJECTED (D4; 安装前仍按安装包本身再校验, T6). 3. 目标版本: 开了 "改用最新版" (D11) 且索引中适用于本机的最新版比包内版本新
  * 时取该版本, 否则取包内版本. 4. 已装官方签名且版本不低于目标版本: SKIP (不降级, R7). 5. 目标版本的来源: 包内安装包适用于本机 (ABI, API
- * 级别, AutoJs6 版本) 时用它; ABI 不符时取索引中的同版本, 否则取适用的最新版 (ABI_MISMATCH); 仅清单的插件从索引下载 (MANIFEST_ONLY),
+ * 级别, SystemHelper 版本) 时用它; ABI 不符时取索引中的同版本, 否则取适用的最新版 (ABI_MISMATCH); 仅清单的插件从索引下载 (MANIFEST_ONLY),
  * 没有索引或索引中没有该插件时为 UNAVAILABLE; 其余为 NOT_APPLICABLE, 原因为第一个不满足的条件. 已退役的包名 (索引的
  * `retired-packages.json`) 照常计划, 并附上替代包名作为提示 (附录 C Q18). 3-Setup Installer 排在首位 (T7), 其他插件保持包内顺序.
  */
@@ -40,9 +40,9 @@ object CompanionPackPlanner {
     val OFFICIAL_SIGNERS: Set<String> = setOf("31a681fcfffb3e428420cae280ded89292b12a3b0f59e19b7a73e32a8ae4c213")
 
     /**
-     * The device: its API level, its ABIs in order of preference (`Build.SUPPORTED_ABIS`), the running AutoJs6 and the
+     * The device: its API level, its ABIs in order of preference (`Build.SUPPORTED_ABIS`), the running SystemHelper and the
      * ids its permission wizard offers.
-     * zh-CN: 设备: API 级别, 按优先顺序的 ABI (`Build.SUPPORTED_ABIS`), 当前运行的 AutoJs6, 以及本机权限向导提供的条目 id.
+     * zh-CN: 设备: API 级别, 按优先顺序的 ABI (`Build.SUPPORTED_ABIS`), 当前运行的 SystemHelper, 以及本机权限向导提供的条目 id.
      */
     data class Device(
         val sdk: Int,
@@ -64,8 +64,8 @@ object CompanionPackPlanner {
 
     /**
      * A release of the official index: [abis] that have a package of their own (empty: one package for all), the API
-     * level and AutoJs6 version it needs when known, and the size of the package for the chosen ABI when known.
-     * zh-CN: 官方索引中的一个版本: 有独立安装包的 [abis] (空: 所有 ABI 共用一个安装包), 已知时的 API 级别与 AutoJs6 版本要求, 以及所选 ABI
+     * level and SystemHelper version it needs when known, and the size of the package for the chosen ABI when known.
+     * zh-CN: 官方索引中的一个版本: 有独立安装包的 [abis] (空: 所有 ABI 共用一个安装包), 已知时的 API 级别与 SystemHelper 版本要求, 以及所选 ABI
      * 安装包的大小.
      */
     data class IndexRelease @JvmOverloads constructor(

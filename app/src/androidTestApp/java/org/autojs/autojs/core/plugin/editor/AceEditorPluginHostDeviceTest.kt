@@ -256,11 +256,11 @@ class AceEditorPluginHostDeviceTest {
         val selectionModePreference = captureStringPreference(
             EditorEnginePreferences.KEY_EDITOR_ENGINE_SELECTION_MODE,
         )
-        // The editor resolves its theme with the night mode of its activity, which follows AutoJs6's own night mode
-        // setting and can differ from the application context (for example AutoJs6 "always off" on a phone in dark
+        // The editor resolves its theme with the night mode of its activity, which follows SystemHelper's own night mode
+        // setting and can differ from the application context (for example SystemHelper "always off" on a phone in dark
         // mode), so the test sets the unified theme and both separate light / dark themes.
-        // zh-CN: 编辑器按其 Activity 的夜间模式解析主题, 它跟随 AutoJs6 自身的夜间模式设置, 可能与应用 context 不同
-        // (如手机处于深色模式而 AutoJs6 设为 "始终关闭"), 因此测试同时设置统一主题与亮色 / 暗色两个分开的主题.
+        // zh-CN: 编辑器按其 Activity 的夜间模式解析主题, 它跟随 SystemHelper 自身的夜间模式设置, 可能与应用 context 不同
+        // (如手机处于深色模式而 SystemHelper 设为 "始终关闭"), 因此测试同时设置统一主题与亮色 / 暗色两个分开的主题.
         val themeKeys = listOf(
             R.string.key_editor_theme,
             R.string.key_editor_theme_light,

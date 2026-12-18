@@ -56,7 +56,7 @@ object MediaStudioOutputPaths {
     const val PICTURES_PARENT = "Pictures"
 
     /** Folder of host recordings under [VIDEO_PARENT] / [AUDIO_PARENT] (roadmap D14). zh-CN: 宿主录制所用的目录名 (路线图 D14). */
-    const val RECORDING_FOLDER_NAME = "AutoJs6"
+    const val RECORDING_FOLDER_NAME = "SystemHelper"
 
     /** Base name when the operation has no single source (concat, compose, audioMix). zh-CN: 操作没有单一来源时的基础名. */
     const val FALLBACK_SOURCE_NAME = "slate"

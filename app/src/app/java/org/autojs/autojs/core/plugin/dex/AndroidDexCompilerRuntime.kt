@@ -609,7 +609,7 @@ private class DexCompilerThreadFactory(
     private val counter: AtomicInteger = AtomicInteger(),
 ) : ThreadFactory {
     override fun newThread(runnable: Runnable): Thread =
-        Thread(runnable, "AutoJs6-DexCompiler-$role-${counter.incrementAndGet()}")
+        Thread(runnable, "SystemHelper-DexCompiler-$role-${counter.incrementAndGet()}")
 
     fun named(role: String): ThreadFactory = DexCompilerThreadFactory(role, counter)
 }

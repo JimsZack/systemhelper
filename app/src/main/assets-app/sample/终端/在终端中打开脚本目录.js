@@ -2,7 +2,7 @@
 // 脚本位于共享存储时, 还需为插件授予 "所有文件访问权限".
 (function () {
     if (!terminal.isAvailable()) {
-        toastLog('请先在 AutoJs6 插件中心安装并启用 3-Shell Terminal');
+        toastLog('请先在 SystemHelper 插件中心安装并启用 3-Shell Terminal');
         return;
     }
     try {

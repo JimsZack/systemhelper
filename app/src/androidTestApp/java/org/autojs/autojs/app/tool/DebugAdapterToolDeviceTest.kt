@@ -223,9 +223,9 @@ class DebugAdapterToolDeviceTest {
 
     /**
      * Q148 A, warning gone: the maintainer lifts the background restriction of the plugin in its app info (battery "No
-     * restrictions") while the switch is on, and once AutoJs6 is back in front the warning leaves the drawer item. Needs a
+     * restrictions") while the switch is on, and once SystemHelper is back in front the warning leaves the drawer item. Needs a
      * system that restricts the plugin (HyperOS) and someone at the device; the test waits up to 3 minutes.
-     * zh-CN: Q148 A 警告消失: 开关为开时维护者在插件的应用信息中解除其后台限制 (电池 "无限制"), AutoJs6 回到前台后警告从抽屉项中消失.
+     * zh-CN: Q148 A 警告消失: 开关为开时维护者在插件的应用信息中解除其后台限制 (电池 "无限制"), SystemHelper 回到前台后警告从抽屉项中消失.
      * 需要会限制插件的系统 (HyperOS) 与设备旁的人; 测试最多等待 3 分钟.
      */
     @Test
@@ -246,11 +246,11 @@ class DebugAdapterToolDeviceTest {
             onMain { item.onTitleContainerClick() }
             val dialog = await(5_000L, "the description dialog") { onMain { tool.descriptionDialog?.takeIf { it.isShowing } } }
             onMain { dialog.getActionButton(DialogAction.POSITIVE).performClick() }
-            // The maintainer sets the battery use of the plugin to "No restrictions" and goes back to AutoJs6.
-            // zh-CN: 维护者把插件的电池用量设为 "无限制", 然后返回 AutoJs6.
+            // The maintainer sets the battery use of the plugin to "No restrictions" and goes back to SystemHelper.
+            // zh-CN: 维护者把插件的电池用量设为 "无限制", 然后返回 SystemHelper.
             Log.i(TAG, "waiting for the restriction to be lifted in the app info of the plugin")
             val start = SystemClock.elapsedRealtime()
-            await(180_000L, "the warning to leave once the restriction is lifted and AutoJs6 is in front") {
+            await(180_000L, "the warning to leave once the restriction is lifted and SystemHelper is in front") {
                 true.takeIf { owner.state.value.warnings.isEmpty() && !isBackgroundRestricted() }
             }
             val subtitle = await(5_000L, "the subtitle without the warning") { onMain { item.subtitle }?.takeIf { line !in it } }

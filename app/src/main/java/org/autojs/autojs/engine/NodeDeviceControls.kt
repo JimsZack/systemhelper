@@ -23,7 +23,7 @@ internal class NodeDeviceControls(private val context: Context) {
 
     private fun writeSetting(key: String, value: Int) {
         if (!Settings.System.canWrite(context)) {
-            throw SecurityException("Allow AutoJs6 to modify system settings in Android settings before changing brightness.")
+            throw SecurityException("Allow SystemHelper to modify system settings in Android settings before changing brightness.")
         }
         check(Settings.System.putInt(context.contentResolver, key, value)) { "Android did not accept the requested setting." }
     }
@@ -43,7 +43,7 @@ internal class NodeDeviceControls(private val context: Context) {
         require(timeoutMs == null || timeoutMs > 0) { "$name requires a positive timeout in milliseconds." }
         cancelKeepingAwake(scope)
         val manager = checkNotNull(context.getSystemService(Context.POWER_SERVICE) as? PowerManager)
-        wakeLocks[scope] = manager.newWakeLock(flags, "AutoJs6:NodeScreen").apply {
+        wakeLocks[scope] = manager.newWakeLock(flags, "SystemHelper:NodeScreen").apply {
             setReferenceCounted(false)
             if (timeoutMs == null) acquire() else acquire(timeoutMs)
         }

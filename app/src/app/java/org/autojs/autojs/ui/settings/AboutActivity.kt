@@ -14,7 +14,6 @@ import com.afollestad.materialdialogs.MaterialDialog
 import com.jaredrummler.android.widget.AnimatedSvgView
 import de.psdev.licensesdialog.LicenseResolver
 import de.psdev.licensesdialog.LicensesDialog
-import org.autojs.autojs.core.plugin.center.PluginGitHubRepository
 import org.autojs.autojs.network.UpdateChecker
 import org.autojs.autojs.network.UpdateChecker.PromptMode
 import org.autojs.autojs.network.update.AppUpdateState
@@ -199,7 +198,6 @@ open class AboutActivity : BaseActivity() {
     private fun checkForUpdates() {
         UpdateChecker.Builder(this)
             .setPromptMode(PromptMode.DIALOG)
-            .setGitHubMainBranch("master")
             .build().checkNow()
     }
 
@@ -209,15 +207,11 @@ open class AboutActivity : BaseActivity() {
 
     private fun launchGithubProjectPage() {
         Intent(Intent.ACTION_VIEW)
-            .setData(HOST_REPOSITORY.url.toUri())
+            .setData(getString(R.string.systemhelper_project_url).toUri())
             .startSafely(this)
     }
 
     companion object {
-
-        // The GitHub project page of AutoJs6, the same address as the "GitHub project page" button of a plugin's about page.
-        // zh-CN: AutoJs6 的 GitHub 项目页, 与插件关于页 "GitHub 项目页" 按钮的地址形式相同.
-        private val HOST_REPOSITORY = PluginGitHubRepository(owner = "SuperMonster003", name = "AutoJs6")
 
         fun launch(context: Context) {
             Intent(context, AboutActivity::class.java)

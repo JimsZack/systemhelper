@@ -64,8 +64,8 @@ class PluginAbiChoicePolicyTest {
 
     @Test
     fun translatedEmulatorsLabelTheProcessAbiAndTheDevicePreferredAbiApart() {
-        // An x86_64 emulator with ARM translation: AutoJs6 runs as x86_64 (A), the device list starts with arm64-v8a (B).
-        // zh-CN: 带 ARM 转译的 x86_64 模拟器: AutoJs6 以 x86_64 运行 (A), 设备列表以 arm64-v8a 开头 (B).
+        // An x86_64 emulator with ARM translation: SystemHelper runs as x86_64 (A), the device list starts with arm64-v8a (B).
+        // zh-CN: 带 ARM 转译的 x86_64 模拟器: SystemHelper 以 x86_64 运行 (A), 设备列表以 arm64-v8a 开头 (B).
         val items = entries(listOf(X86_64), TRANSLATED_DEVICE)
         assertEquals(listOf(Label.PROCESS), items.getValue(X86_64).labels)
         assertEquals(listOf(Label.DEVICE), items.getValue(ARM64).labels)
@@ -87,7 +87,7 @@ class PluginAbiChoicePolicyTest {
     }
 
     @Test
-    fun translatedEmulatorsRunningAutoJs6AsArm64RecommendArm64() {
+    fun translatedEmulatorsRunningSystemHelperAsArm64RecommendArm64() {
         val items = entries(listOf(ARM64), TRANSLATED_DEVICE)
         assertEquals(listOf(Label.RECOMMENDED), items.getValue(ARM64).labels)
         assertEquals(emptyList<Label>(), items.getValue(X86_64).labels)

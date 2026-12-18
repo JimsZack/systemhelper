@@ -114,7 +114,7 @@ class CompanionPackReaderTest {
     fun entriesOutOfOrderAreRefused() {
         // A file before the packages.
         assertEquals(Reason.ENTRY_ORDER, reasonOf { verify(pack.entries().also { it.add(2, it.removeAt(it.lastIndex)) }) })
-        // The AutoJs6 package after a plugin package.
+        // The SystemHelper package after a plugin package.
         assertEquals(Reason.ENTRY_ORDER, reasonOf { verify(pack.entries().also { it.add(3, it.removeAt(2)) }) })
         // The settings archive last.
         assertEquals(Reason.ENTRY_ORDER, reasonOf { verify(pack.entries().also { it.add(it.removeAt(1)) }) })

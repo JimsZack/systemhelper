@@ -139,7 +139,7 @@ class RemoteBuildSignatureSchemeTest {
     companion object {
         private const val DEFAULT_KEY_STORE_ASSET = "default_key_store.bks"
         private const val DEFAULT_DIGEST_ASSET = "apk_builder_default_signer_certificate_sha256.txt"
-        private const val DEFAULT_CREDENTIAL = "AutoJs6"
+        private const val DEFAULT_CREDENTIAL = "SystemHelper"
 
         private const val MIN_SDK_VERSION_ATTR = 0x0101020c
         private const val TARGET_SDK_VERSION_ATTR = 0x01010270

@@ -504,7 +504,7 @@ internal object BridgeScenarios {
                 const overlay = overlayModule.default || overlayModule;
                 const handle = await overlay.show({
                     content: { type: "Text", text: "memory gate ND9" },
-                    disclosure: { title: "AutoJs6 memory gate", text: "ND9 overlay" },
+                    disclosure: { title: "SystemHelper memory gate", text: "ND9 overlay" },
                 });
                 await gateSleep(300);
                 await gateHold();

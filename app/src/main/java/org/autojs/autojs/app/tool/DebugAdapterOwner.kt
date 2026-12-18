@@ -102,8 +102,8 @@ class DebugAdapterOwner private constructor(context: Context) {
     private val warningAnnouncer = DebugAdapterWarningAnnouncer()
 
     /**
-     * The background restriction of the plugin as AutoJs6 reads it agreed with a warning of the plugin, so a later reading
-     * that finds no restriction clears that warning. zh-CN: AutoJs6 读到的插件后台限制与插件的警告一致, 之后读到不再受限时可清除该警告.
+     * The background restriction of the plugin as SystemHelper reads it agreed with a warning of the plugin, so a later reading
+     * that finds no restriction clears that warning. zh-CN: SystemHelper 读到的插件后台限制与插件的警告一致, 之后读到不再受限时可清除该警告.
      */
     private var backgroundReadingAgrees = false
 
@@ -161,8 +161,8 @@ class DebugAdapterOwner private constructor(context: Context) {
                     if (intent?.data?.schemeSpecificPart == DebugAdapterIds.DEFAULT_PACKAGE_NAME) scope.launch { onPluginChanged() }
                 }
             }, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
-            // A plugin installed before AutoJs6 started but never activated gets its hint without a switch attempt.
-            // zh-CN: AutoJs6 启动前已安装但从未激活的插件, 不必尝试开启就显示提示.
+            // A plugin installed before SystemHelper started but never activated gets its hint without a switch attempt.
+            // zh-CN: SystemHelper 启动前已安装但从未激活的插件, 不必尝试开启就显示提示.
             scope.launch { refreshGuidance() }
         }
     }
@@ -259,13 +259,13 @@ class DebugAdapterOwner private constructor(context: Context) {
 
     /**
      * Reads the background restriction of the plugin again while its listener runs (Q148 A), when the drawer is shown and
-     * when AutoJs6 adopts a running listener. The plugin reports the restriction only when its listener starts, so a
+     * when SystemHelper adopts a running listener. The plugin reports the restriction only when its listener starts, so a
      * restriction applied later (HyperOS restricts a new app about a minute after it leaves the screen) or a listener
-     * adopted after AutoJs6 restarted gets the warning here. A warning is cleared once the user lifted the restriction;
+     * adopted after SystemHelper restarted gets the warning here. A warning is cleared once the user lifted the restriction;
      * only a reading that agreed with the warning before is trusted for that, as a reading that cannot see the restriction
      * would always report none.
-     * zh-CN: 监听运行期间重新读取插件的后台限制 (Q148 A), 时机为抽屉显示时与 AutoJs6 接管运行中的监听时. 插件只在监听启动时报告限制, 因此之后
-     * 才生效的限制 (HyperOS 在新应用离开屏幕约一分钟后限制它) 或 AutoJs6 重启后接管的监听在这里得到警告. 用户解除限制后清除警告; 清除只信任
+     * zh-CN: 监听运行期间重新读取插件的后台限制 (Q148 A), 时机为抽屉显示时与 SystemHelper 接管运行中的监听时. 插件只在监听启动时报告限制, 因此之后
+     * 才生效的限制 (HyperOS 在新应用离开屏幕约一分钟后限制它) 或 SystemHelper 重启后接管的监听在这里得到警告. 用户解除限制后清除警告; 清除只信任
      * 先前与警告一致的读取, 因为看不到限制的读取总是报告不受限.
      */
     fun refreshWarnings() {
@@ -290,9 +290,9 @@ class DebugAdapterOwner private constructor(context: Context) {
 
     /**
      * Whether Android restricts the background activity of the plugin, as `ActivityManager.isBackgroundRestricted` reads it
-     * inside the plugin (the `RUN_ANY_IN_BACKGROUND` app op); null when AutoJs6 cannot read it.
+     * inside the plugin (the `RUN_ANY_IN_BACKGROUND` app op); null when SystemHelper cannot read it.
      * zh-CN: Android 是否限制插件的后台活动, 与插件内 `ActivityManager.isBackgroundRestricted` 的读取相同 (`RUN_ANY_IN_BACKGROUND` 应用操作);
-     * AutoJs6 无法读取时为 null.
+     * SystemHelper 无法读取时为 null.
      */
     @WorkerThread
     private fun readBackgroundRestriction(): Boolean? = runCatching {
@@ -342,13 +342,13 @@ class DebugAdapterOwner private constructor(context: Context) {
         withContext(Dispatchers.IO) { runCatching { DebugAdapterInspector.inspect(context) }.getOrNull() }
 
     /**
-     * Handles a plugin found in state [inspected] while the switch is on and was not turned off in AutoJs6, as MCP Server
+     * Handles a plugin found in state [inspected] while the switch is on and was not turned off in SystemHelper, as MCP Server
      * does (docs/feedback-680/ROADMAP.md D20, through the shared [PluginStopRecovery]): a force-stopped plugin is woken
-     * and reconnected once; while the attempts back off, or while AutoJs6 could not start the wake activity (in the
+     * and reconnected once; while the attempts back off, or while SystemHelper could not start the wake activity (in the
      * background without the overlay permission), it is shown as stopped by the system with the switch intent kept, so
      * that a later check (the drawer resuming, the next start) recovers it. Returns false for any other state.
-     * zh-CN: 处理开关为开且未在 AutoJs6 中关闭时处于 [inspected] 状态的插件, 与 MCP Server 相同 (docs/feedback-680/ROADMAP.md D20,
-     * 经共用的 [PluginStopRecovery]): 被强行停止的插件会被唤醒并重新连接一次; 退避期间, 或 AutoJs6 无法启动唤醒 Activity 时 (位于后台且
+     * zh-CN: 处理开关为开且未在 SystemHelper 中关闭时处于 [inspected] 状态的插件, 与 MCP Server 相同 (docs/feedback-680/ROADMAP.md D20,
+     * 经共用的 [PluginStopRecovery]): 被强行停止的插件会被唤醒并重新连接一次; 退避期间, 或 SystemHelper 无法启动唤醒 Activity 时 (位于后台且
      * 没有悬浮窗权限), 显示为被系统停止并保留开关意图, 以便之后的检查 (抽屉恢复显示, 下次启动) 恢复它. 其他状态返回 false.
      */
     suspend fun recoverStopped(inspected: DebugAdapterUiState): Boolean {
@@ -403,8 +403,8 @@ class DebugAdapterOwner private constructor(context: Context) {
                 if (mutableState.value.state == DebugAdapterUiState.CHECKING) {
                     statusSequence.incrementAndGet()
                     applyStatus(StatusView.of(opened))
-                    // Its warnings went to an earlier AutoJs6; the background restriction can be read again (Q148 A).
-                    // zh-CN: 它的警告发给了先前的 AutoJs6; 后台限制可以重新读取 (Q148 A).
+                    // Its warnings went to an earlier SystemHelper; the background restriction can be read again (Q148 A).
+                    // zh-CN: 它的警告发给了先前的 SystemHelper; 后台限制可以重新读取 (Q148 A).
                     refreshWarnings()
                 }
                 if (recovery) Log.i(TAG, "3-Probe Debugger recovered after it was force-stopped")

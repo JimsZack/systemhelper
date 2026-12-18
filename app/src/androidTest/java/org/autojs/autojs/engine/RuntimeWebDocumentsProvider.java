@@ -25,7 +25,7 @@ public final class RuntimeWebDocumentsProvider extends DocumentsProvider {
                 Root.COLUMN_ROOT_ID, Root.COLUMN_DOCUMENT_ID, Root.COLUMN_TITLE, Root.COLUMN_FLAGS, Root.COLUMN_MIME_TYPES, Root.COLUMN_ICON });
         Map<String, Object> values = new HashMap<>();
         values.put(Root.COLUMN_ROOT_ID, "fixtures"); values.put(Root.COLUMN_DOCUMENT_ID, "root");
-        values.put(Root.COLUMN_TITLE, "AutoJs6 Web Fixtures"); values.put(Root.COLUMN_FLAGS, Root.FLAG_LOCAL_ONLY | Root.FLAG_SUPPORTS_CREATE | Root.FLAG_SUPPORTS_IS_CHILD);
+        values.put(Root.COLUMN_TITLE, "SystemHelper Web Fixtures"); values.put(Root.COLUMN_FLAGS, Root.FLAG_LOCAL_ONLY | Root.FLAG_SUPPORTS_CREATE | Root.FLAG_SUPPORTS_IS_CHILD);
         values.put(Root.COLUMN_MIME_TYPES, "*/*"); values.put(Root.COLUMN_ICON, android.R.drawable.ic_menu_upload);
         addRow(cursor, values); return cursor;
     }
@@ -94,7 +94,7 @@ public final class RuntimeWebDocumentsProvider extends DocumentsProvider {
         if (!("root".equals(id) || "outputs".equals(id) || "alpha".equals(id) || "beta".equals(id) || saved)) throw new IllegalArgumentException("Unknown fixture document");
         Map<String, Object> values = new HashMap<>(); boolean directory = "root".equals(id) || "outputs".equals(id);
         values.put(Document.COLUMN_DOCUMENT_ID, id);
-        values.put(Document.COLUMN_DISPLAY_NAME, saved ? meta.optString("name") : directory ? ("outputs".equals(id) ? "Web outputs" : "AutoJs6 Web Fixtures") : "aj6-web-fixture-" + id + ".txt");
+        values.put(Document.COLUMN_DISPLAY_NAME, saved ? meta.optString("name") : directory ? ("outputs".equals(id) ? "Web outputs" : "SystemHelper Web Fixtures") : "aj6-web-fixture-" + id + ".txt");
         values.put(Document.COLUMN_MIME_TYPE, saved ? meta.optString("mime") : directory ? Document.MIME_TYPE_DIR : "text/plain");
         values.put(Document.COLUMN_FLAGS, directory ? Document.FLAG_DIR_SUPPORTS_CREATE : saved ? Document.FLAG_SUPPORTS_WRITE | Document.FLAG_SUPPORTS_DELETE : 0);
         values.put(Document.COLUMN_SIZE, directory ? 0 : saved ? dataFile(id).length() : content(id).getBytes(StandardCharsets.UTF_8).length);
@@ -112,5 +112,5 @@ public final class RuntimeWebDocumentsProvider extends DocumentsProvider {
     private static void addRow(MatrixCursor cursor, Map<String, Object> values) {
         MatrixCursor.RowBuilder row = cursor.newRow(); for (String column : cursor.getColumnNames()) row.add(values.get(column));
     }
-    public static String content(String id) { return "AutoJs6 file chooser " + id + "\n"; }
+    public static String content(String id) { return "SystemHelper file chooser " + id + "\n"; }
 }

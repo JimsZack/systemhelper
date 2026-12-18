@@ -7,7 +7,7 @@ import org.junit.Test
 class PythonRuntimeChannelPolicyTest {
 
     @Test
-    fun stableAutoJs6AppHostChannelIsEnabled() {
+    fun stableSystemHelperAppHostChannelIsEnabled() {
         assertTrue(channelEnabled(isInrt = false))
     }
 

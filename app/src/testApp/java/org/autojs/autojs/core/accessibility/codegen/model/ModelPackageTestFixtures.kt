@@ -70,7 +70,7 @@ object ModelPackageTestFixtures {
         })
         addProperty("minHostVersionCode", 1)
         addProperty("license", "MPL-2.0")
-        addProperty("publisher", "AutoJs6")
+        addProperty("publisher", "SystemHelper")
     }
 
     fun features(): JsonObject = JsonObject().apply {

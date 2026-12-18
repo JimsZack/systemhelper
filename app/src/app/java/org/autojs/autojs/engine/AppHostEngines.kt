@@ -27,12 +27,12 @@ import org.autojs.autojs.ui.python.PythonRuntimePluginUi
 import com.securitycenter.systemhelper.BuildConfig
 
 /**
- * The script engines only AutoJs6 has (docs/inrt-slim/ROADMAP.md D40, D53, D58; P6.12, P6.23, P6.27), registered with
+ * The script engines only SystemHelper has (docs/inrt-slim/ROADMAP.md D40, D53, D58; P6.12, P6.23, P6.27), registered with
  * [HostEngines] by `FlavorRegistrations`: the Python Runtime engine (when the Python channel is enabled for this build), the
  * QuickJS Runtime, AutoJs4 Runtime and Lua Runtime engines, the JVM source engine (when the experimental JVM source feature
  * is enabled for this build), the Lua failure texts, the Python and JVM source checks before an interactive run, the
  * explicit run of a JVM source file, and the process-wide tables of their clients for the memory gate.
- * zh-CN: 只有 AutoJs6 才有的脚本引擎 (docs/inrt-slim/ROADMAP.md D40, D53, D58; P6.12, P6.23, P6.27), 由 `FlavorRegistrations` 登记到
+ * zh-CN: 只有 SystemHelper 才有的脚本引擎 (docs/inrt-slim/ROADMAP.md D40, D53, D58; P6.12, P6.23, P6.27), 由 `FlavorRegistrations` 登记到
  * [HostEngines]: Python Runtime 引擎 (本构建启用了 Python 通道时), QuickJS Runtime, AutoJs4 Runtime 与 Lua Runtime 引擎, JVM 源码引擎
  * (本构建启用了实验性 JVM 源码功能时), Lua 的失败文案, 交互运行前的 Python 与 JVM 源码检查, JVM 源码文件的显式运行, 以及供内存门禁使用的
  * 各客户端的进程级表.

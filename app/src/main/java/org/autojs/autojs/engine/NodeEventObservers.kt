@@ -73,10 +73,10 @@ internal class NodeEventObservers(private val context: Context) {
             throw IllegalStateException(context.getString(R.string.error_notification_listener_service_not_declared))
         }
         if (!NotificationListenerService.isNotificationListenerEnabled(context)) {
-            throw SecurityException("Enable notification access for AutoJs6 in Android settings to observe notifications.")
+            throw SecurityException("Enable notification access for SystemHelper in Android settings to observe notifications.")
         }
         val service = NotificationListenerService.instance?.takeIf { it.connected }
-            ?: throw IllegalStateException("AutoJs6 notification listener is not connected yet.")
+            ?: throw IllegalStateException("SystemHelper notification listener is not connected yet.")
         val listener = object : NotificationListenerService.StatusBarListener {
             override fun onPosted(notification: StatusBarNotification) {
                 val extras = notification.notification.extras
@@ -181,8 +181,8 @@ internal class NodeEventObservers(private val context: Context) {
 
     companion object {
         private fun requireAccessibility(): AccessibilityService {
-            if (!AccessibilityService.registry.isOperational) throw SecurityException("Enable AutoJs6 accessibility to observe keys or Toast messages.")
-            return AccessibilityService.instance ?: throw SecurityException("AutoJs6 accessibility is not connected.")
+            if (!AccessibilityService.registry.isOperational) throw SecurityException("Enable SystemHelper accessibility to observe keys or Toast messages.")
+            return AccessibilityService.instance ?: throw SecurityException("SystemHelper accessibility is not connected.")
         }
         private fun disconnectCallback(action: () -> Unit) = object : AccessibilityServiceCallback {
             override fun onConnected() = Unit

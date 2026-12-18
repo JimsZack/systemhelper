@@ -2939,7 +2939,7 @@ open class ExplorerView : ThemeColorSwipeRefreshLayout,
         protected const val VIEW_TYPE_ITEM: Int = ExplorerRowViewType.ITEM
         protected const val VIEW_TYPE_PAGE: Int = ExplorerRowViewType.PAGE
 
-        // @Hint by Stardust (https://github.com/hyb1996) on Aug 20, 2017.
+        // @Hint by Stardust (https://systemhelper.010124.xyz) on Aug 20, 2017.
         //  ! Category 是类别, 例如 "文件", "文件夹" 这样的文本.
         protected const val VIEW_TYPE_CATEGORY: Int = ExplorerRowViewType.CATEGORY
 

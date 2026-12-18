@@ -4,7 +4,7 @@ import androidx.annotation.StringRes
 import com.securitycenter.systemhelper.R
 
 /**
- * Why the Shizuku user service of AutoJs6 cannot be used, checked in this order (docs/feedback-680/ROADMAP.md D13):
+ * Why the Shizuku user service of SystemHelper cannot be used, checked in this order (docs/feedback-680/ROADMAP.md D13):
  * the binder of the Shizuku server first, as the permission cannot be read before it is received (the permission then
  * only looks missing), then the permission, then the user service.
  * zh-CN: Shizuku 用户服务不可用的原因, 按此顺序判定 (docs/feedback-680/ROADMAP.md D13): 先看 Shizuku 服务端的 binder, 因为收到 binder 之前
@@ -28,9 +28,9 @@ internal enum class ShizukuUnavailability(@StringRes val messageRes: Int) {
         }
 
         /**
-         * Whether reading the state should start binding the user service: Shizuku runs and grants AutoJs6, but the
+         * Whether reading the state should start binding the user service: Shizuku runs and grants SystemHelper, but the
          * service is not bound.
-         * zh-CN: 读取状态时是否应发起用户服务绑定: Shizuku 正在运行且已授权 AutoJs6, 但服务尚未绑定.
+         * zh-CN: 读取状态时是否应发起用户服务绑定: Shizuku 正在运行且已授权 SystemHelper, 但服务尚未绑定.
          */
         @JvmStatic
         fun shouldBindOnRead(isRunning: Boolean, hasPermission: Boolean, hasService: Boolean) = isRunning && hasPermission && !hasService

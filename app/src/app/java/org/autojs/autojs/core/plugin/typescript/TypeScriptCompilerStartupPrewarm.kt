@@ -69,7 +69,7 @@ internal object TypeScriptCompilerStartupPrewarm {
                         pending.compareAndSet(completion, null)
                     }
                 },
-                "AutoJs6-TypeScript-Compiler-Prewarm",
+                "SystemHelper-TypeScript-Compiler-Prewarm",
             ).start()
             true
         } catch (error: Exception) {

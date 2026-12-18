@@ -21,7 +21,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 internal enum class ExplorerBatchRenameAvailability {
     MISSING,
 
-    /** The installed plugin needs a newer AutoJs6 than this one. zh-CN: 已安装的插件需要比当前更新的 AutoJs6. */
+    /** The installed plugin needs a newer SystemHelper than this one. zh-CN: 已安装的插件需要比当前更新的 SystemHelper. */
     HOST_TOO_OLD,
     DISABLED,
     UNAUTHORIZED,

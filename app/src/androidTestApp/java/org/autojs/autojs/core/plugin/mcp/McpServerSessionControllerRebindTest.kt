@@ -188,12 +188,12 @@ class McpServerSessionControllerRebindTest {
     }
 
     @Test
-    fun aPluginStoppedOutsideAutoJs6IsNotRebound() {
+    fun aPluginStoppedOutsideSystemHelperIsNotRebound() {
         openRunning()
         available.set(false)
         killPlugin()
         val stopped = awaitStatus("stopped without rebinding") { it.state == McpServerContract.STATE_STOPPED }
-        assertTrue(stopped.lastError!!, stopped.lastError!!.contains("stopped outside AutoJs6"))
+        assertTrue(stopped.lastError!!, stopped.lastError!!.contains("stopped outside SystemHelper"))
         assertEquals(emptyList<Long>(), sleeps)
         assertEquals(1, opens.get())
     }
@@ -206,7 +206,7 @@ class McpServerSessionControllerRebindTest {
         available.set(false)
         releaseSleep()
         val stopped = awaitStatus("stopped without rebinding") { it.state == McpServerContract.STATE_STOPPED }
-        assertTrue(stopped.lastError!!, stopped.lastError!!.contains("stopped outside AutoJs6"))
+        assertTrue(stopped.lastError!!, stopped.lastError!!.contains("stopped outside SystemHelper"))
         assertEquals(1, opens.get())
     }
 

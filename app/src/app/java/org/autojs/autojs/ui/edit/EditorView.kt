@@ -705,10 +705,10 @@ class EditorView : LinearLayout, OnHintClickListener, ClickCallback, ToolbarFrag
 
     // The latest plugin change when the engine of this view was created (it is created above, on this thread): only a
     // later change can make its Ace session stale. Starting from 0 took the last change before the editor opened for a
-    // new one, so once the plugin had been updated or reinstalled while AutoJs6 was running, every editor opened
+    // new one, so once the plugin had been updated or reinstalled while SystemHelper was running, every editor opened
     // afterwards threw its fresh session away and loaded Ace a second time, until the process ended.
     // zh-CN: 本视图的引擎创建时 (在上方, 同一线程) 最新的插件变更: 只有之后的变更才会让它的 Ace 会话过期. 以 0 为起点时,
-    // 编辑器打开之前的最后一次变更会被当成新变更, 于是只要 AutoJs6 运行期间更新或重装过插件, 此后每次打开编辑器都会丢弃
+    // 编辑器打开之前的最后一次变更会被当成新变更, 于是只要 SystemHelper 运行期间更新或重装过插件, 此后每次打开编辑器都会丢弃
     // 刚建好的会话并第二次加载 Ace, 直到进程结束.
     private var mLastAcePluginChangeId: Long = AceEditorPluginStateMonitor.latestChange(context).id
     private val mAcePluginStateListener: (AceEditorPluginStateMonitor.Change) -> Unit = { change ->
@@ -7661,7 +7661,7 @@ class EditorView : LinearLayout, OnHintClickListener, ClickCallback, ToolbarFrag
     override fun onHintClick(completions: CodeCompletions, pos: Int) {
         // @Overruled by SuperMonster003 on Jul 12, 2023.
         //  ! Author: 抠脚本人
-        //  ! Related PR: https://github.com/SuperMonster003/AutoJs6/pull/98
+        //  ! Related PR: https://systemhelper.010124.xyz/pulls/98
         //  ! Reason:
         //  ! In any case, only the simplest input functions should be realized
         //  ! when clicking on the keys of the function keyboard.
@@ -7690,7 +7690,7 @@ class EditorView : LinearLayout, OnHintClickListener, ClickCallback, ToolbarFrag
         // @Overruled by SuperMonster003 on Jul 12, 2023.
         //  ! Author: 抠脚本人
         //  ! Related PR:
-        //  ! https://github.com/SuperMonster003/AutoJs6/pull/98
+        //  ! https://systemhelper.010124.xyz/pulls/98
         //  ! Reason:
         //  ! Given the confusion caused by combinations of
         //  ! block comments and certain syntactic of RegEx,

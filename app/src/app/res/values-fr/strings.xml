@@ -53,7 +53,7 @@
     <string name="content_plugin_package_cache_clear">Supprimer les paquets conservés par le centre des plugins (%1$s)? Ils seront téléchargés à nouveau au besoin.</string>
     <string name="content_way_of_output_for_recorded_script">Sélectionnez un mode de sortie pour le script enregistré</string>
     <string name="current_available_abi_options">Liste actuelle des options \"abi\" disponibles</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper est un outil JavaScript automatisé pour Android, qui est open-source et cloné de \"hyb1996/Auto.js\".\n\nCe projet n\'est plus maintenu. Son code source et les discussions passées restent consultables sur le dépôt GitHub.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper est un outil d\'automatisation JavaScript open source pour Android. Il fournit une automatisation basée sur le service d\'accessibilité, l\'édition et le packaging de scripts, ainsi qu\'un écosystème de plugins.\n\nEn savoir plus : https://systemhelper.010124.xyz.</string>
     <string name="description_about_app_tips_preference">1. Maintenez enfoncée l\'icône de l\'application sur la page \"À propos de l\'application et du développeur\" pour accéder à la page des options de développement d\'SystemHelper.</string>
     <string name="description_accessibility_service">Le service d\'accessibilité est la capacité centrale d\'SystemHelper pour l\'automatisation. Il sert à lire les informations des contrôles à l\'écran et à simuler des interactions telles que [ appuyer / faire glisser / saisir ].\n\nLa plupart des fonctions liées à l\'automatisation, ainsi que des outils comme l\'analyse de mise en page, nécessitent l\'activation du service d\'accessibilité pour fonctionner correctement.</string>
     <string name="description_ace_action_favorites">Les actions favorites enregistrent les actions de l\'éditeur utilisées fréquemment, comme exécuter, enregistrer, mettre en forme, utiliser les actions de menu, effectuer un appui prolongé et modifier les paramètres de l\'éditeur. Appuyez sur l\'étoile pour ouvrir la liste, sur un élément pour répéter l\'action, maintenez l\'étoile pour répéter l\'action la plus récente, faites glisser les éléments pour les réorganiser, balayez vers la droite pour les épingler ou les désépingler et vers la gauche pour les supprimer.</string>
@@ -134,7 +134,7 @@
     <string name="description_r8_compiler_explicit_preference">Désactivé par défaut. Seul runtime.loadJarWithR8 utilise ce provider R8 au composant exact et signé comme l\'hôte. L\'entrée exige des keep rules explicites et applique un shrinking, une optimization et une obfuscation complets. Tout échec de sélection, provider, compilation, artefact, cache ou chargement reste une erreur R8 et ne se replie jamais sur D8/dx. runtime.loadJar et runtime.loadJarWithClasspath restent inchangés.</string>
     <string name="description_release_history_preference">Consulter l\'historique des versions publiées d\'SystemHelper sur GitHub ainsi que les statistiques des principales catégories.</string>
     <string name="description_restart_strategy">La stratégie de redémarrage n\'affecte que le bouton de redémarrage dans le tiroir de la page d\'accueil.\n\nRedémarrage rapide : redémarre rapidement l\'application. Si le redémarrage échoue ou qu\'un comportement inattendu survient, essayez de passer à \"Redémarrage planifié\".\nRedémarrage planifié : configure à l\'avance une tâche de courte durée. Après l\'arrêt de l\'application, elle redémarrera selon la planification afin de relancer l\'application.</string>
-    <string name="description_rhino_java_primitive_wrap">Interrupteur activé (par défaut) : les valeurs retournées par les méthodes Java de type Number/Boolean/Character sont encapsulées comme objets Java et exposées au script (String exclu). typeof vaut \"object\", species vaut \"JavaObject\" ; les méthodes Java restent accessibles, ce qui permet de conserver les caractéristiques de type précises de Java et la résolution de surcharge.\n\nInterrupteur désactivé : les types ci-dessus ne sont plus encapsulés et sont exposés directement comme primitives JavaScript (number/boolean/chaîne à un seul caractère). typeof correspond au type JavaScript respectif, plus conforme à la sémantique/à l\'écosystème JavaScript. Il est toujours possible de déclarer explicitement un wrapper Java avec new, par ex. new java.lang.Boolean(true).\n\nVoir : https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">Interrupteur activé (par défaut) : les valeurs retournées par les méthodes Java de type Number/Boolean/Character sont encapsulées comme objets Java et exposées au script (String exclu). typeof vaut \"object\", species vaut \"JavaObject\" ; les méthodes Java restent accessibles, ce qui permet de conserver les caractéristiques de type précises de Java et la résolution de surcharge.\n\nInterrupteur désactivé : les types ci-dessus ne sont plus encapsulés et sont exposés directement comme primitives JavaScript (number/boolean/chaîne à un seul caractère). typeof correspond au type JavaScript respectif, plus conforme à la sémantique/à l\'écosystème JavaScript. Il est toujours possible de déclarer explicitement un wrapper Java avec new, par ex. new java.lang.Boolean(true).\n\nVoir : https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">Applications installées pouvant gérer les droits root. Ouvrez une application pour vérifier ses autorisations, ou ajoutez un candidat manuellement.</string>
     <string name="description_root_mode_preference">Si l\'appareil utilise une méthode d\'accès Root non standard ou si la détection des droits Root donne un résultat incorrect, vous pouvez choisir \"Forcer le mode Root\" ou \"Forcer le mode sans Root\".</string>
     <string name="description_root_record_out_file_type_preference">Type binaire : non modifiable, avec l\'extension de fichier \"auto\".\nType JavaScript : peut être édité ou copié directement, avec l\'extension de fichier \"js\".</string>
@@ -288,7 +288,7 @@
     <string name="error_autojs4_project_main_missing">Le project.json du projet ne contient aucun script main exécutable</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">Le runtime AutoJs4 s\'est arrêté de façon inattendue</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime n\'a pas la permission \"%1$s\", accordez-la dans les paramètres du plugin</string>
-    <string name="error_cannot_connect_to_github">Impossible de se connecter à GitHub</string>
+    <string name="error_cannot_connect_to_update_service">Impossible de se connecter au service de mise à jour</string>
     <string name="error_cannot_find_editor_view_from_child_view">Impossible de trouver l\'EditorView depuis la vue enfant : %s</string>
     <string name="error_check_for_update">Fail to check for updates</string>
     <string name="error_color_library_file_malformed">Le fichier n\'est pas un JSON valide</string>
@@ -299,12 +299,12 @@
     <string name="error_color_library_too_many_items">La bibliothèque de couleurs \"%1$s\" contient plus de %2$d couleurs ou groupes</string>
     <string name="error_conditions_not_met_for_record">L\'enregistrement de scripts nécessite au moins l\'une des conditions suivantes:\n- Accès root\n- Accès Shizuku</string>
     <string name="error_connection_failed_with_host">Échec de la connexion à \"%1$s\".</string>
-    <string name="error_corresponding_github_release_may_not_published">La version GitHub correspondante n\'a peut-être pas encore été publiée.</string>
+    <string name="error_corresponding_release_may_not_published">La version correspondante du service de mise à jour n\'a peut-être pas encore été publiée.</string>
     <string name="error_document_preview_file_too_large">Le fichier dépasse la limite d\'aperçu (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">La vérification de l\'encodage du fichier est incomplète. Ouvrez l\'encodage du fichier et utilisez Recharger ou Convertir avant d\'enregistrer.</string>
     <string name="error_editor_engine_not_responding">Le moteur de l\'éditeur ne répond pas. L\'enregistrement ou l\'exécution a été annulé, veuillez réessayer</string>
     <string name="error_empty_broadcast_selection">Il faut sélectionner au moins une diffusion.</string>
-    <string name="error_empty_github_release_assets">Aucun actif de la version GitHub à télécharger.</string>
+    <string name="error_empty_release_assets">Aucune ressource de version à télécharger.</string>
     <string name="error_explorer_action_archive_busy">Une autre opération sur l\'archive est en cours. Réessayez plus tard.</string>
     <string name="error_explorer_action_archive_changed">L\'archive a été modifiée, déplacée ou supprimée. Rouvrez-la.</string>
     <string name="error_explorer_action_archive_connection_lost">Connexion au plugin d\'archive perdue. Rouvrez l\'archive.</string>
@@ -350,12 +350,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">L\'enregistrement est bloqué car des octets source non valides ont été remplacés. Ouvrez l\'encodage du fichier et utilisez explicitement Recharger ou Convertir.</string>
     <string name="error_file_state_unknown_reload_required">L\'état du fichier d\'origine est inconnu. Rechargez le fichier avant de continuer.</string>
     <string name="error_gallery_plugin_unavailable">Le plugin 3-Maple Image n\'est pas disponible. Installez-le, activez-le ou mettez-le à jour dans le Centre des plugins, puis réessayez.</string>
-    <string name="error_get_github_latest_release">Impossible d\'obtenir la dernière version GitHub</string>
+    <string name="error_get_latest_release">Impossible d\'obtenir la dernière version du service de mise à jour</string>
     <string name="error_illegal_url_argument" formatted="false">L\'URL doit commencer par un protocole comme \"https://\" et ainsi de suite</string>
     <string name="error_input_fields_check_failed">Échec de la vérification du champ de saisie</string>
     <string name="error_installer_plugin_required_for_package_format">Les paquets au format %1$s ne peuvent être installés qu\'avec le plugin %2$s. Installez-le ou activez-le dans le Centre des plugins.</string>
     <string name="error_invalid_color">Couleur invalide</string>
-    <string name="error_invalid_github_repo">Invalide le dépôt GitHub : %s</string>
+    <string name="error_invalid_update_repository">Dépôt de mise à jour invalide : %s</string>
     <string name="error_invalid_ip_address">Adresse IP invalide</string>
     <string name="error_invalid_number_input">Saisissez un nombre entier supérieur ou égal à 0</string>
     <string name="error_invalid_path">Chemin invalide : %1$s</string>
@@ -807,7 +807,7 @@
     <string name="summary_plugin_settings_page_terminal">Taille du texte, couleurs et police du terminal, intégration Node.js, notifications de fin de commande</string>
     <string name="summary_plugin_settings_page_three_stove_agent">Préréglage par défaut, mode d\'accès, groupes d\'outils, limites, saisie vocale, bulle flottante, alertes</string>
     <string name="summary_plugin_show_official_plugins">Afficher les plugins installables en ligne depuis les dépôts officiels</string>
-    <string name="summary_plugin_show_third_party_plugins">Afficher les plugins installables en ligne repertories dans Auto.js-SDK-Plugins-Garage</string>
+    <string name="summary_plugin_show_third_party_plugins">Afficher les plugins installables en ligne repertories dans le catalogue de plugins SystemHelper</string>
     <string name="summary_plugin_variant_priority_manage">Lorsque plusieurs variantes existent pour le même moteur de plugin, les plugins disponibles peuvent être utilisés dans l\'ordre en ajustant la priorité des variantes</string>
     <string name="summary_plugin_visibility_hidden">Ce plugin est masqué dans la liste du Centre des plugins</string>
     <string name="summary_pre_execute_script">Exécuter avant le fichier script</string>

@@ -34,12 +34,12 @@ internal class RuntimeShellBridge(
     private inner class Pending { val cancelled=AtomicBoolean(false);@Volatile var entry:Entry?=null }
     private val pending=ConcurrentHashMap<String,Pending>()
     fun cancelRequest(id:String){pending[id]?.let { it.cancelled.set(true);it.entry?.close() }}
-    private val timers = Executors.newSingleThreadScheduledExecutor { r -> Thread(r,"AutoJs6ShellTimeout").apply { isDaemon=true } }
+    private val timers = Executors.newSingleThreadScheduledExecutor { r -> Thread(r,"SystemHelperShellTimeout").apply { isDaemon=true } }
     val activeCount get() = processes.size
 
     fun dispatch(request: NodeBridgeRequest, callback: (NodeBridgeResponse) -> Unit) {
         val operation=if(request.method=="exec")Pending().also{pending[request.id]=it}else null
-        thread(name="AutoJs6Shell-${request.method}",isDaemon=true) {
+        thread(name="SystemHelperShell-${request.method}",isDaemon=true) {
             val response=try { NodeBridgeResponse.success(request.id,NodeBridgeJson.valueToJson(invoke(request,operation))) }
             catch(e: LimitReached){NodeBridgeResponse.failure(request.id,NodeBridgeError.resourceLimit(e.message!!,request.module,request.method))}
             catch(e: SecurityException){NodeBridgeResponse.failure(request.id,NodeBridgeError.permissionDenied(e.message ?: "Shell access denied",request.module,request.method))}
@@ -145,7 +145,7 @@ internal class RuntimeShellBridge(
                             val n=minOf(bytes.size,(max-out.size()-err.size()).coerceAtLeast(0));target.write(bytes,0,n);if(n<bytes.size)truncated=true
                         }
                         "exit" -> {
-                            val message=if(event.getBoolean("timedOut"))"\nAutoJs6 shell command timed out after ${options.optLong("timeoutMs",30000)}ms."else ""
+                            val message=if(event.getBoolean("timedOut"))"\nSystemHelper shell command timed out after ${options.optLong("timeoutMs",30000)}ms."else ""
                             val text=NodeBridgeShellOutput.bound(out.toString("UTF-8"),err.toString("UTF-8")+message,max)
                             return JSONObject().put("code",event.getInt("code")).put("stdout",text.first).put("stderr",text.second)
                                 .put("timedOut",event.getBoolean("timedOut")).put("truncated",truncated)
@@ -173,13 +173,13 @@ internal class RuntimeShellBridge(
         fun offer(event:JSONObject){synchronized(queueLock){while(queue.size>=32&&!ended.get())queueLock.wait();if(!ended.get()){queue.addLast(event);queueLock.notifyAll()}}}
         fun start(timeoutMs:Long){
             if(timeoutMs>0)timeout=timers.schedule({terminate(true)},timeoutMs,TimeUnit.MILLISECONDS)
-            fun pump(input:java.io.InputStream,type:String)=thread(name="AutoJs6Shell-$type",isDaemon=true){
+            fun pump(input:java.io.InputStream,type:String)=thread(name="SystemHelperShell-$type",isDaemon=true){
                 try{input.use{val bytes=ByteArray(4096);while(!ended.get()){val n=it.read(bytes);if(n<0)break;offer(JSONObject().put("type",type).put("data",Base64.encodeToString(bytes,0,n,Base64.NO_WRAP)))}}}
                 catch(e:Exception){if(!ended.get() && !terminating && isAlive())offer(JSONObject().put("type","error").put("message",e.message.orEmpty()))}
                 finally{offer(JSONObject().put("type","end").put("stream",type))}
             }
             val out=pump(process.inputStream,"stdout");val err=pump(process.errorStream,"stderr")
-            thread(name="AutoJs6ShellExit",isDaemon=true){
+            thread(name="SystemHelperShellExit",isDaemon=true){
                 try{code=process.waitFor();timeout?.cancel(false);out.join();err.join();offer(JSONObject().put("type","exit").put("code",if(timedOut)124 else code).put("timedOut",timedOut))}
                 catch(_:InterruptedException){close()}
             }

@@ -7,14 +7,14 @@ import java.util.EnumMap
 import java.util.concurrent.ConcurrentHashMap
 
 /**
- * The services of the AutoJs6-only plugin modules (`installer`, `gallery`, `terminal`) that a script runtime holds and closes
+ * The services of the SystemHelper-only plugin modules (`installer`, `gallery`, `terminal`) that a script runtime holds and closes
  * on exit (docs/inrt-slim/ROADMAP.md D54, D62). The runtime does not reference the service classes: each flavor registers
- * the factories it has ([register], from `FlavorRegistrations.install`; AutoJs6 registers all three, a packaged app none),
+ * the factories it has ([register], from `FlavorRegistrations.install`; SystemHelper registers all three, a packaged app none),
  * and the runtime constructor calls [create] for each slot where it created the service before P6.24, so a service is
  * created on the same thread, in the same order and closed at the same stage as when it was a field.
  *
- * zh-CN: 脚本运行时持有并在退出时关闭的 AutoJs6 专用插件模块服务 (`installer`, `gallery`, `terminal`; docs/inrt-slim/ROADMAP.md D54, D62).
- * 运行时不引用这些服务类: 每个风味登记自己有的工厂 ([register], 在 `FlavorRegistrations.install` 中; AutoJs6 登记全部三个, 打包应用一个也不登记),
+ * zh-CN: 脚本运行时持有并在退出时关闭的 SystemHelper 专用插件模块服务 (`installer`, `gallery`, `terminal`; docs/inrt-slim/ROADMAP.md D54, D62).
+ * 运行时不引用这些服务类: 每个风味登记自己有的工厂 ([register], 在 `FlavorRegistrations.install` 中; SystemHelper 登记全部三个, 打包应用一个也不登记),
  * 运行时的构造函数在 P6.24 之前创建该服务的位置对每个槽位调用 [create], 因此服务的创建线程, 次序与关闭阶段都与它还是字段时一样.
  */
 internal class ScriptRuntimeHostServices {

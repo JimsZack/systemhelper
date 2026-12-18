@@ -337,7 +337,7 @@ class UiPreviewServiceTest {
         }
         assertEquals(UiPreviewContract.ATTRIBUTE_OUTCOME_UNSUPPORTED, byAttr.getValue("android:onClick").getString(UiPreviewContract.Diagnostic.OUTCOME))
         assertEquals(UiPreviewContract.ATTRIBUTE_OUTCOME_UNKNOWN, byAttr.getValue("android:noSuchAttribute").getString(UiPreviewContract.Diagnostic.OUTCOME))
-        // AutoJs6 XML keeps its rules: an unknown attribute is silently ignored, a declared unsupported one fails.
+        // SystemHelper XML keeps its rules: an unknown attribute is silently ignored, a declared unsupported one fails.
         val autojs = service.setLayout(id, layout("<vertical><text text=\"a\" noSuchAttribute=\"1\"/></vertical>"), snapshotFile().second)
         assertEquals(UiPreviewContract.OUTCOME_APPLIED, outcome(autojs))
         assertEquals("[]", autojs.getString(UiPreviewContract.KEY_DIAGNOSTICS_JSON))

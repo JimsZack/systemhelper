@@ -105,7 +105,7 @@ object PluginInstructionProvider {
                 connectTimeout = 4_000
                 readTimeout = 4_000
                 setRequestProperty("Accept", "text/markdown,text/plain,*/*")
-                setRequestProperty("User-Agent", "AutoJs6-PluginInstruction")
+                setRequestProperty("User-Agent", "SystemHelper-PluginInstruction")
             }
             try {
                 conn.inputStream.bufferedReader(StandardCharsets.UTF_8).use { it.readText() }

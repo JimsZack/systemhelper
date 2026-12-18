@@ -10,7 +10,7 @@ internal object BunAutomationPrograms {
         const label=await app.getAppName(app.packageName);if(!label)throw Error('Application label');
         const packages=await app.getInstalledApps({includeSystem:false});if(!packages.some(p=>p.packageName===app.packageName))throw Error('Package list');
         eq(app.intent({action:'VIEW',flags:[1,2]}).flags,3,'Intent flags');eq(app.parseUri('https://example.invalid/p?q=v').host,'example.invalid','URI');
-        await clipboard.setText('AutoJs6 owned clipboard fixture');eq(await clipboard.getText(),'AutoJs6 owned clipboard fixture','Clipboard');eq(await clipboard.hasText(),true,'Has text');
+        await clipboard.setText('SystemHelper owned clipboard fixture');eq(await clipboard.getText(),'SystemHelper owned clipboard fixture','Clipboard');eq(await clipboard.hasText(),true,'Has text');
         await clipboard.setText('');eq(await clipboard.hasText(),false,'Empty clipboard');
         return {packageName:app.packageName,label,packages:packages.length,clipboard:true};
     """.trimIndent()

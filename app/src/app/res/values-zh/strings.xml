@@ -49,7 +49,9 @@
     <string name="content_plugin_package_cache_clear">删除插件中心保留的安装包 (%1$s)? 需要时会重新下载.</string>
     <string name="content_way_of_output_for_recorded_script">选择一个已录制脚本的输出方式</string>
     <string name="current_available_abi_options">当前可用的 \"abi\" 选项</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper 是 Android 平台支持无障碍服务的 JavaScript 自动化工具, 克隆 (clone) 自 \"hyb1996/Auto.js\" 且保持开源.\n\n本项目已停止维护, 源码与历史讨论可在项目的 GitHub 仓库查阅.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper 是 Android 平台的开源 JavaScript 自动化工具, 提供基于无障碍服务的自动化, 脚本编辑与打包, 以及插件生态.
+
+更多信息请访问 https://systemhelper.010124.xyz.</string>
     <string name="description_about_app_tips_preference">1. 在 \"关于应用与开发者\" 页面长按应用图标可跳转至 SystemHelper 开发者选项页面</string>
     <string name="description_accessibility_service">无障碍服务是 SystemHelper 实现自动化操作的核心能力, 用于读取屏幕控件信息并模拟 [ 点击 / 滑动 / 输入 ] 等交互.\n\n自动化相关的大部分功能函数以及布局分析工具等, 均需要启用无障碍服务才能正常工作.</string>
     <string name="description_ace_action_favorites">行为收藏夹会记录常用的编辑器行为, 例如运行/保存/格式化/菜单操作/长按菜单操作以及编辑器设置操作. 点击星星按钮可打开此列表, 点击条目可重新执行对应行为, 长按星星按钮可重复上一次行为, 拖动条目可调整顺序, 向右滑动可固定或取消固定, 向左滑动可删除.</string>
@@ -130,7 +132,7 @@
     <string name="description_r8_compiler_explicit_preference">默认关闭. 只有 runtime.loadJarWithR8 会使用此精确组件且与宿主同签名的 R8 provider. 该入口要求显式 keep rules, 并执行完整的 shrinking, optimization 与 obfuscation. 选择, provider, 编译, 产物, 缓存或加载任一失败都会保持为 R8 错误, 绝不回退到 D8/dx. runtime.loadJar 与 runtime.loadJarWithClasspath 的语义不变.</string>
     <string name="description_release_history_preference">查看 SystemHelper 在 GitHub 发行版本的历史更新记录及重要分类的统计数据.</string>
     <string name="description_restart_strategy">重启策略仅作用于主页抽屉栏的重启按钮.\n\n快速重启: 快速重启应用, 如果重启失败或出现非预期情况, 可尝试切换至 \"计划重启\".\n计划重启: 提前设置一个短时定时任务, 应用停止后会再次定时启动, 以实现应用重启.</string>
-    <string name="description_rhino_java_primitive_wrap">开关启用 (默认): 将 Java 方法返回的 Number/Boolean/Character 包装为 Java 对象暴露到脚本 (String 除外). typeof 为 \"object\", species 为 \"JavaObject\", 可访问这些对象的 Java 方法, 利于保留 Java 精确类型特征与方法重载行为.\n\n开关禁用: 不再包装上述类型, 直接作为 JavaScript 基元值 (number/boolean/单字符字符串). typeof 为相应 JavaScript 类型, 更贴近 JavaScript 语义与生态. 但仍可通过 new 关键字显式声明一个 Java 包装类型, 如 new java.lang.Boolean(true).\n\n参阅: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">开关启用 (默认): 将 Java 方法返回的 Number/Boolean/Character 包装为 Java 对象暴露到脚本 (String 除外). typeof 为 \"object\", species 为 \"JavaObject\", 可访问这些对象的 Java 方法, 利于保留 Java 精确类型特征与方法重载行为.\n\n开关禁用: 不再包装上述类型, 直接作为 JavaScript 基元值 (number/boolean/单字符字符串). typeof 为相应 JavaScript 类型, 更贴近 JavaScript 语义与生态. 但仍可通过 new 关键字显式声明一个 Java 包装类型, 如 new java.lang.Boolean(true).\n\n参阅: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">可能管理 root 权限的已安装应用. 可打开应用查看授权设置, 或手动添加候选应用.</string>
     <string name="description_root_mode_preference">如果设备使用非常规 Root 方式或 Root 权限检测结果异常, 可设置 \"强制 Root 模式\" 或 \"强制非 Root 模式\".</string>
     <string name="description_root_record_out_file_type_preference">二进制文件: 不可编辑, 文件扩展名为 \"auto\"\nJavaScript 文件: 可编辑或直接复制, 文件扩展名为 \"js\"</string>
@@ -284,7 +286,7 @@
     <string name="error_autojs4_project_main_missing">项目的 project.json 缺少可运行的 main 入口脚本</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">AutoJs4 运行时意外退出</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime 缺少权限 \"%1$s\", 请在插件设置中授予</string>
-    <string name="error_cannot_connect_to_github">无法连接到 GitHub</string>
+    <string name="error_cannot_connect_to_update_service">无法连接到更新服务</string>
     <string name="error_cannot_find_editor_view_from_child_view">无法在子控件 %s 中找到 EditorView</string>
     <string name="error_check_for_update">检查更新失败</string>
     <string name="error_color_library_file_malformed">文件不是有效的 JSON</string>
@@ -295,12 +297,12 @@
     <string name="error_color_library_too_many_items">颜色库 \"%1$s\" 的颜色或组超过 %2$d 个</string>
     <string name="error_conditions_not_met_for_record">脚本录制需至少满足以下条件之一:\n- Root 权限\n- Shizuku 权限</string>
     <string name="error_connection_failed_with_host">连接至 \"%1$s\" 失败.</string>
-    <string name="error_corresponding_github_release_may_not_published">对应的 GitHub 发行版可能还未发布</string>
+    <string name="error_corresponding_release_may_not_published">对应的发行版可能还未发布</string>
     <string name="error_document_preview_file_too_large">文件超出预览限制 (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">文件编码验证尚未完成. 保存前请打开文件编码并使用重新加载或转换.</string>
     <string name="error_editor_engine_not_responding">编辑器引擎未响应, 已取消本次保存或运行, 请重试</string>
     <string name="error_empty_broadcast_selection">需至少选择一个广播事件</string>
-    <string name="error_empty_github_release_assets">无可供下载的 GitHub 发行版资源</string>
+    <string name="error_empty_release_assets">无可供下载的发行版资源</string>
     <string name="error_explorer_action_archive_busy">另一项压缩包操作尚未结束. 请稍后再试.</string>
     <string name="error_explorer_action_archive_changed">压缩包已被修改, 移动或删除. 请重新打开.</string>
     <string name="error_explorer_action_archive_connection_lost">与压缩包插件的连接已断开. 请重新打开压缩包.</string>
@@ -346,12 +348,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">由于无效源字节已被替换, 保存已被阻止. 请打开文件编码并明确使用重新加载或转换.</string>
     <string name="error_file_state_unknown_reload_required">原始文件状态未知. 请先重新加载文件再继续.</string>
     <string name="error_gallery_plugin_unavailable">3-Maple Image 插件不可用. 请在插件中心安装, 启用或更新后重试.</string>
-    <string name="error_get_github_latest_release">无法获取最新的 GitHub 发行版</string>
+    <string name="error_get_latest_release">无法获取更新服务的最新发行版</string>
     <string name="error_illegal_url_argument" formatted="false">URL 需以协议标识开头 (如 \"https://\" 等)</string>
     <string name="error_input_fields_check_failed">输入字段检查未通过</string>
     <string name="error_installer_plugin_required_for_package_format">%1$s 格式的安装包只能由 %2$s 插件安装. 请在插件中心安装或启用该插件.</string>
     <string name="error_invalid_color">无效的颜色</string>
-    <string name="error_invalid_github_repo">无效的 GitHub 仓库: %s</string>
+    <string name="error_invalid_update_repository">无效的更新仓库: %s</string>
     <string name="error_invalid_ip_address">无效的 IP 地址</string>
     <string name="error_invalid_number_input">请输入 0 或更大的整数</string>
     <string name="error_invalid_path">无效的路径: %1$s</string>
@@ -803,7 +805,7 @@
     <string name="summary_plugin_settings_page_terminal">字体大小, 终端配色与字体, Node.js 集成, 命令完成通知</string>
     <string name="summary_plugin_settings_page_three_stove_agent">默认预设, 操作权限, 工具组, 运行上限, 语音输入, 悬浮球, 提醒</string>
     <string name="summary_plugin_show_official_plugins">展示官方仓库中的可在线安装插件</string>
-    <string name="summary_plugin_show_third_party_plugins">展示 Auto.js-SDK-Plugins-Garage 中收录的可在线安装插件</string>
+    <string name="summary_plugin_show_third_party_plugins">展示 SystemHelper 插件目录 中收录的可在线安装插件</string>
     <string name="summary_plugin_variant_priority_manage">当同一插件引擎存在多个变体时, 可通过调整变体优先级按顺序使用可用插件</string>
     <string name="summary_plugin_visibility_hidden">此插件已从插件中心列表隐藏</string>
     <string name="summary_pre_execute_script">在脚本文件之前执行</string>

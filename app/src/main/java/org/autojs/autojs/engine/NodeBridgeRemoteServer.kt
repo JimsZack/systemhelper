@@ -21,7 +21,7 @@ internal object NodeBridgeRemoteServer {
         }
         if (!LocalNetworkPermission.isGranted(context)) {
             callback(NodeBridgeResponse.failure(request.id, NodeBridgeError.permissionDenied(
-                "Allow AutoJs6 to access nearby devices / the local network on the phone, then retry. The MCP Server plugin's permission is separate.",
+                "Allow SystemHelper to access nearby devices / the local network on the phone, then retry. The MCP Server plugin's permission is separate.",
                 request.module, request.method)))
             return
         }
@@ -40,7 +40,7 @@ internal object NodeBridgeRemoteServer {
                 callback(NodeBridgeResponse.failure(request.id, when (error) {
                     is TimeoutException -> NodeBridgeError.timeout(request.module, request.method)
                     is SecurityException -> NodeBridgeError.permissionDenied(error.message ?: "Local network access denied.", request.module, request.method)
-                    else -> NodeBridgeError.providerFailed("Could not start AutoJs6 remote server on port ${DevPluginService.Port.AJ_SERVER}: ${error.message ?: error.javaClass.simpleName}", request.module, request.method)
+                    else -> NodeBridgeError.providerFailed("Could not start SystemHelper remote server on port ${DevPluginService.Port.AJ_SERVER}: ${error.message ?: error.javaClass.simpleName}", request.module, request.method)
                 }))
             })
     }

@@ -19,7 +19,7 @@ import java.util.concurrent.TimeUnit
  */
 internal class NodeMediaPlayback(private val context: Context, private val resolveFile: (String) -> File?) {
     private val executor = Executors.newSingleThreadExecutor { task ->
-        Thread(task, "AutoJs6NodeMediaPlayback").apply { isDaemon = true }
+        Thread(task, "SystemHelperNodeMediaPlayback").apply { isDaemon = true }
     }
     @Volatile private var closed = false
     private var player: ScriptMusicPlayer? = null

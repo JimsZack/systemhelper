@@ -31,7 +31,7 @@ import java.util.concurrent.atomic.AtomicReference
 
 /**
  * Opt-in R4 project vertical slice. This deliberately starts at [ProjectLauncher] and proves
- * the minimum workspace behavior plus the R5 immutable AutoJs6 snapshot API: a two-key manifest,
+ * the minimum workspace behavior plus the R5 immutable SystemHelper snapshot API: a two-key manifest,
  * sibling import, scoped data read, plugin-private project cwd, and no JavaScript fallback.
  */
 class PythonR4ProjectSmokeInstrumentationTest {
@@ -51,7 +51,7 @@ class PythonR4ProjectSmokeInstrumentationTest {
             InstrumentationRegistry.getArguments().getString(ARG_ENABLED).toBoolean(),
         )
         assumeTrue(
-            "R4 project smoke requires the normal AutoJs6 app host rather than a packaged INRT app",
+            "R4 project smoke requires the normal SystemHelper app host rather than a packaged INRT app",
             !BuildConfig.isInrt,
         )
         assertTrue("R4 project smoke requires API 24 or newer", Build.VERSION.SDK_INT >= 24)

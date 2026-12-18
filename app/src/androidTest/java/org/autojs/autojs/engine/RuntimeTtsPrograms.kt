@@ -17,7 +17,7 @@ internal object RuntimeTtsPrograms {
                 voice=voices.find(v=>v.locale.startsWith('zh'))||voices.find(v=>v.locale.startsWith('en'))||voices[0];
                 await tts.configure({engine:engine.name,voice:voice.name,volume:0,usage:'media',timeout:20000});
                 output=directory+'/runtime-tts-'+Date.now()+'-'+Math.random().toString(16).slice(2)+'.wav';
-                task=await tts.synthesis('你好 AutoJs6',relativeDirectory?output.slice(directory.length+1):output,{audioEvents:true});
+                task=await tts.synthesis('你好 SystemHelper',relativeDirectory?output.slice(directory.length+1):output,{audioEvents:true});
                 for(const name of ['queued','start','synthesis','audio','done'])task.on(name,value=>{
                     if(name==='audio'&&!(value.data instanceof Uint8Array))throw Error('Audio event bytes are not typed');
                     events.push(name);
@@ -42,7 +42,7 @@ internal object RuntimeTtsPrograms {
             eq(tts.QUEUE_FLUSH,'flush','queue constant');eq(tts.QUEUE_ADD,'add','add constant');
             eq(tts.getMaxInputLength(),tts.maxInputLength,'input limit');
             eq((await tts.config()).volume,0,'muted options');
-            const spoken=await tts.enqueue('AutoJs6',{volume:0});eq(spoken.status,'done','muted speech');
+            const spoken=await tts.enqueue('SystemHelper',{volume:0});eq(spoken.status,'done','muted speech');
             const silent=await tts.silenceTask(10000);await silent.stop();
             let cancelled=false;try{await silent.result;}catch(error){cancelled=error.code==='ERR_AUTOJS6_TTS_ABORTED';}
             if(!cancelled)throw Error('Stopped task did not reject');

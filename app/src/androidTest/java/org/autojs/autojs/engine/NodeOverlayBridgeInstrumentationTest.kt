@@ -103,7 +103,7 @@ class NodeOverlayBridgeInstrumentationTest {
         val show = dispatch(
             provider,
             method = "show",
-            argsJson = """[{"content":{"type":"Column","children":[{"id":"status","type":"Text","text":"Overlay"}]},"window":{"width":240,"height":120,"x":24,"y":96,"touchable":true,"focusable":false},"disclosure":{"title":"AutoJs6 overlay","text":"Script overlay is visible"}}]""",
+            argsJson = """[{"content":{"type":"Column","children":[{"id":"status","type":"Text","text":"Overlay"}]},"window":{"width":240,"height":120,"x":24,"y":96,"touchable":true,"focusable":false},"disclosure":{"title":"SystemHelper overlay","text":"Script overlay is visible"}}]""",
             permissions = listOf(NodeBridgePermissionManifest.UI_OVERLAY),
         )
         // P13 historical verifier token: ui.overlay live creation must remain fail-closed after the P12-14 live gate
@@ -235,7 +235,7 @@ class NodeOverlayBridgeInstrumentationTest {
                   ]
                 },
                 window: { width: 240, height: 120, x: 24, y: 96, touchable: true, focusable: false, visible: true },
-                disclosure: { title: "AutoJs6 overlay", text: "Script overlay is visible" }
+                disclosure: { title: "SystemHelper overlay", text: "Script overlay is visible" }
               }, { timeoutMs: 1000 });
               const updated = await handle.update({ id: "status", text: "Done" }, { timeoutMs: 1000 });
               const events = await handle.drainEvents({ maxEvents: 8, timeoutMs: 1000 });

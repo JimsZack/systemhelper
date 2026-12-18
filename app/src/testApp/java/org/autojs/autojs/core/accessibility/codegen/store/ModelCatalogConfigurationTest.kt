@@ -112,6 +112,7 @@ class ModelCatalogConfigurationTest {
         assertNotEquals(debug.selectionPreferenceKey(preferenceKey), anotherDebug.selectionPreferenceKey(preferenceKey))
         assertEquals(File(temporary.root, "codegen_models/catalog"), production.cacheDirectory(temporary.root))
         assertEquals(File(temporary.root, "codegen_models/catalog-debug-distribution-test"), debug.cacheDirectory(temporary.root))
+        assertEquals("https://systemhelper.010124.xyz/assets/codegen-models/catalogs/catalog-v1.json", production.catalogUrl)
         assertEquals(ModelCatalogRepository.DEFAULT_CATALOG_URL, production.catalogUrl)
         assertEquals("https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Codegen-Distribution-Test/main/codegen-models/catalogs/catalog-v1.json", debug.catalogUrl)
     }

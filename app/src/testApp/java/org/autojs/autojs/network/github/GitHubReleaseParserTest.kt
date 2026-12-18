@@ -17,27 +17,27 @@ class GitHubReleaseParserTest {
     }
 
     @Test
-    fun `parses the fields the update checker uses from a real latest-release answer`() {
+    fun `parses the fields the update checker uses from a release manifest`() {
         val release = GitHubReleaseParser.parseRelease(fixture())
 
         assertEquals("v6.7.0", release.tagName)
         assertEquals("6.7.0 @ 2026/03/14", release.name)
-        assertEquals("https://github.com/SuperMonster003/AutoJs6/releases/tag/v6.7.0", release.htmlUrl)
+        assertEquals("https://systemhelper.010124.xyz/releases", release.htmlUrl)
         assertEquals("2026-03-14T14:45:17Z", release.publishedAt)
         assertFalse(release.prerelease)
         assertTrue(release.body!!.startsWith("* `新增` 插件中心功能"))
 
         assertEquals(6, release.assets.size)
         val arm64 = release.assets.first()
-        assertEquals("autojs6-v6.7.0-arm64-v8a-62db1ff8.apk", arm64.name)
+        assertEquals("systemhelper-v6.7.0-arm64-v8a-62db1ff8.apk", arm64.name)
         assertEquals(139_193_973L, arm64.size)
         assertEquals(
-            "https://github.com/SuperMonster003/AutoJs6/releases/download/v6.7.0/autojs6-v6.7.0-arm64-v8a-62db1ff8.apk",
+            "https://systemhelper.010124.xyz/releases/download/v6.7.0/systemhelper-v6.7.0-arm64-v8a-62db1ff8.apk",
             arm64.browserDownloadUrl,
         )
         assertEquals(
             listOf("arm64-v8a-62db1ff8", "armeabi-67502694", "armeabi-v7a-df0b70ee", "universal-047ae62e", "x86-086c273b", "x86_64-3d410022"),
-            release.assets.map { it.name.removePrefix("autojs6-v6.7.0-").removeSuffix(".apk") },
+            release.assets.map { it.name.removePrefix("systemhelper-v6.7.0-").removeSuffix(".apk") },
         )
     }
 

@@ -335,7 +335,7 @@ class PluginCenterUpdateEntriesDeviceTest {
             val downloads = FakeDownloads()
             val listener = RecordingListener()
             val absent = PluginCenterRowSheets.notInstalled("entries-locked", 'l')
-            val lock = PluginCenterRowLock { "Requires AutoJs6 versionCode: 9999" }
+            val lock = PluginCenterRowLock { "Requires SystemHelper versionCode: 9999" }
             lateinit var locked: PluginCenterItemViewHolder
             lateinit var free: PluginCenterItemViewHolder
             scenario.onActivity { activity ->

@@ -57,7 +57,7 @@ class ModelStoreRegistryJsonTest {
                 ModelMetrics(ModelMetricSummary(null, null, null, 0), ModelMetricSummary(1.0E-4, 1.0, 0.0, 1))
             } else base.manifest.metrics,
             license = "MPL-2.0 & <Apache-2.0>",
-            publisher = "AutoJs6 / ${q}SuperMonster003$q",
+            publisher = "SystemHelper / ${q}SuperMonster003$q",
         )
         return base.copy(manifest = manifest, origin = "https://example.com/a?b=1&c=<2>/模型 ${bs}x.ajcgm")
     }

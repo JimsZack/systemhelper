@@ -27,7 +27,7 @@ class RuntimeShellDeviceTest {
         val stop=AtomicBoolean(false);val watcher=kotlin.concurrent.thread(isDaemon=true,name="OwnedShellPermission"){
             while(!stop.get()){
                 runCatching{
-                    val owned=controls.find { n->n.text?.toString()?.let{it.contains("AutoJs6")||it.contains("Shell ")}==true }!=null
+                    val owned=controls.find { n->n.text?.toString()?.let{it.contains("SystemHelper")||it.contains("Shell ")}==true }!=null
                     if(owned)controls.find { node->node.packageName?.toString()=="moe.shizuku.privileged.api" && node.text?.toString() in setOf("允许","始终允许","Allow","Allow all the time") }?.performAction(AccessibilityNodeInfo.ACTION_CLICK)}
                 Thread.sleep(100)
             }

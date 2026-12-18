@@ -128,7 +128,7 @@ internal class UiPreviewScriptRun(
         return true
     }
 
-    /* A real run keeps the script's own semantics: a failed {{ }} binding throws the way it would in AutoJs6. */
+    /* A real run keeps the script's own semantics: a failed {{ }} binding throws the way it would in SystemHelper. */
 
     override fun onEngineForceStop() {
         // An error of a handler or a timer reaches the engine as its uncaught exception before the force stop.

@@ -47,7 +47,7 @@ session.on('final', (e) => {
     console.log('第 ' + sentences + ' 句:', e.text);
 });
 
-/* 4. warning: 不结束会话的提示, 例如 PERMISSION_DENIED 表示录音被系统静音 (AutoJs6 回到前台后恢复). */
+/* 4. warning: 不结束会话的提示, 例如 PERMISSION_DENIED 表示录音被系统静音 (SystemHelper 回到前台后恢复). */
 session.on('warning', (e) => console.warn('提示 [' + e.code + ']: ' + e.message));
 session.on('error', (e) => console.error('出错 [' + e.code + ']: ' + e.message));
 

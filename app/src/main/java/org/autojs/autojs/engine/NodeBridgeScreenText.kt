@@ -39,10 +39,10 @@ internal class NodeBridgeScreenText(
     private var closed = false
     private val operations = LinkedHashSet<Operation>()
     private val workers = ThreadPoolExecutor(2, 2, 0L, TimeUnit.MILLISECONDS, ArrayBlockingQueue(8)) {
-        Thread(it, "AutoJs6ScreenText").apply { isDaemon = true }
+        Thread(it, "SystemHelperScreenText").apply { isDaemon = true }
     }
     private val timer = Executors.newSingleThreadScheduledExecutor {
-        Thread(it, "AutoJs6ScreenTextDeadline").apply { isDaemon = true }
+        Thread(it, "SystemHelperScreenTextDeadline").apply { isDaemon = true }
     }
 
     fun dispatch(request: NodeBridgeRequest, callback: (NodeBridgeResponse) -> Unit) {

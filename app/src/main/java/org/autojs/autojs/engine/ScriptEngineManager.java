@@ -120,10 +120,10 @@ public class ScriptEngineManager {
     public ScriptEngine<? extends ScriptSource> createEngineOfSourceOrThrow(ScriptSource source, int id) {
         ScriptEngine<? extends ScriptSource> engine = createEngineOfSource(source, id);
         if (engine == null) {
-            // The engines only AutoJs6 has (Python, Lua, QuickJS) are not registered in packaged apps (HostEngines):
-            // the "only available in AutoJs6" message (docs/inrt-slim/ROADMAP.md P6.10, D53) instead of "engine not found".
-            // zh-CN: 只有 AutoJs6 才有的引擎 (Python, Lua, QuickJS) 在打包应用中没有登记 (HostEngines):
-            // 给出 "只在 AutoJs6 中可用" 的消息 (docs/inrt-slim/ROADMAP.md P6.10, D53), 而不是 "找不到引擎".
+            // The engines only SystemHelper has (Python, Lua, QuickJS) are not registered in packaged apps (HostEngines):
+            // the "only available in SystemHelper" message (docs/inrt-slim/ROADMAP.md P6.10, D53) instead of "engine not found".
+            // zh-CN: 只有 SystemHelper 才有的引擎 (Python, Lua, QuickJS) 在打包应用中没有登记 (HostEngines):
+            // 给出 "只在 SystemHelper 中可用" 的消息 (docs/inrt-slim/ROADMAP.md P6.10, D53), 而不是 "找不到引擎".
             PackagedAppUnavailable.checkEngine(source.getEngineName());
             throw new ScriptEngineFactory.EngineNotFoundException("source: " + source);
         }

@@ -26,7 +26,7 @@ public class FloatyWindowManger {
         try {
             FloatyService.addWindow(window);
             return true;
-            // SecurityException: https://github.com/hyb1996-guest/AutoJsIssueReport/issues/4781
+            // SecurityException: https://systemhelper.010124.xyz/issues/4781
         } catch (Exception e) {
             e.printStackTrace();
             // if (!getDisplayOverOtherAppsPerm(context).has()) {

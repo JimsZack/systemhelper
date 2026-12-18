@@ -50,17 +50,10 @@ class PluginIndexRepository {
         // zh-CN: 旧格式的缓存 (v12 保留每个版本的全部 APK 资产, docs/feedback-680/ROADMAP.md P31.1): 不再读取, 新建当前缓存时以及 [clearCache] 时删除.
         private val LEGACY_CACHE_FILE_NAMES = listOf("autojs6_plugin_index_v11.json", "autojs6_plugin_index_v10.json")
 
-        private const val OFFICIAL_OWNER = "SuperMonster003"
-        private const val OFFICIAL_INDEX_REPO = "AutoJs6-Official-Plugins-Index"
-        private const val OFFICIAL_INDEX_BRANCH = "main"
-        private const val OFFICIAL_GENERATED_INDEX_PATH = "plugins.official.generated.json"
-        private const val APK_BUILDER_REPO = "AutoJs6-Plugin-APK-Builder-Template"
-        private const val APK_BUILDER_MATRIX_BRANCH = "master"
-        private const val APK_BUILDER_MATRIX_PATH = "compat-matrix.json"
-        private const val THIRD_PARTY_OWNER = "SuperMonster003"
-        private const val THIRD_PARTY_REPO = "Auto.js-SDK-Plugins-Garage"
-        private const val THIRD_PARTY_BRANCH = "main"
-        private const val THIRD_PARTY_GENERATED_INDEX_PATH = "plugins.generated.json"
+        private const val SYSTEMHELPER_ORIGIN = "https://systemhelper.010124.xyz"
+        internal const val OFFICIAL_GENERATED_INDEX_URL = "$SYSTEMHELPER_ORIGIN/plugins/index/plugins.official.generated.json"
+        internal const val APK_BUILDER_MATRIX_URL = "$SYSTEMHELPER_ORIGIN/plugins/apk-builder/compat-matrix.json"
+        internal const val THIRD_PARTY_GENERATED_INDEX_URL = "$SYSTEMHELPER_ORIGIN/plugins/community/plugins.generated.json"
 
         private const val OFFICIAL_ABI_GAP_RETRY_INTERVAL_MS = 60_000L
         private const val AUTHENTICATED_OFFICIAL_ABI_GAP_RETRY_INTERVAL_MS = 15_000L
@@ -493,12 +486,12 @@ class PluginIndexRepository {
      * of an installed plugin) nor skips a cache fetched in another language, since the members these pages use
      * (repository, author, collaborators, release addresses) do not depend on it; the texts of such an entry are in the
      * language of the cache. Null when the cache does not have the package. A package that only the deferred entries list
-     * (installed although its release needs a newer AutoJs6, plugin-center P23.1) is looked up there.
+     * (installed although its release needs a newer SystemHelper, plugin-center P23.1) is looked up there.
      *
      * zh-CN: [packageName] 的缓存索引条目, 供只带包名打开的页面使用 (插件的关于页与发行历史, plugin-center T56): 缓存中两个索引都有该包时取 [source]
      * 的条目, 否则取官方的, 再否则取缓存中有的那一个. 与 [getCachedIndex] 不同, 既不按启用的来源过滤 (来源关闭前取得的索引仍能给出已装插件的开发者与仓库),
      * 缓存的语言与当前语言不同时也不跳过, 因为这些页面用到的成员 (仓库, 开发者, 合作者, 发行地址) 与语言无关; 这种条目的文本是缓存的语言. 缓存中没有该包时为 null.
-     * 只有暂缓条目列出的包 (发行需要更新的 AutoJs6 却已安装, plugin-center P23.1) 从暂缓条目中查找.
+     * 只有暂缓条目列出的包 (发行需要更新的 SystemHelper 却已安装, plugin-center P23.1) 从暂缓条目中查找.
      */
     suspend fun getCachedEntry(
         context: Context,
@@ -726,12 +719,7 @@ class PluginIndexRepository {
         languageTag: String,
         mirrors: PluginIndexMirrorSession,
     ): PluginIndexDocument {
-        val location = GitHubFileLocation(
-            owner = OFFICIAL_OWNER,
-            repo = OFFICIAL_INDEX_REPO,
-            branch = OFFICIAL_INDEX_BRANCH,
-            path = OFFICIAL_GENERATED_INDEX_PATH,
-        )
+        val location = DirectUrlLocation(OFFICIAL_GENERATED_INDEX_URL)
         val document = mirrors.fetch(location) { indexUrl ->
             PluginCenterProcessLogger.i("Fetch official generated plugin index: $indexUrl")
             fetchGeneratedEntries(
@@ -742,8 +730,8 @@ class PluginIndexRepository {
                 fallbackTag = "official",
             )
         }.value
-        // The compatibility matrix picks what the current AutoJs6 installs, so it applies to the items only.
-        // zh-CN: 兼容矩阵选取当前 AutoJs6 可安装的版本, 因此只作用于 items.
+        // The compatibility matrix picks what the current SystemHelper installs, so it applies to the items only.
+        // zh-CN: 兼容矩阵选取当前 SystemHelper 可安装的版本, 因此只作用于 items.
         return document.copy(items = overlayApkBuilderCompatibilityMatrix(context, document.items, mirrors))
     }
 
@@ -757,12 +745,7 @@ class PluginIndexRepository {
         }
         if (targetIndex < 0) return entries
 
-        val matrixLocation = GitHubFileLocation(
-            owner = OFFICIAL_OWNER,
-            repo = APK_BUILDER_REPO,
-            branch = APK_BUILDER_MATRIX_BRANCH,
-            path = APK_BUILDER_MATRIX_PATH,
-        )
+        val matrixLocation = DirectUrlLocation(APK_BUILDER_MATRIX_URL)
         val resolutionResult = runCatching {
             mirrors.fetch(matrixLocation) { matrixUrl ->
                 val matrixJson = getText(
@@ -821,12 +804,7 @@ class PluginIndexRepository {
         languageTag: String,
         mirrors: PluginIndexMirrorSession,
     ): PluginIndexDocument {
-        val location = GitHubFileLocation(
-            owner = THIRD_PARTY_OWNER,
-            repo = THIRD_PARTY_REPO,
-            branch = THIRD_PARTY_BRANCH,
-            path = THIRD_PARTY_GENERATED_INDEX_PATH,
-        )
+        val location = DirectUrlLocation(THIRD_PARTY_GENERATED_INDEX_URL)
         return mirrors.fetch(location) { indexUrl ->
             PluginCenterProcessLogger.i("Fetch third-party generated plugin index: $indexUrl")
             fetchGeneratedEntries(
@@ -890,9 +868,9 @@ class PluginIndexRepository {
         return PluginAbiUtils.normalizeAbiList(foundSpecific).takeIf { it.isNotEmpty() }
     }
 
-    // The ABI of the AutoJs6 process comes first: on an x86_64 emulator with ARM translation an arm64-v8a package
-    // cannot be loaded into an x86_64 AutoJs6 process (docs/feedback-680/ROADMAP.md P27, Q161).
-    // zh-CN: AutoJs6 进程的 ABI 优先: 在带 ARM 转译的 x86_64 模拟器上, arm64-v8a 安装包无法加载进 x86_64 的 AutoJs6 进程 (docs/feedback-680/ROADMAP.md P27, Q161).
+    // The ABI of the SystemHelper process comes first: on an x86_64 emulator with ARM translation an arm64-v8a package
+    // cannot be loaded into an x86_64 SystemHelper process (docs/feedback-680/ROADMAP.md P27, Q161).
+    // zh-CN: SystemHelper 进程的 ABI 优先: 在带 ARM 转译的 x86_64 模拟器上, arm64-v8a 安装包无法加载进 x86_64 的 SystemHelper 进程 (docs/feedback-680/ROADMAP.md P27, Q161).
     // A release without packages never reads the ABI lists. zh-CN: 没有安装包的版本不读取 ABI 列表.
     private fun pickAssetByAbiOrFallback(assets: List<PluginIndexReleaseAsset>): PluginIndexReleaseAsset? =
         if (assets.isEmpty()) null else PluginAbiChoicePolicy.autoAsset(assets, AndroidUtils.processPreferredAbiList)

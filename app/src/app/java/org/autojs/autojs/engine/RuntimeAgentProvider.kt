@@ -10,7 +10,7 @@ import android.os.Bundle
 import android.os.IBinder
 import java.util.concurrent.ConcurrentHashMap
 
-/** Only the main AutoJs6 application exposes this consent-gated Agent endpoint. */
+/** Only the main SystemHelper application exposes this consent-gated Agent endpoint. */
 class RuntimeAgentProvider : ContentProvider() {
     private data class Session(val identity: RuntimeAgentIdentity, val bridge: RuntimeAgentBridge, val death: IBinder.DeathRecipient)
     override fun onCreate(): Boolean {
@@ -55,7 +55,7 @@ class RuntimeAgentProvider : ContentProvider() {
         val request = NodeBridgeRequest.fromJson(json)
         require(request.module == "aiAgent" && request.method in setOf("open", "start", "poll", "ack", "cancel", "release", "close"))
         if (!store.granted(identity)) return reply(NodeBridgeResponse.failure(request.id, NodeBridgeError(
-            code = "ERR_AUTOJS6_AGENT_PERMISSION_DENIED", message = "Call ai.agent.requestAccess() to authorize this application in AutoJs6", module = "aiAgent", method = request.method)))
+            code = "ERR_AUTOJS6_AGENT_PERMISSION_DENIED", message = "Call ai.agent.requestAccess() to authorize this application in SystemHelper", module = "aiAgent", method = request.method)))
         var session = sessions[token]
         if (session == null) synchronized(sessions) {
             session = sessions[token]

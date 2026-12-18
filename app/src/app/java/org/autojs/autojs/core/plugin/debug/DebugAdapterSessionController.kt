@@ -350,7 +350,7 @@ class DebugAdapterSessionController(
         rebindAttempt = 0
         rebindJob?.cancel()
         rebindJob = null
-        publish(DebugAdapterStatus.stopped(C.REASON_PLUGIN_DIED, "3-Probe Debugger was stopped outside AutoJs6; turn it on to start it again"))
+        publish(DebugAdapterStatus.stopped(C.REASON_PLUGIN_DIED, "3-Probe Debugger was stopped outside SystemHelper; turn it on to start it again"))
     }
 
     private fun scheduleRebindLocked(config: DebugAdapterConfig) {

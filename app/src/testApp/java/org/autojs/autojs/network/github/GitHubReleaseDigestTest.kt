@@ -7,12 +7,11 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * The `digest` of release assets (plugin-center P11.1, T21) on two real answers of the GitHub API, saved unchanged on
- * 2026-11-16: `GET /repos/SuperMonster003/AutoJs6/releases/latest` (v6.8.0, every asset has `sha256:...`) and
- * `GET /repos/SuperMonster003/AutoJs6/releases/tags/v6.6.4` (uploaded before GitHub added the field: `"digest": null`).
+ * The `digest` of release assets (plugin-center P11.1, T21) on two saved release manifest fixtures: v6.8.0 (every
+ * asset has `sha256:...`) and v6.6.4 (published before the field existed: `"digest": null`).
  *
- * zh-CN: 发布资产的 `digest` (plugin-center P11.1, T21), 用 2026-11-16 原样保存的两份 GitHub API 真实响应测试: v6.8.0 (latest, 每个资产都有
- * `sha256:...`) 与 v6.6.4 (在 GitHub 增加该字段之前上传, `"digest": null`).
+ * zh-CN: 发布资产的 `digest` (plugin-center P11.1, T21), 用两份保存的发布清单测试: v6.8.0 (每个资产都有 `sha256:...`) 与 v6.6.4
+ * (在该字段出现之前发布, `"digest": null`).
  *
  * Created by Claude (Opus 5.5) on Nov 16, 2026.
  */
@@ -31,7 +30,7 @@ class GitHubReleaseDigestTest {
         assertEquals(5, release.assets.size)
         assertTrue(release.assets.all { it.sha256 != null && it.digest!!.startsWith("sha256:") })
 
-        val x86_64 = release.assets.single { it.name == "autojs6-v6.8.0-x86_64-b9726f1e.apk" }
+        val x86_64 = release.assets.single { it.name == "systemhelper-v6.8.0-x86_64-b9726f1e.apk" }
         assertEquals(36_510_786L, x86_64.size)
         assertEquals("sha256:9dd3b0c38f4dcbea828fe464ad19d5e4a5a6697b928848a691d317ba81b6e3a7", x86_64.digest)
         // The digest was checked against the downloaded asset on 2026-11-16 (appendix B).

@@ -9,12 +9,12 @@ import io.github.g00fy2.versioncompare.Version as InternalVersion
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
 
 /**
- * `autojs.version` on the new script module layer (roadmap P3.4): the version code, name and date of AutoJs6 and the
+ * `autojs.version` on the new script module layer (roadmap P3.4): the version code, name and date of SystemHelper and the
  * comparisons with another version (a `Version` object or its string form; other values are compared by their string, as
  * with the current module). `ignoreSuffix` is a boolean as documented (T4: the current module and the obsolete JS took its
  * truthiness).
  *
- * zh-CN: 新脚本模块层上的 autojs.version (P3.4): AutoJs6 的版本号, 版本名与日期, 以及与另一版本 (Version 对象或其字符串形式; 其他值按字符串比较, 同现有模块)
+ * zh-CN: 新脚本模块层上的 autojs.version (P3.4): SystemHelper 的版本号, 版本名与日期, 以及与另一版本 (Version 对象或其字符串形式; 其他值按字符串比较, 同现有模块)
  * 的比较. ignoreSuffix 按文档为布尔值 (T4: 现有模块与旧 JS 取其真值).
  */
 @ScriptModule(name = "version", parent = AutojsModule::class, dollarPrefix = false)

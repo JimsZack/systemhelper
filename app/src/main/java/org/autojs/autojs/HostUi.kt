@@ -45,7 +45,7 @@ object HostUi {
         /** The memory diagnostics page. zh-CN: 内存诊断页. */
         fun openMemoryDiagnostics(context: Context) = Unit
 
-        /** The release history of AutoJs6. zh-CN: AutoJs6 的发行历史. */
+        /** The release history of SystemHelper. zh-CN: SystemHelper 的发行历史. */
         fun openReleaseHistory(context: Context) = Unit
 
         /** The release history of a plugin from its changelog. zh-CN: 按更新日志显示的插件发行历史. */
@@ -94,7 +94,7 @@ object HostUi {
         /** Keeps the floating button in place when the screen configuration changes. zh-CN: 屏幕配置变化时保持悬浮按钮的位置. */
         fun saveFloatingButtonPosition(newConfig: Configuration) = Unit
 
-        /** Hides the floating button before AutoJs6 exits, remembering whether it was shown. zh-CN: 退出前隐藏悬浮按钮, 并记住其是否显示. */
+        /** Hides the floating button before SystemHelper exits, remembering whether it was shown. zh-CN: 退出前隐藏悬浮按钮, 并记住其是否显示. */
         fun hideFloatingButtonAndSaveState() = Unit
 
         /**

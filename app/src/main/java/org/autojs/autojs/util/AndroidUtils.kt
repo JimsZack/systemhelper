@@ -30,20 +30,20 @@ object AndroidUtils {
      * [deviceFilteredAbiList] with the ABIs of the current process first (docs/feedback-680/ROADMAP.md P27, Q161).
      *
      * Choose plugin packages with this order: on an x86_64 emulator with ARM translation the device list starts with
-     * arm64-v8a, yet AutoJs6 itself usually runs as x86_64, and a native library loaded into the AutoJs6 process
+     * arm64-v8a, yet SystemHelper itself usually runs as x86_64, and a native library loaded into the SystemHelper process
      * must match the process ABI.
      *
      * zh-CN: 当前进程的 ABI 排在最前的 [deviceFilteredAbiList] (docs/feedback-680/ROADMAP.md P27, Q161). 挑选插件安装包时用这个顺序:
-     * 在带 ARM 转译的 x86_64 模拟器上, 设备列表以 arm64-v8a 开头, 而 AutoJs6 自己通常以 x86_64 运行, 加载进 AutoJs6 进程的原生库必须与进程 ABI 一致.
+     * 在带 ARM 转译的 x86_64 模拟器上, 设备列表以 arm64-v8a 开头, 而 SystemHelper 自己通常以 x86_64 运行, 加载进 SystemHelper 进程的原生库必须与进程 ABI 一致.
      */
     @JvmStatic
     val processPreferredAbiList: List<String>
         get() = preferProcessAbis(deviceFilteredAbiList, processInstructionSet(GlobalAppContext.get().applicationInfo.nativeLibraryDir))
 
     /**
-     * The ABIs whose native code the AutoJs6 process can load, in preference order ([abisOfInstructionSet] of
+     * The ABIs whose native code the SystemHelper process can load, in preference order ([abisOfInstructionSet] of
      * [processInstructionSet]); empty when the instruction set is unknown or cannot be read (docs/feedback-680/ROADMAP.md P31).
-     * zh-CN: AutoJs6 进程能加载的原生代码的 ABI, 按优先顺序 ([processInstructionSet] 的 [abisOfInstructionSet]); 指令集未知或读不到时为空
+     * zh-CN: SystemHelper 进程能加载的原生代码的 ABI, 按优先顺序 ([processInstructionSet] 的 [abisOfInstructionSet]); 指令集未知或读不到时为空
      * (docs/feedback-680/ROADMAP.md P31).
      */
     @JvmStatic

@@ -209,7 +209,7 @@ object NodeDoctorReportGenerator {
         val plugin = json.getJSONObject("runtimePlugin")
         val profile = json.getJSONObject("profileSelection")
         return buildString {
-            appendLine("AutoJs6 Node Doctor Report")
+            appendLine("SystemHelper Node Doctor Report")
             appendLine("Generated at: ${json.getString("generatedAt")}")
             appendLine("Schema: ${json.getString("schema")}")
             appendLine()

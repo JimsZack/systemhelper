@@ -40,7 +40,7 @@ object DialogStateKeys : SettingsDomain {
     @JvmField
     val DIALOG_NUM_OF_LOG_ENTRIES_EXCEEDS_LIMIT_FOR_SENDING = prompt(R.string.key_dialog_num_of_log_entries_exceeds_limit_for_sending)
 
-    /** Building an APK: the selected ABI is not part of this AutoJs6 (`BuildActivity`). */
+    /** Building an APK: the selected ABI is not part of this SystemHelper (`BuildActivity`). */
     @JvmField
     val DIALOG_SELECTED_ABI_IS_UNAVAILABLE = prompt(R.string.key_dialog_selected_abi_is_unavailable)
 

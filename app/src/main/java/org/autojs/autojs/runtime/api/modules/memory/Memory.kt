@@ -84,11 +84,11 @@ class Memory internal constructor(
 
     /**
      * `memory.dumpHeap(path?)`: writes an hprof heap dump and returns its absolute path. [path] is resolved like other file paths of
-     * scripts (relative to the working directory); a directory, or no path at all, gets the file name `AutoJs6-heap-<yyyyMMdd-HHmmss>.hprof`.
+     * scripts (relative to the working directory); a directory, or no path at all, gets the file name `SystemHelper-heap-<yyyyMMdd-HHmmss>.hprof`.
      * The dump holds everything in the heap, the variables of every script included, so release builds refuse it unless the developer
      * option "Allow scripts to export hprof" is on (appendix C Q8).
      * zh-CN: `memory.dumpHeap(path?)`: 写出 hprof 堆转储并返回其绝对路径. [path] 与脚本的其他文件路径一样解析 (相对于工作目录); 目录或省略路径时
-     * 文件名为 `AutoJs6-heap-<yyyyMMdd-HHmmss>.hprof`. 转储包含堆中全部数据 (含所有脚本的变量), 因此 release 构建只在开发者选项 "允许脚本导出 hprof"
+     * 文件名为 `SystemHelper-heap-<yyyyMMdd-HHmmss>.hprof`. 转储包含堆中全部数据 (含所有脚本的变量), 因此 release 构建只在开发者选项 "允许脚本导出 hprof"
      * 开启时允许 (附录 C Q8).
      */
     @RhinoRuntimeFunctionInterface
@@ -153,7 +153,7 @@ class Memory internal constructor(
          * zh-CN: 未给出文件名时的堆转储文件名, 与内存诊断页面建议的文件名相同 (T10).
          */
         @JvmStatic
-        fun heapDumpFileName(timeMillis: Long) = "AutoJs6-heap-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date(timeMillis))}.hprof"
+        fun heapDumpFileName(timeMillis: Long) = "SystemHelper-heap-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date(timeMillis))}.hprof"
 
         /**
          * The script object of a snapshot: every field of [MemorySnapshot] in its declaration order, as a number, except `bridgeSessions`:

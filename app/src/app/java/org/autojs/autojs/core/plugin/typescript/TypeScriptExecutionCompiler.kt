@@ -291,10 +291,10 @@ internal object TypeScriptExecutionCompiler {
     /**
      * The first line of the console and the toast for a compiler that is unavailable (3-Probe Q173 A). An installed and
      * enabled plugin that refuses with its own message says why (for example a WebView older than TypeScript Engine 0.7.1
-     * needs), so that message is shown; when AutoJs6 made the error up (no plugin to bind, a disabled or broken one) the
+     * needs), so that message is shown; when SystemHelper made the error up (no plugin to bind, a disabled or broken one) the
      * host sentence points to Plugin Center. The error stays the cause either way.
      * zh-CN: 编译器不可用时控制台首行与 toast 的文字 (3-Probe Q173 A). 已安装并启用的插件带着自己的消息拒绝时说明了原因 (例如 WebView 低于
-     * TypeScript Engine 0.7.1 的要求), 因此显示该消息; 错误由 AutoJs6 生成时 (没有可绑定的插件, 插件被禁用或绑定中断) 用宿主原句引导到插件中心.
+     * TypeScript Engine 0.7.1 的要求), 因此显示该消息; 错误由 SystemHelper 生成时 (没有可绑定的插件, 插件被禁用或绑定中断) 用宿主原句引导到插件中心.
      * 两种情况下原错误都保留为 cause.
      */
     @JvmStatic

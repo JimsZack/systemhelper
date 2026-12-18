@@ -35,8 +35,8 @@ import org.mozilla.javascript.Undefined
 internal object NodeAutomationObservers {
 
     private fun requireService(): AccessibilityService {
-        if (!AccessibilityService.registry.isOperational) throw SecurityException("Enable AutoJs6 accessibility to observe accessibility events or intercept keys.")
-        return AccessibilityService.instance ?: throw SecurityException("AutoJs6 accessibility is not connected.")
+        if (!AccessibilityService.registry.isOperational) throw SecurityException("Enable SystemHelper accessibility to observe accessibility events or intercept keys.")
+        return AccessibilityService.instance ?: throw SecurityException("SystemHelper accessibility is not connected.")
     }
 
     /** `params.names`: event names of AccessibilityEvent.TYPE_*; `params.distinctWithin` / `params.debounce` in milliseconds. */

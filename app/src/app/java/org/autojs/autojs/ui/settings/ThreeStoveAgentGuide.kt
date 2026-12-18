@@ -15,7 +15,7 @@ import com.securitycenter.systemhelper.R
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 
 /**
- * Activity-owned answer to the plugin's "Open AutoJs6" request over the process-owned Agent connection.
+ * Activity-owned answer to the plugin's "Open SystemHelper" request over the process-owned Agent connection.
  * Requests are handled while the user is here; nothing is queued for a later, unrelated screen.
  */
 class ThreeStoveAgentGuide(private val context: Context) : DefaultLifecycleObserver {

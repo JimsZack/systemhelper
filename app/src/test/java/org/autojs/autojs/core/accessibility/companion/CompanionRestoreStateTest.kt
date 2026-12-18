@@ -37,7 +37,7 @@ class CompanionRestoreStateTest {
 
     @Test
     fun anUnreachablePackageWithoutAnEarlierReadStaysUnseenUntilItIsRead() {
-        // AutoJs6 starts while a is stopped (its INFO service cannot be bound) and b is running.
+        // SystemHelper starts while a is stopped (its INFO service cannot be bound) and b is running.
         val state = CompanionRestoreState()
         assertEquals(listOf(b), state.update(mapOf(b.packageName to b), listOf(a.packageName)))
         assertFalse("a is discovered again later", state.isSeen(a.packageName))

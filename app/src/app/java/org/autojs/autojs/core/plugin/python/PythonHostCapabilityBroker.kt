@@ -752,10 +752,10 @@ internal class AndroidPythonHostCapabilityActions(
                 manager.createNotificationChannel(
                     NotificationChannel(
                         PythonHostNoticePolicy.CHANNEL_ID,
-                        "AutoJs6 Python",
+                        "SystemHelper Python",
                         NotificationManager.IMPORTANCE_DEFAULT,
                     ).apply {
-                        description = "Notifications posted by AutoJs6 Python scripts"
+                        description = "Notifications posted by SystemHelper Python scripts"
                         lockscreenVisibility = Notification.VISIBILITY_PRIVATE
                     },
                 )
@@ -763,7 +763,7 @@ internal class AndroidPythonHostCapabilityActions(
         }
         val notification = NotificationCompat.Builder(appContext, PythonHostNoticePolicy.CHANNEL_ID)
             .setSmallIcon(R.drawable.systemhelper_status_bar_icon)
-            .setContentTitle("AutoJs6 Python")
+            .setContentTitle("SystemHelper Python")
             .setContentText(text)
             .setStyle(NotificationCompat.BigTextStyle().bigText(text))
             .setAutoCancel(true)
@@ -832,7 +832,7 @@ internal class AndroidPythonHostCapabilityActions(
 
     override fun requestStopSelf() {
         check(mainHandler.post(hostEngines::requestStopSelf)) {
-            "AutoJs6 main dispatcher rejected a Python self-stop request"
+            "SystemHelper main dispatcher rejected a Python self-stop request"
         }
     }
 
@@ -987,7 +987,7 @@ internal class AndroidPythonHostCapabilityActions(
     private fun <T> onMain(action: () -> T): T {
         if (Looper.myLooper() == Looper.getMainLooper()) return action()
         val task = FutureTask(Callable { action() })
-        check(mainHandler.post(task)) { "AutoJs6 main dispatcher rejected a Python host capability" }
+        check(mainHandler.post(task)) { "SystemHelper main dispatcher rejected a Python host capability" }
         return try {
             task.get(PythonRuntimeContract.HOST_CAPABILITY_CALL_TIMEOUT_MILLIS, TimeUnit.MILLISECONDS)
         } catch (error: TimeoutException) {
@@ -1387,7 +1387,7 @@ internal class PythonHostCapabilityDispatcher(
             encodeFailure(
                 request,
                 ERROR_ACCESSIBILITY_UNAVAILABLE,
-                "AutoJs6 accessibility service is unavailable",
+                "SystemHelper accessibility service is unavailable",
             )
         } catch (_: PythonHostCapabilityStaleNodeException) {
             encodeFailure(

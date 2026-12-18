@@ -211,7 +211,7 @@ class R8CompilerRealProviderG7AndroidTest {
     private fun requireEnvironment(): G7Environment {
         val arguments = InstrumentationRegistry.getArguments()
         assertTrue("G7 requires API 24 or newer", Build.VERSION.SDK_INT >= 24)
-        assertEquals("G7 must target canonical AutoJs6", HOST_PACKAGE, context.packageName)
+        assertEquals("G7 must target canonical SystemHelper", HOST_PACKAGE, context.packageName)
         val expectedIdentity = arguments.getString(ARG_DEVICE_IDENTITY).orEmpty().trim()
         assertTrue("Pass the exact device identity through -e $ARG_DEVICE_IDENTITY", expectedIdentity.isNotEmpty())
         val serialProperty = shell("getprop ro.serialno").trim().ifEmpty {

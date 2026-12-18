@@ -175,7 +175,7 @@ object NodeLifecycleCheckpointStore {
         if (checkpointBytes > MAX_CHECKPOINT_BYTES) {
             throw NodeLifecycleCheckpointException(
                 NodeBridgeError.resourceLimit(
-                    message = "AutoJs6 lifecycle checkpoint exceeded $MAX_CHECKPOINT_BYTES bytes.",
+                    message = "SystemHelper lifecycle checkpoint exceeded $MAX_CHECKPOINT_BYTES bytes.",
                     module = BRIDGE_MODULE_NAME,
                     method = METHOD_CHECKPOINT,
                 ),
@@ -191,7 +191,7 @@ object NodeLifecycleCheckpointStore {
      */
     internal fun normalizeCheckpointValue(value: Any?, depth: Int = 0): Any? {
         if (depth > MAX_CHECKPOINT_DEPTH) {
-            throw invalidCheckpoint("AutoJs6 lifecycle checkpoint exceeded maximum JSON nesting depth.")
+            throw invalidCheckpoint("SystemHelper lifecycle checkpoint exceeded maximum JSON nesting depth.")
         }
         return when (value) {
             null, JSONObject.NULL -> null
@@ -200,7 +200,7 @@ object NodeLifecycleCheckpointStore {
             }
             is Map<*, *> -> LinkedHashMap<String, Any?>().apply {
                 value.forEach { (key, item) ->
-                    val name = key as? String ?: throw invalidCheckpoint("AutoJs6 lifecycle checkpoint must be JSON-serializable.")
+                    val name = key as? String ?: throw invalidCheckpoint("SystemHelper lifecycle checkpoint must be JSON-serializable.")
                     put(name, normalizeCheckpointValue(item, depth + 1))
                 }
             }
@@ -209,11 +209,11 @@ object NodeLifecycleCheckpointStore {
             is String, is Boolean -> value
             is Number -> {
                 if (!value.toDouble().isFinite()) {
-                    throw invalidCheckpoint("AutoJs6 lifecycle checkpoint numbers must be finite.")
+                    throw invalidCheckpoint("SystemHelper lifecycle checkpoint numbers must be finite.")
                 }
                 SettingsJson.normalize(value)
             }
-            else -> throw invalidCheckpoint("AutoJs6 lifecycle checkpoint must be JSON-serializable.")
+            else -> throw invalidCheckpoint("SystemHelper lifecycle checkpoint must be JSON-serializable.")
         }
     }
 
@@ -281,7 +281,7 @@ object NodeLifecycleCheckpointStore {
         }
         throw NodeLifecycleCheckpointException(
             NodeBridgeError.permissionDenied(
-                message = "AutoJs6 lifecycle.$method is available only inside the explicit interactive long-running runtime.",
+                message = "SystemHelper lifecycle.$method is available only inside the explicit interactive long-running runtime.",
                 module = BRIDGE_MODULE_NAME,
                 method = method,
             ),

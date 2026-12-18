@@ -18,7 +18,7 @@ internal object TypeScriptCompilationCacheKey {
 
     private const val FORMAT_VERSION = 4
     private val DOMAIN =
-        "AutoJs6/TypeScriptCompilationCacheKey".toByteArray(StandardCharsets.US_ASCII)
+        "SystemHelper/TypeScriptCompilationCacheKey".toByteArray(StandardCharsets.US_ASCII)
 
     fun sha256(prepared: TypeScriptPreparedCompilation): String =
         MessageDigest.getInstance("SHA-256").digest(canonicalBytes(prepared)).toLowerHex()

@@ -72,7 +72,7 @@ internal object NodePinyin4jBridge {
             NodeBridgeResponse.failure(
                 request.id,
                 NodeBridgeError.invalidRequest(
-                    message = error.message ?: "AutoJs6 Pinyin4j request is invalid.",
+                    message = error.message ?: "SystemHelper Pinyin4j request is invalid.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -81,7 +81,7 @@ internal object NodePinyin4jBridge {
             NodeBridgeResponse.failure(
                 request.id,
                 NodeBridgeError.providerFailed(
-                    message = error.message ?: "AutoJs6 Pinyin4j provider failed.",
+                    message = error.message ?: "SystemHelper Pinyin4j provider failed.",
                     module = request.module,
                     method = request.method,
                     code = NodeRuntimeErrorCodes.BRIDGE_PROVIDER_FAILED,

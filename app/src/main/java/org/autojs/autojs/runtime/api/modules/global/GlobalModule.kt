@@ -310,13 +310,13 @@ class GlobalModule(private val runtime: ScriptRuntime) {
             if (number.toInt() < 461) throw RhinoScriptRuntime.rangeError(
                 ScriptMessages.failedToCall(
                     "requiresAutojsVersion",
-                    ScriptMessages.resource(R.string.error_specified_autojs6_version_number_must_be_greater_than_461, "Specified AutoJs6 version number must be greater than 461"),
+                    ScriptMessages.resource(R.string.error_specified_autojs6_version_number_must_be_greater_than_461, "Specified SystemHelper version number must be greater than 461"),
                 )
             )
             require(BuildConfig.VERSION_CODE >= number.toInt()) {
                 ScriptMessages.resource(
                     R.string.error_autojs6_version_number_must_not_be_lower_than_num,
-                    "AutoJs6 version number must not be lower than %1\$s",
+                    "SystemHelper version number must not be lower than %1\$s",
                     RhinoScriptRuntime.numberToString(number, 10),
                 )
             }
@@ -325,7 +325,7 @@ class GlobalModule(private val runtime: ScriptRuntime) {
         if (isNullish(version)) throw GlobalValues.typeError("requiresAutojsVersion", "version", "string | number", version)
         val name = RhinoScriptRuntime.toString(version)
         require(Version(BuildConfig.VERSION_NAME).isAtLeast(Version(name))) {
-            ScriptMessages.resource(R.string.error_autojs6_version_must_not_be_lower_than_ver, "AutoJs6 version must not be lower than %1\$s", name)
+            ScriptMessages.resource(R.string.error_autojs6_version_must_not_be_lower_than_ver, "SystemHelper version must not be lower than %1\$s", name)
         }
     }
 

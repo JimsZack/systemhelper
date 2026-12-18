@@ -9,7 +9,7 @@ import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.VarScope
 
 /**
- * Runs the microtask checkpoint when the stack of a top call is empty (roadmap P9.5 of Rhino-For-AutoJs6), whatever made the
+ * Runs the microtask checkpoint when the stack of a top call is empty (roadmap P9.5 of Rhino-For-SystemHelper), whatever made the
  * call: the main script, a timer callback, an event or an interface callback, on any thread. A coroutine that suspends also
  * ends its turn. Another exception does not: on the main looper it exits the script, and elsewhere it ends the thread.
  *
@@ -19,7 +19,7 @@ import org.mozilla.javascript.VarScope
  * the top-level scope is bound for the call, with its WrapFactory, standard objects and debugger, and the binding before it
  * comes back afterwards.
  *
- * zh-CN: 在顶层调用的调用栈清空时运行微任务检查点 (Rhino-For-AutoJs6 ROADMAP P9.5), 不论该调用来自主脚本, timer 回调, 事件还是接口回调, 也不论在哪个线程上.
+ * zh-CN: 在顶层调用的调用栈清空时运行微任务检查点 (Rhino-For-SystemHelper ROADMAP P9.5), 不论该调用来自主脚本, timer 回调, 事件还是接口回调, 也不论在哪个线程上.
  * 协程挂起同样结束本回合. 其他异常不算: 它们在主 Looper 上结束脚本, 在其他线程上结束线程.
  *
  * 顶层调用也按创建其作用域的引擎运行 (3-Probe Debugger Q35 (a) / Q36 (a)): 一个 Context 服务其线程上的全部引擎, 因此主线程上某个 UI 脚本的回调

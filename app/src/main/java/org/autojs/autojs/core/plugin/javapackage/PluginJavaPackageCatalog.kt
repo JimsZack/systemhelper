@@ -4,22 +4,22 @@ import org.autojs.autojs.runtime.exception.PackagedAppText
 import com.securitycenter.systemhelper.R
 
 /**
- * The Java packages of the libraries AutoJs6 included before 6.8.0. An [Entry] is a package an official plugin took over
+ * The Java packages of the libraries SystemHelper included before 6.8.0. An [Entry] is a package an official plugin took over
  * and exports to scripts again: a script that names one of its classes (`net.sourceforge.pinyin4j.PinyinHelper`,
  * `importClass(...)`) gets the class from the installed plugin ([PluginJavaPackages]), or guidance to install it
  * ([PluginJavaPackageMessages]). A plugin exports a package only when the package is listed here for that plugin and
  * declared in the plugin's [META_DATA_EXPORTS], so no plugin can shadow other names. A [Retired] package is exported by no
  * plugin: its classes are never loaded, and a script that names one is told that the library is gone and what replaces it.
- * A [HostOnly] package is one AutoJs6 includes and its packaged apps do not (docs/inrt-slim/ROADMAP.md D43, D44): AutoJs6
+ * A [HostOnly] package is one SystemHelper includes and its packaged apps do not (docs/inrt-slim/ROADMAP.md D43, D44): SystemHelper
  * finds its classes before it gets here, and a packaged app that names one is told that the library is only available in
- * AutoJs6, with an alternative when there is one.
+ * SystemHelper, with an alternative when there is one.
  *
- * zh-CN: AutoJs6 在 6.8.0 之前内置的库的 Java 包. [Entry] 是由官方插件接管, 并再次导出给脚本的包: 脚本引用其中的类时
+ * zh-CN: SystemHelper 在 6.8.0 之前内置的库的 Java 包. [Entry] 是由官方插件接管, 并再次导出给脚本的包: 脚本引用其中的类时
  * (`net.sourceforge.pinyin4j.PinyinHelper`, `importClass(...)`), 从已安装的插件取得该类 ([PluginJavaPackages]), 或得到安装指引
  * ([PluginJavaPackageMessages]). 插件只能导出这里为它登记, 且在其 [META_DATA_EXPORTS] 中声明的包, 因此任何插件都不能遮蔽其他名称.
  * [Retired] 是没有插件导出的包: 其中的类从不加载, 脚本引用时只得知该库已不再内置, 以及替代它的模块.
- * [HostOnly] 是 AutoJs6 包含而打包应用不包含的包 (docs/inrt-slim/ROADMAP.md D43, D44): AutoJs6 在走到这里之前就找到了其中的类,
- * 打包应用引用其中的类时得知该库只在 AutoJs6 中可用, 有替代办法时一并给出.
+ * [HostOnly] 是 SystemHelper 包含而打包应用不包含的包 (docs/inrt-slim/ROADMAP.md D43, D44): SystemHelper 在走到这里之前就找到了其中的类,
+ * 打包应用引用其中的类时得知该库只在 SystemHelper 中可用, 有替代办法时一并给出.
  */
 internal object PluginJavaPackageCatalog {
 
@@ -41,9 +41,9 @@ internal object PluginJavaPackageCatalog {
     ) : Item
 
     /**
-     * The Java package [prefix] of [library], which AutoJs6 no longer includes; the script modules [modules], provided by the
+     * The Java package [prefix] of [library], which SystemHelper no longer includes; the script modules [modules], provided by the
      * plugins [plugins] (titles, in the same order), replace it, or nothing does when they are empty.
-     * zh-CN: [library] 的 Java 包 [prefix], AutoJs6 已不再内置; 由插件 [plugins] (标题, 顺序相同) 提供的脚本模块 [modules] 替代它,
+     * zh-CN: [library] 的 Java 包 [prefix], SystemHelper 已不再内置; 由插件 [plugins] (标题, 顺序相同) 提供的脚本模块 [modules] 替代它,
      * 两者为空时没有替代.
      */
     data class Retired(
@@ -54,11 +54,11 @@ internal object PluginJavaPackageCatalog {
     ) : Item
 
     /**
-     * The Java package [prefix] of [library], which AutoJs6 includes and its packaged apps do not (inrt-slim D43, D44); a
-     * packaged app that names one of its classes gets "only available in AutoJs6" and [alternative], the suggestion of what to
+     * The Java package [prefix] of [library], which SystemHelper includes and its packaged apps do not (inrt-slim D43, D44); a
+     * packaged app that names one of its classes gets "only available in SystemHelper" and [alternative], the suggestion of what to
      * do instead, when there is one (docs/inrt-slim/ROADMAP.md P6.10).
-     * zh-CN: [library] 的 Java 包 [prefix], AutoJs6 包含而打包应用不包含 (inrt-slim D43, D44); 打包应用引用其中的类时得到 "只在
-     * AutoJs6 中可用", 有替代办法时再接上 [alternative] (docs/inrt-slim/ROADMAP.md P6.10).
+     * zh-CN: [library] 的 Java 包 [prefix], SystemHelper 包含而打包应用不包含 (inrt-slim D43, D44); 打包应用引用其中的类时得到 "只在
+     * SystemHelper 中可用", 有替代办法时再接上 [alternative] (docs/inrt-slim/ROADMAP.md P6.10).
      */
     data class HostOnly(
         override val prefix: String,

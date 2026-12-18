@@ -12,10 +12,10 @@ import java.util.concurrent.TimeUnit
 
 /**
  * The `batch_rename` module of a packaged app for Node and Bun (docs/inrt-slim/ROADMAP.md P6.26, D55, Q222): the history
- * members answer the empty journal of AutoJs6 after its argument checks, the plugin members fail with
+ * members answer the empty journal of SystemHelper after its argument checks, the plugin members fail with
  * `PACKAGED_APP_UNAVAILABLE`, and a failed call carries `ERR_AUTOJS6_BATCH_RENAME_PACKAGED_APP_UNAVAILABLE`.
  *
- * zh-CN: 打包应用给 Node 与 Bun 的 `batch_rename` 模块 (docs/inrt-slim/ROADMAP.md P6.26, D55, Q222): 历史成员在与 AutoJs6 相同的参数检查之后按空日志应答,
+ * zh-CN: 打包应用给 Node 与 Bun 的 `batch_rename` 模块 (docs/inrt-slim/ROADMAP.md P6.26, D55, Q222): 历史成员在与 SystemHelper 相同的参数检查之后按空日志应答,
  * 插件成员以 `PACKAGED_APP_UNAVAILABLE` 失败, 调用本身失败时带 `ERR_AUTOJS6_BATCH_RENAME_PACKAGED_APP_UNAVAILABLE`.
  */
 class PackagedAppBatchRenameBridgeTest {
@@ -57,7 +57,7 @@ class PackagedAppBatchRenameBridgeTest {
     }
 
     @Test
-    fun historyMembersAnswerTheEmptyJournalOfAutoJs6() {
+    fun historyMembersAnswerTheEmptyJournalOfSystemHelper() {
         val client = call("open").string("id")
         val batch = "b_" + "0123456789abcdef".repeat(2)
         answer(client, "history", null).let { assertEquals("resolve", it.getString("type")); assertEquals(0, it.getJSONArray("value").length()) }
@@ -70,7 +70,7 @@ class PackagedAppBatchRenameBridgeTest {
     }
 
     @Test
-    fun historyMembersCheckTheirArgumentsAsAutoJs6Does() {
+    fun historyMembersCheckTheirArgumentsAsSystemHelperDoes() {
         val client = call("open").string("id")
         answer(client, "history", -1).rejected("INVALID_OPTIONS")
         answer(client, "history", 1.5).rejected("INVALID_OPTIONS")
@@ -81,22 +81,22 @@ class PackagedAppBatchRenameBridgeTest {
     }
 
     @Test
-    fun pluginMembersAreOnlyAvailableInAutoJs6() {
+    fun pluginMembersAreOnlyAvailableInSystemHelper() {
         val client = call("open").string("id")
         for (method in listOf("isAvailable", "plan", "preview", "apply", "presets", "importPresets")) {
-            answer(client, method).rejected("PACKAGED_APP_UNAVAILABLE", "files.batchRename.$method: only available in AutoJs6, not in packaged applications.")
+            answer(client, method).rejected("PACKAGED_APP_UNAVAILABLE", "files.batchRename.$method: only available in SystemHelper, not in packaged applications.")
         }
         assertEquals("ERR_AUTOJS6_BATCH_RENAME_INVALID_OPTIONS", call("start", client, "rename", JSONArray()).error!!.code)
     }
 
     @Test
-    fun failuresKeepTheCodesOfAutoJs6() {
+    fun failuresKeepTheCodesOfSystemHelper() {
         val failed = call("start", "no-such-client", "plan", JSONArray())
         assertFalse(failed.ok)
         assertEquals("ERR_AUTOJS6_BATCH_RENAME_INTERNAL", failed.error!!.code)
         assertEquals("ERR_AUTOJS6_BATCH_RENAME_INVALID_OPTIONS", call("open", 1).error!!.code)
         assertEquals(
-            "PACKAGED_APP_UNAVAILABLE" to "files.batchRename: only available in AutoJs6, not in packaged applications.",
+            "PACKAGED_APP_UNAVAILABLE" to "files.batchRename: only available in SystemHelper, not in packaged applications.",
             PackagedAppBatchRenameBridge.errorOfBatchRename(PackagedAppBatchRename.failure(null)),
         )
     }

@@ -40,7 +40,7 @@ class ShortcutDataCodecTest {
                 "copy-1", "脚本", "Script label", "script", "/sdcard/scripts/a.py", "python_file_v1", "/sdcard/scripts",
                 png, ShortcutBackupEntry.Status.PINNED, notified = true, requestToken = "token", iconNoticeShown = true,
             ),
-            ShortcutBackupEntry("copy-2", "Settings", "AutoJs6 settings", "settings", icon = null, status = ShortcutBackupEntry.Status.MISSING),
+            ShortcutBackupEntry("copy-2", "Settings", "SystemHelper settings", "settings", icon = null, status = ShortcutBackupEntry.Status.MISSING),
         ),
         markerToken = "generation", launcher = "home/Launcher", activity = "com.securitycenter.systemhelper/.Main",
     )

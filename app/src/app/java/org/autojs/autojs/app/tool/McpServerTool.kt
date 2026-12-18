@@ -261,7 +261,7 @@ private class McpServerOwner(context: Context) {
                 if (intent?.data?.schemeSpecificPart == McpServerIds.DEFAULT_PACKAGE_NAME) scope.launch { onPluginChanged() }
             }
         }, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
-        // A plugin installed before AutoJs6 started but never activated gets its hint without a switch attempt.
+        // A plugin installed before SystemHelper started but never activated gets its hint without a switch attempt.
         scope.launch { refreshGuidance() }
     }
 
@@ -298,13 +298,13 @@ private class McpServerOwner(context: Context) {
         withContext(Dispatchers.IO) { runCatching { McpServerPluginInspector.inspect(context) }.getOrNull() }?.state
 
     /**
-     * Handles a plugin found in state [inspected] while the switch is on and was not turned off in AutoJs6 (D20): a
-     * force-stopped plugin is woken and reconnected once; while the attempts back off, or while AutoJs6 could not start
+     * Handles a plugin found in state [inspected] while the switch is on and was not turned off in SystemHelper (D20): a
+     * force-stopped plugin is woken and reconnected once; while the attempts back off, or while SystemHelper could not start
      * the wake activity (in the background without the overlay permission), it is shown as stopped by the system with
      * the switch intent kept, so that a later check (the drawer resuming, the next start) recovers it. Returns false
      * for any other state.
-     * zh-CN: 处理开关为开且未在 AutoJs6 中关闭时处于 [inspected] 状态的插件 (D20): 被强行停止的插件会被唤醒并重新连接一次;
-     * 退避期间, 或 AutoJs6 无法启动唤醒 Activity 时 (位于后台且没有悬浮窗权限), 显示为被系统停止并保留开关意图,
+     * zh-CN: 处理开关为开且未在 SystemHelper 中关闭时处于 [inspected] 状态的插件 (D20): 被强行停止的插件会被唤醒并重新连接一次;
+     * 退避期间, 或 SystemHelper 无法启动唤醒 Activity 时 (位于后台且没有悬浮窗权限), 显示为被系统停止并保留开关意图,
      * 以便之后的检查 (抽屉恢复显示, 下次启动) 恢复它. 其他状态返回 false.
      */
     suspend fun recoverStopped(inspected: McpServerUiState): Boolean {
@@ -323,9 +323,9 @@ private class McpServerOwner(context: Context) {
     }
 
     /**
-     * Whether the system lets AutoJs6 start the plugin's wake activity now (PluginAutoWake): an AutoJs6 activity is
-     * resumed, or AutoJs6 may draw over other apps. zh-CN: 系统现在是否允许 AutoJs6 启动插件的唤醒 Activity: 有 AutoJs6 的 Activity
-     * 处于前台, 或 AutoJs6 可以显示在其他应用上层.
+     * Whether the system lets SystemHelper start the plugin's wake activity now (PluginAutoWake): an SystemHelper activity is
+     * resumed, or SystemHelper may draw over other apps. zh-CN: 系统现在是否允许 SystemHelper 启动插件的唤醒 Activity: 有 SystemHelper 的 Activity
+     * 处于前台, 或 SystemHelper 可以显示在其他应用上层.
      */
     private fun canStartWake(): Boolean =
         runCatching { AutoJs.instance.appUtils.currentActivity != null }.getOrDefault(false) || Settings.canDrawOverlays(context)

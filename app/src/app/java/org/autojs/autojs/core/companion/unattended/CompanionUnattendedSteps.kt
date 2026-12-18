@@ -45,11 +45,11 @@ import java.util.concurrent.atomic.AtomicBoolean
  * (T33); the settings import waits until the plugins of the archive that are on the device are found, selects as the
  * import wizard does (plus the sealed parts the password of the apply opens, T15), runs the deployment items that need
  * no page (T14) and imports with the internal backup ("Undo last import" stays available, T10); the files are written
- * with the trash of AutoJs6 (D13, R6). Nothing here shows a page or logs a value (R4).
+ * with the trash of SystemHelper (D13, R6). Nothing here shows a page or logs a value (R4).
  *
  * zh-CN: 不带页面的 [CompanionApplyEngine] 各步骤 (ROADMAP P6.3, T14, T33, D12): 权限由 adb 事先授予 (T17), 本步骤只读取其状态, 能开启时开启无障碍服务;
  * 插件由 adb 事先安装 (T16), 计划要安装的插件只报告不安装 (T33); 设置导入先等待设备上已有的归档插件被发现, 按导入向导的方式勾选 (另加本次应用的口令打开的
- * 加密部分, T15), 运行不需要页面的部署项 (T14), 并带内部备份导入 (仍可 "撤销上次导入", T10); 文件经 AutoJs6 的回收站写入 (D13, R6). 这里不显示页面,
+ * 加密部分, T15), 运行不需要页面的部署项 (T14), 并带内部备份导入 (仍可 "撤销上次导入", T10); 文件经 SystemHelper 的回收站写入 (D13, R6). 这里不显示页面,
  * 也不记录任何值 (R4).
  */
 internal class CompanionUnattendedSteps(

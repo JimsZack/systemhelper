@@ -108,7 +108,7 @@ object CompanionPackTestKit {
     }
 
     /**
-     * The standard pack: a settings archive, the AutoJs6 package, 3-Setup Installer and Ace Editor embedded, Pinyin4j
+     * The standard pack: a settings archive, the SystemHelper package, 3-Setup Installer and Ace Editor embedded, Pinyin4j
      * manifest-only, a permission profile and two files. [manifest] lists [data] by entry name.
      */
     class Pack(val manifest: CompanionPackManifest, val data: Map<String, ByteArray>) {

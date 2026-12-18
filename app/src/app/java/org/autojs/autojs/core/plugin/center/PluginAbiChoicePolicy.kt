@@ -6,11 +6,11 @@ import org.autojs.autojs.util.AndroidUtils.Abi
  * Created by Claude (Opus 5.5) on Nov 26, 2026.
  *
  * Which APK of a release the plugin center installs (docs/feedback-680/ROADMAP.md P31.2 / P31.3, Q175 / Q176 / Q178): the
- * automatic pick (the ABI of the AutoJs6 process first, then the universal package, then the largest package, P27 and
+ * automatic pick (the ABI of the SystemHelper process first, then the universal package, then the largest package, P27 and
  * Q161) or the ABI the user chose in "Choose ABI to download and install". Pure functions over the ABIs passed in, so
  * the selector, the repository and the tests share them.
  *
- * zh-CN: 插件中心安装某个版本的哪一个 APK (docs/feedback-680/ROADMAP.md P31.2 / P31.3, Q175 / Q176 / Q178): 自动挑选 (AutoJs6 进程的 ABI
+ * zh-CN: 插件中心安装某个版本的哪一个 APK (docs/feedback-680/ROADMAP.md P31.2 / P31.3, Q175 / Q176 / Q178): 自动挑选 (SystemHelper 进程的 ABI
  * 优先, 其次通用包, 再次最大的包, P27 与 Q161), 或用户在 "选择 ABI 下载安装" 中选定的 ABI. 只依赖传入的 ABI 的纯函数, 供选择器, 仓库与单测共用.
  */
 object PluginAbiChoicePolicy {
@@ -29,14 +29,14 @@ object PluginAbiChoicePolicy {
         /** The device does not support the ABI. zh-CN: 设备不支持. */
         UNSUPPORTED,
 
-        /** The plugin is loaded in the AutoJs6 process and the ABI differs from the process ABI. zh-CN: 插件在 AutoJs6 进程内加载, 而该 ABI 与进程的 ABI 不一致. */
+        /** The plugin is loaded in the SystemHelper process and the ABI differs from the process ABI. zh-CN: 插件在 SystemHelper 进程内加载, 而该 ABI 与进程的 ABI 不一致. */
         IN_PROCESS_MISMATCH,
     }
 
     /**
-     * The suffixes of an item (Q175): [RECOMMENDED] when the ABI of the AutoJs6 process and the preferred ABI of the device
+     * The suffixes of an item (Q175): [RECOMMENDED] when the ABI of the SystemHelper process and the preferred ABI of the device
      * are the same, otherwise [PROCESS] and [DEVICE] on their own items.
-     * zh-CN: 选项的后缀 (Q175): AutoJs6 进程的 ABI 与设备首选 ABI 相同时为 [RECOMMENDED], 否则分别在对应选项上标 [PROCESS] 与 [DEVICE].
+     * zh-CN: 选项的后缀 (Q175): SystemHelper 进程的 ABI 与设备首选 ABI 相同时为 [RECOMMENDED], 否则分别在对应选项上标 [PROCESS] 与 [DEVICE].
      */
     enum class Label { RECOMMENDED, PROCESS, DEVICE }
 
@@ -62,9 +62,9 @@ object PluginAbiChoicePolicy {
     data class Resolved(val asset: PluginIndexReleaseAsset?, val missingChoice: String?)
 
     /**
-     * The ABIs the automatic pick tries in order: those of the AutoJs6 process that the device supports, then the device
+     * The ABIs the automatic pick tries in order: those of the SystemHelper process that the device supports, then the device
      * list ([org.autojs.autojs.util.AndroidUtils.processPreferredAbiList]).
-     * zh-CN: 自动挑选依次尝试的 ABI: 设备支持的 AutoJs6 进程的 ABI, 然后是设备列表 ([org.autojs.autojs.util.AndroidUtils.processPreferredAbiList]).
+     * zh-CN: 自动挑选依次尝试的 ABI: 设备支持的 SystemHelper 进程的 ABI, 然后是设备列表 ([org.autojs.autojs.util.AndroidUtils.processPreferredAbiList]).
      */
     fun preferredAbis(processAbis: List<String>, deviceAbis: List<String>): List<String> =
         (processAbis.filter(deviceAbis::contains) + deviceAbis).distinct()
@@ -139,9 +139,9 @@ object PluginAbiChoicePolicy {
         ?.takeIf { it == PluginAbiUtils.ABI_UNIVERSAL || it in deviceAbis }
 
     /**
-     * [choice] when a plugin with these traits can install it ([validChoice], and for a plugin loaded in the AutoJs6
+     * [choice] when a plugin with these traits can install it ([validChoice], and for a plugin loaded in the SystemHelper
      * process an ABI of the process, Q178); otherwise null ("Automatic").
-     * zh-CN: 该插件能安装 [choice] 时返回它 ([validChoice], 且在 AutoJs6 进程内加载的插件须是进程的 ABI, Q178); 否则为 null ("自动").
+     * zh-CN: 该插件能安装 [choice] 时返回它 ([validChoice], 且在 SystemHelper 进程内加载的插件须是进程的 ABI, Q178); 否则为 null ("自动").
      */
     fun effectiveChoice(choice: String?, processAbis: List<String>, deviceAbis: List<String>, inProcess: Boolean): String? {
         val valid = validChoice(choice, deviceAbis) ?: return null

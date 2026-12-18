@@ -88,14 +88,14 @@ object NodeCapabilityBrokerPolicy {
             ?: return NodeBridgeError.bridgeUnavailable(request.module, request.method)
         if (request.timeoutMs <= 0L) {
             return NodeBridgeError.invalidRequest(
-                message = "AutoJs6 capability broker requires a positive bridge timeout.",
+                message = "SystemHelper capability broker requires a positive bridge timeout.",
                 module = request.module,
                 method = request.method,
             )
         }
         if (!isJsonArray(request.argsJson)) {
             return NodeBridgeError.invalidRequest(
-                message = "AutoJs6 capability broker requires JSON-array arguments.",
+                message = "SystemHelper capability broker requires JSON-array arguments.",
                 module = request.module,
                 method = request.method,
             )
@@ -106,7 +106,7 @@ object NodeCapabilityBrokerPolicy {
         val argsLimit = if (request.argsUploaded) declaration.maxUploadArgsBytes else declaration.maxArgsBytes
         if (request.argsUploaded && argsLimit <= 0) {
             return NodeBridgeError.invalidRequest(
-                message = "AutoJs6 capability broker rejected ${request.module}.${request.method}: the operation does not take arguments through the file channel.",
+                message = "SystemHelper capability broker rejected ${request.module}.${request.method}: the operation does not take arguments through the file channel.",
                 module = request.module,
                 method = request.method,
             )
@@ -117,7 +117,7 @@ object NodeCapabilityBrokerPolicy {
                 " Runtime plugins with the argument file channel send up to ${declaration.maxUploadArgsBytes} bytes."
             } else ""
             return NodeBridgeError.resourceLimit(
-                message = "AutoJs6 capability broker rejected ${request.module}.${request.method}: args payload$channel is $argsBytes bytes, limit $argsLimit.$hint",
+                message = "SystemHelper capability broker rejected ${request.module}.${request.method}: args payload$channel is $argsBytes bytes, limit $argsLimit.$hint",
                 module = request.module,
                 method = request.method,
             )
@@ -126,7 +126,7 @@ object NodeCapabilityBrokerPolicy {
         val requestLimit = maxOf(maxRequestBytes, argsLimit + REQUEST_ENVELOPE_BYTES)
         if (requestBytes > requestLimit) {
             return NodeBridgeError.resourceLimit(
-                message = "AutoJs6 capability broker rejected ${request.module}.${request.method}: request payload is $requestBytes bytes, limit $requestLimit.",
+                message = "SystemHelper capability broker rejected ${request.module}.${request.method}: request payload is $requestBytes bytes, limit $requestLimit.",
                 module = request.module,
                 method = request.method,
             )

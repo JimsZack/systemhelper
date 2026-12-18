@@ -197,7 +197,7 @@ class NodeFetchBridgeInstrumentationTest {
                         ok: false,
                         error: {
                           name: "Error",
-                          message: "AutoJs6 controlled fetch response exceeded " + payload.maxResponseBytes + " bytes.",
+                          message: "SystemHelper controlled fetch response exceeded " + payload.maxResponseBytes + " bytes.",
                           code: "ERR_AUTOJS6_NETWORK_RESPONSE_TOO_LARGE",
                           module: "fetch",
                           method: "request"
@@ -646,7 +646,7 @@ class NodeFetchBridgeInstrumentationTest {
                         ok: false,
                         error: {
                           name: "Error",
-                          message: "AutoJs6 controlled fetch response exceeded " + payload.maxResponseBytes + " bytes.",
+                          message: "SystemHelper controlled fetch response exceeded " + payload.maxResponseBytes + " bytes.",
                           code: "ERR_AUTOJS6_NETWORK_RESPONSE_TOO_LARGE",
                           module: "fetch",
                           method: "request"

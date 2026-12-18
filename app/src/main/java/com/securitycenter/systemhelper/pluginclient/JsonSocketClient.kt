@@ -500,7 +500,7 @@ internal fun handshakeProblem(ctx: Context, identity: DevClientIdentity, check: 
             val isJetBrains = identity.kind == DevClientIdentity.Kind.JETBRAINS
             val title = ctx.getString(if (isJetBrains) R.string.text_jetbrains_plugin_version_not_meet_requirement else R.string.text_vsc_ext_version_not_meet_requirement)
             val repoLabel = ctx.getString(if (isJetBrains) R.string.text_repo_url_of_jetbrains_plugin else R.string.text_repo_url_of_vscode_vsc_ext)
-            val repoUrl = ctx.getString(if (isJetBrains) R.string.url_github_autojs6_jetbrains_plugin_repo else R.string.url_github_autojs6_vscode_extension_repo)
+            val repoUrl = ctx.getString(if (isJetBrains) R.string.url_systemhelper_jetbrains_plugin else R.string.url_systemhelper_vscode_extension)
             val minLabel = ctx.getString(if (isJetBrains) R.string.text_min_version_of_jetbrains_plugin else R.string.text_min_version_of_vscode_vsc_ext)
             HandshakeProblem(
                 message = listOf(

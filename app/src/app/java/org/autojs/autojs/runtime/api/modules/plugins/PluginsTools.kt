@@ -45,7 +45,7 @@ import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 
 /**
- * `plugins.tools` (MCP Server roadmap P12 D35, AutoJs6 docs > Plugins): the tools AutoJs6 plugins describe themselves
+ * `plugins.tools` (MCP Server roadmap P12 D35, SystemHelper docs > Plugins): the tools SystemHelper plugins describe themselves
  * (docs/dev/plugin-tool-protocol-v1.md), through the same host path as MCP Server (`plugin_tools` bridge module).
  *
  * - `list()`: the tools, each with `name` (`<shortName>_<name>`), `description`, `inputSchema`, `risk`, `outputs` and the
@@ -59,7 +59,7 @@ import java.util.concurrent.TimeUnit
  * capture, which needs `images.requestScreenCapture()`), a path, or an `ImageWrapper`; file arguments and outputs take
  * paths, resolved like `files.path`.
  *
- * zh-CN: `plugins.tools`: AutoJs6 插件自描述的工具, 与 MCP Server 经同一宿主路径调用. 脚本是用户自己的代码, 可调用所有已授权插件的工具
+ * zh-CN: `plugins.tools`: SystemHelper 插件自描述的工具, 与 MCP Server 经同一宿主路径调用. 脚本是用户自己的代码, 可调用所有已授权插件的工具
  * (含 USER_GRANTED). 图片参数接受 `"screen"`, 路径或 `ImageWrapper`; 文件参数与输出接受路径, 按 `files.path` 解析.
  */
 @Suppress("unused", "UNUSED_PARAMETER")
@@ -225,7 +225,7 @@ class PluginsTools(private val scriptRuntime: ScriptRuntime) : ArgumentGuards() 
         captureScreen = { timeoutMs ->
             NodeBridgeScreenCapture.capture(timeoutMs) {
                 val image = scriptRuntime.images.captureScreen()
-                    ?: throw SecurityException("capturing the screen needs images.requestScreenCapture() first, or the AutoJs6 accessibility service on Android 11+")
+                    ?: throw SecurityException("capturing the screen needs images.requestScreenCapture() first, or the SystemHelper accessibility service on Android 11+")
                 image.bitmap.let { it.copy(it.config ?: Bitmap.Config.ARGB_8888, false) }
             }.bitmap
         },

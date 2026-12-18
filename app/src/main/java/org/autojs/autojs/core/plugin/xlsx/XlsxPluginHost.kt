@@ -176,13 +176,13 @@ object XlsxPluginHost {
      * Opens a viewer session (two-step launch, D32). When the previous viewer session of the script is visible and the plugin
      * reports `viewerReplace` (roadmap appendix D Q36 (b), D114), the new session takes over that viewer: no foreground check,
      * `openViewer` carries `replaceToken`, no Activity start, and the new session must answer `visible`; the plugin closes the
-     * old session with `replaced`. A takeover the plugin refuses with `SESSION_CLOSED` opens the ordinary way when AutoJs6 is
+     * old session with `replaced`. A takeover the plugin refuses with `SESSION_CLOSED` opens the ordinary way when SystemHelper is
      * in the foreground now, else fails with `UI_REQUIRES_FOREGROUND`. The ordinary way: the foreground check comes first,
      * then `openViewer` ([source] null for rows), the token of `getState`, [prepare] (the rows of a `rows` session go through
      * `update` here) and the launch. A failure after `openViewer` closes the session again with `finish`.
      * zh-CN: 打开查看器会话 (两步启动, D32). 脚本上一个查看器会话可见且插件声明 `viewerReplace` 时 (路线图附录 D Q36 (b), D114), 新会话接管该查看器:
      * 不检查前台, `openViewer` 带 `replaceToken`, 不启动 Activity, 新会话必须应答 `visible`; 旧会话由插件以 `replaced` 关闭. 插件以 `SESSION_CLOSED` 拒绝接管时,
-     * AutoJs6 此刻在前台就改走普通路径, 否则报 `UI_REQUIRES_FOREGROUND`. 普通路径: 先检查前台, 然后 `openViewer` (行数据时 [source] 为 null), 取 `getState`
+     * SystemHelper 此刻在前台就改走普通路径, 否则报 `UI_REQUIRES_FOREGROUND`. 普通路径: 先检查前台, 然后 `openViewer` (行数据时 [source] 为 null), 取 `getState`
      * 的令牌, 执行 [prepare] (`rows` 会话的行在此经 `update` 发送), 最后启动. `openViewer` 之后的失败会以 `finish` 再次关闭会话.
      */
     suspend fun openViewer(

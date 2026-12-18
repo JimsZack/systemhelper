@@ -7,8 +7,8 @@ import org.junit.Test
 
 /**
  * The first line of the console for an unavailable TypeScript compiler (3-Probe Q173 A): the reason a plugin gives is
- * shown, the host sentence stays for errors AutoJs6 made up.
- * zh-CN: TypeScript 编译器不可用时控制台首行的文字 (3-Probe Q173 A): 显示插件给出的原因, AutoJs6 生成的错误仍用宿主原句.
+ * shown, the host sentence stays for errors SystemHelper made up.
+ * zh-CN: TypeScript 编译器不可用时控制台首行的文字 (3-Probe Q173 A): 显示插件给出的原因, SystemHelper 生成的错误仍用宿主原句.
  */
 class TypeScriptCompilerUnavailableMessageTest {
 
@@ -28,7 +28,7 @@ class TypeScriptCompilerUnavailableMessageTest {
     }
 
     @Test
-    fun errorsAutoJs6MadeUpKeepTheHostSentence() {
+    fun errorsSystemHelperMadeUpKeepTheHostSentence() {
         val unbound = TypeScriptCompilerException(
             TypeScriptCompilerContract.ERROR_COMPILER_UNAVAILABLE,
             "The TypeScript compiler is unavailable.",

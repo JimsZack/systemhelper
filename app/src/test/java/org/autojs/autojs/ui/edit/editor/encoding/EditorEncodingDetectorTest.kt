@@ -39,7 +39,7 @@ class EditorEncodingDetectorTest {
 
     @Test
     fun multilingualUtf8IsRecognizedStrictly() {
-        val text = "AutoJs6: 编码, café, 🙂"
+        val text = "SystemHelper: 编码, café, 🙂"
         val bytes = text.toByteArray(StandardCharsets.UTF_8)
 
         val detection = EditorEncodingDetector.detect(

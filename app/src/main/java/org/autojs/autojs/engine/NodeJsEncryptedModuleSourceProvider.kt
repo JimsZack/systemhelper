@@ -72,12 +72,12 @@ internal class NodeJsEncryptedModuleSourceProvider(
     private val cancelled = AtomicBoolean(false)
     private val cancellationReason = AtomicReference("")
     private val writerExecutor = Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "AutoJs6NodeModulePipe-${safeName(executionId)}").apply {
+        Thread(runnable, "SystemHelperNodeModulePipe-${safeName(executionId)}").apply {
             isDaemon = true
         }
     }
     private val pipeDeadlineExecutor = Executors.newSingleThreadScheduledExecutor { runnable ->
-        Thread(runnable, "AutoJs6NodeModulePipeDeadline-${safeName(executionId)}").apply {
+        Thread(runnable, "SystemHelperNodeModulePipeDeadline-${safeName(executionId)}").apply {
             isDaemon = true
         }
     }

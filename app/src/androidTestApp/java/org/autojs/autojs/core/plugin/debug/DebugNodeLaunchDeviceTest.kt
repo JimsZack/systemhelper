@@ -36,7 +36,7 @@ import org.autojs.plugin.debug.adapter.api.DebugAdapterFields as F
  *   text, `cjs` / `esm` / `ts` a `.cjs` / `.mjs` / `.ts` file (the TypeScript one compiled like a normal run, Q80 B).
  *   Every text runs as a file in a directory of its own (Q98 B, Q138 A): the entry URL is a `file:` URL inside the remote
  *   root (the sandbox in which the Node.js runtime plugin mirrors that directory), reported as `debugNodeEntry`
- *   (`debugNodeEntryUrl` for the client to break by URL), and the directory in the cache of AutoJs6 is gone once the target
+ *   (`debugNodeEntryUrl` for the client to break by URL), and the directory in the cache of SystemHelper is gone once the target
  *   exited (`debugNodeTemp`).
  * - `ts_throw`: a `.ts` file that throws on its line 2; the stack the host maps for the run names that line.
  * - `ts_syntax`: a `.ts` file that does not compile answers launch_failed with the compiler errors.
@@ -49,7 +49,7 @@ import org.autojs.plugin.debug.adapter.api.DebugAdapterFields as F
  * - `port`: 启动应答带 Inspector 端口, 作为 instrumentation 状态发布; 测试等电脑上的 CDP 客户端 (经 `adb forward`) 放行启动并等脚本结束.
  *   `text` 启动脚本文本, `cjs` / `esm` / `ts` 启动 `.cjs` / `.mjs` / `.ts` 文件 (TypeScript 文件与普通运行一样编译, Q80 B).
  *   每段文本都以单独目录里的文件运行 (Q98 B, Q138 A): 入口 URL 是远程根目录 (Node.js 运行时插件镜像该目录的沙箱) 内的 `file:` URL,
- *   报告为 `debugNodeEntry` (`debugNodeEntryUrl` 供客户端按 URL 下断点), 目标结束后 AutoJs6 缓存中的该目录已删除 (`debugNodeTemp`).
+ *   报告为 `debugNodeEntry` (`debugNodeEntryUrl` 供客户端按 URL 下断点), 目标结束后 SystemHelper 缓存中的该目录已删除 (`debugNodeTemp`).
  * - `ts_throw`: 在第 2 行抛出的 `.ts` 文件; 宿主为该次运行换算的堆栈指向这一行.
  * - `ts_syntax`: 不能编译的 `.ts` 文件答 launch_failed, 带编译错误.
  * - `tasklist`: 启动列在运行中脚本里, 从那里停止使目标结束 (Q79 B).
@@ -74,7 +74,7 @@ class DebugNodeLaunchDeviceTest {
         programDirectory?.deleteRecursively()
     }
 
-    // The text directories of the launcher in the cache of AutoJs6. zh-CN: 启动器在 AutoJs6 缓存中的文本目录.
+    // The text directories of the launcher in the cache of SystemHelper. zh-CN: 启动器在 SystemHelper 缓存中的文本目录.
     private fun textDirectories(): Set<String> = context.cacheDir.listFiles()
         ?.filter { it.isDirectory && it.name.startsWith(BridgeDebugNodeLauncher.TEXT_DIRECTORY_PREFIX) }
         ?.map { it.name }?.toSet() ?: emptySet()
@@ -113,8 +113,8 @@ class DebugNodeLaunchDeviceTest {
         assertFalse("an ended Node.js launch is not listed", list.toString().contains(targetId))
         val sequences = events.map { it.sequence }
         assertEquals((1L..sequences.size).toList(), sequences)
-        // A text ran as a file in a directory of its own under the cache of AutoJs6, gone with the launch (Q98 B, Q138 A);
-        // the remote root is the sandbox of the Node.js runtime plugin that mirrors it. zh-CN: 文本以 AutoJs6 缓存下单独目录里的文件运行,
+        // A text ran as a file in a directory of its own under the cache of SystemHelper, gone with the launch (Q98 B, Q138 A);
+        // the remote root is the sandbox of the Node.js runtime plugin that mirrors it. zh-CN: 文本以 SystemHelper 缓存下单独目录里的文件运行,
         // 该目录随启动结束删除 (Q98 B, Q138 A); 远程根目录是 Node.js 运行时插件镜像它的沙箱.
         val temp = if (program == PROGRAM_TEXT || program in TEXT_PROGRAMS) {
             assertNotNull("no remote root", remoteRoot)

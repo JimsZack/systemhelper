@@ -299,7 +299,7 @@ class JvmSourceR1EndToEndInstrumentationTest {
         val config = ExecutionConfig(workingDirectory = directory.absolutePath).apply {
             setArgument("tags", listOf("java", "m9"))
             setArgument("nested", linkedMapOf<String, Any?>("nullable" to null, "count" to 3))
-            setArgument("name", "AutoJs6")
+            setArgument("name", "SystemHelper")
             setArgument("enabled", true)
         }
 
@@ -1210,10 +1210,10 @@ class JvmSourceR1EndToEndInstrumentationTest {
         const val SOURCE_PACKAGE_EVIDENCE_PREFIX = "JVM_SOURCE_M9_PACKAGE_EVIDENCE="
         const val RUNTIME_SECRET = "M9-3 secret must never cross"
         const val SCRIPT_ARGS_JSON =
-            "{\"enabled\":true,\"name\":\"AutoJs6\",\"nested\":{\"count\":3,\"nullable\":null}," +
+            "{\"enabled\":true,\"name\":\"SystemHelper\",\"nested\":{\"count\":3,\"nullable\":null}," +
                 "\"tags\":[\"java\",\"m9\"]}"
         const val EXPECTED_SCRIPT_ARGS_RESULT_JSON =
-            "{\"name\":\"AutoJs6\",\"enabled\":true,\"count\":3,\"firstTag\":\"java\"," +
+            "{\"name\":\"SystemHelper\",\"enabled\":true,\"count\":3,\"firstTag\":\"java\"," +
                 "\"tagCount\":2,\"nullValue\":null}"
         const val EXPECTED_RESULT_SHA256 =
             "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"

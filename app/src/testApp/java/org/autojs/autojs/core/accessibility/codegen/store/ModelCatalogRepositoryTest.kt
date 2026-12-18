@@ -62,6 +62,21 @@ class ModelCatalogRepositoryTest {
     }
 
     @Test
+    fun verifiedCatalogArtifactUrlsRouteThroughTheSystemHelperService() {
+        val directory = temporary.newFolder()
+        val fetcher = Fetcher()
+        val repository = repository(directory, fetcher)
+        val catalog = repository.refresh()
+        val version = catalog.models.single().versions.single()
+        val expected = "https://systemhelper.010124.xyz/assets/codegen-models/releases/codegen-models-v1/${version.artifact.fileName}"
+        assertEquals(expected, version.artifact.url)
+        assertEquals(listOf(expected), version.artifact.urls)
+        val cached = repository(directory, fetcher).loadCached()!!
+        assertEquals(expected, cached.models.single().versions.single().artifact.url)
+        assertTrue(cached.canDownload(ModelCatalogTestFixtures.MODEL_ID, 1))
+    }
+
+    @Test
     fun cacheSurvivesRepositoryRecreationAndClockMovingBackwardsDoesNotExtendTtl() {
         val directory = temporary.newFolder()
         val fetcher = Fetcher()

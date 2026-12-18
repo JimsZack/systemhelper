@@ -2,7 +2,7 @@
 // 需要 3-Shell Terminal 和 Node.js Runtime 插件; 无需安装任何额外依赖即可调用已有脚本.
 (function () {
     if (!terminal.isAvailable()) {
-        toastLog('请先在 AutoJs6 插件中心安装并启用 3-Shell Terminal');
+        toastLog('请先在 SystemHelper 插件中心安装并启用 3-Shell Terminal');
         return;
     }
     try {

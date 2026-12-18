@@ -59,7 +59,7 @@ class PythonR3PreviewSmokeInstrumentationTest {
             InstrumentationRegistry.getArguments().getString(ARG_ENABLED).toBoolean(),
         )
         assumeTrue(
-            "R3-P3 requires the normal AutoJs6 app host rather than a packaged INRT app",
+            "R3-P3 requires the normal SystemHelper app host rather than a packaged INRT app",
             !BuildConfig.isInrt,
         )
         assertTrue("R3-P3 requires API 24 or newer", Build.VERSION.SDK_INT >= 24)

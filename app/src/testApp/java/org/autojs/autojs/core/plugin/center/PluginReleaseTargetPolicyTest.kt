@@ -72,9 +72,9 @@ class PluginReleaseTargetPolicyTest {
         )
     }
 
-    // The official index lists the latest release only, with the AutoJs6 version it needs on the entry: on an older AutoJs6
+    // The official index lists the latest release only, with the SystemHelper version it needs on the entry: on an older SystemHelper
     // the update is not offered, on a new enough one it is (maintainer 2026-11-18).
-    // zh-CN: 官方索引只列最新发行, 其所需的 AutoJs6 版本记在条目上: 较旧的 AutoJs6 上不提供该更新, 版本足够时提供.
+    // zh-CN: 官方索引只列最新发行, 其所需的 SystemHelper 版本记在条目上: 较旧的 SystemHelper 上不提供该更新, 版本足够时提供.
     @Test
     fun updateThatNeedsAHigherHostVersionIsNotOffered() {
         fun resolve(hostVersionCode: Long) = PluginReleaseTargetPolicy.resolve(
@@ -105,9 +105,9 @@ class PluginReleaseTargetPolicyTest {
         assertFalse(target.requiresDowngradeReinstall)
     }
 
-    // A release the compatibility matrix matched to this AutoJs6 is not held to the requirement of the entry, which
+    // A release the compatibility matrix matched to this SystemHelper is not held to the requirement of the entry, which
     // describes the latest release of the index: both the matched upgrade and the matched downgrade stay.
-    // zh-CN: 兼容矩阵为当前 AutoJs6 选中的发行不受条目要求的约束 (条目的要求描述的是索引中的最新发行): 配套的升级与降级都保留.
+    // zh-CN: 兼容矩阵为当前 SystemHelper 选中的发行不受条目要求的约束 (条目的要求描述的是索引中的最新发行): 配套的升级与降级都保留.
     @Test
     fun matrixMatchedReleasesAreNotHeldToTheEntryRequirement() {
         fun resolve(installedVersionCode: Long) = PluginReleaseTargetPolicy.resolve(

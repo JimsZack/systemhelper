@@ -70,7 +70,7 @@ class PaddleOcrOnnxPipelineTest {
     @Test
     fun `letters are mirrored and Latin runs stay readable`() {
         assertEquals("$TEH$BEH$ALEF", CTCDecoder.toLogicalOrder("$ALEF$BEH$TEH"))
-        assertEquals("AutoJs6", CTCDecoder.toLogicalOrder("AutoJs6"))
+        assertEquals("SystemHelper", CTCDecoder.toLogicalOrder("SystemHelper"))
         assertEquals(" 12:30$BEH$ALEF", CTCDecoder.toLogicalOrder("$ALEF$BEH 12:30"))
         assertEquals("${BEH}v3 $ALEF", CTCDecoder.toLogicalOrder("${ALEF}v3 $BEH"))
         assertEquals("", CTCDecoder.toLogicalOrder(""))

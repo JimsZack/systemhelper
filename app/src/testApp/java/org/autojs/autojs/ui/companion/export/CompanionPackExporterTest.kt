@@ -28,11 +28,11 @@ import java.io.IOException
 /**
  * The pack the export wizard writes (ROADMAP P2.4 / P2.5): the draft of the state carries the ticked plugins in their
  * order (embedded ones with their installed package, the others manifest-only, one no longer installed left out), the
- * settings archive of the settings step, the permission profile, the ticked files and the AutoJs6 package when ticked;
+ * settings archive of the settings step, the permission profile, the ticked files and the SystemHelper package when ticked;
  * the pack written from it reads back; the done page counts each part; the estimate is close to the written size; and
  * the failures of the writer map to the reasons the page explains.
  * zh-CN: 导出向导写出的伴生包 (ROADMAP P2.4 / P2.5): 由状态构造的待写内容按顺序带上已勾选的插件 (内嵌的带已安装的安装包, 其余仅清单, 已卸载的
- * 略去), 设置步骤的设置归档, 权限配置, 勾选的文件, 以及勾选时的 AutoJs6 安装包; 写出的包可以读回; 完成页按各部分计数; 预计大小接近写出的大小;
+ * 略去), 设置步骤的设置归档, 权限配置, 勾选的文件, 以及勾选时的 SystemHelper 安装包; 写出的包可以读回; 完成页按各部分计数; 预计大小接近写出的大小;
  * 写入器的失败映射为页面说明的原因.
  */
 class CompanionPackExporterTest {
@@ -110,14 +110,14 @@ class CompanionPackExporterTest {
         assertEquals(CompanionPackManifest.Permissions(listOf("post_notifications", "shizuku"), true), draft.permissions)
         assertEquals(listOf("projects/demo/main.js", "projects/demo/project.json"), draft.files!!.entries.map { it.path })
         assertEquals(2, draft.settings!!.categories)
-        // Nothing ticked but the name: no AutoJs6 package, no settings, no profile, no files.
+        // Nothing ticked but the name: no SystemHelper package, no settings, no profile, no files.
         val bare = CompanionPackExporter.draft(CompanionPackExportState(plugins = emptyMap()), f.facts, CompanionPackTestKit.TIME, device, null)
         assertNull(bare.hostApk)
         assertNull(bare.settings)
         assertNull(bare.permissions)
         assertNull(bare.files)
         assertTrue(bare.plugins.isEmpty())
-        // A split AutoJs6 cannot be carried.
+        // A split SystemHelper cannot be carried.
         val split = f.facts.copy(host = f.facts.host.copy(split = true))
         assertNull(CompanionPackExporter.draft(f.state, split, CompanionPackTestKit.TIME, device, f.files).hostApk)
     }
@@ -177,7 +177,7 @@ class CompanionPackExporterTest {
     }
 
     @Test
-    fun theNameOfTheAutoJs6PackageFitsTheFormat() {
+    fun theNameOfTheSystemHelperPackageFitsTheFormat() {
         assertEquals("autojs6-v6.8.1.apk", CompanionPackExporter.hostApkName("6.8.1"))
         assertEquals("autojs6-v6.8.1-Beta-2-.apk", CompanionPackExporter.hostApkName("6.8.1 Beta/2 "))
         listOf("6.8.1", "6.8.1 Beta/2 ", "x".repeat(200), "版本").forEach {

@@ -415,7 +415,7 @@ internal object JvmSourceUserExperiencePolicy {
 
     private fun providerUntrusted(): JvmSourceUserFailure = failure(
         JvmSourceUserFailureCode.PROVIDER_UNTRUSTED,
-        "The JVM source provider is not trusted; install one signed for this AutoJs6 build",
+        "The JVM source provider is not trusted; install one signed for this SystemHelper build",
         JvmSourceRecoveryAction.RESTORE_TRUSTED_PROVIDER,
     )
 

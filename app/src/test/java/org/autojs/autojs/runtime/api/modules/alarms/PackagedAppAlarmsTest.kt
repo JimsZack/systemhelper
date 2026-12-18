@@ -20,11 +20,11 @@ import java.lang.reflect.InvocationTargetException
 /**
  * The `alarms` members of a packaged app (P6.26): the members that need the 3-Chime Alarm plugin throw `alarms.AlarmError`
  * with `PACKAGED_APP_UNAVAILABLE` and the text of P6.10, whatever the arguments; `isAvailable()` answers `false`,
- * `currentEvent()` null and `off()` undefined (Q220), after the argument checks of AutoJs6 (compared in the app flavor,
+ * `currentEvent()` null and `off()` undefined (Q220), after the argument checks of SystemHelper (compared in the app flavor,
  * `PackagedAppAlarmsParityTest`).
  *
  * zh-CN: 打包应用中的 `alarms` 成员 (P6.26): 需要 3-Chime Alarm 插件的成员不论参数如何都抛出带 `PACKAGED_APP_UNAVAILABLE` 与 P6.10 文字的
- * `alarms.AlarmError`; `isAvailable()` 答 `false`, `currentEvent()` 答 null, `off()` 答 undefined (Q220), 参数检查与 AutoJs6 相同 (在 app 风味中对照,
+ * `alarms.AlarmError`; `isAvailable()` 答 `false`, `currentEvent()` 答 null, `off()` 答 undefined (Q220), 参数检查与 SystemHelper 相同 (在 app 风味中对照,
  * `PackagedAppAlarmsParityTest`).
  */
 class PackagedAppAlarmsTest {
@@ -81,7 +81,7 @@ class PackagedAppAlarmsTest {
     /** The text of P6.10, without an Android context: the default English. */
     @Test
     fun theMessageIsTheTextOfP610() {
-        assertEquals("alarms.add: only available in AutoJs6, not in packaged applications.", PackagedAppUnavailable.message("alarms.add") { null })
+        assertEquals("alarms.add: only available in SystemHelper, not in packaged applications.", PackagedAppUnavailable.message("alarms.add") { null })
         val failure = PackagedAppAlarms.failure("bind")
         assertEquals(PackagedAppUnavailable.CODE, failure.code)
         assertEquals(PackagedAppUnavailable.message("alarms.bind"), failure.error.message)

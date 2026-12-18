@@ -818,7 +818,7 @@ open class EditActivity :
         fun editFile(context: Context, uri: Uri?, newTask: Boolean) =
             editFile(context, uri, newTask, 0)
 
-        /** The private session URI stays inside AutoJs6; scripts cannot run under its authority. */
+        /** The private session URI stays inside SystemHelper; scripts cannot run under its authority. */
         @JvmStatic
         fun editPrivilegedDocument(context: Context, uri: Uri, name: String): Boolean {
             fun Intent.withDocument() = apply {

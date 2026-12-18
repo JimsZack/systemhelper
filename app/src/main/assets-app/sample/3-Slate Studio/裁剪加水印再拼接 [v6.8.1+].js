@@ -30,7 +30,7 @@ try {
 
     /* overlays 数组的每一项是一层叠加: type 为 'text' 或 'image', x / y 可以写百分比. */
     let marked = video.overlay(b, [
-        { type: 'text', text: 'AutoJs6', x: '50%', y: '8%', fontSize: 48, color: '#FFFFFF', stroke: '#000000' },
+        { type: 'text', text: 'SystemHelper', x: '50%', y: '8%', fontSize: 48, color: '#FFFFFF', stroke: '#000000' },
     ]);
     console.log('水印完成:', marked.path);
 

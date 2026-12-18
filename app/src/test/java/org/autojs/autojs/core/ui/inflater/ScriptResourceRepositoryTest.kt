@@ -53,7 +53,7 @@ class ScriptResourceRepositoryTest {
             "res/values/base.xml",
             """
             <resources>
-                <string name="application_name">AutoJs6</string>
+                <string name="application_name">SystemHelper</string>
                 <color name="brand_color">#123456</color>
                 <dimen name="content_spacing">16dp</dimen>
                 <bool name="animations_enabled">true</bool>
@@ -65,7 +65,7 @@ class ScriptResourceRepositoryTest {
         )
         val repository = configuredRepository(source)
 
-        assertEquals("AutoJs6", repository.resolveValue("@string/screen_title"))
+        assertEquals("SystemHelper", repository.resolveValue("@string/screen_title"))
         assertEquals("#123456", repository.resolveValue("@color/brand_color"))
         assertEquals("16dp", repository.resolveValue("@dimen/content_spacing"))
         assertEquals("true", repository.resolveValue("@bool/animations_enabled"))

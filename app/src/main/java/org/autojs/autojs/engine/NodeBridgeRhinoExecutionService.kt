@@ -62,7 +62,7 @@ class NodeBridgeRhinoExecutionService : Service() {
             }
             receiver?.send(RESULT_RESPONSE, response.toBundle())
             stopSelf(startId)
-        }, "AutoJs6NodeBridgeRhinoDispatch-$startId").apply {
+        }, "SystemHelperNodeBridgeRhinoDispatch-$startId").apply {
             isDaemon = true
             start()
         }
@@ -102,7 +102,7 @@ class NodeBridgeRhinoExecutionService : Service() {
         val timedOut = AtomicBoolean(false)
         val engineRef = AtomicReference<RhinoJavaScriptEngine?>()
         val executor = Executors.newSingleThreadExecutor { runnable ->
-            Thread(runnable, "AutoJs6RhinoJsonOnlyPoc").apply { isDaemon = true }
+            Thread(runnable, "SystemHelperRhinoJsonOnlyPoc").apply { isDaemon = true }
         }
         val future = executor.submit(Callable {
             runRhinoOnExecutionThread(descriptor, console, engineRef, timedOut, startedAt)

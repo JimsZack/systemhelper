@@ -166,7 +166,7 @@ class NodeBridgeUiDispatchService : Service() {
             return NodeBridgeResponse.failure(
                 request.id,
                 NodeBridgeError.providerFailed(
-                    message = "AutoJs6 UI provider could not start its Activity.",
+                    message = "SystemHelper UI provider could not start its Activity.",
                     module = request.module,
                     method = request.method,
                 ),

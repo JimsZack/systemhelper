@@ -31,7 +31,7 @@ import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicLong
 
 /**
- * The 3-Slate Studio plugin part of `video` / `audio` on the Node and Bun bridge in AutoJs6 (3-Slate Studio roadmap P1.6,
+ * The 3-Slate Studio plugin part of `video` / `audio` on the Node and Bun bridge in SystemHelper (3-Slate Studio roadmap P1.6,
  * board Q22 (B); split from [RuntimeMediaStudioBridge] by docs/inrt-slim/ROADMAP.md P6.26, D55): the arguments are mapped by
  * [MediaStudioScriptArgs] with the Rhino rules and the plugin calls are those of Rhino ([MediaStudioPluginHost]).
  *
@@ -41,7 +41,7 @@ import java.util.concurrent.atomic.AtomicLong
  * - `video.cancelAll` / `audio.cancelAll` cancel the unfinished calls of the module (they reject with TASK_CANCELLED and the
  *   task id), then the unfinished plugin tasks of this execution's host token they do not know; `tasks` reads that table.
  *
- * zh-CN: AutoJs6 中 Node 与 Bun 桥接上 `video` / `audio` 的 3-Slate Studio 插件部分 (3-Slate Studio 路线图 P1.6, 看板 Q22 (B); 由
+ * zh-CN: SystemHelper 中 Node 与 Bun 桥接上 `video` / `audio` 的 3-Slate Studio 插件部分 (3-Slate Studio 路线图 P1.6, 看板 Q22 (B); 由
  * docs/inrt-slim/ROADMAP.md P6.26, D55 从 [RuntimeMediaStudioBridge] 拆出): 参数由 [MediaStudioScriptArgs] 按 Rhino 规则映射, 插件调用同 Rhino
  * ([MediaStudioPluginHost]).
  *

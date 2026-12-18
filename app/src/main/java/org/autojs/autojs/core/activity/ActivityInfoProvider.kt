@@ -48,9 +48,9 @@ class ActivityInfoProvider(private val context: Context) : AccessibilityDelegate
      * The component each window reported with its last accepted window-state event, by window ID, so
      * that a focus change back to a window seen before (returning to the launcher, or to an app from
      * the recents) restores it at once instead of waiting for that window to send another event
-     * (SuperMonster003/AutoJs6#585). Bounded, most recently used first.
+     * (SuperMonster003/SystemHelper#585). Bounded, most recently used first.
      * zh-CN: 各窗口最近一次被接纳的窗口状态事件所报告的组件, 以窗口 ID 为键. 焦点切回此前见过的窗口 (回到桌面,
-     * 或从最近任务回到应用) 时随即恢复其记录, 不等该窗口再发事件 (SuperMonster003/AutoJs6#585). 有上限, 最近使用的优先保留.
+     * 或从最近任务回到应用) 时随即恢复其记录, 不等该窗口再发事件 (SuperMonster003/SystemHelper#585). 有上限, 最近使用的优先保留.
      */
     private val mKnownWindows = KnownWindows()
 
@@ -122,7 +122,7 @@ class ActivityInfoProvider(private val context: Context) : AccessibilityDelegate
         val window = service.getWindow(event.windowId)
         if (window?.isFocused == false) return
         // A late event of a window that has already disappeared must not replace the cached foreground
-        // component, unless the active root confirms that window (SuperMonster003/AutoJs6#570).
+        // component, unless the active root confirms that window (SuperMonster003/SystemHelper#570).
         // zh-CN: 已消失窗口的迟到事件不得覆盖缓存的前台组件, 除非活动根节点确认了该窗口.
         val activeRoot = if (window == null) runCatching { service.rootInActiveWindow }.getOrNull() else null
         val cacheAccepted = shouldAcceptWindowStateChange(

@@ -7,12 +7,12 @@ import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.VarScope
 
 /**
- * What a Context asks of the script it works for about promises (roadmap P9.5 of Rhino-For-AutoJs6, appendix C Q64 and Q65).
+ * What a Context asks of the script it works for about promises (roadmap P9.5 of Rhino-For-SystemHelper, appendix C Q64 and Q65).
  * Microtasks belong to the Context of a thread and only a thread with a timer has a turn to run them, so [AutoJsContext]
  * sends what would stay in a queue nobody runs to a thread that has one. [TopLevelScope] holds it for the Context, which
  * can serve several scripts (the main thread of UI scripts).
  *
- * zh-CN: Context 就 Promise 向其服务的脚本询问的内容 (Rhino-For-AutoJs6 ROADMAP P9.5, 附录 C Q64 与 Q65). 微任务属于线程的 Context, 只有带 timer 的线程才有
+ * zh-CN: Context 就 Promise 向其服务的脚本询问的内容 (Rhino-For-SystemHelper ROADMAP P9.5, 附录 C Q64 与 Q65). 微任务属于线程的 Context, 只有带 timer 的线程才有
  * 运行它们的时机, 因此 [AutoJsContext] 把会留在无人运行的队列中的任务转交给带 timer 的线程. 由 [TopLevelScope] 持有, 因为一个 Context 可能服务多个脚本 (UI 脚本的主线程).
  */
 interface ScriptEventLoop {

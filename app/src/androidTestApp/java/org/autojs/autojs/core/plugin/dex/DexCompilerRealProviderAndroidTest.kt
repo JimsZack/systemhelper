@@ -646,7 +646,7 @@ class DexCompilerRealProviderAndroidTest {
         )
         assertTrue("Real DEX compiler instrumentation requires API 24 or newer", Build.VERSION.SDK_INT >= 24)
         assertEquals(
-            "The real plugin authorizes only the canonical AutoJs6 host package",
+            "The real plugin authorizes only the canonical SystemHelper host package",
             HOST_PACKAGE,
             context.packageName,
         )

@@ -46,9 +46,9 @@ import java.io.File
 
 /**
  * The page "Apply companion pack" (docs/companion/ROADMAP.md P3.1, D8, R1): it opens a pack given by "Open with
- * AutoJs6" ([CompanionPackOpenActivity], P4.1), by the scan of the setup wizards (P4.2) or chosen on the system page
+ * SystemHelper" ([CompanionPackOpenActivity], P4.1), by the scan of the setup wizards (P4.2) or chosen on the system page
  * "open document" (the settings page, P4.3, and "Other file"), and shows its overview: name, export time, device and
- * AutoJs6 of the export, the count and size of each part, the warnings of a newer format and of another host package,
+ * SystemHelper of the export, the count and size of each part, the warnings of a newer format and of another host package,
  * the plugins in a fold, and the integrity check (the first pass of the reader) below. A pack that cannot be read
  * turns into the failure page, which tells why and offers another file. Nothing is applied here: the steps that apply
  * (P3c) start from "Continue" of a checked overview ([onContinue]).
@@ -56,9 +56,9 @@ import java.io.File
  * The page ends its task when it is the root of it (a file manager that starts it in a new task), so no empty task is
  * left in the recent apps.
  *
- * zh-CN: "应用伴生包" 页面 (ROADMAP P3.1, D8, R1): 打开由 "用 AutoJs6 打开" ([CompanionPackOpenActivity], P4.1), 设置向导的扫描 (P4.2)
+ * zh-CN: "应用伴生包" 页面 (ROADMAP P3.1, D8, R1): 打开由 "用 SystemHelper 打开" ([CompanionPackOpenActivity], P4.1), 设置向导的扫描 (P4.2)
  * 给出的伴生包, 或在系统 "打开文档" 页面选择的伴生包 (设置页 P4.3 与 "其他文件"), 并显示概览: 名称, 导出时间, 导出所在的设备与
- * AutoJs6, 各部分的数量与体积, 更高格式与其他宿主包名的警告, 折叠的插件列表, 以及其下的完整性校验 (读取器的第一遍). 无法读取的伴生包
+ * SystemHelper, 各部分的数量与体积, 更高格式与其他宿主包名的警告, 折叠的插件列表, 以及其下的完整性校验 (读取器的第一遍). 无法读取的伴生包
  * 转为失败页, 说明原因并可改选文件. 本页不应用任何内容: 应用步骤 (P3c) 从校验通过后的 "继续" 开始 ([onContinue]).
  * 本页是所在任务的根时 (文件管理器在新任务中启动它), 结束时一并结束任务, 最近任务中不会留下空任务.
  */

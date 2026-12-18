@@ -6,12 +6,12 @@ import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.xlsx.api.XlsxActions
 
 /**
- * The contract entry a caller binds (3-Tally Sheet roadmap Q20 (b), D60): AutoJs6 itself holding the signature permission uses
- * the signed entry; every other application (a packaged app carrying the runtime, or AutoJs6 without the permission) uses the
+ * The contract entry a caller binds (3-Tally Sheet roadmap Q20 (b), D60): SystemHelper itself holding the signature permission uses
+ * the signed entry; every other application (a packaged app carrying the runtime, or SystemHelper without the permission) uses the
  * packaged entry, decided exactly as the EPUB host does. The entry fixes the service action, the permission the service must
  * require and the viewer action.
- * zh-CN: 调用方绑定的契约入口 (3-Tally Sheet 路线图 Q20 (b), D60): 持有签名权限的 AutoJs6 本身用签名入口; 其他应用 (携带运行时的打包应用, 或没有该权限的
- * AutoJs6) 用打包入口, 判断方式与 EPUB 宿主完全相同. 入口决定服务 action, 服务必须要求的权限与查看器 action.
+ * zh-CN: 调用方绑定的契约入口 (3-Tally Sheet 路线图 Q20 (b), D60): 持有签名权限的 SystemHelper 本身用签名入口; 其他应用 (携带运行时的打包应用, 或没有该权限的
+ * SystemHelper) 用打包入口, 判断方式与 EPUB 宿主完全相同. 入口决定服务 action, 服务必须要求的权限与查看器 action.
  */
 internal enum class XlsxEntry(val serviceAction: String, val permission: String, val viewerAction: String) {
 
@@ -22,7 +22,7 @@ internal enum class XlsxEntry(val serviceAction: String, val permission: String,
 
     companion object {
 
-        /** Package name of the AutoJs6 host. zh-CN: AutoJs6 宿主的包名. */
+        /** Package name of the SystemHelper host. zh-CN: SystemHelper 宿主的包名. */
         const val HOST_PACKAGE_NAME = BuildConfig.HOST_APPLICATION_ID
 
         /**

@@ -148,7 +148,7 @@ internal class RuntimeCameraBridge(
     private suspend fun requestPermission(): Boolean {
         if (granted()) return true
         if (!CameraScriptCalls.isHostVisible()) {
-            throw CameraErrorMapper.failure(CameraErrorCodes.UI_REQUIRES_FOREGROUND, "camera.requestPermission needs AutoJs6 in the foreground")
+            throw CameraErrorMapper.failure(CameraErrorCodes.UI_REQUIRES_FOREGROUND, "camera.requestPermission needs SystemHelper in the foreground")
         }
         if (!CameraPluginHost.requestPermission(context)) return true
         return CameraPermissionWaiter(visible = CameraScriptCalls::isHostVisible, granted = ::granted).await().granted
@@ -162,7 +162,7 @@ internal class RuntimeCameraBridge(
         val held = sessions.values.concurrentSnapshot().firstOrNull { !it.isClosed }
         if (parsed.ui) {
             if (!CameraScriptCalls.isHostVisible()) {
-                throw CameraErrorMapper.failure(CameraErrorCodes.UI_REQUIRES_FOREGROUND, "camera.capture needs AutoJs6 in the foreground")
+                throw CameraErrorMapper.failure(CameraErrorCodes.UI_REQUIRES_FOREGROUND, "camera.capture needs SystemHelper in the foreground")
             }
             if (held != null) {
                 throw CameraPluginException(CameraError(CameraErrorCodes.CAMERA_BUSY, "this script holds a camera session; close it before the viewfinder of the plugin", holder = held.holder))

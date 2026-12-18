@@ -32,7 +32,7 @@ object TerminalLegacyCleanup {
         val changedAnything: Boolean get() = directoryExisted || removedKeys.isNotEmpty()
     }
 
-    private val executor = Executors.newSingleThreadExecutor { runnable -> Thread(runnable, "AutoJs6-TerminalLegacyCleanup") }
+    private val executor = Executors.newSingleThreadExecutor { runnable -> Thread(runnable, "SystemHelper-TerminalLegacyCleanup") }
 
     fun isLegacyKey(key: String): Boolean = key.startsWith(LEGACY_KEY_PREFIX) || key == LEGACY_TIPS_KEY
 

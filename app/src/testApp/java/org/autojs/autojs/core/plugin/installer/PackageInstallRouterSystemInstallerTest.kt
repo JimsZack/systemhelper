@@ -19,7 +19,7 @@ class PackageInstallRouterSystemInstallerTest {
         )
         assertEquals("com.google.android.packageinstaller", SystemInstaller.pick(sony))
 
-        // Xiaomi Pad: the installer plugins of AutoJs6 take it too, still one system app.
+        // Xiaomi Pad: the installer plugins of SystemHelper take it too, still one system app.
         val pad = listOf(
             Candidate("com.android.packageinstaller", system = true, installs = true),
             Candidate("io.github.supermonster003.autojs6.plugin.apkinspector", system = false, installs = false),

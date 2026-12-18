@@ -66,7 +66,7 @@ class SpeechScriptArgumentsTest {
         val request = SpeechScriptArguments.listen(
             json(
                 """{"model":" asr.zipformer ","language":"zh_CN","source":"External","sampleRate":16000,"vad":false,
-                "silenceEndMillis":800,"maxDurationMillis":1800000,"timeoutMillis":0,"hotwords":["AutoJs6"," AutoJs6 ","speech"],"punctuation":false}""",
+                "silenceEndMillis":800,"maxDurationMillis":1800000,"timeoutMillis":0,"hotwords":["SystemHelper"," SystemHelper ","speech"],"punctuation":false}""",
             ),
         )
         assertEquals(
@@ -79,7 +79,7 @@ class SpeechScriptArgumentsTest {
                 silenceEndMillis = 800,
                 maxDurationMillis = 1_800_000,
                 timeoutMillis = 0,
-                hotwords = listOf("AutoJs6", "speech"),
+                hotwords = listOf("SystemHelper", "speech"),
                 punctuation = false,
             ),
             request,
@@ -99,7 +99,7 @@ class SpeechScriptArgumentsTest {
         refused { SpeechScriptArguments.listen(json("""{"vad":"yes"}""")) }
         refused { SpeechScriptArguments.listen(json("""{"language":"zh cn"}""")) }
         refused { SpeechScriptArguments.listen(json("""{"model":"  "}""")) }
-        refused { SpeechScriptArguments.listen(json("""{"hotwords":"AutoJs6"}""")) }
+        refused { SpeechScriptArguments.listen(json("""{"hotwords":"SystemHelper"}""")) }
         refused { SpeechScriptArguments.listen(json("[]")) }
         refused(SpeechErrorCodes.LIMIT_EXCEEDED) { SpeechScriptArguments.listen(json("""{"maxDurationMillis":1800001}""")) }
         val tooMany = (0..SpeechLimits.MAX_HOTWORDS).joinToString(",", "[", "]") { "\"w$it\"" }
@@ -218,7 +218,7 @@ class SpeechScriptArgumentsTest {
 
     @Test
     fun textLanguageFollowsTheScripts() {
-        assertEquals("zh", SpeechScriptArguments.textLanguage("\u4f60\u597d, AutoJs6"))
+        assertEquals("zh", SpeechScriptArguments.textLanguage("\u4f60\u597d, SystemHelper"))
         assertEquals("en", SpeechScriptArguments.textLanguage("Hello, world"))
         assertEquals("ja", SpeechScriptArguments.textLanguage("\u4eca\u65e5\u306f"))
         assertEquals("ko", SpeechScriptArguments.textLanguage("\uc548\ub155"))

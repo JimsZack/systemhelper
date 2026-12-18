@@ -36,8 +36,8 @@ internal class TypeScriptCompilerException(
     cause: Throwable? = null,
     /**
      * The message the plugin itself gave for the error (`KEY_ERROR_MESSAGE`), already in the language of the device;
-     * null when AutoJs6 made the error up (no plugin to bind, a broken binding, a timeout).
-     * zh-CN: 插件自己为该错误给出的消息 (`KEY_ERROR_MESSAGE`), 已是设备语言; 错误由 AutoJs6 生成时为 null (没有可绑定的插件, 绑定中断, 超时).
+     * null when SystemHelper made the error up (no plugin to bind, a broken binding, a timeout).
+     * zh-CN: 插件自己为该错误给出的消息 (`KEY_ERROR_MESSAGE`), 已是设备语言; 错误由 SystemHelper 生成时为 null (没有可绑定的插件, 绑定中断, 超时).
      */
     val pluginMessage: String? = null,
 ) : Exception("$code: $message", cause)

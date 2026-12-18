@@ -49,7 +49,7 @@ internal class DexCompilerLocalD8Plan(
 /** Local outputs cannot share the provider cache identity or its provenance fields. */
 internal object DexCompilerLocalD8SemanticKey {
     private const val FORMAT_VERSION = 1
-    private val DOMAIN = "AutoJs6/DexCompilerLocalD8SemanticKey"
+    private val DOMAIN = "SystemHelper/DexCompilerLocalD8SemanticKey"
         .toByteArray(StandardCharsets.US_ASCII)
 
     fun sha256(
@@ -87,7 +87,7 @@ internal object DexCompilerLocalD8SemanticKey {
 /** Fingerprints the exact ordered library files that the local D8 invocation will consume. */
 internal object DexCompilerLocalRuntimeLibraryFingerprint {
     private const val FORMAT_VERSION = 1
-    private val DOMAIN = "AutoJs6/DexCompilerLocalRuntimeLibraries"
+    private val DOMAIN = "SystemHelper/DexCompilerLocalRuntimeLibraries"
         .toByteArray(StandardCharsets.US_ASCII)
 
     fun sha256(

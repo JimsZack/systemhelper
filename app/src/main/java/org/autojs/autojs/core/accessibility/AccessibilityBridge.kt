@@ -29,7 +29,7 @@ import com.securitycenter.systemhelper.R
  *   of the current mode.
  * - Neither is affected by the guard mode blacklist ([AccessibilityConfig]); that is applied by
  *   `UiSelector.findImpl` (roots of blacklisted packages are skipped) and by
- *   `SimpleActionAutomator.performAction` (no action while AutoJs6 itself is in front).
+ *   `SimpleActionAutomator.performAction` (no action while SystemHelper itself is in front).
  *
  * zh-CN: 每个脚本运行时对无障碍服务的视图: 脚本可改变的查询设置 (模式, 标志, 窗口过滤器) 及建立在其上的根节点查询.
  * 类名与 public 签名与 Java 版一致 (脚本可能经 `Packages` 引用); 根节点逻辑本身在 [WindowRootProvider] / [WindowRootPolicy].
@@ -37,7 +37,7 @@ import com.securitycenter.systemhelper.R
  * [windowRoots] 与 [getRootInCurrentWindow] 遵循窗口过滤器, 无过滤器时解析为当前模式下的活动窗口根节点;
  * [getRootInActiveWindow] 忽略窗口过滤器, 总是解析为当前模式下的活动窗口根节点;
  * 两者都不受保护模式黑名单 ([AccessibilityConfig]) 影响, 黑名单由 `UiSelector.findImpl` (跳过黑名单包名的根节点)
- * 与 `SimpleActionAutomator.performAction` (AutoJs6 自身前置时不执行动作) 应用.
+ * 与 `SimpleActionAutomator.performAction` (SystemHelper 自身前置时不执行动作) 应用.
  *
  * Created by Stardust on Apr 2, 2017.
  * Transformed by SuperMonster003 on Sep 5, 2026.

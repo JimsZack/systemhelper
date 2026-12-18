@@ -72,7 +72,7 @@ import java.util.concurrent.atomic.AtomicBoolean
  *    show folded, and the accessibility service.
  * 4. Files (P2.3): a browser of the working directory with boxes (a folder takes everything under it), nothing ticked
  *    at first, with the count and size of the files.
- * 5. AutoJs6 package (T18): off at first, not offered for a split installation.
+ * 5. SystemHelper package (T18): off at first, not offered for a split installation.
  * 6. Name and location: the name of the pack and a summary of the parts, then the system page "create document" with
  *    the default name `autojs6-companion-<yyyyMMdd-HHmmss>.aj6pack`.
  *
@@ -86,7 +86,7 @@ import java.util.concurrent.atomic.AtomicBoolean
  * 2. 设置 (T4): 原样复用设置导出的分类与口令步骤, 允许全不选 (伴生包不含设置); 向前离开时把设置归档写到缓存 (`SettingsArchiveWriter`).
  * 3. 权限 (P2.2, D14): 权限向导的条目, 预选已授予的, 本机不显示的折叠, 另加无障碍服务.
  * 4. 文件 (P2.3): 带勾选框的工作目录浏览 (文件夹包含其下全部内容), 初始不选, 显示文件数与体积.
- * 5. AutoJs6 安装包 (T18): 默认不勾选, 分包安装时不提供.
+ * 5. SystemHelper 安装包 (T18): 默认不勾选, 分包安装时不提供.
  * 6. 名称与保存位置: 伴生包名称与各部分摘要, 然后是系统 "创建文档" 页面, 默认名 `autojs6-companion-<yyyyMMdd-HHmmss>.aj6pack`.
  * 随后写出 (P2.5): 哈希与数据共用一个可取消的进度对话框; 取消或失败时删除文档并说明原因, 完成页显示大小与各部分数量. 每个状态在显示对应步骤之前都先
  * 写入页面 ([CompanionPackExportHost.exportState]), 因此页面重建后停留在同一步骤, 选择不变; 只有向导自行结束时才清理缓存并忘记设置口令.
@@ -633,7 +633,7 @@ class CompanionPackExportWizard(val host: CompanionPackExportHost) {
         navigate(action, current) { next(current) }
     }
 
-    /* 5. AutoJs6 package (T18). zh-CN: AutoJs6 安装包. */
+    /* 5. SystemHelper package (T18). zh-CN: SystemHelper 安装包. */
 
     private suspend fun hostPackage(state: CompanionPackExportState, facts: CompanionExportFacts): CompanionPackExportState? {
         val apk = facts.host

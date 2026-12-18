@@ -24,12 +24,12 @@ import org.junit.Test
 /**
  * docs/companion/ROADMAP.md P1.4: [CompanionPackPlanner] (T5, D4, D11, D13) over a matrix of facts: not installed /
  * installed with the same, a newer or an older version, installed with another signer, ABIs that do not fit (with and
- * without a package in the index), API level and AutoJs6 version not met, manifest-only while offline, "use the
+ * without a package in the index), API level and SystemHelper version not met, manifest-only while offline, "use the
  * latest versions" on and off, retired package names with their replacement, 3-Setup Installer first, and the skip and
  * overwrite policies for files.
  *
  * zh-CN: ROADMAP P1.4: 计划器 (T5, D4, D11, D13) 的事实矩阵: 未安装 / 已装相同, 更高, 更低版本, 已装同名但非官方签名, ABI 不符 (有 / 无索引
- * 可下), API 级别与 AutoJs6 最低版本不满足, 仅清单且离线, "改用最新版" 开关开 / 关, 已退役包名及替代包名, 3-Setup Installer 排在首位, 文件
+ * 可下), API 级别与 SystemHelper 最低版本不满足, 仅清单且离线, "改用最新版" 开关开 / 关, 已退役包名及替代包名, 3-Setup Installer 排在首位, 文件
  * 的跳过 / 覆盖策略.
  */
 class CompanionPackPlannerTest {
@@ -148,12 +148,12 @@ class CompanionPackPlannerTest {
     }
 
     @Test
-    fun apiLevelAndAutoJs6VersionNotMet() {
+    fun apiLevelAndSystemHelperVersionNotMet() {
         assertNotApplicable(plan(device = arm.copy(sdk = 23)).step(ACE), PluginReason.MIN_SDK)
         assertNotApplicable(plan(device = arm.copy(hostVersionCode = 5000)).step(ACE), PluginReason.HOST_VERSION)
         // The ABI is checked first, then the API level.
         assertNotApplicable(plan(device = x86.copy(sdk = 23), index = null).step(ACE), PluginReason.ABI)
-        // A manifest-only plugin whose releases need a newer AutoJs6.
+        // A manifest-only plugin whose releases need a newer SystemHelper.
         val newHost = Index(index.releases + (PINYIN to listOf(IndexRelease(40, "1.4.0", requiresHostVersion = 7000))))
         assertNotApplicable(plan(index = newHost).step(PINYIN), PluginReason.HOST_VERSION)
         val newSdk = Index(index.releases + (PINYIN to listOf(IndexRelease(40, "1.4.0", minSdk = 33))))
@@ -272,7 +272,7 @@ class CompanionPackPlannerTest {
         assertEquals(listOf("all_files_access"), plan.permissions.preselect)
         assertEquals(listOf("post_notifications"), plan.permissions.unsupported)
         assertTrue(plan.permissions.accessibilityService)
-        // AutoJs6: the pack's is newer than the running one, of the same package.
+        // SystemHelper: the pack's is newer than the running one, of the same package.
         val host = plan(device = arm.copy(hostVersionCode = 6640)).host
         assertTrue(host.packIsNewer)
         assertTrue(host.embedded)

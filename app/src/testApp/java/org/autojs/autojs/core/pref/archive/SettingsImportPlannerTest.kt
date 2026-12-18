@@ -266,17 +266,17 @@ class SettingsImportPlannerTest : DomainKeysTestBase() {
     @Test
     fun aWorkingDirectoryThatDoesNotExistIsADeployment() {
         val directory = ExplorerKeys.WORKING_DIRECTORY
-        val file = file("explorer", "default" to mapOf(directory.name to TypedValue("string", "Scripts/AutoJs6")))
+        val file = file("explorer", "default" to mapOf(directory.name to TypedValue("string", "Scripts/SystemHelper")))
         val plan = plan(listOf(file), "explorer")
         assertEquals(emptyList<ImportPlan.Put>(), plan.puts)
         assertEquals(emptyList<ImportPlan.Skip>(), plan.skips)
         assertEquals(
-            listOf(ImportPlan.Deployment(DeploymentKind.CREATE_DIRECTORY, "explorer", StoreId.DEFAULT, directory.name, "Scripts/AutoJs6", SettingEffect.NONE)),
+            listOf(ImportPlan.Deployment(DeploymentKind.CREATE_DIRECTORY, "explorer", StoreId.DEFAULT, directory.name, "Scripts/SystemHelper", SettingEffect.NONE)),
             plan.deployments,
         )
-        assertEquals(ImportPlan.Put("explorer", StoreId.DEFAULT, directory.name, "Scripts/AutoJs6", SettingEffect.NONE), plan.deployments.single().toPut())
+        assertEquals(ImportPlan.Put("explorer", StoreId.DEFAULT, directory.name, "Scripts/SystemHelper", SettingEffect.NONE), plan.deployments.single().toPut())
         // An existing directory is written at once.
-        val existing = ImportEnvironment { kind, value -> kind == DeploymentKind.CREATE_DIRECTORY && value == "Scripts/AutoJs6" }
+        val existing = ImportEnvironment { kind, value -> kind == DeploymentKind.CREATE_DIRECTORY && value == "Scripts/SystemHelper" }
         val direct = SettingsImportPlanner.plan(listOf(file), listOf("explorer"), existing)
         assertEquals(listOf(directory.name), direct.puts.map { it.name })
         assertEquals(emptyList<ImportPlan.Deployment>(), direct.deployments)

@@ -51,7 +51,7 @@ class TtsExecutionTest {
                 fired.countDown()
             }
             assertTrue(fired.await(5, TimeUnit.SECONDS))
-            assertTrue(threadName.get().startsWith("AutoJs6-TTS-Deadline-"))
+            assertTrue(threadName.get().startsWith("SystemHelper-TTS-Deadline-"))
 
             val cancelled = CountDownLatch(1)
             scheduler.schedule(60_000L, cancelled::countDown).cancel()

@@ -171,7 +171,7 @@ class ShortcutBackupFragment : PreferenceFragmentCompat() {
             }
         }.apply { setSummary(R.string.shortcut_backup_default_icons_summary) }
         restorePreference = preference(R.string.dialog_button_restore) { selectRestore() }
-        exportPreference = preference(R.string.text_export) { exportFile.launch("AutoJs6-shortcuts.zip") }
+        exportPreference = preference(R.string.text_export) { exportFile.launch("SystemHelper-shortcuts.zip") }
         importPreference = preference(R.string.text_import) { importFile.launch(arrayOf("application/zip", "application/octet-stream")) }
     }
 

@@ -22,7 +22,7 @@ import java.util.concurrent.atomic.AtomicLong
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
 
 /**
- * One script engine as AutoJs6 runs it, for the global Promise: the built-in Promise of Rhino with [PromiseSuspension], in the
+ * One script engine as SystemHelper runs it, for the global Promise: the built-in Promise of Rhino with [PromiseSuspension], in the
  * [AutoJsContext] and the [EventLoopContextFactory] of the host (roadmap P9.5 of Rhino-For-AutoJs6). The Promises before it
  * were `assets/modules/promise.js` and the Kotlin PromiseConstructor (docs/augment/ROADMAP.md P4.2, appendix C Q95);
  * [PromiseDifferentialTest] replays the results of the module.
@@ -38,7 +38,7 @@ import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
  * the `await()` of Flow (Q97): Kotlin suspending through [PromiseSuspension]. `outsideTopCall(fn)` calls `fn` in the next turn
  * with no top call running, as Kotlin code that calls a native function of Rhino directly does.
  *
- * zh-CN: 按 AutoJs6 的方式运行的一个脚本引擎, 用于全局 Promise: Rhino 内建 Promise 加 [PromiseSuspension], 运行在宿主的 [AutoJsContext] 与 [EventLoopContextFactory] 中
+ * zh-CN: 按 SystemHelper 的方式运行的一个脚本引擎, 用于全局 Promise: Rhino 内建 Promise 加 [PromiseSuspension], 运行在宿主的 [AutoJsContext] 与 [EventLoopContextFactory] 中
  * (Rhino-For-AutoJs6 ROADMAP P9.5). 此前的 Promise 是 promise.js 与 Kotlin PromiseConstructor (docs/augment/ROADMAP.md P4.2, 附录 C Q95), [PromiseDifferentialTest] 回放原模块的结果.
  * 单个脚本线程以虚拟时间运行 timer, 本对象是脚本的 [ScriptEventLoop], 把未处理拒绝的报告记为 `unhandled ...`; 续体为真实的 [Continuation], wait() 用真实的
  * [SettlementLatch]; otherThread(fn) 在没有 timer 的其他 Java 线程上调用 fn; kotlinAwait(p) 即 Flow 的 await() (Q97); outsideTopCall(fn) 在下一回合于顶层调用之外调用 fn.

@@ -574,7 +574,7 @@ class RuntimeLeakGateDeviceTest {
         "S6", "S14" -> if (Settings.canDrawOverlays(context)) null else "the host has no overlay permission"
         "S12" -> pluginSkipReason()
         "S13" -> speechSkipReason()
-        "S18" -> if (GateDebugging.create() != null) null else "the debug core is only in AutoJs6 (app flavor, docs/inrt-slim/ROADMAP.md P6.19)"
+        "S18" -> if (GateDebugging.create() != null) null else "the debug core is only in SystemHelper (app flavor, docs/inrt-slim/ROADMAP.md P6.19)"
         else -> null
     }
 
@@ -864,8 +864,8 @@ class RuntimeLeakGateDeviceTest {
         private const val ACCESSIBILITY_NODE_SLACK = 50L
         private const val START_TIMEOUT_MS = 30_000L
         private const val READY_TIMEOUT_MS = 20_000L
-        private const val ACCESSIBILITY_PROMPT = "AutoJs6 内存门禁 S7: 请在系统无障碍设置中把 AutoJs6 关闭后重新开启"
-        private const val RENDER_WARMUP_TEXT = "AutoJs6 memory gate"
+        private const val ACCESSIBILITY_PROMPT = "SystemHelper 内存门禁 S7: 请在系统无障碍设置中把 SystemHelper 关闭后重新开启"
+        private const val RENDER_WARMUP_TEXT = "SystemHelper memory gate"
         private const val RENDER_WARMUP_MS = 2_000L
 
         @Volatile

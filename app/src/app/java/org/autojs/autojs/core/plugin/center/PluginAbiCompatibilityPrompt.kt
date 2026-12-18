@@ -63,9 +63,9 @@ object PluginAbiCompatibilityPrompt {
         onContinue: () -> Unit,
     ) {
         val resolvedSupportedAbis = resolveSupportedAbisForPrompt(item)
-        // A plugin loaded into the AutoJs6 process is judged by, and the prompt shows, the ABI of the AutoJs6 process
+        // A plugin loaded into the SystemHelper process is judged by, and the prompt shows, the ABI of the SystemHelper process
         // (docs/feedback-680/ROADMAP.md P31.4, Q177); an unknown process ABI falls back to the device ABIs.
-        // zh-CN: 加载进 AutoJs6 进程的插件按 AutoJs6 进程的 ABI 判断, 提示中也显示它 (docs/feedback-680/ROADMAP.md P31.4, Q177);
+        // zh-CN: 加载进 SystemHelper 进程的插件按 SystemHelper 进程的 ABI 判断, 提示中也显示它 (docs/feedback-680/ROADMAP.md P31.4, Q177);
         // 进程的 ABI 未知时回到设备 ABI.
         val processAbis = AndroidUtils.processAbiList
         val inProcess = PluginInProcessCatalog.isInProcess(item.packageName, item.source) && processAbis.isNotEmpty()

@@ -28,14 +28,14 @@ import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
  * listed in `ScriptModuleLayer.ORDER` but missing from the registry of the build (its class is in the app flavor only), the
  * mounter binds this placeholder object at the module's place instead, under [names] with [attributes] (top-level modules:
  * name and `$name`; sub-modules: their name on the parent object), so a script sees the same names and members and gets
- * the module's own error type with the code [PackagedAppUnavailable.CODE] and the text "only available in AutoJs6"
+ * the module's own error type with the code [PackagedAppUnavailable.CODE] and the text "only available in SystemHelper"
  * (P6.10) from every member that does something. Registered in [ScriptModulePlaceholders.TABLE]; an entry has no effect
- * while the registry has the module (AutoJs6, and packaged apps until the module moves to the app flavor).
+ * while the registry has the module (SystemHelper, and packaged apps until the module moves to the app flavor).
  *
  * zh-CN: 打包应用不包含的脚本模块 (docs/inrt-slim/ROADMAP.md D54, P6.24): 位于 [path] 的模块列在 `ScriptModuleLayer.ORDER` 中却不在本次构建的注册表里
  * (其类只在 app 风味中) 时, 挂载器在该模块的位置改为绑定这个占位对象, 名称为 [names], 特性为 [attributes] (顶层模块: 名称与 `$名称`; 子模块: 父对象上的名称),
- * 脚本看到的名称与成员不变, 凡是要做事的成员都抛出模块原有的错误类型, 错误码为 [PackagedAppUnavailable.CODE], 文字为 "只在 AutoJs6 中可用" (P6.10).
- * 登记在 [ScriptModulePlaceholders.TABLE] 中; 注册表里有该模块时 (AutoJs6, 以及模块搬到 app 风味之前的打包应用) 登记项不起作用.
+ * 脚本看到的名称与成员不变, 凡是要做事的成员都抛出模块原有的错误类型, 错误码为 [PackagedAppUnavailable.CODE], 文字为 "只在 SystemHelper 中可用" (P6.10).
+ * 登记在 [ScriptModulePlaceholders.TABLE] 中; 注册表里有该模块时 (SystemHelper, 以及模块搬到 app 风味之前的打包应用) 登记项不起作用.
  */
 class ScriptModulePlaceholder(
     /** The module path of `ScriptModuleLayer.ORDER`: `camera`, or `plugins.tools` for a sub-module. zh-CN: ORDER 中的模块路径. */

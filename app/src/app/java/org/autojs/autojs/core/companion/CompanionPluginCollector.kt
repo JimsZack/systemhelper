@@ -5,13 +5,13 @@ import java.util.Locale
 /**
  * The installed official plugins a companion pack can carry (ROADMAP P2.1, D3 / D4 / T7): out of the facts the package
  * manager gives for every candidate package ([Installed]), only the plugins signed by the official certificate are
- * kept (D4), never AutoJs6 itself; each one can be embedded only when it is installed as one APK whose file is
+ * kept (D4), never SystemHelper itself; each one can be embedded only when it is installed as one APK whose file is
  * readable ([Plugin.embeddable]), a plugin installed with split APKs can only be listed manifest-only ([Block.SPLIT]).
  * 3-Setup Installer comes first (T7), the others by title. Pure (R9); the facts come from
  * `CompanionExportSources.installedPlugins` on the device.
  *
  * zh-CN: 伴生包可以携带的已安装官方插件 (ROADMAP P2.1, D3 / D4 / T7): 从包管理器给出的每个候选包的事实 ([Installed]) 中只保留官方证书签名的
- * 插件 (D4), 从不包括 AutoJs6 自身; 只有以单个 APK 安装且文件可读的插件可以内嵌 ([Plugin.embeddable]), 以分包安装的插件只能记为仅清单
+ * 插件 (D4), 从不包括 SystemHelper 自身; 只有以单个 APK 安装且文件可读的插件可以内嵌 ([Plugin.embeddable]), 以分包安装的插件只能记为仅清单
  * ([Block.SPLIT]). 3-Setup Installer 排在首位 (T7), 其余按标题排序. 纯 JVM (R9); 设备上的事实来自 `CompanionExportSources.installedPlugins`.
  */
 object CompanionPluginCollector {
@@ -57,7 +57,7 @@ object CompanionPluginCollector {
         /** Not a plugin (no plugin service, not in the catalog, no official prefix). zh-CN: 不是插件. */
         NOT_A_PLUGIN,
 
-        /** AutoJs6 itself (the pack carries it apart, T18). zh-CN: AutoJs6 自身 (另行携带, T18). */
+        /** SystemHelper itself (the pack carries it apart, T18). zh-CN: SystemHelper 自身 (另行携带, T18). */
         HOST,
 
         /** Not signed by the official certificate (D4). zh-CN: 不是官方证书签名 (D4). */

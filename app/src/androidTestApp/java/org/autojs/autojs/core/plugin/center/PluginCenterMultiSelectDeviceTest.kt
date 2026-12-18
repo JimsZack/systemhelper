@@ -365,7 +365,7 @@ class PluginCenterMultiSelectDeviceTest {
         page.assertEnabled("hotel can be downloaded, echo cannot", INSTALL)
         val previous = page.report()
         page.onMain { page.fragment.runBatchActionForTest(INSTALL) }
-        // hotel needs a higher AutoJs6 version: the prompt before its download, cancelled. zh-CN: hotel 需要更高的 AutoJs6 版本: 下载前的提示, 取消.
+        // hotel needs a higher SystemHelper version: the prompt before its download, cancelled. zh-CN: hotel 需要更高的 SystemHelper 版本: 下载前的提示, 取消.
         page.tapDialogButton(context.getString(R.string.text_prompt), context.getString(R.string.dialog_button_cancel))
         val report = page.awaitReport(previous)
         assertEquals(INSTALL, report.action)

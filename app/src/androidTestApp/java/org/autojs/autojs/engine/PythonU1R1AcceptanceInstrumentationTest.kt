@@ -51,7 +51,7 @@ class PythonU1R1AcceptanceInstrumentationTest {
             InstrumentationRegistry.getArguments().getString(ARG_ENABLED).toBoolean(),
         )
         assumeTrue(
-            "U1-R1 acceptance requires the normal AutoJs6 app host rather than a packaged INRT app",
+            "U1-R1 acceptance requires the normal SystemHelper app host rather than a packaged INRT app",
             !BuildConfig.isInrt,
         )
         assertTrue("U1-R1 acceptance requires API 24 or newer", Build.VERSION.SDK_INT >= 24)

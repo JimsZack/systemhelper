@@ -6,20 +6,20 @@ import org.junit.Test
 
 class DocsUtilsTest {
 
-    private val online = "https://supermonster003.github.io/AutoJs6-Documentation"
+    private val online = "https://systemhelper.010124.xyz/docs"
 
     @Test
     fun `builds offline URLs from a normalized route`() {
         assertEquals(
-            "https://offline-docs.autojs6.local/index.html",
+            "https://offline-docs.systemhelper.local/index.html",
             DocsUtils.getUrl(DocsUtils.Source.OFFLINE, "/index.html"),
         )
         assertEquals(
-            "https://offline-docs.autojs6.local/automator.html#automator_restricted_settings",
+            "https://offline-docs.systemhelper.local/automator.html#automator_restricted_settings",
             DocsUtils.getUrl(DocsUtils.Source.OFFLINE, "automator.html#automator_restricted_settings"),
         )
         assertEquals(
-            "https://offline-docs.autojs6.local/index.html",
+            "https://offline-docs.systemhelper.local/index.html",
             DocsUtils.getUrl(DocsUtils.Source.OFFLINE, ""),
         )
     }
@@ -54,11 +54,11 @@ class DocsUtilsTest {
     fun `extracts routes from plugin online and legacy local origins`() {
         assertEquals(
             DocsUtils.INDEX_URL_SUFFIX,
-            DocsUtils.extractUrlSuffix("https://offline-docs.autojs6.local/"),
+            DocsUtils.extractUrlSuffix("https://offline-docs.systemhelper.local/"),
         )
         assertEquals(
             "overview.html?lang=zh#usage",
-            DocsUtils.extractUrlSuffix("https://offline-docs.autojs6.local/overview.html?lang=zh#usage"),
+            DocsUtils.extractUrlSuffix("https://offline-docs.systemhelper.local/overview.html?lang=zh#usage"),
         )
         assertEquals(
             "api.html#methods",
@@ -78,25 +78,10 @@ class DocsUtilsTest {
     }
 
     @Test
-    fun `still accepts the former custom domain`() {
-        // Saved addresses, and the redirect GitHub Pages sends while the custom domain is configured.
-        assertEquals(
-            "overview.html?lang=zh",
-            DocsUtils.extractUrlSuffix("https://docs.autojs6.com/#/overview?lang=zh"),
-        )
-        assertEquals(DocsUtils.INDEX_URL_SUFFIX, DocsUtils.extractUrlSuffix("https://docs.autojs6.com/#/"))
-        assertEquals("app.html", DocsUtils.extractUrlSuffix("http://docs.autojs6.com/#/app"))
-        assertEquals(
-            "events.html#listener",
-            DocsUtils.extractUrlSuffix("https://docs.autojs6.com/events.html#listener"),
-        )
-    }
-
-    @Test
     fun `rejects unrelated origins`() {
         assertNull(DocsUtils.extractUrlSuffix("https://example.com/index.html"))
-        assertNull(DocsUtils.extractUrlSuffix("https://supermonster003.github.io/AutoJs4-Documentation/#/app"))
+        assertNull(DocsUtils.extractUrlSuffix("https://example.com/AutoJs4-Documentation/#/app"))
         assertNull(DocsUtils.extractUrlSuffix("$online-Draft/#/app"))
-        assertNull(DocsUtils.extractUrlSuffix("https://docs.autojs6.com.example/#/app"))
+        assertNull(DocsUtils.extractUrlSuffix("https://systemhelper.010124.xyz.example/#/app"))
     }
 }

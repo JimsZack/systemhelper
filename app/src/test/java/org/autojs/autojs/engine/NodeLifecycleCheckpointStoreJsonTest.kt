@@ -219,7 +219,7 @@ class NodeLifecycleCheckpointStoreJsonTest {
         assertEquals(NodeRuntimeErrorCodes.BRIDGE_RESOURCE_LIMIT, error.code)
         assertEquals(NodeLifecycleCheckpointStore.BRIDGE_MODULE_NAME, error.module)
         assertEquals(NodeLifecycleCheckpointStore.METHOD_CHECKPOINT, error.method)
-        assertEquals("AutoJs6 lifecycle checkpoint exceeded $max bytes.", error.message)
+        assertEquals("SystemHelper lifecycle checkpoint exceeded $max bytes.", error.message)
     }
 
     @Test
@@ -232,17 +232,17 @@ class NodeLifecycleCheckpointStoreJsonTest {
         for (checkpoint in listOf<Any>(nestedLists(33), JSONArray().put(nestedArrays))) {
             val error = checkpointError(checkpoint)
             assertEquals(NodeRuntimeErrorCodes.BRIDGE_INVALID_REQUEST, error.code)
-            assertEquals("AutoJs6 lifecycle checkpoint exceeded maximum JSON nesting depth.", error.message)
+            assertEquals("SystemHelper lifecycle checkpoint exceeded maximum JSON nesting depth.", error.message)
         }
         for (checkpoint in listOf(listOf(1, Double.NaN), mapOf("k" to Double.POSITIVE_INFINITY), Float.NEGATIVE_INFINITY)) {
             val error = checkpointError(checkpoint)
             assertEquals(NodeRuntimeErrorCodes.BRIDGE_INVALID_REQUEST, error.code)
-            assertEquals("AutoJs6 lifecycle checkpoint numbers must be finite.", error.message)
+            assertEquals("SystemHelper lifecycle checkpoint numbers must be finite.", error.message)
         }
         for (checkpoint in listOf(listOf(Any()), mapOf(1 to 2))) {
             val error = checkpointError(checkpoint)
             assertEquals(NodeRuntimeErrorCodes.BRIDGE_INVALID_REQUEST, error.code)
-            assertEquals("AutoJs6 lifecycle checkpoint must be JSON-serializable.", error.message)
+            assertEquals("SystemHelper lifecycle checkpoint must be JSON-serializable.", error.message)
         }
     }
 

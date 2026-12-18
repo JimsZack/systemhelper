@@ -17,9 +17,9 @@ import org.junit.Test
 
 /**
  * The plugins the export of a companion pack offers (ROADMAP P2.1, D3 / D4 / T7): only installed plugins signed by the
- * official certificate, never AutoJs6 itself; a split installation or an unreadable APK is manifest-only; 3-Setup
+ * official certificate, never SystemHelper itself; a split installation or an unreadable APK is manifest-only; 3-Setup
  * Installer first, the others by title; the manifest item of each.
- * zh-CN: 伴生包导出提供的插件 (ROADMAP P2.1, D3 / D4 / T7): 只取官方证书签名的已安装插件, 不含 AutoJs6 自身; 分包安装或 APK 不可读的只能仅清单;
+ * zh-CN: 伴生包导出提供的插件 (ROADMAP P2.1, D3 / D4 / T7): 只取官方证书签名的已安装插件, 不含 SystemHelper 自身; 分包安装或 APK 不可读的只能仅清单;
  * 3-Setup Installer 在首位, 其余按标题排序; 以及各插件的清单项.
  */
 class CompanionPluginCollectorTest {
@@ -56,7 +56,7 @@ class CompanionPluginCollectorTest {
             listOf(
                 installed(ACE, "Ace Editor"),
                 installed("com.example.third.party.plugin", signer = OTHER_SIGNER),
-                installed(HOST, "AutoJs6"),
+                installed(HOST, "SystemHelper"),
                 installed("com.example.app", isPlugin = false),
                 installed(PINYIN, "Pinyin4j"),
             ),

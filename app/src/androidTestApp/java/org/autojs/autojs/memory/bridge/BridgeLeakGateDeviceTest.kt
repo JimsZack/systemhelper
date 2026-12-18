@@ -955,7 +955,7 @@ class BridgeLeakGateDeviceTest {
         private const val REDUCED_BUDGET_MS = 1_000L
         private const val PLUGIN_STOP_SETTLE_MS = 500L
         private const val SESSION_POLL_MS = 200L
-        private const val RENDER_WARMUP_TEXT = "AutoJs6 memory gate"
+        private const val RENDER_WARMUP_TEXT = "SystemHelper memory gate"
         private const val RENDER_WARMUP_MS = 2_000L
 
         /** T1 (h): system-side connections allowed above the start (one pooled idle connection). zh-CN: 系统侧连接相对开始允许多出的数量 (1 个池化空闲连接). */
@@ -972,7 +972,7 @@ class BridgeLeakGateDeviceTest {
          * zh-CN: 进程级缓存线程池的桥接线程 (`NodeJsRuntimePluginHost.binderCallExecutor`, 空闲存活 60 s), 空闲线程会自行退出;
          * 多出的只有这类线程时最多等 [POOLED_THREAD_WAIT_MS] 再判定 (T1 (d), Q6).
          */
-        private val POOLED_THREADS = listOf("AutoJs6-Node-Plugin-Rpc")
+        private val POOLED_THREADS = listOf("SystemHelper-Node-Plugin-Rpc")
         private const val POOLED_THREAD_WAIT_MS = 65_000L
         private val COLOR_OS_MANUFACTURERS = setOf("oppo", "oneplus", "realme")
 

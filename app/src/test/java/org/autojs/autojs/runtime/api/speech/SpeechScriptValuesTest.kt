@@ -26,7 +26,7 @@ class SpeechScriptValuesTest {
         assertEquals("", SpeechScriptValues.joinText(emptyList()))
         assertEquals("hello world", SpeechScriptValues.joinText(listOf("hello", " world ")))
         assertEquals("你好世界", SpeechScriptValues.joinText(listOf("你好", "世界")))
-        assertEquals("AutoJs6你好42 go", SpeechScriptValues.joinText(listOf("AutoJs6", "你好", "", "42", "go")))
+        assertEquals("SystemHelper你好42 go", SpeechScriptValues.joinText(listOf("SystemHelper", "你好", "", "42", "go")))
         assertEquals("ok,next", SpeechScriptValues.joinText(listOf("ok,", "next")))
     }
 

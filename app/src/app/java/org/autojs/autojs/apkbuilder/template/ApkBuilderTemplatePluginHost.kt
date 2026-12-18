@@ -387,7 +387,7 @@ object ApkBuilderTemplatePluginHost {
             "APK Builder plugin identity or signature changed before invocation."
         }
         check(isDeclaredHostVersionCompatible(candidate.pluginInfo)) {
-            "APK Builder plugin is outside its declared AutoJs6 compatibility range."
+            "APK Builder plugin is outside its declared SystemHelper compatibility range."
         }
         check(isDeviceAbiCompatible(candidate.pluginInfo)) {
             "APK Builder plugin variant is incompatible with this device ABI."
@@ -498,7 +498,7 @@ object ApkBuilderTemplatePluginHost {
                 decision.declaration.maxHostVersionCode,
             )
         } else if (!isExactHostVersionMatch(pluginInfo)) {
-            warnings += "Plugin was not built for this AutoJs6 host version: plugin=${pluginInfo?.versionName}/${pluginInfo?.versionCode}, host=${BuildConfig.VERSION_NAME}/${BuildConfig.VERSION_CODE}"
+            warnings += "Plugin was not built for this SystemHelper host version: plugin=${pluginInfo?.versionName}/${pluginInfo?.versionCode}, host=${BuildConfig.VERSION_NAME}/${BuildConfig.VERSION_CODE}"
         }
         return warnings
     }

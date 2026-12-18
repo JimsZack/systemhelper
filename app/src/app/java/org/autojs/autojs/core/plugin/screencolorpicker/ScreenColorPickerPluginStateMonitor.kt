@@ -82,7 +82,7 @@ object ScreenColorPickerPluginStateMonitor {
     private val listeners = CopyOnWriteArraySet<(Change) -> Unit>()
     private val inspectionId = AtomicLong(0L)
     private val inspectionExecutor = Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "AutoJs6-ScreenColorPicker-State")
+        Thread(runnable, "SystemHelper-ScreenColorPicker-State")
     }
 
     @Volatile

@@ -126,7 +126,7 @@ class NodeJsRuntimePluginDebugLaunchTest {
             when {
                 text.isNullOrBlank() -> "$dir: $MESSAGE is missing"
                 text.any { it in FULL_WIDTH_PUNCTUATION } -> "$dir: $MESSAGE uses full-width punctuation"
-                "AutoJs6 Node.js Runtime" !in text -> "$dir: $MESSAGE does not name the plugin"
+                "SystemHelper Node.js Runtime" !in text -> "$dir: $MESSAGE does not name the plugin"
                 dir == "values-en" && text != texts["values"] -> "$dir: $MESSAGE differs from the default resource"
                 else -> null
             }

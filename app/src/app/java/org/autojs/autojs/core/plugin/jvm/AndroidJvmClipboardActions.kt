@@ -31,7 +31,7 @@ internal class AndroidJvmClipboardActions(
     private fun <T> onMain(action: () -> T): T {
         if (Looper.myLooper() == Looper.getMainLooper()) return action()
         val task = FutureTask(Callable { action() })
-        check(mainHandler.post(task)) { "AutoJs6 main dispatcher rejected a JVM host capability" }
+        check(mainHandler.post(task)) { "SystemHelper main dispatcher rejected a JVM host capability" }
         return try {
             task.get(CALL_TIMEOUT_MILLIS, TimeUnit.MILLISECONDS)
         } catch (error: TimeoutException) {
@@ -52,6 +52,6 @@ internal fun requireJvmClipboardAccess(
     hasResumedActivity: () -> Boolean,
 ) {
     if (sdkInt >= Build.VERSION_CODES.Q) {
-        check(hasResumedActivity()) { "AutoJs6 must be in the foreground to access the system clipboard" }
+        check(hasResumedActivity()) { "SystemHelper must be in the foreground to access the system clipboard" }
     }
 }

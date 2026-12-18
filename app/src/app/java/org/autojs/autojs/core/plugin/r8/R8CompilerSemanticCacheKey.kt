@@ -11,7 +11,7 @@ import java.security.MessageDigest
 internal object R8CompilerSemanticCacheKey {
     const val CACHE_DOMAIN = "autojs6:r8-compiler:v1"
     const val CACHE_DIRECTORY = "r8-compiler-cache-v1"
-    private val DOMAIN = "AutoJs6:R8CompilerHostSemanticKey:v1\u0000".toByteArray(StandardCharsets.UTF_8)
+    private val DOMAIN = "SystemHelper:R8CompilerHostSemanticKey:v1\u0000".toByteArray(StandardCharsets.UTF_8)
 
     fun sha256(
         request: R8CompileRequest,

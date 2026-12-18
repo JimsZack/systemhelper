@@ -26,9 +26,9 @@ import kotlin.concurrent.thread
 class CleartextTrafficDeviceTest {
     @Test fun installedPolicyAllowsScriptEndpointsAndKeepsGithubHttpsOnly() {
         val policy = NetworkSecurityPolicy.getInstance()
-        // The documentation domains only add a trust anchor; their cleartext policy stays as in base-config.
+        // The documentation domain only adds a trust anchor; its cleartext policy stays as in base-config.
         for (host in listOf("script.sdk37.test", "192.0.2.1", "localhost", "127.0.0.1", "::1",
-            "supermonster003.github.io", "docs.autojs6.com", "autojs6.com")) {
+            "systemhelper.010124.xyz")) {
             assertTrue("HTTP policy for $host", policy.isCleartextTrafficPermitted(host))
         }
         for (host in listOf("githubusercontent.com", "raw.githubusercontent.com", "a.b.githubusercontent.com")) {

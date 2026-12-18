@@ -41,7 +41,7 @@ class NodeBridgePushInstrumentationTest {
               const overlay = await require('ui.overlay').show({
                 content:{type:'Text', id:'label', text:'Push test'},
                 window:{width:'wrap_content', height:'wrap_content'},
-                disclosure:{title:'AutoJs6 bridge test', text:'Event push verification'}
+                disclosure:{title:'SystemHelper bridge test', text:'Event push verification'}
               });
               const shown = await new Promise(resolve => overlay.once('shown', resolve));
               const update = new Promise(resolve => overlay.once('update', resolve));

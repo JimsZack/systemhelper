@@ -62,10 +62,10 @@ class ShizukuModule(private val runtime: ScriptRuntime) {
     fun spawn(command: Any?, options: Any? = ABSENT): ShellProcess = Shizuku.spawn(runtime, ShellArgs.spawn("shizuku.spawn", command, options))
 
     /**
-     * Whether Shizuku is installed, has its service, runs, grants AutoJs6 and is operational, read on every access.
-     * Reading it while Shizuku runs and grants AutoJs6 starts binding the user service in the background, so hasService
+     * Whether Shizuku is installed, has its service, runs, grants SystemHelper and is operational, read on every access.
+     * Reading it while Shizuku runs and grants SystemHelper starts binding the user service in the background, so hasService
      * turns true once the service process has started (docs/feedback-680/ROADMAP.md D13).
-     * zh-CN: Shizuku 是否已安装, 有用户服务, 正在运行, 已授权 AutoJs6, 可用; 每次读取时重新获取. 在 Shizuku 正在运行且已授权 AutoJs6 时读取它会在后台发起用户
+     * zh-CN: Shizuku 是否已安装, 有用户服务, 正在运行, 已授权 SystemHelper, 可用; 每次读取时重新获取. 在 Shizuku 正在运行且已授权 SystemHelper 时读取它会在后台发起用户
      * 服务绑定, 服务进程启动后 hasService 即为 true (docs/feedback-680/ROADMAP.md D13).
      */
     @ScriptGetter

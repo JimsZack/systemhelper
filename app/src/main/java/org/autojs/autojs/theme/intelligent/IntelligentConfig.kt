@@ -183,7 +183,7 @@ sealed interface StateSource {
         override val stateKeys = listOf(StateKeys.OFF, StateKeys.ON)
     }
 
-    /** Whether the AutoJs6 accessibility service is running (roadmap P3.3). zh-CN: AutoJs6 无障碍服务是否正在运行 (Roadmap P3.3). */
+    /** Whether the SystemHelper accessibility service is running (roadmap P3.3). zh-CN: SystemHelper 无障碍服务是否正在运行 (Roadmap P3.3). */
     data object AccessibilityService : StateSource {
         override val stateKeys = listOf(StateKeys.OFF, StateKeys.ON)
     }

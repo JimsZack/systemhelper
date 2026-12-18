@@ -34,7 +34,7 @@ console.launch();
 // autojs.setRootMode(true);
 // autojs.isRootAvailable(); // true
 // However, when running a new script, autojs.isRootAvailable() still returns false.
-// To apply to preference settings, go to "AutoJs6 > Settings".
+// To apply to preference settings, go to "SystemHelper > Settings".
 // The second parameter of autojs.setRootMode() also works.
 // To forcibly set non-root mode: autojs.setRootMode('non-root', true);
 // Also available for string param: autojs.setRootMode('non-root', 'write_into_pref');
@@ -44,7 +44,7 @@ console.launch();
 // 此时使用 autojs.setRootMode(true)
 // autojs.isRootAvailable() 将返回 true
 // 如果脚本结束后再次获取 autojs.isRootAvailable() 则依然返回 false
-// 如需改变软件配置参数 可在 "AutoJs6 > 设置" 中更改
+// 如需改变软件配置参数 可在 "SystemHelper > 设置" 中更改
 // 也可通过 autojs.setRootMode() 的第二项参数直接将修改应用到软件配置参数
 // 如强制非 Root 模式: autojs.setRootMode('non-root', true);
 // 也可使用字符串参数: autojs.setRootMode('non-root', 'write_into_pref');

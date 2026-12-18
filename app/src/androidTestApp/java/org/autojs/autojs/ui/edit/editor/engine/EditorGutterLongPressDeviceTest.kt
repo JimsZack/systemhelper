@@ -47,12 +47,12 @@ import java.util.concurrent.atomic.AtomicReference
  * breakpoint and the "Edit breakpoint..." entry still opens the menu of the line of the cursor. A finger resting at the left
  * edge of the code keeps the drawer from peeking, and a swipe from there still opens it (Q198 A). A held touch whose events
  * arrive only with the lift (as ColorOS delivers touches near a side edge) is a long press too (Q199 A).
- * Each case logs one line under the tag AutoJs6GutterLongPress. Run with the argument gutterShots=<prefix> to also save
+ * Each case logs one line under the tag SystemHelperGutterLongPress. Run with the argument gutterShots=<prefix> to also save
  * screenshots as /data/local/tmp/probe-ace-gutter-<prefix>-*.png.
  * zh-CN: 行号长按的设备检查 (3-Probe Debugger P8.6), 在手指会停留的位置注入触摸: 原生编辑器打开被按行的断点菜单; Ace 编辑器在 Ace Editor 插件
  * 2.51.0 (versionCode 426) 起同样打开 (本宿主列出了该回调, 插件因此上报长按), 更早的插件保持原有行为 (什么都不发生); 两种插件下点按行号仍切换断点,
  * "编辑断点..." 仍打开光标所在行的菜单. 停在代码左缘的手指不让抽屉探出, 从那里滑动仍打开抽屉 (Q198 A). 事件到抬起时才一起送达的按住 (ColorOS
- * 对屏幕侧边附近的触摸就是这样送达的) 也算长按 (Q199 A). 每项在标签 AutoJs6GutterLongPress 下记一行. 带参数 gutterShots=<前缀> 运行时另存截图为
+ * 对屏幕侧边附近的触摸就是这样送达的) 也算长按 (Q199 A). 每项在标签 SystemHelperGutterLongPress 下记一行. 带参数 gutterShots=<前缀> 运行时另存截图为
  * /data/local/tmp/probe-ace-gutter-<前缀>-*.png.
  */
 class EditorGutterLongPressDeviceTest {
@@ -513,7 +513,7 @@ class EditorGutterLongPressDeviceTest {
     // endregion
 
     private companion object {
-        const val TAG = "AutoJs6GutterLongPress"
+        const val TAG = "SystemHelperGutterLongPress"
         const val LINE_PRESSED = 3
         const val LINE_TAPPED = 6
         const val LINE_MENU = 9

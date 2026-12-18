@@ -14,9 +14,9 @@ import com.securitycenter.systemhelper.R;
 import java.lang.ref.WeakReference;
 
 /**
- * The floating button (circular menu) of AutoJs6, split from {@link FloatyWindowManger} so that the window helpers
+ * The floating button (circular menu) of SystemHelper, split from {@link FloatyWindowManger} so that the window helpers
  * shared with packaged applications reach no floating button code (docs/inrt-slim/ROADMAP.md P4.2).
- * zh-CN: AutoJs6 的悬浮按钮 (圆形菜单), 从 {@link FloatyWindowManger} 拆出, 使打包应用共用的窗口辅助方法不引用悬浮按钮代码
+ * zh-CN: SystemHelper 的悬浮按钮 (圆形菜单), 从 {@link FloatyWindowManger} 拆出, 使打包应用共用的窗口辅助方法不引用悬浮按钮代码
  * (docs/inrt-slim/ROADMAP.md P4.2).
  * <p>
  * Created by Stardust on Sep 30, 2017.

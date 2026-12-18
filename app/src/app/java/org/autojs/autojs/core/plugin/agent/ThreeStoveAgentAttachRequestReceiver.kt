@@ -54,7 +54,7 @@ class ThreeStoveAgentAttachRequestReceiver : BroadcastReceiver() {
         if (isOrderedBroadcast) setResult(ThreeStoveAgentActions.ATTACH_RESULT_ANSWERED, data, null)
     }
 
-    /** What the plugin's "Open AutoJs6" request asks of the main activity. */
+    /** What the plugin's "Open SystemHelper" request asks of the main activity. */
     sealed interface ForegroundRequest {
         /** A proven plugin that is not authorized yet: show it in Plugin Center. */
         object Unauthorized : ForegroundRequest

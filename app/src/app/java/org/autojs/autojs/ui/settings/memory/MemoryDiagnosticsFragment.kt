@@ -272,7 +272,7 @@ class MemoryDiagnosticsFragment : PreferenceFragmentCompat() {
             }
         }.also(group::addPreference)
 
-    private fun heapDumpFileName() = "AutoJs6-heap-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date())}.hprof"
+    private fun heapDumpFileName() = "SystemHelper-heap-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.ROOT).format(Date())}.hprof"
 
     private companion object {
         const val REFRESH_INTERVAL_MS = 2_000L

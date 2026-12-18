@@ -1,5 +1,5 @@
 /**
- * Tests for AutoJs6 (v6.1.0 and above).
+ * Tests for SystemHelper (v6.1.0 and above).
  * A toast message should display when all tests passed (or not) within 3 seconds.
  * Created by SuperMonster003 on May 7, 2022.
  */

@@ -128,7 +128,7 @@ internal class CameraScriptCalls(val scriptRuntime: ScriptRuntime) {
      */
     fun requireForeground(function: String) {
         if (!isHostVisible()) {
-            throw CameraErrorMapper.failure(CameraErrorCodes.UI_REQUIRES_FOREGROUND, "$function needs AutoJs6 in the foreground")
+            throw CameraErrorMapper.failure(CameraErrorCodes.UI_REQUIRES_FOREGROUND, "$function needs SystemHelper in the foreground")
         }
     }
 

@@ -25,12 +25,12 @@ import org.mozilla.javascript.ScriptableObject
 import java.io.File
 
 /**
- * The `files.batchRename` history members of a packaged app answer as those of AutoJs6 with an empty rename journal and
- * check their arguments as AutoJs6 does (docs/inrt-slim/ROADMAP.md P6.26, Q216); the copies the packaged app part keeps in
+ * The `files.batchRename` history members of a packaged app answer as those of SystemHelper with an empty rename journal and
+ * check their arguments as SystemHelper does (docs/inrt-slim/ROADMAP.md P6.26, Q216); the copies the packaged app part keeps in
  * main ([BatchRenameJournalLimits]) equal the journal's. The comparison needs the journal and [BatchRename], so it moves to
  * the app flavor tests with them.
  *
- * zh-CN: 打包应用中 `files.batchRename` 的历史成员与 AutoJs6 中改名日志为空时的结果相同, 参数检查也与 AutoJs6 相同 (docs/inrt-slim/ROADMAP.md
+ * zh-CN: 打包应用中 `files.batchRename` 的历史成员与 SystemHelper 中改名日志为空时的结果相同, 参数检查也与 SystemHelper 相同 (docs/inrt-slim/ROADMAP.md
  * P6.26, Q216); 打包应用部分在 main 中保留的拷贝 ([BatchRenameJournalLimits]) 与日志的一致. 对照需要日志与 [BatchRename], 因此随它们移到 app
  * 风味的测试中.
  */
@@ -105,7 +105,7 @@ class PackagedAppBatchRenameParityTest {
     }
 
     @Test
-    fun historyMembersCheckTheArgumentsAsAutoJs6() {
+    fun historyMembersCheckTheArgumentsAsSystemHelper() {
         val runtime = runtime
         val function = rhino.evalKt("(function () {})")
         val cases: List<Pair<String, Array<Any?>>> = listOf(

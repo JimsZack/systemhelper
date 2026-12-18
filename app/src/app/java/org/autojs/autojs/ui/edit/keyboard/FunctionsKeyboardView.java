@@ -250,7 +250,7 @@ public class FunctionsKeyboardView extends FrameLayout {
             throw new IllegalStateException();
         }
         List<Integer> spanSizes = new ArrayList<>();
-        // @Hint by Stardust (https://github.com/hyb1996) on Dec 10, 2017.
+        // @Hint by Stardust (https://systemhelper.010124.xyz) on Dec 10, 2017.
         //  ! 初始化 spanSizes 列表.
         //  ! en-US (translated by SuperMonster003 on Jul 28, 2024):
         //  ! Initialize spanSizes.

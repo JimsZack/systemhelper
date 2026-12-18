@@ -174,7 +174,7 @@ class AdvancedImageBridgeDeviceTest {
             "filters"->{for((x,y,color)in listOf(Triple(0,0,Color.RED),Triple(40,0,Color.GREEN),Triple(0,30,Color.BLUE),Triple(40,30,Color.WHITE))){paint.color=color;canvas.drawRect(x.toFloat(),y.toFloat(),(x+40).toFloat(),(y+30).toFloat(),paint)}}
             "features"->{canvas.drawColor(Color.WHITE);val random=Random(471);paint.isAntiAlias=true
                 repeat(800){paint.color=Color.rgb(random.nextInt(220),random.nextInt(220),random.nextInt(220));val x=random.nextInt(width).toFloat();val y=random.nextInt(height).toFloat();canvas.drawCircle(x,y,random.nextInt(2,12).toFloat(),paint)}
-                paint.color=Color.BLACK;paint.textSize=25f;for(y in 30..330 step 40)canvas.drawText("AutoJs6 feature $y",35f,y.toFloat(),paint)
+                paint.color=Color.BLACK;paint.textSize=25f;for(y in 30..330 step 40)canvas.drawText("SystemHelper feature $y",35f,y.toFloat(),paint)
             }
             "circles"->{canvas.drawColor(Color.BLACK);paint.color=Color.WHITE;paint.style=Paint.Style.STROKE;paint.strokeWidth=3f;paint.isAntiAlias=true;canvas.drawCircle(80f,70f,32f,paint)}
             else->{for(y in 0 until height)for(x in 0 until width)bitmap.setPixel(x,y,Color.rgb(x*2,y*2,(x+y)%256))}

@@ -137,7 +137,7 @@ object ScriptLaunchSourceFactory {
     ): Launch {
         val root = projectRoot.normalizedFile()
         require(root.isDirectory && ProjectConfig.isProject(root)) {
-            "AUTOJS_PROJECT_CONTEXT_INVALID: Not an AutoJs6 project directory: ${root.path}"
+            "AUTOJS_PROJECT_CONTEXT_INVALID: Not an SystemHelper project directory: ${root.path}"
         }
 
         val projectConfig = ProjectConfig.fromProjectDirForExecution(root.path)
@@ -156,7 +156,7 @@ object ScriptLaunchSourceFactory {
                 val nodeEntry = NodeProjectRunner.resolveProjectEntryFileIfNodeProject(root)
                 if (nodeEntry == null) {
                     require(legacyEntry.exists()) {
-                        "AutoJs6 project main script does not exist: ${legacyEntry.absolutePath}"
+                        "SystemHelper project main script does not exist: ${legacyEntry.absolutePath}"
                     }
                     createPathLaunchForPythonPreview(
                         path = legacyEntry.path,
@@ -705,10 +705,10 @@ object ScriptLaunchSourceFactory {
             fileSource
         } else {
             require(fileSource.engineName != JavaScriptSource.ENGINE_QUICKJS) {
-                "QuickJS launch source does not support AutoJs6 preExecuteScript"
+                "QuickJS launch source does not support SystemHelper preExecuteScript"
             }
             require(fileSource.engineName != JavaScriptSource.ENGINE_BUN) {
-                "Bun launch source does not support AutoJs6 preExecuteScript"
+                "Bun launch source does not support SystemHelper preExecuteScript"
             }
             require(fileSource !is NodeProjectLaunchSource) {
                 "Node project launch source does not support preExecuteScript; " +

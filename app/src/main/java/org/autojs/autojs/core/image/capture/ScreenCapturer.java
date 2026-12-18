@@ -62,8 +62,8 @@ public class ScreenCapturer {
     private final HandlerThread mImageCallbackThread;
     private final Handler mImageCallbackHandler;
 
-    // Listen to display changes even when AutoJs6 is in background (no foreground Activity).
-    // zh-CN: 即使 AutoJs6 在后台 (无前台 Activity), 也通过 DisplayListener 监听显示变化, 避免配置事件丢失.
+    // Listen to display changes even when SystemHelper is in background (no foreground Activity).
+    // zh-CN: 即使 SystemHelper 在后台 (无前台 Activity), 也通过 DisplayListener 监听显示变化, 避免配置事件丢失.
     private final DisplayManager mDisplayManager;
     private final DisplayManager.DisplayListener mDisplayListener;
 

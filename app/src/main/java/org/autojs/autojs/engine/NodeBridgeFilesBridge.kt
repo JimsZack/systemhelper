@@ -59,7 +59,7 @@ internal class NodeBridgeFilesBridge(
             }
         } catch (error: WorkingDirectoryUnavailableException) {
             NodeBridgeResponse.failure(request.id, NodeBridgeWorkingDirectory.error(error.path, request.module, request.method) ?: NodeBridgeError.providerFailed(
-                message = "files.${request.method}: the AutoJs6 working directory ${error.path} is not available",
+                message = "files.${request.method}: the SystemHelper working directory ${error.path} is not available",
                 module = request.module,
                 method = request.method,
                 code = NodeRuntimeErrorCodes.WORKING_DIRECTORY_UNAVAILABLE,

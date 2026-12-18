@@ -19,13 +19,13 @@ import java.lang.reflect.InvocationTargetException
 /**
  * The `files.batchRename` members of a packaged app (P6.26, Q216): the members that need the Batch Rename plugin throw
  * `BatchRenameError` with `PACKAGED_APP_UNAVAILABLE` and the text of P6.10 whatever the arguments, and their `Async` forms
- * return a Promise rejected with it; the history members answer as AutoJs6 does with an empty journal (`[]`,
+ * return a Promise rejected with it; the history members answer as SystemHelper does with an empty journal (`[]`,
  * `UNDO_UNAVAILABLE`, false, 0) and `isAvailable()` is false. `PackagedAppBatchRenameParityTest` holds the answers and the
- * argument checks against those of AutoJs6.
+ * argument checks against those of SystemHelper.
  *
  * zh-CN: 打包应用中的 `files.batchRename` 成员 (P6.26, Q216): 需要 Batch Rename 插件的成员不论参数如何都抛出带 `PACKAGED_APP_UNAVAILABLE` 与 P6.10
- * 文字的 `BatchRenameError`, 其 `Async` 形态返回以它拒绝的 Promise; 历史成员按 AutoJs6 中日志为空时的结果应答 (`[]`, `UNDO_UNAVAILABLE`, false, 0),
- * `isAvailable()` 为 false. 应答与参数检查同 AutoJs6 的对照见 `PackagedAppBatchRenameParityTest`.
+ * 文字的 `BatchRenameError`, 其 `Async` 形态返回以它拒绝的 Promise; 历史成员按 SystemHelper 中日志为空时的结果应答 (`[]`, `UNDO_UNAVAILABLE`, false, 0),
+ * `isAvailable()` 为 false. 应答与参数检查同 SystemHelper 的对照见 `PackagedAppBatchRenameParityTest`.
  */
 class PackagedAppBatchRenameTest {
 
@@ -142,7 +142,7 @@ class PackagedAppBatchRenameTest {
     /** The text of P6.10, without an Android context: the default English. */
     @Test
     fun theMessageIsTheTextOfP610() {
-        assertEquals("files.batchRename.plan: only available in AutoJs6, not in packaged applications.", PackagedAppUnavailable.message("files.batchRename.plan") { null })
+        assertEquals("files.batchRename.plan: only available in SystemHelper, not in packaged applications.", PackagedAppUnavailable.message("files.batchRename.plan") { null })
         val failure = PackagedAppBatchRename.failure(null)
         assertEquals(PackagedAppUnavailable.CODE, failure.code)
         assertEquals(PackagedAppUnavailable.message("files.batchRename"), failure.message)

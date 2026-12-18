@@ -136,7 +136,7 @@ internal object ShortcutBackupArchive {
     }
 
     internal fun validate(item: ShortcutBackupEntry) {
-        // Older AutoJs6 IDs include a class name, the entire label and a timestamp.
+        // Older SystemHelper IDs include a class name, the entire label and a timestamp.
         require(item.id.isNotBlank() && item.id.length <= 1024)
         require(item.shortLabel.isNotBlank() && item.shortLabel.length <= 256)
         require(item.longLabel.isNotBlank() && item.longLabel.length <= 1024)

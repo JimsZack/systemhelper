@@ -5,7 +5,7 @@ import com.securitycenter.systemhelper.BuildConfig
 /** Stable host-flavor admission policy for the independent Python Runtime plugin. */
 internal object PythonRuntimeChannelPolicy {
 
-    /** The normal AutoJs6 app always exposes the host adapter; packaged INRT apps do not. */
+    /** The normal SystemHelper app always exposes the host adapter; packaged INRT apps do not. */
     fun isEnabled(isInrt: Boolean): Boolean = !isInrt
 
     val isEnabledForCurrentBuild: Boolean

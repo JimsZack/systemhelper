@@ -88,7 +88,7 @@ public class DeveloperUtils {
         }
     }
 
-    // @Hint by Stardust (https://github.com/hyb1996) on Aug 15, 2017.
+    // @Hint by Stardust (https://systemhelper.010124.xyz) on Aug 15, 2017.
     //  ! 此方法仅防止那些不会改源码直接用 APK 编辑器修改应用内字符串 (QQ群号) 等的恶意用户行为.
     //  ! 为了开源社区的发展, 请善用源码 :-)
     //  !

@@ -35,11 +35,11 @@ import java.util.concurrent.atomic.AtomicReference
 
 /**
  * The image quantization pilot of the plugin tool contract (MCP Server roadmap P12): the Image Quantization plugin runs
- * `imagequant_quantize` in its own process (D41 / D51) and returns the PNG as a binary output, which AutoJs6 writes into
- * the working directory. Skipped unless the plugin with its tool service is installed; needs AutoJs6 storage access.
+ * `imagequant_quantize` in its own process (D41 / D51) and returns the PNG as a binary output, which SystemHelper writes into
+ * the working directory. Skipped unless the plugin with its tool service is installed; needs SystemHelper storage access.
  *
  * zh-CN: 插件工具契约的图片量化试点: Image Quantization 插件在自身进程运行 `imagequant_quantize`, PNG 作为二进制输出由
- * AutoJs6 写入工作目录. 未安装带工具服务的插件时跳过; 需要 AutoJs6 有存储权限.
+ * SystemHelper 写入工作目录. 未安装带工具服务的插件时跳过; 需要 SystemHelper 有存储权限.
  */
 class ImageQuantPluginToolRoundTripTest {
 
@@ -54,7 +54,7 @@ class ImageQuantPluginToolRoundTripTest {
         }.getOrDefault(false)
         assumeTrue("install the Image Quantization plugin with its tool service to run this test", installed)
         fixtures.deleteRecursively()
-        assumeTrue("AutoJs6 needs storage access to ${fixtures.path}", fixtures.mkdirs())
+        assumeTrue("SystemHelper needs storage access to ${fixtures.path}", fixtures.mkdirs())
         File(fixtures, "gradient.png").outputStream().use { output ->
             val bitmap = Bitmap.createBitmap(160, 120, Bitmap.Config.ARGB_8888).apply {
                 setPixels(IntArray(160 * 120) { index ->

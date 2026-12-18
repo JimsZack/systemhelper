@@ -78,7 +78,7 @@ internal class NodeBridgeAccessibilityDiagnostics(
     private val preparedActions = linkedMapOf<String, PreparedAction>()
 
     private val encoder: ExecutorService = Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "AutoJs6BridgeScreenshot").apply { isDaemon = true }
+        Thread(runnable, "SystemHelperBridgeScreenshot").apply { isDaemon = true }
     }
 
     fun dump(request: NodeBridgeRequest): NodeBridgeResponse {
@@ -664,7 +664,7 @@ internal class NodeBridgeAccessibilityDiagnostics(
 
     private fun screenshotUnavailable(request: NodeBridgeRequest, reason: String): NodeBridgeError {
         return NodeBridgeError.permissionDenied(
-            message = "AutoJs6 accessibility screenshot is unavailable: $reason; fallback: media_projection (media_projection.requestScreenCapture + image.captureScreen).",
+            message = "SystemHelper accessibility screenshot is unavailable: $reason; fallback: media_projection (media_projection.requestScreenCapture + image.captureScreen).",
             module = request.module,
             method = request.method,
             category = NodeBridgeErrorCategory.UNAVAILABLE,

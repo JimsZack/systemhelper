@@ -187,7 +187,7 @@ class ApkBuilderCompatibilityMatrixResolverTest {
     @Test
     fun rejectsArtifactOutsideOfficialReleaseRepository() {
         val untrustedArtifact = artifact("inrt-arm64-v8a", listOf("arm64-v8a"))
-            .replace("https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template", "https://example.com")
+            .replace("https://systemhelper.010124.xyz", "https://example.com")
         val result = ApkBuilderCompatibilityMatrixResolver.resolve(
             json = matrix(entry(pluginVersionCode = 680101, artifacts = listOf(untrustedArtifact))),
             hostVersionCode = 680,
@@ -208,7 +208,7 @@ class ApkBuilderCompatibilityMatrixResolverTest {
               "minHostVersionCode": 680,
               "maxHostVersionCode": 680,
               "apkName": "$apkName",
-              "apkUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.0/$apkName",
+              "apkUrl": "https://systemhelper.010124.xyz/plugins/apk-builder/releases/download/v6.8.0/$apkName",
               "apkSha256": "$sha256",
               "apkSizeBytes": 42,
               "releasedAt": "2026-08-30T12:34:56Z"
@@ -262,7 +262,7 @@ class ApkBuilderCompatibilityMatrixResolverTest {
               "variant": "$variant",
               "supportedAbis": [${abis.joinToString(",") { "\"$it\"" }}],
               "apkName": "$apkName",
-              "apkUrl": "https://github.com/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/v6.8.0/$apkName",
+              "apkUrl": "https://systemhelper.010124.xyz/plugins/apk-builder/releases/download/v6.8.0/$apkName",
               "apkSha256": "$sha256",
               "apkSizeBytes": 42
             }

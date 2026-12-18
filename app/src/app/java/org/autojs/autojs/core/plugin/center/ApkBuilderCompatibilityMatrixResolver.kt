@@ -19,8 +19,9 @@ object ApkBuilderCompatibilityMatrixResolver {
     private const val SUPPORTED_SCHEMA_VERSION = 1L
     private const val UNIVERSAL_VARIANT = "inrt-universal"
     private const val VARIANT_PREFIX = "inrt-"
+    private const val TRUSTED_RELEASE_HOST = "systemhelper.010124.xyz"
     private const val TRUSTED_RELEASE_PATH_PREFIX =
-        "/SuperMonster003/AutoJs6-Plugin-APK-Builder-Template/releases/download/"
+        "/plugins/apk-builder/releases/download/"
 
     private val supportedAbis = linkedSetOf(
         "arm64-v8a",
@@ -194,7 +195,7 @@ object ApkBuilderCompatibilityMatrixResolver {
     private fun isTrustedReleaseUrl(url: String, apkName: String): Boolean {
         val uri = runCatching { URI(url) }.getOrNull() ?: return false
         return uri.scheme.equals("https", ignoreCase = true) &&
-                uri.host.equals("github.com", ignoreCase = true) &&
+                uri.host.equals(TRUSTED_RELEASE_HOST, ignoreCase = true) &&
                 uri.userInfo == null &&
                 (uri.port == -1 || uri.port == 443) &&
                 uri.query == null &&

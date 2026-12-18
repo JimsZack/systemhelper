@@ -101,7 +101,7 @@ class PackagedAppAiAgentTest {
         } catch (t: Throwable) {
             thrown = t
         }
-        assertTrue("status(1) should fail as in AutoJs6", thrown != null)
+        assertTrue("status(1) should fail as in SystemHelper", thrown != null)
     }
 
     @Test
@@ -120,7 +120,7 @@ class PackagedAppAiAgentTest {
     /** The text of P6.10, without an Android context: the default English. */
     @Test
     fun theMessageIsTheTextOfP610() {
-        assertEquals("ai.agent.run: only available in AutoJs6, not in packaged applications.", PackagedAppUnavailable.message("ai.agent.run") { null })
+        assertEquals("ai.agent.run: only available in SystemHelper, not in packaged applications.", PackagedAppUnavailable.message("ai.agent.run") { null })
         assertEquals(PackagedAppUnavailable.message("ai.agent.run"), PackagedAppAiAgent.message("run"))
         assertEquals(PackagedAppUnavailable.message("ai.agent"), PackagedAppAiAgent.message(null))
     }

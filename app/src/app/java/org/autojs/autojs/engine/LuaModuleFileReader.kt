@@ -109,5 +109,5 @@ private fun invalid(moduleName: String, reason: String): Nothing =
     )
 
 // Linux UAPI O_CLOEXEC. Android did not expose OsConstants.O_CLOEXEC until API 27,
-// while AutoJs6 still supports API 24; passing the stable kernel flag keeps the fd private.
+// while SystemHelper still supports API 24; passing the stable kernel flag keeps the fd private.
 private const val O_CLOEXEC_LINUX = 0x80000

@@ -379,7 +379,7 @@ class RemoteBuildApkValidatorDeviceTest {
         private const val MIN_FIXTURE_BYTES = 1_000_000L
         private const val MISMATCHED_SIGNER_SHA256 =
             "0000000000000000000000000000000000000000000000000000000000000000"
-        private const val DEFAULT_TEST_CREDENTIAL = "AutoJs6"
+        private const val DEFAULT_TEST_CREDENTIAL = "SystemHelper"
         private val PREVIOUS_OUTPUT_BYTES = "previous-output-must-survive".toByteArray()
     }
 }

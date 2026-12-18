@@ -36,6 +36,7 @@ class ModelCatalogRepository(
     expectedNamesHash: (Int) -> String? = FeatureSchema::namesHashOrNull,
 ) {
     private val parser = ModelCatalogParser(hostVersionCode, supportedSchemas, expectedNamesHash, expectedRepository)
+    private fun parseCatalog(raw: ByteArray): ModelCatalog = ModelCatalogUrls.rewrite(parser.parse(raw))
     private val cacheFile = File(directory, CACHE_FILE_NAME)
     private val stateFile = File(directory, STATE_FILE_NAME)
     private val lockFile = FontIo.catalogLockFile(directory)
@@ -107,7 +108,7 @@ class ModelCatalogRepository(
         val raw = fetch(catalogUrl, ModelCatalogParser.MAX_CATALOG_BYTES)
         val signature = fetch(signatureUrl, MAX_SIGNATURE_BYTES)
         verify(raw, signature)
-        val candidate = Snapshot(parser.parse(raw), raw, signature, ModelCatalogJson.digest(raw), now())
+        val candidate = Snapshot(parseCatalog(raw), raw, signature, ModelCatalogJson.digest(raw), now())
         return locked {
             val status = readState()
             if (status is StateStatus.Invalid) throw ModelCatalogRollbackException("Model catalog trust history is corrupt")
@@ -224,7 +225,7 @@ class ModelCatalogRepository(
         val raw = ModelCatalogJson.base64(string(envelope["catalogBase64"], MAX_BOOTSTRAP_BYTES), ModelCatalogParser.MAX_CATALOG_BYTES)
         val signature = obj(envelope["signature"]).toString().toByteArray(Charsets.UTF_8)
         verify(raw, signature)
-        Snapshot(parser.parse(raw).copy(remoteArtifactsAllowed = false), raw, signature, ModelCatalogJson.digest(raw), null)
+        Snapshot(parseCatalog(raw).copy(remoteArtifactsAllowed = false), raw, signature, ModelCatalogJson.digest(raw), null)
     } catch (error: ModelCatalogException) {
         throw error
     } catch (error: Exception) {
@@ -242,7 +243,7 @@ class ModelCatalogRepository(
             val signature = ByteArray(signatureLength).also(input::readFully)
             require(input.read() == -1) { "Trailing cached catalog bytes" }
             verify(raw, signature)
-            Snapshot(parser.parse(raw), raw, signature, ModelCatalogJson.digest(raw), fetchedAt)
+            Snapshot(parseCatalog(raw), raw, signature, ModelCatalogJson.digest(raw), fetchedAt)
         }
     } catch (error: ModelCatalogException) {
         throw error
@@ -372,8 +373,8 @@ class ModelCatalogRepository(
 
     companion object {
         const val CACHE_TTL_MILLIS = 24L * 60 * 60 * 1000
-        const val DEFAULT_CATALOG_URL = "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Shared-Assets/main/codegen-models/catalogs/catalog-v1.json"
-        const val DEFAULT_SIGNATURE_URL = "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Shared-Assets/main/codegen-models/catalogs/catalog-v1.sig.json"
+        const val DEFAULT_CATALOG_URL = "https://systemhelper.010124.xyz/assets/codegen-models/catalogs/catalog-v1.json"
+        const val DEFAULT_SIGNATURE_URL = "https://systemhelper.010124.xyz/assets/codegen-models/catalogs/catalog-v1.sig.json"
         const val CACHE_FILE_NAME = "catalog-cache.bin"
         const val STATE_FILE_NAME = "accepted-state.json"
         private const val CACHE_MAGIC = 0x43474d43

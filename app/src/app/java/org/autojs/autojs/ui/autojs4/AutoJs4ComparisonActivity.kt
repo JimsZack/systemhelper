@@ -73,7 +73,7 @@ class AutoJs4ComparisonActivity : BaseActivity() {
         appendLine()
         appendLine("### Environment")
         appendLine()
-        appendLine("- AutoJs6 ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}), AutoJs4 Runtime ${pluginVersion()}")
+        appendLine("- SystemHelper ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}), AutoJs4 Runtime ${pluginVersion()}")
         appendLine("- ${Build.MANUFACTURER} ${Build.MODEL}, Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})")
         appendLine()
         appendLine("### Result")
@@ -88,7 +88,7 @@ class AutoJs4ComparisonActivity : BaseActivity() {
             appendLine("```")
             appendLine()
         }
-        appendLine("### Diff (- AutoJs6, + AutoJs4)")
+        appendLine("### Diff (- SystemHelper, + AutoJs4)")
         appendLine()
         appendLine("```diff")
         result.diff.forEach { appendLine("${it.tag} ${it.text}") }

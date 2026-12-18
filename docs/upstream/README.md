@@ -22,11 +22,17 @@ are developed independently.
 Versioned protocol specifications are archived separately in
 [`docs/upstream-protocol/`](../upstream-protocol/). Keep their original notices
 and attribution intact. These snapshots are archival; update the working
-specifications under `docs/dev/` when maintaining protocol behavior.
+specifications under `docs/dev/` when maintaining protocol behavior. The archive
+has a machine-readable [`index.json`](../upstream-protocol/index.json) and a
+consistency checker at
+[`tools/upstream-protocol/verify-index.py`](../../tools/upstream-protocol/verify-index.py).
 
-The application continues to use the original internal Java/Kotlin namespace and
-protocol identifiers where they are part of compatibility contracts. Its Android
-application ID is `com.securitycenter.systemhelper`.
+The Android namespace and application ID are
+`com.securitycenter.systemhelper`; internal Java/Kotlin packages are being
+migrated capability by capability from the inherited `org.autojs` namespace.
+Protocol identifiers remain where they are part of compatibility contracts. The
+full identity and compatibility record is in
+[`docs/app-identity.md`](../app-identity.md).
 Release signing requirements and CI secret setup are documented in
 [Android release signing](../release-signing.md).
 

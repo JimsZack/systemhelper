@@ -8,14 +8,14 @@ import org.junit.Test
 class PythonHostOcrPolicyTest {
     @Test
     fun validatesStrictUtf8LinesAndReturnsADefensiveList() {
-        val source = mutableListOf<Any>("AutoJs6", "中文 OCR", "")
+        val source = mutableListOf<Any>("SystemHelper", "中文 OCR", "")
 
         val validated = PythonHostOcrPolicy.validate(source)
 
-        assertEquals(listOf("AutoJs6", "中文 OCR", ""), validated)
+        assertEquals(listOf("SystemHelper", "中文 OCR", ""), validated)
         assertNotSame(source, validated)
         source[0] = "changed"
-        assertEquals("AutoJs6", validated[0])
+        assertEquals("SystemHelper", validated[0])
     }
 
     @Test

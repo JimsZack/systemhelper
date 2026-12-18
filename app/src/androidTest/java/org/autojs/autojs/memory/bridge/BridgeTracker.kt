@@ -52,8 +52,8 @@ internal class BridgeTracker : ScriptEngineManager.EngineLifecycleCallback, Brid
          * zh-CN: 桥接在宿主中启动的线程名片段 (docs/memory-phase2/ROADMAP.md T1 (d), 附录 F), 与第一期的脚本线程并列.
          */
         val BRIDGE_THREAD_MARKERS = listOf(
-            "AutoJs6Node", "AutoJs6-Node", "node-console-input", "runtime-web", "web-display-capture", "host-capability",
-            "AutoJs6BridgeScreenshot", "AutoJs6ScreenText", "autojs-java-bridge", "BunHostCall", "python-runtime",
+            "SystemHelperNode", "SystemHelper-Node", "node-console-input", "runtime-web", "web-display-capture", "host-capability",
+            "SystemHelperBridgeScreenshot", "SystemHelperScreenText", "autojs-java-bridge", "BunHostCall", "python-runtime",
             "autojs-bun-", "autojs-quickjs-", "autojs-lua-",
         )
 

@@ -401,8 +401,8 @@ object Util : ArgumentGuards() {
      * If --no-deprecation is set, then it is a no-op.
      *
      * @Overwrite by SuperMonster003 on Apr 21, 2022.
-     * This method is designed for Node.js and not suitable for AutoJs6.
-     * zh-CN: 此方法仅适用于 Node.js 而不适用于 AutoJs6.
+     * This method is designed for Node.js and not suitable for SystemHelper.
+     * zh-CN: 此方法仅适用于 Node.js 而不适用于 SystemHelper.
      *
      * @example Code before overwrite
      * function deprecate(fn, msg) {
@@ -417,7 +417,7 @@ object Util : ArgumentGuards() {
     @JvmStatic
     @RhinoFunctionBody
     fun deprecateRhino() {
-        AutoJs.instance.globalConsole.warn("This method is not designed for AutoJs6.")
+        AutoJs.instance.globalConsole.warn("This method is not designed for SystemHelper.")
     }
 
     @JvmStatic
@@ -428,8 +428,8 @@ object Util : ArgumentGuards() {
 
     /**
      * @Overwrite by SuperMonster003 on Apr 21, 2022.
-     * This method is designed for Node.js and not suitable for AutoJs6.
-     * zh-CN: 此方法仅适用于 Node.js 而不适用于 AutoJs6.
+     * This method is designed for Node.js and not suitable for SystemHelper.
+     * zh-CN: 此方法仅适用于 Node.js 而不适用于 SystemHelper.
      *
      * @example Code before overwrite
      * function debuglog(set) {
@@ -454,7 +454,7 @@ object Util : ArgumentGuards() {
     @JvmStatic
     @RhinoFunctionBody
     fun debuglogRhino() {
-        AutoJs.instance.globalConsole.warn("This method is not designed for AutoJs6.")
+        AutoJs.instance.globalConsole.warn("This method is not designed for SystemHelper.")
     }
 
     @JvmStatic

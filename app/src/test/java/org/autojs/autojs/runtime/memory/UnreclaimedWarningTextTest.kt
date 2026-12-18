@@ -9,10 +9,10 @@ import java.io.File
 
 /**
  * docs/feedback-680/ROADMAP.md P29.3: the "runtime not reclaimed" console warning points to "Developer options > Memory
- * diagnostics" in AutoJs6 (unchanged) and names no entry in a packaged app, which has no such page; the packaged app wording
+ * diagnostics" in SystemHelper (unchanged) and names no entry in a packaged app, which has no such page; the packaged app wording
  * exists in all 11 languages with the script as its only placeholder.
  *
- * zh-CN: docs/feedback-680/ROADMAP.md P29.3: "runtime 未被回收" 的控制台警告在 AutoJs6 中指向 "开发者选项 > 内存诊断" (不变), 在没有这个页面的
+ * zh-CN: docs/feedback-680/ROADMAP.md P29.3: "runtime 未被回收" 的控制台警告在 SystemHelper 中指向 "开发者选项 > 内存诊断" (不变), 在没有这个页面的
  * 打包应用中不写入口; 打包应用的说法 11 种语言齐全, 唯一的占位符是脚本.
  */
 class UnreclaimedWarningTextTest {
@@ -39,15 +39,15 @@ class UnreclaimedWarningTextTest {
     @Test
     fun thePackagedAppWarningNamesNoEntry() {
         assertEquals(
-            "The runtime of script \$remote/main.js was not reclaimed after it ended, run the same script in AutoJs6 to see its memory diagnostics",
+            "The runtime of script \$remote/main.js was not reclaimed after it ended, run the same script in SystemHelper to see its memory diagnostics",
             warning("values", isPackagedApp = true),
         )
-        assertEquals("脚本 \$remote/main.js 结束后 runtime 未被回收, 可在 AutoJs6 中运行同一脚本查看内存诊断", warning("values-zh", isPackagedApp = true))
+        assertEquals("脚本 \$remote/main.js 结束后 runtime 未被回收, 可在 SystemHelper 中运行同一脚本查看内存诊断", warning("values-zh", isPackagedApp = true))
         for (dir in LANGUAGES) {
             val strings = stringsOf(dir)
             val packaged = warning(dir, isPackagedApp = true, source = "main.js")
             val entries = listOf("text_developer_options", "text_memory_diagnostics").map { strings.getValue(it) }
-            assertTrue("$dir: $packaged", packaged.contains("main.js") && packaged.contains("AutoJs6"))
+            assertTrue("$dir: $packaged", packaged.contains("main.js") && packaged.contains("SystemHelper"))
             assertFalse("$dir: $packaged", packaged.contains(" > ") || packaged.contains(entries[0]))
             assertTrue("$dir: ${warning(dir, isPackagedApp = false)}", warning(dir, isPackagedApp = false).contains(entries.joinToString(" > ")))
         }

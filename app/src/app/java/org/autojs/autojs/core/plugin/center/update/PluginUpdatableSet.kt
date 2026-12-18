@@ -83,11 +83,11 @@ object PluginUpdatableSet {
     /**
      * The entries of [items] in title order (case-insensitive, then package name), one per package. [isUpdateCheckEnabled]
      * is the "Check for updates" switch of a package; [deviceAbis] and [pageSize] describe the device (see
-     * `AndroidUtils.deviceFilteredAbiList` and `NativePageSize.current`), [processAbis] the AutoJs6 process
+     * `AndroidUtils.deviceFilteredAbiList` and `NativePageSize.current`), [processAbis] the SystemHelper process
      * ([AndroidUtils.processAbiList]).
      *
      * zh-CN: [items] 中的条目, 按标题 (不区分大小写, 其次按包名) 排序, 每个包一个. [isUpdateCheckEnabled] 为包的 "检查更新" 开关; [deviceAbis] 与 [pageSize]
-     * 描述本机 (见 `AndroidUtils.deviceFilteredAbiList` 与 `NativePageSize.current`), [processAbis] 描述 AutoJs6 进程 ([AndroidUtils.processAbiList]).
+     * 描述本机 (见 `AndroidUtils.deviceFilteredAbiList` 与 `NativePageSize.current`), [processAbis] 描述 SystemHelper 进程 ([AndroidUtils.processAbiList]).
      */
     fun of(
         items: Collection<PluginCenterItem>,
@@ -129,7 +129,7 @@ object PluginUpdatableSet {
         processAbis: Collection<String> = AndroidUtils.processAbiList,
     ): Set<Incompatibility> {
         val found = LinkedHashSet<Incompatibility>(2)
-        // A plugin loaded into the AutoJs6 process has to match the process ABI (P31.4, Q177). zh-CN: 加载进 AutoJs6 进程的插件须与进程的 ABI 一致 (P31.4, Q177).
+        // A plugin loaded into the SystemHelper process has to match the process ABI (P31.4, Q177). zh-CN: 加载进 SystemHelper 进程的插件须与进程的 ABI 一致 (P31.4, Q177).
         val inProcess = PluginInProcessCatalog.isInProcess(item.packageName, item.source)
         if (PluginAbiUtils.hasMismatchWithDevice(supportedAbisOf(item), deviceAbis, processAbis, inProcess)) found += Incompatibility.ABI
         if (PluginNativeAlignmentPolicy.needsWarning(item.updatableNativePageAlignment, pageSize)) found += Incompatibility.NATIVE_PAGE_SIZE

@@ -71,8 +71,8 @@ class AccessibilityTool(private val context: Context? = null) {
         // zh-CN: 返回时服务仍未启用, 可能显示受限设置引导 (feedback-680 P8.2).
         A11yRestrictedSettingsGuide.arm(hasService())
         if (showGuideMessage) {
-            // Named by the label the service is listed under: a packaged app's own name, not "AutoJs6" (feedback-680 P16.3).
-            // zh-CN: 使用服务在列表里显示的名称: 打包应用是它自己的名称, 而不是 "AutoJs6" (feedback-680 P16.3).
+            // Named by the label the service is listed under: a packaged app's own name, not "SystemHelper" (feedback-680 P16.3).
+            // zh-CN: 使用服务在列表里显示的名称: 打包应用是它自己的名称, 而不是 "SystemHelper" (feedback-680 P16.3).
             val label = runCatching { mApplicationContext.applicationInfo.loadLabel(mApplicationContext.packageManager) }.getOrNull()
             val msg = A11ySettingsGuideMessage.of(mContext.getString(R.string.text_please_choose), label, mContext.getString(R.string.app_name))
             ViewUtils.showToast(mContext, msg, true)

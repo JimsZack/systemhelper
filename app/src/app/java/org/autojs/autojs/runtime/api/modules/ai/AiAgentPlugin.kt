@@ -17,12 +17,12 @@ import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.ScriptableObject
 
 /**
- * The `ai.agent` members of AutoJs6 that need the 3-Stove Agent plugin (docs/inrt-slim/ROADMAP.md P6.26, D55): runs are
+ * The `ai.agent` members of SystemHelper that need the 3-Stove Agent plugin (docs/inrt-slim/ROADMAP.md P6.26, D55): runs are
  * started and followed through the plugin link of [AiAgentService], which is made on the first call that passes the
  * argument checks. Each member fails as the old augment layer's functions did (`AugmentMembers.asCurrent`, the old key
  * `aiAgent`).
  *
- * zh-CN: AutoJs6 中需要 3-Stove Agent 插件的 `ai.agent` 成员 (docs/inrt-slim/ROADMAP.md P6.26, D55): 经 [AiAgentService] 的插件链路启动并跟踪任务,
+ * zh-CN: SystemHelper 中需要 3-Stove Agent 插件的 `ai.agent` 成员 (docs/inrt-slim/ROADMAP.md P6.26, D55): 经 [AiAgentService] 的插件链路启动并跟踪任务,
  * 它在第一次通过参数检查的调用时创建. 每个成员的失败方式与旧 augment 层的函数相同 (`AugmentMembers.asCurrent`, 旧键 `aiAgent`).
  */
 internal class AiAgentPlugin(

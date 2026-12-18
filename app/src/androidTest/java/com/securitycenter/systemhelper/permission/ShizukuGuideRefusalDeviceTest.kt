@@ -19,11 +19,11 @@ import org.junit.runner.RunWith
 import java.util.concurrent.atomic.AtomicReference
 
 /**
- * "Alternatives > Shizuku" of the guide of the restricted settings explains a refused access, in AutoJs6 and in packaged
+ * "Alternatives > Shizuku" of the guide of the restricted settings explains a refused access, in SystemHelper and in packaged
  * apps, where the messages name the packaged app (docs/multi-column/ROADMAP.md P14.1, Q48). The app flavor checks the
  * other entries in ShizukuEntriesDeviceTest.
  *
- * zh-CN: 受限设置引导的 "其他方式 > Shizuku" 在授权被拒绝后给出说明, AutoJs6 与打包应用相同, 打包应用中的消息写的是打包应用的名称
+ * zh-CN: 受限设置引导的 "其他方式 > Shizuku" 在授权被拒绝后给出说明, SystemHelper 与打包应用相同, 打包应用中的消息写的是打包应用的名称
  * (docs/multi-column/ROADMAP.md P14.1, Q48). 其他入口由 app 风味的 ShizukuEntriesDeviceTest 核对.
  */
 @RunWith(AndroidJUnit4::class)
@@ -103,7 +103,7 @@ class ShizukuGuideRefusalDeviceTest {
         for (message in listOf(R.string.text_grant_autojs6_access_in_shizuku_app, R.string.text_revoke_autojs6_access_in_shizuku_app)) {
             val text = text(message)
             assertTrue("'$text' names $label", text.contains(label))
-            if (label != "AutoJs6") assertFalse("'$text' does not name AutoJs6", text.replace(label, "").contains("AutoJs6"))
+            if (label != "SystemHelper") assertFalse("'$text' does not name SystemHelper", text.replace(label, "").contains("SystemHelper"))
         }
     }
 

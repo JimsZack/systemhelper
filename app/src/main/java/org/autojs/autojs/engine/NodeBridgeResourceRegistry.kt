@@ -97,7 +97,7 @@ class NodeBridgeResourceRegistry(
             close = close,
         )
         require(active.putIfAbsent(id, record) == null) {
-            "AutoJs6 bridge resource already exists for execution $ownerExecutionId: $id"
+            "SystemHelper bridge resource already exists for execution $ownerExecutionId: $id"
         }
         createdCount.incrementAndGet()
         recordMaxActive(active.size)
@@ -108,7 +108,7 @@ class NodeBridgeResourceRegistry(
             if (active.remove(id, record)) {
                 leakCount.incrementAndGet()
                 closeRecord(record, reason, fromDestroy = true)
-                Log.w(TAG, "Closed AutoJs6 Node bridge resource registered after destroy: ${type.name} $id")
+                Log.w(TAG, "Closed SystemHelper Node bridge resource registered after destroy: ${type.name} $id")
             }
         }
         return NodeBridgeResourceHandle(this, id, type)
@@ -155,7 +155,7 @@ class NodeBridgeResourceRegistry(
         lastCleanupSummary = summary
         leakCount.addAndGet(records.size)
         if (records.isNotEmpty()) {
-            Log.w(TAG, "Closed leaked AutoJs6 Node bridge resources: ${summary.toJson()}")
+            Log.w(TAG, "Closed leaked SystemHelper Node bridge resources: ${summary.toJson()}")
         }
         return summary
     }
@@ -186,7 +186,7 @@ class NodeBridgeResourceRegistry(
             record.close(reason)
         }.onFailure { error ->
             closeErrorCount.incrementAndGet()
-            Log.w(TAG, "Failed to close AutoJs6 Node bridge resource ${record.id}: ${error.message}", error)
+            Log.w(TAG, "Failed to close SystemHelper Node bridge resource ${record.id}: ${error.message}", error)
         }
         closedCount.incrementAndGet()
         if (fromDestroy) {

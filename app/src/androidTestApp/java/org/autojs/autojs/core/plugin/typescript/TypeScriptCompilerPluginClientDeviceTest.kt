@@ -2740,11 +2740,11 @@ class TypeScriptCompilerPluginClientDeviceTest {
 
     private fun assertAccessibilityServiceOperational(description: String) {
         assertTrue(
-            "AutoJs6 accessibility service did not start for $description",
+            "SystemHelper accessibility service did not start for $description",
             AccessibilityService.waitForStarted(ACCESSIBILITY_TIMEOUT_MILLIS),
         )
         assertTrue(
-            "AutoJs6 accessibility service did not become operational for $description",
+            "SystemHelper accessibility service did not become operational for $description",
             AccessibilityService.waitForOperational(ACCESSIBILITY_TIMEOUT_MILLIS),
         )
     }
@@ -2758,7 +2758,7 @@ class TypeScriptCompilerPluginClientDeviceTest {
         ).orEmpty()
         val enabledServices = services.split(':').filter(String::isNotBlank)
         assertTrue(
-            "AutoJs6 accessibility service is not enabled for $description",
+            "SystemHelper accessibility service is not enabled for $description",
             AUTOJS_ACCESSIBILITY_SERVICE in enabledServices,
         )
         val servicesWithoutAutoJs = enabledServices
@@ -2771,7 +2771,7 @@ class TypeScriptCompilerPluginClientDeviceTest {
         var detached = false
         try {
             assertTrue(
-                "Could not refresh the AutoJs6 accessibility service for $description",
+                "Could not refresh the SystemHelper accessibility service for $description",
                 Settings.Secure.putString(
                     context.contentResolver,
                     Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES,
@@ -2796,7 +2796,7 @@ class TypeScriptCompilerPluginClientDeviceTest {
             automation.dropShellPermissionIdentity()
         }
         assertTrue(
-            "AutoJs6 accessibility service did not start for $description",
+            "SystemHelper accessibility service did not start for $description",
             AccessibilityService.waitForStarted(ACCESSIBILITY_TIMEOUT_MILLIS),
         )
     }

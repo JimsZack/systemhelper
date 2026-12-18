@@ -72,8 +72,8 @@ class NodeSensorsBridgeInstrumentationTest {
                   let result = null;
                   if (request.method === "getAvailableSensors") {
                     result = [
-                      { type: "accelerometer", name: "Fake Accelerometer", vendor: "AutoJs6", version: 1 },
-                      { type: "light", name: "Fake Light", vendor: "AutoJs6", version: 1 }
+                      { type: "accelerometer", name: "Fake Accelerometer", vendor: "SystemHelper", version: 1 },
+                      { type: "light", name: "Fake Light", vendor: "SystemHelper", version: 1 }
                     ];
                   } else if (request.method === "once") {
                     result = { type: request.args[0].type, timestamp: 11, accuracy: 3, values: [1, 2, 3] };

@@ -62,7 +62,7 @@ class NodeHostPluginIntegrationInstrumentationTest {
                 "nodejs";
                 (async () => {
                   const { showToast } = require("toast");
-                  await showToast("AutoJs6 Node host bridge smoke", { log: true, timeoutMs: 1000 });
+                  await showToast("SystemHelper Node host bridge smoke", { log: true, timeoutMs: 1000 });
                   console.log("host.integration.bridge=PASS");
                 })().catch((error) => {
                   console.error(error && (error.stack || error.message) || error);

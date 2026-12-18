@@ -104,8 +104,8 @@ object CompanionUnattended {
 
     /**
      * The inbox `content write` writes to through the provider (P6.1: the shell of Android 11 cannot reach
-     * `Android/data`), in the private storage of AutoJs6.
-     * zh-CN: `content write` 经 provider 写入的 inbox (P6.1: Android 11 的 shell 无法访问 `Android/data`), 位于 AutoJs6 的私有存储中.
+     * `Android/data`), in the private storage of SystemHelper.
+     * zh-CN: `content write` 经 provider 写入的 inbox (P6.1: Android 11 的 shell 无法访问 `Android/data`), 位于 SystemHelper 的私有存储中.
      */
     @JvmStatic
     fun privateInbox(context: Context): File = File(context.noBackupFilesDir, CompanionUnattendedContract.INBOX)
@@ -195,8 +195,8 @@ object CompanionUnattended {
                 "versionCode" to BuildConfig.VERSION_CODE,
                 "sdk" to Build.VERSION.SDK_INT,
             ),
-            // Ready only when AutoJs6 created it: on Android 11 and later a directory adb made first stays out of reach
-            // of the app (P6.1), so a client calls info before it pushes. zh-CN: 只有由 AutoJs6 创建时才可用: Android 11 起
+            // Ready only when SystemHelper created it: on Android 11 and later a directory adb made first stays out of reach
+            // of the app (P6.1), so a client calls info before it pushes. zh-CN: 只有由 SystemHelper 创建时才可用: Android 11 起
             // adb 先建的目录应用无法访问 (P6.1), 因此客户端先调用 info 再推送.
             "inbox" to inbox?.absolutePath,
             "inboxReady" to (inbox?.isDirectory == true),
@@ -455,8 +455,8 @@ object CompanionUnattended {
         val id = arg ?: store.latest()?.id ?: return CompanionUnattendedContract.rejected(Rejection(Code.NO_TASK, "no task yet"))
         val live = running?.takeIf { it.id == id }
         if (live != null && wait > 0) {
-            // Long polling: the call holds the provider, which keeps AutoJs6 in the foreground meanwhile.
-            // zh-CN: 长轮询: 调用期间 provider 被持有, AutoJs6 因此保持前台优先级.
+            // Long polling: the call holds the provider, which keeps SystemHelper in the foreground meanwhile.
+            // zh-CN: 长轮询: 调用期间 provider 被持有, SystemHelper 因此保持前台优先级.
             runBlocking { withTimeoutOrNull(wait) { live.job.join() } }
         }
         val record = store.load(id) ?: return CompanionUnattendedContract.rejected(Rejection(Code.NO_TASK, "no task of that id"))

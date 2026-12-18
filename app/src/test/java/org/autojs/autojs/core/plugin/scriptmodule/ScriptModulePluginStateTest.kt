@@ -49,8 +49,8 @@ class ScriptModulePluginStateTest {
     fun knownModulesMatchTheCatalogAndTheAssetsHaveNoneOfTheFiles() {
         val names = release.libraries.flatMap { library -> library.modules.keys.map { it to library.id } }.toMap()
         assertEquals(names, ScriptModulePluginState.KNOWN_MODULES)
-        // Neither AutoJs6 nor the packaged apps (inrt) carry them; the plugin is their only source (appendix C Q181).
-        // zh-CN: AutoJs6 与打包应用 (inrt) 都不再带这些文件, 插件是唯一来源 (附录 C Q181).
+        // Neither SystemHelper nor the packaged apps (inrt) carry them; the plugin is their only source (appendix C Q181).
+        // zh-CN: SystemHelper 与打包应用 (inrt) 都不再带这些文件, 插件是唯一来源 (附录 C Q181).
         val roots = listOf(ASSETS, "src/main/assets-app/modules", "src/main/assets-inrt/modules")
         release.libraries.flatMap { it.files }.forEach { file ->
             roots.forEach { root -> assertFalse("$root/$file", File(root, file.removeSuffix("/")).exists()) }

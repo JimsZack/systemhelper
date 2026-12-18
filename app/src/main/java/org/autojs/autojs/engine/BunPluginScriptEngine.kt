@@ -541,7 +541,7 @@ class BunPluginScriptEngine internal constructor(
     private fun requireSupportedMode(mode: Int) {
         val unsupported = mode and JavaScriptSource.EXECUTION_MODE_BUN.inv()
         require(unsupported == JavaScriptSource.EXECUTION_MODE_NORMAL) {
-            "Bun Runtime does not support AutoJs6 execution-mode flags: 0x${unsupported.toString(16)}"
+            "Bun Runtime does not support SystemHelper execution-mode flags: 0x${unsupported.toString(16)}"
         }
     }
 

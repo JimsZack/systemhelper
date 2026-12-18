@@ -138,10 +138,10 @@ object PluginAbiChooserDialog {
     )
 
     /**
-     * Downloads and installs [asset] through the usual checks before a download (a higher AutoJs6 version, page alignment),
+     * Downloads and installs [asset] through the usual checks before a download (a higher SystemHelper version, page alignment),
      * judged by the chosen package: the selector has already ruled out the ABIs that cannot run, and the release is never a
      * matched lower version ([PluginAbiChoicePolicy.targetRelease]).
-     * zh-CN: 经下载前的常规检查 (更高的 AutoJs6 版本, 页对齐) 下载安装 [asset], 按所选安装包判断: 选择器已排除不能运行的 ABI,
+     * zh-CN: 经下载前的常规检查 (更高的 SystemHelper 版本, 页对齐) 下载安装 [asset], 按所选安装包判断: 选择器已排除不能运行的 ABI,
      * 且该版本不会是需先卸载的较低配套版本 ([PluginAbiChoicePolicy.targetRelease]).
      */
     private fun install(context: Context, item: PluginCenterItem, asset: PluginIndexReleaseAsset) {

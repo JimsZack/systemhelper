@@ -499,7 +499,7 @@ object NodeBridgeProviderRegistry {
             "mediaStoreCapabilitiesSchema" to NodeMediaStore.CAPABILITIES_SCHEMA,
             "mediaStoreItemSchema" to NodeMediaStore.ITEM_SCHEMA,
             "mediaStoreQueryPolicy" to "audio/images/video (downloads on Android 10+) with structured JSON filters, whitelisted columns, sort and limit/offset; no raw SQL; Android 10+ returns granted media permissions or app-owned items",
-            "mediaStoreMutatePolicy" to "insert copies a script-readable file into a pending MediaStore item; update/delete apply to items AutoJs6 created on Android 10+ (WRITE_EXTERNAL_STORAGE below); no system consent flow is bridged",
+            "mediaStoreMutatePolicy" to "insert copies a script-readable file into a pending MediaStore item; update/delete apply to items SystemHelper created on Android 10+ (WRITE_EXTERNAL_STORAGE below); no system consent flow is bridged",
             "audioStatusSchema" to "autojs6-node-media-audio-stream-v1",
             "mediainfoSchema" to "autojs6-node-mediainfo-snapshot-v1",
             "mediainfoPluginSchemas" to MediainfoSnapshotSchemas.VALUES.joinToString(","),

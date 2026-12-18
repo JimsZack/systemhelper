@@ -23,7 +23,7 @@ object CompanionUnattendedContract {
 
     const val VERSION = 1
 
-    /** The authority is the package name of AutoJs6 with this suffix. zh-CN: 授权名为 AutoJs6 包名加此后缀. */
+    /** The authority is the package name of SystemHelper with this suffix. zh-CN: 授权名为 SystemHelper 包名加此后缀. */
     const val AUTHORITY_SUFFIX = ".companion"
 
     /** The key of the answer in the returned bundle (T26). zh-CN: 返回 Bundle 中应答所在的键 (T26). */

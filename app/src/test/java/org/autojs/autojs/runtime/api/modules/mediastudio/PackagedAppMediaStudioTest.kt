@@ -20,12 +20,12 @@ import java.lang.reflect.InvocationTargetException
  * The `video` / `audio` members of a packaged app (P6.26, Q221): `version`, `tasks` and the processing methods, which need
  * the 3-Slate Studio plugin, throw `MediaStudioError` with `PACKAGED_APP_UNAVAILABLE` and the text of P6.10 whatever the
  * arguments, and their `Async` forms return a Promise rejected with it; `isAvailable()` answers `false` and `cancelAll()` 0,
- * after the argument checks of AutoJs6 (compared in the app flavor, `PackagedAppMediaStudioParityTest`). `record` needs no
- * plugin and is the one of AutoJs6 (device tests cover it).
+ * after the argument checks of SystemHelper (compared in the app flavor, `PackagedAppMediaStudioParityTest`). `record` needs no
+ * plugin and is the one of SystemHelper (device tests cover it).
  *
  * zh-CN: 打包应用中的 `video` / `audio` 成员 (P6.26, Q221): 需要 3-Slate Studio 插件的 `version`, `tasks` 与加工方法不论参数如何都抛出带
  * `PACKAGED_APP_UNAVAILABLE` 与 P6.10 文字的 `MediaStudioError`, 其 `Async` 形态返回以它拒绝的 Promise; `isAvailable()` 答 `false`,
- * `cancelAll()` 答 0, 参数检查与 AutoJs6 相同 (在 app 风味中对照, `PackagedAppMediaStudioParityTest`). `record` 不需要插件, 与 AutoJs6 相同
+ * `cancelAll()` 答 0, 参数检查与 SystemHelper 相同 (在 app 风味中对照, `PackagedAppMediaStudioParityTest`). `record` 不需要插件, 与 SystemHelper 相同
  * (由设备测试覆盖).
  */
 class PackagedAppMediaStudioTest {
@@ -131,7 +131,7 @@ class PackagedAppMediaStudioTest {
     /** The text of P6.10, without an Android context: the default English; the code survives the way to the script. */
     @Test
     fun theMessageIsTheTextOfP610() {
-        assertEquals("video.trim: only available in AutoJs6, not in packaged applications.", PackagedAppUnavailable.message("video.trim") { null })
+        assertEquals("video.trim: only available in SystemHelper, not in packaged applications.", PackagedAppUnavailable.message("video.trim") { null })
         val failure = PackagedAppMediaStudio.failure("audio.mix")
         assertEquals(PackagedAppUnavailable.CODE, failure.code)
         assertEquals(PackagedAppUnavailable.message("audio.mix"), failure.error.message)

@@ -108,7 +108,7 @@ internal object NodePinyinBridge {
             NodeBridgeResponse.failure(
                 request.id,
                 NodeBridgeError.invalidRequest(
-                    message = error.message ?: "AutoJs6 Pinyin request is invalid.",
+                    message = error.message ?: "SystemHelper Pinyin request is invalid.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -117,7 +117,7 @@ internal object NodePinyinBridge {
             NodeBridgeResponse.failure(
                 request.id,
                 NodeBridgeError.providerFailed(
-                    message = error.message ?: "AutoJs6 Pinyin provider failed.",
+                    message = error.message ?: "SystemHelper Pinyin provider failed.",
                     module = request.module,
                     method = request.method,
                     code = NodeRuntimeErrorCodes.BRIDGE_PROVIDER_FAILED,

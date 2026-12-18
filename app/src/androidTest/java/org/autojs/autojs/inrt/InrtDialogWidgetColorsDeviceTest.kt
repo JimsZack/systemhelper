@@ -37,11 +37,11 @@ import java.util.concurrent.atomic.AtomicReference
 import kotlin.math.abs
 
 /**
- * The dialog controls without a color follow the theme color of a packaged app as they do in AutoJs6
+ * The dialog controls without a color follow the theme color of a packaged app as they do in SystemHelper
  * (docs/multi-column/ROADMAP.md P13), on the theme of its splash page and on that of its other pages. The app flavor
  * checks the rest of the rule in DialogWidgetColorsDeviceTest.
  *
- * zh-CN: 打包应用中没有指定颜色的对话框控件与 AutoJs6 一样跟随主题色 (docs/multi-column/ROADMAP.md P13), 在启动页与其他页面的主题上核对.
+ * zh-CN: 打包应用中没有指定颜色的对话框控件与 SystemHelper 一样跟随主题色 (docs/multi-column/ROADMAP.md P13), 在启动页与其他页面的主题上核对.
  * 规则的其余部分由 app 风味的 DialogWidgetColorsDeviceTest 核对.
  */
 @RunWith(AndroidJUnit4::class)

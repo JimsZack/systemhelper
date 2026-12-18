@@ -42,13 +42,13 @@ import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 
 /**
- * Host side of the accessibility companion contract. Whenever the AutoJs6 accessibility service
+ * Host side of the accessibility companion contract. Whenever the SystemHelper accessibility service
  * binds or unbinds, official companion plugins are discovered through their `org.autojs.plugin.INFO`
  * service (category [Contract.INFO_CATEGORY]); those that publish the `follow-host` policy are
  * attached to or detached from the enabled accessibility services with the same root, secure
  * settings and Shizuku strategies the host uses for itself, and every companion receives
  * [Contract.ACTION_HOST_SERVICE_STATE_CHANGED] so that it can re-check on its own.
- * zh-CN: 无障碍伴生契约的宿主侧. AutoJs6 无障碍服务绑定或解绑时, 通过 `org.autojs.plugin.INFO` 服务
+ * zh-CN: 无障碍伴生契约的宿主侧. SystemHelper 无障碍服务绑定或解绑时, 通过 `org.autojs.plugin.INFO` 服务
  * (类别 [Contract.INFO_CATEGORY]) 发现官方伴生插件; 发布 `follow-host` 策略的伴生服务使用宿主自身的
  * root, 安全设置与 Shizuku 策略附加到或从已启用无障碍服务中分离, 并向每个伴生插件广播
  * [Contract.ACTION_HOST_SERVICE_STATE_CHANGED] 以便其自行复查.

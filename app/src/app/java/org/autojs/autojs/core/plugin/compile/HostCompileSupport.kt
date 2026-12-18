@@ -30,11 +30,11 @@ import java.io.IOException
 import java.net.URI
 
 /**
- * The compilation support of AutoJs6 (docs/inrt-slim/ROADMAP.md S2, P6.13, D39): the TypeScript compiler plugin client with its
+ * The compilation support of SystemHelper (docs/inrt-slim/ROADMAP.md S2, P6.13, D39): the TypeScript compiler plugin client with its
  * start-up prewarm, source maps and diagnostics, the DEX compiler provider of `runtime.loadJar`, and the R8 compiler plugin
  * routes. Registered at start-up by `FlavorRegistrations`; packaged applications keep [CompileSupport.PACKAGED_APP].
  *
- * zh-CN: AutoJs6 的编译支持 (docs/inrt-slim/ROADMAP.md S2, P6.13, D39): TypeScript 编译插件客户端及其启动预热, 源映射与诊断,
+ * zh-CN: SystemHelper 的编译支持 (docs/inrt-slim/ROADMAP.md S2, P6.13, D39): TypeScript 编译插件客户端及其启动预热, 源映射与诊断,
  * `runtime.loadJar` 的 DEX 编译器 provider, 以及 R8 编译插件路线. 由 `FlavorRegistrations` 在启动时注册; 打包应用保持
  * [CompileSupport.PACKAGED_APP].
  *

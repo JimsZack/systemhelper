@@ -122,14 +122,14 @@ class PdfOutputFile(val target: File) {
         if (target.isDirectory) throw PdfErrorMapper.failure(PdfErrorCodes.INVALID_ARGUMENT, "the output '${target.path}' is a directory")
         val parent = target.absoluteFile.parentFile
         if (parent != null && !parent.isDirectory && !parent.mkdirs() && !parent.isDirectory) {
-            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "AutoJs6 cannot create the folder '${parent.path}'; check its storage access")
+            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "SystemHelper cannot create the folder '${parent.path}'; check its storage access")
         }
         return try {
             ParcelFileDescriptor.open(part, ParcelFileDescriptor.MODE_WRITE_ONLY or ParcelFileDescriptor.MODE_CREATE or ParcelFileDescriptor.MODE_TRUNCATE)
         } catch (e: FileNotFoundException) {
-            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "AutoJs6 cannot write '${target.path}'; check its storage access (${e.message.orEmpty()})", e)
+            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "SystemHelper cannot write '${target.path}'; check its storage access (${e.message.orEmpty()})", e)
         } catch (e: SecurityException) {
-            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "AutoJs6 cannot write '${target.path}'; check its storage access (${e.message.orEmpty()})", e)
+            throw PdfErrorMapper.failure(PdfErrorCodes.IO_ERROR, "SystemHelper cannot write '${target.path}'; check its storage access (${e.message.orEmpty()})", e)
         }
     }
 

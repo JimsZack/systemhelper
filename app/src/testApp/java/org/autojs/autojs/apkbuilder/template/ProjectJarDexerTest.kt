@@ -156,7 +156,7 @@ class ProjectJarDexerTest {
 
         val qrCode = Class.forName("com.google.zxing.BarcodeFormat", true, javaClass.classLoader).getField("QR_CODE").get(null)
         val encode = writer.getMethod("encode", String::class.java, qrCode.javaClass, Int::class.javaPrimitiveType, Int::class.javaPrimitiveType)
-        val matrix = encode.invoke(writer.getDeclaredConstructor().newInstance(), "AutoJs6", qrCode, 240, 240)
+        val matrix = encode.invoke(writer.getDeclaredConstructor().newInstance(), "SystemHelper", qrCode, 240, 240)
         assertEquals(240, matrix.javaClass.getMethod("getWidth").invoke(matrix))
         println("ZXing core jar converted for a packaged app: ${jar.name} (${jar.length()} bytes) -> ${converted.length()} bytes")
     }

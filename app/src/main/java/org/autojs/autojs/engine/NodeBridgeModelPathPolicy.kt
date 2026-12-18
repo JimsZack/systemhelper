@@ -32,17 +32,17 @@ internal class NodeBridgeModelPathPolicy(
         if (file.isInside(workingRoot)) return Resolved(file, Location.WORKING_DIRECTORY)
         val root = sharedRoot
         if (root == null || !file.isInside(root)) {
-            throw SecurityException("AutoJs6 $label path is outside the working directory: $rawPath (shared storage is readable only with files.shared_read)")
+            throw SecurityException("SystemHelper $label path is outside the working directory: $rawPath (shared storage is readable only with files.shared_read)")
         }
         if (isHiddenInShared(file)) {
-            throw SecurityException("AutoJs6 $label cannot read $rawPath: Android/data and Android/obb are never readable")
+            throw SecurityException("SystemHelper $label cannot read $rawPath: Android/data and Android/obb are never readable")
         }
         val declared = permissions.map(NodeBridgePermissionManifest::normalizeCapability)
         if (NodeBridgePermissionManifest.FILES_SHARED_READ !in declared) {
-            throw SecurityException("AutoJs6 $label reads shared storage only when the request declares files.shared_read: $rawPath")
+            throw SecurityException("SystemHelper $label reads shared storage only when the request declares files.shared_read: $rawPath")
         }
         if (!hasStorageAccess()) {
-            throw SecurityException("AutoJs6 has no all-files access permission; grant it in AutoJs6 settings before reading shared storage: $rawPath")
+            throw SecurityException("SystemHelper has no all-files access permission; grant it in SystemHelper settings before reading shared storage: $rawPath")
         }
         return Resolved(file, Location.SHARED_STORAGE)
     }
@@ -51,7 +51,7 @@ internal class NodeBridgeModelPathPolicy(
     fun resolveWrite(rawPath: String, label: String): Resolved {
         val file = canonicalize(fileOf(rawPath))
         if (!file.isInside(workingRoot)) {
-            throw SecurityException("AutoJs6 $label can only write inside the working directory: $rawPath")
+            throw SecurityException("SystemHelper $label can only write inside the working directory: $rawPath")
         }
         return Resolved(file, Location.WORKING_DIRECTORY)
     }
@@ -86,7 +86,7 @@ internal class NodeBridgeModelPathPolicy(
         val base = try {
             (existing ?: return file.absoluteFile).canonicalFile
         } catch (error: IOException) {
-            throw SecurityException("AutoJs6 cannot resolve ${file.path}: ${error.message}")
+            throw SecurityException("SystemHelper cannot resolve ${file.path}: ${error.message}")
         }
         return tail.fold(base) { parent, name -> File(parent, name) }
     }

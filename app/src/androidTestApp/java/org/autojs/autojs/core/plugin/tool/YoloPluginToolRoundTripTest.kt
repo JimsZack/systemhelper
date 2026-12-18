@@ -33,11 +33,11 @@ import java.util.concurrent.atomic.AtomicReference
 /**
  * The YOLO pilot of the plugin tool contract (MCP Server roadmap P12): the real YOLO NCNN plugin declares `yolo_detect`
  * with a model directory parameter (D49). The test needs the YOLO11n export pushed to `<shared storage>/Scripts/models/
- * yolo11n` (model.json, model.ncnn.param, model.ncnn.bin, bus.jpg) and AutoJs6 storage access; it is skipped otherwise,
+ * yolo11n` (model.json, model.ncnn.param, model.ncnn.bin, bus.jpg) and SystemHelper storage access; it is skipped otherwise,
  * since no model ships with the plugin.
  *
  * zh-CN: 插件工具契约的 YOLO 试点: 真实 YOLO NCNN 插件以目录参数声明 `yolo_detect`. 需预先把 YOLO11n 导出目录推到共享存储的
- * `Scripts/models/yolo11n` 并让 AutoJs6 有存储权限, 否则跳过 (插件不带模型).
+ * `Scripts/models/yolo11n` 并让 SystemHelper 有存储权限, 否则跳过 (插件不带模型).
  */
 class YoloPluginToolRoundTripTest {
 

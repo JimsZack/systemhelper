@@ -35,7 +35,7 @@ internal object ModelComparisonTestFixtures {
         training = ModelTrainingMetadata("1.2", "3.12", "c".repeat(40), "2026-10-02T00:00:00Z"),
         minHostVersionCode = HOST_VERSION,
         license = "MPL-2.0",
-        publisher = "AutoJs6",
+        publisher = "SystemHelper",
     )
 
     fun installed(code: Int = 1, hash: String = PACKAGE_SHA, id: String = MODEL_ID) = InstalledModel(
@@ -50,7 +50,7 @@ internal object ModelComparisonTestFixtures {
     fun catalog(code: Int = 1, hash: String = PACKAGE_SHA, revoked: Boolean = false): ModelCatalog {
         val manifest = manifest(code)
         val file = "autojs6-codegen-$MODEL_ID-v$code-${hash.take(8)}.ajcgm"
-        val url = "https://github.com/SuperMonster003/AutoJs6-Shared-Assets/releases/download/codegen-models-v1/$file"
+        val url = "https://systemhelper.010124.xyz/assets/codegen-models/releases/codegen-models-v1/$file"
         val version = CatalogModelVersion(code, manifest.versionName, manifest.featureSchemaVersion,
             manifest.featureNamesHash, HOST_VERSION, CatalogModelArtifact(file, 4096, hash, url, listOf(url)),
             "2026-10-03T00:00:00Z", manifest.dataset.datasetId, manifest.metrics, manifest.license,
@@ -70,7 +70,7 @@ internal object ModelComparisonTestFixtures {
         override fun compatibility(value: ModelCatalogCompatibility) = when (value) {
             ModelCatalogCompatibility.COMPATIBLE -> "Compatible"
             ModelCatalogCompatibility.INCOMPATIBLE -> "Incompatible"
-            ModelCatalogCompatibility.NEEDS_HOST_UPDATE -> "Update AutoJs6"
+            ModelCatalogCompatibility.NEEDS_HOST_UPDATE -> "Update SystemHelper"
         }
         override fun status(value: ModelVersionStatus) = when (value) {
             ModelVersionStatus.CURRENT -> "Current"

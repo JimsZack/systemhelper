@@ -27,19 +27,19 @@ import java.security.MessageDigest
 /**
  * What the export reads from this device (ROADMAP P2.1 - P2.3, T18): the installed packages as
  * [CompanionPluginCollector.Installed] facts, the rows of the permission wizard and the accessibility service (D14),
- * the AutoJs6 package, the device and the working directory. Every call may block (package manager, files, a shell
+ * the SystemHelper package, the device and the working directory. Every call may block (package manager, files, a shell
  * for Root); call them off the main thread. Device scripts call them as well (`tools/companion/device/`).
  *
  * zh-CN: 导出从本机读取的内容 (ROADMAP P2.1 - P2.3, T18): 已安装的包 ([CompanionPluginCollector.Installed] 事实), 权限向导的各行与无障碍服务
- * (D14), AutoJs6 安装包, 设备与工作目录. 每个调用都可能阻塞 (包管理器, 文件, Root 检查的 shell), 须在主线程之外调用. 设备脚本同样调用它们
+ * (D14), SystemHelper 安装包, 设备与工作目录. 每个调用都可能阻塞 (包管理器, 文件, Root 检查的 shell), 须在主线程之外调用. 设备脚本同样调用它们
  * (`tools/companion/device/`).
  */
 object CompanionExportSources {
 
     /**
-     * The AutoJs6 package (T18): its base APK, whether it is installed with split APKs (then it cannot be carried), the
+     * The SystemHelper package (T18): its base APK, whether it is installed with split APKs (then it cannot be carried), the
      * ABIs it packages and its signers.
-     * zh-CN: AutoJs6 安装包 (T18): 基础 APK, 是否以分包安装 (此时不能携带), 所含 ABI 与签名摘要.
+     * zh-CN: SystemHelper 安装包 (T18): 基础 APK, 是否以分包安装 (此时不能携带), 所含 ABI 与签名摘要.
      */
     data class HostApk(
         val packageName: String,
@@ -57,9 +57,9 @@ object CompanionExportSources {
     /**
      * The installed official plugins the export offers (P2.1): every installed package that is a plugin
      * ([CompanionPluginCollector.isPlugin]: a plugin service, the catalog of the install wizard, or the official prefix),
-     * with its signers, version, base APK, splits, ABIs, minSdk and the minimum AutoJs6 version known to Plugin Center.
+     * with its signers, version, base APK, splits, ABIs, minSdk and the minimum SystemHelper version known to Plugin Center.
      * zh-CN: 导出提供的已安装官方插件 (P2.1): 每个属于插件的已安装包 (插件服务, 插件安装向导的目录, 或官方前缀), 以及其签名, 版本, 基础 APK,
-     * 分包, ABI, minSdk 与插件中心已知的最低 AutoJs6 版本.
+     * 分包, ABI, minSdk 与插件中心已知的最低 SystemHelper 版本.
      */
     @JvmStatic
     fun installedPlugins(context: Context): CompanionPluginCollector.Result {
@@ -120,7 +120,7 @@ object CompanionExportSources {
     private fun sha256(bytes: ByteArray): String =
         MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it.toInt() and 0xFF) }
 
-    /** The AutoJs6 package of this device (T18). zh-CN: 本机的 AutoJs6 安装包 (T18). */
+    /** The SystemHelper package of this device (T18). zh-CN: 本机的 SystemHelper 安装包 (T18). */
     @JvmStatic
     @Suppress("DEPRECATION")
     fun hostApk(context: Context): HostApk {
@@ -155,9 +155,9 @@ object CompanionExportSources {
     }
 
     /**
-     * Whether the accessibility service of AutoJs6 is enabled in the system settings (the switch of the drawer shows it
+     * Whether the accessibility service of SystemHelper is enabled in the system settings (the switch of the drawer shows it
      * running, which is the same unless the service is enabled but not bound).
-     * zh-CN: 系统设置中是否已启用 AutoJs6 的无障碍服务 (抽屉开关显示运行状态, 除服务已启用但未绑定的情况外两者相同).
+     * zh-CN: 系统设置中是否已启用 SystemHelper 的无障碍服务 (抽屉开关显示运行状态, 除服务已启用但未绑定的情况外两者相同).
      */
     @JvmStatic
     fun accessibilityEnabled(context: Context): Boolean = runCatching { AccessibilityTool(context.applicationContext).hasService() }.getOrDefault(false)

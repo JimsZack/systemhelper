@@ -51,12 +51,12 @@ interface CompanionPackExportHost {
 }
 
 /**
- * Runs the export wizard of a companion pack over "Manage AutoJs6 settings" (T21): a fragment without a view, added to
+ * Runs the export wizard of a companion pack over "Manage SystemHelper settings" (T21): a fragment without a view, added to
  * the activity by [start], that keeps the wizard state with its instance state and resumes the wizard after the page
  * is recreated, holds the facts in a view model across a rotation, and removes itself when the wizard ends. A page
  * that finishes while the pack is written deletes the incomplete document (R5).
  *
- * zh-CN: 在 "管理 AutoJs6 设置" 页面之上运行伴生包导出向导 (T21): 由 [start] 添加到活动的无视图 fragment, 把向导状态随实例状态保存, 页面重建后恢复向导,
+ * zh-CN: 在 "管理 SystemHelper 设置" 页面之上运行伴生包导出向导 (T21): 由 [start] 添加到活动的无视图 fragment, 把向导状态随实例状态保存, 页面重建后恢复向导,
  * 用 view model 在旋转屏幕时保留事实, 向导结束时移除自身. 写出期间页面结束时删除不完整的文档 (R5).
  */
 class CompanionPackExportFragment : Fragment(), CompanionPackExportHost {

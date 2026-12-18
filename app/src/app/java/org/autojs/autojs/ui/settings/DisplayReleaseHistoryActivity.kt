@@ -100,12 +100,10 @@ class DisplayReleaseHistoryActivity : BaseActivity() {
             }
             val language = getPrefLanguageOrNull() ?: Language.EN
             val languageTag = language.getLocalCompatibleLanguageTag()
-            val urlSuffix = "app/src/main/assets-app/doc/CHANGELOG-$languageTag.md"
-            val githubOwner = getString(R.string.github_repository_owner)
-            val githubRepo = getString(R.string.github_repository_name)
-            val githubBranch = getString(R.string.github_repository_branch)
-            val urlRaw = "https://raw.githubusercontent.com/$githubOwner/$githubRepo/$githubBranch/$urlSuffix"
-            val urlBlob = "https://github.com/$githubOwner/$githubRepo/blob/$githubBranch/$urlSuffix"
+            val changelogBaseUrl = getString(R.string.systemhelper_changelog_url).trimEnd('/')
+            val changelogUrl = "$changelogBaseUrl/CHANGELOG-$languageTag.md"
+            val urlRaw = changelogUrl
+            val urlBlob = changelogUrl
 
             val localItems = withContext(Dispatchers.IO) {
                 ReleaseHistoryRepository.readBestLocalSample(
@@ -151,8 +149,8 @@ class DisplayReleaseHistoryActivity : BaseActivity() {
         }
 
         // Plugin mode: "Release history" with the plugin name below, as the usage instruction page (T54);
-        // the release history of AutoJs6 itself keeps its title.
-        // zh-CN: 插件模式: 标题 "发行历史", 子标题为插件名, 与使用说明页一致 (T54); AutoJs6 自己的发行历史标题不变.
+        // the release history of SystemHelper itself keeps its title.
+        // zh-CN: 插件模式: 标题 "发行历史", 子标题为插件名, 与使用说明页一致 (T54); SystemHelper 自己的发行历史标题不变.
         intent.getStringExtra(EXTRA_PLUGIN_TITLE)?.takeIf(String::isNotBlank)?.let { mToolbar.subtitle = it }
         setToolbarAsBack(getString(R.string.text_release_history))
     }

@@ -68,7 +68,7 @@ internal class AndroidTtsCommandScheduler private constructor(
         return synchronized(lock) {
             check(!closed.get()) { "TTS command scheduler is closed" }
             handler ?: HandlerThread(
-                "AutoJs6-TTS-${nextThreadId.incrementAndGet()}",
+                "SystemHelper-TTS-${nextThreadId.incrementAndGet()}",
             ).also { thread ->
                 thread.start()
                 ownedThread = thread

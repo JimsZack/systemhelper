@@ -197,7 +197,7 @@ class PrivilegedBackupUiDeviceTest {
     @Test
     fun deletingAChangedBackupRequiresFreshConfirmationAndDoesNotDeleteTheOriginal() {
         val source = createVersions("delete.txt", "old version\n", "current version\n")
-        remoteWrite(entries(source).single().backupPath, "backup changed outside AutoJs6\n")
+        remoteWrite(entries(source).single().backupPath, "backup changed outside SystemHelper\n")
         val entry = entries(source).single()
         assertEquals("changed", entry.status)
         openManager(source)

@@ -32,7 +32,7 @@ import java.util.TimeZone
  *   Studio Q33 (A)).
  * - `maxDuration` is in milliseconds, 0 (default) for no limit up to the kernel's 24 hours.
  * - Explicit outputs end with `.mp4` (screen) or `.m4a` / `.wav` (audio, `format` follows the extension when omitted); the
- *   default goes to `Movies/AutoJs6/screen-<yyyyMMdd-HHmmss>.mp4` or `Music/AutoJs6/audio-<yyyyMMdd-HHmmss>.<ext>`.
+ *   default goes to `Movies/SystemHelper/screen-<yyyyMMdd-HHmmss>.mp4` or `Music/SystemHelper/audio-<yyyyMMdd-HHmmss>.<ext>`.
  *
  * zh-CN: `video.record` / `audio.record` 的选项, 默认路径, 结果与错误 (3-Slate Studio 路线图 P1.3, 附录 B; 默认值见 Q1): 脚本层转换后的选项树
  * (数字为 Double, 对象为 map) 变为 core/record 内核的选项, 内核的值变为交给脚本的普通 map, 内核失败变为 [MediaStudioPluginException]. 纯 Kotlin,
@@ -43,8 +43,8 @@ import java.util.TimeZone
  *   ([RecordingOptions.defaultTrack]).
  * - 宽高须同时给出; 默认为按 H.264 编码器能力对齐的截图尺寸 ([RecordingVideoSizes], 3-Slate Studio Q33 (A)).
  * - `maxDuration` 以毫秒计, 0 (默认) 表示不限, 上限为内核的 24 小时.
- * - 显式输出以 `.mp4` (录屏) 或 `.m4a` / `.wav` (录音, 省略 `format` 时随扩展名) 结尾; 默认输出到 `Movies/AutoJs6/screen-<yyyyMMdd-HHmmss>.mp4`
- *   或 `Music/AutoJs6/audio-<yyyyMMdd-HHmmss>.<ext>`.
+ * - 显式输出以 `.mp4` (录屏) 或 `.m4a` / `.wav` (录音, 省略 `format` 时随扩展名) 结尾; 默认输出到 `Movies/SystemHelper/screen-<yyyyMMdd-HHmmss>.mp4`
+ *   或 `Music/SystemHelper/audio-<yyyyMMdd-HHmmss>.<ext>`.
  */
 object MediaStudioRecordingOptions {
 

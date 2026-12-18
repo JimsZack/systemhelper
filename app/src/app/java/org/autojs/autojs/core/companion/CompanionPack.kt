@@ -6,13 +6,13 @@ import java.util.Locale
 
 /**
  * The layout of a companion pack, format v1 (docs/companion/pack-format-v1.md, ROADMAP T1 / T3): a zip (without zip64)
- * of [MANIFEST], the embedded settings archive [SETTINGS], the AutoJs6 package `host/<file>.apk`, plugin packages
+ * of [MANIFEST], the embedded settings archive [SETTINGS], the SystemHelper package `host/<file>.apk`, plugin packages
  * `plugins/<packageName>/<file>.apk` and files `files/<path>`, in this order ([EntryKind]). Entry names are accepted
  * only in these five shapes ([kindOf]); names with `..`, `.`, empty segments, a leading `/`, a backslash, characters
  * that FAT file systems refuse or a trailing `/` (directory entries) are refused. Pure JVM (ROADMAP R9).
  *
  * zh-CN: 伴生包格式 v1 的结构 (docs/companion/pack-format-v1.md, ROADMAP T1 / T3): 不用 zip64 的 zip, 依次为 [MANIFEST],
- * 内嵌设置归档 [SETTINGS], AutoJs6 安装包 `host/<文件名>.apk`, 插件安装包 `plugins/<包名>/<文件名>.apk` 与文件 `files/<路径>`
+ * 内嵌设置归档 [SETTINGS], SystemHelper 安装包 `host/<文件名>.apk`, 插件安装包 `plugins/<包名>/<文件名>.apk` 与文件 `files/<路径>`
  * ([EntryKind]). 条目名只接受这五种形状 ([kindOf]); 含 `..`, `.`, 空段, 以 `/` 开头, 含反斜杠或 FAT 文件系统不接受的字符,
  * 以及以 `/` 结尾 (目录条目) 的名称一律拒绝. 纯 JVM (ROADMAP R9).
  */
@@ -155,7 +155,7 @@ object CompanionPack {
         else -> null
     }
 
-    /** The entry of the AutoJs6 package [fileName]: `host/<fileName>`. */
+    /** The entry of the SystemHelper package [fileName]: `host/<fileName>`. */
     @JvmStatic
     fun hostApkEntry(fileName: String): String {
         require(isApkFileName(fileName)) { "Invalid package file name \"$fileName\"" }

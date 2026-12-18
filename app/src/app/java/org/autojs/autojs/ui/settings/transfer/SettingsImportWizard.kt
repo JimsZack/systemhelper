@@ -125,10 +125,10 @@ class SettingsImportWizard(host: SettingsWizardHost) : SettingsWizard(host) {
 
         /**
          * The settings import wizard of the setup wizards ([SetupWizards], docs/settings/ROADMAP.md P11.1): a page that
-         * tells what it is for, where "Choose file" opens the page "Manage AutoJs6 settings" with this wizard
+         * tells what it is for, where "Choose file" opens the page "Manage SystemHelper settings" with this wizard
          * ([SettingsTransferActivity.WIZARD_IMPORT]) and "Skip" ends it. [onFinished] runs once that page is closed, or
          * once the first page is dismissed otherwise, so that the next setup wizard waits for the import.
-         * zh-CN: 设置向导 ([SetupWizards], ROADMAP P11.1) 中的设置导入向导: 首页说明用途, "选择文件" 打开 "管理 AutoJs6 设置" 页面并进入
+         * zh-CN: 设置向导 ([SetupWizards], ROADMAP P11.1) 中的设置导入向导: 首页说明用途, "选择文件" 打开 "管理 SystemHelper 设置" 页面并进入
          * 本向导 ([SettingsTransferActivity.WIZARD_IMPORT]), "跳过" 结束. 该页面关闭后, 或首页以其他方式关闭后调用 [onFinished], 因此下一个
          * 设置向导等待导入结束.
          */

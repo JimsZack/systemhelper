@@ -399,7 +399,7 @@ class DexCompilerR1MatrixAndroidTest {
         assertTrue("R1 DEX compiler matrix requires API 24 or newer", Build.VERSION.SDK_INT >= 24)
         assertTrue("R1 DEX compiler matrix is defined only through API 36", Build.VERSION.SDK_INT <= 36)
         assertEquals(
-            "The real plugin authorizes only the canonical AutoJs6 host package",
+            "The real plugin authorizes only the canonical SystemHelper host package",
             HOST_PACKAGE,
             context.packageName,
         )
@@ -1165,9 +1165,9 @@ class DexCompilerR1MatrixAndroidTest {
         const val FIXTURE_CLASS_NAME = "org.autojs.fixture.dexcompiler.R1MatrixFixture"
         const val FIXTURE_METHOD_NAME = "answer"
         const val EXPECTED_RESULT = 42
-        const val EXECUTION_RESULT_DOMAIN = "AutoJs6:DexCompilerR1ExecutionResult:v1\u0000"
+        const val EXECUTION_RESULT_DOMAIN = "SystemHelper:DexCompilerR1ExecutionResult:v1\u0000"
         val ENTRY_MANIFEST_DOMAIN =
-            "AutoJs6:DexCompilerR1EntryManifest:v1\u0000".toByteArray(StandardCharsets.UTF_8)
+            "SystemHelper:DexCompilerR1EntryManifest:v1\u0000".toByteArray(StandardCharsets.UTF_8)
 
         const val ARTIFACT_DIRECTORY_NAME = "dex-compiler-experimental"
         const val HANDSHAKE_WAIT_MILLIS = 15_000L

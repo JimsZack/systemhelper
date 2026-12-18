@@ -150,7 +150,7 @@ object PluginToolRegistry {
     /** Why [info] cannot serve this host, or null. */
     private fun incompatibility(info: PluginInfo): String? {
         val requires = PluginCapabilityResolver.resolveRequiresHostVersion(info.capabilities)
-        if (!PluginCapabilityResolver.isHostVersionCompatible(BuildConfig.VERSION_CODE.toLong(), requires)) return "the plugin needs AutoJs6 build $requires or later"
+        if (!PluginCapabilityResolver.isHostVersionCompatible(BuildConfig.VERSION_CODE.toLong(), requires)) return "the plugin needs SystemHelper build $requires or later"
         @Suppress("DEPRECATION")
         val version = PluginCapabilityResolver.coerceLong(info.capabilities?.get(PluginToolCapabilityKeys.CONTRACT_VERSION))?.toInt()
             ?: return "the plugin declares no ${PluginToolCapabilityKeys.CONTRACT_VERSION}"

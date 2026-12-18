@@ -67,7 +67,7 @@ internal object RuntimeJavaSubclassGenerator {
 
     fun generate(name: String, base: Class<*>, interfaces: List<Class<*>>, methods: List<Method>): ByteArray {
         val own = name.replace('.', '/');val parent = base.name.replace('.', '/')
-        val writer = ClassFileWriter(own, parent, "AutoJs6JavaAdapter")
+        val writer = ClassFileWriter(own, parent, "SystemHelperJavaAdapter")
         writer.setFlags((ClassFileWriter.ACC_PUBLIC.toInt() or ClassFileWriter.ACC_SUPER.toInt()).toShort())
         writer.addInterface(RuntimeJavaAdapter::class.java.name.replace('.', '/'))
         interfaces.forEach { writer.addInterface(it.name.replace('.', '/')) }

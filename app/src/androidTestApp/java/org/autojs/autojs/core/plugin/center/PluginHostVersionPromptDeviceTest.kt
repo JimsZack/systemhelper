@@ -22,12 +22,12 @@ import org.junit.Assume.assumeTrue
 import org.junit.Test
 
 /**
- * Plugins that need a higher AutoJs6 version than this one (maintainer 2026-11-18, [PluginHostRequirementPolicy]): installing
+ * Plugins that need a higher SystemHelper version than this one (maintainer 2026-11-18, [PluginHostRequirementPolicy]): installing
  * one from Plugin Center asks first, with the plugin, the required and the current versionCode, and goes on only on
  * "Continue"; a plugin that is installed or whose requirement is met is not asked about; the plugin install wizard says
  * so in the row and does not let it be ticked.
  *
- * zh-CN: 需要比当前更高 AutoJs6 版本的插件 (维护者 2026-11-18, [PluginHostRequirementPolicy]): 在插件中心安装时先询问, 说明插件, 要求的与当前的 versionCode,
+ * zh-CN: 需要比当前更高 SystemHelper 版本的插件 (维护者 2026-11-18, [PluginHostRequirementPolicy]): 在插件中心安装时先询问, 说明插件, 要求的与当前的 versionCode,
  * 只有点 "继续" 才往下进行; 已安装或要求已满足的插件不询问; 插件安装向导在行内说明且不允许勾选.
  */
 class PluginHostVersionPromptDeviceTest {

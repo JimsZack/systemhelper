@@ -318,7 +318,7 @@ class McpServerAndroidConformanceTest {
     }
 
     private fun configBundle(): Bundle =
-        McpServerBundles.configToBundle(McpServerConfig(port = PORT, hostLabel = "AutoJs6 conformance"))
+        McpServerBundles.configToBundle(McpServerConfig(port = PORT, hostLabel = "SystemHelper conformance"))
 
     /** JUnit 4.12 on the device has no `assertThrows`; this keeps the failure message useful. */
     private inline fun <reified T : Throwable> expectThrows(block: () -> Unit): T {

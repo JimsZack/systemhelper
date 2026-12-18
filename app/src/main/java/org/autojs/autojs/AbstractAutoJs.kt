@@ -86,10 +86,10 @@ abstract class AbstractAutoJs protected constructor(val application: Application
             BunPluginScriptEngine(applicationContext, globalConsole)
         }
         // Python, QuickJS, AutoJs4, Lua and the JVM source engine: registered by the app flavor only (docs/inrt-slim/ROADMAP.md
-        // P6.12, P6.23, P6.27); a packaged app that reaches one of them fails with the "only available in AutoJs6" message
+        // P6.12, P6.23, P6.27); a packaged app that reaches one of them fails with the "only available in SystemHelper" message
         // (ScriptEngineManager, P6.10).
         // zh-CN: Python, QuickJS, AutoJs4, Lua 与 JVM 源码引擎: 只由 app 风味登记 (docs/inrt-slim/ROADMAP.md P6.12, P6.23, P6.27);
-        // zh-CN: 打包应用走到其中之一时以 "只在 AutoJs6 中可用" 的消息失败 (ScriptEngineManager, P6.10).
+        // zh-CN: 打包应用走到其中之一时以 "只在 SystemHelper 中可用" 的消息失败 (ScriptEngineManager, P6.10).
         HostEngines.delegate.registerEngines(scriptEngineManager, applicationContext) { globalConsole }
         initContextFactory()
         scriptEngineManager.registerEngine(AutoFileSource.ENGINE) { RootAutomatorEngine(applicationContext) }

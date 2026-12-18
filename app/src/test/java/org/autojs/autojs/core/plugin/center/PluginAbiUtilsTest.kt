@@ -46,8 +46,8 @@ class PluginAbiUtilsTest {
         assertNull(PluginAbiUtils.resolveSupportedAbisForDisplay(null, null, null))
     }
 
-    // feedback-680 P31.4 (Q177): a plugin loaded into the AutoJs6 process is judged by the process ABI.
-    // zh-CN: feedback-680 P31.4 (Q177): 加载进 AutoJs6 进程的插件按进程的 ABI 判断.
+    // feedback-680 P31.4 (Q177): a plugin loaded into the SystemHelper process is judged by the process ABI.
+    // zh-CN: feedback-680 P31.4 (Q177): 加载进 SystemHelper 进程的插件按进程的 ABI 判断.
     @Test fun pluginsLoadedInTheProcessHaveToShareAnAbiWithTheProcess() {
         val translated = listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")
         val arm64Only = listOf("arm64-v8a")

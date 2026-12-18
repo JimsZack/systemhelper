@@ -30,7 +30,7 @@ import java.util.zip.ZipFile
  *   with the real APK Builder template plugin, and keeps the APK in the external files directory together with a summary
  *   of the project.json packed into it. The script of the app writes `continuation.enabled` and the result of a
  *   `continuation.create().await()` resumed by a timer to `issues-usefeatures-result.json` in its own external files directory.
- * - [inAppProjectRunEnablesContinuation]: the same project run inside AutoJs6 through [ProjectLauncher]
+ * - [inAppProjectRunEnablesContinuation]: the same project run inside SystemHelper through [ProjectLauncher]
  *   (the "Run project" path), the control of the packaged app.
  * - [executionConfigOfPackagedAppCarriesUseFeatures]: the execution config made by [AssetsProjectLauncher]
  *   carries `useFeatures`, read from the canonical key or from any of its aliases.
@@ -42,7 +42,7 @@ import java.util.zip.ZipFile
  * - [producesPackagedApp] (按需): 用真实的 APK Builder 模板插件打包一个 project.json 写有 `"useFeatures": ["continuation"]` 的应用,
  *   APK 留在外部文件目录, 另附打包进去的 project.json 的摘要. 应用脚本把 `continuation.enabled` 与由定时器恢复的
  *   `continuation.create().await()` 的结果写到自身外部文件目录的 `issues-usefeatures-result.json`.
- * - [inAppProjectRunEnablesContinuation]: 同一项目在 AutoJs6 内经 [ProjectLauncher] 运行 ("运行项目" 的路径), 是打包应用的对照.
+ * - [inAppProjectRunEnablesContinuation]: 同一项目在 SystemHelper 内经 [ProjectLauncher] 运行 ("运行项目" 的路径), 是打包应用的对照.
  * - [executionConfigOfPackagedAppCarriesUseFeatures]: [AssetsProjectLauncher] 生成的执行配置带上 `useFeatures`,
  *   无论读自规范键还是其任一别名.
  */

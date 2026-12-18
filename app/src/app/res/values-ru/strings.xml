@@ -53,7 +53,9 @@
     <string name="content_plugin_package_cache_clear">Удалить пакеты, сохранённые центром плагинов (%1$s)? При необходимости они будут загружены заново.</string>
     <string name="content_way_of_output_for_recorded_script">Выберите способ вывода для переработанных сценариев</string>
     <string name="current_available_abi_options">Текущий доступный список параметров \"abi\"</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper - это автоматизированный инструмент JavaScript для android, который является открытым исходным кодом и клонирован из \"hyb1996/Auto.js\".\n\nПроект больше не поддерживается. Исходный код и прошлые обсуждения доступны в репозитории на GitHub.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper — это открытый инструмент автоматизации JavaScript для Android. Он предоставляет автоматизацию на основе службы доступности, редактирование и упаковку скриптов, а также экосистему плагинов.
+
+Подробнее: https://systemhelper.010124.xyz.</string>
     <string name="description_about_app_tips_preference">1. Нажмите и удерживайте значок приложения на странице \"О приложении и разработчике\", чтобы перейти на страницу параметров разработчика SystemHelper.</string>
     <string name="description_accessibility_service">Служба доступности - ключевая возможность SystemHelper для автоматизации. Она используется для чтения информации об элементах интерфейса на экране и для имитации взаимодействий, таких как [ нажатие / свайп / ввод ].\n\nБольшинство функций, связанных с автоматизацией, а также инструменты вроде анализа макета, требуют включения службы доступности для корректной работы.</string>
     <string name="description_ace_action_favorites">Избранные действия сохраняют часто используемые действия редактора, такие как запуск, сохранение, форматирование, действия меню, действия по долгому нажатию и изменение настроек редактора. Нажмите кнопку со звездой, чтобы открыть список; нажмите элемент, чтобы повторить действие; удерживайте кнопку со звездой, чтобы повторить последнее действие; перетаскивайте элементы, чтобы изменить порядок; проведите вправо, чтобы закрепить или открепить; проведите влево, чтобы удалить.</string>
@@ -134,7 +136,7 @@
     <string name="description_r8_compiler_explicit_preference">По умолчанию отключено. Только runtime.loadJarWithR8 использует этот provider R8 с точным компонентом и подписью хоста. Точка входа требует явных keep rules и выполняет полные shrinking, optimization и obfuscation. Любой сбой выбора, provider, компиляции, артефакта, кеша или загрузки остается ошибкой R8 и никогда не приводит к переходу на D8/dx. runtime.loadJar и runtime.loadJarWithClasspath не изменяются.</string>
     <string name="description_release_history_preference">Просмотреть историю выпусков SystemHelper на GitHub и статистику по основным категориям.</string>
     <string name="description_restart_strategy">Стратегия перезагрузки влияет только на кнопку перезапуска в выдвижном меню главной страницы.\n\nБыстрая перезагрузка: быстро перезапускает приложение. Если перезапуск не удался или возникли непредвиденные ситуации, попробуйте переключиться на \"Запланированную перезагрузку\".\nЗапланированная перезагрузка: заранее настраивает краткосрочную задачу. После остановки приложение будет запущено по расписанию для выполнения перезапуска.</string>
-    <string name="description_rhino_java_primitive_wrap">Переключатель включён (по умолчанию): значения, возвращаемые методами Java типов Number/Boolean/Character, оборачиваются в объекты Java и доступны в скрипте (String исключается). typeof = \"object\", species = \"JavaObject\"; доступны методы Java, что помогает сохранять точные типовые характеристики Java и корректную резолюцию перегрузок.\n\nПереключатель выключен: перечисленные типы больше не оборачиваются и передаются напрямую как примитивы JavaScript (number/boolean/строка из одного символа). typeof соответствует соответствующему типу JavaScript, что ближе к семантике/экосистеме JavaScript. При необходимости можно явно создать Java-обёртку через new, например new java.lang.Boolean(true).\n\nСм.: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">Переключатель включён (по умолчанию): значения, возвращаемые методами Java типов Number/Boolean/Character, оборачиваются в объекты Java и доступны в скрипте (String исключается). typeof = \"object\", species = \"JavaObject\"; доступны методы Java, что помогает сохранять точные типовые характеристики Java и корректную резолюцию перегрузок.\n\nПереключатель выключен: перечисленные типы больше не оборачиваются и передаются напрямую как примитивы JavaScript (number/boolean/строка из одного символа). typeof соответствует соответствующему типу JavaScript, что ближе к семантике/экосистеме JavaScript. При необходимости можно явно создать Java-обёртку через new, например new java.lang.Boolean(true).\n\nСм.: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">Установленные приложения, которые могут управлять правами root. Откройте приложение для проверки разрешений или добавьте его вручную.</string>
     <string name="description_root_mode_preference">Если устройство использует нестандартный способ получения прав Root или определение этих прав дает неверный результат, можно выбрать \"Принудительный режим Root\" или \"Принудительный режим без Root\".</string>
     <string name="description_root_record_out_file_type_preference">Бинарный тип: не редактируемый, с расширением файла \"auto\"\nТип JavaScript: может быть отредактирован или скопирован напрямую, с расширением файла \"js\".</string>
@@ -288,7 +290,7 @@
     <string name="error_autojs4_project_main_missing">В project.json проекта нет запускаемого скрипта main</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">Среда выполнения AutoJs4 неожиданно завершилась</string>
     <string name="error_autojs4_runtime_permission_denied">У AutoJs4 Runtime нет разрешения \"%1$s\", предоставьте его в настройках плагина</string>
-    <string name="error_cannot_connect_to_github">Не удается подключиться к GitHub</string>
+    <string name="error_cannot_connect_to_update_service">Не удается подключиться к сервису обновлений</string>
     <string name="error_cannot_find_editor_view_from_child_view">Не удается найти EditorView из дочернего представления: %s</string>
     <string name="error_check_for_update">Не удалось проверить наличие обновлений</string>
     <string name="error_color_library_file_malformed">Файл не является корректным JSON</string>
@@ -299,12 +301,12 @@
     <string name="error_color_library_too_many_items">Цветовая библиотека \"%1$s\" содержит более %2$d цветов или групп</string>
     <string name="error_conditions_not_met_for_record">Запись скриптов требует выполнения хотя бы одного из следующих условий:\n- Доступ root\n- Доступ Shizuku</string>
     <string name="error_connection_failed_with_host">Не удалось подключиться к \"%1$s\".</string>
-    <string name="error_corresponding_github_release_may_not_published">Соответствующий релиз на GitHub может быть еще не опубликован</string>
+    <string name="error_corresponding_release_may_not_published">Соответствующий релиз сервиса обновлений может быть еще не опубликован</string>
     <string name="error_document_preview_file_too_large">Файл превышает ограничение предпросмотра (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">Проверка кодировки файла не завершена. Перед сохранением откройте кодировку файла и выполните перезагрузку или преобразование.</string>
     <string name="error_editor_engine_not_responding">Движок редактора не отвечает. Сохранение или запуск отменены, повторите попытку</string>
     <string name="error_empty_broadcast_selection">Должна быть выбрана хотя бы одна трансляция</string>
-    <string name="error_empty_github_release_assets">Нет активов релиза GitHub для загрузки</string>
+    <string name="error_empty_release_assets">Нет ресурсов релиза для загрузки</string>
     <string name="error_explorer_action_archive_busy">Другая операция с архивом еще не завершена. Повторите позже.</string>
     <string name="error_explorer_action_archive_changed">Архив изменен, перемещен или удален. Откройте его снова.</string>
     <string name="error_explorer_action_archive_connection_lost">Связь с плагином архивов потеряна. Откройте архив снова.</string>
@@ -350,12 +352,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">Сохранение заблокировано, поскольку недопустимые исходные байты были заменены. Откройте кодировку файла и явно выполните перезагрузку или преобразование.</string>
     <string name="error_file_state_unknown_reload_required">Состояние исходного файла неизвестно. Перезагрузите файл перед продолжением.</string>
     <string name="error_gallery_plugin_unavailable">Плагин 3-Maple Image недоступен. Установите, включите или обновите его в Центре плагинов и повторите попытку.</string>
-    <string name="error_get_github_latest_release">\"Не удается получить последний релиз GitHub\".</string>
+    <string name="error_get_latest_release">Не удается получить последний релиз сервиса обновлений</string>
     <string name="error_illegal_url_argument" formatted="false">URL должен начинаться с протокола, например, \"https://\" и т.д.</string>
     <string name="error_input_fields_check_failed">Не удалось выполнить проверку поля ввода</string>
     <string name="error_installer_plugin_required_for_package_format">Пакеты в формате %1$s можно установить только с помощью плагина %2$s. Установите или включите его в Центре плагинов.</string>
     <string name="error_invalid_color">Неверный цвет</string>
-    <string name="error_invalid_github_repo">Неверный репозиторий GitHub: %s</string>
+    <string name="error_invalid_update_repository">Неверный репозиторий обновлений: %s</string>
     <string name="error_invalid_ip_address">Неверный IP-адрес</string>
     <string name="error_invalid_number_input">Введите целое число не меньше 0</string>
     <string name="error_invalid_path">Недопустимый путь: %1$s</string>
@@ -807,7 +809,7 @@
     <string name="summary_plugin_settings_page_terminal">Размер текста, цвета и шрифт терминала, интеграция Node.js, уведомления о завершении команд</string>
     <string name="summary_plugin_settings_page_three_stove_agent">Предустановка по умолчанию, режим доступа, группы инструментов, лимиты, голосовой ввод, плавающая кнопка, оповещения</string>
     <string name="summary_plugin_show_official_plugins">Показывать онлайн-устанавливаемые плагины из официальных репозиториев</string>
-    <string name="summary_plugin_show_third_party_plugins">Показывать онлайн-устанавливаемые плагины, собранные в Auto.js-SDK-Plugins-Garage</string>
+    <string name="summary_plugin_show_third_party_plugins">Показывать онлайн-устанавливаемые плагины, собранные в каталоге плагинов SystemHelper</string>
     <string name="summary_plugin_variant_priority_manage">Если для одного движка плагина существует несколько вариантов, доступные плагины можно использовать по порядку, настроив приоритет вариантов</string>
     <string name="summary_plugin_visibility_hidden">Этот плагин скрыт из списка Центра плагинов</string>
     <string name="summary_pre_execute_script">Выполнять перед файлом сценария</string>

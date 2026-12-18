@@ -12,14 +12,14 @@ import org.autojs.autojs.core.companion.CompanionApplyResult
 
 /**
  * Plugins installed by an apply whose accessibility switch the system most likely holds behind "restricted settings"
- * (Android 13+, docs/companion/ROADMAP.md Q23 B, T40), for the permissions part of the result page. AutoJs6 cannot read
+ * (Android 13+, docs/companion/ROADMAP.md Q23 B, T40), for the permissions part of the result page. SystemHelper cannot read
  * the restriction of another app ([RestrictedSettings]), so a plugin counts when it was installed or updated now, has
  * an accessibility service that is not enabled, and its install source is a local or downloaded file: every such install
  * restricts the switch again (seen with the HyperOS installer and 3-Setup Installer through Shizuku, while the ColorOS
  * installer records no source and does not restrict).
  *
  * zh-CN: 本次应用装上的插件中, 无障碍开关很可能被系统 "受限设置" 拦住的 (Android 13 起, ROADMAP Q23 B, T40), 供结果页的权限部分使用.
- * AutoJs6 读不到其他应用的受限状态 ([RestrictedSettings]), 因此按以下条件判断: 本次装上或更新, 有未启用的无障碍服务, 且安装来源为本地文件或下载文件
+ * SystemHelper 读不到其他应用的受限状态 ([RestrictedSettings]), 因此按以下条件判断: 本次装上或更新, 有未启用的无障碍服务, 且安装来源为本地文件或下载文件
  * (每次这样安装都会重新受限; HyperOS 系统安装器与经 Shizuku 的 3-Setup Installer 实测如此, ColorOS 系统安装器不记来源, 也不受限).
  */
 internal object CompanionRestrictedA11y {

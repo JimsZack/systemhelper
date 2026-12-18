@@ -21,11 +21,11 @@ import java.util.UUID
 import java.util.concurrent.Executors
 
 /**
- * The `ai.agent` script runs of AutoJs6 ([RuntimeAgentHostRuns]): runtime-owned handles observe the existing Agent registry of
+ * The `ai.agent` script runs of SystemHelper ([RuntimeAgentHostRuns]): runtime-owned handles observe the existing Agent registry of
  * the 3-Stove Agent plugin; the plugin still owns execution. Each client of [RuntimeAgentBridge] is an owner of its runs,
  * handles and event queue. Packaged apps do not have this part (docs/inrt-slim/ROADMAP.md P6.26, D55).
  *
- * zh-CN: AutoJs6 的 `ai.agent` 脚本运行 ([RuntimeAgentHostRuns]): 运行时持有的句柄观察 3-Stove Agent 插件已有的 Agent 运行登记, 执行仍由插件负责.
+ * zh-CN: SystemHelper 的 `ai.agent` 脚本运行 ([RuntimeAgentHostRuns]): 运行时持有的句柄观察 3-Stove Agent 插件已有的 Agent 运行登记, 执行仍由插件负责.
  * [RuntimeAgentBridge] 的每个客户端拥有自己的运行, 句柄与事件队列. 打包应用中没有这一部分 (docs/inrt-slim/ROADMAP.md P6.26, D55).
  */
 internal class RuntimeAgentPluginRuns(
@@ -67,7 +67,7 @@ internal class RuntimeAgentPluginRuns(
     }
 
     companion object {
-        /** The runs of the bridges of AutoJs6. zh-CN: AutoJs6 中各桥接的运行. */
+        /** The runs of the bridges of SystemHelper. zh-CN: SystemHelper 中各桥接的运行. */
         val FACTORY = RuntimeAgentHostRuns.Factory(::RuntimeAgentPluginRuns)
     }
 

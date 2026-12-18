@@ -301,7 +301,7 @@ class ExplorerActionFailureTextTest {
 
     private fun placeholders(value: String): List<String> = PLACEHOLDER.findAll(value).map { it.value }.toList().sorted()
 
-    private fun withoutNames(value: String): String = PLACEHOLDER.replace(value, " ").replace("Android", " ").replace("AutoJs6", " ")
+    private fun withoutNames(value: String): String = PLACEHOLDER.replace(value, " ").replace("Android", " ").replace("SystemHelper", " ")
 
     /**
      * The lines [value] takes in an Android 12+ text toast on a phone, by a greedy wrap at spaces and between East Asian wide

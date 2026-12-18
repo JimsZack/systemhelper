@@ -20,7 +20,7 @@ internal class RuntimeAgentRemote(private val context: Context) : Closeable {
     fun dispatch(request: NodeBridgeRequest, reply: (NodeBridgeResponse) -> Unit) {
         check(!closed)
         require(trustedHost()) { "Install the SystemHelper host to use ai.agent" }
-        val result = requireNotNull(call("dispatch", request.toJson())) { "AutoJs6 Agent service is unavailable" }
+        val result = requireNotNull(call("dispatch", request.toJson())) { "SystemHelper Agent service is unavailable" }
         reply(NodeBridgeResponse.fromJson(requireNotNull(result.getString("response"))))
     }
 

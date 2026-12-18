@@ -146,12 +146,12 @@ public abstract class TaskGroup implements Parent<Task> {
 
         public int addTask(ScriptExecution engine) {
             // @Overwrite by SuperMonster003 on Apr 1, 2023.
-            //  ! On homepage of AutoJs6, if we run a script
+            //  ! On homepage of SystemHelper, if we run a script
             //  ! and then switch from FILE tab to TASK tab rapidly,
             //  ! there will be two tasks of the same instance in the list.
             //  ! Checking its existence before invoking `mTasks.add` solved the problem.
             //  ! zh-CN:
-            //  ! 在 AutoJs6 主页运行一个脚本,
+            //  ! 在 SystemHelper 主页运行一个脚本,
             //  ! 此时如果迅速从 "文件" 标签页切换到 "任务" 标签页,
             //  ! 列表中会出现同一个实例的两个相同的任务.
             //  ! 在调用 `mTasks.add` 之前检查其存在性可解决此问题.

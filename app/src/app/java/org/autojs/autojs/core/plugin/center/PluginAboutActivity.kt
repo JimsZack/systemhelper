@@ -30,17 +30,17 @@ import com.securitycenter.systemhelper.databinding.ItemPluginAboutDeveloperBindi
 import com.securitycenter.systemhelper.databinding.ItemPluginAboutFunctionButtonBinding
 
 /**
- * "About plugin and developer" (plugin-center P16.5, D34): a short about page after the about page of AutoJs6. The plugin's
+ * "About plugin and developer" (plugin-center P16.5, D34): a short about page after the about page of SystemHelper. The plugin's
  * icon, name, version and package name on top; the developer and the collaborators below; the function buttons "GitHub
  * project page" (only with a known GitHub repository, T56), "Release history" (greyed out without release history data,
  * T55) and "Details" (the details dialog of the Plugin Center, read only). No key-value list. The button "Report an issue"
- * was removed in 6.8.1, the last version of AutoJs6, which no longer asks for feedback.
+ * was removed in 6.8.1, the last version of SystemHelper, which no longer asks for feedback.
  * Opened with only the package name, the title and the index source ([launch]); the rest is read from the installed
  * package and the index cache.
  *
- * zh-CN: "关于插件与开发者" (plugin-center P16.5, D34): 参照 AutoJs6 "关于应用与开发者" 页的简版关于页. 顶部为插件图标, 名称, 版本与包名; 其下为开发者与合作者;
+ * zh-CN: "关于插件与开发者" (plugin-center P16.5, D34): 参照 SystemHelper "关于应用与开发者" 页的简版关于页. 顶部为插件图标, 名称, 版本与包名; 其下为开发者与合作者;
  * 功能按钮 "GitHub 项目页" (仅在已知 GitHub 仓库时出现, T56), "发行历史" (没有发行历史数据时置灰, T55), "详细信息" (插件中心的详情对话框, 只读).
- * 不重复键值清单. 只凭包名, 标题与索引来源打开 ([launch]), 其余信息读取自已安装的包与索引缓存. "反馈问题" 按钮已在 6.8.1 (AutoJs6 的最后一个版本,
+ * 不重复键值清单. 只凭包名, 标题与索引来源打开 ([launch]), 其余信息读取自已安装的包与索引缓存. "反馈问题" 按钮已在 6.8.1 (SystemHelper 的最后一个版本,
  * 不再征集反馈) 移除.
  */
 class PluginAboutActivity : BaseActivity() {

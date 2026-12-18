@@ -1,5 +1,5 @@
 // Copy this sample to a writable script file before scheduling it.
-// Add that file to AutoJs6's daily tasks; each trigger starts one background run.
+// Add that file to SystemHelper's daily tasks; each trigger starts one background run.
 // To install a daily task programmatically, opt in with execArgv.installSchedule:
 // engines.execScriptFile('/sdcard/scripts/agent-detached.js', {
 //     arguments: { installSchedule: true, time: '09:00' },

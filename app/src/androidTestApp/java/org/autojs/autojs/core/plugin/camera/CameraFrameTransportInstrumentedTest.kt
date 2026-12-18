@@ -87,9 +87,9 @@ class CameraFrameTransportInstrumentedTest {
 
     /**
      * API 34+: the plugin starts its camera foreground service from a transparent activity, which Android lets it start
-     * only while the AutoJs6 that binds it is visible (roadmap D25); the instrumented host has no activity of its own,
+     * only while the SystemHelper that binds it is visible (roadmap D25); the instrumented host has no activity of its own,
      * so its launcher activity comes to the front first.
-     * zh-CN: API 34+: 插件从透明 Activity 启动相机前台服务, 只有绑定它的 AutoJs6 可见时 Android 才允许插件启动该 Activity (路线图 D25); 被测宿主
+     * zh-CN: API 34+: 插件从透明 Activity 启动相机前台服务, 只有绑定它的 SystemHelper 可见时 Android 才允许插件启动该 Activity (路线图 D25); 被测宿主
      * 自身没有 Activity, 因此先把它的启动器活动切到前台.
      */
     private fun showHostOnApi34() {
@@ -104,7 +104,7 @@ class CameraFrameTransportInstrumentedTest {
         context.startActivity(launcher.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(10)
         while (!shown() && System.nanoTime() < deadline) Thread.sleep(200)
-        assumeTrue("AutoJs6 has to be visible on API 34+ (unlock the device)", shown())
+        assumeTrue("SystemHelper has to be visible on API 34+ (unlock the device)", shown())
     }
 
     @Test

@@ -3,10 +3,10 @@
  *
  * camera 模块由 3-Prism Camera 插件提供: 先在插件中心安装并启用, 首次使用时按提示授予相机权限.
  * 本示例打开插件的取景页, 由你自己对焦, 切换前后相机与闪光灯后按下快门; 返回的照片存为 JPEG.
- * 打开取景页时 AutoJs6 须在前台 (例如从编辑器或文件列表运行本脚本), 否则报 UI_REQUIRES_FOREGROUND.
+ * 打开取景页时 SystemHelper 须在前台 (例如从编辑器或文件列表运行本脚本), 否则报 UI_REQUIRES_FOREGROUND.
  * 脚本自己持有相机会话 (camera.open) 时不能打开取景页, 会报 CAMERA_BUSY: 先关闭会话.
  *
- * 图像的生命周期: 返回的照片不受连续帧 "回调返回即回收" 规则的限制, 由脚本 recycle(), 或在脚本退出时由 AutoJs6 回收.
+ * 图像的生命周期: 返回的照片不受连续帧 "回调返回即回收" 规则的限制, 由脚本 recycle(), 或在脚本退出时由 SystemHelper 回收.
  * 可选参数 (engines.execScriptFile 的 arguments): file 为照片文件, output 为写入结果摘要 (JSON) 的文件.
  */
 

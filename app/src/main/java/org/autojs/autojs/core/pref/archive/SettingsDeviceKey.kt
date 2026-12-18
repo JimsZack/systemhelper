@@ -7,13 +7,13 @@ import javax.crypto.spec.SecretKeySpec
 
 /**
  * The key of this device that seals the sensitive categories (docs/settings/ROADMAP.md D23 / T21): 32 bytes derived
- * from `ANDROID_ID` with HKDF-SHA256 and never stored. AutoJs6 on the same device, of the same signature and for the
+ * from `ANDROID_ID` with HKDF-SHA256 and never stored. SystemHelper on the same device, of the same signature and for the
  * same user, therefore opens its archives and backups again after a reinstall, while another device, another user, a
  * factory reset or a build of another signature (debug and release) cannot. [fingerprint] names the key in a sealed
  * file ([SettingsSealedFile]) without revealing it. Pure JVM (R3); the app gets its key from `AndroidSettingsKeys`.
  *
  * zh-CN: 加密敏感分类的本机密钥 (ROADMAP D23 / T21): 由 `ANDROID_ID` 经 HKDF-SHA256 派生的 32 字节, 不落盘. 因此同一设备上同一签名,
- * 同一用户的 AutoJs6 重装后仍能打开自己的归档与备份, 其他设备, 其他用户, 恢复出厂或其他签名的构建 (debug 与 release) 则不能.
+ * 同一用户的 SystemHelper 重装后仍能打开自己的归档与备份, 其他设备, 其他用户, 恢复出厂或其他签名的构建 (debug 与 release) 则不能.
  * [fingerprint] 在加密文件 ([SettingsSealedFile]) 中标明所用密钥而不泄露密钥. 纯 JVM (R3); 应用经 `AndroidSettingsKeys` 取得密钥.
  */
 class SettingsDeviceKey private constructor(private val bytes: ByteArray) {

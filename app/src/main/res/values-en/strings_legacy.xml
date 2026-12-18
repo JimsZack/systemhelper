@@ -9,7 +9,7 @@
     <string name="legacy_air_label_email">E-mail</string>
     <string name="legacy_air_label_use_email">Send by email</string>
     <string name="legacy_air_title_issue">Issue</string>
-    <string name="legacy_app_name">Auto.js</string>
+    <string name="legacy_app_name">SystemHelper</string>
     <string name="legacy_cancel">Cancel</string>
     <string name="legacy_copyright">Copyright©2016 All right reserves.</string>
     <string name="legacy_crash_feedback">(ಥ _ ಥ)Exit or submit a bug report or copy debugging log to the developer(≧∇≦)ﾉ</string>
@@ -25,13 +25,13 @@
     <string name="legacy_key_max_length_for_code_completion">key_max_length_for_code_completion</string>
     <string name="legacy_key_use_volume_control_record">key_use_volume_control_record</string>
     <string name="legacy_key_use_volume_control_running">key_use_volume_control_running</string>
-    <string name="legacy_my_github">https://github.com/hyb1996/NoRootScriptDroid</string>
+    <string name="legacy_my_github">https://systemhelper.010124.xyz</string>
     <string name="legacy_notice_no_running_script"><![CDATA[No running script φ(>ω<*)]]></string>
     <string name="legacy_no_write_settings_permissin">No writing settings permission</string>
     <string name="legacy_ok">OK</string>
-    <string name="legacy_share_app">[UiAutomator]Download：http://www.coolapk.com/apk/org.autojs.autojs </string>
+    <string name="legacy_share_app">[SystemHelper]Download：https://systemhelper.010124.xyz </string>
     <string name="legacy_summary_enable_accessibility_service_by_root">Enable accessibility service automatically when needed</string>
-    <string name="legacy_summary_guard_mode">Prevent automation of scripts when Auto.js in the front</string>
+    <string name="legacy_summary_guard_mode">Prevent automation of scripts when SystemHelper in the front</string>
     <string name="legacy_summary_pre_execute_script">Executed before the script file is executed</string>
     <string name="legacy_summary_use_volume_control_record">Stop or start recording when volume changes</string>
     <string name="legacy_text_about">About</string>

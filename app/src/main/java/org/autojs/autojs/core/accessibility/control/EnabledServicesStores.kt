@@ -20,10 +20,10 @@ class RootEnabledServicesStore(private val log: (String) -> Unit = {}) : Enabled
         return ProcessShell.execCommand("settings get secure ${Secure.ENABLED_ACCESSIBILITY_SERVICES}", true).result
     }
 
-    // The value is single-quoted so that an empty string (AutoJs6 was the only enabled service) is
+    // The value is single-quoted so that an empty string (SystemHelper was the only enabled service) is
     // still passed as an argument; an unquoted empty value used to be dropped by the shell,
     // "settings put" then rejected the command and the service silently stayed enabled.
-    // zh-CN: 值以单引号包裹, 使空字符串 (AutoJs6 是唯一启用的服务) 仍能作为参数传递;
+    // zh-CN: 值以单引号包裹, 使空字符串 (SystemHelper 是唯一启用的服务) 仍能作为参数传递;
     // 未加引号的空值会被 shell 丢弃, "settings put" 因而拒绝执行, 服务静默地保持启用状态.
     override fun write(value: String) {
         val quoted = "'${value.replace("'", "'\\''")}'"

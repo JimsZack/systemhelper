@@ -911,10 +911,10 @@ open class DynamicLayoutInflater {
      * metadata fallback ([AndroidAttributeFallback]), which uses the view's public API. What happens to an attribute
      * that stays unset (A4, decision D7): in native Android XML ([context] marked by [convertXml]) it is skipped, the
      * script's console warns once per class and attribute, and a preview host hears of it
-     * ([UiContentHost.onAttributeIgnored]); in AutoJs6 XML an unknown attribute stays silently ignored and one the
+     * ([UiContentHost.onAttributeIgnored]); in SystemHelper XML an unknown attribute stays silently ignored and one the
      * handlers declare unsupported still fails the layout.
      * zh-CN: 设置一个属性: 先由视图的处理器处理; 没有处理器接受或处理器声明不支持的属性交给元数据兜底, 以视图的公开 API 设置. 仍未设置的属性:
-     * 原生 Android XML 中跳过, 控制台按类与属性警告一次, 并告知预览承载; AutoJs6 XML 中未知属性照旧忽略, 声明不支持的属性照旧使布局失败.
+     * 原生 Android XML 中跳过, 控制台按类与属性警告一次, 并告知预览承载; SystemHelper XML 中未知属性照旧忽略, 声明不支持的属性照旧使布局失败.
      */
     fun applyAttributeValue(context: InflateContext, view: View, inflater: ViewInflater<View>, ns: String?, attrName: String, value: String, parent: ViewGroup?): AttributeOutcome {
         // AppCompat's names for platform attributes (`app:srcCompat`, `app:drawableStartCompat`), common in Android Studio layouts.
@@ -968,7 +968,7 @@ open class DynamicLayoutInflater {
         const val FLAG_JUST_DYNAMIC_ATTRS = 2
         private const val LOG_TAG = "DynamicLayoutInflater"
         private const val ANDROID_LAYOUT_STACK = "android.layout.stack"
-        /** Set on an inflate context whose layout is native Android XML (kept, not converted from AutoJs6 XML). */
+        /** Set on an inflate context whose layout is native Android XML (kept, not converted from SystemHelper XML). */
         private const val ANDROID_XML = "android.xml"
         private const val ANDROID_VIEW_DEPTH = "android.view.depth"
         private const val ANDROID_BASE_CONTEXT = "android.base.context"

@@ -138,7 +138,7 @@ internal class NodeJsHostCapabilityBroker(
                         NodeBridgeError.resourceLimit(error.message.orEmpty(), module = module, method = method)
                     } else {
                         NodeBridgeError.invalidRequest(
-                            error.message ?: "AutoJs6 host capability broker request is malformed.",
+                            error.message ?: "SystemHelper host capability broker request is malformed.",
                             module = module,
                             method = method,
                         )
@@ -185,7 +185,7 @@ internal class NodeJsHostCapabilityBroker(
                         reason
                             ?.getString(NodeJsRuntimeContract.KEY_ERROR_MESSAGE)
                             ?.takeIf { it.isNotBlank() }
-                            ?: "AutoJs6 host capability broker destroyed.",
+                            ?: "SystemHelper host capability broker destroyed.",
                     ),
                 )
             } finally {
@@ -257,7 +257,7 @@ internal class NodeJsHostCapabilityBroker(
                 callback,
                 NodeBridgeResponse.failure(
                     requestId(request),
-                    NodeBridgeError.processDead("AutoJs6 host capability broker is already destroyed."),
+                    NodeBridgeError.processDead("SystemHelper host capability broker is already destroyed."),
                 ),
             )
         }
@@ -331,14 +331,14 @@ internal class NodeJsHostCapabilityBroker(
             if (response.event) {
                 Log.w(
                     TAG,
-                    "AutoJs6 host event for $target ($jsonLength JSON chars) exceeded the Binder transaction size and was dropped: ${error.message}",
+                    "SystemHelper host event for $target ($jsonLength JSON chars) exceeded the Binder transaction size and was dropped: ${error.message}",
                 )
                 return
             }
             val failure = NodeBridgeResponse.failure(
                 response.id,
                 NodeBridgeError.providerFailed(
-                    message = "AutoJs6 host response for $target ($jsonLength JSON chars) exceeded the Binder transaction size; " +
+                    message = "SystemHelper host response for $target ($jsonLength JSON chars) exceeded the Binder transaction size; " +
                         "use the descriptor-based binary transport or request a smaller payload.",
                     module = module,
                     method = method,

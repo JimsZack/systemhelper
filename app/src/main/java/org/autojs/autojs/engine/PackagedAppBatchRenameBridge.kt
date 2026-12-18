@@ -10,16 +10,16 @@ import java.io.Closeable
 
 /**
  * The `batch_rename` bridge module of a packaged app for Node and Bun (docs/inrt-slim/ROADMAP.md P6.26, D55, Q222): what
- * [PackagedAppBatchRename] is for Rhino. The clients open and poll as in AutoJs6, so the history members answer as AutoJs6
+ * [PackagedAppBatchRename] is for Rhino. The clients open and poll as in SystemHelper, so the history members answer as SystemHelper
  * does with an empty journal, after its argument checks: `history` is `[]`, `deleteHistory` false, `clearHistory` 0 and `undo`
  * fails with `UNDO_UNAVAILABLE`. The operations that need the Batch Rename plugin (`isAvailable`, `plan`, `preview`, `apply`,
- * `presets`, `importPresets`) fail with `PACKAGED_APP_UNAVAILABLE` and the text "only available in AutoJs6" (P6.10), whether or
+ * `presets`, `importPresets`) fail with `PACKAGED_APP_UNAVAILABLE` and the text "only available in SystemHelper" (P6.10), whether or
  * not the plugin is installed; the facades of Node and Bun answer `isAvailable()` false from it (D65).
  *
  * zh-CN: 打包应用给 Node 与 Bun 的 `batch_rename` 桥接模块 (docs/inrt-slim/ROADMAP.md P6.26, D55, Q222): 相当于 Rhino 的 [PackagedAppBatchRename].
- * 客户端照常 open 与 poll, 因此历史成员在与 AutoJs6 相同的参数检查之后, 按 AutoJs6 中日志为空时的结果应答: `history` 为 `[]`, `deleteHistory` 为 false,
+ * 客户端照常 open 与 poll, 因此历史成员在与 SystemHelper 相同的参数检查之后, 按 SystemHelper 中日志为空时的结果应答: `history` 为 `[]`, `deleteHistory` 为 false,
  * `clearHistory` 为 0, `undo` 以 `UNDO_UNAVAILABLE` 失败. 需要 Batch Rename 插件的操作 (`isAvailable`, `plan`, `preview`, `apply`, `presets`, `importPresets`)
- * 以 `PACKAGED_APP_UNAVAILABLE` 与 "只在 AutoJs6 中可用" 的文字 (P6.10) 失败, 与插件是否安装无关; Node 与 Bun 的门面据此让 `isAvailable()` 返回 false (D65).
+ * 以 `PACKAGED_APP_UNAVAILABLE` 与 "只在 SystemHelper 中可用" 的文字 (P6.10) 失败, 与插件是否安装无关; Node 与 Bun 的门面据此让 `isAvailable()` 返回 false (D65).
  */
 internal class PackagedAppBatchRenameBridge : RuntimeOperationClients<Closeable>("batch_rename", "BATCH_RENAME") {
 
@@ -50,14 +50,14 @@ internal class PackagedAppBatchRenameBridge : RuntimeOperationClients<Closeable>
     companion object {
 
         /**
-         * The operations of the `batch_rename` module, in AutoJs6 and in packaged apps.
-         * zh-CN: `batch_rename` 模块的操作, AutoJs6 与打包应用相同.
+         * The operations of the `batch_rename` module, in SystemHelper and in packaged apps.
+         * zh-CN: `batch_rename` 模块的操作, SystemHelper 与打包应用相同.
          */
         val OPERATIONS = setOf("isAvailable", "plan", "preview", "apply", "undo", "history", "presets", "importPresets", "deleteHistory", "clearHistory")
 
         /**
-         * The `{ code, message }` of a failure of a `batch_rename` operation, in AutoJs6 and in packaged apps.
-         * zh-CN: `batch_rename` 操作失败时的 `{ code, message }`, AutoJs6 与打包应用相同.
+         * The `{ code, message }` of a failure of a `batch_rename` operation, in SystemHelper and in packaged apps.
+         * zh-CN: `batch_rename` 操作失败时的 `{ code, message }`, SystemHelper 与打包应用相同.
          */
         fun errorOfBatchRename(error: Throwable): Pair<String, String> = when (error) {
             is BatchRenameScriptException -> error.code to error.message.orEmpty()

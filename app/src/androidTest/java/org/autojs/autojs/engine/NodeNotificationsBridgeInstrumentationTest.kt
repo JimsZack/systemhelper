@@ -305,7 +305,7 @@ class NodeNotificationsBridgeInstrumentationTest {
         val notify = dispatch(
             provider,
             method = "notify",
-            argsJson = """[{"id":710001,"title":"AutoJs6 Node","text":"Provider smoke","channel":"node-test","ongoing":true}]""",
+            argsJson = """[{"id":710001,"title":"SystemHelper Node","text":"Provider smoke","channel":"node-test","ongoing":true}]""",
         )
         if (!notify.ok) {
             assertEquals(NodeRuntimeErrorCodes.BRIDGE_PERMISSION_DENIED, notify.error?.code)
@@ -335,7 +335,7 @@ class NodeNotificationsBridgeInstrumentationTest {
         val second = dispatch(
             provider,
             method = "notify",
-            argsJson = """[{"id":710002,"title":"AutoJs6 Node","text":"Provider destroy","ongoing":true}]""",
+            argsJson = """[{"id":710002,"title":"SystemHelper Node","text":"Provider destroy","ongoing":true}]""",
         )
         if (second.ok) {
             provider.destroy(NodeBridgeError.processDead("notifications provider destroy"))

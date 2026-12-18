@@ -84,7 +84,7 @@ class AndroidAttributeTable private constructor(root: JsonObject) {
     fun layoutMembersOf(parentClass: Class<*>): Map<String, Member> = layoutMembers.getOrPut(parentClass) { collect(parentClass, LAYOUT_SUFFIX) }
 
     /**
-     * The member [name] of [viewClass] in [namespace]; a null namespace (an unprefixed AutoJs6 attribute) or one the
+     * The member [name] of [viewClass] in [namespace]; a null namespace (an unprefixed SystemHelper attribute) or one the
      * class does not define the name in tries `android` first, then `app`, the way the inflater maps both prefixes
      * to the same handlers.
      */

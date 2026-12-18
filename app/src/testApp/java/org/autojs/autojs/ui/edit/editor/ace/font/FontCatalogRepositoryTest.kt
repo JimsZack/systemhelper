@@ -12,6 +12,17 @@ import java.util.concurrent.atomic.AtomicInteger
 
 class FontCatalogRepositoryTest {
     @Test
+    fun inheritedSharedAssetUrlsAreRoutedThroughTheSystemHelperService() {
+        val legacy = "https://github.com/SuperMonster003/AutoJs6-Shared-Assets/releases/download/ace-fonts-v4/font.woff2"
+        assertEquals(
+            "https://systemhelper.010124.xyz/assets/ace-fonts/ace-fonts-v4/font.woff2",
+            FontCatalogUrls.rewrite(legacy),
+        )
+        assertEquals("https://example.test/font.woff2", FontCatalogUrls.rewrite("https://example.test/font.woff2"))
+        assertEquals(null, FontCatalogUrls.rewrite(null))
+    }
+
+    @Test
     fun refreshCachesCatalogAndRejectsPersistentRollback() {
         val directory = Files.createTempDirectory("font-catalog-test").toFile()
         try {

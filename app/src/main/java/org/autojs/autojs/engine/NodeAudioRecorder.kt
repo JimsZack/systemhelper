@@ -71,7 +71,7 @@ internal class NodeAudioRecorder(private val context: Context, private val resol
     private fun start(options: JSONObject, callback: (Result<JSONObject?>) -> Unit) {
         check(!closed) { "The script has ended." }
         check(active == null && pending == null) { "This script is already recording audio." }
-        if (!hasPermission()) throw SecurityException("Grant AutoJs6 microphone permission in Android app settings before recording audio.")
+        if (!hasPermission()) throw SecurityException("Grant SystemHelper microphone permission in Android app settings before recording audio.")
         val path = options.optString("path", "recording.m4a")
         val file = resolveFile(path) ?: throw SecurityException("The audio output path must be a non-empty file path without NUL bytes.")
         require(options.optString("format", "m4a") in listOf("m4a", "mp4")) { "Audio recording supports m4a/mp4 with AAC audio." }

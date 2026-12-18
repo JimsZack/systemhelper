@@ -21,12 +21,12 @@ import kotlin.math.roundToLong
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
 
 /**
- * `colors.theme` on the new script module layer (roadmap P2.3): the AutoJs6 theme color under script control (theme
+ * `colors.theme` on the new script module layer (roadmap P2.3): the SystemHelper theme color under script control (theme
  * color roadmap P6.2, D17). `set` and `reset` act as explicit choices (an active intelligent library stops), are merged
  * within 500 ms and recorded as "Script: name"; the theme color pages can undo them. Behavior is that of the current
  * module; errors are TypeError / RangeError (D10) and extra arguments a TypeError (T4).
  *
- * zh-CN: 新脚本模块层上的 colors.theme (P2.3): 由脚本控制 AutoJs6 的主题色 (主题色路线图 P6.2, D17). set 与 reset 相当于显式选择 (激活的智能库会停用),
+ * zh-CN: 新脚本模块层上的 colors.theme (P2.3): 由脚本控制 SystemHelper 的主题色 (主题色路线图 P6.2, D17). set 与 reset 相当于显式选择 (激活的智能库会停用),
  * 500 ms 内合并并记录为 "脚本: 名称"; 主题色页面可以撤销. 行为与现有模块相同, 错误为 TypeError / RangeError (D10), 多余参数为 TypeError (T4).
  */
 @ScriptModule(name = "theme", parent = ColorsModule::class, dollarPrefix = false)
@@ -49,7 +49,7 @@ class ColorsThemeModule(private val runtime: ScriptRuntime?) {
         ThemeColorCoordinator.applyFromScript(themeColor, scriptName())
     }
 
-    /** Sets the default theme color of AutoJs6. */
+    /** Sets the default theme color of SystemHelper. */
     @ScriptFunction
     fun reset() {
         val themeColor = ThemeColorManager.resolve(ThemeColorManager.defaultThemeColor.colorPrimary)

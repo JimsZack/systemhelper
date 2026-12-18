@@ -55,7 +55,9 @@
     <string name="content_plugin_package_cache_clear">حذف الحزم التي يحتفظ بها مركز الإضافات (%1$s)? سيتم تنزيلها مرة أخرى عند الحاجة.</string>
     <string name="content_way_of_output_for_recorded_script">اختر طريقة إخراج للنصوص المعاد تصميمها</string>
     <string name="current_available_abi_options">القائمة الحالية لخيارات \"abi\" المتاحة</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper هي أداة آلية لجافا سكريبت لنظام أندرويد, وهي مفتوحة المصدر ومستنسخة من \"hyb1996/Auto.js\".\n\nتوقفت صيانة هذا المشروع. تظل الشيفرة المصدرية والنقاشات السابقة متاحة في مستودع GitHub.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper هي أداة مفتوحة المصدر لأتمتة JavaScript على Android. توفر الأتمتة عبر خدمة إمكانية الوصول, وتحرير الحزم البرمجية وتغليفها, ونظام إضافات.
+
+لمزيد من المعلومات: https://systemhelper.010124.xyz.</string>
     <string name="description_about_app_tips_preference">1. اضغط مع الاستمرار على رمز التطبيق في صفحة \"حول التطبيق والمطور\" للانتقال إلى صفحة خيارات مطور SystemHelper</string>
     <string name="description_accessibility_service">تُعد خدمة تسهيل الاستخدام القدرة الأساسية في SystemHelper لتنفيذ الأتمتة. تُستخدم لقراءة معلومات عناصر الواجهة على الشاشة ومحاكاة تفاعلات مثل [ النقر / السحب / الإدخال ].\n\nتتطلب معظم دوال الأتمتة وكذلك أدوات مثل تحليل التخطيط تمكين خدمة تسهيل الاستخدام لكي تعمل بشكل صحيح.</string>
     <string name="description_ace_action_favorites">تسجل مفضلة الإجراءات إجراءات المحرر التي تستخدمها كثيرا, مثل التشغيل والحفظ والتنسيق وإجراءات القائمة وإجراءات الضغط المطول وإجراءات إعدادات المحرر. اضغط زر النجمة لفتح القائمة, واضغط عنصرا لتكرار الإجراء, واضغط زر النجمة مطولا لتكرار أحدث إجراء, واسحب العناصر لإعادة ترتيبها, واسحب يمينا للتثبيت أو إلغاء التثبيت, واسحب يسارا للحذف.</string>
@@ -136,7 +138,7 @@
     <string name="description_r8_compiler_explicit_preference">معطل افتراضيا. يستخدم runtime.loadJarWithR8 وحده provider R8 ذا المكون المطابق تماما والموقع كتوقيع المضيف. يتطلب هذا المدخل keep rules صريحة وينفذ shrinking و optimization و obfuscation كاملة. يبقى أي فشل في الاختيار أو provider أو الترجمة أو الأثر أو التخزين المؤقت أو التحميل خطأ R8 ولا يرجع أبدا إلى D8/dx. لا تتغير runtime.loadJar ولا runtime.loadJarWithClasspath.</string>
     <string name="description_release_history_preference">عرض سجل إصدارات SystemHelper على GitHub وإحصاءات الفئات الرئيسية.</string>
     <string name="description_restart_strategy">تؤثر استراتيجية إعادة التشغيل فقط في زر إعادة التشغيل في درج الصفحة الرئيسية.\n\nإعادة تشغيل سريعة: تعيد تشغيل التطبيق بسرعة. إذا فشلت عملية إعادة التشغيل أو حدثت حالات غير متوقعة، جرّب التبديل إلى \"إعادة تشغيل مجدولة\".\nإعادة تشغيل مجدولة: تُعدّ مسبقًا مهمة مؤقتة قصيرة. بعد إيقاف التطبيق، سيبدأ مرة أخرى وفق الجدول لتنفيذ إعادة التشغيل.</string>
-    <string name="description_rhino_java_primitive_wrap">عند تفعيل المفتاح (الوضع الافتراضي): سيتم تغليف القيم المُعادة من أساليب Java من الأنواع Number/Boolean/Character ككائنات Java وإتاحتها للسكريبت (باستثناء String). ستكون typeof هي \"object\" و species هي \"JavaObject\"، ويمكن استدعاء أساليب Java، مما يساعد على الحفاظ على خصائص الأنواع الدقيقة في Java وحل زيادة التحميل (overload).\n\nعند إيقاف المفتاح: لن تُغلف الأنواع المذكورة، وستُعرض مباشرة كقيم أولية في JavaScript (number/boolean/سلسلة ذات حرف واحد). ستكون typeof هي نوع JavaScript الموافق، وهو أقرب لدلالات ونظام JavaScript البيئي. لا يزال بالإمكان إعلان مغلّف Java صراحةً باستخدام new، مثل new java.lang.Boolean(true).\n\nانظر: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">عند تفعيل المفتاح (الوضع الافتراضي): سيتم تغليف القيم المُعادة من أساليب Java من الأنواع Number/Boolean/Character ككائنات Java وإتاحتها للسكريبت (باستثناء String). ستكون typeof هي \"object\" و species هي \"JavaObject\"، ويمكن استدعاء أساليب Java، مما يساعد على الحفاظ على خصائص الأنواع الدقيقة في Java وحل زيادة التحميل (overload).\n\nعند إيقاف المفتاح: لن تُغلف الأنواع المذكورة، وستُعرض مباشرة كقيم أولية في JavaScript (number/boolean/سلسلة ذات حرف واحد). ستكون typeof هي نوع JavaScript الموافق، وهو أقرب لدلالات ونظام JavaScript البيئي. لا يزال بالإمكان إعلان مغلّف Java صراحةً باستخدام new، مثل new java.lang.Boolean(true).\n\nانظر: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">تطبيقات مثبتة قد تدير صلاحيات root. افتح التطبيق لمراجعة إعدادات الأذونات أو أضف تطبيقا مرشحا يدويا.</string>
     <string name="description_root_mode_preference">إذا كان الجهاز يستخدم طريقة غير معتادة للحصول على صلاحيات Root أو كانت نتيجة اكتشاف هذه الصلاحيات غير صحيحة, يمكنك اختيار \"فرض وضع Root\" أو \"فرض الوضع بدون Root\".</string>
     <string name="description_root_record_out_file_type_preference">النوع الثنائي: غير قابل للتحرير, وامتداد الملف هو \"auto\"\nنوع JavaScript: يمكن تحريره أو نسخه مباشرة, وامتداد الملف هو \"js\"</string>
@@ -290,7 +292,7 @@
     <string name="error_autojs4_project_main_missing">لا يحتوي project.json الخاص بالمشروع على سكربت main قابل للتشغيل</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">انتهى تشغيل AutoJs4 بشكل غير متوقع</string>
     <string name="error_autojs4_runtime_permission_denied">لا تملك AutoJs4 Runtime الإذن \"%1$s\", امنحه من إعدادات الإضافة</string>
-    <string name="error_cannot_connect_to_github">لا يمكن الاتصال بـ GitHub</string>
+    <string name="error_cannot_connect_to_update_service">لا يمكن الاتصال بخدمة التحديث</string>
     <string name="error_cannot_find_editor_view_from_child_view">لا يمكن العثور على EditorView من عرض الطفل: %s</string>
     <string name="error_check_for_update">فشل في التحقق من التحديثات</string>
     <string name="error_color_library_file_malformed">الملف ليس JSON صالحا</string>
@@ -301,12 +303,12 @@
     <string name="error_color_library_too_many_items">تحتوي مكتبة الألوان \"%1$s\" على أكثر من %2$d لون أو مجموعة</string>
     <string name="error_conditions_not_met_for_record">يتطلب تسجيل السكربتات توفر شرط واحد على الأقل مما يلي:\n- صلاحيات Root\n- صلاحيات Shizuku</string>
     <string name="error_connection_failed_with_host">فشل الاتصال بـ \"%1$s\".</string>
-    <string name="error_corresponding_github_release_may_not_published">قد لم يتم نشر إصدار GitHub المقابل بعد</string>
+    <string name="error_corresponding_release_may_not_published">قد لا يكون الإصدار المقابل لخدمة التحديث قد نُشر بعد</string>
     <string name="error_document_preview_file_too_large">يتجاوز الملف حد المعاينة (%1$s)</string>
     <string name="error_editor_encoding_validation_incomplete">لم يكتمل التحقق من ترميز الملف. افتح ترميز الملف واستخدم إعادة التحميل أو التحويل قبل الحفظ.</string>
     <string name="error_editor_engine_not_responding">محرك المحرر لا يستجيب. تم إلغاء الحفظ أو التشغيل, يرجى المحاولة مرة أخرى</string>
     <string name="error_empty_broadcast_selection">يجب اختيار بث واحد على الأقل</string>
-    <string name="error_empty_github_release_assets">لا توجد أصول إصدار GitHub للتنزيل</string>
+    <string name="error_empty_release_assets">لا توجد أصول إصدار للتنزيل</string>
     <string name="error_explorer_action_archive_busy">لا تزال عملية أخرى على الأرشيف قيد التنفيذ. أعد المحاولة لاحقا.</string>
     <string name="error_explorer_action_archive_changed">تم تعديل الأرشيف أو نقله أو حذفه. افتحه مرة أخرى.</string>
     <string name="error_explorer_action_archive_connection_lost">انقطع الاتصال بإضافة الأرشيف. افتح الأرشيف مرة أخرى.</string>
@@ -352,12 +354,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">تم منع الحفظ لأن وحدات بايت المصدر غير الصالحة قد استبدلت. افتح ترميز الملف واستخدم إعادة التحميل أو التحويل بشكل صريح.</string>
     <string name="error_file_state_unknown_reload_required">حالة الملف الأصلي غير معروفة. أعد تحميل الملف قبل المتابعة.</string>
     <string name="error_gallery_plugin_unavailable">ملحق ⁨3-Maple Image⁩ غير متاح. ثبته أو مكّنه أو حدّثه في مركز الملحقات ثم أعد المحاولة.</string>
-    <string name="error_get_github_latest_release">لا يمكن الحصول على أحدث إصدار من GitHub</string>
+    <string name="error_get_latest_release">لا يمكن الحصول على أحدث إصدار من خدمة التحديث</string>
     <string name="error_illegal_url_argument" formatted="false">يجب أن يبدأ عنوان URL ببروتوكول مثل \"https://\" وهكذا دواليك</string>
     <string name="error_input_fields_check_failed">فشل فحص حقول الإدخال</string>
     <string name="error_installer_plugin_required_for_package_format">لا يمكن تثبيت الحزم بتنسيق %1$s إلا عبر الإضافة %2$s. ثبّتها أو مكّنها في مركز الإضافات.</string>
     <string name="error_invalid_color">لون غير صالح</string>
-    <string name="error_invalid_github_repo">مستودع جيثب غير صالح: %s</string>
+    <string name="error_invalid_update_repository">مستودع التحديث غير صالح: %s</string>
     <string name="error_invalid_ip_address">عنوان إب غير صالح</string>
     <string name="error_invalid_number_input">أدخل عددا صحيحا يساوي 0 أو أكبر</string>
     <string name="error_invalid_path">مسار غير صالح: %1$s</string>
@@ -809,7 +811,7 @@
     <string name="summary_plugin_settings_page_terminal">حجم النص, ألوان الطرفية وخطها, تكامل Node.js, إشعارات اكتمال الأوامر</string>
     <string name="summary_plugin_settings_page_three_stove_agent">الإعداد المسبق الافتراضي, وضع الوصول, مجموعات الأدوات, الحدود, الإدخال الصوتي, الكرة العائمة, التنبيهات</string>
     <string name="summary_plugin_show_official_plugins">عرض الإضافات القابلة للتثبيت عبر الإنترنت من المستودعات الرسمية</string>
-    <string name="summary_plugin_show_third_party_plugins">عرض الإضافات القابلة للتثبيت عبر الإنترنت المدرجة في Auto.js-SDK-Plugins-Garage</string>
+    <string name="summary_plugin_show_third_party_plugins">عرض الإضافات القابلة للتثبيت عبر الإنترنت المدرجة في كتالوج إضافات SystemHelper</string>
     <string name="summary_plugin_variant_priority_manage">عند وجود عدة متغيرات لمحرك الإضافة نفسه، يمكن استخدام الإضافات المتاحة بالترتيب عبر ضبط أولوية المتغيرات</string>
     <string name="summary_plugin_visibility_hidden">هذا المكون الإضافي مخفي من قائمة مركز الإضافات</string>
     <string name="summary_pre_execute_script">تنفيذ قبل ملف البرنامج النصي</string>

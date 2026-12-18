@@ -9,11 +9,11 @@ import java.io.Closeable
  * The part of `video` / `audio` on the Node and Bun bridge that needs the 3-Slate Studio plugin (docs/inrt-slim/ROADMAP.md
  * P6.26, D55): `isAvailable`, `version`, `tasks`, `cancelAll` and the processing methods with their `Async` forms.
  * [RuntimeMediaStudioBridge] answers the recording methods itself and gives every other method of
- * [MediaRecordingScriptArgs.METHODS] to this part: the plugin's in AutoJs6, [PACKAGED_APP] in packaged apps.
+ * [MediaRecordingScriptArgs.METHODS] to this part: the plugin's in SystemHelper, [PACKAGED_APP] in packaged apps.
  *
  * zh-CN: Node 与 Bun 桥接上 `video` / `audio` 中需要 3-Slate Studio 插件的部分 (docs/inrt-slim/ROADMAP.md P6.26, D55): `isAvailable`, `version`,
  * `tasks`, `cancelAll` 以及加工方法与其 `Async` 形态. [RuntimeMediaStudioBridge] 自己应答录制方法, 把 [MediaRecordingScriptArgs.METHODS] 中的其他方法
- * 交给本部分: AutoJs6 中为插件的实现, 打包应用中为 [PACKAGED_APP].
+ * 交给本部分: SystemHelper 中为插件的实现, 打包应用中为 [PACKAGED_APP].
  */
 internal interface RuntimeMediaStudioProcessing : Closeable {
 

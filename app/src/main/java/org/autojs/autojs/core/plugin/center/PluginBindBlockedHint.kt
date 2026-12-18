@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 /**
- * The hint for an official plugin that Android would not let AutoJs6 bind (docs/issues/ROADMAP.md P25, D24 / D29).
+ * The hint for an official plugin that Android would not let SystemHelper bind (docs/issues/ROADMAP.md P25, D24 / D29).
  *
  * A system that blocks one app from starting another (association start and background restrictions, as vivo, ColorOS
  * and Flyme do; an Intent Firewall rule on an emulator does the same) either makes `bindService` throw a

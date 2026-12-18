@@ -53,8 +53,8 @@ internal object PythonLaunchBoundaryPolicy {
         val error = when (classify(location)) {
             PythonLaunchClassification.NOT_PYTHON -> return
             PythonLaunchClassification.PYTHON_SOURCE_REQUIRES_RUNTIME -> {
-                // A packaged app has no Python engine at all (P6.12, D40): the "only available in AutoJs6" message.
-                // zh-CN: 打包应用根本没有 Python 引擎 (P6.12, D40): 给出 "只在 AutoJs6 中可用" 的消息.
+                // A packaged app has no Python engine at all (P6.12, D40): the "only available in SystemHelper" message.
+                // zh-CN: 打包应用根本没有 Python 引擎 (P6.12, D40): 给出 "只在 SystemHelper 中可用" 的消息.
                 PackagedAppUnavailable.check(PackagedAppFeature.PYTHON)
                 PythonLaunchBoundaryError.RUNTIME_NOT_ACTIVATED
             }

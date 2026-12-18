@@ -179,7 +179,7 @@ class R8CompilerRealProviderAndroidTest {
             arguments.getString(ARG_ENABLED) == "true",
         )
         assertTrue("Real R8 provider instrumentation requires API 24 or newer", Build.VERSION.SDK_INT >= 24)
-        assertEquals("Real R8 instrumentation must target canonical AutoJs6", HOST_PACKAGE, context.packageName)
+        assertEquals("Real R8 instrumentation must target canonical SystemHelper", HOST_PACKAGE, context.packageName)
 
         val expectedIdentity = arguments.getString(ARG_DEVICE_IDENTITY).orEmpty().trim()
         assertTrue("Pass the exact device identity through -e $ARG_DEVICE_IDENTITY", expectedIdentity.isNotEmpty())

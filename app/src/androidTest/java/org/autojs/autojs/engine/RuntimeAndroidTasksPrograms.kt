@@ -6,7 +6,7 @@ internal object RuntimeAndroidTasksPrograms {
         const states=await colors.createColorStateList({states:[['!enabled'],[]],colors:['#ff0000','#0000ff']});
         try{
             await colors.setPaintColor(paint,'#00ff00');eq((await paint.getInfo()).color,-16711936,'native paint color');
-            if(!(await paint.measureText('AutoJs6')>0))throw Error('Native Paint text measurement');
+            if(!(await paint.measureText('SystemHelper')>0))throw Error('Native Paint text measurement');
             eq(await states.getColorForState([]),-65536,'disabled color');eq(await states.getColorForState(['enabled']),-16776961,'enabled color');
             const view=await ui.createView('Text',{text:'Owned Android color states',textColor:states}),window=await ui.showLayout(view);
             try{eq(await view.textColor,-16776961,'TextView default');await view.set({enabled:false});eq(await view.textColor,-65536,'TextView disabled');}

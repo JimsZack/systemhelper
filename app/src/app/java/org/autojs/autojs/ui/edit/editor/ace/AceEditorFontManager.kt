@@ -486,9 +486,9 @@ class AceEditorFontManager private constructor(context: Context) {
     companion object {
         private const val CATALOG_KEY_ID = "p256-fc433f8ba81333f7"
         private const val CATALOG_URL =
-            "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Shared-Assets/main/ace-fonts/catalogs/catalog-v1.json"
+            "https://systemhelper.010124.xyz/assets/ace-fonts/catalogs/catalog-v1.json"
         private const val SIGNATURE_URL =
-            "https://raw.githubusercontent.com/SuperMonster003/AutoJs6-Shared-Assets/main/ace-fonts/catalogs/catalog-v1.sig.json"
+            "https://systemhelper.010124.xyz/assets/ace-fonts/catalogs/catalog-v1.sig.json"
 
         @Volatile
         private var instance: AceEditorFontManager? = null

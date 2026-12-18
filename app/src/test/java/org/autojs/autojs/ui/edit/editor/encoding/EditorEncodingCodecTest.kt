@@ -70,7 +70,7 @@ class EditorEncodingCodecTest {
 
     @Test
     fun encodedDigestAddsBomOnlyForSupportedCharsets() {
-        val text = "AutoJs6"
+        val text = "SystemHelper"
         val utf8WithoutBom = EditorEncodingCodec.encodedDigest(
             text = text,
             charset = StandardCharsets.UTF_8,

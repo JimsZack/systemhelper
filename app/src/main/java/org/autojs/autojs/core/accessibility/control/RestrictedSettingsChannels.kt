@@ -21,11 +21,11 @@ import rikka.shizuku.Shizuku
 
 /**
  * The shell channels of [RestrictedSettings] on this device (docs/feedback-680/ROADMAP.md P8.4): Shizuku when it is
- * running and AutoJs6 holds its permission (no prompt), then Root when su is available (the root manager may prompt).
+ * running and SystemHelper holds its permission (no prompt), then Root when su is available (the root manager may prompt).
  * Every function blocks: call them off the main thread (binding the Shizuku user service may take seconds, su may wait
  * for the prompt of the root manager).
  *
- * zh-CN: 本机上 [RestrictedSettings] 的 shell 通道 (docs/feedback-680/ROADMAP.md P8.4): Shizuku 正在运行且 AutoJs6 已获其授权时优先
+ * zh-CN: 本机上 [RestrictedSettings] 的 shell 通道 (docs/feedback-680/ROADMAP.md P8.4): Shizuku 正在运行且 SystemHelper 已获其授权时优先
  * (不会弹窗), 其次是 su 可用时的 Root (Root 管理器可能弹窗). 所有函数都会阻塞, 须在主线程之外调用 (绑定 Shizuku 用户服务可能耗时数秒,
  * su 可能等待 Root 管理器的弹窗).
  */

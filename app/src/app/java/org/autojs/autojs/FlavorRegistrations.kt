@@ -70,8 +70,8 @@ object FlavorRegistrations {
         ScriptRuntimeHostServices.register(ScriptRuntimeHostServices.Slot.INSTALLER) { context, runtime -> InstallerService(context, runtime) }
         ScriptRuntimeHostServices.register(ScriptRuntimeHostServices.Slot.GALLERY) { context, runtime -> GalleryService(context, runtime) }
         ScriptRuntimeHostServices.register(ScriptRuntimeHostServices.Slot.TERMINAL) { context, runtime -> TerminalService(context, runtime) }
-        // The Node / Bun bridge modules of the AutoJs6-only plugins (inrt-slim P6.24, D56).
-        // zh-CN: AutoJs6 专用插件的 Node / Bun 桥模块 (inrt-slim P6.24, D56).
+        // The Node / Bun bridge modules of the SystemHelper-only plugins (inrt-slim P6.24, D56).
+        // zh-CN: SystemHelper 专用插件的 Node / Bun 桥模块 (inrt-slim P6.24, D56).
         NodeBridgePluginModules.register(HostNodeBridgePluginModules)
         // The plugin parts of the Rhino modules that packaged apps can partly use (inrt-slim P6.26, D55).
         // zh-CN: 打包应用中也能部分使用的 Rhino 模块的插件部分 (inrt-slim P6.26, D55).
@@ -104,8 +104,8 @@ object FlavorRegistrations {
         // The automatic settings backups (inrt-slim P6.17, D46). zh-CN: 设置自动备份 (inrt-slim P6.17, D46).
         runCatching { AndroidSettingsAutoBackup.start(application) }
             .onFailure { Log.w(TAG, "Failed to start the automatic settings backups.", it) }
-        // The cleanup of the terminal files left by AutoJs6 versions with the built-in terminal (inrt-slim P6.25, D63).
-        // zh-CN: 清理内置终端时期的 AutoJs6 版本留下的终端文件 (inrt-slim P6.25, D63).
+        // The cleanup of the terminal files left by SystemHelper versions with the built-in terminal (inrt-slim P6.25, D63).
+        // zh-CN: 清理内置终端时期的 SystemHelper 版本留下的终端文件 (inrt-slim P6.25, D63).
         runCatching { TerminalLegacyCleanup.schedule(application) }
             .onFailure { Log.w(TAG, "Failed to schedule the legacy terminal cleanup.", it) }
     }

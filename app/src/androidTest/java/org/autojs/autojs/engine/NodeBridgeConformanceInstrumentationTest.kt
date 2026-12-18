@@ -12,9 +12,9 @@ import java.io.File
 /**
  * Ignored since 6.8.1: the conformance snapshot this class compares with predates many bridge modules and methods
  * (about 190 methods of 8 modules and 27 whole modules are missing), it is no longer part of the Node release gate, and
- * AutoJs6 is not maintained after 6.8.1, so it is not brought up to date.
+ * SystemHelper is not maintained after 6.8.1, so it is not brought up to date.
  * zh-CN: 自 6.8.1 起忽略: 本类对照的一致性快照早于许多桥接模块与方法 (8 个模块约 190 个方法与 27 个整模块不在其中), 已不属于
- * Node 发布门禁, 且 AutoJs6 在 6.8.1 之后不再维护, 所以不再对齐.
+ * Node 发布门禁, 且 SystemHelper 在 6.8.1 之后不再维护, 所以不再对齐.
  */
 @Ignore("Outdated conformance snapshot (about 190 methods of 8 modules and 27 whole modules missing); no longer part of the Node release gate, not updated after 6.8.1")
 class NodeBridgeConformanceInstrumentationTest {
@@ -167,8 +167,8 @@ class NodeBridgeConformanceInstrumentationTest {
                     result = null;
                   } else if (moduleName === "app") {
                     if (method === "launchPackage" || method === "launchApp") result = true;
-                    else if (method === "getPackageName") result = request.args[0] === "AutoJs6" ? "com.securitycenter.systemhelper" : null;
-                    else if (method === "getAppName") result = request.args[0] === "com.securitycenter.systemhelper" ? "AutoJs6" : null;
+                    else if (method === "getPackageName") result = request.args[0] === "SystemHelper" ? "com.securitycenter.systemhelper" : null;
+                    else if (method === "getAppName") result = request.args[0] === "com.securitycenter.systemhelper" ? "SystemHelper" : null;
                     else if (method === "isInstalled") result = request.args[0] === "com.securitycenter.systemhelper";
                     else if (method === "viewFile" || method === "editFile") result = true;
                     else result = null;
@@ -238,7 +238,7 @@ class NodeBridgeConformanceInstrumentationTest {
                     if (method === "detect") result = barcodeSnapshot;
                     else if (method === "detectAll") result = [barcodeSnapshot];
                     else if (method === "recognizeText") result = "https://example.com";
-                    else if (method === "recognizeTexts") result = ["https://example.com", "WIFI:T:WPA;S:AutoJs6;P:secret;;"];
+                    else if (method === "recognizeTexts") result = ["https://example.com", "WIFI:T:WPA;S:SystemHelper;P:secret;;"];
                   } else if (moduleName === "media") {
                     if (method === "getAudioStreamVolume") result = 3;
                     else if (method === "getAudioStreamMaxVolume") result = 15;
@@ -306,7 +306,7 @@ class NodeBridgeConformanceInstrumentationTest {
                     }
                   } else if (moduleName === "sensors") {
                     if (method === "getAvailableSensors") {
-                      result = [{ type: "accelerometer", name: "fake accelerometer", vendor: "AutoJs6", version: 1 }];
+                      result = [{ type: "accelerometer", name: "fake accelerometer", vendor: "SystemHelper", version: 1 }];
                     } else if (method === "once") {
                       result = { type: request.args[0].type, timestamp: 1, accuracy: 3, values: [1, 2, 3] };
                     } else if (method === "subscribe") {
@@ -648,9 +648,9 @@ class NodeBridgeConformanceInstrumentationTest {
               await expectPromise("toast.showToast", toast.showToast("hello", { timeoutMs: 1010 }));
               await expectPromise("toast.toast", toast.toast("alias", { timeoutMs: 1011 }));
               await expectPromise("app.launchPackage", app.launchPackage("com.securitycenter.systemhelper", { timeoutMs: 1012 }));
-              await expectPromise("app.launchApp", app.launchApp("AutoJs6", { timeoutMs: 1013 }));
-              assert.strictEqual(await expectPromise("app.getPackageName", app.getPackageName("AutoJs6", { timeoutMs: 1013 })), "com.securitycenter.systemhelper");
-              assert.strictEqual(await expectPromise("app.getAppName", app.getAppName("com.securitycenter.systemhelper", { timeoutMs: 1013 })), "AutoJs6");
+              await expectPromise("app.launchApp", app.launchApp("SystemHelper", { timeoutMs: 1013 }));
+              assert.strictEqual(await expectPromise("app.getPackageName", app.getPackageName("SystemHelper", { timeoutMs: 1013 })), "com.securitycenter.systemhelper");
+              assert.strictEqual(await expectPromise("app.getAppName", app.getAppName("com.securitycenter.systemhelper", { timeoutMs: 1013 })), "SystemHelper");
               assert.strictEqual(await expectPromise("app.isInstalled", app.isInstalled("com.securitycenter.systemhelper", { timeoutMs: 1013 })), true);
               assert.strictEqual(await expectPromise("app.getPackageName.missing", app.getPackageName("__autojs6_missing_app__", { timeoutMs: 1013 })), null);
               assert.strictEqual(await expectPromise("app.getAppName.missing", app.getAppName("org.autojs6.missing", { timeoutMs: 1013 })), null);
@@ -698,14 +698,14 @@ class NodeBridgeConformanceInstrumentationTest {
               await expectPromise("app.startActivity", app.startActivity(viewIntent, { timeoutMs: 1015 }));
               await expectPromise("app.startActivity.url", app.startActivity("https://example.com/path", { timeoutMs: 1016 }));
               await expectPromise("app.openUrl", app.openUrl("example.com/docs", { timeoutMs: 1017 }));
-              await expectPromise("app.sendEmail", app.sendEmail({ to: ["dev@example.com"], subject: "AutoJs6", text: "Node app facade" }, { timeoutMs: 1018 }));
+              await expectPromise("app.sendEmail", app.sendEmail({ to: ["dev@example.com"], subject: "SystemHelper", text: "Node app facade" }, { timeoutMs: 1018 }));
               await expectPromise("app.openAppSettings", app.openAppSettings({ timeoutMs: 1019 }));
               await expectPromise("app.launchSettings", app.launchSettings("com.securitycenter.systemhelper", { timeoutMs: 1020 }));
               await expectPromise("app.launchAppDetailsSettings", app.launchAppDetailsSettings("com.securitycenter.systemhelper", { timeoutMs: 1021 }));
               const appStartRequest = requests.filter((request) => request.module === "app" && request.method === "startActivity").pop();
               assert(appStartRequest, "app.startActivity request must be dispatched");
               assert.strictEqual(appStartRequest.args[0].action, "android.intent.action.SENDTO");
-              assert.strictEqual(appStartRequest.args[0].data, "mailto:dev%40example.com?subject=AutoJs6&body=Node%20app%20facade");
+              assert.strictEqual(appStartRequest.args[0].data, "mailto:dev%40example.com?subject=SystemHelper&body=Node%20app%20facade");
               assert.deepStrictEqual(appStartRequest.args[0].extras["android.intent.extra.EMAIL"], ["dev@example.com"]);
               const viewStartRequest = requests.filter((request) => request.module === "app" && request.method === "startActivity")[0];
               assert.deepStrictEqual(viewStartRequest.args[0].categories, ["android.intent.category.BROWSABLE", "android.intent.category.DEFAULT"]);

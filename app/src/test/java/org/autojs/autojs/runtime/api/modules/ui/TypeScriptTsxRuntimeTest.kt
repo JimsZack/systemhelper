@@ -176,7 +176,7 @@ class TypeScriptTsxRuntimeTest {
                     directory.resolve("settings.gradle.kts").isFile &&
                         directory.resolve("app/src/main/res/values/strings.xml").isFile
                 },
-        ) { "Unable to locate the AutoJs6 root" }
+        ) { "Unable to locate the SystemHelper root" }
     }
 
     companion object {

@@ -116,7 +116,7 @@ class CodegenModelOperationsTest {
         val f = ModelManagementTestFixtures(temporary.root)
         val installed = f.installed(1)
         val actions = actions(f)
-        assertTrue(actions.readModelCard(installed.key).startsWith("# AutoJs6"))
+        assertTrue(actions.readModelCard(installed.key).startsWith("# SystemHelper"))
         requireNotNull(f.store.installedFile(installed.key)).appendBytes(byteArrayOf(1))
         assertThrows(FileNotFoundException::class.java) { actions.readModelCard(installed.key) }
     }

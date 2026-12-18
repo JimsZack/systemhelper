@@ -48,7 +48,7 @@ import java.util.concurrent.atomic.AtomicReference
 object MainThreadWatchdog {
 
     private const val TAG = "MainThreadWatchdog"
-    private const val THREAD_NAME = "AutoJs6-main-thread-watchdog"
+    private const val THREAD_NAME = "SystemHelper-main-thread-watchdog"
 
     /** Waiting time for the parts of a report that take locks of other threads. zh-CN: 报告中需要其他线程的锁的部分的等待时间. */
     private const val HELPER_TIMEOUT_MILLIS = 2_000L

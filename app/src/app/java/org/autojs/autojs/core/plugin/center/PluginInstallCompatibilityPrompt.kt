@@ -9,7 +9,7 @@ import com.securitycenter.systemhelper.R
 /**
  * Applies all pre-download compatibility checks in a safe order.
  *
- * A plugin that is not installed and needs a higher AutoJs6 version is asked about first, before
+ * A plugin that is not installed and needs a higher SystemHelper version is asked about first, before
  * the checks against the device.
  *
  * A matrix-selected downgrade must never reach Android's package installer as
@@ -45,12 +45,12 @@ object PluginInstallCompatibilityPrompt {
     }
 
     /**
-     * A plugin that is not installed and needs a higher AutoJs6 version could not be enabled once installed
+     * A plugin that is not installed and needs a higher SystemHelper version could not be enabled once installed
      * ([PluginHostRequirementPolicy.asksBeforeInstall]): say so before the download and go on only when the user insists.
-     * Updates that need a higher AutoJs6 version are not offered, so they never get here. Returns the dialog shown, or
+     * Updates that need a higher SystemHelper version are not offered, so they never get here. Returns the dialog shown, or
      * null when nothing is asked and [onContinue] ran at once.
-     * zh-CN: 未安装且需要更高 AutoJs6 版本的插件, 安装后无法启用 ([PluginHostRequirementPolicy.asksBeforeInstall]): 下载之前先说明, 用户坚持时才继续.
-     * 需要更高 AutoJs6 版本的更新不提供, 因此不会走到这里. 返回已显示的对话框; 无需询问时立即执行 [onContinue] 并返回 null.
+     * zh-CN: 未安装且需要更高 SystemHelper 版本的插件, 安装后无法启用 ([PluginHostRequirementPolicy.asksBeforeInstall]): 下载之前先说明, 用户坚持时才继续.
+     * 需要更高 SystemHelper 版本的更新不提供, 因此不会走到这里. 返回已显示的对话框; 无需询问时立即执行 [onContinue] 并返回 null.
      */
     internal fun showHostVersionPrompt(context: Context, item: PluginCenterItem, onCancel: () -> Unit = {}, onContinue: () -> Unit): MaterialDialog? {
         val hostVersionCode = item.hostVersionCode ?: BuildConfig.VERSION_CODE.toLong()

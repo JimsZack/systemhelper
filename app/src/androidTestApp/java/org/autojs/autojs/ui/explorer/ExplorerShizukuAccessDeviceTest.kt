@@ -47,13 +47,13 @@ import java.util.concurrent.atomic.AtomicReference
  * The refusal of Shizuku, chosen from the access options of the file manager, is explained, the access stays standard, and
  * the next choice asks again (docs/multi-column/ROADMAP.md P10.2). The first tests answer the request themselves; the one
  * that starts with `realDialog` answers the dialog of a running Shizuku on an emulator and is skipped without the argument
- * `shizuku.realDialog=true`; it needs a Shizuku that has no answer for AutoJs6 yet
+ * `shizuku.realDialog=true`; it needs a Shizuku that has no answer for SystemHelper yet
  * (`tools/multi-column/shizuku_refusal_check.py`). A refusal for good cannot be reached there: the dialog of Shizuku 13 has
  * no such choice (the one of Sui has). Screenshots of the messages go to the cache directory with the argument
  * `shizuku.screenshots=true`.
  *
  * zh-CN: 从文件管理器的访问方式中选择 Shizuku 后被拒绝时给出说明, 访问方式保持普通访问, 再次选择会重新申请 (docs/multi-column/ROADMAP.md P10.2). 前几项测试自行
- * 答复申请; 以 `realDialog` 开头的测试在模拟器上答复正在运行的 Shizuku 的弹窗, 没有参数 `shizuku.realDialog=true` 时跳过; 它需要尚未对 AutoJs6 作出答复的
+ * 答复申请; 以 `realDialog` 开头的测试在模拟器上答复正在运行的 Shizuku 的弹窗, 没有参数 `shizuku.realDialog=true` 时跳过; 它需要尚未对 SystemHelper 作出答复的
  * Shizuku (`tools/multi-column/shizuku_refusal_check.py`). 拒绝且不再询问在那里无法出现: Shizuku 13 的弹窗没有该选项 (Sui 的有). 参数
  * `shizuku.screenshots=true` 时把提示的截图写入缓存目录.
  */
@@ -239,7 +239,7 @@ class ExplorerShizukuAccessDeviceTest {
     private fun assumeRealDialog() {
         assumeTrue("Only with shizuku.realDialog=true, on an emulator", arguments.getString("shizuku.realDialog") == "true" && Build.HARDWARE == "ranchu")
         assertTrue("Shizuku runs", WrappedShizuku.isInstalled(targetContext) && waitUntil { WrappedShizuku.isRunning() })
-        assertTrue("Shizuku has no answer for AutoJs6 yet", !ShizukuPermission(targetContext).has())
+        assertTrue("Shizuku has no answer for SystemHelper yet", !ShizukuPermission(targetContext).has())
     }
 
     private fun installWithFake(locale: Locale): FakeBackend {

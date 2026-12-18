@@ -1948,7 +1948,7 @@ private class AiPluginAskThreadFactory(
     private val counter: AtomicInteger = AtomicInteger(),
 ) {
     fun named(role: String): ThreadFactory = ThreadFactory { runnable ->
-        Thread(runnable, "AutoJs6-AiPlugin-$role-${counter.incrementAndGet()}")
+        Thread(runnable, "SystemHelper-AiPlugin-$role-${counter.incrementAndGet()}")
     }
 }
 

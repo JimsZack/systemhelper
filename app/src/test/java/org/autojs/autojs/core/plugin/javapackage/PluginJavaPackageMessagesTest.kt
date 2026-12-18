@@ -60,7 +60,7 @@ class PluginJavaPackageMessagesTest {
         assertEquals(default["error_plugin_java_package_incompatible"], PluginJavaPackageMessages.INCOMPATIBLE)
         assertEquals(default["error_plugin_java_package_packaged"], PluginJavaPackageMessages.PACKAGED)
         assertEquals(
-            "The Java class net.sourceforge.pinyin4j.PinyinHelper is provided by the official plugin \"Pinyin4j\", but the installed version does not export it. Update the plugin to 1.4.0 or later in AutoJs6 > Plugin center.",
+            "The Java class net.sourceforge.pinyin4j.PinyinHelper is provided by the official plugin \"Pinyin4j\", but the installed version does not export it. Update the plugin to 1.4.0 or later in SystemHelper > Plugin center.",
             PluginJavaPackageMessages.unavailable("net.sourceforge.pinyin4j.PinyinHelper", pinyin4j, Reason.INCOMPATIBLE, packaged = false),
         )
         Reason.entries.forEach { reason ->
@@ -76,27 +76,27 @@ class PluginJavaPackageMessagesTest {
     }
 
     /**
-     * A library AutoJs6 includes and packaged apps do not (inrt-slim D43, D44, P6.10): a packaged app is told that it is only
-     * available in AutoJs6, followed by the alternative when there is one; AutoJs6 itself has the library and gets nothing.
+     * A library SystemHelper includes and packaged apps do not (inrt-slim D43, D44, P6.10): a packaged app is told that it is only
+     * available in SystemHelper, followed by the alternative when there is one; SystemHelper itself has the library and gets nothing.
      */
     @Test
     fun hostOnlyTellsAPackagedAppAndNothingElse() {
         val hostOnly = { name: String -> PluginJavaPackageCatalog.hostOnlyOf(name)!! }
         assertEquals(
-            "The Java class com.google.zxing.qrcode.QRCodeWriter belongs to ZXing, which is only available in AutoJs6, not in packaged applications. " +
+            "The Java class com.google.zxing.qrcode.QRCodeWriter belongs to ZXing, which is only available in SystemHelper, not in packaged applications. " +
                 "To use ZXing, put its core jar (com.google.zxing:core) in the project and load it with runtime.loadJar: jars in the project are converted to DEX when the app is packaged.",
             PluginJavaPackageMessages.hostOnly("com.google.zxing.qrcode.QRCodeWriter", hostOnly("com.google.zxing.qrcode.QRCodeWriter"), packaged = true),
         )
         assertEquals(
-            "The Java class de.psdev.licensesdialog.LicensesDialog belongs to LicensesDialog, which is only available in AutoJs6, not in packaged applications.",
+            "The Java class de.psdev.licensesdialog.LicensesDialog belongs to LicensesDialog, which is only available in SystemHelper, not in packaged applications.",
             PluginJavaPackageMessages.hostOnly("de.psdev.licensesdialog.LicensesDialog", hostOnly("de.psdev.licensesdialog.LicensesDialog"), packaged = true),
         )
         assertEquals(
-            "The Java class com.google.zxing.client.android.Intents belongs to ZXing Android Embedded, which is only available in AutoJs6, not in packaged applications.",
+            "The Java class com.google.zxing.client.android.Intents belongs to ZXing Android Embedded, which is only available in SystemHelper, not in packaged applications.",
             PluginJavaPackageMessages.hostOnly("com.google.zxing.client.android.Intents", hostOnly("com.google.zxing.client.android.Intents"), packaged = true),
         )
         assertNull(PluginJavaPackageMessages.hostOnly("com.google.zxing.qrcode.QRCodeWriter", hostOnly("com.google.zxing.qrcode.QRCodeWriter"), packaged = false))
-        // The Rhino messages of such a name: the notice in a packaged app (the inrt flavor), nothing in AutoJs6.
+        // The Rhino messages of such a name: the notice in a packaged app (the inrt flavor), nothing in SystemHelper.
         val none = unavailableAs(null)
         mapOf(
             "TypeError: [JavaPackage com.google.zxing.qrcode.QRCodeWriter] is not a function, it is object." to "com.google.zxing.qrcode.QRCodeWriter",
@@ -112,20 +112,20 @@ class PluginJavaPackageMessagesTest {
     fun retiredNamesTheModulesThatReplaceTheLibrary() {
         val retired = { prefix: String -> PluginJavaPackageCatalog.RETIRED.single { it.prefix == prefix } }
         assertEquals(
-            "The Java class com.ibm.icu.text.Transliterator belongs to ICU4J, which AutoJs6 no longer includes since 6.8.0.",
+            "The Java class com.ibm.icu.text.Transliterator belongs to ICU4J, which SystemHelper no longer includes since 6.8.0.",
             PluginJavaPackageMessages.retired("com.ibm.icu.text.Transliterator", retired("com.ibm.icu"), packaged = false),
         )
         assertEquals(
-            "The Java class javax.mail.Session belongs to JavaMail, which AutoJs6 no longer includes since 6.8.0. Use the mail module instead, provided by the plugin \"3-Stamp Mail\" (AutoJs6 > Plugin center).",
+            "The Java class javax.mail.Session belongs to JavaMail, which SystemHelper no longer includes since 6.8.0. Use the mail module instead, provided by the plugin \"3-Stamp Mail\" (SystemHelper > Plugin center).",
             PluginJavaPackageMessages.retired("javax.mail.Session", retired("javax.mail"), packaged = false),
         )
         assertEquals(
-            "The Java class com.google.mlkit.vision.common.InputImage belongs to ML Kit, which AutoJs6 no longer includes since 6.8.0. Use the ocr / barcode module instead, provided by the plugin \"ML Kit OCR (Chinese)\" / \"ML Kit Barcode\" (AutoJs6 > Plugin center).",
+            "The Java class com.google.mlkit.vision.common.InputImage belongs to ML Kit, which SystemHelper no longer includes since 6.8.0. Use the ocr / barcode module instead, provided by the plugin \"ML Kit OCR (Chinese)\" / \"ML Kit Barcode\" (SystemHelper > Plugin center).",
             PluginJavaPackageMessages.retired("com.google.mlkit.vision.common.InputImage", retired("com.google.mlkit"), packaged = false),
         )
         // A packaged app has no Plugin center: only the first sentence.
         assertEquals(
-            "The Java class javax.mail.Session belongs to JavaMail, which AutoJs6 no longer includes since 6.8.0.",
+            "The Java class javax.mail.Session belongs to JavaMail, which SystemHelper no longer includes since 6.8.0.",
             PluginJavaPackageMessages.retired("javax.mail.Session", retired("javax.mail"), packaged = true),
         )
     }
@@ -200,7 +200,7 @@ class PluginJavaPackageMessagesTest {
     fun javaLibrariesGetsTheGuidanceOfEachPackage() {
         val lang3 = PluginJavaPackageCatalog.entryOf("org.apache.commons.lang3.StringUtils")!!
         assertEquals(
-            "The Java class org.apache.commons.lang3.StringUtils is provided by the official plugin \"Java Libraries\", which is not installed. Install the plugin in AutoJs6 > Plugin center.",
+            "The Java class org.apache.commons.lang3.StringUtils is provided by the official plugin \"Java Libraries\", which is not installed. Install the plugin in SystemHelper > Plugin center.",
             PluginJavaPackageMessages.unavailable("org.apache.commons.lang3.StringUtils", lang3, Reason.NOT_INSTALLED, packaged = false),
         )
         assertEquals(
@@ -218,7 +218,7 @@ class PluginJavaPackageMessagesTest {
         val incompatible = { name: String ->
             when (BuildConfig.isInrt) {
                 true -> "The Java class $name is provided by the official plugin \"Java Libraries\". Install and enable the plugin (1.0.0 or later) on this device."
-                else -> "The Java class $name is provided by the official plugin \"Java Libraries\", but the installed version does not export it. Update the plugin to 1.0.0 or later in AutoJs6 > Plugin center."
+                else -> "The Java class $name is provided by the official plugin \"Java Libraries\", but the installed version does not export it. Update the plugin to 1.0.0 or later in SystemHelper > Plugin center."
             }
         }
         val misses = listOf(

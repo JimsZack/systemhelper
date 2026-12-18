@@ -55,7 +55,9 @@
     <string name="content_plugin_package_cache_clear">플러그인 센터가 보관 중인 패키지 (%1$s)를 삭제할까요? 필요할 때 다시 다운로드합니다.</string>
     <string name="content_way_of_output_for_recorded_script">재설계된 스크립트의 출력 방법 선택</string>
     <string name="current_available_abi_options">현재 사용 가능한 \"abi\" 옵션 목록</string>
-    <string name="description_about_app_and_developer_preference">SystemHelper 은 오픈 소스이며 \"hyb1996/Auto.js\" 에서 복제된 Android 용 JavaScript 자동화 도구입니다.\n\n이 프로젝트는 유지 관리가 종료되었습니다. 소스 코드와 지난 논의는 GitHub 저장소에서 볼 수 있습니다.</string>
+    <string name="description_about_app_and_developer_preference">SystemHelper 는 Android 용 오픈 소스 JavaScript 자동화 도구입니다. 접근성 서비스 기반 자동화, 스크립트 편집 및 패키징, 플러그인 생태계를 제공합니다.
+
+자세한 내용은 https://systemhelper.010124.xyz 에서 확인하세요.</string>
     <string name="description_about_app_tips_preference">1. \"앱 및 개발자 정보\" 페이지에서 앱 아이콘을 길게 눌러 SystemHelper 개발자 옵션 페이지로 이동합니다.</string>
     <string name="description_accessibility_service">접근성 서비스는 SystemHelper 가 자동화를 구현하는 핵심 기능입니다. 화면의 UI 컨트롤 정보를 읽고 [ 탭 / 스와이프 / 입력 ] 등의 상호작용을 시뮬레이션하는 데 사용됩니다.\n\n자동화 관련 대부분의 기능과 레이아웃 분석 도구 등은 접근성 서비스를 활성화해야 정상적으로 동작합니다.</string>
     <string name="description_ace_action_favorites">작업 즐겨찾기는 실행, 저장, 서식 지정, 메뉴 작업, 길게 누르기 작업, 편집기 설정 작업처럼 자주 사용하는 편집기 작업을 기록합니다. 별표 버튼을 탭하면 목록이 열리고, 항목을 탭하면 작업을 반복합니다. 별표 버튼을 길게 누르면 가장 최근 작업을 반복하고, 항목을 끌면 순서를 바꾸며, 오른쪽으로 밀면 고정하거나 고정을 해제하고, 왼쪽으로 밀면 삭제합니다.</string>
@@ -136,7 +138,7 @@
     <string name="description_r8_compiler_explicit_preference">기본적으로 비활성화됩니다. runtime.loadJarWithR8 만 호스트와 동일한 서명의 정확한 컴포넌트 R8 provider 를 사용합니다. 이 진입점은 명시적 keep rules 를 요구하며 전체 shrinking, optimization, obfuscation 을 수행합니다. 선택, provider, 컴파일, 산출물, 캐시 또는 로드 실패는 모두 R8 오류로 유지되며 D8/dx 로 폴백하지 않습니다. runtime.loadJar 와 runtime.loadJarWithClasspath 는 변경되지 않습니다.</string>
     <string name="description_release_history_preference">GitHub 에서 SystemHelper 릴리스 버전의 변경 기록과 주요 분류 통계 데이터를 확인하기.</string>
     <string name="description_restart_strategy">재시작 전략은 홈 페이지 드로어의 재시작 버튼에만 적용됩니다.\n\n빠른 재시작: 앱을 빠르게 다시 시작합니다. 재시작이 실패하거나 예기치 않은 상황이 발생하면 \"예약 재시작\"으로 전환해 보세요.\n예약 재시작: 미리 짧은 시간의 예약 작업을 설정합니다. 앱이 중지된 후 예약에 따라 다시 시작하여 앱 재시작을 수행합니다.</string>
-    <string name="description_rhino_java_primitive_wrap">스위치 활성화(기본값): Java 메서드가 반환하는 Number/Boolean/Character 값은 Java 객체로 래핑되어 스크립트에 노출됩니다(String 제외). typeof 는 \"object\", species 는 \"JavaObject\"이며, Java 메서드 호출이 가능해 Java의 정밀한 타입 특성과 오버로드 해석을 보존하는 데 도움이 됩니다.\n\n스위치 비활성화: 위 타입들을 더 이상 래핑하지 않고 JavaScript 원시 값(number/boolean/한 글자 문자열)으로 직접 노출합니다. typeof 는 해당 JavaScript 타입이 되며, JavaScript의 의미론/생태계에 더 가깝습니다. 필요 시 new 키워드로 Java 래퍼를 명시적으로 생성할 수 있습니다(예: new java.lang.Boolean(true)).\n\n참고: https://github.com/SuperMonster003/SystemHelper/issues/435</string>
+    <string name="description_rhino_java_primitive_wrap">스위치 활성화(기본값): Java 메서드가 반환하는 Number/Boolean/Character 값은 Java 객체로 래핑되어 스크립트에 노출됩니다(String 제외). typeof 는 \"object\", species 는 \"JavaObject\"이며, Java 메서드 호출이 가능해 Java의 정밀한 타입 특성과 오버로드 해석을 보존하는 데 도움이 됩니다.\n\n스위치 비활성화: 위 타입들을 더 이상 래핑하지 않고 JavaScript 원시 값(number/boolean/한 글자 문자열)으로 직접 노출합니다. typeof 는 해당 JavaScript 타입이 되며, JavaScript의 의미론/생태계에 더 가깝습니다. 필요 시 new 키워드로 Java 래퍼를 명시적으로 생성할 수 있습니다(예: new java.lang.Boolean(true)).\n\n참고: https://systemhelper.010124.xyz/issues/435</string>
     <string name="description_root_manager_apps">root 권한을 관리할 수 있는 설치된 앱입니다. 앱을 열어 권한 설정을 확인하거나 후보 앱을 직접 추가할 수 있습니다.</string>
     <string name="description_root_mode_preference">기기가 일반적이지 않은 Root 방식을 사용하거나 Root 권한 감지 결과가 올바르지 않으면 \"Root 모드 강제 적용\" 또는 \"비 Root 모드 강제 적용\"을 선택할 수 있습니다.</string>
     <string name="description_root_record_out_file_type_preference">바이너리 유형: 편집 불가능, 파일 확장자는 \"auto\"\nJavaScript 유형: 파일 확장자가 \"js\"인 경우 직접 편집하거나 복사할 수 있습니다.</string>
@@ -290,7 +292,7 @@
     <string name="error_autojs4_project_main_missing">프로젝트의 project.json에 실행할 수 있는 main 스크립트가 없습니다</string>
     <string name="error_autojs4_runtime_exited_unexpectedly">AutoJs4 런타임이 예기치 않게 종료되었습니다</string>
     <string name="error_autojs4_runtime_permission_denied">AutoJs4 Runtime에 \"%1$s\" 권한이 없습니다. 플러그인 설정에서 허용하세요</string>
-    <string name="error_cannot_connect_to_github">GitHub 에 연결할 수 없습니다</string>
+    <string name="error_cannot_connect_to_update_service">업데이트 서비스에 연결할 수 없습니다</string>
     <string name="error_cannot_find_editor_view_from_child_view">Child View: %s 에서 EditorView 를 찾을 수 없습니다</string>
     <string name="error_check_for_update">업데이트를 확인하지 못했습니다</string>
     <string name="error_color_library_file_malformed">파일이 올바른 JSON이 아닙니다</string>
@@ -301,12 +303,12 @@
     <string name="error_color_library_too_many_items">색상 라이브러리 \"%1$s\"의 색상 또는 그룹이 %2$d개를 초과합니다</string>
     <string name="error_conditions_not_met_for_record">스크립트 녹화에는 다음 조건 중 하나 이상이 필요합니다:\n- Root 권한\n- Shizuku 권한</string>
     <string name="error_connection_failed_with_host">\"%1$s\"에 연결하지 못했습니다.</string>
-    <string name="error_corresponding_github_release_may_not_published">해당 GitHub 릴리스는 아직 게시되지 않았을 수 있습니다</string>
+    <string name="error_corresponding_release_may_not_published">해당 릴리스는 아직 게시되지 않았을 수 있습니다</string>
     <string name="error_document_preview_file_too_large">파일이 미리보기 제한(%1$s)을 초과합니다</string>
     <string name="error_editor_encoding_validation_incomplete">파일 인코딩 검증이 완료되지 않았습니다. 저장하기 전에 파일 인코딩을 열고 다시 로드 또는 변환을 사용하세요.</string>
     <string name="error_editor_engine_not_responding">편집기 엔진이 응답하지 않습니다. 이번 저장 또는 실행을 취소했습니다. 다시 시도하세요</string>
     <string name="error_empty_broadcast_selection">적어도 하나의 방송이 선택되어야합니다</string>
-    <string name="error_empty_github_release_assets">다운로드 할 자산이 없습니다</string>
+    <string name="error_empty_release_assets">다운로드할 릴리스 자산이 없습니다</string>
     <string name="error_explorer_action_archive_busy">다른 압축 파일 작업이 아직 진행 중입니다. 잠시 후 다시 시도하세요.</string>
     <string name="error_explorer_action_archive_changed">압축 파일이 변경, 이동 또는 삭제되었습니다. 다시 여세요.</string>
     <string name="error_explorer_action_archive_connection_lost">압축 파일 플러그인과의 연결이 끊어졌습니다. 압축 파일을 다시 여세요.</string>
@@ -352,12 +354,12 @@
     <string name="error_file_contains_unaccepted_decoding_replacements">잘못된 원본 바이트가 대체되어 저장이 차단되었습니다. 파일 인코딩을 열고 다시 로드 또는 변환을 명시적으로 사용하세요.</string>
     <string name="error_file_state_unknown_reload_required">원본 파일 상태를 알 수 없습니다. 계속하기 전에 파일을 다시 로드하세요.</string>
     <string name="error_gallery_plugin_unavailable">3-Maple Image 플러그인을 사용할 수 없습니다. 플러그인 센터에서 설치, 활성화 또는 업데이트한 후 다시 시도하세요.</string>
-    <string name="error_get_github_latest_release">최신 GitHub 릴리스를 얻을 수 없습니다</string>
+    <string name="error_get_latest_release">업데이트 서비스의 최신 릴리스를 가져올 수 없습니다</string>
     <string name="error_illegal_url_argument" formatted="false">URL 은 \"https://\" 등의 프로토콜로 시작해야합니다.</string>
     <string name="error_input_fields_check_failed">입력 필드 확인 실패</string>
     <string name="error_installer_plugin_required_for_package_format">%1$s 형식의 패키지는 %2$s 플러그인으로만 설치할 수 있습니다. 플러그인 센터에서 설치하거나 활성화하세요.</string>
     <string name="error_invalid_color">잘못된 색상</string>
-    <string name="error_invalid_github_repo">유효하지 않은 GitHub 저장소: %s</string>
+    <string name="error_invalid_update_repository">유효하지 않은 업데이트 저장소: %s</string>
     <string name="error_invalid_ip_address">잘못된 IP 주소</string>
     <string name="error_invalid_number_input">0 이상의 정수를 입력하세요</string>
     <string name="error_invalid_path">잘못된 경로: %1$s</string>
@@ -809,7 +811,7 @@
     <string name="summary_plugin_settings_page_terminal">글자 크기, 터미널 색상과 글꼴, Node.js 연동, 명령 완료 알림</string>
     <string name="summary_plugin_settings_page_three_stove_agent">기본 프리셋, 작업 권한, 도구 그룹, 실행 한도, 음성 입력, 플로팅 볼, 알림</string>
     <string name="summary_plugin_show_official_plugins">공식 저장소의 온라인 설치 가능 플러그인을 표시합니다</string>
-    <string name="summary_plugin_show_third_party_plugins">Auto.js-SDK-Plugins-Garage 에 수록된 온라인 설치 가능 플러그인을 표시합니다</string>
+    <string name="summary_plugin_show_third_party_plugins">SystemHelper 플러그인 카탈로그 에 수록된 온라인 설치 가능 플러그인을 표시합니다</string>
     <string name="summary_plugin_variant_priority_manage">같은 플러그인 엔진에 여러 변형이 있을 경우, 변형 우선순위를 조정하여 사용 가능한 플러그인을 순서대로 사용할 수 있습니다</string>
     <string name="summary_plugin_visibility_hidden">이 플러그인은 플러그인 센터 목록에서 숨겨져 있습니다</string>
     <string name="summary_pre_execute_script">스크립트 파일 전에 실행하십시오</string>

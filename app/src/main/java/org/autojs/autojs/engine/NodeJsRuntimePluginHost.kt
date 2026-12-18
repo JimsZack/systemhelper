@@ -62,7 +62,7 @@ object NodeJsRuntimePluginHost {
     private val binderDeathCount = AtomicLong(0L)
     private val reconnectCount = AtomicLong(0L)
     private val binderCallExecutor = Executors.newCachedThreadPool { runnable ->
-        Thread(runnable, "AutoJs6-Node-Plugin-Rpc").apply { isDaemon = true }
+        Thread(runnable, "SystemHelper-Node-Plugin-Rpc").apply { isDaemon = true }
     }
     private val connectionPool = LinkedHashMap<ComponentName, PooledConnection>()
     private val executionRegistry = NodeRuntimePluginExecutionRegistry<AcquiredRuntime>()

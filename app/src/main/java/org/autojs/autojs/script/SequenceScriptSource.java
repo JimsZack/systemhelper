@@ -60,24 +60,24 @@ public class SequenceScriptSource extends JavaScriptSource {
         if (ENGINE_QUICKJS.equals(mFirstScriptSource.getEngineName()) ||
                 ENGINE_QUICKJS.equals(mSecondScriptSource.getEngineName())) {
             throw new IllegalArgumentException(
-                    "QuickJS launch source does not support AutoJs6 preExecuteScript"
+                    "QuickJS launch source does not support SystemHelper preExecuteScript"
             );
         }
         if (ENGINE_BUN.equals(mFirstScriptSource.getEngineName()) ||
                 ENGINE_BUN.equals(mSecondScriptSource.getEngineName())) {
             throw new IllegalArgumentException(
-                    "Bun launch source does not support AutoJs6 preExecuteScript"
+                    "Bun launch source does not support SystemHelper preExecuteScript"
             );
         }
         String resolved = super.getEngineName();
         if (ENGINE_QUICKJS.equals(resolved)) {
             throw new IllegalArgumentException(
-                    "QuickJS launch source does not support AutoJs6 preExecuteScript"
+                    "QuickJS launch source does not support SystemHelper preExecuteScript"
             );
         }
         if (ENGINE_BUN.equals(resolved)) {
             throw new IllegalArgumentException(
-                    "Bun launch source does not support AutoJs6 preExecuteScript"
+                    "Bun launch source does not support SystemHelper preExecuteScript"
             );
         }
         return resolved;

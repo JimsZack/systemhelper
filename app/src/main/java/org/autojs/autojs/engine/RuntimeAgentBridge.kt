@@ -13,12 +13,12 @@ import org.autojs.autojs.runtime.api.ai.AiAgentCodedFailure
 import org.autojs.autojs.runtime.api.ai.AiAgentContractValues
 
 /**
- * The `ai.agent` bridge of Node / Bun. In AutoJs6 the clients own runs of the Agent registry ([RuntimeAgentHostRuns], made by
- * [hostRuns]; the plugin still owns execution); packaged apps give the calls to the installed AutoJs6 host
+ * The `ai.agent` bridge of Node / Bun. In SystemHelper the clients own runs of the Agent registry ([RuntimeAgentHostRuns], made by
+ * [hostRuns]; the plugin still owns execution); packaged apps give the calls to the installed SystemHelper host
  * ([RuntimeAgentRemote]), which keeps working without the plugin part (docs/inrt-slim/ROADMAP.md P6.26, D55).
  *
- * zh-CN: Node / Bun 的 `ai.agent` 桥接. 在 AutoJs6 中客户端拥有 Agent 运行登记中的运行 ([RuntimeAgentHostRuns], 由 [hostRuns] 创建; 执行仍由插件负责);
- * 打包应用把调用交给已安装的 AutoJs6 宿主 ([RuntimeAgentRemote]), 不需要插件部分也照常可用 (docs/inrt-slim/ROADMAP.md P6.26, D55).
+ * zh-CN: Node / Bun 的 `ai.agent` 桥接. 在 SystemHelper 中客户端拥有 Agent 运行登记中的运行 ([RuntimeAgentHostRuns], 由 [hostRuns] 创建; 执行仍由插件负责);
+ * 打包应用把调用交给已安装的 SystemHelper 宿主 ([RuntimeAgentRemote]), 不需要插件部分也照常可用 (docs/inrt-slim/ROADMAP.md P6.26, D55).
  */
 internal class RuntimeAgentBridge(
     private val context: Context,

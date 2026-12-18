@@ -121,7 +121,7 @@ class CompanionUnattendedTasks(private val directory: File) {
     @Synchronized
     fun interrupted(record: Record, now: Long): Record {
         if (record.state.finished) return record
-        val ended = record.copy(state = TaskState.FAILED, code = Code.INTERRUPTED, detail = "The process of AutoJs6 ended during ${record.phase}", updatedAt = now)
+        val ended = record.copy(state = TaskState.FAILED, code = Code.INTERRUPTED, detail = "The process of SystemHelper ended during ${record.phase}", updatedAt = now)
         runCatching { save(ended) }
         return ended
     }

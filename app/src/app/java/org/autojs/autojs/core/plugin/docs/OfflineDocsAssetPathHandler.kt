@@ -67,7 +67,7 @@ class OfflineDocsAssetPathHandler private constructor(
     )
 
     companion object {
-        const val DOMAIN = "offline-docs.autojs6.local"
+        const val DOMAIN = "offline-docs.systemhelper.local"
         const val PATH_PREFIX = "/"
         const val BASE_URL = "https://$DOMAIN/"
         const val ENTRY_POINT_URL = "$BASE_URL${OfflineDocsPluginContract.ENTRY_POINT}"

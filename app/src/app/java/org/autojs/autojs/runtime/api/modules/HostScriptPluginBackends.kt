@@ -13,11 +13,11 @@ import org.autojs.autojs.runtime.api.modules.mediastudio.Video
 import org.autojs.autojs.runtime.api.modules.mediastudio.VideoBackend
 
 /**
- * The plugin backends of AutoJs6 for the Rhino modules that also work in packaged apps (docs/inrt-slim/ROADMAP.md P6.26,
+ * The plugin backends of SystemHelper for the Rhino modules that also work in packaged apps (docs/inrt-slim/ROADMAP.md P6.26,
  * D55): 3-Chime Alarm ([Alarms]), 3-Slate Studio ([Video], [Audio]), Batch Rename ([BatchRename]) and 3-Stove Agent
  * ([AiAgentPlugin]), registered by `FlavorRegistrations.install`.
  *
- * zh-CN: AutoJs6 为打包应用中也能部分使用的 Rhino 模块提供的插件后端 (docs/inrt-slim/ROADMAP.md P6.26, D55): 3-Chime Alarm ([Alarms]),
+ * zh-CN: SystemHelper 为打包应用中也能部分使用的 Rhino 模块提供的插件后端 (docs/inrt-slim/ROADMAP.md P6.26, D55): 3-Chime Alarm ([Alarms]),
  * 3-Slate Studio ([Video], [Audio]), Batch Rename ([BatchRename]) 与 3-Stove Agent ([AiAgentPlugin]), 由 `FlavorRegistrations.install` 登记.
  *
  * Created by Claude (Opus 5.5) on Nov 27, 2026.

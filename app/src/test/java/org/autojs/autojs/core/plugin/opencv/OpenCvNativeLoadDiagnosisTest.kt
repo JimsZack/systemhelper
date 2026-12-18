@@ -34,7 +34,7 @@ class OpenCvNativeLoadDiagnosisTest {
     private val linkError = "java.lang.UnsatisfiedLinkError: dlopen failed: \"/data/user/0/com.securitycenter.systemhelper/files/libopencv_java4.so\" " +
             "is for EM_AARCH64 (183) instead of EM_X86_64 (62)"
 
-    /** AutoJs6 installed with `--abi arm64-v8a` on an x86_64 emulator: the translated process cannot load the library. */
+    /** SystemHelper installed with `--abi arm64-v8a` on an x86_64 emulator: the translated process cannot load the library. */
     private val translatedHost = Facts(
         reason = linkError,
         processInstructionSet = "arm64",
@@ -44,7 +44,7 @@ class OpenCvNativeLoadDiagnosisTest {
         nativeAbi = "x86_64",
     )
 
-    /** x86_64 AutoJs6 with an arm64-only OpenCV plugin: the loader fell back to the arm64-v8a library. */
+    /** x86_64 SystemHelper with an arm64-only OpenCV plugin: the loader fell back to the arm64-v8a library. */
     private val pluginLacksProcessAbi = Facts(
         reason = linkError,
         processInstructionSet = "x86_64",
@@ -64,8 +64,8 @@ class OpenCvNativeLoadDiagnosisTest {
             "Process ABI: arm64-v8a; device ABIs: x86_64, arm64-v8a; selected ABI: arm64-v8a; ABIs in the OpenCV plugin: arm64-v8a",
             lines[1],
         )
-        assertTrue(lines[2], lines[2].startsWith("AutoJs6 runs as a translated arm64-v8a process, while the native ABI of this device is x86_64."))
-        assertTrue(lines[2], lines[2].contains("Install the x86_64 package of AutoJs6"))
+        assertTrue(lines[2], lines[2].startsWith("SystemHelper runs as a translated arm64-v8a process, while the native ABI of this device is x86_64."))
+        assertTrue(lines[2], lines[2].contains("Install the x86_64 package of SystemHelper"))
     }
 
     @Test

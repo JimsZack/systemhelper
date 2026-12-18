@@ -229,10 +229,10 @@ public class ProcessShell extends AbstractShell {
             // Log.d(TAG, commandResult.toString());
         } catch (Exception e) {
             // @Overwrite by SuperMonster003 on Apr 26, 2022.
-            //  ! Try writing exception into commandResult and make it visible to AutoJs6 console.
+            //  ! Try writing exception into commandResult and make it visible to SystemHelper console.
             //  ! Example (for non-root devices): log(shell('date', true));
             //  ! zh-CN:
-            //  ! 尝试将异常信息写入 commandResult 并于 AutoJs6 控制台可见.
+            //  ! 尝试将异常信息写入 commandResult 并于 SystemHelper 控制台可见.
             //  ! 例如 (对于非 root 权限设备): log(shell('date', true));
             //  !
             //  # throw new ScriptInterruptedException(e);

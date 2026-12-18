@@ -16,7 +16,7 @@ import org.autojs.autojs.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**
- * "Open with AutoJs6" for companion packs (docs/companion/ROADMAP.md P4.1, T11): the exported entry of the `VIEW`
+ * "Open with SystemHelper" for companion packs (docs/companion/ROADMAP.md P4.1, T11): the exported entry of the `VIEW`
  * filters on `application/octet-stream`, `application/zip` and the suffix `.aj6pack`, transparent and without a
  * task of its own in the recent apps. It reads only `pack.json` (the first entry, T3) to tell a pack from any other
  * file: a pack (also one that fails later checks, which the failure page explains) goes on to
@@ -24,7 +24,7 @@ import com.securitycenter.systemhelper.R
  * such as a plain zip or a settings archive) gets a note and the entry ends, removing the task it started (R1: the
  * entry never applies anything by itself).
  *
- * zh-CN: 伴生包的 "用 AutoJs6 打开" (ROADMAP P4.1, T11): 导出的入口, 接 `application/octet-stream`, `application/zip` 与后缀 `.aj6pack`
+ * zh-CN: 伴生包的 "用 SystemHelper 打开" (ROADMAP P4.1, T11): 导出的入口, 接 `application/octet-stream`, `application/zip` 与后缀 `.aj6pack`
  * 的 `VIEW`, 透明且不在最近任务中留下自己的任务. 只读 `pack.json` (第一个条目, T3) 来区分伴生包与其他文件: 伴生包 (包括之后的校验会失败的,
  * 由失败页说明) 连同读取权限交给 [CompanionPackApplyActivity]; 其他文件 (`NOT_A_ZIP`, `MANIFEST_NOT_FIRST`, 例如普通 zip 或设置归档) 给出
  * 提示后结束, 并移除它启动的任务 (R1: 入口从不自行应用任何内容).

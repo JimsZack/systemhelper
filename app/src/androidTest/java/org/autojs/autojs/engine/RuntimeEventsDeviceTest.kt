@@ -71,7 +71,7 @@ class RuntimeEventsDeviceTest {
         Thread.sleep(500)
         // ADB's direct event injection did not enter accessibility's key filter on these devices.
         // Use the platform uinput fixture path so F8 traverses InputReader and the real key filter.
-        val name="AutoJs6-events-${UUID.randomUUID()}"
+        val name="SystemHelper-events-${UUID.randomUUID()}"
         val file=File(context.getExternalFilesDir(null),"events-keys-${UUID.randomUUID()}.json")
         file.writeText("""
             {"id":1,"command":"register","name":"$name","vid":6354,"pid":11330,"bus":"usb","configuration":[{"type":100,"data":[1]},{"type":101,"data":[66]}]}

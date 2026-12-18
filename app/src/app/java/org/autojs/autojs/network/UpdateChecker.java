@@ -57,7 +57,6 @@ import retrofit2.adapter.rxjava2.RxJava2CallAdapterFactory;
 
 import java.io.IOException;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 import java.util.concurrent.Executor;
@@ -77,9 +76,6 @@ import java.util.stream.Collectors;
 @SuppressLint("CheckResult")
 public class UpdateChecker {
 
-    public static final String URL_BASE_GITHUB_RAW = "https://raw.githubusercontent.com/";
-    public static final String URL_BASE_GITHUB_HOME = "https://github.com/";
-
     private static final String TAG = UpdateChecker.class.getSimpleName();
 
     private final Handler mHandler = new Handler(Looper.getMainLooper());
@@ -96,9 +92,12 @@ public class UpdateChecker {
     private final AppUpdateSource mSourceOverride;
     private final String mGitHubMainBranch;
     private final String mGitHubVersionProperties;
+    private final String mServiceBaseUrl;
+    private final String mVersionPropertiesUrl;
+    private final String mLatestReleaseUrl;
+    private final String mChangelogBaseUrl;
 
     private final String mUrlVersionPropsRaw;
-    private final String mRrlVersionPropsBlob;
     private final GitHubChangeLogProvider mGitHubChangelogFileProvider;
 
     private MaterialDialog mUpdateDialog;
@@ -110,6 +109,10 @@ public class UpdateChecker {
                           String gitHubRepo,
                           String gitHubMainBranch,
                           String gitHubVersionProperties,
+                          String serviceBaseUrl,
+                          String versionPropertiesUrl,
+                          String latestReleaseUrl,
+                          String changelogBaseUrl,
                           GitHubChangeLogProvider gitHubChangelogFileProvider,
                           PromptMode promptMode,
                           SimpleObserver<ResponseBody> callback
@@ -127,14 +130,16 @@ public class UpdateChecker {
         mGitHubRepo = mSourceOverride != null ? mSourceOverride.getRepo() : gitHubRepo;
         mGitHubMainBranch = gitHubMainBranch;
         mGitHubVersionProperties = gitHubVersionProperties;
+        mServiceBaseUrl = serviceBaseUrl;
+        mVersionPropertiesUrl = versionPropertiesUrl;
+        mLatestReleaseUrl = latestReleaseUrl;
+        mChangelogBaseUrl = changelogBaseUrl;
         mGitHubChangelogFileProvider = gitHubChangelogFileProvider;
 
         if (mSourceOverride != null) {
             mUrlVersionPropsRaw = mSourceOverride.getVersionPropertiesUrl();
-            mRrlVersionPropsBlob = mSourceOverride.getVersionPropertiesUrl();
         } else {
-            mUrlVersionPropsRaw = URL_BASE_GITHUB_RAW + gitHubUser + "/" + gitHubRepo + "/" + gitHubMainBranch + "/" + gitHubVersionProperties;
-            mRrlVersionPropsBlob = URL_BASE_GITHUB_HOME + gitHubUser + "/" + gitHubRepo + "/" + "blob" + "/" + gitHubMainBranch + "/" + gitHubVersionProperties;
+            mUrlVersionPropsRaw = mVersionPropertiesUrl;
         }
     }
 
@@ -166,30 +171,19 @@ public class UpdateChecker {
             mPendingDialog.show();
         }
 
-        AtomicReference<String> errorBlob = new AtomicReference<>();
-        AtomicReference<String> errorRaw = new AtomicReference<>();
+        AtomicReference<String> errorVersionProps = new AtomicReference<>();
 
-        Observable<ResponseBody> obsBlobSafe = getStreamingApi()
-                .streamingUrl(mRrlVersionPropsBlob)
-                .subscribeOn(Schedulers.io())
-                .onErrorResumeNext(e -> {
-                    Log.d(TAG, "Error from obsBlobSafe while parsing " + mGitHubVersionProperties);
-                    errorBlob.set(e.getMessage());
-                    e.printStackTrace();
-                    return Observable.empty();
-                });
-
-        Observable<ResponseBody> obsRawSafe = getStreamingApi()
+        Observable<ResponseBody> obsVersionPropsSafe = getStreamingApi()
                 .streamingUrl(mUrlVersionPropsRaw)
                 .subscribeOn(Schedulers.io())
                 .onErrorResumeNext(e -> {
-                    Log.d(TAG, "Error from obsRawSafe while parsing " + mGitHubVersionProperties);
-                    errorRaw.set(e.getMessage());
+                    Log.d(TAG, "Error while retrieving " + mGitHubVersionProperties);
+                    errorVersionProps.set(e.getMessage());
                     e.printStackTrace();
                     return Observable.empty();
                 });
 
-        Observable.amb(mSourceOverride != null ? List.of(obsRawSafe) : Arrays.asList(obsBlobSafe, obsRawSafe))
+        obsVersionPropsSafe
                 .observeOn(AndroidSchedulers.mainThread())
                 .switchIfEmpty(Observable.error(new ObservableEmptyException()))
                 .subscribe(new SimpleObserver<>() {
@@ -257,18 +251,8 @@ public class UpdateChecker {
                                         .build().show();
                                 return;
                             }
-                            if (errorBlob.get() != null || errorRaw.get() != null) {
-                                StringBuilder message = new StringBuilder();
-                                if (errorBlob.get() != null) {
-                                    message.append("Error message of blob:\n\n").append(errorBlob.get());
-                                }
-                                if (errorRaw.get() != null) {
-                                    if (message.length() > 0) {
-                                        message.append("\n\n");
-                                    }
-                                    message.append("Error message of raw:\n\n").append(errorRaw.get());
-                                }
-                                new Dialog.Builder.Prompt(mContext, R.string.error_check_for_update, message.toString())
+                            if (errorVersionProps.get() != null) {
+                                new Dialog.Builder.Prompt(mContext, R.string.error_check_for_update, errorVersionProps.get())
                                         .positiveText(R.string.dialog_button_dismiss)
                                         .positiveColorRes(R.color.dialog_button_default)
                                         .build().show();
@@ -296,7 +280,8 @@ public class UpdateChecker {
 
     @NonNull
     private StreamingUrlApi getStreamingApi() {
-        return getStreamingApi(UpdateChecker.URL_BASE_GITHUB_HOME);
+        String baseUrl = mServiceBaseUrl.endsWith("/") ? mServiceBaseUrl : mServiceBaseUrl + "/";
+        return getStreamingApi(baseUrl);
     }
 
     @NonNull
@@ -367,23 +352,25 @@ public class UpdateChecker {
         mGitHubExecutor.execute(() -> {
             GitHubRelease release;
             try {
-                GitHubReleaseClient client = mSourceOverride != null
-                        ? GitHubReleaseClient.create(context, mSourceOverride.getApiBaseUrl())
-                        : GitHubReleaseClient.create(context);
-                release = client.getLatestRelease(mGitHubUser, mGitHubRepo);
+                if (mSourceOverride != null) {
+                    GitHubReleaseClient client = GitHubReleaseClient.create(context, mSourceOverride.getApiBaseUrl());
+                    release = client.getLatestRelease(mGitHubUser, mGitHubRepo);
+                } else {
+                    release = ReleaseManifestClient.create(context).getLatestRelease(mLatestReleaseUrl);
+                }
             } catch (GitHubRepositoryNotFoundException e) {
                 e.printStackTrace();
-                Dialog.setDialogContent(mUpdateDialog, context.getString(R.string.error_invalid_github_repo, mGitHubRepo));
+                Dialog.setDialogContent(mUpdateDialog, context.getString(R.string.error_invalid_update_repository, mGitHubRepo));
                 return;
             } catch (GitHubApiException | GitHubResponseFormatException e) {
-                // Non-2xx answers (no release, rate limit, invalid token) and malformed JSON: show GitHub's reason.
-                // zh-CN: 非 2xx 应答 (无 release, 限流, 令牌无效) 与 JSON 格式异常: 附带 GitHub 给出的原因.
+                // Non-2xx answers (no release, rate limit, invalid token) and malformed JSON: show the service's reason.
+                // zh-CN: 非 2xx 应答 (无 release, 限流, 令牌无效) 与 JSON 格式异常: 附带更新服务给出的原因.
                 e.printStackTrace();
-                Dialog.setDialogContent(mUpdateDialog, context.getString(R.string.error_get_github_latest_release) + "\n\n" + e.getMessage());
+                Dialog.setDialogContent(mUpdateDialog, context.getString(R.string.error_get_latest_release) + "\n\n" + e.getMessage());
                 return;
             } catch (IOException | RuntimeException e) {
                 e.printStackTrace();
-                Dialog.setDialogContent(mUpdateDialog, R.string.error_cannot_connect_to_github);
+                Dialog.setDialogContent(mUpdateDialog, R.string.error_cannot_connect_to_update_service);
                 return;
             }
 
@@ -391,7 +378,7 @@ public class UpdateChecker {
 
             String releaseTag = release.getTagName();
             if (!isTagMatches(releaseTag, propVersion)) {
-                Dialog.setDialogContent(mUpdateDialog, R.string.error_corresponding_github_release_may_not_published);
+                Dialog.setDialogContent(mUpdateDialog, R.string.error_corresponding_release_may_not_published);
                 return;
             }
 
@@ -402,7 +389,7 @@ public class UpdateChecker {
             List<GitHubReleaseAsset> assets = release.getAssets();
             if (assets.isEmpty()) {
                 mHandler.post(() -> new Dialog.Builder
-                        .Prompt(context, R.string.error_empty_github_release_assets)
+                        .Prompt(context, R.string.error_empty_release_assets)
                         .build().show());
                 return;
             }
@@ -430,61 +417,39 @@ public class UpdateChecker {
         if (urlSuffix.startsWith("/")) {
             urlSuffix = urlSuffix.substring(1);
         }
-        if (urlSuffix.startsWith("http://") || urlSuffix.startsWith("https://")) {
-            throw new IllegalArgumentException("Field \"mGitHubChangelogFileProvider\" for UpdataChecker should provide a relative path instead of a full url");
-        }
-        String urlBlob = "https://github.com/" + mGitHubUser + "/" + mGitHubRepo + "/blob/" + mGitHubMainBranch + "/" + urlSuffix;
-        String urlRaw = "https://raw.githubusercontent.com/" + mGitHubUser + "/" + mGitHubRepo + "/" + mGitHubMainBranch + "/" + urlSuffix;
-
-        Observable<Spanned> obsBlob = getStreamingApi()
-                .streamingUrl(urlBlob)
-                .subscribeOn(Schedulers.io())
-                .onErrorResumeNext(e -> {
-                    Log.d(TAG, "Error from obsBlob while parsing latest changelog from " + urlBlob);
-                    e.printStackTrace();
-                    return Observable.never();
-                })
-                .flatMap(responseBody -> {
-                    try {
-                        String content = responseBody.string().trim();
-                        Log.d(TAG, "Respond body string (first 500) got from github: " + content.substring(0, Math.min(content.length(), 500)));
-                        String html = parseLatestChangelogFromHtml(content);
-                        if (html != null && !html.isBlank()) {
-                            String assembledHtml = assembleBlobDependenciesForSingleVersion(html, versionInfo.getVersionName(), urlBlob);
-                            return Observable.just(Html.fromHtml(assembledHtml, Html.FROM_HTML_MODE_COMPACT));
-                        }
-                    } catch (Exception e) {
-                        e.printStackTrace();
-                    }
-                    return Observable.never();
-                });
+        String urlRaw = urlSuffix.startsWith("http://") || urlSuffix.startsWith("https://")
+                ? urlSuffix
+                : mChangelogBaseUrl.replaceAll("/+$", "") + "/" + urlSuffix;
 
         Observable<Spanned> obsRaw = getStreamingApi()
                 .streamingUrl(urlRaw)
                 .subscribeOn(Schedulers.io())
                 .onErrorResumeNext(e -> {
-                    Log.d(TAG, "Error from obsRawSafe while parsing latest changelog from " + urlRaw);
+                    Log.d(TAG, "Error while retrieving latest changelog from " + urlRaw);
                     e.printStackTrace();
                     return Observable.never();
                 })
                 .flatMap(responseBody -> {
                     try {
                         String content = responseBody.string().trim();
-                        Log.d(TAG, "Respond body string got from github: " + content);
                         String markdown = parseLatestChangelogFromMarkdown(content, releaseTag);
                         if (markdown != null && !markdown.isBlank()) {
                             String assembledMarkdown = assembleRawDependenciesForSingleVersion(markdown, versionInfo.getVersionName(), urlRaw);
                             String assembledHtml = MarkdownHtml.markdownToHtml(assembledMarkdown);
                             return Observable.just(Html.fromHtml(assembledHtml, Html.FROM_HTML_MODE_COMPACT));
                         }
+                        String html = parseLatestChangelogFromHtml(content);
+                        if (html != null && !html.isBlank()) {
+                            String assembledHtml = assembleBlobDependenciesForSingleVersion(html, versionInfo.getVersionName(), urlRaw);
+                            return Observable.just(Html.fromHtml(assembledHtml, Html.FROM_HTML_MODE_COMPACT));
+                        }
                     } catch (Exception e) {
                         e.printStackTrace();
                     }
                     return Observable.never();
                 });
 
-
-        Observable.amb(Arrays.asList(obsBlob, obsRaw))
+        obsRaw
                 .observeOn(AndroidSchedulers.mainThread())
                 .timeout(23, TimeUnit.SECONDS)
                 .subscribe(
@@ -728,12 +693,20 @@ public class UpdateChecker {
         private String mGitHubRepo;
         private String mGitHubMainBranch = "main";
         private String mGitHubVersionProperties = "version.properties";
-        private GitHubChangeLogProvider mGitHubChangelogFileProvider = languageTag -> "app/src/main/assets-app/doc/CHANGELOG-" + languageTag + ".md";
+        private String mServiceBaseUrl;
+        private String mVersionPropertiesUrl;
+        private String mLatestReleaseUrl;
+        private String mChangelogBaseUrl;
+        private GitHubChangeLogProvider mGitHubChangelogFileProvider = languageTag -> "CHANGELOG-" + languageTag + ".md";
 
         public Builder(Context context) {
             mContext = context;
-            mGitHubUser = context.getString(R.string.github_repository_owner);
-            mGitHubRepo = context.getString(R.string.github_repository_name);
+            mGitHubUser = "";
+            mGitHubRepo = "";
+            mServiceBaseUrl = context.getString(R.string.systemhelper_base_url);
+            mVersionPropertiesUrl = context.getString(R.string.systemhelper_version_properties_url);
+            mLatestReleaseUrl = context.getString(R.string.systemhelper_latest_release_url);
+            mChangelogBaseUrl = context.getString(R.string.systemhelper_changelog_url);
         }
 
         public Builder(@NonNull View view) {
@@ -766,6 +739,26 @@ public class UpdateChecker {
             return this;
         }
 
+        public Builder setServiceBaseUrl(String serviceBaseUrl) {
+            mServiceBaseUrl = serviceBaseUrl;
+            return this;
+        }
+
+        public Builder setVersionPropertiesUrl(String versionPropertiesUrl) {
+            mVersionPropertiesUrl = versionPropertiesUrl;
+            return this;
+        }
+
+        public Builder setLatestReleaseUrl(String latestReleaseUrl) {
+            mLatestReleaseUrl = latestReleaseUrl;
+            return this;
+        }
+
+        public Builder setChangelogBaseUrl(String changelogBaseUrl) {
+            mChangelogBaseUrl = changelogBaseUrl;
+            return this;
+        }
+
         public Builder setPromptMode(PromptMode promptMode) {
             mPromptMode = promptMode;
             return this;
@@ -783,6 +776,10 @@ public class UpdateChecker {
                     mGitHubRepo,
                     mGitHubMainBranch,
                     mGitHubVersionProperties,
+                    mServiceBaseUrl,
+                    mVersionPropertiesUrl,
+                    mLatestReleaseUrl,
+                    mChangelogBaseUrl,
                     mGitHubChangelogFileProvider,
                     mPromptMode,
                     mCallback

@@ -203,8 +203,8 @@ class Loopers(val scriptRuntime: ScriptRuntime) {
 
     /**
      * Warns once when the script ends because nothing is left to run while async functions wait for a Promise: a pending Promise
-     * does not keep a script alive (appendix C Q7 of Rhino-For-AutoJs6). `exit()` and a manual stop end the script on purpose.
-     * zh-CN: 脚本因无事可做而结束, 而 async 函数仍在等待 Promise 时警告一次: 未落定的 Promise 不会让脚本继续运行 (Rhino-For-AutoJs6 附录 C Q7). exit() 与手动停止是有意结束, 不提示.
+     * does not keep a script alive (appendix C Q7 of Rhino-For-SystemHelper). `exit()` and a manual stop end the script on purpose.
+     * zh-CN: 脚本因无事可做而结束, 而 async 函数仍在等待 Promise 时警告一次: 未落定的 Promise 不会让脚本继续运行 (Rhino-For-SystemHelper 附录 C Q7). exit() 与手动停止是有意结束, 不提示.
      */
     private fun warnAboutPendingAwaits() {
         if (!endedByItself()) return

@@ -16,7 +16,7 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
  * written to the cache once they are left forward. [permissions] are the ticked entries of the permission wizard, null
  * until the permission step ticks the granted ones (D14), [accessibility] the switch of the accessibility service.
  * [files] are the ticked paths of the working directory (P2.3, none at first) with the count and bytes they came to
- * ([filesCount] / [filesBytes]); [includeHost] ticks the AutoJs6 package (T18, off at first). [name] is the name shown
+ * ([filesCount] / [filesBytes]); [includeHost] ticks the SystemHelper package (T18, off at first). [name] is the name shown
  * by the pack, [document] the content URI the user created ([locationRequested] once the system page was opened),
  * [written] what the write produced, [failure] why it failed and [incompleteDeleted] whether the incomplete document is
  * gone.
@@ -27,7 +27,7 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
  * [plugins] 为按显示顺序排列的已勾选插件 (包名到 [Mode]), 插件步骤设定初始勾选 (全部插件, 能内嵌的内嵌, D3) 之前为 null. [settings] 为设置步骤
  * 的状态 (原样复用设置导出的分类与口令步骤, T4), [settingsPart] 为向前离开设置步骤时写到缓存的设置归档. [permissions] 为勾选的权限向导条目,
  * 权限步骤预选已授予的条目 (D14) 之前为 null, [accessibility] 为无障碍服务开关. [files] 为勾选的工作目录路径 (P2.3, 初始不选), 以及它们对应的
- * 文件数与字节数 ([filesCount] / [filesBytes]); [includeHost] 勾选 AutoJs6 安装包 (T18, 初始不勾选). [name] 为伴生包显示的名称, [document] 为
+ * 文件数与字节数 ([filesCount] / [filesBytes]); [includeHost] 勾选 SystemHelper 安装包 (T18, 初始不勾选). [name] 为伴生包显示的名称, [document] 为
  * 用户创建的 content URI (打开系统页面后 [locationRequested] 为 true), [written] 为写出结果, [failure] 为失败原因, [incompleteDeleted] 表示不完整的文档是否已删除.
  */
 data class CompanionPackExportState(
@@ -297,10 +297,10 @@ data class CompanionPackExportState(
             }
 
         /**
-         * The estimated bytes of the pack: the embedded packages ([embeddedBytes], [hostBytes] when the AutoJs6 package
+         * The estimated bytes of the pack: the embedded packages ([embeddedBytes], [hostBytes] when the SystemHelper package
          * is ticked), the settings archive, the files with the zip records of every entry and `pack.json`. Files are
          * counted uncompressed, so the estimate errs upwards for them.
-         * zh-CN: 伴生包的预计字节数: 内嵌的安装包 ([embeddedBytes], 勾选 AutoJs6 安装包时另加 [hostBytes]), 设置归档, 文件, 以及每个条目的 zip
+         * zh-CN: 伴生包的预计字节数: 内嵌的安装包 ([embeddedBytes], 勾选 SystemHelper 安装包时另加 [hostBytes]), 设置归档, 文件, 以及每个条目的 zip
          * 记录与 `pack.json`. 文件按未压缩大小计算, 因此对文件的估计偏大.
          */
         @JvmStatic

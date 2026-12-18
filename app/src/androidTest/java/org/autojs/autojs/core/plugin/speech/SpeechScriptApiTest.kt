@@ -134,7 +134,7 @@ class SpeechScriptApiTest {
             try { speech.models.remove("nope"); } catch (e) { r.removeCode = e.code; }
             r.setDefault = speech.models.setDefault("tts", "tts.fake.zh").isDefault;
             r.catalog = speech.models.refreshCatalog();
-            var rec = speech.recognize("hello.wav", { language: "en", hotwords: ["AutoJs6"] });
+            var rec = speech.recognize("hello.wav", { language: "en", hotwords: ["SystemHelper"] });
             r.recognized = [rec.text, rec.durationMillis, rec.segments.length, rec.language, rec.warnings.length, rec.warnings[0].code];
             var pcm = speech.recognize(new Int16Array(8000), { sampleRate: 8000 });
             r.pcm = [pcm.durationMillis, /^fake:pcm-.*\.wav$/.test(pcm.segments[0].text)];

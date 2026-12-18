@@ -94,7 +94,7 @@ object GalleryPickPolicy {
         if (kept.isEmpty() && offered.isNotEmpty()) {
             throw GalleryErrorMapper.failure(
                 GalleryErrorCodes.ACCESS_DENIED,
-                "none of the ${offered.size} picked images is readable for scripts (is the storage permission of AutoJs6 granted?)",
+                "none of the ${offered.size} picked images is readable for scripts (is the storage permission of SystemHelper granted?)",
             )
         }
         return kept.values.toList()

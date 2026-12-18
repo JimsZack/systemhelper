@@ -194,13 +194,13 @@ class XlsxErrorMapperTest {
             fail("a background host must not open the viewer")
         } catch (e: XlsxPluginException) {
             assertEquals(XlsxErrorCodes.UI_REQUIRES_FOREGROUND, e.code)
-            assertEquals("xlsx.view needs AutoJs6 in the foreground to show the viewer", e.error.message)
+            assertEquals("xlsx.view needs SystemHelper in the foreground to show the viewer", e.error.message)
             assertSame(e.error, XlsxErrorMapper.fromThrowable(e, call))
         }
         val refusedStart = SecurityException("background activity start blocked")
         val launch = XlsxViewerLauncher.foregroundRequired("SheetViewSession.show", refusedStart)
         assertEquals(XlsxErrorCodes.UI_REQUIRES_FOREGROUND, launch.code)
-        assertEquals("SheetViewSession.show needs AutoJs6 in the foreground to show the viewer: background activity start blocked", launch.error.message)
+        assertEquals("SheetViewSession.show needs SystemHelper in the foreground to show the viewer: background activity start blocked", launch.error.message)
         assertSame(refusedStart, launch.cause)
     }
 
@@ -228,7 +228,7 @@ class XlsxErrorMapperTest {
             fail("a background host must not fall back to a new viewer")
         } catch (e: XlsxPluginException) {
             assertEquals(XlsxErrorCodes.UI_REQUIRES_FOREGROUND, e.code)
-            assertEquals("xlsx.view needs AutoJs6 in the foreground to show the viewer: the viewer session t1 is not visible", e.error.message)
+            assertEquals("xlsx.view needs SystemHelper in the foreground to show the viewer: the viewer session t1 is not visible", e.error.message)
             assertSame(closed, e.cause)
         }
         val io = XlsxErrorMapper.failure(XlsxErrorCodes.IO_ERROR, "cannot read")
@@ -257,7 +257,7 @@ class XlsxErrorMapperTest {
             fail("an unclaimed takeover must fail")
         } catch (e: XlsxPluginException) {
             assertEquals(XlsxErrorCodes.UI_REQUIRES_FOREGROUND, e.code)
-            assertEquals("xlsx.view needs AutoJs6 in the foreground to show the viewer: the plugin did not take over the visible viewer", e.error.message)
+            assertEquals("xlsx.view needs SystemHelper in the foreground to show the viewer: the plugin did not take over the visible viewer", e.error.message)
         }
     }
 }

@@ -51,9 +51,9 @@ object WrappedShizuku {
     private const val TAG = "WrappedShizuku"
     private const val SERVICE_BIND_TIMEOUT_MILLIS = 10_000L
 
-    // The Shizuku server sends its binder when a process of AutoJs6 comes to the foreground, so a command run right after
+    // The Shizuku server sends its binder when a process of SystemHelper comes to the foreground, so a command run right after
     // the process starts may come before it (docs/feedback-680/ROADMAP.md D13).
-    // zh-CN: Shizuku 服务端在 AutoJs6 的进程进入前台时才发送 binder, 因此进程刚启动时执行的命令可能早于 binder 到达 (docs/feedback-680/ROADMAP.md D13).
+    // zh-CN: Shizuku 服务端在 SystemHelper 的进程进入前台时才发送 binder, 因此进程刚启动时执行的命令可能早于 binder 到达 (docs/feedback-680/ROADMAP.md D13).
     private const val BINDER_WAIT_TIMEOUT_MILLIS = 3_000L
 
     private val mRequestCode = when {
@@ -161,10 +161,10 @@ object WrappedShizuku {
 
     /**
      * Starts binding the user service on a new thread without waiting for it, as [ShizukuServiceBindGate] allows; called
-     * when the state is read while Shizuku runs and grants AutoJs6 but the service is not bound (D13). Starting AutoJs6
+     * when the state is read while Shizuku runs and grants SystemHelper but the service is not bound (D13). Starting SystemHelper
      * reads no state, so it still binds nothing (see MainActivity.onStart).
-     * zh-CN: 在新线程上发起用户服务绑定且不等待, 次数由 [ShizukuServiceBindGate] 限制; 在 Shizuku 正在运行且已授权 AutoJs6 而服务未绑定时读取状态会调用它
-     * (D13). 启动 AutoJs6 时不读取状态, 因此仍不绑定 (见 MainActivity.onStart).
+     * zh-CN: 在新线程上发起用户服务绑定且不等待, 次数由 [ShizukuServiceBindGate] 限制; 在 Shizuku 正在运行且已授权 SystemHelper 而服务未绑定时读取状态会调用它
+     * (D13). 启动 SystemHelper 时不读取状态, 因此仍不绑定 (见 MainActivity.onStart).
      */
     private fun bindUserServiceInBackground() {
         val attempt = mBackgroundBindGate.next(SystemClock.elapsedRealtime()) ?: return
@@ -203,9 +203,9 @@ object WrappedShizuku {
     }
 
     /**
-     * Whether Shizuku runs and grants AutoJs6. When it does and the user service is not bound, reading this starts
+     * Whether Shizuku runs and grants SystemHelper. When it does and the user service is not bound, reading this starts
      * binding it in the background (D13), as [hasService] does.
-     * zh-CN: Shizuku 是否正在运行且已授权 AutoJs6. 是且用户服务尚未绑定时, 读取它会在后台发起绑定 (D13), 与 [hasService] 相同.
+     * zh-CN: Shizuku 是否正在运行且已授权 SystemHelper. 是且用户服务尚未绑定时, 读取它会在后台发起绑定 (D13), 与 [hasService] 相同.
      */
     @ScriptInterface
     fun isOperational(): Boolean {
@@ -222,10 +222,10 @@ object WrappedShizuku {
     fun isRunning() = mHasBinder
 
     /**
-     * Whether the user service is bound. Reading it while Shizuku runs and grants AutoJs6 but the service is not bound
+     * Whether the user service is bound. Reading it while Shizuku runs and grants SystemHelper but the service is not bound
      * starts binding it in the background without waiting (at most two attempts until it connects), so a script polling
      * it sees true once the service process has started, instead of false until a command is run (D13).
-     * zh-CN: 用户服务是否已绑定. 在 Shizuku 正在运行且已授权 AutoJs6 而服务未绑定时读取它, 会在后台发起绑定且不等待 (连接前最多两次), 因此轮询它的脚本在服务
+     * zh-CN: 用户服务是否已绑定. 在 Shizuku 正在运行且已授权 SystemHelper 而服务未绑定时读取它, 会在后台发起绑定且不等待 (连接前最多两次), 因此轮询它的脚本在服务
      * 进程启动后即看到 true, 而不是在执行命令之前一直为 false (D13).
      */
     @ScriptInterface
@@ -239,9 +239,9 @@ object WrappedShizuku {
     /**
      * Returns the top activity of the foreground task, as ActivityManager.getRunningTasks(1) run by the Shizuku server,
      * or null when Shizuku is not operational or the query fails. The server can be used as soon as its binder is
-     * received, while a user service process takes 1 s or more to start after AutoJs6 does.
+     * received, while a user service process takes 1 s or more to start after SystemHelper does.
      * zh-CN: 由 Shizuku 服务端执行 ActivityManager.getRunningTasks(1), 返回前台任务顶部的 Activity; Shizuku 不可用或查询失败时返回 null.
-     * 服务端在收到其 binder 后即可使用, 而 AutoJs6 启动后用户服务进程需要 1 秒或更久才能启动.
+     * 服务端在收到其 binder 后即可使用, 而 SystemHelper 启动后用户服务进程需要 1 秒或更久才能启动.
      */
     @JvmStatic
     fun getTopActivityOrNull(): ComponentName? {
@@ -361,9 +361,9 @@ object WrappedShizuku {
             bindUserServiceIfNeeded()
             initializeShizukuServiceAndWait(SERVICE_BIND_TIMEOUT_MILLIS)
             if (service == null && !isMainThread()) {
-                // Right after AutoJs6 is updated, Shizuku may keep a service record of the old APK whose process exits at
+                // Right after SystemHelper is updated, Shizuku may keep a service record of the old APK whose process exits at
                 // once; new binds wait on it until Shizuku gives up (30 s). Removing the record lets a fresh bind start.
-                // zh-CN: AutoJs6 刚更新时, Shizuku 可能保留旧 APK 的服务记录, 其进程会立即退出; 新的绑定会一直等它, 直到 Shizuku 放弃 (30 秒).
+                // zh-CN: SystemHelper 刚更新时, Shizuku 可能保留旧 APK 的服务记录, 其进程会立即退出; 新的绑定会一直等它, 直到 Shizuku 放弃 (30 秒).
                 // 移除该记录后, 重新绑定即可启动服务.
                 Log.d(TAG, "connectedService: no service after ${SERVICE_BIND_TIMEOUT_MILLIS} ms, rebinding")
                 unbindUserService()

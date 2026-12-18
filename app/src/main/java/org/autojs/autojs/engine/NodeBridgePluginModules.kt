@@ -9,20 +9,20 @@ import java.io.Closeable
 import java.io.File
 
 /**
- * The Node / Bun bridge capabilities of the plugin modules that only AutoJs6 has (`camera`, `gallery`, `terminal`,
+ * The Node / Bun bridge capabilities of the plugin modules that only SystemHelper has (`camera`, `gallery`, `terminal`,
  * `plugin_tools`, `installer`, `yolo`; docs/inrt-slim/ROADMAP.md D54, D56, P6.24), and of the plugin parts of the modules
  * that packaged apps can partly use (`video` / `audio`, `batch_rename`, `ai.agent`; P6.26, D55): the bridges get the per-execution client
  * of each module from the registered [Delegate] instead of creating it, and the method tables the transport checks stay
  * here ([CAMERA_METHODS], [TERMINAL_METHODS]), so the shared code keeps answering requests when the implementations are not
  * there. The default [PACKAGED_APP] answers every request with the module's own error shape and the code
- * [PackagedAppUnavailable.CODE] ("only available in AutoJs6"), as the placeholder modules of Rhino do. The app flavor's
+ * [PackagedAppUnavailable.CODE] ("only available in SystemHelper"), as the placeholder modules of Rhino do. The app flavor's
  * `FlavorRegistrations` registers `HostNodeBridgePluginModules` (app flavor source set, with the module implementations,
  * P6.25, D63); a packaged application registers nothing and keeps [PACKAGED_APP].
  *
- * zh-CN: 只有 AutoJs6 才有的插件模块 (`camera`, `gallery`, `terminal`, `plugin_tools`, `installer`, `yolo`; docs/inrt-slim/ROADMAP.md D54,
+ * zh-CN: 只有 SystemHelper 才有的插件模块 (`camera`, `gallery`, `terminal`, `plugin_tools`, `installer`, `yolo`; docs/inrt-slim/ROADMAP.md D54,
  * D56, P6.24), 以及打包应用中也能部分使用的模块 (`video` / `audio`, `batch_rename`, `ai.agent`; P6.26, D55) 的插件部分, 其 Node / Bun 桥能力: 各桥从已登记的 [Delegate] 取得每次执行的模块客户端, 不再自己创建; 传输层核对的方法表留在这里
  * ([CAMERA_METHODS], [TERMINAL_METHODS]), 因此实现不在时共用代码仍能应答请求. 默认值 [PACKAGED_APP] 以模块原有的错误形状与错误码
- * [PackagedAppUnavailable.CODE] ("只在 AutoJs6 中可用") 应答每个请求, 与 Rhino 的占位模块一致. app 风味的 `FlavorRegistrations` 登记
+ * [PackagedAppUnavailable.CODE] ("只在 SystemHelper 中可用") 应答每个请求, 与 Rhino 的占位模块一致. app 风味的 `FlavorRegistrations` 登记
  * `HostNodeBridgePluginModules` (与各模块实现一起在 app 风味源集中, P6.25, D63); 打包应用不登记, 沿用 [PACKAGED_APP].
  *
  * Created by Claude (Opus 5.5) on Nov 26, 2026.
@@ -193,13 +193,13 @@ internal object NodeBridgePluginModules {
         fun batchRename(context: Context, resolveFile: (String) -> File?): Client = clientOf(PackagedAppBatchRenameBridge())
 
         /**
-         * The `ai.agent` runs AutoJs6 owns for the clients of [RuntimeAgentBridge] (P6.26, D55). The bridge creates them only in
-         * the host; a packaged app gives the calls to the installed AutoJs6 ([RuntimeAgentRemote]), so the default is never used.
-         * zh-CN: AutoJs6 为 [RuntimeAgentBridge] 的客户端持有的 `ai.agent` 运行 (P6.26, D55). 桥接只在宿主中创建它们; 打包应用把调用交给已安装的 AutoJs6
+         * The `ai.agent` runs SystemHelper owns for the clients of [RuntimeAgentBridge] (P6.26, D55). The bridge creates them only in
+         * the host; a packaged app gives the calls to the installed SystemHelper ([RuntimeAgentRemote]), so the default is never used.
+         * zh-CN: SystemHelper 为 [RuntimeAgentBridge] 的客户端持有的 `ai.agent` 运行 (P6.26, D55). 桥接只在宿主中创建它们; 打包应用把调用交给已安装的 SystemHelper
          * ([RuntimeAgentRemote]), 因此默认实现不会被用到.
          */
         fun agentHostRuns(): RuntimeAgentHostRuns.Factory = RuntimeAgentHostRuns.Factory { _, _, _ ->
-            throw IllegalStateException("The ai.agent runs are only owned by AutoJs6")
+            throw IllegalStateException("The ai.agent runs are only owned by SystemHelper")
         }
 
     }

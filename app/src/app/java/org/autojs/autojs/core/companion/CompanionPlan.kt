@@ -2,12 +2,12 @@ package org.autojs.autojs.core.companion
 
 /**
  * What applying a companion pack on this device would do (ROADMAP T5): one [PluginStep] per plugin of the pack with
- * 3-Setup Installer first (T7), the settings, the permissions, one [FileStep] per file, and notes on the AutoJs6 of
+ * 3-Setup Installer first (T7), the settings, the permissions, one [FileStep] per file, and notes on the SystemHelper of
  * the pack. Built by [CompanionPackPlanner.plan] from facts only, so the selection page (P3.2) plans again whenever a
  * choice changes, and an apply after a cancel or a partial failure continues where it stopped (T9).
  *
  * zh-CN: 在本机应用伴生包将做的事 (ROADMAP T5): 每个插件一个 [PluginStep] (3-Setup Installer 在首位, T7), 设置, 权限, 每个文件一个
- * [FileStep], 以及包内 AutoJs6 的说明. 由 [CompanionPackPlanner.plan] 只依据事实生成, 因此选择页 (P3.2) 在选项变化时重新计划, 取消或
+ * [FileStep], 以及包内 SystemHelper 的说明. 由 [CompanionPackPlanner.plan] 只依据事实生成, 因此选择页 (P3.2) 在选项变化时重新计划, 取消或
  * 部分失败后再次应用即续做 (T9).
  */
 data class CompanionPlan(
@@ -56,7 +56,7 @@ enum class PluginAction(val installs: Boolean) {
     /** The device has the same or a newer version: nothing to do (no downgrade, R7). zh-CN: 已有相同或更高版本, 跳过. */
     SKIP(false),
 
-    /** No package of it fits this device (ABI, API level, AutoJs6 version). zh-CN: 不适用于本机. */
+    /** No package of it fits this device (ABI, API level, SystemHelper version). zh-CN: 不适用于本机. */
     NOT_APPLICABLE(false),
 
     /** No package can be had: manifest-only while offline, or not in the index. zh-CN: 取不到安装包. */
@@ -92,7 +92,7 @@ enum class PluginReason(val action: PluginAction) {
     /** The plugin needs a higher API level. zh-CN: 插件要求更高的 API 级别. */
     MIN_SDK(PluginAction.NOT_APPLICABLE),
 
-    /** The plugin needs a newer AutoJs6. zh-CN: 插件要求更新的 AutoJs6. */
+    /** The plugin needs a newer SystemHelper. zh-CN: 插件要求更新的 SystemHelper. */
     HOST_VERSION(PluginAction.NOT_APPLICABLE),
 
     /** Manifest-only, and the index cannot be had. zh-CN: 仅清单且取不到索引 (离线). */
@@ -188,9 +188,9 @@ enum class FileAction {
 data class FileStep(val path: String, val sizeBytes: Long, val action: FileAction)
 
 /**
- * The AutoJs6 of the pack compared with the running one: an apply on the device does not install it (T18 belongs to
+ * The SystemHelper of the pack compared with the running one: an apply on the device does not install it (T18 belongs to
  * the command line tool); the overview only tells.
- * zh-CN: 包内 AutoJs6 与当前运行的比较: 设备内应用不安装它 (T18 属于命令行工具), 概览页只作说明.
+ * zh-CN: 包内 SystemHelper 与当前运行的比较: 设备内应用不安装它 (T18 属于命令行工具), 概览页只作说明.
  */
 data class HostNote(
     val packVersionCode: Long,

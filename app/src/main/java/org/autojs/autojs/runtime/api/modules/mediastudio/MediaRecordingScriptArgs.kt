@@ -14,13 +14,13 @@ import java.util.TimeZone
  * options; a second string or a second object is INVALID_OPTIONS. Functions cannot cross the bridge: the facade keeps them
  * and sends `{"__autojs6Callback": true}` in their place, which is what `options.onProgress` and `options.onStop` accept;
  * anywhere else it is INVALID_OPTIONS, as a function is in Rhino. The processing methods are mapped by the plugin part of
- * AutoJs6 (`MediaStudioScriptArgs`). Pure Kotlin over org.json.
+ * SystemHelper (`MediaStudioScriptArgs`). Pure Kotlin over org.json.
  *
  * zh-CN: 宿主上 Node 与 Bun 运行时的 `video` / `audio` 方法中打包应用保留的部分 (docs/inrt-slim/ROADMAP.md P6.26, D55): 方法表, 录制方法
  * (`video.record`, `audio.record` 与句柄的 `record.*` 控制) 以及所有方法共用的参数规则 (3-Slate Studio 路线图 P1.6, 看板 Q22 (B), Q27). 必需参数之后,
  * 字符串为输出路径, null 为默认输出, 对象为选项; 第二个字符串或第二个对象为 INVALID_OPTIONS. 函数无法跨越桥接: 门面保留函数, 在原位置发送
  * `{"__autojs6Callback": true}`, `options.onProgress` 与 `options.onStop` 接受它; 出现在其他位置时为 INVALID_OPTIONS, 与 Rhino 中的函数一致.
- * 加工方法由 AutoJs6 的插件部分 (`MediaStudioScriptArgs`) 映射. 基于 org.json 的纯 Kotlin.
+ * 加工方法由 SystemHelper 的插件部分 (`MediaStudioScriptArgs`) 映射. 基于 org.json 的纯 Kotlin.
  */
 object MediaRecordingScriptArgs {
 
@@ -58,8 +58,8 @@ object MediaRecordingScriptArgs {
 
     /**
      * The processing methods: a copy of the script methods of the plugin contract whose operation is a processing one, in
-     * their order (the contract is not in packaged apps; a test of AutoJs6 compares the two).
-     * zh-CN: 加工方法: 插件契约中操作属于加工的脚本方法的副本, 顺序相同 (打包应用中没有契约; AutoJs6 的测试比对两者).
+     * their order (the contract is not in packaged apps; a test of SystemHelper compares the two).
+     * zh-CN: 加工方法: 插件契约中操作属于加工的脚本方法的副本, 顺序相同 (打包应用中没有契约; SystemHelper 的测试比对两者).
      */
     val PROCESSING_METHODS: List<String> = listOf(
         "video.probe", "video.trim", "video.concat", "video.speed", "video.transform", "video.overlay", "video.frames", "video.frame",

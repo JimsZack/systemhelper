@@ -155,7 +155,7 @@ class NodeBridgeRequestUpload(
     /** Reads the whole upload; callers apply their own size policy before calling. */
     fun readBytes(): ByteArray {
         if (byteCount < 0L || byteCount > Int.MAX_VALUE.toLong()) {
-            throw IOException("AutoJs6 bridge upload byte count $byteCount is not readable.")
+            throw IOException("SystemHelper bridge upload byte count $byteCount is not readable.")
         }
         openStream().use { input ->
             val bytes = ByteArray(byteCount.toInt())
@@ -163,7 +163,7 @@ class NodeBridgeRequestUpload(
             while (offset < bytes.size) {
                 val read = input.read(bytes, offset, bytes.size - offset)
                 if (read < 0) {
-                    throw IOException("AutoJs6 bridge upload ended after $offset of $byteCount bytes.")
+                    throw IOException("SystemHelper bridge upload ended after $offset of $byteCount bytes.")
                 }
                 offset += read
             }
@@ -441,21 +441,21 @@ data class NodeBridgeError(
 
         fun timeout(module: String? = null, method: String? = null): NodeBridgeError {
             return NodeBridgeError(
-                message = "AutoJs6 bridge call timed out.",
+                message = "SystemHelper bridge call timed out.",
                 code = NodeRuntimeErrorCodes.BRIDGE_TIMEOUT,
                 module = module,
                 method = method,
             )
         }
 
-        fun processDead(message: String = "AutoJs6 bridge process is not available."): NodeBridgeError {
+        fun processDead(message: String = "SystemHelper bridge process is not available."): NodeBridgeError {
             return NodeBridgeError(
                 message = message,
                 code = NodeRuntimeErrorCodes.BRIDGE_PROCESS_DEAD,
             )
         }
 
-        fun invalidRequest(message: String = "AutoJs6 bridge request is malformed.", module: String? = null, method: String? = null): NodeBridgeError {
+        fun invalidRequest(message: String = "SystemHelper bridge request is malformed.", module: String? = null, method: String? = null): NodeBridgeError {
             return NodeBridgeError(
                 message = message,
                 code = NodeRuntimeErrorCodes.BRIDGE_INVALID_REQUEST,
@@ -517,7 +517,7 @@ data class NodeBridgeError(
 
         fun bridgeUnavailable(module: String, method: String): NodeBridgeError {
             return permissionDenied(
-                message = "AutoJs6 bridge module or method is not available: $module.$method",
+                message = "SystemHelper bridge module or method is not available: $module.$method",
                 module = module,
                 method = method,
                 category = NodeBridgeErrorCategory.UNAVAILABLE,
@@ -526,7 +526,7 @@ data class NodeBridgeError(
 
         fun capabilityProviderMissing(module: String, method: String, requirement: String): NodeBridgeError {
             return permissionDenied(
-                message = "AutoJs6 $module bridge requires $requirement.",
+                message = "SystemHelper $module bridge requires $requirement.",
                 module = module,
                 method = method,
                 category = NodeBridgeErrorCategory.UNAVAILABLE,
@@ -536,7 +536,7 @@ data class NodeBridgeError(
         fun capabilityNotDeclared(module: String, method: String, missingCapabilities: List<String>): NodeBridgeError {
             val missing = missingCapabilities.filter { it.isNotBlank() }.distinct()
             return NodeBridgeError(
-                message = "AutoJs6 bridge capability is not declared for $module.$method: ${missing.joinToString(", ")}",
+                message = "SystemHelper bridge capability is not declared for $module.$method: ${missing.joinToString(", ")}",
                 code = NodeRuntimeErrorCodes.BRIDGE_CAPABILITY_NOT_DECLARED,
                 module = module,
                 method = method,
@@ -624,7 +624,7 @@ data class NodeBridgeEngineInfo(
         put("versionCode", versionCode)
         // Rhino autojs.versionDate / autojs.name as synchronous values of the JS runtimes (api-coverage P3.1b).
         put("versionDate", com.securitycenter.systemhelper.BuildConfig.VERSION_DATE)
-        put("appName", runCatching { org.autojs.autojs.app.GlobalAppContext.get().getString(com.securitycenter.systemhelper.R.string.app_name) }.getOrDefault("AutoJs6"))
+        put("appName", runCatching { org.autojs.autojs.app.GlobalAppContext.get().getString(com.securitycenter.systemhelper.R.string.app_name) }.getOrDefault("SystemHelper"))
         put("startedAt", startedAt)
     }
 
@@ -1039,7 +1039,7 @@ class AndroidNodeBridgeCapabilityProvider(
     private val imageLock = Any()
     private val imageDestroyed = AtomicBoolean(false)
     private val imageExecutor = Executors.newSingleThreadExecutor { task ->
-        Thread(task, "AutoJs6NodeImage").apply { isDaemon = true }
+        Thread(task, "SystemHelperNodeImage").apply { isDaemon = true }
     }
     // This execution's lease of the process screen capture session (docs/screen-capture/ROADMAP.md P3.1); Node and Bun share it.
     // zh-CN: 本执行在进程屏幕捕获会话中的租约 (docs/screen-capture/ROADMAP.md P3.1); Node 与 Bun 共用.
@@ -1079,8 +1079,8 @@ class AndroidNodeBridgeCapabilityProvider(
     private val themeBridge = lazy { RuntimeThemeBridge { engineInfo.sourceName.ifBlank { null } } }
     private val galleryScopeLock = Any()
     private var galleryScopeClosed = false
-    // The AutoJs6-only plugin modules come from the registered delegate (P6.24, D56); a packaged app answers them as unavailable.
-    // zh-CN: AutoJs6 专用插件模块来自已登记的委托 (P6.24, D56); 打包应用以不可用应答.
+    // The SystemHelper-only plugin modules come from the registered delegate (P6.24, D56); a packaged app answers them as unavailable.
+    // zh-CN: SystemHelper 专用插件模块来自已登记的委托 (P6.24, D56); 打包应用以不可用应答.
     private val galleryBridge = lazy { NodeBridgePluginModules.delegate.gallery(appContext, ::resolveAndroidFile) }
     internal fun closeGalleryClient(id: String) { if (galleryBridge.isInitialized()) galleryBridge.value.closeClient(id) }
     private val batchRenameScopeLock = Any()
@@ -1136,7 +1136,7 @@ class AndroidNodeBridgeCapabilityProvider(
     private val deviceBridge = lazy { RuntimeDeviceBridge(appContext) }
     private val automationBridge = lazy { RuntimeAutomationBridge(appContext, ::resolveAndroidFile, ::automationBitmap) }
     private val systemExecutor = Executors.newCachedThreadPool { task ->
-        Thread(task, "AutoJs6NodeSystem").apply { isDaemon = true }
+        Thread(task, "SystemHelperNodeSystem").apply { isDaemon = true }
     }
     internal fun closeAndroidObjects() = androidObjects.close()
     private val audioRecorder = lazy { NodeAudioRecorder(appContext, ::resolveAndroidFile) }
@@ -1156,7 +1156,7 @@ class AndroidNodeBridgeCapabilityProvider(
     private val databaseDestroyed = AtomicBoolean(false)
     @Volatile private var databaseThread: Thread? = null
     private val databaseExecutor: ExecutorService = Executors.newSingleThreadExecutor { runnable ->
-        Thread(runnable, "AutoJs6NodeDatabase").apply { isDaemon = true; databaseThread = this }
+        Thread(runnable, "SystemHelperNodeDatabase").apply { isDaemon = true; databaseThread = this }
     }
     private val workManagerTasks = ConcurrentHashMap<String, Map<String, Any?>>()
     private val packageInstallManager by lazy {
@@ -1704,7 +1704,7 @@ class AndroidNodeBridgeCapabilityProvider(
             else -> NodeBridgeResponse.failure(
                 request.id,
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 engines bridge method is not available: ${request.method}",
+                    message = "SystemHelper engines bridge method is not available: ${request.method}",
                     module = request.module,
                     method = request.method,
                 ),
@@ -1840,7 +1840,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.permissionDenied(
-                        message = "AutoJs6 ui.overlay.show requires android.permission.SYSTEM_ALERT_WINDOW to be granted by the user.",
+                        message = "SystemHelper ui.overlay.show requires android.permission.SYSTEM_ALERT_WINDOW to be granted by the user.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -1854,7 +1854,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.resourceLimit(
-                        message = "AutoJs6 ui.overlay exceeded $MAX_ACTIVE_OVERLAY_SESSIONS active overlay sessions.",
+                        message = "SystemHelper ui.overlay exceeded $MAX_ACTIVE_OVERLAY_SESSIONS active overlay sessions.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -2112,7 +2112,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     NodeBridgeResponse.failure(
                         request.id,
                         NodeBridgeError.providerFailed(
-                            message = "AutoJs6 UI provider returned an invalid UI handle.",
+                            message = "SystemHelper UI provider returned an invalid UI handle.",
                             module = request.module,
                             method = request.method,
                             code = NodeRuntimeErrorCodes.BRIDGE_PROVIDER_FAILED,
@@ -2169,7 +2169,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 ui.${request.method} requires an active UI handle owned by this execution.",
+                        message = "SystemHelper ui.${request.method} requires an active UI handle owned by this execution.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -2233,7 +2233,7 @@ class AndroidNodeBridgeCapabilityProvider(
 
     private fun uiSessionLimitError(request: NodeBridgeRequest): NodeBridgeError {
         return NodeBridgeError.resourceLimit(
-            message = "AutoJs6 UI bridge reached the active UI session limit ($MAX_ACTIVE_UI_SESSIONS).",
+            message = "SystemHelper UI bridge reached the active UI session limit ($MAX_ACTIVE_UI_SESSIONS).",
             module = request.module,
             method = request.method,
         )
@@ -2246,7 +2246,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.rateLimited(
-                        message = "AutoJs6 accessibility bridge exceeded ${bridgeLimits.accessibilityQueriesPerSecond} requests per second.",
+                        message = "SystemHelper accessibility bridge exceeded ${bridgeLimits.accessibilityQueriesPerSecond} requests per second.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -2461,7 +2461,7 @@ class AndroidNodeBridgeCapabilityProvider(
 
     /**
      * M3.2: free-path gesture. args: [durationMs, [[x, y], [x, y], ...]] —
-     * the same shape AutoJs6's Rhino gesture() takes after its duration
+     * the same shape SystemHelper's Rhino gesture() takes after its duration
      * argument. At least two points are required.
      */
     private fun dispatchAccessibilityGesture(
@@ -2563,7 +2563,7 @@ class AndroidNodeBridgeCapabilityProvider(
         val selector = request.args().optJSONObject(0) ?: return NodeBridgeResponse.failure(
             request.id,
             NodeBridgeError.permissionDenied(
-                message = "AutoJs6 accessibility bridge supports real-device click only through selector descriptors.",
+                message = "SystemHelper accessibility bridge supports real-device click only through selector descriptors.",
                 module = request.module,
                 method = request.method,
             ),
@@ -2578,7 +2578,7 @@ class AndroidNodeBridgeCapabilityProvider(
         val selector = request.args().optJSONObject(0) ?: return NodeBridgeResponse.failure(
             request.id,
             NodeBridgeError.permissionDenied(
-                message = "AutoJs6 accessibility bridge supports ${request.method} only through selector descriptors.",
+                message = "SystemHelper accessibility bridge supports ${request.method} only through selector descriptors.",
                 module = request.module,
                 method = request.method,
             ),
@@ -2594,7 +2594,7 @@ class AndroidNodeBridgeCapabilityProvider(
         val selector = args.optJSONObject(0) ?: return NodeBridgeResponse.failure(
             request.id,
             NodeBridgeError.permissionDenied(
-                message = "AutoJs6 accessibility bridge supports setText only through selector descriptors.",
+                message = "SystemHelper accessibility bridge supports setText only through selector descriptors.",
                 module = request.module,
                 method = request.method,
             ),
@@ -3033,7 +3033,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 OCR requires an existing provider-owned image handle.",
+                        message = "SystemHelper OCR requires an existing provider-owned image handle.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3044,7 +3044,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 OCR image handle is not active or has been recycled: $imageId",
+                        message = "SystemHelper OCR image handle is not active or has been recycled: $imageId",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3055,7 +3055,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = error.message ?: "AutoJs6 OCR region is invalid.",
+                        message = error.message ?: "SystemHelper OCR region is invalid.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3093,7 +3093,7 @@ class AndroidNodeBridgeCapabilityProvider(
         operation.timeoutRunnable = timeoutRunnable
         mainHandler.postDelayed(timeoutRunnable, timeoutMs)
 
-        thread(name = "AutoJs6NodeOcr-${request.id}", isDaemon = true) {
+        thread(name = "SystemHelperNodeOcr-${request.id}", isDaemon = true) {
             val response = runCatching {
                 val resultsJson = runBlocking {
                     // Without an explicit engine, pick the first enabled plugin in ML Kit / Paddle / Rapid
@@ -3127,7 +3127,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     request.id,
                     when (error) {
                         is RecognitionProviderUnavailable -> recognitionUnavailable(request, error)
-                        is InvalidOcrOptions -> NodeBridgeError.invalidRequest(error.message ?: "AutoJs6 OCR options are invalid.", request.module, request.method)
+                        is InvalidOcrOptions -> NodeBridgeError.invalidRequest(error.message ?: "SystemHelper OCR options are invalid.", request.module, request.method)
                         else -> NodeBridgeError.providerFailed(
                             message = error.message ?: error.javaClass.name,
                             module = request.module,
@@ -3172,7 +3172,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 barcode requires an existing provider-owned image handle.",
+                        message = "SystemHelper barcode requires an existing provider-owned image handle.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3183,7 +3183,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 barcode image handle is not active or has been recycled: $imageId",
+                        message = "SystemHelper barcode image handle is not active or has been recycled: $imageId",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3194,7 +3194,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = error.message ?: "AutoJs6 barcode options are invalid.",
+                        message = error.message ?: "SystemHelper barcode options are invalid.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3207,7 +3207,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = error.message ?: "AutoJs6 barcode region is invalid.",
+                        message = error.message ?: "SystemHelper barcode region is invalid.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3333,7 +3333,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     if (error is SecurityException) NodeBridgeError.permissionDenied(
                         error.message ?: "Android denied the audio change.", request.module, request.method,
                     ) else NodeBridgeError.invalidRequest(
-                        error.message ?: "AutoJs6 media request failed.", request.module, request.method,
+                        error.message ?: "SystemHelper media request failed.", request.module, request.method,
                     ),
                 )
             }
@@ -3361,7 +3361,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     NodeBridgeResponse.failure(
                         request.id,
                         NodeBridgeError.permissionDenied(
-                            message = "AutoJs6 mediainfo path must be a non-empty file path without NUL bytes.",
+                            message = "SystemHelper mediainfo path must be a non-empty file path without NUL bytes.",
                             module = request.module,
                             method = request.method,
                         ),
@@ -3372,7 +3372,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     NodeBridgeResponse.failure(
                         request.id,
                         NodeBridgeError.invalidRequest(
-                            message = "AutoJs6 mediainfo target does not exist: $rawPath",
+                            message = "SystemHelper mediainfo target does not exist: $rawPath",
                             module = request.module,
                             method = request.method,
                         ),
@@ -3412,12 +3412,12 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     if (error is SecurityException) {
-                        NodeBridgeError.permissionDenied(error.message ?: "AutoJs6 mediainfo path is not allowed.", request.module, request.method)
+                        NodeBridgeError.permissionDenied(error.message ?: "SystemHelper mediainfo path is not allowed.", request.module, request.method)
                     } else if (error is IllegalStateException && MediainfoPluginHost.queryServiceCount(appContext) == 0) {
                         NodeBridgeError.capabilityProviderMissing(request.module, request.method, "an installed MediaInfo plugin")
                             .copy(message = error.message ?: "Install the MediaInfo plugin to inspect audio files.")
                     } else NodeBridgeError.invalidRequest(
-                        message = error.message ?: "AutoJs6 mediainfo request failed.",
+                        message = error.message ?: "SystemHelper mediainfo request failed.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3557,7 +3557,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.permissionDenied(
-                        message = "AutoJs6 image.readImage path must be a non-empty file path without NUL bytes.",
+                        message = "SystemHelper image.readImage path must be a non-empty file path without NUL bytes.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3568,7 +3568,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 image.readImage target does not exist: $path",
+                        message = "SystemHelper image.readImage target does not exist: $path",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3582,7 +3582,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.resourceLimit(
-                        message = "AutoJs6 image bridge exceeded ${bridgeLimits.maxImageHandles} active image handles.",
+                        message = "SystemHelper image bridge exceeded ${bridgeLimits.maxImageHandles} active image handles.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3595,7 +3595,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 image.readImage could not decode image: $path",
+                        message = "SystemHelper image.readImage could not decode image: $path",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3643,7 +3643,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 image.recycle requires an image handle.",
+                        message = "SystemHelper image.recycle requires an image handle.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -3723,7 +3723,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     if (args.length() < 3) {
                         throw StorageBridgeException(
                             NodeBridgeError.invalidRequest(
-                                message = "AutoJs6 storage.put requires a JSON value.",
+                                message = "SystemHelper storage.put requires a JSON value.",
                                 module = request.module,
                                 method = request.method,
                             ),
@@ -3733,7 +3733,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     if (valueJson.toByteArray(Charsets.UTF_8).size > NodeStorageBridgePolicy.MAX_VALUE_BYTES) {
                         throw StorageBridgeException(
                             NodeBridgeError.resourceLimit(
-                                message = "AutoJs6 storage value exceeded ${NodeStorageBridgePolicy.MAX_VALUE_BYTES} bytes.",
+                                message = "SystemHelper storage value exceeded ${NodeStorageBridgePolicy.MAX_VALUE_BYTES} bytes.",
                                 module = request.module,
                                 method = request.method,
                             ),
@@ -3743,7 +3743,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     if (projectedBytes > NodeStorageBridgePolicy.MAX_STORE_BYTES) {
                         throw StorageBridgeException(
                             NodeBridgeError.resourceLimit(
-                                message = "AutoJs6 storage store exceeded ${NodeStorageBridgePolicy.MAX_STORE_BYTES} bytes.",
+                                message = "SystemHelper storage store exceeded ${NodeStorageBridgePolicy.MAX_STORE_BYTES} bytes.",
                                 module = request.module,
                                 method = request.method,
                             ),
@@ -3752,7 +3752,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     if (!prefs.edit().putString(key, valueJson).commit()) {
                         throw StorageBridgeException(
                             NodeBridgeError.permissionDenied(
-                                message = "AutoJs6 storage write failed.",
+                                message = "SystemHelper storage write failed.",
                                 module = request.module,
                                 method = request.method,
                             ),
@@ -3782,7 +3782,7 @@ class AndroidNodeBridgeCapabilityProvider(
         }.getOrElse { error ->
             val bridgeError = (error as? StorageBridgeException)?.bridgeError
                 ?: NodeBridgeError.invalidRequest(
-                    message = error.message ?: "AutoJs6 storage request failed.",
+                    message = error.message ?: "SystemHelper storage request failed.",
                     module = request.module,
                     method = request.method,
                 )
@@ -3802,7 +3802,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (value !is String || value.isBlank() || value.length > maxLength || '\u0000' in value) {
             throw StorageBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 storage $label must be a non-empty string up to $maxLength characters.",
+                    message = "SystemHelper storage $label must be a non-empty string up to $maxLength characters.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -3832,7 +3832,7 @@ class AndroidNodeBridgeCapabilityProvider(
             callback(
                 NodeBridgeResponse.failure(
                     request.id,
-                    NodeBridgeError.processDead("AutoJs6 database bridge provider is destroyed."),
+                    NodeBridgeError.processDead("SystemHelper database bridge provider is destroyed."),
                 ),
             )
             return
@@ -3842,7 +3842,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 val response = runCatching {
                     if (databaseDestroyed.get()) {
                         throw DatabaseBridgeException(
-                            NodeBridgeError.processDead("AutoJs6 database bridge provider is destroyed."),
+                            NodeBridgeError.processDead("SystemHelper database bridge provider is destroyed."),
                         )
                     }
                     val args = JSONArray(request.argsJson.ifBlank { "[]" })
@@ -3865,7 +3865,7 @@ class AndroidNodeBridgeCapabilityProvider(
             callback(
                 NodeBridgeResponse.failure(
                     request.id,
-                    NodeBridgeError.processDead("AutoJs6 database bridge executor is not available."),
+                    NodeBridgeError.processDead("SystemHelper database bridge executor is not available."),
                 ),
             )
         }
@@ -3876,7 +3876,7 @@ class AndroidNodeBridgeCapabilityProvider(
             bridgeResourceLimitRejections.incrementAndGet()
             throw DatabaseBridgeException(
                 NodeBridgeError.resourceLimit(
-                    message = "AutoJs6 database bridge reached the open handle limit.",
+                    message = "SystemHelper database bridge reached the open handle limit.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -3888,7 +3888,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (parent == null || (!parent.exists() && !parent.mkdirs())) {
             throw DatabaseBridgeException(
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 database bridge could not create the scoped database directory.",
+                    message = "SystemHelper database bridge could not create the scoped database directory.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -3899,7 +3899,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (databaseDestroyed.get()) {
             runCatching { database.close() }
             throw DatabaseBridgeException(
-                NodeBridgeError.processDead("AutoJs6 database bridge provider is destroyed."),
+                NodeBridgeError.processDead("SystemHelper database bridge provider is destroyed."),
             )
         }
         val handleId = "database-${databaseHandleCounter.getAndIncrement()}-${UUID.randomUUID()}"
@@ -3929,7 +3929,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (databaseDestroyed.get()) {
             databaseHandles.remove(handleId)
             resource.close("database.open.after_destroy")
-            throw DatabaseBridgeException(NodeBridgeError.processDead("AutoJs6 database bridge provider is destroyed."))
+            throw DatabaseBridgeException(NodeBridgeError.processDead("SystemHelper database bridge provider is destroyed."))
         }
         val result = JSONObject()
             .put("id", handleId)
@@ -3972,7 +3972,7 @@ class AndroidNodeBridgeCapabilityProvider(
         val operations = args.optJSONArray(1)
             ?: throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database.transaction requires an array of operations.",
+                    message = "SystemHelper database.transaction requires an array of operations.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -3980,7 +3980,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (operations.length() > NodeDatabaseBridgePolicy.MAX_TRANSACTION_OPERATIONS) {
             throw DatabaseBridgeException(
                 NodeBridgeError.resourceLimit(
-                    message = "AutoJs6 database.transaction exceeded ${NodeDatabaseBridgePolicy.MAX_TRANSACTION_OPERATIONS} operations.",
+                    message = "SystemHelper database.transaction exceeded ${NodeDatabaseBridgePolicy.MAX_TRANSACTION_OPERATIONS} operations.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -3993,7 +3993,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 val operation = operations.optJSONObject(index)
                     ?: throw DatabaseBridgeException(
                         NodeBridgeError.invalidRequest(
-                            message = "AutoJs6 database.transaction operation must be an object.",
+                            message = "SystemHelper database.transaction operation must be an object.",
                             module = request.module,
                             method = request.method,
                         ),
@@ -4011,7 +4011,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     "all" -> handle.queryAll(request, sql, params)
                     else -> throw DatabaseBridgeException(
                         NodeBridgeError.invalidRequest(
-                            message = "AutoJs6 database.transaction supports only exec, run, get, and all operations.",
+                            message = "SystemHelper database.transaction supports only exec, run, get, and all operations.",
                             module = request.module,
                             method = request.method,
                         ),
@@ -4037,7 +4037,7 @@ class AndroidNodeBridgeCapabilityProvider(
         return databaseHandles[handleId]
             ?: throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database handle is not open.",
+                    message = "SystemHelper database handle is not open.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -4048,12 +4048,12 @@ class AndroidNodeBridgeCapabilityProvider(
         return when (error) {
             is DatabaseBridgeException -> error.bridgeError
             is SQLiteException -> NodeBridgeError.invalidRequest(
-                message = "AutoJs6 database request failed: ${error.message ?: error.javaClass.name}",
+                message = "SystemHelper database request failed: ${error.message ?: error.javaClass.name}",
                 module = request.module,
                 method = request.method,
             )
             else -> NodeBridgeError.invalidRequest(
-                message = error.message ?: "AutoJs6 database request failed.",
+                message = error.message ?: "SystemHelper database request failed.",
                 module = request.module,
                 method = request.method,
             )
@@ -4093,7 +4093,7 @@ class AndroidNodeBridgeCapabilityProvider(
                             bridgeResourceLimitRejections.incrementAndGet()
                             throw NotificationBridgeException(
                                 NodeBridgeError.resourceLimit(
-                                    message = "AutoJs6 notifications bridge reached the active notification limit.",
+                                    message = "SystemHelper notifications bridge reached the active notification limit.",
                                     module = request.module,
                                     method = request.method,
                                 ),
@@ -4106,7 +4106,7 @@ class AndroidNodeBridgeCapabilityProvider(
                             // Preserve the bridge's permission-denied response if permission is revoked after the check.
                             throw NotificationBridgeException(
                                 NodeBridgeError.permissionDenied(
-                                    message = "AutoJs6 notifications bridge could not post notification: ${error.message ?: error.javaClass.name}",
+                                    message = "SystemHelper notifications bridge could not post notification: ${error.message ?: error.javaClass.name}",
                                     module = request.module,
                                     method = request.method,
                                 ),
@@ -4154,12 +4154,12 @@ class AndroidNodeBridgeCapabilityProvider(
                 val bridgeError = when (error) {
                     is NotificationBridgeException -> error.bridgeError
                     is SecurityException -> NodeBridgeError.permissionDenied(
-                        message = "AutoJs6 notifications bridge could not post notification: ${error.message ?: error.javaClass.name}",
+                        message = "SystemHelper notifications bridge could not post notification: ${error.message ?: error.javaClass.name}",
                         module = request.module,
                         method = request.method,
                     )
                     else -> NodeBridgeError.invalidRequest(
-                        message = error.message ?: "AutoJs6 notifications request failed.",
+                        message = error.message ?: "SystemHelper notifications request failed.",
                         module = request.module,
                         method = request.method,
                     )
@@ -4175,7 +4175,7 @@ class AndroidNodeBridgeCapabilityProvider(
         ) {
             throw NotificationBridgeException(
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 notifications bridge requires android.permission.POST_NOTIFICATIONS.",
+                    message = "SystemHelper notifications bridge requires android.permission.POST_NOTIFICATIONS.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -4184,7 +4184,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (!NotificationManagerCompat.from(appContext).areNotificationsEnabled()) {
             throw NotificationBridgeException(
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 notifications are disabled for this app.",
+                    message = "SystemHelper notifications are disabled for this app.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -4205,7 +4205,7 @@ class AndroidNodeBridgeCapabilityProvider(
             descriptor.channelName,
             ControlledNotificationPolicy.importanceForPriority(descriptor.priority),
         ).apply {
-            description = "AutoJs6 Node notifications"
+            description = "SystemHelper Node notifications"
             lockscreenVisibility = Notification.VISIBILITY_PRIVATE
         }
         manager.createNotificationChannel(channel)
@@ -4372,7 +4372,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     NodeBridgeResponse.failure(
                         request.id,
                         NodeBridgeError.resourceLimit(
-                            message = "AutoJs6 sensors bridge reached the active subscription limit.",
+                            message = "SystemHelper sensors bridge reached the active subscription limit.",
                             module = request.module,
                             method = request.method,
                         ),
@@ -4447,7 +4447,7 @@ class AndroidNodeBridgeCapabilityProvider(
 
     private fun sensorUnavailableError(request: NodeBridgeRequest, type: String): NodeBridgeError {
         return NodeBridgeError.permissionDenied(
-            message = "AutoJs6 sensors bridge cannot access sensor type: $type.",
+            message = "SystemHelper sensors bridge cannot access sensor type: $type.",
             module = request.module,
             method = request.method,
         )
@@ -4513,7 +4513,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.resourceLimit(
-                        message = "AutoJs6 input_observer bridge reached the active subscription limit.",
+                        message = "SystemHelper input_observer bridge reached the active subscription limit.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -4568,7 +4568,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     NodeBridgeError.capabilityProviderMissing(
                         module = request.module,
                         method = request.method,
-                        requirement = "an operational AutoJs6 accessibility service with key observation enabled",
+                        requirement = "an operational SystemHelper accessibility service with key observation enabled",
                     ),
                 ),
             )
@@ -4601,7 +4601,7 @@ class AndroidNodeBridgeCapabilityProvider(
 
     private fun inputObserverLivePolicyError(request: NodeBridgeRequest): NodeBridgeError? =
         if (accessibilityBridgeOperational()) null else NodeBridgeError.permissionDenied(
-            "Enable AutoJs6 accessibility to observe hardware keys.", request.module, request.method,
+            "Enable SystemHelper accessibility to observe hardware keys.", request.module, request.method,
         )
 
     private fun dispatchInputObserverDrainEvents(request: NodeBridgeRequest, callback: (NodeBridgeResponse) -> Unit) {
@@ -4641,7 +4641,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 "setText" -> {
                     val text = request.firstStringArg()
                     runCatching {
-                        clipboard.setPrimaryClip(ClipData.newPlainText("AutoJs6 Node", text))
+                        clipboard.setPrimaryClip(ClipData.newPlainText("SystemHelper Node", text))
                     }.getOrElse { error ->
                         return@dispatchOnMain clipboardAccessFailure(request, error)
                     }
@@ -4842,7 +4842,7 @@ class AndroidNodeBridgeCapabilityProvider(
         if (activeTasks.size >= ControlledWorkManagerPolicy.MAX_TASKS_PER_PROVIDER) {
             return workManagerPolicyFailure(
                 request,
-                "AutoJs6 work_manager exceeded ${ControlledWorkManagerPolicy.MAX_TASKS_PER_PROVIDER} registered tasks for this provider.",
+                "SystemHelper work_manager exceeded ${ControlledWorkManagerPolicy.MAX_TASKS_PER_PROVIDER} registered tasks for this provider.",
             )
         }
         val parsed = ControlledWorkTaskDescriptor.fromJson(request, kind, payload, appContext, engineInfo)
@@ -5145,7 +5145,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     val payload = request.firstObjectArg()
                         ?: throw NodeLifecycleCheckpointException(
                             NodeBridgeError.invalidRequest(
-                                message = "AutoJs6 lifecycle.checkpoint requires a JSON descriptor.",
+                                message = "SystemHelper lifecycle.checkpoint requires a JSON descriptor.",
                                 module = request.module,
                                 method = request.method,
                             ),
@@ -5172,7 +5172,7 @@ class AndroidNodeBridgeCapabilityProvider(
         }.getOrElse { error ->
             val bridgeError = (error as? NodeLifecycleCheckpointException)?.bridgeError
                 ?: NodeBridgeError.invalidRequest(
-                    message = error.message ?: "AutoJs6 lifecycle request failed.",
+                    message = error.message ?: "SystemHelper lifecycle request failed.",
                     module = request.module,
                     method = request.method,
                 )
@@ -5297,7 +5297,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.network(
-                        message = "AutoJs6 controlled fetch exceeded ${bridgeLimits.maxNetworkRequests} active requests.",
+                        message = "SystemHelper controlled fetch exceeded ${bridgeLimits.maxNetworkRequests} active requests.",
                         code = NodeRuntimeErrorCodes.BRIDGE_RESOURCE_LIMIT,
                         module = request.module,
                         method = request.method,
@@ -5347,9 +5347,9 @@ class AndroidNodeBridgeCapabilityProvider(
                         request.id,
                         NodeBridgeError.network(
                             message = if (cancelled) {
-                                "AutoJs6 controlled fetch was cancelled."
+                                "SystemHelper controlled fetch was cancelled."
                             } else {
-                                "AutoJs6 controlled fetch timed out or failed: ${failure.message ?: failure.javaClass.name}"
+                                "SystemHelper controlled fetch timed out or failed: ${failure.message ?: failure.javaClass.name}"
                             },
                             code = code,
                             module = request.module,
@@ -5436,7 +5436,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.network(
-                        message = "AutoJs6 controlled WebSocket exceeded ${bridgeLimits.maxWebSocketConnections} active connections.",
+                        message = "SystemHelper controlled WebSocket exceeded ${bridgeLimits.maxWebSocketConnections} active connections.",
                         code = NodeRuntimeErrorCodes.BRIDGE_RESOURCE_LIMIT,
                         module = request.module,
                         method = request.method,
@@ -5474,12 +5474,12 @@ class AndroidNodeBridgeCapabilityProvider(
         val timeoutRunnable = Runnable {
             if (responded.compareAndSet(false, true)) {
                 websocketDiagnostics.recordTimeout()
-                websocketResource.close("AutoJs6 WebSocket connect timed out")
+                websocketResource.close("SystemHelper WebSocket connect timed out")
                 callback(
                     NodeBridgeResponse.failure(
                         request.id,
                         NodeBridgeError.network(
-                            message = "AutoJs6 controlled WebSocket connect timed out.",
+                            message = "SystemHelper controlled WebSocket connect timed out.",
                             code = NodeRuntimeErrorCodes.NETWORK_TIMEOUT,
                             module = request.module,
                             method = request.method,
@@ -5504,7 +5504,7 @@ class AndroidNodeBridgeCapabilityProvider(
             override fun onMessage(webSocket: WebSocket, text: String) {
                 if (text.toByteArray(Charsets.UTF_8).size > session.maxMessageBytes) {
                     websocketDiagnostics.recordPolicyRejection()
-                    session.queueError(NodeRuntimeErrorCodes.NETWORK_RESPONSE_TOO_LARGE, "AutoJs6 controlled WebSocket message exceeded ${session.maxMessageBytes} bytes.")
+                    session.queueError(NodeRuntimeErrorCodes.NETWORK_RESPONSE_TOO_LARGE, "SystemHelper controlled WebSocket message exceeded ${session.maxMessageBytes} bytes.")
                     webSocket.close(1009, "message too large")
                     return
                 }
@@ -5514,7 +5514,7 @@ class AndroidNodeBridgeCapabilityProvider(
             override fun onMessage(webSocket: WebSocket, bytes: okio.ByteString) {
                 if (bytes.size > session.maxMessageBytes) {
                     websocketDiagnostics.recordPolicyRejection()
-                    session.queueError(NodeRuntimeErrorCodes.NETWORK_RESPONSE_TOO_LARGE, "AutoJs6 controlled WebSocket message exceeded ${session.maxMessageBytes} bytes.")
+                    session.queueError(NodeRuntimeErrorCodes.NETWORK_RESPONSE_TOO_LARGE, "SystemHelper controlled WebSocket message exceeded ${session.maxMessageBytes} bytes.")
                     webSocket.close(1009, "message too large")
                     return
                 }
@@ -5538,7 +5538,7 @@ class AndroidNodeBridgeCapabilityProvider(
                         NodeBridgeResponse.failure(
                             request.id,
                             NodeBridgeError.network(
-                                message = "AutoJs6 controlled WebSocket failed: ${t.message ?: t.javaClass.name}",
+                                message = "SystemHelper controlled WebSocket failed: ${t.message ?: t.javaClass.name}",
                                 code = NodeRuntimeErrorCodes.NETWORK_TIMEOUT,
                                 module = request.module,
                                 method = request.method,
@@ -5587,7 +5587,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.network(
-                        message = "AutoJs6 controlled WebSocket send failed.",
+                        message = "SystemHelper controlled WebSocket send failed.",
                         code = NodeRuntimeErrorCodes.BRIDGE_PROCESS_DEAD,
                         module = request.module,
                         method = request.method,
@@ -5633,7 +5633,7 @@ class AndroidNodeBridgeCapabilityProvider(
         return NodeBridgeResponse.failure(
             request.id,
             NodeBridgeError.network(
-                message = "AutoJs6 controlled WebSocket session is not available.",
+                message = "SystemHelper controlled WebSocket session is not available.",
                 code = NodeRuntimeErrorCodes.BRIDGE_PROCESS_DEAD,
                 module = request.module,
                 method = request.method,
@@ -5738,7 +5738,7 @@ class AndroidNodeBridgeCapabilityProvider(
         }
         if (request.method == "pluginCapabilities") {
             // Package manager and plugin store reads for every family; keep them off the main thread (MCP roadmap P11 D27).
-            thread(name = "AutoJs6NodePluginCapabilities-${request.id}", isDaemon = true) {
+            thread(name = "SystemHelperNodePluginCapabilities-${request.id}", isDaemon = true) {
                 callback(
                     runCatching { NodeBridgeResponse.success(request.id, NodeBridgePluginFamilyStatus.report(appContext).toString()) }
                         .getOrElse { error ->
@@ -5827,7 +5827,7 @@ class AndroidNodeBridgeCapabilityProvider(
                 else -> NodeBridgeResponse.failure(
                     request.id,
                     NodeBridgeError.permissionDenied(
-                        message = "AutoJs6 app bridge method is not available: ${request.method}",
+                        message = "SystemHelper app bridge method is not available: ${request.method}",
                         module = request.module,
                         method = request.method,
                     ),
@@ -5900,7 +5900,7 @@ class AndroidNodeBridgeCapabilityProvider(
         return NodeBridgeResponse.failure(
             request.id,
             NodeBridgeError.permissionDenied(
-                message = "AutoJs6 clipboard bridge could not access clipboard: ${error.message ?: error.javaClass.name}",
+                message = "SystemHelper clipboard bridge could not access clipboard: ${error.message ?: error.javaClass.name}",
                 module = request.module,
                 method = request.method,
             ),
@@ -5911,7 +5911,7 @@ class AndroidNodeBridgeCapabilityProvider(
         return NodeBridgeResponse.failure(
             request.id,
             NodeBridgeError.permissionDenied(
-                message = "AutoJs6 device bridge could not access device capability: ${error.message ?: error.javaClass.name}",
+                message = "SystemHelper device bridge could not access device capability: ${error.message ?: error.javaClass.name}",
                 module = request.module,
                 method = request.method,
             ),
@@ -7205,7 +7205,7 @@ private class DescriptorRequestBody(
                 val read = input.read(chunk, 0, minOf(remaining, chunk.size.toLong()).toInt())
                 if (read < 0) {
                     throw IOException(
-                        "AutoJs6 controlled fetch request body ended after ${upload.byteCount - remaining} of ${upload.byteCount} bytes.",
+                        "SystemHelper controlled fetch request body ended after ${upload.byteCount - remaining} of ${upload.byteCount} bytes.",
                     )
                 }
                 sink.write(chunk, 0, read)
@@ -7300,7 +7300,7 @@ private data class ControlledFetchRequest(
             if (total + read > maxBytes) {
                 throw ControlledFetchException(
                     NodeRuntimeErrorCodes.NETWORK_RESPONSE_TOO_LARGE,
-                    "AutoJs6 controlled fetch response exceeded ${maxBytes} bytes.",
+                    "SystemHelper controlled fetch response exceeded ${maxBytes} bytes.",
                 )
             }
             output.write(buffer, 0, read)
@@ -7324,7 +7324,7 @@ private data class ControlledFetchRequest(
             if (output.size().toLong() + read > maxBytes) {
                 throw ControlledFetchException(
                     NodeRuntimeErrorCodes.NETWORK_RESPONSE_TOO_LARGE,
-                    "AutoJs6 controlled fetch response exceeded ${maxBytes} bytes.",
+                    "SystemHelper controlled fetch response exceeded ${maxBytes} bytes.",
                 )
             }
             output.write(buffer, 0, read)
@@ -7594,7 +7594,7 @@ private data class ControlledDatabaseHandle(
             if (bytes > NodeDatabaseBridgePolicy.MAX_RESULT_BYTES) {
                 throw DatabaseBridgeException(
                     NodeBridgeError.resourceLimit(
-                        message = "AutoJs6 database result exceeded ${NodeDatabaseBridgePolicy.MAX_RESULT_BYTES} bytes.",
+                        message = "SystemHelper database result exceeded ${NodeDatabaseBridgePolicy.MAX_RESULT_BYTES} bytes.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -7626,7 +7626,7 @@ private data class ControlledDatabaseHandle(
                 if (rows.size >= maxRows) {
                     throw DatabaseBridgeException(
                         NodeBridgeError.resourceLimit(
-                            message = "AutoJs6 database result exceeded $maxRows rows.",
+                            message = "SystemHelper database result exceeded $maxRows rows.",
                             module = request.module,
                             method = request.method,
                         ),
@@ -7637,7 +7637,7 @@ private data class ControlledDatabaseHandle(
                 if (projectedBytes > NodeDatabaseBridgePolicy.MAX_RESULT_BYTES) {
                     throw DatabaseBridgeException(
                         NodeBridgeError.resourceLimit(
-                            message = "AutoJs6 database result exceeded ${NodeDatabaseBridgePolicy.MAX_RESULT_BYTES} bytes.",
+                            message = "SystemHelper database result exceeded ${NodeDatabaseBridgePolicy.MAX_RESULT_BYTES} bytes.",
                             module = request.module,
                             method = request.method,
                         ),
@@ -7662,7 +7662,7 @@ private data class ControlledDatabaseHandle(
         if (!database.isOpen) {
             throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database handle is closed.",
+                    message = "SystemHelper database handle is closed.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7694,7 +7694,7 @@ private object NodeDatabaseBridgePolicy {
         if (rawName.isBlank() || rawName.length > MAX_NAME_LENGTH || '\u0000' in rawName) {
             throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database.open requires a non-empty database name up to $MAX_NAME_LENGTH characters.",
+                    message = "SystemHelper database.open requires a non-empty database name up to $MAX_NAME_LENGTH characters.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7712,7 +7712,7 @@ private object NodeDatabaseBridgePolicy {
         ) {
             throw DatabaseBridgeException(
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 database.open only accepts scoped database names, not paths.",
+                    message = "SystemHelper database.open only accepts scoped database names, not paths.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7734,7 +7734,7 @@ private object NodeDatabaseBridgePolicy {
         if (candidatePath != basePath && !candidatePath.startsWith(basePath + File.separator)) {
             throw DatabaseBridgeException(
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 database path escaped the scoped database directory.",
+                    message = "SystemHelper database path escaped the scoped database directory.",
                     module = NodeBridgeModules.DATABASE,
                     method = "open",
                 ),
@@ -7748,7 +7748,7 @@ private object NodeDatabaseBridgePolicy {
         if (text.isBlank() || '\u0000' in text || text.length > 128) {
             throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database handle id is invalid.",
+                    message = "SystemHelper database handle id is invalid.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7763,7 +7763,7 @@ private object NodeDatabaseBridgePolicy {
         if (text.isBlank() || '\u0000' in text || bytes > MAX_SQL_BYTES) {
             throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database SQL must be non-empty and at most $MAX_SQL_BYTES bytes.",
+                    message = "SystemHelper database SQL must be non-empty and at most $MAX_SQL_BYTES bytes.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7772,7 +7772,7 @@ private object NodeDatabaseBridgePolicy {
         if (forbiddenSqlPattern.containsMatchIn(text)) {
             throw DatabaseBridgeException(
                 NodeBridgeError.permissionDenied(
-                    message = "AutoJs6 database SQL denied by policy.",
+                    message = "SystemHelper database SQL denied by policy.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7788,7 +7788,7 @@ private object NodeDatabaseBridgePolicy {
         val array = value as? JSONArray
             ?: throw DatabaseBridgeException(
                 NodeBridgeError.invalidRequest(
-                    message = "AutoJs6 database SQL parameters must be an array.",
+                    message = "SystemHelper database SQL parameters must be an array.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7796,7 +7796,7 @@ private object NodeDatabaseBridgePolicy {
         if (array.length() > MAX_PARAMS) {
             throw DatabaseBridgeException(
                 NodeBridgeError.resourceLimit(
-                    message = "AutoJs6 database SQL parameters exceeded $MAX_PARAMS entries.",
+                    message = "SystemHelper database SQL parameters exceeded $MAX_PARAMS entries.",
                     module = request.module,
                     method = request.method,
                 ),
@@ -7814,7 +7814,7 @@ private object NodeDatabaseBridgePolicy {
                     if (!number.isFinite()) {
                         throw DatabaseBridgeException(
                             NodeBridgeError.invalidRequest(
-                                message = "AutoJs6 database SQL parameter must be finite.",
+                                message = "SystemHelper database SQL parameter must be finite.",
                                 module = request.module,
                                 method = request.method,
                             ),
@@ -7824,7 +7824,7 @@ private object NodeDatabaseBridgePolicy {
                 }
                 else -> throw DatabaseBridgeException(
                     NodeBridgeError.invalidRequest(
-                        message = "AutoJs6 database SQL parameters must be JSON primitive values.",
+                        message = "SystemHelper database SQL parameters must be JSON primitive values.",
                         module = request.module,
                         method = request.method,
                     ),
@@ -7914,14 +7914,14 @@ private data class ControlledImageHandle(
     fun barcodeBitmap(options: JSONObject): ControlledOcrInput = processingBitmap(options, "barcode")
 
     private fun processingBitmap(options: JSONObject, apiName: String): ControlledOcrInput {
-        check(!bitmap.isRecycled) { "AutoJs6 image handle has been recycled: $id" }
+        check(!bitmap.isRecycled) { "SystemHelper image handle has been recycled: $id" }
         val region = ControlledOcrRegion.fromOptions(options, apiName)
             ?: return ControlledOcrInput(bitmap = bitmap)
         require(region.x >= 0 && region.y >= 0 && region.width > 0 && region.height > 0) {
-            "AutoJs6 $apiName region must use non-negative x/y and positive width/height."
+            "SystemHelper $apiName region must use non-negative x/y and positive width/height."
         }
         require(region.x + region.width <= bitmap.width && region.y + region.height <= bitmap.height) {
-            "AutoJs6 $apiName region must stay inside the image bounds."
+            "SystemHelper $apiName region must stay inside the image bounds."
         }
         return ControlledOcrInput(
             bitmap = Bitmap.createBitmap(bitmap, region.x, region.y, region.width, region.height),
@@ -7965,7 +7965,7 @@ private data class ControlledOcrRegion(
                     height = finiteInt(value.opt("height"), "region.height", apiName),
                 )
                 is JSONArray -> {
-                    require(value.length() >= 4) { "AutoJs6 $apiName region array must contain x, y, width, and height." }
+                    require(value.length() >= 4) { "SystemHelper $apiName region array must contain x, y, width, and height." }
                     ControlledOcrRegion(
                         x = finiteInt(value.opt(0), "region[0]", apiName),
                         y = finiteInt(value.opt(1), "region[1]", apiName),
@@ -7973,7 +7973,7 @@ private data class ControlledOcrRegion(
                         height = finiteInt(value.opt(3), "region[3]", apiName),
                     )
                 }
-                else -> throw IllegalArgumentException("AutoJs6 $apiName region must be an object or array.")
+                else -> throw IllegalArgumentException("SystemHelper $apiName region must be an object or array.")
             }
         }
 
@@ -7985,7 +7985,7 @@ private data class ControlledOcrRegion(
                 is String -> value.toDoubleOrNull()
                 else -> null
             }
-            require(number != null && number.isFinite()) { "AutoJs6 $apiName $label must be a finite number." }
+            require(number != null && number.isFinite()) { "SystemHelper $apiName $label must be a finite number." }
             return number.toInt()
         }
     }
@@ -8118,7 +8118,7 @@ private data class ControlledBarcodeOptions(
             val qrOnly = options.optBoolean("qrOnly", false)
             val parsedFormats = parseFormats(options)
             if (qrOnly && parsedFormats.any { it != BarcodeFormats.FORMAT_QR_CODE }) {
-                throw IllegalArgumentException("AutoJs6 barcode qrOnly mode accepts only QR_CODE format.")
+                throw IllegalArgumentException("SystemHelper barcode qrOnly mode accepts only QR_CODE format.")
             }
             val effectiveFormats = if (qrOnly) {
                 intArrayOf(BarcodeFormats.FORMAT_QR_CODE)
@@ -8142,7 +8142,7 @@ private data class ControlledBarcodeOptions(
                 is JSONArray -> (0 until rawFormats.length()).map { index -> rawFormats.opt(index) }
                 else -> listOf(rawFormats)
             }
-            require(values.size <= MAX_FORMATS) { "AutoJs6 barcode formats must contain at most $MAX_FORMATS entries." }
+            require(values.size <= MAX_FORMATS) { "SystemHelper barcode formats must contain at most $MAX_FORMATS entries." }
             return values
                 .map(::parseFormat)
                 .distinct()
@@ -8155,18 +8155,18 @@ private data class ControlledBarcodeOptions(
                 is Long -> value.toInt()
                 is Number -> {
                     val number = value.toDouble()
-                    require(number.isFinite()) { "AutoJs6 barcode format number must be finite." }
+                    require(number.isFinite()) { "SystemHelper barcode format number must be finite." }
                     number.toInt()
                 }
                 is String -> {
                     val name = normalizeFormatName(value)
                     BARCODE_FORMATS_BY_NAME[name]
-                        ?: throw IllegalArgumentException("AutoJs6 barcode format is not supported: $value")
+                        ?: throw IllegalArgumentException("SystemHelper barcode format is not supported: $value")
                 }
-                else -> throw IllegalArgumentException("AutoJs6 barcode format must be a number or string.")
+                else -> throw IllegalArgumentException("SystemHelper barcode format must be a number or string.")
             }
             require(format == BarcodeFormats.FORMAT_ALL_FORMATS || BARCODE_FORMAT_NAMES_BY_VALUE.containsKey(format)) {
-                "AutoJs6 barcode format is not supported: $value"
+                "SystemHelper barcode format is not supported: $value"
             }
             return format
         }
@@ -8183,9 +8183,9 @@ private data class ControlledBarcodeOptions(
                 is String -> value.toDoubleOrNull()
                 else -> null
             }
-            require(number != null && number.isFinite()) { "AutoJs6 barcode maxResults must be a finite number." }
+            require(number != null && number.isFinite()) { "SystemHelper barcode maxResults must be a finite number." }
             val maxResults = number.toInt()
-            require(maxResults in 1..MAX_RESULTS) { "AutoJs6 barcode maxResults must be between 1 and $MAX_RESULTS." }
+            require(maxResults in 1..MAX_RESULTS) { "SystemHelper barcode maxResults must be between 1 and $MAX_RESULTS." }
             return maxResults
         }
 
@@ -8320,7 +8320,7 @@ private fun barcodeJsonNullableString(value: String?): Any {
         return JSONObject.NULL
     }
     require(value.toByteArray(Charsets.UTF_8).size <= BARCODE_MAX_RAW_VALUE_BYTES) {
-        "AutoJs6 barcode raw/display value exceeded $BARCODE_MAX_RAW_VALUE_BYTES bytes."
+        "SystemHelper barcode raw/display value exceeded $BARCODE_MAX_RAW_VALUE_BYTES bytes."
     }
     return value
 }
@@ -8366,7 +8366,7 @@ private data class ControlledNotificationDescriptor(
             defaultChannelName: String,
         ): ControlledNotificationDescriptor {
             val title = optionalString(request, payload, "title", ControlledNotificationPolicy.MAX_TITLE_LENGTH)
-                ?: "AutoJs6 Node"
+                ?: "SystemHelper Node"
             val text = optionalString(request, payload, "text", ControlledNotificationPolicy.MAX_TEXT_LENGTH).orEmpty()
             if (title.isBlank() && text.isBlank()) {
                 throw NotificationBridgeException(
@@ -9416,7 +9416,7 @@ private class StreamCapture(
         if (maximum != null) return synchronized(output) { NodeBridgeShellOutput.text(output.toByteArray(), maximum) }
         val base = output.toByteArray().toString(Charsets.UTF_8)
         val suffix = when {
-            truncated -> "\n[AutoJs6 shell output truncated]\n"
+            truncated -> "\n[SystemHelper shell output truncated]\n"
             failure != null && base.isBlank() -> failure?.message ?: failure?.javaClass?.name.orEmpty()
             else -> ""
         }

@@ -12,13 +12,13 @@ import org.junit.Test
 import java.io.File
 
 /**
- * The "only available in AutoJs6" messages (docs/inrt-slim/ROADMAP.md D49, P6.10): every text of [PackagedAppFeature] and of
+ * The "only available in SystemHelper" messages (docs/inrt-slim/ROADMAP.md D49, P6.10): every text of [PackagedAppFeature] and of
  * the alternatives in `PluginJavaPackageCatalog.HOST_ONLY` exists in the 11 language directories with the placeholders of
  * the default resources and ASCII punctuation, the English fallbacks equal the default resources, a message is the feature
  * part followed by the alternative, each text falls back to the default English where the app has no text for it, and
  * [PackagedAppUnavailable.check] throws only in a packaged app.
  *
- * zh-CN: "只在 AutoJs6 中可用" 消息 (docs/inrt-slim/ROADMAP.md D49, P6.10): [PackagedAppFeature] 与 `PluginJavaPackageCatalog.HOST_ONLY`
+ * zh-CN: "只在 SystemHelper 中可用" 消息 (docs/inrt-slim/ROADMAP.md D49, P6.10): [PackagedAppFeature] 与 `PluginJavaPackageCatalog.HOST_ONLY`
  * 中替代建议的每段文字都在 11 个语言目录中存在, 占位符与默认资源相同, 只用 ASCII 标点; 英文回退与默认资源一致; 消息为功能一段加替代建议;
  * 应用没有某段文字时该段回退为默认英文; [PackagedAppUnavailable.check] 只在打包应用中抛出.
  */
@@ -54,7 +54,7 @@ class PackagedAppUnavailableTest {
     @Test
     fun theBunWireCarriesTheCodeInTheMessage() {
         // inrt-slim D65, P6.25: the Bun host bridge has a fixed set of codes. zh-CN: Bun 宿主桥的错误码集合是固定的.
-        val message = "camera.open: only available in AutoJs6, not in packaged applications."
+        val message = "camera.open: only available in SystemHelper, not in packaged applications."
         assertEquals("PACKAGED_APP_UNAVAILABLE: $message", PackagedAppUnavailable.carriedInMessage("ERR_AUTOJS6_CAMERA_PACKAGED_APP_UNAVAILABLE", message))
         assertEquals("PACKAGED_APP_UNAVAILABLE: $message", PackagedAppUnavailable.carriedInMessage("PACKAGED_APP_UNAVAILABLE", message))
         assertEquals("PACKAGED_APP_UNAVAILABLE: $message", PackagedAppUnavailable.carriedInMessage("PACKAGED_APP_UNAVAILABLE", "PACKAGED_APP_UNAVAILABLE: $message"))
@@ -90,11 +90,11 @@ class PackagedAppUnavailableTest {
     @Test
     fun messageIsTheFeatureFollowedByTheAlternative() {
         assertEquals(
-            "Python scripts: only available in AutoJs6, not in packaged applications.",
+            "Python scripts: only available in SystemHelper, not in packaged applications.",
             PackagedAppUnavailable.message(PackagedAppFeature.PYTHON) { null },
         )
         assertEquals(
-            "Building APKs with ApkBuilder: only available in AutoJs6, not in packaged applications. Build the APK in AutoJs6 instead.",
+            "Building APKs with ApkBuilder: only available in SystemHelper, not in packaged applications. Build the APK in SystemHelper instead.",
             PackagedAppUnavailable.message(PackagedAppFeature.APK_BUILDER) { null },
         )
         assertEquals("a", PackagedAppUnavailable.join("a", null))
@@ -107,15 +107,15 @@ class PackagedAppUnavailableTest {
     fun languageAndFallback() {
         val zh = resources(File(res, "values-zh/strings.xml"))
         val inZh = { id: Int -> zh[nameOf(id)] }
-        assertEquals("Python 脚本: 只在 AutoJs6 中可用, 打包应用不支持.", PackagedAppUnavailable.message(PackagedAppFeature.PYTHON, inZh))
+        assertEquals("Python 脚本: 只在 SystemHelper 中可用, 打包应用不支持.", PackagedAppUnavailable.message(PackagedAppFeature.PYTHON, inZh))
         assertEquals(
-            "用 ApkBuilder 构建 APK: 只在 AutoJs6 中可用, 打包应用不支持. 请改在 AutoJs6 中构建 APK.",
+            "用 ApkBuilder 构建 APK: 只在 SystemHelper 中可用, 打包应用不支持. 请改在 SystemHelper 中构建 APK.",
             PackagedAppUnavailable.message(PackagedAppFeature.APK_BUILDER, inZh),
         )
         // A text the app does not have falls back to the default English on its own; the others keep the language.
         val withoutAlternative = { id: Int -> if (id == R.string.text_packaged_app_alternative_apk_builder) null else inZh(id) }
         assertEquals(
-            "用 ApkBuilder 构建 APK: 只在 AutoJs6 中可用, 打包应用不支持. Build the APK in AutoJs6 instead.",
+            "用 ApkBuilder 构建 APK: 只在 SystemHelper 中可用, 打包应用不支持. Build the APK in SystemHelper instead.",
             PackagedAppUnavailable.message(PackagedAppFeature.APK_BUILDER, withoutAlternative),
         )
         // Every language renders every feature with its own texts.
@@ -148,11 +148,11 @@ class PackagedAppUnavailableTest {
     @Test
     fun codedFormForMembers() = withoutApplicationContext {
         assertEquals("PACKAGED_APP_UNAVAILABLE", PackagedAppUnavailable.CODE)
-        assertEquals("camera.capture: only available in AutoJs6, not in packaged applications.", PackagedAppUnavailable.message("camera.capture") { null })
+        assertEquals("camera.capture: only available in SystemHelper, not in packaged applications.", PackagedAppUnavailable.message("camera.capture") { null })
         // No Android context here: the default English.
         assertEquals(PackagedAppUnavailable.message("camera.capture") { null }, PackagedAppUnavailable.message("camera.capture"))
         val zh = resources(File(res, "values-zh/strings.xml"))
-        assertEquals("camera.capture: 只在 AutoJs6 中可用, 打包应用不支持.", PackagedAppUnavailable.message("camera.capture") { id -> zh[nameOf(id)] })
+        assertEquals("camera.capture: 只在 SystemHelper 中可用, 打包应用不支持.", PackagedAppUnavailable.message("camera.capture") { id -> zh[nameOf(id)] })
         LANGUAGES.forEach { dir ->
             val strings = resources(File(res, "$dir/strings.xml"))
             val template = strings.getValue(nameOf(R.string.error_packaged_app_unavailable))

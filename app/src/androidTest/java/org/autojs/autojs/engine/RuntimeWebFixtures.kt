@@ -89,7 +89,7 @@ internal class RuntimeWebFixtureServer private constructor(private val server: S
             pathname.startsWith("/auth/") -> {
                 val mode = pathname.removePrefix("/auth/").trim('/')
                 val expected = "Basic " + android.util.Base64.encodeToString("$mode:secret-$mode".toByteArray(), android.util.Base64.NO_WRAP)
-                if (headers["authorization"] != expected) { status = "401 Unauthorized"; extra.add("WWW-Authenticate: Basic realm=\"AutoJs6-$mode\""); "auth".toByteArray() }
+                if (headers["authorization"] != expected) { status = "401 Unauthorized"; extra.add("WWW-Authenticate: Basic realm=\"SystemHelper-$mode\""); "auth".toByteArray() }
                 else "<title>Authenticated</title><p>authenticated</p>".toByteArray()
             }
             pathname == "/popup" -> "<title>Popup</title><p>Popup fixture</p>".toByteArray()
@@ -103,7 +103,7 @@ internal class RuntimeWebFixtureServer private constructor(private val server: S
     }
     override fun close() { server.close(); sockets.forEach { runCatching { it.close() } }; executor.shutdownNow(); cleanup() }
     companion object {
-        const val DOWNLOAD = "AutoJs6 browser download payload\n"
+        const val DOWNLOAD = "SystemHelper browser download payload\n"
         fun tls(): RuntimeWebFixtureServer {
                 val alias = "fixture"
                 val pair = KeyPairGenerator.getInstance("RSA").apply { initialize(2048) }.generateKeyPair()

@@ -77,7 +77,7 @@ object RemoteApkBuildRequestPreparer {
     private val remoteConfigGson = GsonBuilder()
         .setPrettyPrinting()
         .create()
-    private const val HOST_SOURCE_LABEL = "AutoJs6"
+    private const val HOST_SOURCE_LABEL = "SystemHelper"
     private val NATIVE_LIBRARY_ENTRY_ROOTS = listOf("lib", "libs")
     private val PLUGIN_WAKE_RETRY_DELAYS_MS = longArrayOf(300L, 800L, 1500L)
 
@@ -510,8 +510,8 @@ object RemoteApkBuildRequestPreparer {
             )
         ) {
             throw IOException(
-                "QuickJS Runtime is provided by an external AutoJs6 plugin and cannot be embedded " +
-                    "in a packaged APK. Run QuickJS scripts from the AutoJs6 host with the " +
+                "QuickJS Runtime is provided by an external SystemHelper plugin and cannot be embedded " +
+                    "in a packaged APK. Run QuickJS scripts from the SystemHelper host with the " +
                     "QuickJS Runtime plugin installed."
             )
         }

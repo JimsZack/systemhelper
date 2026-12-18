@@ -31,7 +31,7 @@ class JsListViewDataBindingDeviceTest {
     fun listItemTemplateBindsDynamicAttributesFromDataSourceItems() {
         val report = runUiScript("""
             var suffix = ' (global)';
-            var appName = 'AutoJs6';
+            var appName = 'SystemHelper';
             ui.layout(
                 <vertical>
                     <text id="heading" text="Hello, {{appName}}"/>
@@ -84,7 +84,7 @@ class JsListViewDataBindingDeviceTest {
             setTimeout(poll, 100);
         """)
 
-        assertEquals(report.toString(), "Hello, AutoJs6", report.getString("heading"))
+        assertEquals(report.toString(), "Hello, SystemHelper", report.getString("heading"))
         val items = report.getJSONArray("items")
         assertEquals(report.toString(), 2, items.length())
         listOf("小明" to 18, "小红" to 30).forEachIndexed { index, (name, age) ->

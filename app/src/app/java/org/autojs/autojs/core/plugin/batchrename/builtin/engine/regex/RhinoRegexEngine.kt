@@ -10,7 +10,7 @@ import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.TopLevel
 
 /**
- * [JsRegexEngine] on the host's Rhino build (roadmap D15): the same `NativeRegExp` that runs `RegExp` in AutoJs6
+ * [JsRegexEngine] on the host's Rhino build (roadmap D15): the same `NativeRegExp` that runs `RegExp` in SystemHelper
  * scripts, so patterns and replacement strings behave exactly as there.
  *
  * - One sealed scope with the safe standard objects is shared by all threads; each session enters its own [Context]
@@ -20,7 +20,7 @@ import org.mozilla.javascript.TopLevel
  *   [timeBudgetMillis], or a session that exceeds [sessionBudgetMillis], stops with [JsRegexTimeoutException] instead of
  *   blocking a Binder thread.
  *
- * zh-CN: 基于宿主 Rhino 构建的 [JsRegexEngine] (路线图 D15): 与 AutoJs6 脚本中运行 `RegExp` 的是同一个 `NativeRegExp`,
+ * zh-CN: 基于宿主 Rhino 构建的 [JsRegexEngine] (路线图 D15): 与 SystemHelper 脚本中运行 `RegExp` 的是同一个 `NativeRegExp`,
  * 表达式与替换串的行为完全一致. 所有线程共享一个封存的安全标准对象作用域; 每个会话以解释模式进入自己的 [Context] (slim jar
  * 不含优化器). 用户文本只作为三个固定辅助函数的参数传递, 从不拼接进 JavaScript 源码. Rhino 会把正则回溯计入指令观察器,
  * 因此单次求值超过 [timeBudgetMillis] 或会话超过 [sessionBudgetMillis] 时以 [JsRegexTimeoutException] 结束, 不会阻塞 Binder 线程.

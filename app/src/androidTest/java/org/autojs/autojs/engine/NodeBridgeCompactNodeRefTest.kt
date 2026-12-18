@@ -83,7 +83,7 @@ class NodeBridgeCompactNodeRefTest {
     @Test fun compactDumpRelocatesActionsAndRejectsForeignSnapshots() {
         assumeTrue("Enable this real-UI test with -e autojs.agent.accessibility true",
             InstrumentationRegistry.getArguments().getString("autojs.agent.accessibility").toBoolean())
-        assertTrue("Enable AutoJs6 accessibility before running the compact/nodeRef test.",
+        assertTrue("Enable SystemHelper accessibility before running the compact/nodeRef test.",
             AccessibilityService.waitForOperational(10_000L))
         NodeAccessibilitySmokeActivity.reset()
         val activity = instrumentation.startActivitySync(

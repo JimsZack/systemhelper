@@ -1384,9 +1384,9 @@ object RhinoUtils {
         val promiseAdapter = ScriptPromiseAdapter()
         val uiHandler = Handler(Looper.getMainLooper())
 
-        // The operation keeps the script running, and a Promise of its own would not (Rhino-For-AutoJs6 appendix C Q7). The token
+        // The operation keeps the script running, and a Promise of its own would not (Rhino-For-SystemHelper appendix C Q7). The token
         // goes one message after the settlement, which is when its reactions have reached the thread of an awaiting function.
-        // zh-CN: 操作期间脚本保持运行, Promise 本身不保活 (Rhino-For-AutoJs6 附录 C Q7). 令牌在落定之后的下一条消息释放, 此时反应已到达 await 所在线程.
+        // zh-CN: 操作期间脚本保持运行, Promise 本身不保活 (Rhino-For-SystemHelper 附录 C Q7). 令牌在落定之后的下一条消息释放, 此时反应已到达 await 所在线程.
         val waitToken = Looper.myLooper()?.let { scriptRuntime.loopers.waitWhenIdleToken() }
         val settling = { settle: () -> Unit ->
             Runnable {

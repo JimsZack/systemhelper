@@ -96,7 +96,7 @@ internal class DexCompilerCacheSpec(
 internal object DexCompilerSemanticCacheKey {
 
     private const val FORMAT_VERSION = 1
-    private val DOMAIN = "AutoJs6/DexCompilerSemanticCacheKey".toByteArray(StandardCharsets.US_ASCII)
+    private val DOMAIN = "SystemHelper/DexCompilerSemanticCacheKey".toByteArray(StandardCharsets.US_ASCII)
 
     fun sha256(spec: DexCompilerCacheSpec): String = sha256(canonicalBytes(spec)).toHex()
 

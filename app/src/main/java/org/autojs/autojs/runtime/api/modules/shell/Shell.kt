@@ -165,9 +165,9 @@ class Shell(private val scriptRuntime: ScriptRuntime) : ArgumentGuards() {
 
         /**
          * `$shell.checkAccess("root" | "adb")` (Auto.js Pro compatible). "root" runs `id` through su and looks for uid 0
-         * (su may ask for the grant); "adb" means Shizuku is running and grants AutoJs6 access.
+         * (su may ask for the grant); "adb" means Shizuku is running and grants SystemHelper access.
          * zh-CN: `$shell.checkAccess("root" | "adb")` (兼容 Auto.js Pro). "root" 经 su 执行 `id` 并检查 uid 是否为 0 (su 可能请求授权); "adb" 表示 Shizuku
-         * 正在运行且已授权 AutoJs6.
+         * 正在运行且已授权 SystemHelper.
          */
         @JvmStatic
         @RhinoRuntimeFunctionInterface

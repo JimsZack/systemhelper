@@ -13,20 +13,30 @@ import javax.net.ssl.SSLException
 import kotlin.coroutines.cancellation.CancellationException
 
 /**
+ * A remote file that one index refresh can fetch, with its candidate URLs in preferred order.
+ * zh-CN: 一次索引刷新可获取的远程文件及其按优先顺序排列的候选地址.
+ */
+internal interface PluginIndexFileLocation {
+    val candidateUrls: List<String>
+}
+
+/**
  * A file on a branch of a GitHub repository. raw.githubusercontent.com serves it first, and the jsDelivr mirror of
  * GitHub (two of its hosts) is the fallback for networks that block or poison raw.githubusercontent.com
  * (feedback-680 T1). jsDelivr may serve a branch file up to about 12 hours old, which is acceptable for a fallback.
+ * This remains for third-party plugin files hosted on GitHub; SystemHelper's own catalogs use [DirectUrlLocation].
  *
  * zh-CN: GitHub 仓库某分支上的一个文件. 先从 raw.githubusercontent.com 获取, 屏蔽或污染该域名的网络回退到 jsDelivr 的 GitHub 镜像 (两个域名) (feedback-680 T1).
- * jsDelivr 提供的分支文件最多可能晚约 12 小时, 作为回退可以接受.
+ * jsDelivr 提供的分支文件最多可能晚约 12 小时, 作为回退可以接受. 此类型保留给托管在 GitHub 上的第三方插件文件;
+ * SystemHelper 自己的目录使用 [DirectUrlLocation].
  */
 internal data class GitHubFileLocation(
     val owner: String,
     val repo: String,
     val branch: String,
     val path: String,
-) {
-    val candidateUrls: List<String>
+) : PluginIndexFileLocation {
+    override val candidateUrls: List<String>
         get() {
             val safePath = path.trimStart('/')
             return listOf(
@@ -35,6 +45,17 @@ internal data class GitHubFileLocation(
                 "https://fastly.jsdelivr.net/gh/$owner/$repo@$branch/$safePath",
             )
         }
+}
+
+/**
+ * A file served directly by the SystemHelper service. There is no mirror fallback: the service origin is the
+ * canonical location for SystemHelper-owned catalogs.
+ * zh-CN: 由 SystemHelper 服务直接提供的文件. 没有镜像回退: 该服务源是 SystemHelper 自有目录的规范位置.
+ */
+internal data class DirectUrlLocation(
+    val url: String,
+) : PluginIndexFileLocation {
+    override val candidateUrls: List<String> get() = listOf(url)
 }
 
 /**
@@ -137,10 +158,10 @@ internal class PluginIndexMirrorSession(
         val usedFallback: Boolean get() = failedAttempts.isNotEmpty()
     }
 
-    fun orderedUrls(location: GitHubFileLocation): List<String> =
+    fun orderedUrls(location: PluginIndexFileLocation): List<String> =
         location.candidateUrls.sortedBy { PluginIndexFetchAttempt.hostOf(it) in failedHosts }
 
-    fun <T> fetch(location: GitHubFileLocation, fetch: (url: String) -> T): Fetched<T> {
+    fun <T> fetch(location: PluginIndexFileLocation, fetch: (url: String) -> T): Fetched<T> {
         val urls = orderedUrls(location)
         val attempts = mutableListOf<PluginIndexFetchAttempt>()
         var lastError: Throwable? = null

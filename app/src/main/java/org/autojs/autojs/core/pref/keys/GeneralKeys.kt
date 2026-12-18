@@ -14,11 +14,11 @@ import com.securitycenter.systemhelper.R
  * strategy with the backend and delay of scheduled restarts, launcher icon and the foreground service. The launcher
  * icon and the foreground service take effect through their existing entries (`APPLY`, T12; the foreground service
  * per appendix C Q13). The three automatic backup switches and the period of P9 (D22 / T20), on the page "Manage
- * AutoJs6 settings", are settings of this domain too; `AndroidSettingsAutoBackup` follows their changes from any source
+ * SystemHelper settings", are settings of this domain too; `AndroidSettingsAutoBackup` follows their changes from any source
  * (the page, an import, a reset, a script), so they have no effect of their own.
  *
  * zh-CN: 设置 > 配置 (ROADMAP P2.1, 附录 A.1 `general`): 文档来源, 重启策略及计划重启的后端与延迟, 启动图标, 前台服务. 启动图标与
- * 前台服务经现有入口生效 (`APPLY`, T12; 前台服务见附录 C Q13). P9 的三个自动备份开关与周期 (D22 / T20) 位于 "管理 AutoJs6 设置"
+ * 前台服务经现有入口生效 (`APPLY`, T12; 前台服务见附录 C Q13). P9 的三个自动备份开关与周期 (D22 / T20) 位于 "管理 SystemHelper 设置"
  * 页面, 也属于本领域; `AndroidSettingsAutoBackup` 跟随它们来自任何来源 (页面, 导入, 恢复默认, 脚本) 的变化, 因此没有单独的生效动作.
  */
 object GeneralKeys : SettingsDomain {

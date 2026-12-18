@@ -3,9 +3,9 @@ package org.autojs.autojs.app.tool
 /**
  * A warning of the 3-Probe Debugger listener (`EVENT_WARNING` of the debug adapter contract), as the debug service entry
  * shows it (3-Probe Q148 A). The plugin sends English text; [DebugAdapterWarnings.parse] recognizes the kinds the host
- * knows, so AutoJs6 shows them in the language of the app, and keeps any other text as [Kind.OTHER].
+ * knows, so SystemHelper shows them in the language of the app, and keeps any other text as [Kind.OTHER].
  * zh-CN: 3-Probe Debugger 监听的一条警告 (调试适配器契约的 `EVENT_WARNING`), 即调试服务入口显示的内容 (3-Probe Q148 A). 插件发来的是英文
- * 文本; [DebugAdapterWarnings.parse] 识别宿主已知的种类, 使 AutoJs6 以应用的语言显示, 其余文本保留为 [Kind.OTHER].
+ * 文本; [DebugAdapterWarnings.parse] 识别宿主已知的种类, 使 SystemHelper 以应用的语言显示, 其余文本保留为 [Kind.OTHER].
  */
 data class DebugAdapterWarning(
     val kind: Kind,

@@ -180,13 +180,13 @@ class UtilModule(private val runtime: ScriptRuntime?) {
     @ScriptFunction
     fun format(cx: Context, scope: VarScope, vararg args: Any?): String = formatArgs(cx, scope, args)
 
-    /** Not designed for AutoJs6 (a Node.js entry): only writes a warning to the console. */
+    /** Not designed for SystemHelper (a Node.js entry): only writes a warning to the console. */
     @ScriptFunction
     fun deprecate(vararg args: Any?) {
         warn()
     }
 
-    /** Not designed for AutoJs6 (a Node.js entry): only writes a warning to the console. */
+    /** Not designed for SystemHelper (a Node.js entry): only writes a warning to the console. */
     @ScriptFunction
     fun debuglog(vararg args: Any?) {
         warn()
@@ -368,7 +368,7 @@ class UtilModule(private val runtime: ScriptRuntime?) {
 
     private companion object {
 
-        const val NOT_FOR_AUTOJS6 = "This method is not designed for AutoJs6."
+        const val NOT_FOR_AUTOJS6 = "This method is not designed for SystemHelper."
 
         val TYPES = listOf("object", "string", "undefined", "symbol", "bigint", "number", "function", "boolean")
 

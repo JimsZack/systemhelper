@@ -621,7 +621,7 @@ class NodeMediaBridgeInstrumentationTest {
 
             val inserted = dispatch(
                 provider, "media_store", "insert",
-                """["audio",{"displayName":"$displayName","mimeType":"audio/wav","source":"clip.wav","relativePath":"Music/AutoJs6NodeTest/"}]""",
+                """["audio",{"displayName":"$displayName","mimeType":"audio/wav","source":"clip.wav","relativePath":"Music/SystemHelperNodeTest/"}]""",
             )
             assertTrue(inserted.toString(), inserted.ok)
             val item = jsonObject(inserted.resultJson.orEmpty())

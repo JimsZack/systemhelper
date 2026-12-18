@@ -48,7 +48,7 @@ object NodeDeveloperRepl {
 
     private fun requireDeveloperBuild() {
         if (!BuildConfig.DEBUG) {
-            throw SecurityException("AutoJs6 Node developer REPL is available only in debug builds.")
+            throw SecurityException("SystemHelper Node developer REPL is available only in debug builds.")
         }
     }
 
@@ -104,7 +104,7 @@ object NodeDeveloperRepl {
 
         fun evaluate(source: String): NodePluginScriptResult {
             check(!closed.get()) {
-                "AutoJs6 Node developer REPL session is already closed."
+                "SystemHelper Node developer REPL session is already closed."
             }
             val evalIndex = evalCounter.incrementAndGet()
             val sourceName = File(

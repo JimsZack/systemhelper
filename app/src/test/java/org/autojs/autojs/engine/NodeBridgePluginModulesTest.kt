@@ -18,12 +18,12 @@ import java.nio.file.Files
  * The plugin modules of the Node / Bun bridges as a packaged application answers them (docs/inrt-slim/ROADMAP.md D54, D56,
  * P6.24, Q179 A): [NodeBridgePluginModules.PACKAGED_APP] answers every method of camera, gallery, terminal and plugin tools
  * with a failure in the module's error shape, the code [PackagedAppUnavailable.CODE] (with the family prefix where the module
- * prefixes its codes) and the "only available in AutoJs6" text of the member; installer answers `{error}` and yolo throws a
+ * prefixes its codes) and the "only available in SystemHelper" text of the member; installer answers `{error}` and yolo throws a
  * coded exception, the shapes the facades already map; the terminal provider is unavailable. The method tables stay in main.
  *
  * zh-CN: 打包应用对 Node / Bun 桥插件模块的应答 (docs/inrt-slim/ROADMAP.md D54, D56, P6.24, Q179 A): [NodeBridgePluginModules.PACKAGED_APP] 对
  * camera, gallery, terminal 与 plugin tools 的每个方法都以模块自己的错误形状失败, 错误码为 [PackagedAppUnavailable.CODE] (模块给错误码加族前缀的照加),
- * 文字为该成员的 "只在 AutoJs6 中可用"; installer 应答 `{error}`, yolo 抛出带码异常, 均为门面已能映射的形状; 终端提供者不可用. 方法表留在 main.
+ * 文字为该成员的 "只在 SystemHelper 中可用"; installer 应答 `{error}`, yolo 抛出带码异常, 均为门面已能映射的形状; 终端提供者不可用. 方法表留在 main.
  */
 class NodeBridgePluginModulesTest {
 
@@ -127,9 +127,9 @@ class NodeBridgePluginModulesTest {
     /**
      * The plugin parts of the modules packaged apps can partly use (P6.26, D55): the processing of `video` / `audio` is the
      * packaged app's, `batch_rename` opens clients (its history members answer the empty journal, Q222,
-     * PackagedAppBatchRenameBridgeTest) and the `ai.agent` runs are never created outside AutoJs6.
+     * PackagedAppBatchRenameBridgeTest) and the `ai.agent` runs are never created outside SystemHelper.
      * zh-CN: 打包应用中也能部分使用的模块的插件部分 (P6.26, D55): `video` / `audio` 的加工是打包应用的实现, `batch_rename` 照常打开客户端 (历史成员按空日志应答, Q222,
-     * 见 PackagedAppBatchRenameBridgeTest), `ai.agent` 的运行在 AutoJs6 之外不会被创建.
+     * 见 PackagedAppBatchRenameBridgeTest), `ai.agent` 的运行在 SystemHelper 之外不会被创建.
      */
     @Test
     fun partiallyUsableModulesAnswerAsPackagedApps() {

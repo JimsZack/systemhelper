@@ -43,7 +43,7 @@ class RuntimeWebViewDeviceTest {
                             async function wait(fn,label){const end=Date.now()+30000;while(!await fn()){if(Date.now()>end)throw Error(label);await new Promise(r=>setTimeout(r,60));}}
                             try {
                               await web.setWebViewClient({onPageStarted(){started++;},onPageFinished(){finished++;},onPageCommitVisible(){committed++;},onLoadResource(){resources++;},doUpdateVisitedHistory(){history++;},
-                                onReceivedHttpAuthRequest(e){auth++;if(e.realm!=='AutoJs6-$mode')throw Error('Wrong auth realm');return {username:'$mode',password:'secret-$mode'};},
+                                onReceivedHttpAuthRequest(e){auth++;if(e.realm!=='SystemHelper-$mode')throw Error('Wrong auth realm');return {username:'$mode',password:'secret-$mode'};},
                                 shouldOverrideUrlLoading(e){if(e.blocked&&e.mainFrame)blocked++;},shouldInterceptRequest(e){if(e.intercepted)intercepted++;},
                                 onReceivedHttpError(e){if(e.url.endsWith('/missing')&&e.statusCode===404&&Object.entries(e.responseHeaders).some(([key,value])=>key.toLowerCase()==='x-fixture'&&value==='missing'))httpError++;}
                               },{navigationRules:[{urlPrefix:base+'/blocked',action:'block'}],resourceRules:[{url:base+'/virtual.js',response:{mimeType:'application/javascript',body:'window.virtualLoaded=41;'}}]});

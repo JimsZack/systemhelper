@@ -514,7 +514,7 @@ object NodeWorkManagerBridgeScheduler {
         if (length <= maxChars) {
             return this
         }
-        return take(maxChars) + "\n...[truncated by AutoJs6 work_manager result store; originalChars=$length]"
+        return take(maxChars) + "\n...[truncated by SystemHelper work_manager result store; originalChars=$length]"
     }
 
     data class ScheduleOutcome(

@@ -18,7 +18,7 @@ class PackagedNativeLibraryPolicyTest {
     @get:Rule
     val temporaryFolder = TemporaryFolder()
 
-    private val host = Source("AutoJs6", "com.securitycenter.systemhelper", "6.8.0", isHost = true)
+    private val host = Source("SystemHelper", "com.securitycenter.systemhelper", "6.8.0", isHost = true)
     private val openCv = Source("OpenCV", "io.github.supermonster003.autojs6.plugin.opencv", "1.1.4")
     private val paddle = Source("Paddle OCR", "io.github.supermonster003.autojs6.plugin.paddleocr.v3", "1.0.5")
     private val rapid = Source("Rapid OCR", "io.github.supermonster003.autojs6.plugin.rapidocr.ppocrv6", "1.0.6")

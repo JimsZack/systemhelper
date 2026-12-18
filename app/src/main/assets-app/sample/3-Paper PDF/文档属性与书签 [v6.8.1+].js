@@ -1,7 +1,7 @@
 /**
  * 文档属性与书签 [v6.8.1+]
  *
- * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用. 本样例需要 AutoJs6 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上:
+ * pdf 模块由 3-Paper PDF 插件提供, 先在插件中心安装并启用. 本样例需要 SystemHelper 6.8.1 或以上与 3-Paper PDF 1.1.0 或以上:
  * 插件为 1.0.x 时 pdf.setInfo 与 pdf.setOutline 失败于 UNSUPPORTED, 本样例给出提示后结束.
  * 演示:
  * 1. pdf.info 读取文档信息 (title, author, subject, keywords, creator, producer 等, 缺失时为 null).
@@ -91,7 +91,7 @@ if (!pdf.isAvailable()) {
         showInfo('修改前', pdf.info(source));
         let result = pdf.setInfo(source, outPath('info.pdf'), {
             title: '3-Paper PDF 样例',
-            author: 'AutoJs6',
+            author: 'SystemHelper',
             subject: '文档属性与书签',
             keywords: 'pdf, sample',
             creator: null,

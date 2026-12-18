@@ -117,12 +117,12 @@ internal class CompanionApplyPages {
  * with the preselection of the pack (P3.4) and the accessibility service, the batch installer with the packages of the
  * pack and downloads from the index (P3.5, T6, T7), the wait for the new plugins, the settings import with the choices
  * of the category step ([SettingsImporter], its deployment items confirmed first, [DeploymentConfirmStep]) and the files
- * ([CompanionFileWriter] with the trash of AutoJs6). The unattended executor (P6.3) implements the same interface
+ * ([CompanionFileWriter] with the trash of SystemHelper). The unattended executor (P6.3) implements the same interface
  * without pages.
  *
  * zh-CN: [CompanionApplyEngine] 在设备上的各步骤 (ROADMAP P3.6, P3.7, T8): 带伴生包预选的权限向导 (P3.4) 与无障碍服务, 以包内安装包与索引下载为来源的批量安装器
  * (P3.5, T6, T7), 等待新插件, 以分类步骤的选择导入设置 ([SettingsImporter], 先确认部署项 [DeploymentConfirmStep]), 以及文件 ([CompanionFileWriter], 使用
- * AutoJs6 的回收站). 无人值守执行器 (P6.3) 以不带页面的方式实现同一接口.
+ * SystemHelper 的回收站). 无人值守执行器 (P6.3) 以不带页面的方式实现同一接口.
  */
 internal class CompanionApplyAndroidSteps(
     private val app: Application,

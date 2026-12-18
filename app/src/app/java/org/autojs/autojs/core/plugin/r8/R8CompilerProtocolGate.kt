@@ -43,10 +43,10 @@ internal object R8CompilerProtocolGate {
             "R8 protocol 1.0 is not supported"
         }
         require(info.minHostVersionCode == null || hostVersionCode >= info.minHostVersionCode!!) {
-            "AutoJs6 is older than the R8 provider minimum"
+            "SystemHelper is older than the R8 provider minimum"
         }
         require(info.maxHostVersionCode == null || hostVersionCode <= info.maxHostVersionCode!!) {
-            "AutoJs6 is newer than the R8 provider maximum"
+            "SystemHelper is newer than the R8 provider maximum"
         }
         require(capabilities.compilerFamily == R8CompilerFamily.R8) { "Compiler family is not R8" }
         require(capabilities.profiles == listOf(R8CompilerProfile.FULL_RELEASE)) {

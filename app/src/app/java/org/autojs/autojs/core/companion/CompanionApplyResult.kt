@@ -79,7 +79,7 @@ data class CompanionApplyResult(
 
         ALREADY_ON,
 
-        /** Turned on by AutoJs6 itself (with the secure settings access). zh-CN: 由 AutoJs6 自行开启 (有写入安全设置权限). */
+        /** Turned on by SystemHelper itself (with the secure settings access). zh-CN: 由 SystemHelper 自行开启 (有写入安全设置权限). */
         TURNED_ON,
 
         /** Needs the user in the system settings; the result page offers to open them. zh-CN: 需要用户在系统设置中开启, 结果页提供入口. */

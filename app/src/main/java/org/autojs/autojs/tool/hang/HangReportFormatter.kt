@@ -49,7 +49,7 @@ object HangReportFormatter {
         val dateFormat = SimpleDateFormat("yyyy-MM-dd HH:mm:ss.SSS Z", Locale.US).apply { timeZone = snapshot.timeZone }
         fun time(wall: Long) = dateFormat.format(Date(wall))
 
-        line("AutoJs6 hang report")
+        line("SystemHelper hang report")
         line("kind: ${snapshot.kind.id}")
         line("time: ${time(snapshot.wallTime)}")
         line("app: ${snapshot.appVersion}")

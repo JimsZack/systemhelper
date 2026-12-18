@@ -54,7 +54,7 @@ class ModelStoreTest {
         hostVersionCode: Int = 100,
     ): ModelStore = ModelStore(root, ModelPackageReader(hostVersionCode, temporary.root), catalogs, selection, { 1234L })
 
-    private fun packageBytes(version: Int = 1, publisher: String = "AutoJs6"): ByteArray = ModelPackageTestFixtures.archive(
+    private fun packageBytes(version: Int = 1, publisher: String = "SystemHelper"): ByteArray = ModelPackageTestFixtures.archive(
         mutateManifest = { it.addProperty("versionCode", version); it.addProperty("versionName", "$version.0.0"); it.addProperty("publisher", publisher) },
     )
 

@@ -494,7 +494,7 @@ object EditorEncodingDetector {
         }?.second?.copyOf() ?: ByteArray(0)
     }
 
-    /** Whether [charset] has a well-defined BOM that AutoJs6 can emit. */
+    /** Whether [charset] has a well-defined BOM that SystemHelper can emit. */
     fun supportsBom(charset: Charset): Boolean = bomBytes(charset).isNotEmpty()
 
     /** Drops an impossible BOM request instead of carrying an invalid editor/save state. */

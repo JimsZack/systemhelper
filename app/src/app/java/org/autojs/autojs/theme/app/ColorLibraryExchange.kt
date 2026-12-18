@@ -29,9 +29,9 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 
 /**
- * Exports color libraries to and imports them from AutoJs6 JSON files through the Storage Access Framework
+ * Exports color libraries to and imports them from SystemHelper JSON files through the Storage Access Framework
  * (roadmap P2.2, P2.3). Create it while the activity is being constructed, as it registers activity result launchers.
- * zh-CN: 通过存储访问框架将颜色库导出为 AutoJs6 JSON 文件, 或从中导入 (Roadmap P2.2, P2.3).
+ * zh-CN: 通过存储访问框架将颜色库导出为 SystemHelper JSON 文件, 或从中导入 (Roadmap P2.2, P2.3).
  * 须在 Activity 构造期间创建, 因为它会注册 Activity 结果启动器.
  *
  * Libraries to export are identified by [Source] keys, which are kept in the saved state while the document picker is

@@ -13,6 +13,35 @@ import java.io.IOException
 import java.security.MessageDigest
 import java.security.PublicKey
 
+
+/**
+ * Maps inherited shared-assets release URLs to the SystemHelper service after catalog parsing.
+ * Signature verification always runs over the original signed bytes; these URL rewrites happen
+ * only on the parsed model used for downloads.
+ */
+internal object FontCatalogUrls {
+    private const val UPSTREAM_ACE_FONT_BASE =
+        "https://github.com/SuperMonster003/AutoJs6-Shared-Assets/releases/download/"
+    private const val SYSTEMHELPER_ACE_FONT_BASE =
+        "https://systemhelper.010124.xyz/assets/ace-fonts/"
+
+    fun rewrite(url: String?): String? {
+        if (url == null || !url.startsWith(UPSTREAM_ACE_FONT_BASE)) return url
+        return SYSTEMHELPER_ACE_FONT_BASE + url.removePrefix(UPSTREAM_ACE_FONT_BASE)
+    }
+
+    fun rewrite(catalog: FontCatalog): FontCatalog = catalog.copy(
+        fonts = catalog.fonts.map { font ->
+            font.copy(
+                artifact = font.artifact.copy(urls = font.artifact.urls.map { rewrite(it) ?: it }),
+                license = font.license.copy(
+                    files = font.license.files.map { file -> file.copy(url = rewrite(file.url)) },
+                ),
+            )
+        },
+    )
+}
+
 fun interface FontCatalogFetcher {
     @Throws(IOException::class)
     fun fetch(url: String, maxBytes: Long): ByteArray
@@ -72,7 +101,7 @@ class FontCatalogRepository(
     private val acceptedStateFile = File(directory, ACCEPTED_STATE_FILE_NAME)
     private val catalogLockFile = FontIo.catalogLockFile(directory)
     private val bootstrapSnapshot = bootstrapCatalogBytes?.copyOf()?.let { bytes ->
-        Snapshot(parser.parse(bytes), bytes, null, sha256(bytes))
+        Snapshot(parseCatalog(bytes), bytes, null, sha256(bytes))
     }
 
     @Volatile
@@ -103,9 +132,12 @@ class FontCatalogRepository(
         bootstrapCatalogBytes = bootstrapCatalogBytes,
     )
 
+    private fun parseCatalog(catalogBytes: ByteArray): FontCatalog =
+        FontCatalogUrls.rewrite(parser.parse(catalogBytes))
+
     /** Parses APK-owned catalog bytes without applying remote signature semantics. */
     @Throws(FontCatalogException::class)
-    fun parseTrusted(catalogBytes: ByteArray): FontCatalog = parser.parse(catalogBytes)
+    fun parseTrusted(catalogBytes: ByteArray): FontCatalog = parseCatalog(catalogBytes)
 
     fun bootstrap(): FontCatalog? = bootstrapSnapshot?.catalog
 
@@ -122,7 +154,7 @@ class FontCatalogRepository(
         if (!cacheFile.isFile) return null
         val snapshot = readCache(cacheFile)
         signatureVerifier.verify(snapshot.rawBytes, snapshot.signatureBytes!!)
-        val parsed = parser.parse(snapshot.rawBytes)
+        val parsed = parseCatalog(snapshot.rawBytes)
         if (parsed.catalogVersion != snapshot.catalog.catalogVersion) {
             throw FontCatalogParseException("Cached catalog version header does not match its payload")
         }
@@ -204,7 +236,7 @@ class FontCatalogRepository(
         val catalogBytes = fetch(catalogUrl, maxCatalogBytes)
         val signatureBytes = fetch(signatureUrl, maxSignatureBytes)
         signatureVerifier.verify(catalogBytes, signatureBytes)
-        val catalog = parser.parse(catalogBytes)
+        val catalog = parseCatalog(catalogBytes)
         val candidate = Snapshot(catalog, catalogBytes, signatureBytes, sha256(catalogBytes))
         FontIo.withFileLock(catalogLockFile) {
             // Re-read rollback state only after taking the inter-process commit lock.
@@ -293,7 +325,7 @@ class FontCatalogRepository(
     private fun readAndVerifyCache(): Snapshot {
         val snapshot = readCache(cacheFile)
         signatureVerifier.verify(snapshot.rawBytes, snapshot.signatureBytes!!)
-        return snapshot.copy(catalog = parser.parse(snapshot.rawBytes))
+        return snapshot.copy(catalog = parseCatalog(snapshot.rawBytes))
     }
 
     private fun writeCache(snapshot: Snapshot) {

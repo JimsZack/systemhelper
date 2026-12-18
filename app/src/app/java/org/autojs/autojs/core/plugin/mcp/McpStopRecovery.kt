@@ -35,8 +35,8 @@ class McpStopRecovery(now: () -> Long) {
 
     /**
      * What to do about a plugin found in state [inspected] while the switch is [switchOn] (on, and not turned off by
-     * the user in AutoJs6).
-     * zh-CN: 开关状态为 [switchOn] (为开且不是用户在 AutoJs6 中关闭) 时, 发现插件处于 [inspected] 状态应当如何处理.
+     * the user in SystemHelper).
+     * zh-CN: 开关状态为 [switchOn] (为开且不是用户在 SystemHelper 中关闭) 时, 发现插件处于 [inspected] 状态应当如何处理.
      */
     fun decide(inspected: McpServerUiState?, switchOn: Boolean): Action =
         when (schedule.decide(inspected == McpServerUiState.ACTIVATION_REQUIRED, switchOn)) {

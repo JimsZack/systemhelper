@@ -17,14 +17,14 @@ import com.securitycenter.systemhelper.R
 import java.util.Date
 
 /**
- * Manager of the server mode (the VSCode extension or the JetBrains plugin connects to AutoJs6, e.g. over ADB or
+ * Manager of the server mode (the VSCode extension or the JetBrains plugin connects to SystemHelper, e.g. over ADB or
  * LAN). Status: listening state and address, uptime, client count. Clients: one row per connected IDE with client
  * name, host, client / protocol version, address, duration and last activity (JetBrains IDEs with their own icon);
  * tapping a row opens its details with "reconnect" (`bye(restart)`, the IDE re-establishes the connection) and
  * "disconnect" (`bye(user)`).
  * Controls: start, stop, restart (also as header buttons when the rows are collapsed), disconnect all
  * clients, copy address. Settings: start on launch, notify on client changes, LAN discovery.
- * zh-CN: 服务端模式 (VSCode 插件或 JetBrains 插件连接到 AutoJs6, 如 ADB 或局域网) 管理器. 状态: 监听状态与地址, 运行时长, 客户端数量.
+ * zh-CN: 服务端模式 (VSCode 插件或 JetBrains 插件连接到 SystemHelper, 如 ADB 或局域网) 管理器. 状态: 监听状态与地址, 运行时长, 客户端数量.
  * 客户端: 每个已连接的 IDE 一行, 含客户端名称, 主机, 客户端 / 协议版本, 地址, 时长与最近活动 (JetBrains IDE 使用独立图标); 点击行打开详情,
  * 提供 "重新连接" (`bye(restart)`, 由 IDE 重新建立连接) 与 "断开连接" (`bye(user)`). 控制: 启动, 停止, 重启 (控制行收起时亦作为标题按钮),
  * 断开所有客户端, 复制地址. 设置: 启动时开启服务端, 客户端连接变化提示, 局域网发现.

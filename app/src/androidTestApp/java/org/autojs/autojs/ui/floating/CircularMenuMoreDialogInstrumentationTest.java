@@ -102,9 +102,9 @@ public class CircularMenuMoreDialogInstrumentationTest {
 
         // Shizuku answers at once even in a process that has just started, so the first opening must show its final
         // subtitles too. Without Shizuku, the first opening may outwait root and fill in placeholders later, so it is
-        // only reported. The second opening is what a running AutoJs6 shows.
+        // only reported. The second opening is what a running SystemHelper shows.
         // zh-CN: 即使进程刚启动, Shizuku 也能立即返回结果, 因此首次打开同样须显示最终副标题. 没有 Shizuku 时, 首次打开可能等不到 root 的结果
-        // 而稍后填入占位内容, 因此只报告. 第二次打开才是 AutoJs6 运行中的常态.
+        // 而稍后填入占位内容, 因此只报告. 第二次打开才是 SystemHelper 运行中的常态.
         boolean shizuku = WrappedShizuku.INSTANCE.isOperational();
         Opening first = openMoreMenu(menu);
         Opening second = openMoreMenu(menu);

@@ -356,7 +356,7 @@ class AiPluginPublicChatSmokeTest {
 
         const val SCRIPT_NAME = "public-ai-plugin-chat.js"
         const val MARKER_NAME = "public-ai-plugin-chat-result.json"
-        const val DEFAULT_PROMPT = "Deterministic public plugin chat echo: 你好，AutoJs6."
+        const val DEFAULT_PROMPT = "Deterministic public plugin chat echo: 你好，SystemHelper."
         const val DEFAULT_ROUTE_TIMEOUT_MILLIS = 120_000L
         const val MINIMUM_ROUTE_TIMEOUT_MILLIS = 1_000L
         const val MAXIMUM_ROUTE_TIMEOUT_MILLIS = 600_000L

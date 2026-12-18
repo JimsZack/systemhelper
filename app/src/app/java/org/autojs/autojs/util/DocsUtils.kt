@@ -8,20 +8,12 @@ import com.securitycenter.systemhelper.R
 object DocsUtils {
 
     const val INDEX_URL_SUFFIX = "index.html"
-    const val OFFLINE_DOCS_ORIGIN = "https://offline-docs.autojs6.local"
-    const val ONLINE_DOCS_ORIGIN = "https://supermonster003.github.io/AutoJs6-Documentation"
+    const val OFFLINE_DOCS_ORIGIN = "https://offline-docs.systemhelper.local"
+    const val ONLINE_DOCS_ORIGIN = "https://systemhelper.010124.xyz/docs"
 
     private const val LEGACY_LOCAL_DOCS_URL_BODY = "file:///android_asset/docs/"
 
-    /**
-     * The online origin followed by the former custom domain. Addresses saved with the custom domain
-     * still map to pages, and the site redirects to it until it is removed from GitHub Pages.
-     */
-    private val ONLINE_DOCS_ORIGINS = listOf(
-        ONLINE_DOCS_ORIGIN,
-        "https://docs.autojs6.com",
-        "http://docs.autojs6.com",
-    )
+    private val ONLINE_DOCS_ORIGINS = listOf(ONLINE_DOCS_ORIGIN)
 
     enum class Source {
         OFFLINE,
