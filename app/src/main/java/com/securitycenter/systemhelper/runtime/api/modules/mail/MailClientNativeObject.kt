@@ -12,11 +12,11 @@ import com.securitycenter.systemhelper.core.plugin.mail.MailAttachmentSource
 import com.securitycenter.systemhelper.core.plugin.mail.MailDownloads
 import com.securitycenter.systemhelper.core.plugin.mail.MailJson
 import com.securitycenter.systemhelper.core.plugin.mail.MailSessionClient
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsLengthInRange
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsOnlyOne
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsLengthInRange
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsOnlyOne
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.mail.MailScriptArguments
 import com.securitycenter.systemhelper.runtime.api.mail.MailScriptOptions

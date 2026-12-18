@@ -6,7 +6,7 @@ import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWi
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCategory
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardItem
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardLoader
-import org.autojs.autojs.ui.main.ResumedMainActivity
+import com.securitycenter.systemhelper.ui.main.ResumedMainActivity
 import com.securitycenter.systemhelper.databinding.PluginInstallWizardHeaderItemBinding
 import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding
 import org.autojs.plugin.pdf.api.PdfIds

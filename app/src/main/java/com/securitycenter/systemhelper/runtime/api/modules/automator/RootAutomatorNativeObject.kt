@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.automator
 
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.withRhinoContext

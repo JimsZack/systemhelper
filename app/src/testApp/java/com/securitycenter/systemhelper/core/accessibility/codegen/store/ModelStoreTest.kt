@@ -4,7 +4,7 @@ import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageReader
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageRejectionReason
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageTestFixtures
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

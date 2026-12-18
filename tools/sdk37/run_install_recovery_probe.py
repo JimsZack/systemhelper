@@ -48,7 +48,7 @@ def main():
     (output / 'package-before.txt').write_text(package, encoding='utf-8')
     case = f'recovery_{time.time_ns()}'
     command = ['shell', 'am', 'start', '-n',
-               f'{args.package}/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity',
+               f'{args.package}/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity',
                '-f', '0x18000000', '--es', 'case', case, '--es', 'route', args.route,
                '--es', 'apkName', args.apk_name, '--ez', 'background', str(args.background).lower()]
     report = {'case': case, 'command': prefix + command, 'startedAt': time.time()}

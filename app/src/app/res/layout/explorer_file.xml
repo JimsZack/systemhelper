@@ -12,7 +12,7 @@
         android:layout_height="1px"
         android:background="?android:divider" />
 
-    <org.autojs.autojs.ui.explorer.ExplorerRowLayout
+    <com.securitycenter.systemhelper.ui.explorer.ExplorerRowLayout
         android:id="@+id/item"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -178,7 +178,7 @@
             android:src="@drawable/ic_more_explorer_btn"
             app:tint="@color/explorer_file_operation_button" />
 
-    </org.autojs.autojs.ui.explorer.ExplorerRowLayout>
+    </com.securitycenter.systemhelper.ui.explorer.ExplorerRowLayout>
 
     <View
         android:layout_width="match_parent"

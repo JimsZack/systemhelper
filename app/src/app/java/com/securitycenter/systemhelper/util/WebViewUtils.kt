@@ -11,7 +11,7 @@ import androidx.webkit.WebViewFeature.ALGORITHMIC_DARKENING
 import androidx.webkit.WebViewFeature.FORCE_DARK
 import androidx.webkit.WebViewFeature.isFeatureSupported
 import org.intellij.lang.annotations.Language
-import org.autojs.autojs.ui.widget.EWebView
+import com.securitycenter.systemhelper.ui.widget.EWebView
 
 /**
  * Created by SuperMonster003 on Aug 26, 2022.

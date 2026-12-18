@@ -21,7 +21,7 @@ function check(name, ok, detail) {
 
 var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
-var exporter = Packages.org.autojs.autojs.ui.settings.transfer.SettingsExporter;
+var exporter = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsExporter;
 var capture = pref.data.SettingsDataCapture;
 
 var file = new java.io.File(context.getCacheDir(), 'aj6-export-check.zip');

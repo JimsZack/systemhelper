@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.compose
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import org.autojs.plugin.compose.api.ComposeUiContractException
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes
 import org.mozilla.javascript.Context

@@ -13,7 +13,7 @@ import com.securitycenter.systemhelper.runtime.api.modules.ai.AgentRunNativeObje
 import com.securitycenter.systemhelper.runtime.api.modules.ai.AiAsyncDispatcher
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import java.io.Closeable
 import java.io.File
 import java.util.concurrent.ConcurrentHashMap

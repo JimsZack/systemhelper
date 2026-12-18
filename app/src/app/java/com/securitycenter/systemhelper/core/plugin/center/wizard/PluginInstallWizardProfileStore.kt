@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.center.wizard
 
 import android.content.Context
 import com.securitycenter.systemhelper.core.pref.keys.WizardKeys
-import org.autojs.autojs.ui.wizard.WizardProfileStore
+import com.securitycenter.systemhelper.ui.wizard.WizardProfileStore
 
 /**
  * Profiles and options of the plugin install wizard. The preference file and keys

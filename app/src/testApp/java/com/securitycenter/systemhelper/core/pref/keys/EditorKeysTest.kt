@@ -4,8 +4,8 @@ import com.securitycenter.systemhelper.core.pref.DeploymentKind
 import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.store.SettingsStores
 import com.securitycenter.systemhelper.core.pref.store.set
-import org.autojs.autojs.ui.edit.editor.EditorDisplayPreferences
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences
+import com.securitycenter.systemhelper.ui.edit.editor.EditorDisplayPreferences
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

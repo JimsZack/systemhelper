@@ -15,7 +15,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import com.securitycenter.systemhelper.core.pref.Pref
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterFragment.Sort
-import org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
+import com.securitycenter.systemhelper.theme.preference.ThemeColorSwitchPreference
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

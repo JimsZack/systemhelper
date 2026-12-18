@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.util.Log;
 
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 
 import java.util.LinkedList;
 import java.util.List;

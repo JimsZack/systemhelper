@@ -806,7 +806,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{ab416a0 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{ab416a0 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1006,7 +1006,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{fb5770 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{fb5770 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -1832,7 +1832,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{53272a7 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{53272a7 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2032,7 +2032,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{c6cf5e8 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{c6cf5e8 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -2852,7 +2852,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{589b1f4 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{589b1f4 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -3060,7 +3060,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{7b42f79 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{7b42f79 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "adb",
@@ -3894,7 +3894,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{e6586f8 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{e6586f8 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",
@@ -4094,7 +4094,7 @@
         },
         "requests": [],
         "errors": [],
-        "focusedWindow": "mCurrentFocus=Window{7cd0298 u0 org.autojs.autojs6/org.autojs.autojs.ui.doc.DocumentationActivity}",
+        "focusedWindow": "mCurrentFocus=Window{7cd0298 u0 org.autojs.autojs6/com.securitycenter.systemhelper.ui.doc.DocumentationActivity}",
         "forwardCleanup": {
           "command": [
             "E:/.android/sdk/platform-tools/adb.exe",

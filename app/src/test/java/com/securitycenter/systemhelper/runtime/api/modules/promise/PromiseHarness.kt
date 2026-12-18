@@ -1,12 +1,12 @@
 package com.securitycenter.systemhelper.runtime.api.modules.promise
 
 import com.securitycenter.systemhelper.core.looper.SettlementLatch
-import org.autojs.autojs.rhino.AutoJsContext
-import org.autojs.autojs.rhino.EventLoopContextFactory
-import org.autojs.autojs.rhino.ScriptEventLoop
-import org.autojs.autojs.rhino.TopLevelScope
-import org.autojs.autojs.rhino.continuation.Continuation
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.AutoJsContext
+import com.securitycenter.systemhelper.rhino.EventLoopContextFactory
+import com.securitycenter.systemhelper.rhino.ScriptEventLoop
+import com.securitycenter.systemhelper.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.continuation.Continuation
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.ContinuationPrototype
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.Callable

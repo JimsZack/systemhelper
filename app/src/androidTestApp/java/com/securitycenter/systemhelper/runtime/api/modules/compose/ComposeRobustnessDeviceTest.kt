@@ -15,7 +15,7 @@ import android.view.ViewGroup
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.plugin.compose.ComposeUiPluginHost
@@ -27,8 +27,8 @@ import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.external.open.RunIntentActivity
 import com.securitycenter.systemhelper.script.StringScriptSource
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyWindow
 import org.autojs.plugin.compose.api.ComposeUiIds
 import org.json.JSONObject
 import org.junit.After

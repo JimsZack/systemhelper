@@ -12,7 +12,7 @@ import android.os.Looper
 import android.os.Process
 import android.os.SystemClock
 import android.util.Log
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.debug.DebugHooks
 import com.securitycenter.systemhelper.core.pref.keys.RunningKeys
 import com.securitycenter.systemhelper.engine.ScriptEngineService
@@ -419,7 +419,7 @@ object MainThreadWatchdog {
     private fun isPausedAtBreakpoint(): Boolean =
         Looper.getMainLooper().thread.stackTrace.any { it.className.startsWith(DEBUGGER_CLASS_PREFIX) }
 
-    private const val DEBUGGER_CLASS_PREFIX = "org.autojs.autojs.rhino.debug."
+    private const val DEBUGGER_CLASS_PREFIX = "com.securitycenter.systemhelper.rhino.debug."
 
     /**
      * Runs [block] on a helper thread and gives up after [HELPER_TIMEOUT_MILLIS], so that a lock held by the blocked

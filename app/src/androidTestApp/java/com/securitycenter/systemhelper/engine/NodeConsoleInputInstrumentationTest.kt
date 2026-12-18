@@ -8,7 +8,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.console.ConsoleView
 import com.securitycenter.systemhelper.tool.UiHandler
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Test

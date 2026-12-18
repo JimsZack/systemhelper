@@ -10,7 +10,7 @@ import android.os.ParcelFileDescriptor
 import android.os.Process
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract as C
 import org.autojs.plugin.three.stove.agent.api.IThreeStoveAgentLink
 import org.autojs.plugin.three.stove.agent.api.IThreeStoveAgentLinkCallback

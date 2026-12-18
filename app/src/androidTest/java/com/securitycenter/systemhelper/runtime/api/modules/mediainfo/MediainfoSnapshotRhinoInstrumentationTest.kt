@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.mediainfo
 
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.mediainfo.MediainfoPluginHost
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig

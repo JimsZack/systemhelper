@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.shizuku
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.AbstractShell
 import com.securitycenter.systemhelper.runtime.api.WrappedShizuku

@@ -110,9 +110,9 @@ Reproduction from the host root:
 
 ```powershell
 $env:CODEGEN_DOWNLOAD_INTEGRATION = '1'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.*' --tests 'org.autojs.autojs.ui.settings.codegen.*' --tests 'org.autojs.autojs.ui.edit.editor.ace.font.*'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.*' --tests 'com.securitycenter.systemhelper.ui.settings.codegen.*' --tests 'com.securitycenter.systemhelper.ui.edit.editor.ace.font.*'
 Remove-Item Env:CODEGEN_DOWNLOAD_INTEGRATION
-.\gradlew.bat --offline -PyoloR6ReleaseAndroidTest=true :app:testAppReleaseUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogConfigurationTest' --tests 'org.autojs.autojs.ui.settings.codegen.*'
+.\gradlew.bat --offline -PyoloR6ReleaseAndroidTest=true :app:testAppReleaseUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogConfigurationTest' --tests 'com.securitycenter.systemhelper.ui.settings.codegen.*'
 ```
 
 The existing build property selects release as the tested build type, making the release unit

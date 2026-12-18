@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.python
 
 import android.content.Context
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.script.PythonFileSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

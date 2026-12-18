@@ -22,23 +22,23 @@ object FloatingKeys : SettingsDomain {
     /** Position of the floating button as fractions of the screen (`CircularMenuWindow`). */
     @JvmField
     val CIRCULAR_MENU_POSITION_X_PERCENT = SettingKey.Float(
-        name = "org.autojs.autojs.ui.floating.CircularMenuWindow.position.x_percent", category = FLOATING, default = SettingDefault.of(0f),
+        name = "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.x_percent", category = FLOATING, default = SettingDefault.of(0f),
     )
 
     @JvmField
     val CIRCULAR_MENU_POSITION_Y_PERCENT = SettingKey.Float(
-        name = "org.autojs.autojs.ui.floating.CircularMenuWindow.position.y_percent", category = FLOATING, default = SettingDefault.of(1 - 0.618f),
+        name = "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.y_percent", category = FLOATING, default = SettingDefault.of(1 - 0.618f),
     )
 
     /** Position of the floating controller as fractions of the screen (`FloatingControllerWindow`); -1 when not placed yet. */
     @JvmField
     val FLOATING_CONTROLLER_POSITION_X_PERCENT = SettingKey.Float(
-        name = "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.x_percent", category = FLOATING, default = SettingDefault.of(-1f),
+        name = "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.x_percent", category = FLOATING, default = SettingDefault.of(-1f),
     )
 
     @JvmField
     val FLOATING_CONTROLLER_POSITION_Y_PERCENT = SettingKey.Float(
-        name = "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.y_percent", category = FLOATING, default = SettingDefault.of(-1f),
+        name = "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.y_percent", category = FLOATING, default = SettingDefault.of(-1f),
     )
 
     override val keys: List<PrefKey<*>> = listOf(

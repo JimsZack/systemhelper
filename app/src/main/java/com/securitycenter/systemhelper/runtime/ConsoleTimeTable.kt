@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime
 
 import android.os.SystemClock
-import org.autojs.autojs.rhino.extension.NumberExtensions.jsString
+import com.securitycenter.systemhelper.rhino.extension.NumberExtensions.jsString
 import com.securitycenter.systemhelper.runtime.api.modules.console.Console
 import java.util.concurrent.ConcurrentHashMap
 

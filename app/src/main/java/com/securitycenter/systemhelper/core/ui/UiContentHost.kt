@@ -8,9 +8,9 @@ import com.securitycenter.systemhelper.core.eventloop.EventEmitter
 import com.securitycenter.systemhelper.core.ui.inflater.AttributeOutcome
 import com.securitycenter.systemhelper.core.ui.inflater.ResourceConfiguration
 import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import org.mozilla.javascript.VarScope
 

@@ -28,7 +28,7 @@ Roadmap 负责 "做什么, 做到哪了" (含固定决策 D1-D10 与证据), 本
 
 ## 2. 数据模型 (Room, schema version 3)
 
-实体定义在 `HistoryEntities.kt` / `TrashItemEntity.kt`, DAO 为 `HistoryDao`. schema 快照位于 `app/schemas/org.autojs.autojs.storage.history.HistoryDatabase/{1,2,3}.json` (3.json 由 KSP 生成, 1 / 2 按迁移 SQL 反推, 见 Roadmap P4.2).
+实体定义在 `HistoryEntities.kt` / `TrashItemEntity.kt`, DAO 为 `HistoryDao`. schema 快照位于 `app/schemas/com.securitycenter.systemhelper.storage.history.HistoryDatabase/{1,2,3}.json` (3.json 由 KSP 生成, 1 / 2 按迁移 SQL 反推, 见 Roadmap P4.2).
 
 | 表 | 主键 | 列 | 索引 |
 | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ Roadmap 负责 "做什么, 做到哪了" (含固定决策 D1-D10 与证据), 本
 
 ## 9. 可测性与证据
 
-- D5: 策略 / 路径 / 差异 / 规划 / 归档逻辑都是不依赖 Android 类型的纯对象, JVM 单测位于 `app/src/test/java/org/autojs/autojs/storage/history/` (`HistoryPaths`, `HistoryRetentionPolicy`, `HistoryFingerprintPolicy`, `HistoryRelocation`, `HistorySnapshotLabel`, `HistoryExportNaming`, `RetentionLimitUnits`, `LineDiff`, `TrashRestoreNaming`, `TrashBatchPlanner`, `TrashArchiveListing`, `TrashArchiveExtractor`, `TrashExpiry`, `TrashQuotaHint`), 运行命令: `./gradlew.bat :app:testAppDebugUnitTest --tests "org.autojs.autojs.storage.history.*" --offline`.
+- D5: 策略 / 路径 / 差异 / 规划 / 归档逻辑都是不依赖 Android 类型的纯对象, JVM 单测位于 `app/src/test/java/org/autojs/autojs/storage/history/` (`HistoryPaths`, `HistoryRetentionPolicy`, `HistoryFingerprintPolicy`, `HistoryRelocation`, `HistorySnapshotLabel`, `HistoryExportNaming`, `RetentionLimitUnits`, `LineDiff`, `TrashRestoreNaming`, `TrashBatchPlanner`, `TrashArchiveListing`, `TrashArchiveExtractor`, `TrashExpiry`, `TrashQuotaHint`), 运行命令: `./gradlew.bat :app:testAppDebugUnitTest --tests "com.securitycenter.systemhelper.storage.history.*" --offline`.
 - 数据库迁移: `app/src/androidTest/.../HistoryDatabaseMigrationTest` (需要设备).
 - 设备冒烟清单与证据等级见 Roadmap 附录 B / C.
 

@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.util.Log
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.pref.keys.RunningKeys
 import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
 

@@ -4,7 +4,7 @@ import android.app.Activity;
 import android.content.Intent;
 import android.net.Uri;
 
-import org.autojs.autojs.app.OnActivityResultDelegate;
+import com.securitycenter.systemhelper.app.OnActivityResultDelegate;
 import com.securitycenter.systemhelper.R;
 
 import java.lang.ref.WeakReference;

@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.core.pref.SettingType
 import com.securitycenter.systemhelper.core.pref.SettingsDomain
 import com.securitycenter.systemhelper.core.pref.SettingsJson
 import com.securitycenter.systemhelper.core.pref.StateKey
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontSortField
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontSortField
 
 /**
  * Code editor > symbol keyboard (docs/settings/ROADMAP.md P3.2, appendix A.1 `editor_keyboard`): the named stores of the

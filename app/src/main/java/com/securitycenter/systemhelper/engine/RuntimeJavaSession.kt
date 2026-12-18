@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Looper
 import dalvik.system.DexClassLoader
 import com.securitycenter.systemhelper.core.plugin.concurrentSnapshot
-import org.autojs.autojs.rhino.ClassFileDexer
+import com.securitycenter.systemhelper.rhino.ClassFileDexer
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.Closeable

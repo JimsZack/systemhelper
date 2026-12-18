@@ -10,7 +10,7 @@ import android.view.ViewGroup
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
@@ -174,7 +174,7 @@ class ComposeV2DeviceTest {
             running.await("The component opens a real modal sheet") { text("V2 component sheet") && text("V2 sheet native window") }
             running.command("inspect")
             val expectedType = if (ui) android.view.WindowManager.LayoutParams.TYPE_APPLICATION
-                else org.autojs.autojs.ui.enhancedfloaty.util.WindowTypeCompat.getWindowType()
+                else com.securitycenter.systemhelper.ui.enhancedfloaty.util.WindowTypeCompat.getWindowType()
             running.await("The actual nested native view observes the host's public window type") { running.property("windowType") == "$expectedType" }
             assertTrue(instrumentation.uiAutomation.performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK))
             instrumentation.waitForIdleSync()
@@ -197,7 +197,7 @@ class ComposeV2DeviceTest {
         """, ui = false).use { running ->
             running.await("Nested component sheet is visible above an overlay dialog") { text("V2 nested dialog sheet native") }
             running.command("inspect")
-            val expected = org.autojs.autojs.ui.enhancedfloaty.util.WindowTypeCompat.getPhoneWindowType()
+            val expected = com.securitycenter.systemhelper.ui.enhancedfloaty.util.WindowTypeCompat.getPhoneWindowType()
             running.await("Both windows are created with the existing overlay permission type") { running.property("windowType") == "$expected" }
             click("V2 close nested sheet")
             running.await("Closing the sheet retains the independent outer dialog") { running.property("nestedClosed") == "true" && text("V2 outer overlay dialog") }
@@ -226,7 +226,7 @@ class ComposeV2DeviceTest {
             click("V2 open popup sheet")
             running.await("The nested modal sheet survives the intermediate popup window") { text("V2 nested popup sheet native") }
             running.command("inspect")
-            val expected = org.autojs.autojs.ui.enhancedfloaty.util.WindowTypeCompat.getWindowType()
+            val expected = com.securitycenter.systemhelper.ui.enhancedfloaty.util.WindowTypeCompat.getWindowType()
             running.await("The intermediate application subpanel cannot erase overlay ownership") { running.property("windowType") == "$expected" }
             click("V2 close popup sheet")
             running.await("Closing the sheet keeps its popup and owner alive") { running.property("sheetClosed") == "true" && text("V2 open popup sheet") }

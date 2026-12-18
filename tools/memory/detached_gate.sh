@@ -39,7 +39,7 @@ case "$CMD" in
       dsh appops set $PKG PROJECT_MEDIA allow
       echo "projection_set=$(dsh appops get $PKG PROJECT_MEDIA | head -1)" >> "$LOG"
     fi
-    adb -s "$S" shell am instrument -e class "org.autojs.autojs.memory.RuntimeLeakGateDeviceTest#$METHOD" \
+    adb -s "$S" shell am instrument -e class "com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest#$METHOD" \
       -e memoryGateRunId "$RUN" -e memoryGateModes "$MODE" -e memoryGateWarmups 2 -e memoryGateIterations 20 \
       -e memoryGatePollMs 10000 -e memoryGateForceDelayMs 1000 -e memoryGateKeepHprof false -e memoryGateAnalyze true \
       -e memoryGateCapture "$CAPTURE" -e memoryGateAccessibilityWaitMs 0 -e memoryGateMeminfo phases "$RUNNER" >> "$LOG" 2>&1

@@ -16,9 +16,9 @@ import com.bumptech.glide.Glide
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.HostUi
-import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.ui.settings.PluginReleaseHistorySources
+import com.securitycenter.systemhelper.HostUi
+import com.securitycenter.systemhelper.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.settings.PluginReleaseHistorySources
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.ViewUtils

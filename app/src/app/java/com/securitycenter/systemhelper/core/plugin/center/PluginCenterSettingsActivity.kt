@@ -3,8 +3,8 @@ package com.securitycenter.systemhelper.core.plugin.center
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.ui.BaseActivity
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.ui.BaseActivity
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.ViewUtils.setToolbarAsBack
 import com.securitycenter.systemhelper.R

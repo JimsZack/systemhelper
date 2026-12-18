@@ -251,7 +251,7 @@ Record copied ACE diagnostics for every failure or ambiguous result.
 
 - Time: 2026-06-16 02:06-02:07 CST.
 - Command:
-  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
+  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
 - Result: PASS on Sony XQ-AT72; 5 tests completed, 0 skipped, 0 failed.
 - Completion accept smoke:
   - The instrumentation test opened `AceEditorDebugActivity`, waited for ACE
@@ -286,7 +286,7 @@ Record copied ACE diagnostics for every failure or ambiguous result.
 
 - Time: 2026-06-16 08:36-08:37 CST.
 - Command:
-  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
+  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
 - Result: PASS on Sony XQ-AT72; 6 tests completed, 0 skipped, 0 failed.
 - Rotation and restore smoke:
   - The instrumentation test opened a real `EditActivity` with ACE selected and
@@ -317,7 +317,7 @@ Record copied ACE diagnostics for every failure or ambiguous result.
 
 - Time: 2026-06-16 09:16-09:22 CST.
 - Command:
-  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
+  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
 - Result: PASS on Sony XQ-AT72; 8 tests completed, 0 skipped, 0 failed.
 - Ready-timeout TextMirror smoke:
   - The instrumentation test opened a real `EditActivity` with ACE selected,
@@ -353,7 +353,7 @@ Record copied ACE diagnostics for every failure or ambiguous result.
 
 - Time: 2026-06-16 09:49 CST.
 - Command:
-  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.NativeEditorRegressionSmokeTest"`
+  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.NativeEditorRegressionSmokeTest"`
 - Result: PASS on Sony XQ-AT72; 2 tests completed, 0 skipped, 0 failed.
 - Native core workflow smoke:
   - The instrumentation test selected the Native editor before launch and
@@ -381,7 +381,7 @@ Record copied ACE diagnostics for every failure or ambiguous result.
 
 - Time: 2026-06-16 09:53 CST.
 - Command:
-  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
+  `.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.ace.AceCodeEditorSmokeTest"`
 - Result: PASS on Sony XQ-AT72; 11 tests completed, 0 skipped, 0 failed.
 - New UX smoke coverage verifies ACE display preferences at startup and runtime:
   word wrap on/off, line-number visibility on/off, and fixed-width gutter
@@ -428,8 +428,8 @@ Commands:
 
 ```powershell
 node tools/ace-ci/check-ace-release-gate.mjs
-.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.ace.AceCodeEditorSmokeTest#lspDefaultsOnAndCanBeEnabledWithoutReloadingEditor" "-Pautojs.gradle.build.number.auto.increment.enabled=false" "-Pautojs.gradle.build.time.update.enabled=false"
-.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=org.autojs.autojs.ui.edit.editor.ace.AceCodeEditorSmokeTest#tooltipAndLspFallbackStayStaticAndLocal" "-Pautojs.gradle.build.number.auto.increment.enabled=false" "-Pautojs.gradle.build.time.update.enabled=false"
+.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.ace.AceCodeEditorSmokeTest#lspDefaultsOnAndCanBeEnabledWithoutReloadingEditor" "-Pautojs.gradle.build.number.auto.increment.enabled=false" "-Pautojs.gradle.build.time.update.enabled=false"
+.\gradlew.bat :app:connectedAppDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=com.securitycenter.systemhelper.ui.edit.editor.ace.AceCodeEditorSmokeTest#tooltipAndLspFallbackStayStaticAndLocal" "-Pautojs.gradle.build.number.auto.increment.enabled=false" "-Pautojs.gradle.build.time.update.enabled=false"
 ```
 
 Both instrumentation commands completed one test on each device with zero

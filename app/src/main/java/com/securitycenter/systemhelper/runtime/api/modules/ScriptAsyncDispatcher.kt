@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules
 
 import com.securitycenter.systemhelper.core.looper.Timer
 import com.securitycenter.systemhelper.core.looper.TimerCallbackRejectedException
-import org.autojs.autojs.rhino.AutoJsContext
+import com.securitycenter.systemhelper.rhino.AutoJsContext
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.util.RhinoUtils

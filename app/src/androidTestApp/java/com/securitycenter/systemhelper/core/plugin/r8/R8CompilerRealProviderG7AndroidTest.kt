@@ -8,7 +8,7 @@ import android.util.Base64
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.rhino.AndroidClassLoader
+import com.securitycenter.systemhelper.rhino.AndroidClassLoader
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.r8compiler.api.R8ArtifactRole
 import org.autojs.plugin.r8compiler.api.R8CompilerContract

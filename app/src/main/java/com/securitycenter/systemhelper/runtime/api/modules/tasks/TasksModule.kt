@@ -4,8 +4,8 @@ import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptModule
 import com.securitycenter.systemhelper.runtime.api.modules.global.GlobalValues
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTask
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTask
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 

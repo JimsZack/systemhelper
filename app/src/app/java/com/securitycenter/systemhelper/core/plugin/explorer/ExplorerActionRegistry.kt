@@ -32,9 +32,9 @@ import com.securitycenter.systemhelper.core.plugin.explorer.archive.archiveOpenI
 import com.securitycenter.systemhelper.core.plugin.autojs4.AutoJs4Comparison
 import com.securitycenter.systemhelper.core.plugin.xlsx.XlsxOdsSupport
 import com.securitycenter.systemhelper.runtime.api.Mime
-import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
-import org.autojs.autojs.ui.explorer.ExplorerPdfSearchableUi
-import org.autojs.autojs.ui.explorer.ExplorerPluginActionProvider
+import com.securitycenter.systemhelper.ui.autojs4.AutoJs4RuntimePluginUi
+import com.securitycenter.systemhelper.ui.explorer.ExplorerPdfSearchableUi
+import com.securitycenter.systemhelper.ui.explorer.ExplorerPluginActionProvider
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.explorer.api.ExplorerActionCapabilityKeys
 import org.autojs.plugin.explorer.api.ExplorerActionCatalogKeys

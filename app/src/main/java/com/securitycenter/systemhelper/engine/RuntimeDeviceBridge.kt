@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.engine
 import android.content.Context
 import androidx.core.net.toUri
 import com.securitycenter.systemhelper.BuildConfig
-import org.autojs.autojs.app.tool.PointerLocationTool
+import com.securitycenter.systemhelper.app.tool.PointerLocationTool
 import com.securitycenter.systemhelper.runtime.api.Device
 import com.securitycenter.systemhelper.util.DeviceUtils
 import com.securitycenter.systemhelper.util.NetworkUtils

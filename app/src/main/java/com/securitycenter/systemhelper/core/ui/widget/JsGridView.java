@@ -6,7 +6,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import org.autojs.autojs.AutoJs;
+import com.securitycenter.systemhelper.AutoJs;
 
 /**
  * Created by Stardust on Mar 30, 2018.

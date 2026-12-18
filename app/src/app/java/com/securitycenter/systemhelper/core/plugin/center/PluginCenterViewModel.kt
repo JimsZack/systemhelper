@@ -47,7 +47,7 @@ import com.securitycenter.systemhelper.core.plugin.screencolorpicker.ScreenColor
 import com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 import com.securitycenter.systemhelper.core.plugin.text.Pinyin4jPluginHost
 import com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
-import org.autojs.autojs.network.UpdateIgnoreStore
+import com.securitycenter.systemhelper.network.UpdateIgnoreStore
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

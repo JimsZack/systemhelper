@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.accessibility
 
 import android.content.Context
 import android.view.accessibility.AccessibilityWindowInfo
-import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toHashCode
 import com.securitycenter.systemhelper.util.ObjectUtils
 import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R

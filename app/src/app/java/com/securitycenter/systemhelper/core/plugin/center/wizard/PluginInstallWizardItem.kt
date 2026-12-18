@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.center.wizard
 
 import android.graphics.drawable.Drawable
 import com.securitycenter.systemhelper.core.plugin.center.PluginIndexEntry
-import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
+import com.securitycenter.systemhelper.ui.wizard.WizardSelectionPolicy
 
 /**
  * One plugin row of the wizard, merged from the built-in catalog, the official

@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.storages
 
 import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import com.securitycenter.systemhelper.core.storage.LocalStorage
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.api.StringReadable
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED

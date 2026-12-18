@@ -115,8 +115,8 @@ function launch() {
         engines.execScript("SDK37 configuration " + config.caseId, script);
     } else {
         if (config.route.indexOf("edit-") === 0) {
-            const types = Packages.org.autojs.autojs.ui.edit.editor.engine.EditorEngineType;
-            Packages.org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences.set(config.route === "edit-ace" ? types.ACE : types.NATIVE);
+            const types = Packages.com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEngineType;
+            Packages.com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEnginePreferences.set(config.route === "edit-ace" ? types.ACE : types.NATIVE);
         }
         const intent = new android.content.Intent().setClassName(context.getPackageName(), config.activityClass).addFlags(0x10008000);
         if (config.route.indexOf("edit-") === 0) {

@@ -5,7 +5,7 @@ import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCa
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.literal
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.method
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.name
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.ContinuationPending
 import org.mozilla.javascript.JavaScriptException

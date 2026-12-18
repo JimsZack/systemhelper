@@ -3,9 +3,9 @@ package com.securitycenter.systemhelper.network.update
 import android.content.Context
 import okhttp3.OkHttpClient
 import okhttp3.Request
-import org.autojs.autojs.network.github.GitHubRelease
-import org.autojs.autojs.network.github.GitHubReleaseParser
-import org.autojs.autojs.network.github.GitHubResponseFormatException
+import com.securitycenter.systemhelper.network.github.GitHubRelease
+import com.securitycenter.systemhelper.network.github.GitHubReleaseParser
+import com.securitycenter.systemhelper.network.github.GitHubResponseFormatException
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.io.IOException

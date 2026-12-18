@@ -8,9 +8,9 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.apkbuilder.template.ApkBuilderPluginTrustPolicy
-import org.autojs.autojs.apkbuilder.template.ApkBuilderTemplatePluginHost
-import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
+import com.securitycenter.systemhelper.apkbuilder.template.ApkBuilderPluginTrustPolicy
+import com.securitycenter.systemhelper.apkbuilder.template.ApkBuilderTemplatePluginHost
+import com.securitycenter.systemhelper.apkbuilder.template.RemoteApkBuildClient
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

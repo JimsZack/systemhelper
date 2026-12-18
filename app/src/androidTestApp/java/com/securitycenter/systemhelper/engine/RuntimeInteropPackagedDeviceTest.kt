@@ -4,7 +4,7 @@ import android.content.Intent
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.core.content.pm.PackageInfoCompat
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
+import com.securitycenter.systemhelper.apkbuilder.template.RemoteApkBuildClient
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
@@ -32,7 +32,7 @@ class RuntimeInteropPackagedDeviceTest {
         File(root,"project.json").writeText(project.toJson(false))
         assertEquals(150L,ProjectConfig.fromProjectDirForExecution(root.path)?.bunConfig?.timeoutMs)
         fun run(explicit:Long?) {
-            val engine=BunPluginScriptEngine(context,org.autojs.autojs.AutoJs.instance.globalConsole)
+            val engine=BunPluginScriptEngine(context,com.securitycenter.systemhelper.AutoJs.instance.globalConsole)
             engine.setTag(com.securitycenter.systemhelper.execution.ExecutionConfig.tag,com.securitycenter.systemhelper.execution.ExecutionConfig().apply {
                 workingDirectory=root.path
                 explicit?.let { setArgument("bun.timeoutMillis",it) }

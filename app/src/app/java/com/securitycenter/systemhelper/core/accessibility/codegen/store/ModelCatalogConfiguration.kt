@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.core.accessibility.codegen.store
 
-import org.autojs.autojs.ui.edit.editor.ace.font.EcdsaP256CatalogSignatureVerifier
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
-import org.autojs.autojs.ui.edit.editor.ace.font.OkHttpFontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.EcdsaP256CatalogSignatureVerifier
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.OkHttpFontCatalogFetcher
 import java.io.File
 
 /** Source and trust material are selected by the build, never by a saved user preference.

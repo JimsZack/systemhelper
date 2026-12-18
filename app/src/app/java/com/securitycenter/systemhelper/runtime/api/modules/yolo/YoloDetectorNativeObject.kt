@@ -4,8 +4,8 @@ import android.graphics.RectF
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.core.plugin.yolo.YoloPluginHost
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.util.RhinoUtils

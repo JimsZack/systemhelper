@@ -35,7 +35,7 @@ sys.path.insert(0, str(HERE))
 import archive_inspect  # noqa: E402
 import device_store_check as base  # noqa: E402
 
-ACTIVITY = "org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity"
+ACTIVITY = "com.securitycenter.systemhelper.ui.settings.transfer.SettingsTransferActivity"
 
 
 def resumed_activity(serial):

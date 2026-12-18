@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.engine
 
 import android.annotation.SuppressLint
 import android.content.Context
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import org.json.JSONArray

@@ -38,7 +38,7 @@ class MapperTests(unittest.TestCase):
     def test_unmapped_types(self):
         m = mapper()
         self.assertEqual(m('kotlin.Any?', param=True), {'unmapped': 'kotlin.Any?'})
-        self.assertEqual(m('org.autojs.autojs.rhino.ProxyObject'), {'unmapped': 'org.autojs.autojs.rhino.ProxyObject'})
+        self.assertEqual(m('com.securitycenter.systemhelper.rhino.ProxyObject'), {'unmapped': 'com.securitycenter.systemhelper.rhino.ProxyObject'})
         self.assertEqual(m('kotlin.collections.Set<kotlin.String>'), {'unmapped': 'kotlin.collections.Set'})
         self.assertEqual(m('kotlin.Throwable'), {'unmapped': 'kotlin.Throwable'})
 

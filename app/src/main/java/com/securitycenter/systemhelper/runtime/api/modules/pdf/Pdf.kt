@@ -4,7 +4,7 @@ import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.plugin.pdf.PdfBitmapReceiver
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher
 import com.securitycenter.systemhelper.runtime.api.pdf.PdfMethods

@@ -40,7 +40,7 @@ object MiscStateKeys : SettingsDomain {
 
     /** The last code of the code evaluation dialog (`CodeEvaluateDialogBuilder`). */
     @JvmField
-    val CODE_EVALUATE_CODE = StateKey.str(name = "org.autojs.autojs.ui.edit.debug.CodeEvaluateDialogBuilder.code", default = SettingDefault.of(""))
+    val CODE_EVALUATE_CODE = StateKey.str(name = "com.securitycenter.systemhelper.ui.edit.debug.CodeEvaluateDialogBuilder.code", default = SettingDefault.of(""))
 
     /** The input device id the root automator detected (`RootAutomatorEngine`); -1 until detected. */
     @JvmField
@@ -227,11 +227,11 @@ object MiscStateKeys : SettingsDomain {
 
     /** The custom color of the color picker (`ColorSelectBaseActivity`, appendix C Q15); readers fall back to a resource color. */
     @JvmField
-    val COLOR_SELECT_CUSTOM_COLOR = StateKey.int(name = "org.autojs.autojs.theme.app.ColorSettingRecyclerView.COLOR_SETTING_CUSTOM_COLOR", default = SettingDefault.None)
+    val COLOR_SELECT_CUSTOM_COLOR = StateKey.int(name = "com.securitycenter.systemhelper.theme.app.ColorSettingRecyclerView.COLOR_SETTING_CUSTOM_COLOR", default = SettingDefault.None)
 
     /** The selected position of the legacy color list (`ColorSelectBaseActivity`, Q15); readers fall back to "none" or the default position. */
     @JvmField
-    val COLOR_SELECT_LEGACY_SELECTED_INDEX = StateKey.int(name = "org.autojs.autojs.theme.app.ColorSettingRecyclerView.SELECTED_COLOR_INDEX", default = SettingDefault.None)
+    val COLOR_SELECT_LEGACY_SELECTED_INDEX = StateKey.int(name = "com.securitycenter.systemhelper.theme.app.ColorSettingRecyclerView.SELECTED_COLOR_INDEX", default = SettingDefault.None)
 
     /** The selected color library and item (`ColorSelectBaseActivity`, Q15); -1 (`ColorLibraryIds.SELECT_NONE`) when none. */
     @JvmField

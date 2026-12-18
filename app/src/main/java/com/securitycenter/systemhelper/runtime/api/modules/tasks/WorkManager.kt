@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.tasks
 
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils.js_object_assign
 import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject

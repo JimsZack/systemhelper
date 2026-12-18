@@ -197,7 +197,7 @@ class PluginCenterUpdateEntriesDeviceTest {
                 assertEquals(listOf("toggle:false ${item.packageName}", "toggle:true ${item.packageName}"), listener.calls)
                 // A narrow row colors the title of an update in the theme color (T104). zh-CN: 窄行有更新时标题取主题色 (T104).
                 val updateTitle = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(
-                    narrow.itemView.context.getColor(R.color.window_background), org.autojs.autojs.theme.ThemeColorManager.colorPrimary, 4.5,
+                    narrow.itemView.context.getColor(R.color.window_background), com.securitycenter.systemhelper.theme.ThemeColorManager.colorPrimary, 4.5,
                 )
                 assertEquals("On again", updateTitle, narrow.view<TextView>(R.id.title).currentTextColor)
                 listener.calls.clear()
@@ -289,7 +289,7 @@ class PluginCenterUpdateEntriesDeviceTest {
                 assertEquals("One check box in the menu: Enabled", 1, checks.size)
                 assertTrue(checks.single().isChecked)
                 val themed = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(
-                    narrow.itemView.context.getColor(R.color.window_background), org.autojs.autojs.theme.ThemeColorManager.colorPrimary, 2.3,
+                    narrow.itemView.context.getColor(R.color.window_background), com.securitycenter.systemhelper.theme.ThemeColorManager.colorPrimary, 2.3,
                 )
                 val tint = androidx.core.widget.CompoundButtonCompat.getButtonTintList(checks.single())
                 assertEquals("Checked: the theme color", Integer.toHexString(themed), Integer.toHexString(tint?.getColorForState(intArrayOf(android.R.attr.state_checked), 0) ?: 0))
@@ -424,9 +424,9 @@ class PluginCenterUpdateEntriesDeviceTest {
                         downloads.push(items[3].packageName, PluginDownloadState.Downloading(PluginCenterRowSheets.target(items[3]), 4_100_000L, 12_300_000L))
                         val adapter = PluginCenterItemAdapter(RecordingListener(), downloads)
                         val list = RecyclerView(looked).apply {
-                            layoutManager = org.autojs.autojs.ui.widget.ColumnGridLayoutManager(looked, PluginCenterColumns.policy, { _ -> columns })
+                            layoutManager = com.securitycenter.systemhelper.ui.widget.ColumnGridLayoutManager(looked, PluginCenterColumns.policy, { _ -> columns })
                             itemAnimator = null
-                            addItemDecoration(org.autojs.autojs.ui.widget.ColumnGridDividers(looked))
+                            addItemDecoration(com.securitycenter.systemhelper.ui.widget.ColumnGridDividers(looked))
                             this.adapter = adapter
                         }
                         adapter.submitList(items)
@@ -501,11 +501,11 @@ class PluginCenterUpdateEntriesDeviceTest {
         PluginCenterKeys.setColumnsSetting(true, columns)
         // `-e q92ThemeColor RRGGBB` shows the page in another theme color (restored afterwards).
         // zh-CN: `-e q92ThemeColor RRGGBB` 以另一种主题色显示页面 (之后恢复).
-        val previousTheme = org.autojs.autojs.theme.ThemeColorManager.currentThemeColor.let {
-            org.autojs.autojs.theme.ThemeColor(it.colorPrimary, it.colorPrimaryDark, it.colorAccent)
+        val previousTheme = com.securitycenter.systemhelper.theme.ThemeColorManager.currentThemeColor.let {
+            com.securitycenter.systemhelper.theme.ThemeColor(it.colorPrimary, it.colorPrimaryDark, it.colorAccent)
         }
         val theme = arguments.getString("q92ThemeColor")?.toLongOrNull(16)?.let { (0xFF000000 or it).toInt() }
-        theme?.let { instrumentation.runOnMainSync { org.autojs.autojs.theme.ThemeColorManager.setThemeColor(it) } }
+        theme?.let { instrumentation.runOnMainSync { com.securitycenter.systemhelper.theme.ThemeColorManager.setThemeColor(it) } }
         try {
             ActivityScenario.launch(PluginCenterActivity::class.java).use { scenario ->
                 lateinit var fragment: PluginCenterFragment
@@ -548,7 +548,7 @@ class PluginCenterUpdateEntriesDeviceTest {
             PluginCenterKeys.PLUGIN_CENTER_COLUMNS_PORTRAIT.remove(commit = true)
             PluginCenterKeys.PLUGIN_CENTER_COLUMNS_LANDSCAPE.remove(commit = true)
             if (theme != null) {
-                instrumentation.runOnMainSync { org.autojs.autojs.theme.ThemeColorManager.setThemeColor(previousTheme) }
+                instrumentation.runOnMainSync { com.securitycenter.systemhelper.theme.ThemeColorManager.setThemeColor(previousTheme) }
                 // The theme color is saved with apply(), which is lost when the process ends with the test: commit it.
                 // zh-CN: 主题色以 apply() 保存, 进程随测试结束时会丢失: 改为同步提交.
                 com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys.THEME_COLOR_PRIMARY.set(previousTheme.colorPrimary, commit = true)

@@ -14,7 +14,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import androidx.preference.PreferenceManager
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore

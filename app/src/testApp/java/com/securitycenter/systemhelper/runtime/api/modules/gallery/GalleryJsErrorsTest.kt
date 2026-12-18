@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.gallery
 
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryError
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.plugin.gallery.api.GalleryErrorCodes
 import org.junit.After

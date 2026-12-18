@@ -4,7 +4,7 @@ import android.app.Activity
 import android.content.ContentResolver
 import android.content.Context
 import android.os.Bundle
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.project.ProjectLauncher
 import com.securitycenter.systemhelper.util.ViewUtils

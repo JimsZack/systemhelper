@@ -14,7 +14,7 @@ import androidx.activity.result.ActivityResultLauncher
 import androidx.core.app.ActivityCompat
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 

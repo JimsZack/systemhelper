@@ -19,7 +19,7 @@ import android.media.MediaMetadataRetriever
 import android.os.SystemClock
 import android.view.View
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants
 import org.json.JSONArray
 import org.json.JSONObject

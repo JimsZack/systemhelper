@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import ezy.assist.compat.SettingsCompat
-import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.PermissionItemHelper
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.isMainThread
 import com.securitycenter.systemhelper.util.ThreadUtils

@@ -44,8 +44,8 @@ HOST_ROOT = HERE.parents[1]
 SAMPLES = HERE / 'samples'
 STRINGS = HOST_ROOT / 'app/src/app/res/values/strings_companion_pack_apply.xml'
 REMOTE_DIR = '/sdcard/Download/companion-p3b'
-OPEN_ACTIVITY = 'org.autojs.autojs.ui.companion.apply.CompanionPackOpenActivity'
-APPLY_ACTIVITY = 'org.autojs.autojs.ui.companion.apply.CompanionPackApplyActivity'
+OPEN_ACTIVITY = 'com.securitycenter.systemhelper.ui.companion.apply.CompanionPackOpenActivity'
+APPLY_ACTIVITY = 'com.securitycenter.systemhelper.ui.companion.apply.CompanionPackApplyActivity'
 
 # (sample, expectation): "overview", "newer" (overview with the warning), "not-a-pack", or the failure string name.
 CASES = [

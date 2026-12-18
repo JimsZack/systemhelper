@@ -10,7 +10,7 @@
 
 - 宿主: 隔离克隆构建 (共享 master 44fe4d565 加上表两笔), debug 6.8.1 (6641, 克隆内临时改版本号, 未提交), arm64-v8a, md5 15598447; 宿主测试包 md5 9e913398.
 - 驱动: `tools/debug/editor_debug_panel_check.py <序列号> --tests e4[,panel,ui] [--shots <前缀> --out <目录>]`. 本次新增 `EditorE4FixesDeviceTest` (类键 `e4`, 7 项, Ace 的 3 项在未装 Ace Editor 插件时跳过), `--case` 可写 `e4#<方法名>`.
-- JVM: `EditorBreakpointLineTrackerTest` (9: 插入一行后其后的行下移, 空行与行首回车, 拆分与合并跟随语句开头, 整行删除带走断点, 行内编辑与相距很远的两处编辑, 存储移动断点时保留属性, 往返移动与不保存离开时回退, 无源文档移动行号栏标记, 调试运行的行对应随编辑更新), 以及 `org.autojs.autojs.ui.edit.*`, `com.securitycenter.systemhelper.core.debug.*`, `com.securitycenter.systemhelper.core.pref.*` 共 700 个用例 0 失败.
+- JVM: `EditorBreakpointLineTrackerTest` (9: 插入一行后其后的行下移, 空行与行首回车, 拆分与合并跟随语句开头, 整行删除带走断点, 行内编辑与相距很远的两处编辑, 存储移动断点时保留属性, 往返移动与不保存离开时回退, 无源文档移动行号栏标记, 调试运行的行对应随编辑更新), 以及 `com.securitycenter.systemhelper.ui.edit.*`, `com.securitycenter.systemhelper.core.debug.*`, `com.securitycenter.systemhelper.core.pref.*` 共 700 个用例 0 失败.
 
 ## 用例
 
@@ -66,7 +66,7 @@
 
   Ace 的 28% 在暗色主题下让主要语法色的对比度约减半 (自带 50 个主题中能解析的 27 个暗色主题: Monokai 关键字 3.93 -> 1.87, Idle Fingers 函数 2.17 -> 1.07, Visual Studio Dark 关键字 5.65 -> 2.65), 15% 时保持约七成 (2.69, 1.49, 3.87; One Dark 变量 4.38 -> 3.00); 浅色主题 28% 只降约一成, 不改. 新增 JVM 用例 `EditorStopLineColorsTest` 检查原生每个主题: 停下行与背景, 当前行高亮不同, 正文不低于 4.5:1, 在背景上不低于 4.5:1 的语法色在停下行上不低于 3:1.
 - 构建: 隔离克隆 (共享 master 0342f3248 加上表两笔; 之后变基), debug 6641 (克隆内临时改版本号, 未提交), arm64-v8a md5 91ab4080, 测试包 fbcb8e0c; Ace 编辑器插件 2.51.0 debug arm64-v8a md5 10ce8f14 (平板临时安装, 测后装回原有的 2.0.4, md5 35854ef4).
-- JVM: `EditorBreakpointLineTrackerTest` 新增 4 项 (撤销带回带属性的断点, 重做再次移除, 全部删除后撤销; 逐次撤销, 合并后拆回, 此后放上的断点保留, 换文档后不再恢复; 一次撤销多次编辑; 无文件文档的标记), `EditorStopLineColorsTest` 1 项; `org.autojs.autojs.ui.edit.*`, `core.debug.*`, `core.pref.*` 共 705 个用例 0 失败.
+- JVM: `EditorBreakpointLineTrackerTest` 新增 4 项 (撤销带回带属性的断点, 重做再次移除, 全部删除后撤销; 逐次撤销, 合并后拆回, 此后放上的断点保留, 换文档后不再恢复; 一次撤销多次编辑; 无文件文档的标记), `EditorStopLineColorsTest` 1 项; `com.securitycenter.systemhelper.ui.edit.*`, `core.debug.*`, `core.pref.*` 共 705 个用例 0 失败.
 - 设备用例: `nativeUndoBringsBackDeletedBreakpoints` / `aceUndoBringsBackDeletedBreakpoints`: 第 10 行带条件, 第 11 行停用且带命中次数, 第 12 行是日志点; 删除第 11 行后剩 10 / 11 (日志点上移), 撤销后三处回到 10 / 11 / 12 且属性不变, 重做再次删除, 再撤销又回来; 逐行删除第 10 至 12 行后存储与行号栏为空, 撤销直到文本复原 (原生 3 次, Ace 视分组而定) 后三处全部回来; 每一步核对存储与行号栏, 恢复后核对 `files/editor-debug/state.json`. `*LookFollowsTheEditor` 的截图显示新的停下行.
 
 | 设备 | e4 (带截图) | 回归 (e4 + panel + ui) | 说明 |

@@ -4,7 +4,7 @@
 
 - 宿主: 隔离克隆构建 (共享 master 33a8a6ddb 的代码: 2208c8c59 与 33a8a6ddb 两笔, 基于 d1a141ab0), debug 6.8.1 (6641, 克隆内临时改版本号, 未提交), arm64-v8a, md5 f47bf500; 宿主测试包 md5 7b51a298.
 - 驱动: `tools/debug/editor_debug_panel_check.py <序列号> [--shots <前缀> --out <目录>]`, 运行 `EditorDebugPanelDeviceTest` (8, 含截图用例, 未给 `--shots` 时跳过) 与 `EditorDebugUiDeviceTest` (3, 改用面板), 每项输出 PASS / FAIL. 截图由 `screenshotsLightAndDark` 与其他用例在设备上截取 (`--shots`), 之后缩小为调色板 PNG.
-- JVM: `DebugPanelHeightsTest` (6), `DebugVariableTreeTest` (8), `EditorBreakpointStoreTest` (8), `EditorBreakpointGutterTest` (5), `EditorDebugPanelStringsTest` (1, 11 个目录的文案同名同占位符, 无全角标点), `EditorDebuggerShownTextTest` (2), 以及 `org.autojs.autojs.ui.edit.*`, `ScriptRequire*`, `StaticReferenceGuardTest`, `EditorPlugin*` 共 252 个用例通过.
+- JVM: `DebugPanelHeightsTest` (6), `DebugVariableTreeTest` (8), `EditorBreakpointStoreTest` (8), `EditorBreakpointGutterTest` (5), `EditorDebugPanelStringsTest` (1, 11 个目录的文案同名同占位符, 无全角标点), `EditorDebuggerShownTextTest` (2), 以及 `com.securitycenter.systemhelper.ui.edit.*`, `ScriptRequire*`, `StaticReferenceGuardTest`, `EditorPlugin*` 共 252 个用例通过.
 
 | 设备 | 结论 | 说明 |
 | --- | --- | --- |

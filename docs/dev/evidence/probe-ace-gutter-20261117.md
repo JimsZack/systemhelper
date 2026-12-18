@@ -3,10 +3,10 @@
 3-Probe Debugger ROADMAP P8.6 (Ace 编辑器的行号长按, Q177 B) 第 4 步的设备证据: 宿主 Ace 引擎接线之后, 两种编辑器长按行号都打开断点菜单; 新宿主配较早的 Ace 编辑器插件时长按行号保持原有行为, 菜单入口照常可用. 同时验证 Q198 A (停在代码左缘的手指不再被抽屉的探出取消, 从左缘滑动仍打开抽屉) 与 Q199 A (被系统扣住, 抬起时才送达的按住也算长按).
 
 - 宿主 (2026-11-17): 隔离克隆构建, 共享 master 08cbc038d (P8 已落地) 之上的 45323ee2e (Ace 引擎接线), 9361104cc (changelog), 20e0aaedd (Q198 A 抽屉防护), 696f8f6bb (设备测试与脚本); debug 6.8.1 (6642), arm64-v8a, md5 8ba68874; 宿主测试包 md5 8298f3f6. 落地时变基到 f1b89a5f7, 对应提交为 d4e941ccf, bb6201d77 (changelog 在新基础上重新生成), bdf7c2cc6, ed315704e; 上游的 8 个提交没有改动这些代码文件, 代码与设备测试的构建相同.
-- 宿主 (2026-11-18, Q199): 隔离克隆 e2dfd00fa 之上的 Q199 A (CodeEditText 抬起时补判长按) 与新设备测试用例; debug 6642, arm64-v8a, md5 d472839e; 宿主测试包 md5 851e82b0. 落地时变基到 8ea37e1f1, 对应提交为 3686d4c40 (修复), 5d9434d7d (设备测试), 990ea86c4 (脚本只装插件, 打印安装失败原因); 上游的 12 个提交 (P10.2e 数据断点与插件中心) 没有改动这些文件, 变基后编译与 `org.autojs.autojs.ui.edit.*` 单测 (35 类 227 项) 通过.
+- 宿主 (2026-11-18, Q199): 隔离克隆 e2dfd00fa 之上的 Q199 A (CodeEditText 抬起时补判长按) 与新设备测试用例; debug 6642, arm64-v8a, md5 d472839e; 宿主测试包 md5 851e82b0. 落地时变基到 8ea37e1f1, 对应提交为 3686d4c40 (修复), 5d9434d7d (设备测试), 990ea86c4 (脚本只装插件, 打印安装失败原因); 上游的 12 个提交 (P10.2e 数据断点与插件中心) 没有改动这些文件, 变基后编译与 `com.securitycenter.systemhelper.ui.edit.*` 单测 (35 类 227 项) 通过.
 - Ace 编辑器插件: 2.51.0 第一版候选包 (versionCode 426, arm64-v8a, md5 ba7e36cb, CRC32 1950b2f4) 与 Q199 后重建的候选包 (同为 426, 插件提交 2d0619a, arm64-v8a, md5 03d5b1c6, CRC32 ca58268f; 仓库 `docs/development/release-2.51.0.md`); 设备上原装的 2.0.2 (Redmi, versionCode 270, md5 a8526b8d) 与 2.0.4 (OnePlus, versionCode 274, md5 35854ef4).
 - 驱动: `tools/debug/editor_gutter_long_press_check.py -s <序列号> --work <目录> backup | install | run [--shots <前缀>] | restore`, 运行 `EditorGutterLongPressDeviceTest` (11-17 为 3 项, Q199 后 4 项), 每项与每个检查点输出 PASS / FAIL. 触摸经 UiAutomation 注入到手指会停留的位置 (原生行号的中点, Ace 行号的左四分之一, 即抽屉边缘区内); 抽屉一项与迟到触摸一项把合成事件直接交给编辑器视图 (两台测试设备都用手势导航, 其返回手势会拿走从边缘注入的滑动; 迟到触摸是时间相隔 1.5 s 的按下与抬起一起送达).
-- JVM: `AceGutterLongPressWiringTest` (3), `EditorEdgeDrawerGuardTest` (5); `org.autojs.autojs.ui.edit.*` 全部通过.
+- JVM: `AceGutterLongPressWiringTest` (3), `EditorEdgeDrawerGuardTest` (5); `com.securitycenter.systemhelper.ui.edit.*` 全部通过.
 
 | 设备 | 宿主 | Ace 插件 | 结论 | 说明 |
 | --- | --- | --- | --- | --- |

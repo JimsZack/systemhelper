@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.runtime.api
 
 import android.app.Activity
-import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.inrt.LogActivity
-import org.autojs.autojs.inrt.SettingsActivity
+import com.securitycenter.systemhelper.app.GlobalAppContext
+import com.securitycenter.systemhelper.inrt.LogActivity
+import com.securitycenter.systemhelper.inrt.SettingsActivity
 import com.securitycenter.systemhelper.runtime.api.AppUtils.Companion.ActivityShortForm
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.R

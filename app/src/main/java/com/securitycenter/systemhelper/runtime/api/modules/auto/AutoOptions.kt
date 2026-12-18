@@ -5,7 +5,7 @@ import com.securitycenter.systemhelper.core.automator.UiObject
 import com.securitycenter.systemhelper.core.automator.diagnostics.DumpFormat
 import com.securitycenter.systemhelper.core.automator.diagnostics.NodeDump
 import com.securitycenter.systemhelper.core.automator.pick.PickArguments
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.api.modules.automator.DumpArguments
 import com.securitycenter.systemhelper.runtime.api.modules.automator.WindowMatchArguments
 import com.securitycenter.systemhelper.runtime.api.modules.flow.FlowOptions

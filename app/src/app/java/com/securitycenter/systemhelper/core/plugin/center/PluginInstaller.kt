@@ -23,7 +23,7 @@ import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloa
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginPackageFetcher
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginPackageStores
 import com.securitycenter.systemhelper.core.plugin.installer.PackageInstallRouter
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.DialogUtils.applyProgressThemeColorTintLists

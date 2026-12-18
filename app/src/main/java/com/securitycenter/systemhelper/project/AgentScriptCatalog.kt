@@ -1,4 +1,4 @@
-package org.autojs.autojs.project
+package com.securitycenter.systemhelper.project
 
 import com.google.gson.JsonObject
 import com.securitycenter.systemhelper.script.JavaScriptSource

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules
 
-import org.autojs.autojs.rhino.ProxyObject.Companion.AUGMENTED_CUSTOM_TO_STRING_KEY
+import com.securitycenter.systemhelper.rhino.ProxyObject.Companion.AUGMENTED_CUSTOM_TO_STRING_KEY
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable

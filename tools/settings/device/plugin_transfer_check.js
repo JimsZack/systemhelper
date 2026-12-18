@@ -44,7 +44,7 @@ var VALUES = {
 };
 var STOVE_PROFILE = 'aj6set_test';
 
-var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
+var transfer = Packages.com.securitycenter.systemhelper.ui.settings.transfer;
 var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var app = context.getApplicationContext();
 

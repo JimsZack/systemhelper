@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.engine
 
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTask
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTask
 import org.joda.time.LocalTime
 import org.json.JSONArray
 import org.json.JSONObject

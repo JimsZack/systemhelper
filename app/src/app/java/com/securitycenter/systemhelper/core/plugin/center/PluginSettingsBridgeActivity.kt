@@ -8,7 +8,7 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.BaseActivity
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsPageContract

@@ -30,7 +30,7 @@ function check(name, ok, detail) {
 }
 
 var companion = Packages.com.securitycenter.systemhelper.core.companion;
-var exportPkg = Packages.org.autojs.autojs.ui.companion.export;
+var exportPkg = Packages.com.securitycenter.systemhelper.ui.companion.export;
 var sources = exportPkg.CompanionExportSources;
 var exporter = exportPkg.CompanionPackExporter;
 var permission = Packages.org.autojs.autojs.permission;
@@ -205,7 +205,7 @@ function exportPhase() {
     Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL.forEach(function (c) {
         if (!c.getSensitive()) categories.push(String(c.getId()));
     });
-    var settingsState = Packages.org.autojs.autojs.ui.settings.transfer.SettingsWizardState.fromText(
+    var settingsState = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsWizardState.fromText(
         stateText({ kind: 'export', step: 'pick_categories', selected: categories }));
     var cacheDir = exportPkg.CompanionPackExportFragment.Companion.cacheDir(app);
     var archive = new java.io.File(cacheDir, 'settings.zip');

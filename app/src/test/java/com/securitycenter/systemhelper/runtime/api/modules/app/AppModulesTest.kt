@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.app
 
 import android.content.ContextWrapper
 import android.content.SharedPreferences
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.api.modules.differential.DifferentialRhino
 import com.securitycenter.systemhelper.runtime.api.modules.differential.SurfaceDiff
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptModuleExpectations

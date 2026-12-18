@@ -5,7 +5,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.plugin.alarm.AlarmPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher

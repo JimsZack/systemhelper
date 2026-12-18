@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.colors
 
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 
 /**

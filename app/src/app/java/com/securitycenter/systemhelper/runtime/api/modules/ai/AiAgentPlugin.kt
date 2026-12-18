@@ -3,8 +3,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.ai
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ai.AiAgentArguments
 import com.securitycenter.systemhelper.runtime.api.ai.AiAgentService

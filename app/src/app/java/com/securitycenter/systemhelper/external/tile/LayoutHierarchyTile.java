@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.external.tile;
 
 import android.content.Context;
 import com.securitycenter.systemhelper.core.accessibility.Capture;
-import org.autojs.autojs.ui.floating.FullScreenFloatyWindow;
-import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow;
+import com.securitycenter.systemhelper.ui.floating.FullScreenFloatyWindow;
+import com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow;
 
 public class LayoutHierarchyTile extends LayoutInspectTileService {
 

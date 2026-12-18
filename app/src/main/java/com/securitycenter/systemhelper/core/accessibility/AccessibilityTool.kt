@@ -11,7 +11,7 @@ import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.accessibility.control.A11yServiceController
 import com.securitycenter.systemhelper.core.accessibility.control.A11yServiceController.EnsureResult
 import com.securitycenter.systemhelper.core.accessibility.control.A11yServiceController.FailureReason
@@ -27,7 +27,7 @@ import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.runtime.exception.ScriptException
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.service.AccessibilityInteractionClient
-import org.autojs.autojs.ui.accessibility.A11yRestrictedSettingsGuide
+import com.securitycenter.systemhelper.ui.accessibility.A11yRestrictedSettingsGuide
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.RootUtils
 import com.securitycenter.systemhelper.util.SettingsUtils

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.looper
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -25,7 +25,7 @@ import org.mozilla.javascript.VarScope
  * from another thread crashed the app on the main looper).
  *
  * A real Rhino continuation is suspended by `executeScriptWithContinuations` and resumed the way
- * `org.autojs.autojs.rhino.continuation.Continuation.resumeWith` does it: inside a script callback that the timer calls
+ * `com.securitycenter.systemhelper.rhino.continuation.Continuation.resumeWith` does it: inside a script callback that the timer calls
  * through `RhinoUtils.callFunction` (same thread), or from a runnable posted to the timer outside any top call (another
  * thread).
  */

@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.permission
 
 import android.content.Context
 import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
-import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.PermissionItemHelper
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku

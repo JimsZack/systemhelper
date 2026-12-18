@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.ui.attribute
 
 import android.view.View
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.ui.inflater.ResourceParser
 import com.securitycenter.systemhelper.core.ui.widget.JsConsoleView
 import com.securitycenter.systemhelper.runtime.ScriptRuntime

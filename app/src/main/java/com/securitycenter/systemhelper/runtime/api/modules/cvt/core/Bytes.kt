@@ -2,9 +2,9 @@
 
 package com.securitycenter.systemhelper.runtime.api.modules.cvt.core
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNumber
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNumber
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.util.RhinoUtils.MAX_SAFE_INT_IEEE754_BD
 import com.securitycenter.systemhelper.util.RhinoUtils.MIN_SAFE_INT_IEEE754_BD
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean

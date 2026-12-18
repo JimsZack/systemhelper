@@ -83,11 +83,11 @@ class LauncherTest(unittest.TestCase):
         output = (
             "2 activities found:\n  Activity #0:\n    priority=0 preferredOrder=0 match=0x108000\n"
             "    com.securitycenter.systemhelper.inrt/leakcanary.internal.activity.LeakLauncherActivity\n  Activity #1:\n"
-            "    priority=0 preferredOrder=0 match=0x108000\n    com.securitycenter.systemhelper.inrt/org.autojs.autojs.inrt.SplashActivity\n"
+            "    priority=0 preferredOrder=0 match=0x108000\n    com.securitycenter.systemhelper.inrt/com.securitycenter.systemhelper.inrt.SplashActivity\n"
         )
         self.assertEqual(
             inrt_smoke.pick_launcher(output),
-            "com.securitycenter.systemhelper.inrt/org.autojs.autojs.inrt.SplashActivity",
+            "com.securitycenter.systemhelper.inrt/com.securitycenter.systemhelper.inrt.SplashActivity",
         )
 
     def test_ignores_other_packages_and_reports_none(self):

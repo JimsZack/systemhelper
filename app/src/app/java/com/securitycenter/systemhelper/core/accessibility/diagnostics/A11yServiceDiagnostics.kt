@@ -8,7 +8,7 @@ import android.text.format.DateUtils
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.annotation.StringRes
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.A11yEventRecord
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.node.NodeLifecycle

@@ -6,8 +6,8 @@ import android.content.ServiceConnection
 import android.content.pm.ApplicationInfo
 import android.os.IBinder
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.rhino.TopLevelScope
-import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
+import com.securitycenter.systemhelper.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toHashCode
 import com.securitycenter.systemhelper.runtime.api.Plugins.PluginRuntime
 import java.lang.reflect.Method
 

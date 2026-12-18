@@ -8,7 +8,7 @@ import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import com.securitycenter.systemhelper.model.script.ScriptFile
-import org.autojs.autojs.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.BaseActivity
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File

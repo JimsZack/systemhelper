@@ -4,7 +4,7 @@ import android.graphics.Bitmap;
 
 import androidx.annotation.Keep;
 
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 import com.securitycenter.systemhelper.core.plugin.imagequant.ImageQuantPluginHost;
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract;
 

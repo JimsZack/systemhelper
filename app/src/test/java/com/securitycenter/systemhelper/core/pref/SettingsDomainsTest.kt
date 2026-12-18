@@ -184,15 +184,15 @@ class SettingsDomainsTest {
             // Literal settings the P0 inventory missed (appendix C Q18, P4.2): VirtualColorLibraryActivity
             // getString(KEY_FAVORITE_SORT, null), ExplorerItemManager.SortConfig getInt(..., 0x10) / getBoolean(..., true).
             "COLOR_FAVORITE_SORT" to null,
-            "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.file_sort_type" to "16",
-            "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_sort_type" to "16",
-            "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.file_ascending" to "true",
-            "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_ascending" to "true",
+            "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.file_sort_type" to "16",
+            "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_sort_type" to "16",
+            "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.file_ascending" to "true",
+            "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_ascending" to "true",
             // States of P4.2 that appendix C Q18 made settings (`floating`); the defaults are those of the old readers.
-            "org.autojs.autojs.ui.floating.CircularMenuWindow.position.x_percent" to "0.0",
-            "org.autojs.autojs.ui.floating.CircularMenuWindow.position.y_percent" to (1 - 0.618f).toString(),
-            "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.x_percent" to "-1.0",
-            "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.y_percent" to "-1.0",
+            "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.x_percent" to "0.0",
+            "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.y_percent" to (1 - 0.618f).toString(),
+            "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.x_percent" to "-1.0",
+            "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.y_percent" to "-1.0",
             // The automatic backups (P9, T20): the resources fragment_settings_auto_backup.xml shares, whose values
             // (off, weekly, off, on) GeneralKeysTest reads.
             "key_settings_auto_backup_periodic" to "R.bool.pref_settings_auto_backup_periodic",

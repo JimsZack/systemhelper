@@ -11,7 +11,7 @@ import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameExecut
 import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameJournalStore
 import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameOperation
 import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameSource
-import org.autojs.autojs.storage.history.TrashRepository
+import com.securitycenter.systemhelper.storage.history.TrashRepository
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionKeys
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionValues
 import org.autojs.plugin.explorer.api.ExplorerActionValues

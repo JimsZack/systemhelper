@@ -47,7 +47,7 @@ py -3.12 -I tools/inrt-slim/host_pages_check.py -s SERIAL --work E:/.cache/<名�
 ```
 
 - `entry_points_check.py`: 小组件 (`dumpsys appwidget` 与 APPWIDGET_UPDATE), 磁贴 (QS_TILE), Tasker (EDIT_SETTING), 打开脚本 / 打开 zip (VIEW) 这几类系统入口里, 宿主至少有一个组件且给定的打包应用都没有时通过; 每类输出宿主的组件数, 改动前先用旧宿主跑一次作对照.
-- `host_pages_check.py`: 运行测试包里的 `org.autojs.autojs.ui.HostPagesSmokeDeviceTest`, 逐页打开 13 个宿主页面 (主页, 设置, 关于, 编辑器, 打包页, 插件中心及其设置, 主题色, 颜色库, 回收站及其设置, 文档, 日志), 每页输出到达 RESUMED 的耗时. 不带源文件, 不打开用户文档, 不留下内容. 也可以用 `--host-apk` / `--test-apk` 单独安装 (原包备份到 `--work`, `restore` 子命令装回).
+- `host_pages_check.py`: 运行测试包里的 `com.securitycenter.systemhelper.ui.HostPagesSmokeDeviceTest`, 逐页打开 13 个宿主页面 (主页, 设置, 关于, 编辑器, 打包页, 插件中心及其设置, 主题色, 颜色库, 回收站及其设置, 文档, 日志), 每页输出到达 RESUMED 的耗时. 不带源文件, 不打开用户文档, 不留下内容. 也可以用 `--host-apk` / `--test-apk` 单独安装 (原包备份到 `--work`, `restore` 子命令装回).
 
 ## 恢复
 

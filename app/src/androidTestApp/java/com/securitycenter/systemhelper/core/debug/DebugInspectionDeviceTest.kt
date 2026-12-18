@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.debug
 
 import android.os.SystemClock
 import android.util.Log
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution

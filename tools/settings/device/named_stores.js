@@ -185,7 +185,7 @@ var GROUPS = {
     q15: function () {
         var A = Keys.AppearanceKeys, E = Keys.ExtensibilityKeys, D = Keys.DeveloperKeys;
         var sp = prefs('default');
-        var ThemeColorManager = org.autojs.autojs.theme.ThemeColorManager.INSTANCE;
+        var ThemeColorManager = com.securitycenter.systemhelper.theme.ThemeColorManager.INSTANCE;
         var Dex = com.securitycenter.systemhelper.core.plugin.dex.DexCompilerOptInStore.INSTANCE;
         var DexComponent = com.securitycenter.systemhelper.core.plugin.dex.DexCompilerComponent;
         var DexCodec = com.securitycenter.systemhelper.core.plugin.dex.DexCompilerComponentCodec.INSTANCE;
@@ -307,14 +307,14 @@ GROUPS.plugin_center = function () {
 // are changed.
 GROUPS.editor_keyboard = function () {
     var E = Keys.EditorKeyboardKeys;
-    var ace = org.autojs.autojs.ui.edit.editor.ace;
+    var ace = com.securitycenter.systemhelper.ui.edit.editor.ace;
     var Fonts = ace.AceEditorFontUiPreferences.INSTANCE;
     var Mode = ace.AceEditorFontSortMode;
     var group = 'aj6_settings_probe';
     if (AJ6_PHASE === 'change') {
         ['editor_symbols_config', 'ace_editor_font_ui_preferences', 'ace_action_history', 'FunctionsKeyboardHelper'].forEach(function (name) { compareStore(name); });
         check('editor-keyboard-readers', function () {
-            var Symbols = org.autojs.autojs.ui.edit.keyboard.SymbolsConfigStore.INSTANCE;
+            var Symbols = com.securitycenter.systemhelper.ui.edit.keyboard.SymbolsConfigStore.INSTANCE;
             var raw = prefs('editor_symbols_config').getString('active_profile', '__default__');
             if (!same(Symbols.getActiveProfileName(context), raw)) return 'active profile differs';
             return same(Fonts.getSortMode(context).name(), Mode.Companion.fromStoredValue(prefs('ace_editor_font_ui_preferences').getString(E.FONT_SORT_MODE.getName(), null)).name()) || 'sort mode differs';
@@ -344,9 +344,9 @@ GROUPS.editor_keyboard = function () {
 // ignored version of a probe plugin are changed.
 GROUPS.profiles = function () {
     var W = Keys.WizardKeys, U = Keys.UpdatesKeys, A = Keys.ApkBuildKeys;
-    var Build = org.autojs.autojs.ui.project.BuildConfigStore;
+    var Build = com.securitycenter.systemhelper.ui.project.BuildConfigStore;
     var Install = com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardProfileStore.INSTANCE;
-    var Ignore = org.autojs.autojs.network.UpdateIgnoreStore.INSTANCE;
+    var Ignore = com.securitycenter.systemhelper.network.UpdateIgnoreStore.INSTANCE;
     var probe = 'org.autojs.settings.probe.plugin';
     var ignoredStore = String(NamedStores.IGNORED_UPDATES.getName());
     if (AJ6_PHASE === 'change') {
@@ -385,7 +385,7 @@ GROUPS.credentials = function () {
     ['github_auth', 'plugin_center_authorization', 'mcp_server_trust_confirmation', 'three_stove_agent_trust_confirmation',
         'bun_host_capability_grants'].forEach(function (name) { compareStore(name); });
     check('credentials-readers', function () {
-        var token = org.autojs.autojs.network.GitHubTokenStore.getToken(context);
+        var token = com.securitycenter.systemhelper.network.GitHubTokenStore.getToken(context);
         var raw = prefs('github_auth').getString('github_token', null);
         // Compared as present / absent only: the token itself is never printed (R6).
         return (token === null) === (raw === null || String(raw).trim() === '') || 'token presence differs';

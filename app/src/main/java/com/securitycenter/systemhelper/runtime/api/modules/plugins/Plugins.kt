@@ -1,10 +1,10 @@
 package com.securitycenter.systemhelper.runtime.api.modules.plugins
 
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE

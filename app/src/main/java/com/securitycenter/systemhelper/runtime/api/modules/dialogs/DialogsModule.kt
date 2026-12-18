@@ -5,7 +5,7 @@ import com.afollestad.materialdialogs.Theme
 import com.securitycenter.systemhelper.core.ui.dialog.JsDialog
 import com.securitycenter.systemhelper.core.ui.dialog.JsDialogBuilder
 import com.securitycenter.systemhelper.core.ui.nativeview.NativeView
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsXml
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsXml
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction

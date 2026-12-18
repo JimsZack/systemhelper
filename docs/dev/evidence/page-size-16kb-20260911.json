@@ -2946,7 +2946,7 @@
   "unitTests": [
     {
       "repository": "host",
-      "name": "org.autojs.autojs.apkbuilder.template.NativeBuildAlignmentTest",
+      "name": "com.securitycenter.systemhelper.apkbuilder.template.NativeBuildAlignmentTest",
       "reportSha256": "5734001498b5c5313c0b3db838dede0667eb3074750871fa39621ff93718922f",
       "tests": 1,
       "failures": 0,

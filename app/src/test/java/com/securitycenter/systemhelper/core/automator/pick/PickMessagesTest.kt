@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.automator.pick
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

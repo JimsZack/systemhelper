@@ -10,7 +10,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely

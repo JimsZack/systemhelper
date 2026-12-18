@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.engine
 
 import android.os.SystemClock
 import android.view.accessibility.AccessibilityEvent
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver
 import com.securitycenter.systemhelper.core.accessibility.NotificationListener

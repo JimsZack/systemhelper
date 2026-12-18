@@ -4,7 +4,7 @@ import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryError
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryEvent
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.ScriptBridges
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher
 import com.securitycenter.systemhelper.util.RhinoUtils

@@ -15,7 +15,7 @@ import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import com.afollestad.materialdialogs.MaterialDialog
 import com.securitycenter.systemhelper.runtime.api.Permissions
-import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.PermissionItemHelper
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.util.IntentUtils

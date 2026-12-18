@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.mail
 
 import com.securitycenter.systemhelper.core.plugin.mail.MailPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.mail.MailScriptValues
 import org.autojs.plugin.mail.api.MailErrorCodes
 import org.junit.After

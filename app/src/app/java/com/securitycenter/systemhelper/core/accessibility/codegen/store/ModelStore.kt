@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPac
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelTrainingMetadata
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.Rejected
 import com.securitycenter.systemhelper.core.pref.SettingsJson
-import org.autojs.autojs.ui.edit.editor.ace.font.FontIo
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontIo
 import java.io.ByteArrayOutputStream
 import java.io.Closeable
 import java.io.File

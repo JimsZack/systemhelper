@@ -51,7 +51,7 @@ p1.DEVICE_DIR = '/sdcard/Download/aj6-pc3-p16'
 p1.TMP = '/data/local/tmp/aj6-pc3-p16.tmp'
 
 PREFIX = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 function cls(name) { return ctx.getClassLoader().loadClass(name); }
 function current(name) {
@@ -98,15 +98,15 @@ var kind = '%KIND%', pkg = '%PKG%', title = '%TITLE%', source = '%SOURCE%', hard
 var names = {
     instruction: 'com.securitycenter.systemhelper.core.plugin.center.PluginInstructionActivity',
     about: 'com.securitycenter.systemhelper.core.plugin.center.PluginAboutActivity',
-    history: 'org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity',
-    'own-history': 'org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity',
+    history: 'com.securitycenter.systemhelper.ui.settings.DisplayReleaseHistoryActivity',
+    'own-history': 'com.securitycenter.systemhelper.ui.settings.DisplayReleaseHistoryActivity',
 };
 var intent = new android.content.Intent(ctx, cls(names[kind]));
 intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
 if (kind == 'history') {
-    intent.putExtra('org.autojs.autojs.ui.settings.extra.PLUGIN_PACKAGE_NAME', pkg);
-    intent.putExtra('org.autojs.autojs.ui.settings.extra.PLUGIN_TITLE', title);
-    intent.putExtra('org.autojs.autojs.ui.settings.extra.PLUGIN_SOURCE', source);
+    intent.putExtra('com.securitycenter.systemhelper.ui.settings.extra.PLUGIN_PACKAGE_NAME', pkg);
+    intent.putExtra('com.securitycenter.systemhelper.ui.settings.extra.PLUGIN_TITLE', title);
+    intent.putExtra('com.securitycenter.systemhelper.ui.settings.extra.PLUGIN_SOURCE', source);
 } else if (kind != 'own-history') {
     intent.putExtra('extra_package_name', pkg);
     intent.putExtra('extra_title', title);

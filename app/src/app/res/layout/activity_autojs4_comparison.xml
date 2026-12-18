@@ -13,7 +13,7 @@
         android:layout_height="wrap_content"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:theme="@style/ToolBarStyle"
             android:layout_width="match_parent"
@@ -27,7 +27,7 @@
         android:layout_height="match_parent"
         android:orientation="vertical">
 
-        <org.autojs.autojs.ui.widget.SelectableTextView
+        <com.securitycenter.systemhelper.ui.widget.SelectableTextView
             android:id="@+id/summary"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -55,7 +55,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="match_parent">
 
-                <org.autojs.autojs.ui.widget.SelectableTextView
+                <com.securitycenter.systemhelper.ui.widget.SelectableTextView
                     android:id="@+id/diff"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"

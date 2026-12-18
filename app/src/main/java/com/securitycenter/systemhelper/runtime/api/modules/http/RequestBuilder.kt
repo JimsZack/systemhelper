@@ -4,10 +4,10 @@ import android.annotation.SuppressLint
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import com.securitycenter.systemhelper.core.http.MutableOkHttp
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.http.Http.Companion.DEFAULT_TIMEOUT
 import com.securitycenter.systemhelper.runtime.api.modules.http.Http.Companion.KEY_CLIENT

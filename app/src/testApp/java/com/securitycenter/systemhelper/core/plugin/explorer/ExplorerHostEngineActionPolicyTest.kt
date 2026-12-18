@@ -1,13 +1,13 @@
 package com.securitycenter.systemhelper.core.plugin.explorer
 
 import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerHostEngineActionPolicy.AutoJs4Source
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization.Group
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization.Item
-import org.autojs.autojs.ui.explorer.ExplorerMenuIds
-import org.autojs.autojs.ui.explorer.ExplorerMenuLayout
-import org.autojs.autojs.ui.explorer.ExplorerMenuLayout.MenuItem
-import org.autojs.autojs.ui.explorer.ExplorerMenuLayout.Submenu
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization.Group
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization.Item
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuIds
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuLayout
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuLayout.MenuItem
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuLayout.Submenu
 import org.autojs.plugin.explorer.api.ExplorerActionHostEngineIds
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.autojs.plugin.explorer.api.ExplorerActionValues

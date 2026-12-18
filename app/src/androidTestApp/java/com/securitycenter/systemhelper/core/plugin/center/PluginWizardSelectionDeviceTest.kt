@@ -10,10 +10,10 @@ import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWi
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCategory
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardItem
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardProfileStore
-import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.ui.wizard.WizardProfile
-import org.autojs.autojs.ui.wizard.WizardProfileController
-import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
+import com.securitycenter.systemhelper.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.wizard.WizardProfile
+import com.securitycenter.systemhelper.ui.wizard.WizardProfileController
+import com.securitycenter.systemhelper.ui.wizard.WizardSelectionPolicy
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogWizardBinding
 import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding

@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.images
 
 import com.securitycenter.systemhelper.core.image.ImageWrapper
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsArray
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsArray
 import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages

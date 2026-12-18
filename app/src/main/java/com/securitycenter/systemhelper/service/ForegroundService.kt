@@ -5,7 +5,7 @@ import android.content.Intent
 import android.os.Build
 import android.util.Log
 import com.securitycenter.systemhelper.external.foreground.AppForegroundService
-import org.autojs.autojs.ui.main.drawer.ServiceItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.ServiceItemHelper
 import com.securitycenter.systemhelper.util.ForegroundServiceUtils
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

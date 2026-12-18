@@ -209,14 +209,14 @@ the real foreground Activity/process state and instrumented assertions.
 Host reproduction (after installing the matching ABI host, test APK and plugin):
 
 ```powershell
-.\gradlew.bat '-PcomposeUiSpike=true' '-Pautojs.gradle.build.number.auto.increment.enabled=false' '-Pautojs.gradle.build.time.update.enabled=false' :app:verifyComposeUiSharedClasspath :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.core.plugin.compose.ComposeUiSharedClasspathTest --tests com.securitycenter.systemhelper.core.plugin.center.PluginDefaultEnabledPolicyTest --tests com.securitycenter.systemhelper.core.plugin.center.PluginNativeAlignmentPolicyTest --tests org.autojs.autojs.ui.explorer.ExplorerViewStateLifecyclePolicyTest :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:assembleAppRelease
+.\gradlew.bat '-PcomposeUiSpike=true' '-Pautojs.gradle.build.number.auto.increment.enabled=false' '-Pautojs.gradle.build.time.update.enabled=false' :app:verifyComposeUiSharedClasspath :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.core.plugin.compose.ComposeUiSharedClasspathTest --tests com.securitycenter.systemhelper.core.plugin.center.PluginDefaultEnabledPolicyTest --tests com.securitycenter.systemhelper.core.plugin.center.PluginNativeAlignmentPolicyTest --tests com.securitycenter.systemhelper.ui.explorer.ExplorerViewStateLifecyclePolicyTest :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:assembleAppRelease
 # API 24 test fixture only:
 adb -s <serial> shell pm grant org.autojs.autojs6.compose.spike android.permission.READ_EXTERNAL_STORAGE
 adb -s <serial> shell pm grant org.autojs.autojs6.compose.spike android.permission.WRITE_EXTERNAL_STORAGE
 # API 33 test fixture only:
 adb -s <serial> shell pm grant org.autojs.autojs6.compose.spike android.permission.POST_NOTIFICATIONS
 adb -s <serial> shell appops set org.autojs.autojs6.compose.spike SYSTEM_ALERT_WINDOW allow
-adb -s <serial> shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.compose.ComposeUiSpikeDeviceTest,org.autojs.autojs.ui.main.drawer.DrawerLifecycleInstrumentationTest,com.securitycenter.systemhelper.core.plugin.center.PluginCenterPresentationDeviceTest org.autojs.autojs6.compose.spike.test/androidx.test.runner.AndroidJUnitRunner
+adb -s <serial> shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.compose.ComposeUiSpikeDeviceTest,com.securitycenter.systemhelper.ui.main.drawer.DrawerLifecycleInstrumentationTest,com.securitycenter.systemhelper.core.plugin.center.PluginCenterPresentationDeviceTest org.autojs.autojs6.compose.spike.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Not rerun: the full host JVM/lint suites, inrt APK assembly/device execution, API 28/31/35/37 device

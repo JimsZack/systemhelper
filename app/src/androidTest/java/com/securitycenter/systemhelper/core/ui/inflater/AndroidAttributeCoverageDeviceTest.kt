@@ -5,7 +5,7 @@ import android.util.Log
 import android.view.View
 import android.view.ViewGroup
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.ui.ViewExtras
 import com.securitycenter.systemhelper.core.ui.attribute.ViewAttributes
 import com.securitycenter.systemhelper.core.ui.inflater.inflaters.ViewInflater

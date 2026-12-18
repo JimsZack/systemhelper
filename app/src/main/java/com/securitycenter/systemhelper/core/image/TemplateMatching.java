@@ -290,10 +290,10 @@ public class TemplateMatching {
      */
     /**
      * The Auto.js 4 signatures of {@code com.stardust.autojs.core.image.TemplateMatching.fastTemplateMatching}; that
-     * class name resolves to this class through {@link org.autojs.autojs.rhino.StardustClassAliases} (roadmap P7.3).
+     * class name resolves to this class through {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} (roadmap P7.3).
      * The six-argument form returns the best match point (or null), the seven-argument form up to {@code limit} matches.
      * zh-CN: Auto.js 4 {@code com.stardust.autojs.core.image.TemplateMatching.fastTemplateMatching} 的签名; 该类名经
-     * {@link org.autojs.autojs.rhino.StardustClassAliases} 解析到本类 (roadmap P7.3). 六参数形式返回最佳匹配点 (或 null),
+     * {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} 解析到本类 (roadmap P7.3). 六参数形式返回最佳匹配点 (或 null),
      * 七参数形式最多返回 {@code limit} 个匹配.
      */
     @Nullable

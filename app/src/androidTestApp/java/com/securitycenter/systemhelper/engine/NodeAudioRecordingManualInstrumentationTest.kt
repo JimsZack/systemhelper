@@ -8,7 +8,7 @@ import android.content.pm.PackageManager
 import android.os.SystemClock
 import androidx.core.app.ActivityCompat
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue
 import org.junit.Test

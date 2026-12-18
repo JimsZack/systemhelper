@@ -77,7 +77,7 @@ class JunitSummaryTest(unittest.TestCase):
                 f'<testsuite name="{suite}" tests="2" skipped="0" failures="1" errors="0" timestamp="2026-11-16T10:00:00"/>',
                 encoding='utf-8')
             self.assertEqual((2, 1, 0, '2026-11-16T10:00:00'), p72_gate.junit_summary(directory, suite))
-            self.assertIsNone(p72_gate.junit_summary(directory, 'org.autojs.autojs.memory.StaticReferenceGuardTest'))
+            self.assertIsNone(p72_gate.junit_summary(directory, 'com.securitycenter.systemhelper.memory.StaticReferenceGuardTest'))
             items = dict((name, ok) for name, ok, _ in p72_gate.run_jvm(directory))
             self.assertEqual({'jvm DebugResidueTest': False, 'jvm StaticReferenceGuardTest': False}, items)
 

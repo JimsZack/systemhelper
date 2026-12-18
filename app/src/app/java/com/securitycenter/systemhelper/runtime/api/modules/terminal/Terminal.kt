@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.terminal
 
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalJson
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.terminal.TerminalScriptArguments
 import com.securitycenter.systemhelper.runtime.api.terminal.TerminalService

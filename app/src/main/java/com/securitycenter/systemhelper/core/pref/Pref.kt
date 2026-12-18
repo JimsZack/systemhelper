@@ -5,11 +5,11 @@ import android.content.SharedPreferences
 import android.content.SharedPreferences.OnSharedPreferenceChangeListener
 import android.content.res.Resources
 import androidx.appcompat.app.AppCompatDelegate
-import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
-import org.autojs.autojs.App.Companion.app
+import com.securitycenter.systemhelper.AbstractAutoJs.Companion.isInrt
+import com.securitycenter.systemhelper.App.Companion.app
 import com.securitycenter.systemhelper.annotation.KeyRes
 import com.securitycenter.systemhelper.annotation.ScriptInterfaceCompatible
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.core.pref.store.SettingsStore

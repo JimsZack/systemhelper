@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.pinyin
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.runtime.api.modules.AugmentMembers
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction

@@ -7,7 +7,7 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 import kotlin.math.sqrt
-import org.autojs.autojs.theme.color.OkColor
+import com.securitycenter.systemhelper.theme.color.OkColor
 
 /**
  * Created by Stardust on May 20, 2017.

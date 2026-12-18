@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.timers
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.BaseFunction

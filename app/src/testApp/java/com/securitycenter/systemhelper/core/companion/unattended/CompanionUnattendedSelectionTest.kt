@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.companion.unattended
 
-import org.autojs.autojs.ui.settings.transfer.SettingsPluginChoice
-import org.autojs.autojs.ui.settings.transfer.SettingsPluginChoice.State
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsPluginChoice
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsPluginChoice.State
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

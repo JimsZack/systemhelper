@@ -148,7 +148,7 @@ try {
     oldFile = plant(downloads, 'aj6-devopts-old.bin', 1000, 10 * 60 * 1000);
     newFile = plant(downloads, 'aj6-devopts-new.bin', 500, 0);
 
-    var settings = open('org.autojs.autojs.ui.settings.PreferencesActivity');
+    var settings = open('com.securitycenter.systemhelper.ui.settings.PreferencesActivity');
     var entry = onUi(function () {
         var fragment = fragmentOf(settings, R.id.fragment_preferences);
         var cats = categories(fragment.getPreferenceScreen());

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.alarms
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils

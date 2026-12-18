@@ -12,7 +12,7 @@ import com.securitycenter.systemhelper.core.plugin.ai.AiPluginMessageRole
 import com.securitycenter.systemhelper.core.plugin.ai.AiPluginStreamEvent
 import com.securitycenter.systemhelper.core.plugin.ai.AiPluginStreamRunner
 import com.securitycenter.systemhelper.core.plugin.ai.AiPluginUsage
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.RhinoTestRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.runtime.api.modules.ai.AiAsyncDispatcher

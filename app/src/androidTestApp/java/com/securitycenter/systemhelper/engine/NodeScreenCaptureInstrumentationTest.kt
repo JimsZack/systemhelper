@@ -8,7 +8,7 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.view.View
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue

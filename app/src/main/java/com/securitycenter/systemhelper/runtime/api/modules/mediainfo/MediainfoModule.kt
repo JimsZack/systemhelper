@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.mediainfo
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.getProp
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.getProp
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.AugmentMembers
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs

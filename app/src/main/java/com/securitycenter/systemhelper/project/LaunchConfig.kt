@@ -1,11 +1,11 @@
-package org.autojs.autojs.project
+package com.securitycenter.systemhelper.project
 
 import com.google.gson.JsonObject
 import com.google.gson.JsonPrimitive
 import com.google.gson.annotations.SerializedName
 import com.securitycenter.systemhelper.annotation.SerializedNameCompatible
 import com.securitycenter.systemhelper.annotation.SerializedNameCompatible.With
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.R
 import java.util.LinkedHashMap
 

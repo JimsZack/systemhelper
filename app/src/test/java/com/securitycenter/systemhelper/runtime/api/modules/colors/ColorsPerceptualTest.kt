@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.colors
 
 import com.securitycenter.systemhelper.core.image.ColorDetector
-import org.autojs.autojs.theme.color.ColorMetrics
-import org.autojs.autojs.theme.color.OkColor
+import com.securitycenter.systemhelper.theme.color.ColorMetrics
+import com.securitycenter.systemhelper.theme.color.OkColor
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue

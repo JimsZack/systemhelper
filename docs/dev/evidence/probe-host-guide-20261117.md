@@ -4,7 +4,7 @@
 
 - 宿主: 本提交所在分支的隔离克隆构建, debug 6.8.1 (6641), arm64-v8a. 插件: 3-Probe Debugger 1.0.0 debug (插件仓库 e6a73b5, versionCode 55).
 - 驱动: `tools/debug/debug_adapter_guide_check.py` (仪器测试 `DebugAdapterToolDeviceTest` 的三个用例; 运行前强行停止插件, 使监听重新启动). 截图由测试在设备上截取后缩小.
-- JVM: `DebugAdapterWarningTest` (6), `DebugAdapterStringsTest` (3), `McpStopRecoveryTest` (8, 未改) 与 `org.autojs.autojs.app.tool.*`, `core.plugin.mcp.*` 共 50 个用例通过.
+- JVM: `DebugAdapterWarningTest` (6), `DebugAdapterStringsTest` (3), `McpStopRecoveryTest` (8, 未改) 与 `com.securitycenter.systemhelper.app.tool.*`, `core.plugin.mcp.*` 共 50 个用例通过.
 
 | 设备 | 用例 | 结论 | 关键值 |
 | --- | --- | --- | --- |

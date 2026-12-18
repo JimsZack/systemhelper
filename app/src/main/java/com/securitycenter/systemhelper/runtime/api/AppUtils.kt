@@ -17,15 +17,15 @@ import android.os.Build
 import android.provider.Settings
 import android.util.Log
 import androidx.core.net.toUri
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService as A11yService
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.permission.XiaomiBackgroundPopupPermission
-import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
-import org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow
-import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyWindow
+import com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutBoundsFloatyWindow
+import com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow
 import com.securitycenter.systemhelper.util.App
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.IntentUtils.start

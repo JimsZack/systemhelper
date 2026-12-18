@@ -5,7 +5,7 @@ import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.core.plugin.epub.EpubPluginException
 import com.securitycenter.systemhelper.core.plugin.epub.EpubPluginHost
 import com.securitycenter.systemhelper.core.plugin.epub.EpubReaderOptions
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.epub.EpubBookOperations
 import com.securitycenter.systemhelper.runtime.api.epub.EpubScriptArguments

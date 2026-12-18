@@ -83,7 +83,7 @@ act.runOnUiThread(new java.lang.Runnable({ run: function () {
 """
 
 STOP_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var id = ctx.getResources().getIdentifier('md_buttonDefaultNegative', 'id', ctx.getPackageName());
 function stopButton() {
     var roots = android.view.inspector.WindowInspector.getGlobalWindowViews();
@@ -119,7 +119,7 @@ out.close();
 """
 
 SWITCH_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var off = %OFF%;
 %PACKAGES%.forEach(function (p) {
     com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE.setEnabled(ctx, p, off.indexOf(p) < 0);
@@ -130,7 +130,7 @@ out.close();
 """
 
 ENABLED_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var result = {};
 %PACKAGES%.forEach(function (p) {
     result[p] = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE.isEnabled(ctx, p, true);
@@ -538,7 +538,7 @@ def cmd_cleanup(args):
 PHONE_STATE = 'phone-state.json'
 
 READ_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var res = ctx.getResources(), pkg = ctx.getPackageName();
 function id(name) { return res.getIdentifier(name, 'id', pkg); }
 function text(v) { return v == null ? null : String(v.getText()); }

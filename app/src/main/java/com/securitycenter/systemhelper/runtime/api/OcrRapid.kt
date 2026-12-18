@@ -4,7 +4,7 @@ import android.content.Context
 import androidx.core.graphics.createBitmap
 import com.benjaminwan.ocrlibrary.OcrEngine
 import com.benjaminwan.ocrlibrary.RapidOcrEngine
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import java.io.File
 

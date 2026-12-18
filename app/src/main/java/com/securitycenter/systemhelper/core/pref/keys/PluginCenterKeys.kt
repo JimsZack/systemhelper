@@ -10,8 +10,8 @@ import com.securitycenter.systemhelper.core.pref.SettingType
 import com.securitycenter.systemhelper.core.pref.SettingsDomain
 import com.securitycenter.systemhelper.core.pref.SettingsJson
 import com.securitycenter.systemhelper.core.pref.StateKey
-import org.autojs.autojs.ui.widget.MultiColumnPolicy
-import org.autojs.autojs.ui.widget.MultiColumnStore
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.MultiColumnStore
 import com.securitycenter.systemhelper.R
 
 /**

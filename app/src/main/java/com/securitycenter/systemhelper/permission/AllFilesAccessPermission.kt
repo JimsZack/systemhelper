@@ -11,7 +11,7 @@ import android.provider.Settings
 import androidx.annotation.RequiresApi
 import androidx.core.app.ActivityCompat
 import com.securitycenter.systemhelper.permission.Base.getPermissionsToRequest
-import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.PermissionItemHelper
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R

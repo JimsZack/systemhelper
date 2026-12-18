@@ -4,7 +4,7 @@ import com.securitycenter.systemhelper.core.image.ColorTable
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages
 import com.securitycenter.systemhelper.runtime.api.modules.jsox.NumberxModule
-import org.autojs.autojs.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColor
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Undefined

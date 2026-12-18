@@ -10,7 +10,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.center.PluginCapabilityResolver
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
 import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionEntryPoint
@@ -23,10 +23,10 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.runtime.api.modules.files.BatchRenameScriptCodes
 import com.securitycenter.systemhelper.script.StringScriptSource
-import org.autojs.autojs.ui.explorer.ExplorerBatchRenamePluginUi
-import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenu
-import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenuEntry
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.explorer.ExplorerBatchRenamePluginUi
+import com.securitycenter.systemhelper.ui.explorer.ExplorerRenameDialogMenu
+import com.securitycenter.systemhelper.ui.explorer.ExplorerRenameDialogMenuEntry
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.batchrename.api.BatchRenamePluginActions

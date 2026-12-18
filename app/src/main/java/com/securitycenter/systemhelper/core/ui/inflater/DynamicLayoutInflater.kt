@@ -32,7 +32,7 @@ import com.google.android.material.tabs.TabLayout
 import com.google.android.material.R as MaterialR
 import com.makeramen.roundedimageview.RoundedImageView
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.ui.UiContentHost
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.core.automator.filter.ClassNameFilter

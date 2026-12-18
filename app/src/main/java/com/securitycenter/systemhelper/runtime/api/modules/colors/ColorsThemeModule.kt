@@ -9,9 +9,9 @@ import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorValues.qu
 import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorValues.rangeError
 import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorValues.typeError
 import com.securitycenter.systemhelper.runtime.api.modules.jsox.JsoxValues
-import org.autojs.autojs.theme.ThemeColorCoordinator
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
+import com.securitycenter.systemhelper.theme.ThemeColorCoordinator
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.intelligent.IntelligentColorEngine
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Scriptable

@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.provider.Settings
 import com.securitycenter.systemhelper.core.notification.NotificationListenerService
-import org.autojs.autojs.ui.main.drawer.ServiceItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.ServiceItemHelper
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 
 class NotificationService(override val context: Context) : ServiceItemHelper {

@@ -19,11 +19,11 @@
 
 ## 11:09:10 foreground org.autojs.autojs6.inrt PASS
 
-- 桌面入口启动 (org.autojs.autojs6.inrt/org.autojs.autojs.inrt.SplashActivity), 首个 Activity 恢复后 3 s 主线程抛出 (注入), 观察 45 s
+- 桌面入口启动 (org.autojs.autojs6.inrt/com.securitycenter.systemhelper.inrt.SplashActivity), 首个 Activity 恢复后 3 s 主线程抛出 (注入), 观察 45 s
 
 | 项 | 结果 | 数值 |
 | --- | --- | --- |
-| crash logged | PASS | 1 process(es); java.lang.RuntimeException: Unable to start activity ComponentInfo{org.autojs.autojs6.inrt/org.autojs.autojs.inrt.SplashActivity}: java.lang.NullPointerExceptio |
+| crash logged | PASS | 1 process(es); java.lang.RuntimeException: Unable to start activity ComponentInfo{org.autojs.autojs6.inrt/com.securitycenter.systemhelper.inrt.SplashActivity}: java.lang.NullPointerExceptio |
 | crash report page | PASS | CrashReportActivity resumed after 2 s, :crash_report process running at the end |
 | am_crash | PASS | 1; java.lang.NullPointerException: Attempt to invoke virtual method 'org.autojs.autojs.project.LaunchConfig org.autojs.autojs.project.ProjectConfig.getLaunchConfig |
 | dropbox data_app_crash | PASS | 1 new entry; java.lang.NullPointerException: Attempt to invoke virtual method 'org.autojs.autojs.project.LaunchConfig org.autojs.autojs.project.ProjectConfig.getLaunchConfig |
@@ -50,7 +50,7 @@
 | 项 | 结果 | 数值 |
 | --- | --- | --- |
 | bad mark before | PASS | none |
-| crashes | PASS | 2 of 2 start(s) crashed; java.lang.RuntimeException: Unable to create application org.autojs.autojs.App: java.lang.IllegalStateException: db-downgrade P1.5 injected startup crash |
+| crashes | PASS | 2 of 2 start(s) crashed; java.lang.RuntimeException: Unable to create application com.securitycenter.systemhelper.App: java.lang.IllegalStateException: db-downgrade P1.5 injected startup crash |
 | am_crash | PASS | 2 |
 | crashed too many times | PASS | am_process_crashed_too_much 1, log 1; Process org.autojs.autojs6 has crashed too many times, killing! Reason: crashed quickly |
 | bad process | PASS | am_proc_bad 1 (at 11:24:09.880), listed at the end yes |
@@ -63,7 +63,7 @@
 | 项 | 结果 | 数值 |
 | --- | --- | --- |
 | bad mark before | PASS | none; cleared by a provider start |
-| crashes | PASS | 2 of 2 start(s) crashed; java.lang.RuntimeException: Unable to create application org.autojs.autojs.App: java.lang.IllegalStateException: db-downgrade P1.5 injected startup crash |
+| crashes | PASS | 2 of 2 start(s) crashed; java.lang.RuntimeException: Unable to create application com.securitycenter.systemhelper.App: java.lang.IllegalStateException: db-downgrade P1.5 injected startup crash |
 | am_crash | PASS | 2 |
 | crashed too many times | PASS | am_process_crashed_too_much 1, log 1; Process org.autojs.autojs6.inrt has crashed too many times, killing! Reason: crashed quickly |
 | bad process | PASS | am_proc_bad 1 (at 11:25:25.058), listed at the end yes |

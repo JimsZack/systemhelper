@@ -70,12 +70,12 @@ import com.securitycenter.systemhelper.core.plugin.tool.PluginToolProviderHost
 import com.securitycenter.systemhelper.core.plugin.yolo.YoloPluginHost
 import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.ui.common.NotAskAgainDialog
-import org.autojs.autojs.ui.widget.MultiColumnGroup
-import org.autojs.autojs.ui.widget.MultiColumnMode
-import org.autojs.autojs.ui.widget.MultiColumnPanes
-import org.autojs.autojs.ui.widget.MultiColumnPinch
-import org.autojs.autojs.ui.widget.MultiColumnPolicy
+import com.securitycenter.systemhelper.ui.common.NotAskAgainDialog
+import com.securitycenter.systemhelper.ui.widget.MultiColumnGroup
+import com.securitycenter.systemhelper.ui.widget.MultiColumnMode
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPanes
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPinch
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPolicy
 import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.IntentUtils
@@ -655,15 +655,15 @@ class PluginCenterFragment : Fragment(R.layout.fragment_plugin_center) {
             retainActionPosition(item)
             resumeRefreshPolicy.onPluginSettingsOpened()
             if (item.packageName == ThreeStoveAgentIds.DEFAULT_PACKAGE_NAME) {
-                org.autojs.autojs.ui.settings.ThreeStoveAgentLauncher.launch(contextRef)
+                com.securitycenter.systemhelper.ui.settings.ThreeStoveAgentLauncher.launch(contextRef)
                 return
             }
             if (item.packageName == org.autojs.plugin.mcp.server.api.McpServerIds.DEFAULT_PACKAGE_NAME) {
-                org.autojs.autojs.ui.settings.McpServerSettingsLauncher.launch(contextRef)
+                com.securitycenter.systemhelper.ui.settings.McpServerSettingsLauncher.launch(contextRef)
                 return
             }
             if (item.packageName == ThreeShellTerminalOfficialPlugin.PACKAGE_NAME) {
-                org.autojs.autojs.ui.settings.TerminalPluginSettingsLauncher.launch(contextRef)
+                com.securitycenter.systemhelper.ui.settings.TerminalPluginSettingsLauncher.launch(contextRef)
                 return
             }
             val installedCountForEngine = item.engine

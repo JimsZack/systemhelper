@@ -1,8 +1,8 @@
-package org.autojs.autojs.project
+package com.securitycenter.systemhelper.project
 
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract
 import org.junit.Assert.*
 import org.junit.Assume.assumeNoException

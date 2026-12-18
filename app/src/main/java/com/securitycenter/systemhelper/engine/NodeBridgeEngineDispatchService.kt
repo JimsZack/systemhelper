@@ -11,7 +11,7 @@ import android.os.Looper
 import android.os.Parcel
 import android.os.ResultReceiver
 import android.os.SystemClock
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.debug.DebugHooks
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution

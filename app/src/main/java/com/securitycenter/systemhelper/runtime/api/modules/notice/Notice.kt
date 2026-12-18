@@ -1,17 +1,17 @@
 package com.securitycenter.systemhelper.runtime.api.modules.notice
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import android.content.Intent
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationCompat.BigTextStyle
 import androidx.core.app.NotificationCompat.Builder
 import androidx.core.app.NotificationManagerCompat
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ActivityShortForms
 import com.securitycenter.systemhelper.runtime.api.AppUtils

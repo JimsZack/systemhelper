@@ -4,7 +4,7 @@ import android.app.Activity
 import android.app.UiAutomation
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig

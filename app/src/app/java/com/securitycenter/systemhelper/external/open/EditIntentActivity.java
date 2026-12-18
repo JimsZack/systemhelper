@@ -10,8 +10,8 @@ import android.text.TextUtils;
 import androidx.annotation.Nullable;
 
 import com.securitycenter.systemhelper.pio.PFiles;
-import org.autojs.autojs.ui.BaseActivity;
-import org.autojs.autojs.ui.edit.EditActivity;
+import com.securitycenter.systemhelper.ui.BaseActivity;
+import com.securitycenter.systemhelper.ui.edit.EditActivity;
 import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 

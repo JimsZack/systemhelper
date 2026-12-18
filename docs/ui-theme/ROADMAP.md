@@ -115,7 +115,7 @@
 
 每条的验收都包含:
 
-- 相关 JVM 单测与 `org.autojs.autojs.memory.StaticReferenceGuardTest` 通过; `:app:assembleAppDebug` 通过; 改到 `main` 源集或构建脚本时 `:app:assembleInrtDebug` 也通过 (改了设备测试时加 `:app:assembleAppDebugAndroidTest`).
+- 相关 JVM 单测与 `com.securitycenter.systemhelper.memory.StaticReferenceGuardTest` 通过; `:app:assembleAppDebug` 通过; 改到 `main` 源集或构建脚本时 `:app:assembleInrtDebug` 也通过 (改了设备测试时加 `:app:assembleAppDebugAndroidTest`).
 - 新文案 11 个 values 目录齐全; 改了 changelog 时 10 种语言齐全, 先 `py -3.12 -I .python/check_translations.py --record-sync` 再 `py -3.12 .python/generate_markdown.py`, 之后 `py -3.12 -I .python/check_translations.py` 与 `py -3.12 .python/generate_markdown.py --check` 通过.
 - ASCII 标点: `py -3.12 -I tools/plugin-center/ascii_punctuation_check.py --since <本条目开工时的 HEAD>` 通过 (把本主题的文档, 证据, 源码与 `tools/ui-theme/` 的路径一并给它).
 - 设备证据写入 `docs/ui-theme/evidence/<条目>-<设备>-<构建号>-<日期>.md`, 数字回填附录 B. 截图体积大时不入库, 放 `T:/backups/session-artifacts/` 并在证据里写路径与体积.

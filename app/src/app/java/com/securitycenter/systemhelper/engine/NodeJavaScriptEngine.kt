@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.engine
 
 import android.content.Context
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import com.securitycenter.systemhelper.script.JavaScriptSource
 import com.securitycenter.systemhelper.util.RhinoUtils.callFunction

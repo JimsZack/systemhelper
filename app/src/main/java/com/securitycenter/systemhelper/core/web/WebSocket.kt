@@ -6,7 +6,7 @@ import okhttp3.Request.Builder
 import okhttp3.Response
 import okhttp3.WebSocketListener
 import okio.ByteString
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.eventloop.EventEmitter
 import com.securitycenter.systemhelper.core.http.LocalNetworkDiagnostics
 import com.securitycenter.systemhelper.runtime.ScriptRuntime

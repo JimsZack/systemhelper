@@ -14,10 +14,10 @@ import com.securitycenter.systemhelper.core.automator.toolkit.SmartClick
 import com.securitycenter.systemhelper.core.automator.toolkit.TextEntry
 import com.securitycenter.systemhelper.core.automator.toolkit.Toggle
 import com.securitycenter.systemhelper.core.automator.toolkit.Toolkit
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsArray
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsArray
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.api.modules.flow.FlowCondition
 import com.securitycenter.systemhelper.runtime.api.modules.flow.FlowDefaults
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException

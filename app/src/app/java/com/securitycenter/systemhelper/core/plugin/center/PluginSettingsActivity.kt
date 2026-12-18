@@ -5,8 +5,8 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.OnBackPressedCallback
 import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginStateMonitor
-import org.autojs.autojs.ui.settings.AceEditorPluginUi
-import org.autojs.autojs.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.settings.AceEditorPluginUi
+import com.securitycenter.systemhelper.ui.BaseActivity
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.ViewUtils.setToolbarAsBack
 import com.securitycenter.systemhelper.R

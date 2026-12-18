@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.camera
 import com.securitycenter.systemhelper.core.plugin.camera.CameraError
 import com.securitycenter.systemhelper.core.plugin.camera.CameraErrorMapper
 import com.securitycenter.systemhelper.core.plugin.camera.CameraPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.camera.api.CameraContract

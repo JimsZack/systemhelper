@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.bootstrap.require
 
 import com.securitycenter.systemhelper.engine.encryption.AdvancedEncryptionStandard
 import com.securitycenter.systemhelper.engine.encryption.ScriptEncryption
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapSides
 import com.securitycenter.systemhelper.runtime.api.modules.differential.DifferentialRhino.Side
 import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader

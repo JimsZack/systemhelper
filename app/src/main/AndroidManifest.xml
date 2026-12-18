@@ -396,7 +396,7 @@
     <!-- https://stackoverflow.com/questions/27396892/what-are-advantages-of-setting-largeheap-to-true -->
     <!-- However, "largeHeap" may be helpful for prevent LeakCanary from OOM when analyzing detected memory leaks. -->
     <application
-        android:name="org.autojs.autojs.App"
+        android:name="com.securitycenter.systemhelper.App"
         android:allowBackup="false"
         android:hardwareAccelerated="true"
         android:icon="${icon}"
@@ -467,7 +467,7 @@
 
 
         <activity
-            android:name="org.autojs.autojs.ui.error.CrashReportActivity"
+            android:name="com.securitycenter.systemhelper.ui.error.CrashReportActivity"
             android:process=":crash_report"
             android:exported="false"
             android:launchMode="singleTask"
@@ -475,7 +475,7 @@
             android:excludeFromRecents="true" />
 
         <activity
-            android:name="org.autojs.autojs.ui.error.ErrorDialogActivity"
+            android:name="com.securitycenter.systemhelper.ui.error.ErrorDialogActivity"
             android:theme="@style/AppTheme.Transparent"
             android:exported="false" />
 
@@ -496,7 +496,7 @@
 
 
 
-        <service android:name="org.autojs.autojs.ui.enhancedfloaty.FloatyService" />
+        <service android:name="com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService" />
 
         <service
             android:name="com.securitycenter.systemhelper.external.foreground.AppForegroundService"
@@ -629,7 +629,7 @@
         </service>
 
         <receiver
-            android:name="org.autojs.autojs.timing.TaskReceiver"
+            android:name="com.securitycenter.systemhelper.timing.TaskReceiver"
             android:exported="false">
 
             <intent-filter>
@@ -640,7 +640,7 @@
 
 
         <!--<receiver-->
-        <!--        android:name="org.autojs.autojs.ui.main.drawer.DrawerFragment.BatteryChangedReceiver"-->
+        <!--        android:name="com.securitycenter.systemhelper.ui.main.drawer.DrawerFragment.BatteryChangedReceiver"-->
         <!--        android:exported="true">-->
         <!--    <intent-filter>-->
         <!--        <action android:name="android.intent.action.ACTION_BATTERY_CHANGED" />-->
@@ -650,13 +650,13 @@
         <!--</receiver>-->
 
         <receiver
-            android:name="org.autojs.autojs.timing.TimedTaskAlarmReceiver"
+            android:name="com.securitycenter.systemhelper.timing.TimedTaskAlarmReceiver"
             android:exported="false" />
 
 
 
         <receiver
-            android:name="org.autojs.autojs.timing.BootCompletedReceiver"
+            android:name="com.securitycenter.systemhelper.timing.BootCompletedReceiver"
             android:enabled="true"
             android:exported="true">
 
@@ -667,7 +667,7 @@
         </receiver>
 
         <receiver
-            android:name="org.autojs.autojs.inrt.InrtBootCompletedReceiver"
+            android:name="com.securitycenter.systemhelper.inrt.InrtBootCompletedReceiver"
             android:enabled="true"
             android:exported="true">
 
@@ -679,7 +679,7 @@
         </receiver>
 
         <receiver
-            android:name="org.autojs.autojs.inrt.InrtPackageReplacedReceiver"
+            android:name="com.securitycenter.systemhelper.inrt.InrtPackageReplacedReceiver"
             android:exported="false">
 
             <intent-filter>
@@ -752,7 +752,7 @@
         <service android:name="org.eclipse.paho.android.service.MqttService" />
 
         <activity
-            android:name="org.autojs.autojs.inrt.SplashActivity"
+            android:name="com.securitycenter.systemhelper.inrt.SplashActivity"
             android:exported="true"
             android:theme="@style/AppTheme.Splash">
 
@@ -767,12 +767,12 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.inrt.LogActivity"
+            android:name="com.securitycenter.systemhelper.inrt.LogActivity"
             android:exported="true"
             android:theme="@style/AppTheme.NoActionBarInrt" />
 
         <activity
-            android:name="org.autojs.autojs.inrt.SettingsActivity"
+            android:name="com.securitycenter.systemhelper.inrt.SettingsActivity"
             android:exported="true"
             android:theme="@style/AppTheme.NoActionBarInrt" />
 
@@ -790,7 +790,7 @@
             android:value="true" />
 
         <provider
-            android:name="org.autojs.autojs.manager.deviceid.DeviceIdProvider"
+            android:name="com.securitycenter.systemhelper.manager.deviceid.DeviceIdProvider"
             android:authorities="${applicationId}.deviceid.provider"
             android:exported="true" />
     </application>

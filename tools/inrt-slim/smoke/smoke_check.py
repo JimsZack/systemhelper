@@ -106,8 +106,8 @@ sys.path.insert(0, str(HERE.parent.parent / "issue594"))
 
 from device_common import HOST, HOST_FILES, TEMPLATE, adb, backup, enable_template, install, installed, instrument, restore  # noqa: E402
 
-PRODUCER = "org.autojs.autojs.apkbuilder.template.InrtSlimSmokeProducerDeviceTest#producesPackagedApp"
-BUILD_PAGE_PRODUCER = "org.autojs.autojs.ui.project.BuildPageProducerDeviceTest#producesPackagedAppThroughTheBuildPage"
+PRODUCER = "com.securitycenter.systemhelper.apkbuilder.template.InrtSlimSmokeProducerDeviceTest#producesPackagedApp"
+BUILD_PAGE_PRODUCER = "com.securitycenter.systemhelper.ui.project.BuildPageProducerDeviceTest#producesPackagedAppThroughTheBuildPage"
 SHOT_SUFFIXES = ("page", "precheck", "succeeded")
 REMOTE_SOURCE = f"{HOST_FILES}/inrt-slim-smoke-src"
 # Where the project goes when the host cannot read what adb pushed below its Android/data directory (API 35 emulator,

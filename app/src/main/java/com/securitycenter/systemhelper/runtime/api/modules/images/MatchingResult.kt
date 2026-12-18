@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.images
 
 import com.securitycenter.systemhelper.core.image.TemplateMatching
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
 import org.mozilla.javascript.Context
 
 /**

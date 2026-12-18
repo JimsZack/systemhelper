@@ -5,10 +5,10 @@ import android.util.Log
 import androidx.annotation.MainThread
 import androidx.annotation.WorkerThread
 import com.google.gson.JsonObject
-import org.autojs.autojs.app.tool.DebugAdapterInspector
-import org.autojs.autojs.app.tool.DebugAdapterOwner
-import org.autojs.autojs.app.tool.DebugAdapterUiPolicy
-import org.autojs.autojs.app.tool.DebugAdapterUiState
+import com.securitycenter.systemhelper.app.tool.DebugAdapterInspector
+import com.securitycenter.systemhelper.app.tool.DebugAdapterOwner
+import com.securitycenter.systemhelper.app.tool.DebugAdapterUiPolicy
+import com.securitycenter.systemhelper.app.tool.DebugAdapterUiState
 import com.securitycenter.systemhelper.core.plugin.RemoteDebugEntry
 import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
 import java.util.IdentityHashMap

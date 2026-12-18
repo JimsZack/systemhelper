@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.epub
 import com.securitycenter.systemhelper.core.plugin.epub.EpubError
 import com.securitycenter.systemhelper.core.plugin.epub.EpubPluginException
 import com.securitycenter.systemhelper.core.plugin.epub.EpubReaderEvent
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.ScriptBridges
 import com.securitycenter.systemhelper.runtime.api.epub.EpubScriptArguments
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher

@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.installer
 
 import com.google.gson.JsonNull
 import com.securitycenter.systemhelper.core.plugin.installer.InstallerPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.installer.InstallerScriptArguments
 import com.securitycenter.systemhelper.runtime.api.installer.InstallerScriptOptions
 import org.autojs.plugin.installer.api.InstallerErrorCodes

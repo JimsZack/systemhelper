@@ -40,10 +40,10 @@ import com.securitycenter.systemhelper.core.plugin.center.update.PluginUpdateAll
 import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.ui.pager.ScrollControllableViewPager
-import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
-import org.autojs.autojs.ui.wizard.WizardUi
+import com.securitycenter.systemhelper.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.pager.ScrollControllableViewPager
+import com.securitycenter.systemhelper.ui.widget.ColumnGridLayoutManager
+import com.securitycenter.systemhelper.ui.wizard.WizardUi
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.After

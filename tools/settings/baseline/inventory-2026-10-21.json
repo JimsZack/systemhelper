@@ -9047,7 +9047,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.theme.app.ColorSettingRecyclerView.COLOR_SETTING_CUSTOM_COLOR",
+   "name": "com.securitycenter.systemhelper.theme.app.ColorSettingRecyclerView.COLOR_SETTING_CUSTOM_COLOR",
    "refs": [
     {
      "file": "core/pref/keys/MiscStateKeys.kt",
@@ -9064,7 +9064,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.theme.app.ColorSettingRecyclerView.SELECTED_COLOR_INDEX",
+   "name": "com.securitycenter.systemhelper.theme.app.ColorSettingRecyclerView.SELECTED_COLOR_INDEX",
    "refs": [
     {
      "file": "core/pref/keys/MiscStateKeys.kt",
@@ -9081,7 +9081,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.edit.debug.CodeEvaluateDialogBuilder.code",
+   "name": "com.securitycenter.systemhelper.ui.edit.debug.CodeEvaluateDialogBuilder.code",
    "refs": [
     {
      "file": "core/pref/keys/MiscStateKeys.kt",
@@ -9098,7 +9098,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.floating.CircularMenuWindow.position.x_percent",
+   "name": "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.x_percent",
    "refs": [
     {
      "file": "core/pref/keys/FloatingKeys.kt",
@@ -9115,7 +9115,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.floating.CircularMenuWindow.position.y_percent",
+   "name": "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.y_percent",
    "refs": [
     {
      "file": "core/pref/keys/FloatingKeys.kt",
@@ -9132,7 +9132,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.x_percent",
+   "name": "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.x_percent",
    "refs": [
     {
      "file": "core/pref/keys/FloatingKeys.kt",
@@ -9149,7 +9149,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.y_percent",
+   "name": "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.y_percent",
    "refs": [
     {
      "file": "core/pref/keys/FloatingKeys.kt",
@@ -9166,7 +9166,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.dir_ascending",
+   "name": "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.dir_ascending",
    "refs": [
     {
      "file": "core/pref/keys/ExplorerKeys.kt",
@@ -9183,7 +9183,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.dir_sort_type",
+   "name": "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.dir_sort_type",
    "refs": [
     {
      "file": "core/pref/keys/ExplorerKeys.kt",
@@ -9200,7 +9200,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.file_ascending",
+   "name": "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.file_ascending",
    "refs": [
     {
      "file": "core/pref/keys/ExplorerKeys.kt",
@@ -9217,7 +9217,7 @@
    "store": "default"
   },
   {
-   "name": "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.file_sort_type",
+   "name": "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.file_sort_type",
    "refs": [
     {
      "file": "core/pref/keys/ExplorerKeys.kt",
@@ -13720,7 +13720,7 @@
     "manual": true
    }
   ],
-  "org.autojs.autojs.ui.floating.CircularMenuWindow.position.x_percent": [
+  "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.x_percent": [
    {
     "expr": "SettingDefault.of(0f)",
     "form": "调用处字面量",
@@ -13731,7 +13731,7 @@
     "type": "Float"
    }
   ],
-  "org.autojs.autojs.ui.floating.CircularMenuWindow.position.y_percent": [
+  "com.securitycenter.systemhelper.ui.floating.CircularMenuWindow.position.y_percent": [
    {
     "expr": "SettingDefault.of(1 - 0.618f)",
     "form": "表达式",
@@ -13742,7 +13742,7 @@
     "type": "Float"
    }
   ],
-  "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.x_percent": [
+  "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.x_percent": [
    {
     "expr": "SettingDefault.of(-1f)",
     "form": "调用处字面量",
@@ -13753,7 +13753,7 @@
     "type": "Float"
    }
   ],
-  "org.autojs.autojs.ui.floating.controller.FloatingControllerWindow.position.y_percent": [
+  "com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow.position.y_percent": [
    {
     "expr": "SettingDefault.of(-1f)",
     "form": "调用处字面量",
@@ -13764,7 +13764,7 @@
     "type": "Float"
    }
   ],
-  "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.dir_ascending": [
+  "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.dir_ascending": [
    {
     "expr": "SettingDefault.of(true)",
     "form": "调用处字面量",
@@ -13775,7 +13775,7 @@
     "type": "Boolean"
    }
   ],
-  "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.dir_sort_type": [
+  "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.dir_sort_type": [
    {
     "expr": "SettingDefault.of(0x10)",
     "form": "表达式",
@@ -13786,7 +13786,7 @@
     "type": "Int"
    }
   ],
-  "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.file_ascending": [
+  "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.file_ascending": [
    {
     "expr": "SettingDefault.of(true)",
     "form": "调用处字面量",
@@ -13797,7 +13797,7 @@
     "type": "Boolean"
    }
   ],
-  "org.autojs.autojs.ui.viewmodel.ExplorerItemManager$SortConfig.file_sort_type": [
+  "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager$SortConfig.file_sort_type": [
    {
     "expr": "SettingDefault.of(0x10)",
     "form": "表达式",

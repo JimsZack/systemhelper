@@ -6,7 +6,7 @@ import com.securitycenter.systemhelper.core.automator.filter.BooleanFilter
 import com.securitycenter.systemhelper.core.automator.filter.NormalizeOptions
 import com.securitycenter.systemhelper.core.automator.filter.Preference
 import com.securitycenter.systemhelper.core.automator.pick.PickMessages
-import org.autojs.autojs.rhino.JsArgumentCoercion
+import com.securitycenter.systemhelper.rhino.JsArgumentCoercion
 import com.securitycenter.systemhelper.util.App
 import org.mozilla.javascript.regexp.NativeRegExp
 

@@ -23,13 +23,13 @@ import androidx.work.Worker
 import androidx.work.WorkerParameters
 import com.afollestad.materialdialogs.MaterialDialog
 import com.google.android.material.snackbar.Snackbar
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
 import com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService
 import com.securitycenter.systemhelper.core.pref.Pref
 import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
@@ -37,7 +37,7 @@ import com.securitycenter.systemhelper.script.JavaScriptSource
 import com.securitycenter.systemhelper.script.LuaScriptSource
 import com.securitycenter.systemhelper.script.PythonScriptSource
 import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
 import com.securitycenter.systemhelper.util.StringUtils.key
@@ -456,7 +456,7 @@ object IntentUtils {
             AutoJs.instance.scriptEngineService.stopAll()
             AutoJs.instance.clear()
 
-            org.autojs.autojs.App.app.clearForExit()
+            com.securitycenter.systemhelper.App.app.clearForExit()
 
             WrappedShizuku.onDestroy()
 

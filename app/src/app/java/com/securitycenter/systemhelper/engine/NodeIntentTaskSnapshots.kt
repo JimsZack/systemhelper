@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.engine
 
-import org.autojs.autojs.timing.IntentTask
+import com.securitycenter.systemhelper.timing.IntentTask
 import org.json.JSONArray
 import org.json.JSONObject
 

@@ -1,10 +1,10 @@
 package com.securitycenter.systemhelper.permission
 
 import android.content.Context
-import org.autojs.autojs.app.AppOps.isProjectMediaAccessGranted
+import com.securitycenter.systemhelper.app.AppOps.isProjectMediaAccessGranted
 import com.securitycenter.systemhelper.permission.Base.PROJECT_MEDIA_PERMISSION
-import org.autojs.autojs.ui.main.drawer.CommandBasedPermissionItemHelper
-import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
+import com.securitycenter.systemhelper.ui.main.drawer.CommandBasedPermissionItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.IPermissionItem.Companion.ACTION
 
 class MediaProjectionPermission(override val context: Context) : CommandBasedPermissionItemHelper {
 

@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.continuation
 
 import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.project.ScriptConfig.Companion.FEATURE_CONTINUATION
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import org.mozilla.javascript.Scriptable

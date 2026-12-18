@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.pref.keys
 
-import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
+import com.securitycenter.systemhelper.AbstractAutoJs.Companion.isInrt
 import com.securitycenter.systemhelper.core.pref.PrefKey
 import com.securitycenter.systemhelper.core.pref.SettingCategory.Companion.CONNECTION
 import com.securitycenter.systemhelper.core.pref.SettingDefault

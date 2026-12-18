@@ -9,13 +9,13 @@ import android.media.session.MediaController
 import android.media.session.MediaSession
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.script.StringScriptSource
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.*

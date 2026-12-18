@@ -24,8 +24,8 @@ import androidx.core.view.isVisible
 import androidx.core.view.updatePadding
 import androidx.core.widget.ImageViewCompat
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.DisplayUtils
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api
 
-import org.autojs.autojs.inrt.LogActivity
-import org.autojs.autojs.inrt.SettingsActivity
+import com.securitycenter.systemhelper.inrt.LogActivity
+import com.securitycenter.systemhelper.inrt.SettingsActivity
 import com.securitycenter.systemhelper.runtime.api.AppUtils.Companion.ActivityShortForm
 import com.securitycenter.systemhelper.runtime.api.ActivityShortForms.Lookup
 import org.junit.Assert.assertEquals

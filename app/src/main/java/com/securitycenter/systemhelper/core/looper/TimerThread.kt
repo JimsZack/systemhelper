@@ -3,10 +3,10 @@ package com.securitycenter.systemhelper.core.looper
 import android.os.Handler
 import android.os.Looper
 import androidx.annotation.CallSuper
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.lang.ThreadCompat
-import org.autojs.autojs.leakcanary.LeakCanarySetup
+import com.securitycenter.systemhelper.leakcanary.LeakCanarySetup
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.Console
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException

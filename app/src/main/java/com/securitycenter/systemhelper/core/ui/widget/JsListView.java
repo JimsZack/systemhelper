@@ -7,7 +7,7 @@ import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
-import org.autojs.autojs.AutoJs;
+import com.securitycenter.systemhelper.AutoJs;
 import com.securitycenter.systemhelper.core.ui.ViewExtras;
 import com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater;
 import com.securitycenter.systemhelper.core.ui.nativeview.NativeView;

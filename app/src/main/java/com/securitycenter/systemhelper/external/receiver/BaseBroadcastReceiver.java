@@ -9,8 +9,8 @@ import android.util.Log;
 import com.securitycenter.systemhelper.external.ScriptIntents;
 import com.securitycenter.systemhelper.engine.RuntimeTasksBridge;
 import com.securitycenter.systemhelper.model.script.Scripts;
-import org.autojs.autojs.timing.IntentTask;
-import org.autojs.autojs.timing.TimedTaskManager;
+import com.securitycenter.systemhelper.timing.IntentTask;
+import com.securitycenter.systemhelper.timing.TimedTaskManager;
 import com.securitycenter.systemhelper.util.ViewUtils;
 
 import io.reactivex.android.schedulers.AndroidSchedulers;

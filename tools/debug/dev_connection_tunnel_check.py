@@ -45,7 +45,7 @@ HELPER = """
 let mode = '%MODE%';
 let marker = '%MARKER%';
 let plugin = '%PLUGIN%';
-let owner = org.autojs.autojs.app.tool.DebugAdapterOwner.Companion.get(context);
+let owner = com.securitycenter.systemhelper.app.tool.DebugAdapterOwner.Companion.get(context);
 function debugState() {
     let status = owner.status();
     let state = status == null ? null : status.getString('statusState');
@@ -53,7 +53,7 @@ function debugState() {
 }
 // AutoJs.devPluginService is internal (its getter name carries the module suffix), so find it by prefix.
 function devService() {
-    let host = org.autojs.autojs.AutoJs.getInstance();
+    let host = com.securitycenter.systemhelper.AutoJs.getInstance();
     let getters = host.getClass().getMethods();
     for (let i = 0; i < getters.length; i++) {
         if (String(getters[i].getName()).indexOf('getDevPluginService') === 0) return getters[i].invoke(host);

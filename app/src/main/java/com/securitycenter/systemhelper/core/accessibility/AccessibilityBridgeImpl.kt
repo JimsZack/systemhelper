@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.accessibility
 
-import org.autojs.autojs.AbstractAutoJs
+import com.securitycenter.systemhelper.AbstractAutoJs
 import com.securitycenter.systemhelper.core.activity.ActivityInfoProvider
 import com.securitycenter.systemhelper.runtime.accessibility.AccessibilityConfig
 

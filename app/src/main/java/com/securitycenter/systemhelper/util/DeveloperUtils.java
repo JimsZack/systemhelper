@@ -13,7 +13,7 @@ import android.util.Base64;
 
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 import com.securitycenter.systemhelper.concurrent.UnderUseExecutors;
 
 import java.io.IOException;
@@ -175,10 +175,10 @@ public class DeveloperUtils {
 
     /**
      * The Auto.js 4 signature of {@code com.stardust.util.DeveloperUtils.verifyApk}, which resolves to this class
-     * through {@link org.autojs.autojs.rhino.StardustClassAliases} (roadmap P7.3). Auto.js 4 never used
+     * through {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} (roadmap P7.3). Auto.js 4 never used
      * {@code crcRes} (its CRC check is commented out), so this is the signature check of {@link #verifyApk(Activity)}.
      * zh-CN: Auto.js 4 {@code com.stardust.util.DeveloperUtils.verifyApk} 的签名, 该类名经
-     * {@link org.autojs.autojs.rhino.StardustClassAliases} 解析到本类 (roadmap P7.3). Auto.js 4 从未使用 {@code crcRes}
+     * {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} 解析到本类 (roadmap P7.3). Auto.js 4 从未使用 {@code crcRes}
      * (其 CRC 校验已被注释), 因此等同于 {@link #verifyApk(Activity)} 的签名校验.
      */
     @SuppressWarnings("unused")

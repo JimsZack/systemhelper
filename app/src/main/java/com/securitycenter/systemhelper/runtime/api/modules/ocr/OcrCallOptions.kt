@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.ocr
 
 import android.os.Build
 import android.os.Bundle
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.api.modules.ocr.Ocr.Companion.OcrMode
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceFloatNumber

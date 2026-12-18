@@ -5,8 +5,8 @@ import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.console.log.Level
 import com.securitycenter.systemhelper.core.console.log.LogConfigurator
 import com.securitycenter.systemhelper.core.console.log.LogManager
-import org.autojs.autojs.rhino.ProxyObject
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.ProxyObject
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAttributes
@@ -23,7 +23,7 @@ import com.securitycenter.systemhelper.runtime.api.modules.global.GlobalValues
 import com.securitycenter.systemhelper.runtime.api.modules.util.Inspector
 import com.securitycenter.systemhelper.runtime.api.modules.util.UtilModule
 import com.securitycenter.systemhelper.runtime.api.modules.util.UtilValues
-import org.autojs.autojs.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColor
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ConsoleUtils
 import com.securitycenter.systemhelper.util.DisplayUtils

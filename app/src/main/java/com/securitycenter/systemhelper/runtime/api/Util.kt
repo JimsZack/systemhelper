@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 
 object Util {
 

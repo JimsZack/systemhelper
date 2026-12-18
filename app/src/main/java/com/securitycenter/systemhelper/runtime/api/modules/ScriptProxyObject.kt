@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules
 
-import org.autojs.autojs.rhino.ProxyObject
+import com.securitycenter.systemhelper.rhino.ProxyObject
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.BoundFunction
 import org.mozilla.javascript.Callable

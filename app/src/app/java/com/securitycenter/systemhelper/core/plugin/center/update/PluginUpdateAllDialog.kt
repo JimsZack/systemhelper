@@ -24,7 +24,7 @@ import com.securitycenter.systemhelper.core.plugin.center.PluginInstalledIconRes
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloadState
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloads
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginPackageKey
-import org.autojs.autojs.theme.dialog.DialogWidgetColors
+import com.securitycenter.systemhelper.theme.dialog.DialogWidgetColors
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

@@ -8,7 +8,7 @@ import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.reade
 import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.sha256
 import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.standardPack
 import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.tempDir
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

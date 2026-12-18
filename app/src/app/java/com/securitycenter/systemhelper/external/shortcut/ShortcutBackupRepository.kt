@@ -30,9 +30,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
 import com.securitycenter.systemhelper.external.ScriptIntents
-import org.autojs.autojs.ui.doc.DocumentationActivity
-import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.ui.settings.PreferencesActivity
+import com.securitycenter.systemhelper.ui.doc.DocumentationActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.settings.PreferencesActivity
 import com.securitycenter.systemhelper.R
 import java.io.ByteArrayOutputStream
 import java.io.File

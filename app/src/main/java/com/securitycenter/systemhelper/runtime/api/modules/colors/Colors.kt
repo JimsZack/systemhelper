@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.colors
 
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import android.content.res.ColorStateList
 import android.graphics.Color.HSVToColor
 import android.graphics.Paint
@@ -14,20 +14,20 @@ import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
 import com.securitycenter.systemhelper.core.image.ColorDetector
 import com.securitycenter.systemhelper.core.image.ColorTable
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsSpecies
-import org.autojs.autojs.rhino.extension.ArrayExtensions.jsArrayBrief
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component1
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component2
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsSpecies
+import com.securitycenter.systemhelper.rhino.extension.ArrayExtensions.jsArrayBrief
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.runtime.api.modules.jsox.Numberx
 import com.securitycenter.systemhelper.runtime.exception.ShouldNeverHappenException
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ColorUtils.roundToAlphaString
 import com.securitycenter.systemhelper.util.ColorUtils.roundToHueString
@@ -49,13 +49,13 @@ import kotlin.math.ceil
 import kotlin.math.sqrt
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.runtime.api.modules.images.Images
-import org.autojs.autojs.theme.color.ColorHarmony
-import org.autojs.autojs.theme.color.ColorQuantizer
-import org.autojs.autojs.theme.color.ColorVisionSimulation
-import org.autojs.autojs.theme.color.OkColor
-import org.autojs.autojs.theme.color.OkLab
-import org.autojs.autojs.theme.color.OkLch
-import org.autojs.autojs.theme.color.ThemeColorDerivation
+import com.securitycenter.systemhelper.theme.color.ColorHarmony
+import com.securitycenter.systemhelper.theme.color.ColorQuantizer
+import com.securitycenter.systemhelper.theme.color.ColorVisionSimulation
+import com.securitycenter.systemhelper.theme.color.OkColor
+import com.securitycenter.systemhelper.theme.color.OkLab
+import com.securitycenter.systemhelper.theme.color.OkLch
+import com.securitycenter.systemhelper.theme.color.ThemeColorDerivation
 
 @Suppress("unused", "UNUSED_PARAMETER")
 object Colors : ArgumentGuards() {

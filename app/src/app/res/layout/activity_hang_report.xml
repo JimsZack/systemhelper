@@ -11,7 +11,7 @@
         android:layout_height="wrap_content"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
@@ -42,7 +42,7 @@
         android:layout_height="0dp"
         android:layout_weight="1">
 
-        <org.autojs.autojs.ui.widget.SelectableTextView
+        <com.securitycenter.systemhelper.ui.widget.SelectableTextView
             android:id="@+id/report"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

@@ -12,7 +12,7 @@ function bytesOf(text) {
     return new java.lang.String(text).getBytes("UTF-8");
 }
 
-var P = Packages.org.autojs.autojs.storage.history;
+var P = Packages.com.securitycenter.systemhelper.storage.history;
 var OperationController = Packages.com.securitycenter.systemhelper.util.DialogUtils.OperationController;
 var Intent = android.content.Intent;
 var JFile = java.io.File;
@@ -78,12 +78,12 @@ try {
     items.push(brokenItem);
     new JFile(ctx.getFilesDir(), brokenItem.getBlobRelPath())["delete"]();
 
-    open("org.autojs.autojs.ui.storage.TrashActivity");
+    open("com.securitycenter.systemhelper.ui.storage.TrashActivity");
     sleep(3000);
     log("TRASH_SHOWN");
     sleep(7000);
 
-    open("org.autojs.autojs.ui.storage.VersionHistoryActivity");
+    open("com.securitycenter.systemhelper.ui.storage.VersionHistoryActivity");
     sleep(3000);
     log("VH_SHOWN");
     sleep(7000);

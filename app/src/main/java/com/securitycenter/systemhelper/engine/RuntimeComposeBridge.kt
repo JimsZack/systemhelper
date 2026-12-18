@@ -262,7 +262,7 @@ internal class RuntimeComposeBridge(
                     } else if (owner != null) owner.setContentView(view) else {
                         val params = WindowManager.LayoutParams(
                             options.optInt("width", -2), options.optInt("height", -2),
-                            org.autojs.autojs.ui.enhancedfloaty.util.WindowTypeCompat.getPhoneWindowType(),
+                            com.securitycenter.systemhelper.ui.enhancedfloaty.util.WindowTypeCompat.getPhoneWindowType(),
                             if (options.optBoolean("focusable", false)) 0 else WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
                             android.graphics.PixelFormat.TRANSLUCENT)
                         params.gravity = Gravity.TOP or Gravity.START

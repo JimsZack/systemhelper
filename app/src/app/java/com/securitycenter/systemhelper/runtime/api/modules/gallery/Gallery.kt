@@ -4,7 +4,7 @@ import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryOutputRequest
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryPickPolicy
 import com.securitycenter.systemhelper.core.plugin.gallery.GalleryPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.gallery.GalleryScriptArguments
 import com.securitycenter.systemhelper.runtime.api.gallery.GalleryScriptValues

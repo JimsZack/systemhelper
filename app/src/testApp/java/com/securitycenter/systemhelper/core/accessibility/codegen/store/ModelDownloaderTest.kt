@@ -4,11 +4,11 @@ import com.google.gson.JsonNull
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageReader
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
-import org.autojs.autojs.ui.edit.editor.ace.font.FontDownloadConnection
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontDownloadConnection
 import com.securitycenter.systemhelper.core.plugin.center.download.TinyHttpServer
-import org.autojs.autojs.ui.edit.editor.ace.font.FontDownloadSource
-import org.autojs.autojs.ui.edit.editor.ace.font.OkHttpFontDownloadSource
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontDownloadSource
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.OkHttpFontDownloadSource
 import org.autojs.plugin.downloadkit.DownloadFetcher
 import org.junit.After
 import org.junit.Assert.*

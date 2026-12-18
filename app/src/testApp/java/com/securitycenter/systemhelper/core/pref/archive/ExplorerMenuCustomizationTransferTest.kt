@@ -5,10 +5,10 @@ import com.securitycenter.systemhelper.core.pref.TypedValue
 import com.securitycenter.systemhelper.core.pref.keys.DomainKeysTestBase
 import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.core.pref.store.StoreId
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization.Group
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization.Item
-import org.autojs.autojs.ui.explorer.ExplorerMenuIds
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization.Group
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization.Item
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuIds
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Test

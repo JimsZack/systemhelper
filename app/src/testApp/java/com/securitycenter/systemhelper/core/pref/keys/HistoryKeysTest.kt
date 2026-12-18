@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.pref.keys
 
-import org.autojs.autojs.ui.settings.RetentionLimitSettings
+import com.securitycenter.systemhelper.ui.settings.RetentionLimitSettings
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

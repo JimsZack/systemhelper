@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.engine
 
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.json.JSONArray
 import org.json.JSONObject

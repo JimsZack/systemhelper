@@ -7,7 +7,7 @@ import android.os.ParcelFileDescriptor
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.epub.EpubFixture
 import com.securitycenter.systemhelper.core.plugin.epub.EpubPluginHost
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
@@ -16,7 +16,7 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.script.StringScriptSource
-import org.autojs.autojs.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
 import org.autojs.plugin.epub.api.EpubCapabilityKeys
 import org.autojs.plugin.epub.api.EpubContract
 import org.json.JSONObject

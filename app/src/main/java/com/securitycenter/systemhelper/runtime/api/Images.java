@@ -16,7 +16,7 @@ import android.util.Log;
 import android.view.Gravity;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import org.autojs.autojs.AutoJs;
+import com.securitycenter.systemhelper.AutoJs;
 import com.securitycenter.systemhelper.annotation.ScriptInterface;
 import com.securitycenter.systemhelper.annotation.ScriptVariable;
 import com.securitycenter.systemhelper.concurrent.VolatileDispose;
@@ -41,7 +41,7 @@ import com.securitycenter.systemhelper.core.opencv.OpenCVHelper;
 import com.securitycenter.systemhelper.core.pref.Language;
 import com.securitycenter.systemhelper.core.pref.keys.RunningKeys;
 import com.securitycenter.systemhelper.core.ui.inflater.util.Drawables;
-import org.autojs.autojs.rhino.extension.AnyExtensions;
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import com.securitycenter.systemhelper.runtime.ScriptRuntime;
 import com.securitycenter.systemhelper.runtime.api.ImageFeatureMatching.FeatureMatchingDescriptor;
@@ -247,11 +247,11 @@ public class Images {
 
     /**
      * The Auto.js 4 signature of {@code com.stardust.autojs.runtime.api.Images.concat}, which resolves to this class
-     * through {@link org.autojs.autojs.rhino.StardustClassAliases} (roadmap P7.3): the runtime is taken from the
+     * through {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} (roadmap P7.3): the runtime is taken from the
      * first image and the Auto.js 4 directions {@link Gravity#LEFT} / {@link Gravity#RIGHT} are accepted as
      * {@link Gravity#START} / {@link Gravity#END}.
      * zh-CN: Auto.js 4 的 {@code com.stardust.autojs.runtime.api.Images.concat} 签名, 该类名经
-     * {@link org.autojs.autojs.rhino.StardustClassAliases} 解析到本类 (roadmap P7.3); 运行时取自第一张图片, Auto.js 4 的
+     * {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} 解析到本类 (roadmap P7.3); 运行时取自第一张图片, Auto.js 4 的
      * 方向 {@link Gravity#LEFT} / {@link Gravity#RIGHT} 按 {@link Gravity#START} / {@link Gravity#END} 处理.
      */
     public static ImageWrapper concat(ImageWrapper imgA, ImageWrapper imgB, int direction) {

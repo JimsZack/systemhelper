@@ -20,7 +20,7 @@ import com.securitycenter.systemhelper.engine.RuntimeWebFileAccess
 import com.securitycenter.systemhelper.engine.RuntimeWebLocalDownloads
 import com.securitycenter.systemhelper.engine.RuntimeWebMediaService
 import com.securitycenter.systemhelper.engine.ScriptEngineService
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
 
 /**
  * Sizes of the process-wide registries that script runtimes add to (docs/memory/ROADMAP.md T7 / P4.2, appendix B.1), for the memory

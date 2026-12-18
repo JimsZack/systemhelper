@@ -3,9 +3,9 @@ package com.securitycenter.systemhelper.core.accessibility.codegen.store
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelManifest
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelMetricSummary
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelMetrics
-import org.autojs.autojs.ui.edit.editor.ace.font.FontDownloadSource
-import org.autojs.autojs.ui.edit.editor.ace.font.FontSourceConnections
-import org.autojs.autojs.ui.edit.editor.ace.font.OkHttpFontDownloadSource
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontDownloadSource
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontSourceConnections
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.OkHttpFontDownloadSource
 import org.autojs.plugin.downloadkit.DownloadFailure
 import org.autojs.plugin.downloadkit.DownloadFailureKind
 import org.autojs.plugin.downloadkit.DownloadFetcher

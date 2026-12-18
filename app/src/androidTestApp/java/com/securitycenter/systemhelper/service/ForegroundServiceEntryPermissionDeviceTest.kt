@@ -23,7 +23,7 @@ import com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeHostExcep
 import com.securitycenter.systemhelper.engine.NodeAudioRecordingService
 import com.securitycenter.systemhelper.engine.RuntimeWebMediaService
 import com.securitycenter.systemhelper.external.foreground.PythonLongRunningForegroundService
-import org.autojs.autojs.inrt.SettingsActivity
+import com.securitycenter.systemhelper.inrt.SettingsActivity
 import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_CAMERA
 import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard.FOREGROUND_SERVICE_MEDIA_PROJECTION

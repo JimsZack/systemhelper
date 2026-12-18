@@ -2,13 +2,13 @@ package com.securitycenter.systemhelper.engine
 
 import android.content.Intent
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.ui.main.task.Task
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.main.task.Task
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

@@ -1,4 +1,4 @@
-package org.autojs.autojs.project
+package com.securitycenter.systemhelper.project
 
 import com.google.gson.Gson
 import com.google.gson.JsonParser

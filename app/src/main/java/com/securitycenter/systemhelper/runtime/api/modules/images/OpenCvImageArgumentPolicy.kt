@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.runtime.api.modules.images
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNumber
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsString
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNumber
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsString
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceNumber
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceString

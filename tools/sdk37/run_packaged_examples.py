@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from physical_device import Device, utc_now, write_json  # noqa: E402
 from run_gate import HOST, RUNNER_SUFFIX, a11y_services, describe_apk, find_aapt2, set_a11y_services  # noqa: E402
 
-PRODUCER_CLASS = "org.autojs.autojs.apkbuilder.template.Sdk37PackagedExamplesProducerDeviceTest"
+PRODUCER_CLASS = "com.securitycenter.systemhelper.apkbuilder.template.Sdk37PackagedExamplesProducerDeviceTest"
 PRODUCER_ARGUMENT = "autojs.sdk37.produceExamples"
 PLUGIN = "org.autojs.plugin.apkbuilder.template"
 PACKAGE_PREFIX = "com.securitycenter.systemhelper.sdk37"

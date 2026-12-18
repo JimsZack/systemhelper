@@ -2,13 +2,13 @@ package com.securitycenter.systemhelper.runtime.api.modules.ui
 
 import android.view.View
 import android.view.ViewGroup
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.ui.UiContentHost
 import com.securitycenter.systemhelper.core.ui.inflater.InflateContext
 import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAttributes
@@ -27,7 +27,7 @@ import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorNativeObj
 import com.securitycenter.systemhelper.runtime.api.modules.compose.ComposeNode
 import com.securitycenter.systemhelper.runtime.api.modules.compose.ComposeNodeNativeObject
 import com.securitycenter.systemhelper.runtime.api.modules.global.GlobalValues
-import org.autojs.autojs.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColor
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.util.ViewUtils

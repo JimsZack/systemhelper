@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.pinyin
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
 import org.autojs.plugin.pinyin.api.PinyinCustomDictionaryContract
 import org.json.JSONArray
 import org.json.JSONObject

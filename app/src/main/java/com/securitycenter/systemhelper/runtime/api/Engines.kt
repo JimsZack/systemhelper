@@ -1,13 +1,13 @@
 package com.securitycenter.systemhelper.runtime.api
 
 import androidx.annotation.VisibleForTesting
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.debug.DebugHooks
 import com.securitycenter.systemhelper.engine.JavaScriptEngine
 import com.securitycenter.systemhelper.engine.ScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.script.AutoFileSource
 import com.securitycenter.systemhelper.script.JavaScriptSource

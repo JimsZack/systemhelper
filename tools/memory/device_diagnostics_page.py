@@ -30,8 +30,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-memory-diag"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
-DEVELOPER_OPTIONS = "org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
-DIAGNOSTICS = "org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsActivity"
+DEVELOPER_OPTIONS = "com.securitycenter.systemhelper.ui.settings.DeveloperOptionsActivity"
+DIAGNOSTICS = "com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsActivity"
 WARNING_KEY = "key_$_memory_unreclaimed_warning"
 MARK = "AJ6DIAG"
 WARN_TAG = "MemoryDiagnostics"
@@ -112,7 +112,7 @@ def open_page(serial, activity, scroll, tag):
         "var shown = null;",
         "for (var i = 0; i < 40 && shown == null; i++) {",
         "    sleep(150);",
-        "    var a = org.autojs.autojs.AutoJs.getInstance().getAppUtils().getCurrentActivity();",
+        "    var a = com.securitycenter.systemhelper.AutoJs.getInstance().getAppUtils().getCurrentActivity();",
         f"    if (a != null && String(a.getClass().getName()) == '{activity}') shown = a;",
         "}",
         f"if (shown == null) {{ console.log('{MARK} {tag} not-shown'); exit(); }}",

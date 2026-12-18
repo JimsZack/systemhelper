@@ -19,7 +19,7 @@ import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.core.pref.store.SettingsStores
 import com.securitycenter.systemhelper.core.pref.store.StoreId
 import com.securitycenter.systemhelper.external.foreground.AppForegroundService
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.util.ForegroundServiceUtils
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig

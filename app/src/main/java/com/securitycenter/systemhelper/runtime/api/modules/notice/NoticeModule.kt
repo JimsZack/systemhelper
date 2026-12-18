@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.notice
 
 import androidx.core.app.NotificationCompat.Builder
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.Notice.Companion.Config
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs

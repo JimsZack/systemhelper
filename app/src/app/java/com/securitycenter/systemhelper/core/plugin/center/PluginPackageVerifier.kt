@@ -190,10 +190,10 @@ object PluginPackageVerifier {
 
     /**
      * Reads [file] as an archive. The signers come from `signingInfo` from API 28 on; when it is empty, `GET_SIGNATURES` is read
-     * once more ([archiveSignerSha256], Q65). The plugin checks, the companion packs and the app update ([AppUpdates][org.autojs.autojs.network.update.AppUpdates])
+     * once more ([archiveSignerSha256], Q65). The plugin checks, the companion packs and the app update ([AppUpdates][com.securitycenter.systemhelper.network.update.AppUpdates])
      * all read archives here.
      * zh-CN: 读取安装包 [file]. API 28 起签名者取自 `signingInfo`; 为空时再用 `GET_SIGNATURES` 读一次 ([archiveSignerSha256], Q65). 插件检查, 伴生包与应用更新
-     * ([AppUpdates][org.autojs.autojs.network.update.AppUpdates]) 都在这里读取安装包.
+     * ([AppUpdates][com.securitycenter.systemhelper.network.update.AppUpdates]) 都在这里读取安装包.
      */
     @Suppress("DEPRECATION")
     fun readArchive(context: Context, file: File): PluginArchiveFacts {

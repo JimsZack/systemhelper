@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.core.plugin.mail
 
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTaskManager
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTaskManager
 import org.autojs.plugin.mail.api.MailActions
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

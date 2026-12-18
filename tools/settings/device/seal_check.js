@@ -22,7 +22,7 @@ function check(name, ok, detail) {
 
 var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
-var exporter = Packages.org.autojs.autojs.ui.settings.transfer.SettingsExporter;
+var exporter = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsExporter;
 
 function readerOf(file, key) {
     var opener = new Packages.kotlin.jvm.functions.Function0({

@@ -216,14 +216,14 @@ threads.start(function () {
     // compilation"), refused with the error that names the file where it has not (docs/inrt-slim/ROADMAP.md P2.2).
     // zh-CN: runtime.loadJar 加载运行时才出现的含 class 文件的 jar: 应用带 D8 ("运行时 DEX 编译") 时加载成功, 不带时以给出该文件的错误拒绝.
     attempt('loadJarRuntime', function () {
-        var d8 = Packages.org.autojs.autojs.rhino.ClassFileDexer.isD8Available();
+        var d8 = Packages.com.securitycenter.systemhelper.rhino.ClassFileDexer.isD8Available();
         var jar = new java.io.File(context.getCacheDir(), 'inrt-slim-smoke-runtime.jar');
         files.copy(files.path('./inrt-slim-smoke-runtime.bin'), jar.getAbsolutePath());
         try {
             runtime.loadJar(jar.getAbsolutePath());
         } catch (e) {
             var cause = e.javaException && e.javaException.getCause();
-            var refused = cause instanceof Packages.org.autojs.autojs.rhino.RuntimeDexCompilationUnavailableException
+            var refused = cause instanceof Packages.com.securitycenter.systemhelper.rhino.RuntimeDexCompilationUnavailableException
                 && String(cause.getMessage()).indexOf(String(jar.getAbsolutePath())) >= 0;
             record('loadJarRuntime', !d8 && refused, 'D8 ' + (d8 ? 'present' : 'absent') + ', refused: ' + (cause ? cause.getMessage() : e));
             return;
@@ -241,7 +241,7 @@ threads.start(function () {
     // 在本地编译程序 jar, 与 P6.13 之前相同 (此后打包应用没有 DEX 编译插件客户端); 不带时以给出程序 jar 的错误拒绝 (docs/inrt-slim/ROADMAP.md P6.13).
     // classpath jar 只是编译期输入, 不会被加载, 所以程序类只用它被内联的常量 (jar-src/SmokeClasspathProgram.java).
     attempt('loadJarWithClasspath', function () {
-        var d8 = Packages.org.autojs.autojs.rhino.ClassFileDexer.isD8Available();
+        var d8 = Packages.com.securitycenter.systemhelper.rhino.ClassFileDexer.isD8Available();
         var base = new java.io.File(context.getCacheDir(), 'inrt-slim-smoke-cp-base.jar');
         var program = new java.io.File(context.getCacheDir(), 'inrt-slim-smoke-cp-program.jar');
         files.copy(files.path('./inrt-slim-smoke-cp-base.bin'), base.getAbsolutePath());
@@ -249,7 +249,7 @@ threads.start(function () {
         try {
             runtime.loadJarWithClasspath(program.getAbsolutePath(), base.getAbsolutePath());
         } catch (e) {
-            var refusal = causeOf(e, Packages.org.autojs.autojs.rhino.RuntimeDexCompilationUnavailableException);
+            var refusal = causeOf(e, Packages.com.securitycenter.systemhelper.rhino.RuntimeDexCompilationUnavailableException);
             var refused = refusal !== null && String(refusal.getMessage()).indexOf(String(program.getAbsolutePath())) >= 0;
             record('loadJarWithClasspath', !d8 && refused, 'D8 ' + (d8 ? 'present' : 'absent') + ', refused: ' + (refusal ? refusal.getMessage() : e));
             return;
@@ -484,14 +484,14 @@ threads.start(function () {
             member.setAccessible(true);
             return member;
         };
-        var windowsField = accessible(loader.loadClass('org.autojs.autojs.ui.enhancedfloaty.FloatyService').getDeclaredField('windows'));
-        var boundsClass = loader.loadClass('org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow');
-        var layoutClass = loader.loadClass('org.autojs.autojs.ui.floating.LayoutFloatyWindow');
+        var windowsField = accessible(loader.loadClass('com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService').getDeclaredField('windows'));
+        var boundsClass = loader.loadClass('com.securitycenter.systemhelper.ui.floating.layoutinspector.LayoutBoundsFloatyWindow');
+        var layoutClass = loader.loadClass('com.securitycenter.systemhelper.ui.floating.LayoutFloatyWindow');
         var actionsGetter = accessible(layoutClass.getDeclaredMethod('getPopMenuActions'));
         var menuGetter = accessible(layoutClass.getDeclaredMethod('getBubblePopMenu'));
         var contextField = accessible(layoutClass.getDeclaredField('context'));
-        var listField = accessible(loader.loadClass('org.autojs.autojs.ui.widget.BubblePopupMenu').getDeclaredField('mRecyclerView'));
-        var dataField = accessible(loader.loadClass('org.autojs.autojs.ui.widget.SimpleRecyclerViewAdapter').getDeclaredField('mDataList'));
+        var listField = accessible(loader.loadClass('com.securitycenter.systemhelper.ui.widget.BubblePopupMenu').getDeclaredField('mRecyclerView'));
+        var dataField = accessible(loader.loadClass('com.securitycenter.systemhelper.ui.widget.SimpleRecyclerViewAdapter').getDeclaredField('mDataList'));
         var findWindow = function () {
             var windows = windowsField.get(null);
             var iterator = windows == null ? null : windows.iterator();
@@ -635,7 +635,7 @@ threads.start(function () {
             }
             return false;
         }, 8000);
-        record('startActivitySettings', opened && top === 'org.autojs.autojs.inrt.SettingsActivity', 'top ' + top);
+        record('startActivitySettings', opened && top === 'com.securitycenter.systemhelper.inrt.SettingsActivity', 'top ' + top);
     });
 
     // Last: it leaves this activity. The driver checks the activity on top. zh-CN: 最后一项, 会离开本页面; 由驱动脚本核对顶层活动.

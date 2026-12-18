@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.exception
 
 import androidx.annotation.StringRes
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.script.JavaScriptSource
 import com.securitycenter.systemhelper.script.JvmFileSource
 import com.securitycenter.systemhelper.script.LuaScriptSource

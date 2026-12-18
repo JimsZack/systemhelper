@@ -1,4 +1,4 @@
-package org.autojs.autojs.project
+package com.securitycenter.systemhelper.project
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

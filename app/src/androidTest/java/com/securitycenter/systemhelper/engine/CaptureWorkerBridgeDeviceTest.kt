@@ -24,7 +24,7 @@ import android.view.Display
 import android.view.View
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants
 import com.securitycenter.systemhelper.execution.ExecutionConfig

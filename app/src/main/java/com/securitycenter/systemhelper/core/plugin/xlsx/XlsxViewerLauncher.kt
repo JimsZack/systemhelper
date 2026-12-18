@@ -6,7 +6,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import org.autojs.plugin.xlsx.api.XlsxActions
 import org.autojs.plugin.xlsx.api.XlsxErrorCodes
 

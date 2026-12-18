@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.flow
 
 import com.securitycenter.systemhelper.core.automator.flow.FlowError
 import com.securitycenter.systemhelper.core.automator.flow.FlowTaskStack
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsString
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsString
 import com.securitycenter.systemhelper.runtime.api.modules.util.Inspect.inspectRhino
 import com.securitycenter.systemhelper.runtime.api.modules.util.Util
 import org.mozilla.javascript.Context

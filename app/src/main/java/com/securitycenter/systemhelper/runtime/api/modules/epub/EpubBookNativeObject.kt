@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.epub
 
 import com.securitycenter.systemhelper.core.image.ImageWrapper
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsLengthInRange
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsLengthInRange
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.epub.EpubBookOperations
 import com.securitycenter.systemhelper.runtime.api.epub.EpubScriptArguments

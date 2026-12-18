@@ -6,7 +6,7 @@ import com.securitycenter.systemhelper.core.pref.SettingKind
 import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys.PaneStartDirectory
 import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
 import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
-import org.autojs.autojs.ui.widget.ColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.ColumnPolicy
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows

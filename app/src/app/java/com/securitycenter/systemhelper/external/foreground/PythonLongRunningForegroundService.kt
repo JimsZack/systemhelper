@@ -15,7 +15,7 @@ import android.os.Looper
 import android.util.Log
 import androidx.core.app.NotificationCompat
 import com.securitycenter.systemhelper.core.plugin.python.PythonLongRunningExecutionRegistry
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.R
 
 /** Host-owned foreground lifetime for an explicitly admitted long-running Python project. */

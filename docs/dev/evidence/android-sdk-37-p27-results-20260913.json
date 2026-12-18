@@ -64,11 +64,11 @@
       "success": true,
       "testCount": 5,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#taskerJsonAndShortcutExtrasSurviveRemoteUnparcelling",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#pluginInfoPreservesNullableArraysLongsAndNestedCapabilities",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#executionConfigPreservesItsExistingWireFieldsAndBoundary"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#taskerJsonAndShortcutExtrasSurviveRemoteUnparcelling",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#pluginInfoPreservesNullableArraysLongsAndNestedCapabilities",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#executionConfigPreservesItsExistingWireFieldsAndBoundary"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -96,8 +96,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.opencv.OpenCvPluginHostDeviceTest#installedOpenCvPluginLoadsAndRunsThroughHostJavaAbi"
       ],
       "effectivePolicies": {
@@ -132,8 +132,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.imagequant.ImageQuantPluginHostDeviceTest#installedPluginLoadsAndProducesIndexedPng"
       ],
       "effectivePolicies": {
@@ -168,9 +168,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#barcodeDecodesImagePfdAndReturnsStructuredResults"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#barcodeDecodesImagePfdAndReturnsStructuredResults"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -204,8 +204,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.engine.NodeHostPluginIntegrationInstrumentationTest#pluginExecutionRoundTripRuns"
       ],
       "effectivePolicies": {
@@ -240,8 +240,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions"
       ],
       "effectivePolicies": {
@@ -276,9 +276,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#quickJsExecutesSourcePfdAndReturnsConsoleCallback"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#quickJsExecutesSourcePfdAndReturnsConsoleCallback"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -312,9 +312,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#pythonExecutesThroughTheCurrentHostProtocolAndReturnsOutput"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#pythonExecutesThroughTheCurrentHostProtocolAndReturnsOutput"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -348,8 +348,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR2AndroidTest#productionHostUsesRemoteBinderOwnsPfdAndReopensAfterIdempotentClose"
       ],
       "effectivePolicies": {
@@ -384,8 +384,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.mcp.McpServerPluginRoundTripTest#openServerReachesRunningWithTheHostAttachedAndStopsCleanly"
       ],
       "effectivePolicies": {
@@ -420,9 +420,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#installedPluginMetadataIsReadThroughTheProductionRepository"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#installedPluginMetadataIsReadThroughTheProductionRepository"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -516,11 +516,11 @@
       "success": true,
       "testCount": 5,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#taskerJsonAndShortcutExtrasSurviveRemoteUnparcelling",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#pluginInfoPreservesNullableArraysLongsAndNestedCapabilities",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#executionConfigPreservesItsExistingWireFieldsAndBoundary"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#taskerJsonAndShortcutExtrasSurviveRemoteUnparcelling",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#pluginInfoPreservesNullableArraysLongsAndNestedCapabilities",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#executionConfigPreservesItsExistingWireFieldsAndBoundary"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -548,8 +548,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.opencv.OpenCvPluginHostDeviceTest#installedOpenCvPluginLoadsAndRunsThroughHostJavaAbi"
       ],
       "effectivePolicies": {
@@ -584,8 +584,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.imagequant.ImageQuantPluginHostDeviceTest#installedPluginLoadsAndProducesIndexedPng"
       ],
       "effectivePolicies": {
@@ -620,9 +620,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#barcodeDecodesImagePfdAndReturnsStructuredResults"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#barcodeDecodesImagePfdAndReturnsStructuredResults"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -656,8 +656,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.engine.NodeHostPluginIntegrationInstrumentationTest#pluginExecutionRoundTripRuns"
       ],
       "effectivePolicies": {
@@ -692,8 +692,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions"
       ],
       "effectivePolicies": {
@@ -728,9 +728,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#quickJsExecutesSourcePfdAndReturnsConsoleCallback"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#quickJsExecutesSourcePfdAndReturnsConsoleCallback"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -764,9 +764,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#pythonExecutesThroughTheCurrentHostProtocolAndReturnsOutput"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#pythonExecutesThroughTheCurrentHostProtocolAndReturnsOutput"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -800,8 +800,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR2AndroidTest#productionHostUsesRemoteBinderOwnsPfdAndReopensAfterIdempotentClose"
       ],
       "effectivePolicies": {
@@ -836,8 +836,8 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
         "com.securitycenter.systemhelper.core.plugin.mcp.McpServerPluginRoundTripTest#openServerReachesRunningWithTheHostAttachedAndStopsCleanly"
       ],
       "effectivePolicies": {
@@ -872,9 +872,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#installedPluginMetadataIsReadThroughTheProductionRepository"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#installedPluginMetadataIsReadThroughTheProductionRepository"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -968,11 +968,11 @@
       "success": true,
       "testCount": 5,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#taskerJsonAndShortcutExtrasSurviveRemoteUnparcelling",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#pluginInfoPreservesNullableArraysLongsAndNestedCapabilities",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#executionConfigPreservesItsExistingWireFieldsAndBoundary"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#taskerJsonAndShortcutExtrasSurviveRemoteUnparcelling",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#pluginInfoPreservesNullableArraysLongsAndNestedCapabilities",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#executionConfigPreservesItsExistingWireFieldsAndBoundary"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -1000,9 +1000,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#quickJsExecutesSourcePfdAndReturnsConsoleCallback"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#quickJsExecutesSourcePfdAndReturnsConsoleCallback"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {
@@ -1036,9 +1036,9 @@
       "success": true,
       "testCount": 3,
       "methods": [
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
-        "org.autojs.autojs.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
-        "org.autojs.autojs.compat.ParcelPluginRoundTripDeviceTest#pythonExecutesThroughTheCurrentHostProtocolAndReturnsOutput"
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheRemoteCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelCompatibilityDeviceTest#underReadingParcelableMatchesTheLocalCompatPolicy",
+        "com.securitycenter.systemhelper.compat.ParcelPluginRoundTripDeviceTest#pythonExecutesThroughTheCurrentHostProtocolAndReturnsOutput"
       ],
       "effectivePolicies": {
         "org.autojs.autojs6": {

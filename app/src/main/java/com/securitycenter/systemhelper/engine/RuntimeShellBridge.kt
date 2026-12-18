@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.engine
 
 import android.util.Base64
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.concurrentSnapshot
 import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.runtime.api.shell.ProcessTree

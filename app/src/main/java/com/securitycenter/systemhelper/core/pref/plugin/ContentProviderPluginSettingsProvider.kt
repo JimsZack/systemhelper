@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.pref.plugin
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.pref.PluginSettingsProvider
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract
 

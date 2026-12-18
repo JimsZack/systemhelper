@@ -8,8 +8,8 @@ import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.core.pref.keys.NamedStores
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.ui.settings.transfer.SettingsCategoryChoice
-import org.autojs.autojs.ui.settings.transfer.SettingsCategoryChoices
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsCategoryChoice
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsCategoryChoices
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

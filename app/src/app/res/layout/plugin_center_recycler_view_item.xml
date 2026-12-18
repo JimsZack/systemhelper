@@ -15,7 +15,7 @@
   窄于 260dp 时还隐藏主操作格与所有状态文字, 改为在标题末尾 "更多" 的上方以图标表示状态 (附录 A Q92, T49, T104). 没有按钮接收点按的位置都由
   整个单元格响应按压并打开详情; 文字列仍是无障碍焦点 (Q201, T102).
 -->
-<org.autojs.autojs.ui.widget.TopAlignedRowLayout
+<com.securitycenter.systemhelper.ui.widget.TopAlignedRowLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -248,7 +248,7 @@
                 android:layout_marginStart="4dp"
                 android:minHeight="@dimen/plugin_center_download_button_size">
 
-                <org.autojs.autojs.theme.widget.ThemeColorSwitch
+                <com.securitycenter.systemhelper.theme.widget.ThemeColorSwitch
                     android:id="@+id/sw"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
@@ -313,4 +313,4 @@
             android:inflatedId="@+id/download_status"
             android:layout="@layout/plugin_center_item_download_status" />
     </LinearLayout>
-</org.autojs.autojs.ui.widget.TopAlignedRowLayout>
+</com.securitycenter.systemhelper.ui.widget.TopAlignedRowLayout>

@@ -4,9 +4,9 @@ import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.eventloop.EventEmitter
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.speech.SpeechScriptArguments
 import com.securitycenter.systemhelper.runtime.api.speech.SpeechService

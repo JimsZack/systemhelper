@@ -9,7 +9,7 @@
 
 var app = context.getApplicationContext();
 var center = Packages.com.securitycenter.systemhelper.core.plugin.center;
-var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
+var transfer = Packages.com.securitycenter.systemhelper.ui.settings.transfer;
 var keys = Packages.com.securitycenter.systemhelper.core.pref.keys;
 var OUT_DIR = new java.io.File(app.getFilesDir(), 'companion-p6');
 OUT_DIR.mkdirs();

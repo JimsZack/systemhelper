@@ -40,10 +40,10 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.securitycenter.systemhelper.core.console.ConsoleImpl.LogEntry
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginConsoleLink
-import org.autojs.autojs.theme.ThemeColorHelper
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.ThemeColorMutable
-import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
+import com.securitycenter.systemhelper.theme.ThemeColorHelper
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorMutable
+import com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsEntry
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.DisplayUtils
 import com.securitycenter.systemhelper.util.ViewUtils

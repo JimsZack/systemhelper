@@ -28,7 +28,7 @@ from pathlib import Path
 HOST = "com.securitycenter.systemhelper"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.stove.agent"
 RUNNER = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
-HOME = f"{HOST}/org.autojs.autojs.ui.main.MainActivity"
+HOME = f"{HOST}/com.securitycenter.systemhelper.ui.main.MainActivity"
 PLUGIN_CENTER = "com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity"
 WORKBENCH = f"{PLUGIN}/.ui.LauncherActivity"
 FILES = f"/sdcard/Android/data/{HOST}/files"

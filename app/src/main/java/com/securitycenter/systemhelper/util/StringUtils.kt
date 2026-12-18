@@ -6,10 +6,10 @@ import android.text.TextUtils
 import androidx.annotation.StringRes
 import androidx.core.net.toUri
 import com.securitycenter.systemhelper.annotation.LocaleNonRelated
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.pref.Language
-import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetector
-import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetection
+import com.securitycenter.systemhelper.ui.edit.editor.encoding.EditorEncodingDetector
+import com.securitycenter.systemhelper.ui.edit.editor.encoding.EditorEncodingDetection
 import com.securitycenter.systemhelper.util.NumberUtils.roundToString
 import org.opencv.core.Point
 import java.io.File

@@ -6,7 +6,7 @@ import android.os.SystemClock
 import android.view.KeyEvent
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import org.junit.After
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue

@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.mediastudio
 
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import org.autojs.plugin.mediastudio.api.MediaStudioOps
 import org.mozilla.javascript.Function

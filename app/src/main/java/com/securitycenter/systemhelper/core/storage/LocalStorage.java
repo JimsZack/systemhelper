@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.storage;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.SharedPreferences;
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 import com.securitycenter.systemhelper.runtime.api.modules.storages.StorageNativeObject;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserFactory;

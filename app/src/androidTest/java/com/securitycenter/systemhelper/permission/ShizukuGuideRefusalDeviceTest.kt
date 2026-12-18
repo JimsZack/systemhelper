@@ -6,8 +6,8 @@ import android.os.Build
 import android.os.SystemClock
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.ui.accessibility.A11yRestrictedSettingsGuide
-import org.autojs.autojs.ui.accessibility.RestrictedSettingsProbeActivity
+import com.securitycenter.systemhelper.ui.accessibility.A11yRestrictedSettingsGuide
+import com.securitycenter.systemhelper.ui.accessibility.RestrictedSettingsProbeActivity
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

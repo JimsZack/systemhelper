@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.plugin.center
 import android.content.Context
 import com.securitycenter.systemhelper.core.pref.StateKey
 import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
-import org.autojs.autojs.ui.common.NotAskAgainDialog
+import com.securitycenter.systemhelper.ui.common.NotAskAgainDialog
 import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.util.DialogUtils.buildAndShowAdaptiveOrNull
 import com.securitycenter.systemhelper.R

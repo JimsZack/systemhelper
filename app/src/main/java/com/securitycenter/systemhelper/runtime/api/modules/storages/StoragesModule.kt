@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.storages
 
 import com.securitycenter.systemhelper.core.storage.LocalStorage
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptModule
 import org.mozilla.javascript.NativeArray

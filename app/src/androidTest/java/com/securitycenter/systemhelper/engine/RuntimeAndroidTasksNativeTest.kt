@@ -5,7 +5,7 @@ import android.content.Intent
 import android.widget.TextView
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants as Grants
-import org.autojs.autojs.timing.TimedTaskManager
+import com.securitycenter.systemhelper.timing.TimedTaskManager
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.*

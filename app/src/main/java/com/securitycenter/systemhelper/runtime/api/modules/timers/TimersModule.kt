@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.timers
 
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptGlobal

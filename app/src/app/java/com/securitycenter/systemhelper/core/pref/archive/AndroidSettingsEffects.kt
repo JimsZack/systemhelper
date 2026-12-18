@@ -11,11 +11,11 @@ import com.securitycenter.systemhelper.core.pref.archive.SettingsEffects.Entry
 import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
 import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.service.ForegroundService
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorCoordinator
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.ThemeColorSource
-import org.autojs.autojs.timing.TimedTaskScheduler
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorCoordinator
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorSource
+import com.securitycenter.systemhelper.timing.TimedTaskScheduler
 import com.securitycenter.systemhelper.util.LauncherIconComponents
 import com.securitycenter.systemhelper.util.LocaleUtils
 import com.securitycenter.systemhelper.util.ViewUtils

@@ -41,7 +41,7 @@ def main():
     receipt["rapidVersion"] = args.rapid_version
     try:
         producer = adb("shell", "am", "instrument", "-w", "-r", "-e", "class",
-                       "org.autojs.autojs.apkbuilder.template.NativePageAlignmentApkProducerDeviceTest",
+                       "com.securitycenter.systemhelper.apkbuilder.template.NativePageAlignmentApkProducerDeviceTest",
                        "-e", "autojs.nativeAlignment.produceApk", "true",
                        "-e", "autojs.nativeAlignment.includeOpenCv", str(not args.without_opencv_plugin).lower(),
                        "-e", "autojs.nativeAlignment.rapidVersion", args.rapid_version,

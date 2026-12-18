@@ -3,11 +3,11 @@ package com.securitycenter.systemhelper.runtime.api.modules.http
 import okhttp3.ResponseBody
 import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import com.securitycenter.systemhelper.pio.PFile
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
-import org.autojs.autojs.rhino.extension.AnyExtensions.toRuntimePath
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component1
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component2
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.toRuntimePath
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils

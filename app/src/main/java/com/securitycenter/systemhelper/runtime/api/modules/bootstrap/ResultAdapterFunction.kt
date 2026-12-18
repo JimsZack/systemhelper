@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.bootstrap
 
-import org.autojs.autojs.rhino.continuation.Continuation
+import com.securitycenter.systemhelper.rhino.continuation.Continuation
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.call
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.callMethod

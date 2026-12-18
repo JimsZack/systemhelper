@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.util
 
 import android.os.Build
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import java.util.zip.ZipFile
 
 /**

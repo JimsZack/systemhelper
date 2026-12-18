@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.script
 
 import com.securitycenter.systemhelper.core.plugin.python.PythonExecutionInputPolicy
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.autojs.plugin.python.runtime.api.PythonEntryMode
 import org.autojs.plugin.python.runtime.api.PythonExecutionMode
 import org.junit.Assert.assertArrayEquals

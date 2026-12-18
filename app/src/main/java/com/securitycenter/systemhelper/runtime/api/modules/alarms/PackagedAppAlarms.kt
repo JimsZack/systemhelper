@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.alarms
 
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailable
 import org.mozilla.javascript.Undefined

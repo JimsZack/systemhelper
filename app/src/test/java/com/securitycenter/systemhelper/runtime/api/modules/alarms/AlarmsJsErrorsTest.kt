@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.alarms
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.plugin.alarm.api.AlarmErrorCodes
 import org.junit.After

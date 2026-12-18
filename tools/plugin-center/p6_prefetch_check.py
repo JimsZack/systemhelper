@@ -55,7 +55,7 @@ PREFETCH_WORK = 'plugin_update_prefetch'
 
 # Runs BODY with ctx in the host and writes the value of `result` as JSON to %OUT%. zh-CN: 在宿主中以 ctx 运行 BODY, 把 result 的值以 JSON 写入 %OUT%.
 SCRIPT_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var result = {};
 try {
 %BODY%

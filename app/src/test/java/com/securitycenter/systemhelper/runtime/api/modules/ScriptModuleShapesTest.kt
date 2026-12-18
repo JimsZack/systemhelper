@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules
 
-import org.autojs.autojs.rhino.ProxyObject
+import com.securitycenter.systemhelper.rhino.ProxyObject
 import com.securitycenter.systemhelper.runtime.api.modules.differential.DifferentialRhino
 import com.securitycenter.systemhelper.runtime.api.modules.generated.TestScriptModules
 import com.securitycenter.systemhelper.runtime.api.modules.sample.AssignProbeModule

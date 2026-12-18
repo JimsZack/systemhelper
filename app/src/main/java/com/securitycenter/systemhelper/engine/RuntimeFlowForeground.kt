@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.engine
 
 import android.view.accessibility.AccessibilityWindowInfo
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.node.NodeLifecycle
 import com.securitycenter.systemhelper.core.accessibility.node.default
 import com.securitycenter.systemhelper.core.accessibility.node.release

@@ -42,7 +42,7 @@ JAVA_LIBRARIES = "io.github.supermonster003.autojs6.plugin.java.libraries"
 PINYIN4J = "io.github.supermonster003.autojs6.plugin.pinyin4j"
 APPS = {app: f"{HOST}.jp2{app}" for app in "abcd"}
 RUNNER = f"{TEST}/androidx.test.runner.AndroidJUnitRunner"
-PRODUCER = "org.autojs.autojs.apkbuilder.template.PackagedJavaPackagesProducerDeviceTest"
+PRODUCER = "com.securitycenter.systemhelper.apkbuilder.template.PackagedJavaPackagesProducerDeviceTest"
 OUTPUTS = f"/sdcard/Android/data/{HOST}/files"
 PRODUCER_RE = re.compile(r"JP2_PRODUCER app=(\w) bytes=(\d+) files=(\[.*?\]) payloads=(\[.*\])$")
 NOTICES_RE = re.compile(r"JP2_NOTICES app=(\w) notices=(\[.*\])$")

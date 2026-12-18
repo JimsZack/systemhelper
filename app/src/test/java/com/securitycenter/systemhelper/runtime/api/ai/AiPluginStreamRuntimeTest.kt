@@ -9,7 +9,7 @@ import com.securitycenter.systemhelper.core.plugin.ai.AiPluginUsage
 import com.securitycenter.systemhelper.core.plugin.ai.AiPluginMessage
 import com.securitycenter.systemhelper.core.plugin.ai.AiPluginMessageRole
 import com.securitycenter.systemhelper.core.plugin.ai.AiProviderComponent
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.ScriptBridges
 import com.securitycenter.systemhelper.runtime.api.modules.ai.AiAsyncDispatcher
 import com.securitycenter.systemhelper.runtime.api.modules.ai.AiStream

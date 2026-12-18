@@ -35,7 +35,7 @@ PERMISSION = "moe.shizuku.manager.permission.API_V23"
 STARTER = "/data/local/tmp/shizuku_starter"  # The binary tells its role from its name.
 ANSWERS = "/data/local/tmp/shizuku"  # The directory of shizuku.json; nothing else lies in it.
 ENTRIES = {
-    "explorer": "org.autojs.autojs.ui.explorer.ExplorerShizukuAccessDeviceTest#realDialogAllowedAfterTwoRefusals",
+    "explorer": "com.securitycenter.systemhelper.ui.explorer.ExplorerShizukuAccessDeviceTest#realDialogAllowedAfterTwoRefusals",
     "drawer": "org.autojs.autojs.permission.ShizukuEntriesDeviceTest#realDialogOfTheDrawerAllowedAfterTwoRefusals",
 }
 

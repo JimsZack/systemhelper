@@ -1,10 +1,10 @@
 package com.securitycenter.systemhelper.runtime.api.modules.threads
 
 import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component3
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component1
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component2
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component3
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED

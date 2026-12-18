@@ -524,7 +524,7 @@ class NodeMediaBridgeInstrumentationTest {
         val instrumentation = androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
         // Foreground media playback needs a visible activity (or another Android exemption); the host test brings one up.
         val activity = instrumentation.startActivitySync(
-            android.content.Intent(context, org.autojs.autojs.ui.log.LogActivity::class.java).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK),
+            android.content.Intent(context, com.securitycenter.systemhelper.ui.log.LogActivity::class.java).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK),
         )
         val workDir = File(context.cacheDir, "node-bridge-media-playback").apply {
             deleteRecursively()
@@ -684,7 +684,7 @@ class NodeMediaBridgeInstrumentationTest {
         NodePluginTestHarness.assumePluginRuntimeAvailable("Node media playback and media_store live bridge regression")
         val instrumentation = androidx.test.platform.app.InstrumentationRegistry.getInstrumentation()
         val activity = instrumentation.startActivitySync(
-            android.content.Intent(context, org.autojs.autojs.ui.log.LogActivity::class.java).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK),
+            android.content.Intent(context, com.securitycenter.systemhelper.ui.log.LogActivity::class.java).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK),
         )
         val workDir = File(context.cacheDir, "node-bridge-media-live").apply {
             deleteRecursively()

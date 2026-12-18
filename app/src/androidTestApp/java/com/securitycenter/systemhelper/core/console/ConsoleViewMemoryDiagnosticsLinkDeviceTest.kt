@@ -5,8 +5,8 @@ import android.text.style.ClickableSpan
 import android.view.ContextThemeWrapper
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsActivity
-import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
+import com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsActivity
+import com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsEntry
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

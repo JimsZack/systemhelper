@@ -38,8 +38,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.app.OnActivityResultDelegate
+import com.securitycenter.systemhelper.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.OnActivityResultDelegate
 import com.securitycenter.systemhelper.event.CoroutineSyncEventHost
 import com.securitycenter.systemhelper.event.CoroutineSyncEventHost.Companion.Event
 import com.securitycenter.systemhelper.event.EventResult
@@ -509,7 +509,7 @@ abstract class EventWebView @JvmOverloads constructor(
     }
 
     open fun onError(t: Throwable) {
-        org.autojs.autojs.AutoJs.instance.globalConsole.error(t)
+        com.securitycenter.systemhelper.AutoJs.instance.globalConsole.error(t)
         t.printStackTrace()
     }
 

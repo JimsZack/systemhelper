@@ -30,7 +30,7 @@ import com.securitycenter.systemhelper.core.plugin.center.PluginPackageVerifier
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginInstallCoordinator.RouteResult
 import com.securitycenter.systemhelper.core.plugin.installer.InstallerPluginHost
 import com.securitycenter.systemhelper.core.plugin.installer.PackageInstallRouter
-import org.autojs.autojs.ui.wizard.WizardUi
+import com.securitycenter.systemhelper.ui.wizard.WizardUi
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.ViewUtils

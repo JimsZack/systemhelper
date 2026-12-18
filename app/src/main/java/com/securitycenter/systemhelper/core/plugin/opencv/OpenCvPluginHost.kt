@@ -11,7 +11,7 @@ import android.system.Os
 import android.util.Log
 import androidx.annotation.StringRes
 import androidx.core.content.pm.PackageInfoCompat
-import org.autojs.autojs.AbstractAutoJs
+import com.securitycenter.systemhelper.AbstractAutoJs
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuide
 import com.securitycenter.systemhelper.core.plugin.nativealign.NativeLibraryAlignment
 import com.securitycenter.systemhelper.core.plugin.nativealign.NativePageAlignmentException

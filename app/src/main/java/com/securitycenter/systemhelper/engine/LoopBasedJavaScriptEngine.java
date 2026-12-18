@@ -5,7 +5,7 @@ import android.content.Context;
 import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
-import org.autojs.autojs.AbstractAutoJs;
+import com.securitycenter.systemhelper.AbstractAutoJs;
 import com.securitycenter.systemhelper.core.looper.LooperHelper;
 import com.securitycenter.systemhelper.core.looper.TimerThread;
 import com.securitycenter.systemhelper.core.plugin.javapackage.PluginJavaPackageMessages;

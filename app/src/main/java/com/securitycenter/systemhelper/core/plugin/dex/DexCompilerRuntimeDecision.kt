@@ -46,7 +46,7 @@ internal interface DexCompilerRuntimeAndroidTestProbe {
      * Debug-only fault seam at the exact production raw-JAR routing boundary.
      *
      * Returning null leaves the production coordinator untouched. A non-null decision is owned by
-     * the normal [org.autojs.autojs.rhino.AndroidClassLoader] decision/cleanup path.
+     * the normal [com.securitycenter.systemhelper.rhino.AndroidClassLoader] decision/cleanup path.
      */
     fun overrideCompileDecision(jar: File): DexCompilerRuntimeDecision? = null
 

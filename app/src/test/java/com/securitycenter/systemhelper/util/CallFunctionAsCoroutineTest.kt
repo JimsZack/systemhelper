@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.util
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -24,7 +24,7 @@ import org.mozilla.javascript.VarScope
  * top of a coroutine ([RhinoUtils.callFunctionAsCoroutine], [ContinuationTopCall]), so `await()` in it suspends instead of
  * failing with "Cannot capture continuation from JavaScript code not called directly by executeScriptWithContinuations"
  * (the back_pressed listener of the sample "协程/UI模式中使用协程"). Real Rhino continuations, resumed as
- * `org.autojs.autojs.rhino.continuation.Continuation.resumeWith` does.
+ * `com.securitycenter.systemhelper.rhino.continuation.Continuation.resumeWith` does.
  */
 class CallFunctionAsCoroutineTest {
 

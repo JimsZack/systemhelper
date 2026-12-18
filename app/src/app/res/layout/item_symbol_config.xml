@@ -9,7 +9,7 @@
     android:paddingStart="10dp"
     android:paddingEnd="4dp">
 
-    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
         android:id="@+id/cbEnabled"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

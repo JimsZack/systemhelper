@@ -36,11 +36,11 @@ import com.securitycenter.systemhelper.core.companion.unattended.CompanionUnatte
 import com.securitycenter.systemhelper.core.companion.unattended.CompanionUnattendedTasks.Record
 import com.securitycenter.systemhelper.core.pref.archive.SettingsPassword
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.ui.companion.apply.CompanionApplyFacts
-import org.autojs.autojs.ui.companion.export.CompanionExportSources
-import org.autojs.autojs.ui.settings.transfer.SettingsImporter
-import org.autojs.autojs.ui.settings.transfer.SettingsPasswords
-import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
+import com.securitycenter.systemhelper.ui.companion.apply.CompanionApplyFacts
+import com.securitycenter.systemhelper.ui.companion.export.CompanionExportSources
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsImporter
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsPasswords
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsWizardState
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig
 import java.io.File

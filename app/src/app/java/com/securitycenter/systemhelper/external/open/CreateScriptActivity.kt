@@ -15,8 +15,8 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.ui.edit.EditActivity
+import com.securitycenter.systemhelper.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.edit.EditActivity
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6CreateScriptContract

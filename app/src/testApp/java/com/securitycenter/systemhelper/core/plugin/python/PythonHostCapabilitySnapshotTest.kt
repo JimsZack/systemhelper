@@ -1,4 +1,4 @@
-package org.autojs.autojs.python.preview
+package com.securitycenter.systemhelper.python.preview
 
 import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.core.plugin.python.PythonHostCapabilitySnapshot

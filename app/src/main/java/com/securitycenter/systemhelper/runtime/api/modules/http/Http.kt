@@ -2,7 +2,7 @@
 
 package com.securitycenter.systemhelper.runtime.api.modules.http
 
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import okhttp3.Call
 import okhttp3.Callback
 import okhttp3.FormBody
@@ -14,15 +14,15 @@ import okio.Buffer
 import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.http.MutableOkHttp
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsFunction
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component3
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component4
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsFunction
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component1
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component2
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component3
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component4
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.runtime.api.modules.continuation.Continuation

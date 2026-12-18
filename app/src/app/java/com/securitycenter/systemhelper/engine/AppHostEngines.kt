@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.engine
 
 import android.content.Context
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.GlobalConsole
 import com.securitycenter.systemhelper.core.plugin.jvm.JvmSourceExplicitRunner
 import com.securitycenter.systemhelper.core.plugin.jvm.RemoteJvmSourceHost
@@ -22,8 +22,8 @@ import com.securitycenter.systemhelper.script.LuaScriptSource
 import com.securitycenter.systemhelper.script.PythonRuntimeChannelPolicy
 import com.securitycenter.systemhelper.script.PythonScriptSource
 import com.securitycenter.systemhelper.script.ScriptSource
-import org.autojs.autojs.ui.jvm.JvmSourcePluginUi
-import org.autojs.autojs.ui.python.PythonRuntimePluginUi
+import com.securitycenter.systemhelper.ui.jvm.JvmSourcePluginUi
+import com.securitycenter.systemhelper.ui.python.PythonRuntimePluginUi
 import com.securitycenter.systemhelper.BuildConfig
 
 /**

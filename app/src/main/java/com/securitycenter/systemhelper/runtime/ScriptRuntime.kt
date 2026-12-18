@@ -7,7 +7,7 @@ import android.util.Log
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.annotation.ScriptInterface
 import com.securitycenter.systemhelper.annotation.ScriptVariable
 import com.securitycenter.systemhelper.concurrent.VolatileDispose
@@ -26,11 +26,11 @@ import com.securitycenter.systemhelper.engine.compile.CompileSupport
 import com.securitycenter.systemhelper.lang.ThreadCompat
 import com.securitycenter.systemhelper.pio.PFiles
 import com.securitycenter.systemhelper.pio.UncheckedIOException
-import org.autojs.autojs.rhino.AndroidClassLoader
-import org.autojs.autojs.rhino.ProxyObject
-import org.autojs.autojs.rhino.ScriptEventLoop
-import org.autojs.autojs.rhino.TopLevelScope
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.AndroidClassLoader
+import com.securitycenter.systemhelper.rhino.ProxyObject
+import com.securitycenter.systemhelper.rhino.ScriptEventLoop
+import com.securitycenter.systemhelper.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.api.AbstractShell
 import com.securitycenter.systemhelper.runtime.api.AppUtils
 import com.securitycenter.systemhelper.runtime.api.ProcessShell
@@ -79,7 +79,7 @@ import kotlin.coroutines.cancellation.CancellationException
 import com.securitycenter.systemhelper.core.accessibility.UiSelector as CoreUiSelector
 import com.securitycenter.systemhelper.core.image.Colors as CoreColors
 import com.securitycenter.systemhelper.core.permission.Permissions as CorePermissions
-import org.autojs.autojs.rhino.continuation.Continuation as RhinoContinuation
+import com.securitycenter.systemhelper.rhino.continuation.Continuation as RhinoContinuation
 import com.securitycenter.systemhelper.runtime.api.Barcode as ApiBarcode
 import com.securitycenter.systemhelper.runtime.api.Device as ApiDevice
 import com.securitycenter.systemhelper.runtime.api.Dialogs as ApiDialogs

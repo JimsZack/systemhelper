@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.debugging
 
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.debug.DebugCore
 import com.securitycenter.systemhelper.core.debug.DebugEvent
 import com.securitycenter.systemhelper.core.debug.DebugFrontend
@@ -8,7 +8,7 @@ import com.securitycenter.systemhelper.core.debug.DebugTarget
 import com.securitycenter.systemhelper.core.debug.StopReason
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.script.StringScriptSource
-import org.autojs.autojs.ui.edit.debug.EditorDebugger
+import com.securitycenter.systemhelper.ui.edit.debug.EditorDebugger
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull

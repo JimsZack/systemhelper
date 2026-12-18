@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.compose
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.modules.colors.Colors
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.ComposeUiContractException

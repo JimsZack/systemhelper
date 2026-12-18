@@ -6,7 +6,7 @@ import com.securitycenter.systemhelper.core.debug.ScriptDebugRequest
 import com.securitycenter.systemhelper.core.ui.UiContentHost
 import com.securitycenter.systemhelper.engine.NodeDebugLaunch
 import com.securitycenter.systemhelper.project.ScriptConfig
-import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toHashCode
 
 /**
  * Created by Stardust on Feb 1, 2017.

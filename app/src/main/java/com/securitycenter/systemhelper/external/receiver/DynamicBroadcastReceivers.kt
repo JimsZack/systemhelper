@@ -13,7 +13,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
 import com.securitycenter.systemhelper.ipc.InAppEventBus
-import org.autojs.autojs.timing.TimedTaskManager
+import com.securitycenter.systemhelper.timing.TimedTaskManager
 import org.autojs.plugin.mail.api.MailActions
 
 /** Registrations follow current database rows, including local/type/category distinctions. */
@@ -28,7 +28,7 @@ class DynamicBroadcastReceivers(private val context:Context) {
             registerReceiver(packageReceiver,IntentFilter().apply { StaticBroadcastReceiver.PACKAGE_ACTIONS.forEach(::addAction);addDataScheme("package") })
         }
     }
-    fun registerIntent(task:org.autojs.autojs.timing.IntentTask) { refresh(task.action) }
+    fun registerIntent(task:com.securitycenter.systemhelper.timing.IntentTask) { refresh(task.action) }
     @Synchronized fun register(actions:MutableList<String>,local:Boolean) { actions.distinct().forEach { rebuild(it,local) } }
     @Synchronized fun refresh(action:String?) {
         if(action==null)return

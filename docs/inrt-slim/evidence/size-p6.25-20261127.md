@@ -160,12 +160,12 @@ resources.arsc 2,522,488 字节 (不压缩存储, zip 内 2,522,488 字节), 全
 | androidx.appcompat | 4,545 | 0.39 |
 | androidx.collection | 3,335 | 0.36 |
 | androidx.constraintlayout.core | 2,787 | 0.36 |
-| org.autojs.autojs.ui | 3,781 | 0.34 |
+| com.securitycenter.systemhelper.ui | 3,781 | 0.34 |
 | j$ | 3,321 | 0.32 |
 | org.joda | 4,501 | 0.32 |
 | org.joda.time | 4,501 | 0.32 |
 | org.opencv | 6,649 | 0.31 |
-| org.autojs.autojs.theme | 3,097 | 0.31 |
+| com.securitycenter.systemhelper.theme | 3,097 | 0.31 |
 | com.bumptech | 3,672 | 0.30 |
 | com.bumptech.glide | 3,672 | 0.30 |
 | okhttp3 | 2,759 | 0.27 |
@@ -214,11 +214,11 @@ resources.arsc 2,522,488 字节 (不压缩存储, zip 内 2,522,488 字节), 全
 | android | 102 | 0.09 |
 | org.eclipse.paho.client | 1,084 | 0.09 |
 | org.autojs.autojs.pluginclient | 971 | 0.09 |
-| org.autojs.autojs.storage | 888 | 0.09 |
+| com.securitycenter.systemhelper.storage | 888 | 0.09 |
 | kotlinx.coroutines.channels | 900 | 0.09 |
 | kotlin.collections.unsigned | 827 | 0.09 |
 | androidx.lifecycle | 914 | 0.08 |
-| org.autojs.autojs.rhino | 741 | 0.08 |
+| com.securitycenter.systemhelper.rhino | 741 | 0.08 |
 | androidx.transition | 971 | 0.08 |
 | com.afollestad | 814 | 0.08 |
 | com.afollestad.materialdialogs | 814 | 0.08 |
@@ -255,7 +255,7 @@ resources.arsc 2,522,488 字节 (不压缩存储, zip 内 2,522,488 字节), 全
 | androidx.core.graphics | 647 | 0.06 |
 | androidx.core.content | 643 | 0.06 |
 | org.joda.time.format | 700 | 0.06 |
-| org.autojs.autojs.app | 680 | 0.06 |
+| com.securitycenter.systemhelper.app | 680 | 0.06 |
 | org.joda.time.chrono | 766 | 0.06 |
 | com.android.tools.r8 | 1 | 0.00 |
 | org.jline | 0 | 0.00 |

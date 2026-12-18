@@ -6,9 +6,9 @@ import android.net.Uri
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.external.receiver.DynamicBroadcastReceivers
 import com.securitycenter.systemhelper.ipc.InAppEventBus
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTask
-import org.autojs.autojs.timing.TimedTaskManager
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTask
+import com.securitycenter.systemhelper.timing.TimedTaskManager
 import org.joda.time.LocalDate
 import org.joda.time.LocalDateTime
 import org.joda.time.LocalTime

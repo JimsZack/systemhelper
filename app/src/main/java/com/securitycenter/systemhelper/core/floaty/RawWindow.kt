@@ -10,9 +10,9 @@ import android.view.WindowManager.LayoutParams
 import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import com.securitycenter.systemhelper.core.ui.inflater.Exceptions
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
-import org.autojs.autojs.ui.enhancedfloaty.util.WindowTypeCompat
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyWindow
+import com.securitycenter.systemhelper.ui.enhancedfloaty.util.WindowTypeCompat
 import com.securitycenter.systemhelper.R
 
 /**

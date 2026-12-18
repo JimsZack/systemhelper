@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.camera
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.camera.CameraError
 import com.securitycenter.systemhelper.core.plugin.camera.CameraErrorMapper
 import com.securitycenter.systemhelper.core.plugin.camera.CameraPluginException

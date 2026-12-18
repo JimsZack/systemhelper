@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.script;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.rhino.TokenStream;
+import com.securitycenter.systemhelper.rhino.TokenStream;
 import com.securitycenter.systemhelper.tool.MapBuilder;
 import com.securitycenter.systemhelper.util.FileUtils;
 import org.mozilla.javascript.Token;

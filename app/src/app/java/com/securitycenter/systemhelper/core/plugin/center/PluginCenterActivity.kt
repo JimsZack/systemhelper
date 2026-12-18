@@ -16,12 +16,12 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentManager
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
-import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.ui.widget.SearchViewItem
+import com.securitycenter.systemhelper.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.widget.SearchViewItem
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.ViewUtils.onceGlobalLayout
 import com.securitycenter.systemhelper.core.plugin.guide.UpgradeGuideDocs
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
 import com.securitycenter.systemhelper.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
 import com.securitycenter.systemhelper.util.ViewUtils.setTitlesTextColorByThemeColorLuminance
@@ -65,7 +65,7 @@ class PluginCenterActivity : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        org.autojs.autojs.ui.settings.ThreeStoveAgentGuide(this)
+        com.securitycenter.systemhelper.ui.settings.ThreeStoveAgentGuide(this)
 
         variantDisplayMode = intent.getStringExtra(EXTRA_VARIANT_DISPLAY_MODE)
             ?.runCatching { PluginVariantDisplayMode.valueOf(this) }

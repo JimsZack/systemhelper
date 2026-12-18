@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.permission
 
 import android.content.Context
-import org.autojs.autojs.ui.main.drawer.CommandBasedPermissionItemHelper
-import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
+import com.securitycenter.systemhelper.ui.main.drawer.CommandBasedPermissionItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.IPermissionItem.Companion.ACTION
 import com.securitycenter.systemhelper.util.SettingsUtils
 
 class WriteSecureSettingsPermission(override val context: Context) : CommandBasedPermissionItemHelper {

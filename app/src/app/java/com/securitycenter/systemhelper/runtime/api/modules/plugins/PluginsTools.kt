@@ -19,9 +19,9 @@ import com.securitycenter.systemhelper.engine.NodeBridgeRequest
 import com.securitycenter.systemhelper.engine.NodeBridgeResponse
 import com.securitycenter.systemhelper.engine.NodeBridgeScreenCapture
 import com.securitycenter.systemhelper.engine.PluginToolPaths
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher

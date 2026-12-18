@@ -4,7 +4,7 @@ import com.securitycenter.systemhelper.core.plugin.speech.SpeechError
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechErrorMapper
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechEvent
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.ScriptBridges
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher
 import com.securitycenter.systemhelper.util.RhinoUtils

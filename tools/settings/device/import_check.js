@@ -49,7 +49,7 @@ var archive = pref.archive;
 var keys = pref.keys;
 var Category = pref.SettingCategory;
 var stores = pref.store.SettingsStores.INSTANCE;
-var exporter = Packages.org.autojs.autojs.ui.settings.transfer.SettingsExporter;
+var exporter = Packages.com.securitycenter.systemhelper.ui.settings.transfer.SettingsExporter;
 var File = java.io.File;
 
 var PRIVATE = new File(context.getFilesDir(), 'aj6-import-check');
@@ -185,7 +185,7 @@ function setValues(values, language, icon, apply) {
         if (apply) entries.push('LAUNCHER_ICON');
     }
     onMain(function () {
-        Packages.org.autojs.autojs.theme.ThemeColorCoordinator.INSTANCE.apply(values.theme, Packages.org.autojs.autojs.theme.ThemeColorSource.RESTORE);
+        Packages.com.securitycenter.systemhelper.theme.ThemeColorCoordinator.INSTANCE.apply(values.theme, Packages.com.securitycenter.systemhelper.theme.ThemeColorSource.RESTORE);
     });
     runEntries(entries);
 }
@@ -338,7 +338,7 @@ function verify() {
     check('night-stored', night !== null && bool(night) === expect.night, String(night));
     check('size-stored', size !== null && (size | 0) === expect.size, String(size));
     check('sort-stored', sort !== null && (sort | 0) === expect.sort, String(sort));
-    var applied = Packages.org.autojs.autojs.theme.ThemeColorManager.INSTANCE.getColorPrimary() | 0;
+    var applied = Packages.com.securitycenter.systemhelper.theme.ThemeColorManager.INSTANCE.getColorPrimary() | 0;
     check('theme-applied', applied === expect.theme, '#' + (applied >>> 0).toString(16));
     var mode = Packages.androidx.appcompat.app.AppCompatDelegate.getDefaultNightMode();
     var wanted = expect.night ? Packages.androidx.appcompat.app.AppCompatDelegate.MODE_NIGHT_YES : Packages.androidx.appcompat.app.AppCompatDelegate.MODE_NIGHT_NO;
@@ -379,7 +379,7 @@ function plugins() {
     var store = stores.get(keys.NamedStores.PLUGIN_CENTER_ENABLE_STATE);
     check('missing-package', !store.contains(enabled.getPrefix() + MISSING_PACKAGE), 'not written');
     // What the result page counts: every entry of b.zip whose package is not installed here, the test package included.
-    var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
+    var transfer = Packages.com.securitycenter.systemhelper.ui.settings.transfer;
     var reader = readerOf(new File(new File(AJ6_OUT), 'b.zip'));
     var inspection = transfer.SettingsImporter.inspect(reader, 'b.zip', context.getPackageName());
     var plan = transfer.SettingsImporter.plan(reader, inspection, list(['plugin_enable_state']), transfer.SettingsImporter.environment(context));
@@ -417,7 +417,7 @@ function reset() {
 function deployPrepare() {
     var state = readState();
     var directory = 'aj6-deploy-check-' + java.lang.System.currentTimeMillis();
-    var fonts = Packages.org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager.get(context);
+    var fonts = Packages.com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontManager.get(context);
     var installer = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidEditorFontInstaller(context);
     var catalog = fonts.catalog();
     var font = null;
@@ -595,7 +595,7 @@ function testShortcuts() {
 
 // The test color libraries ({id, name}), found by their names; read from the database, the repository only suspends.
 function testLibraries() {
-    var db = Packages.org.autojs.autojs.theme.app.ColorHistoryDatabase.Companion.getInstance(context).getOpenHelper().getReadableDatabase();
+    var db = Packages.com.securitycenter.systemhelper.theme.app.ColorHistoryDatabase.Companion.getInstance(context).getOpenHelper().getReadableDatabase();
     var cursor = db.query("SELECT id, name FROM color_library WHERE name LIKE '" + TEST_PREFIX + "%'");
     var found = [];
     try {
@@ -630,7 +630,7 @@ function dataPrepare() {
         return new Entry(TEST_PREFIX + '-shortcut-' + (i + 1), label, label, spec[0], null, null, null, spec[1], SAVED, false, null, false);
     });
     var shortcuts = DATA.SettingsDataImport['import'](context, DATA.ShortcutDataCodec.encode(new shortcut.ShortcutBackupState(list(entries), null, null, null)), null);
-    var json = Packages.org.autojs.autojs.theme.library.ColorLibraryJson;
+    var json = Packages.com.securitycenter.systemhelper.theme.library.ColorLibraryJson;
     var libraries = [1, 2].map(function (n) {
         var colors = list([new json.Color(0xFFE91E63 | 0, 'aj6 pink ' + n, 0, 0), new json.Color(0xFF4CAF50 | 0, 'aj6 green ' + n, 0, 0)]);
         return new json.PlainLibrary(TEST_PREFIX + '-' + n, colors);
@@ -783,7 +783,7 @@ function restore() {
         var made = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidDeployments(context).directory(state.deployDirectory);
         if (made.isDirectory()) deleteDirectory(made);
     }
-    if (state.deployFont) Packages.org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager.get(context).delete(state.deployFont);
+    if (state.deployFont) Packages.com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontManager.get(context).delete(state.deployFont);
     // The test shortcuts and color libraries (P10.2), and the welcome state (P11.1).
     var data = removeTestData();
     if ('welcomeBefore' in state) {

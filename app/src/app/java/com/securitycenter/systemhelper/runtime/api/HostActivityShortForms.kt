@@ -2,12 +2,12 @@ package com.securitycenter.systemhelper.runtime.api
 
 import android.app.Activity
 import com.securitycenter.systemhelper.runtime.api.AppUtils.Companion.ActivityShortForm
-import org.autojs.autojs.ui.doc.DocumentationActivity
-import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.ui.project.BuildActivity
-import org.autojs.autojs.ui.settings.AboutActivity
-import org.autojs.autojs.ui.settings.PreferencesActivity
+import com.securitycenter.systemhelper.ui.doc.DocumentationActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.project.BuildActivity
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.settings.PreferencesActivity
 
 /**
  * The host pages of the activity short forms (docs/inrt-slim/ROADMAP.md D6, S2), registered by the app flavor in place of

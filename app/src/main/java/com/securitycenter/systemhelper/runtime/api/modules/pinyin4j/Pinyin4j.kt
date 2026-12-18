@@ -3,11 +3,11 @@ package com.securitycenter.systemhelper.runtime.api.modules.pinyin4j
 import android.os.Bundle
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.text.Pinyin4jPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.NativeArray

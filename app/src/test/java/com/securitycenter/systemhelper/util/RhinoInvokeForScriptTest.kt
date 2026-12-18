@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.util
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import org.junit.After
 import org.junit.Assert.assertEquals

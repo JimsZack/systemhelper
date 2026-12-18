@@ -12,10 +12,10 @@ import androidx.test.filters.SdkSuppress
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
-import org.autojs.autojs.ui.edit.EditActivity
-import org.autojs.autojs.ui.edit.EditorView
-import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.edit.EditActivity
+import com.securitycenter.systemhelper.ui.edit.EditorView
+import com.securitycenter.systemhelper.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.After

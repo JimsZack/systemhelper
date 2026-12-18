@@ -44,9 +44,9 @@ public class VolatileBox<T> {
 
     /**
      * Sets the value and notifies (see the class comment), as {@code com.stardust.concurrent.VolatileBox.setAndNotify} of
-     * Auto.js 4; that class name resolves to this class through {@link org.autojs.autojs.rhino.StardustClassAliases}.
+     * Auto.js 4; that class name resolves to this class through {@link com.securitycenter.systemhelper.rhino.StardustClassAliases}.
      * zh-CN: 设置值并发出通知 (见类注释), 对应 Auto.js 4 的 {@code com.stardust.concurrent.VolatileBox.setAndNotify};
-     * 该类名经 {@link org.autojs.autojs.rhino.StardustClassAliases} 解析到本类.
+     * 该类名经 {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} 解析到本类.
      */
     public void setAndNotify(T value) {
         synchronized (this) {

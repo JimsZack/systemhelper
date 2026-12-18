@@ -9,10 +9,10 @@ import com.securitycenter.systemhelper.core.automator.flow.Stability
 import com.securitycenter.systemhelper.core.automator.flow.StabilityCompare
 import com.securitycenter.systemhelper.core.automator.query.PollPolicy
 import com.securitycenter.systemhelper.core.automator.toolkit.Humanize
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsArray
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsArray
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.api.modules.global.Global
 import com.securitycenter.systemhelper.runtime.api.modules.toolkit.ToolkitArguments
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException

@@ -84,7 +84,7 @@ import com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost
 import com.securitycenter.systemhelper.core.pref.SettingsJson
 import com.securitycenter.systemhelper.core.pref.optString
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.inrt.InrtToastVisibilityGuard
+import com.securitycenter.systemhelper.inrt.InrtToastVisibilityGuard
 import com.securitycenter.systemhelper.runtime.api.OcrResultExtras
 import com.securitycenter.systemhelper.runtime.api.ScriptToast
 import com.securitycenter.systemhelper.runtime.api.modules.ocr.OcrCallOptions
@@ -624,7 +624,7 @@ data class NodeBridgeEngineInfo(
         put("versionCode", versionCode)
         // Rhino autojs.versionDate / autojs.name as synchronous values of the JS runtimes (api-coverage P3.1b).
         put("versionDate", com.securitycenter.systemhelper.BuildConfig.VERSION_DATE)
-        put("appName", runCatching { org.autojs.autojs.app.GlobalAppContext.get().getString(com.securitycenter.systemhelper.R.string.app_name) }.getOrDefault("SystemHelper"))
+        put("appName", runCatching { com.securitycenter.systemhelper.app.GlobalAppContext.get().getString(com.securitycenter.systemhelper.R.string.app_name) }.getOrDefault("SystemHelper"))
         put("startedAt", startedAt)
     }
 
@@ -1238,7 +1238,7 @@ class AndroidNodeBridgeCapabilityProvider(
     }
     private val consoleBridgeHolder = lazy {
         NodeBridgeConsoleBridge(controls = if (modelFacingPluginSession) null else RuntimeConsoleBridge(
-            consoleProvider = { executionConsole ?: org.autojs.autojs.AutoJs.instance.globalConsole },
+            consoleProvider = { executionConsole ?: com.securitycenter.systemhelper.AutoJs.instance.globalConsole },
             workingDirectory = engineInfo.cwd,
         ))
     }
@@ -2721,7 +2721,7 @@ class AndroidNodeBridgeCapabilityProvider(
     private fun onScreenCaptureNotice(message: String) {
         if (modelFacingPluginSession) return
         try {
-            (executionConsole ?: org.autojs.autojs.AutoJs.instance.globalConsole).warn(message)
+            (executionConsole ?: com.securitycenter.systemhelper.AutoJs.instance.globalConsole).warn(message)
         } catch (t: Throwable) {
             Log.w("NodeScreenCapture", "Failed to print a screen capture notice", t)
         }
@@ -5784,7 +5784,7 @@ class AndroidNodeBridgeCapabilityProvider(
                     if (args.length() > 1) {
                         NodeBridgeFileScope.normalizeRelative(request.firstStringArg())
                         val (line, column) = NodeBridgeDeviceActions.editorPosition(args.getJSONObject(1))
-                        org.autojs.autojs.HostUi.delegate.editFileAt(appContext, file.name, file.absolutePath, line - 1, column - 1, true)
+                        com.securitycenter.systemhelper.HostUi.delegate.editFileAt(appContext, file.name, file.absolutePath, line - 1, column - 1, true)
                     } else IntentUtils.editFile(
                         context = appContext,
                         path = file.absolutePath,

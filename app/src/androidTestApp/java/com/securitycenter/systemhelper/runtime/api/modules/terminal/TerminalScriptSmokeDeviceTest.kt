@@ -4,7 +4,7 @@ import android.os.Build
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalPluginHost
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine

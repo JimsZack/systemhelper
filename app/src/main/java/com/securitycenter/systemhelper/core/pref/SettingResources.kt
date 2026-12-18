@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.pref
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 
 /**
  * Reads the Android resource values that computed defaults come from (docs/settings/ROADMAP.md T1, R2): `R.bool`,

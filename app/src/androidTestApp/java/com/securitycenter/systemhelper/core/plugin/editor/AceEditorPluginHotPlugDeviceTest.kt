@@ -9,10 +9,10 @@ import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.ui.edit.EditActivity
-import org.autojs.autojs.ui.edit.EditorView
-import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences
-import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType
+import com.securitycenter.systemhelper.ui.edit.EditActivity
+import com.securitycenter.systemhelper.ui.edit.EditorView
+import com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEnginePreferences
+import com.securitycenter.systemhelper.ui.edit.editor.engine.EditorEngineType
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.editor.api.EditorPluginContract
 import org.junit.Assert.assertEquals

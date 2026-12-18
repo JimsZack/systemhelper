@@ -70,12 +70,12 @@ import com.afollestad.materialdialogs.internal.MDTintHelper
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import com.google.android.material.snackbar.BaseTransientBottomBar
 import com.google.android.material.snackbar.Snackbar
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.intelligent.NightModeState
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.intelligent.NightModeState
 import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 import kotlin.math.abs

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.debugging
 
-import org.autojs.autojs.AbstractAutoJs
+import com.securitycenter.systemhelper.AbstractAutoJs
 import com.securitycenter.systemhelper.core.debug.DebugHooks
 import com.securitycenter.systemhelper.core.debug.ScriptDebuggee
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine

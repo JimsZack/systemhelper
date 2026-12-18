@@ -7,11 +7,11 @@
 
     <application>
         <activity
-            android:name="org.autojs.autojs.ui.explorer.ExplorerPathMenuProbeActivity"
+            android:name="com.securitycenter.systemhelper.ui.explorer.ExplorerPathMenuProbeActivity"
             android:exported="false"
             android:theme="@style/AppTheme" />
         <activity
-            android:name="org.autojs.autojs.ui.floating.codegen.CodeGenSmokeActivity"
+            android:name="com.securitycenter.systemhelper.ui.floating.codegen.CodeGenSmokeActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Material.Light.NoActionBar" />
         <!-- The installer process probes moved here with the installer module (inrt-slim P6.25, D63). -->

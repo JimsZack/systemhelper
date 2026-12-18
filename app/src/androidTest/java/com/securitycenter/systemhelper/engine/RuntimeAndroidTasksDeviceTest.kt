@@ -5,7 +5,7 @@ import android.content.Intent
 import android.view.WindowManager
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants as Grants
-import org.autojs.autojs.timing.TimedTaskManager
+import com.securitycenter.systemhelper.timing.TimedTaskManager
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.*
@@ -75,7 +75,7 @@ class RuntimeAndroidTasksDeviceTest {
     private fun fires(kind:String)=fixture {root->RuntimeWebFixtureServer().use {server->
         writeProject(root,kind)
         val completed=java.util.concurrent.CopyOnWriteArrayList<JSONObject>()
-        val service=org.autojs.autojs.AutoJs.instance.scriptEngineService
+        val service=com.securitycenter.systemhelper.AutoJs.instance.scriptEngineService
         val listener=object:com.securitycenter.systemhelper.execution.ScriptExecutionListener {
             private fun record(execution:com.securitycenter.systemhelper.execution.ScriptExecution,error:Throwable?) {
                 val source=execution.source as? com.securitycenter.systemhelper.script.JavaScriptFileSource?:return

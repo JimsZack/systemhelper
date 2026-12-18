@@ -18,8 +18,8 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.junit.After
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenu
-import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenuEntry
+import com.securitycenter.systemhelper.ui.explorer.ExplorerRenameDialogMenu
+import com.securitycenter.systemhelper.ui.explorer.ExplorerRenameDialogMenuEntry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

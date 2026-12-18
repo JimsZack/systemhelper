@@ -28,7 +28,7 @@ import zipfile
 
 HOST_PACKAGE = "com.securitycenter.systemhelper"
 TEST_RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
-TEST_CLASS = "org.autojs.autojs.apkbuilder.template.OpenCvOcrPackagingDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.apkbuilder.template.OpenCvOcrPackagingDeviceTest"
 SMOKE_PACKAGE = "com.securitycenter.systemhelper.ocrpackagingsmoke"
 OPENCV_PACKAGE = "io.github.supermonster003.autojs6.plugin.opencv"
 DEVICE_OUTPUT_DIR = f"/sdcard/Android/data/{HOST_PACKAGE}/files/ocr-packaging"

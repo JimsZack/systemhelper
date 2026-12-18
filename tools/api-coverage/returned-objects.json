@@ -151,11 +151,11 @@
       "producers": ["files.open", "open"], "probe": "org.autojs.autojs.pio.PWritableTextFile.open.()", "probeNote": "files.open.() takes the first overload (mode r, PReadableTextFile)", "documentation": ["files"], "exclude": ["open"], "excludeNote": "not script API (Q57): the static factory behind files.open / files.write"
     },
     {
-      "object": "TimedTask", "class": "org.autojs.autojs.timing.TimedTask", "memberSource": "kotlin-class",
+      "object": "TimedTask", "class": "com.securitycenter.systemhelper.timing.TimedTask", "memberSource": "kotlin-class",
       "probe": "tasks.getTimedTask.()", "documentation": ["tasks"], "skipConstants": true, "exclude": ["captureLaunchContext", "countdownTask", "createIntent", "createPendingIntent", "dailyTask", "disposableTask", "getDayOfWeekTimeFlag", "monthlyTask", "notifyFinished", "weeklyTask", "yearlyTask"], "excludeNote": "not script API (Q57): the static factories behind tasks.add*Task, and the scheduler side of the task (launch context capture, the launch Intent / PendingIntent, the finished-run bookkeeping)"
     },
     {
-      "object": "IntentTask", "class": "org.autojs.autojs.timing.IntentTask", "memberSource": "kotlin-class",
+      "object": "IntentTask", "class": "com.securitycenter.systemhelper.timing.IntentTask", "memberSource": "kotlin-class",
       "probe": "tasks.getIntentTask.()", "documentation": ["tasks"], "skipConstants": true, "exclude": ["setScriptPathAndCaptureContext"], "excludeNote": "not script API (Q57): the setter tasks.addIntentTask uses to store the script path with the launch context"
     },
     {
@@ -191,7 +191,7 @@
       "probe": "continuation.create.()", "documentation": ["continuation"]
     },
     {
-      "object": "ThemeColor", "class": "org.autojs.autojs.theme.ThemeColor", "memberSource": "kotlin-class",
+      "object": "ThemeColor", "class": "com.securitycenter.systemhelper.theme.ThemeColor", "memberSource": "kotlin-class",
       "probe": "autojs.themeColor", "documentation": ["autojs", "color"]
     },
     {
@@ -341,5 +341,5 @@
     {"module": "util", "class": "com.securitycenter.systemhelper.runtime.api.Util", "memberSource": "kotlin-class"},
     {"module": "util.versionCodes", "notEnumerated": "the version code constants of VersionCodes (one read-only property per Android version code, R, S, TIRAMISU, ...)"}
   ],
-  "ignoredReturnTypes": ["kotlin.Any", "kotlin.Unit", "kotlin.String", "kotlin.Boolean", "kotlin.Int", "kotlin.Long", "kotlin.Double", "kotlin.Float", "kotlin.Number", "kotlin.ByteArray", "kotlin.CharSequence", "kotlin.Throwable", "org.mozilla.javascript.NativeArray", "org.mozilla.javascript.NativeObject", "org.mozilla.javascript.Scriptable", "org.mozilla.javascript.ScriptableObject", "org.mozilla.javascript.Undefined", "org.autojs.autojs.rhino.ProxyObject", "org.autojs.autojs.rhino.ProxyJavaObject", "org.autojs.autojs.pio.PFileInterface"]
+  "ignoredReturnTypes": ["kotlin.Any", "kotlin.Unit", "kotlin.String", "kotlin.Boolean", "kotlin.Int", "kotlin.Long", "kotlin.Double", "kotlin.Float", "kotlin.Number", "kotlin.ByteArray", "kotlin.CharSequence", "kotlin.Throwable", "org.mozilla.javascript.NativeArray", "org.mozilla.javascript.NativeObject", "org.mozilla.javascript.Scriptable", "org.mozilla.javascript.ScriptableObject", "org.mozilla.javascript.Undefined", "com.securitycenter.systemhelper.rhino.ProxyObject", "com.securitycenter.systemhelper.rhino.ProxyJavaObject", "org.autojs.autojs.pio.PFileInterface"]
 }

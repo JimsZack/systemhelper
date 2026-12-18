@@ -3,10 +3,10 @@ package com.securitycenter.systemhelper.runtime.api.modules.opencc
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.autojs.plugin.opencc.api.OpenccConversionTypes

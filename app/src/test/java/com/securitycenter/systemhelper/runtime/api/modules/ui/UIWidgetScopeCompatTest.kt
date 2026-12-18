@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.ui
 
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.junit.After
 import org.junit.Assert.assertEquals

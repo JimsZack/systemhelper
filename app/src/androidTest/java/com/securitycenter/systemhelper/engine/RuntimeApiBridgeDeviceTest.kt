@@ -11,7 +11,7 @@ import android.os.SystemClock
 import android.provider.Settings
 import android.view.Display
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants
 import com.securitycenter.systemhelper.execution.ExecutionConfig

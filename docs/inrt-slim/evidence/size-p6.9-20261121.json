@@ -1031,67 +1031,67 @@
       "referenced": 12612,
       "bytes": 1748067
      },
-     "org.autojs.autojs.ui": {
+     "com.securitycenter.systemhelper.ui": {
       "defined": 3937,
       "referenced": 4358,
       "bytes": 379060
      },
-     "org.autojs.autojs.ui.floating": {
+     "com.securitycenter.systemhelper.ui.floating": {
       "defined": 885,
       "referenced": 1001,
       "bytes": 92369
      },
-     "org.autojs.autojs.ui.floating.layoutinspector": {
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector": {
       "defined": 797,
       "referenced": 906,
       "bytes": 83953
      },
-     "org.autojs.autojs.ui.floating.layoutinspector.search": {
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search": {
       "defined": 392,
       "referenced": 412,
       "bytes": 41342
      },
-     "org.autojs.autojs.ui.widget": {
+     "com.securitycenter.systemhelper.ui.widget": {
       "defined": 516,
       "referenced": 676,
       "bytes": 44799
      },
-     "org.autojs.autojs.ui.accessibility": {
+     "com.securitycenter.systemhelper.ui.accessibility": {
       "defined": 504,
       "referenced": 515,
       "bytes": 50007
      },
-     "org.autojs.autojs.ui.edit": {
+     "com.securitycenter.systemhelper.ui.edit": {
       "defined": 369,
       "referenced": 377,
       "bytes": 40252
      },
-     "org.autojs.autojs.ui.edit.editor": {
+     "com.securitycenter.systemhelper.ui.edit.editor": {
       "defined": 369,
       "referenced": 377,
       "bytes": 40252
      },
-     "org.autojs.autojs.ui.settings": {
+     "com.securitycenter.systemhelper.ui.settings": {
       "defined": 307,
       "referenced": 311,
       "bytes": 36250
      },
-     "org.autojs.autojs.theme": {
+     "com.securitycenter.systemhelper.theme": {
       "defined": 3097,
       "referenced": 3239,
       "bytes": 325036
      },
-     "org.autojs.autojs.theme.intelligent": {
+     "com.securitycenter.systemhelper.theme.intelligent": {
       "defined": 1017,
       "referenced": 1027,
       "bytes": 112154
      },
-     "org.autojs.autojs.theme.library": {
+     "com.securitycenter.systemhelper.theme.library": {
       "defined": 681,
       "referenced": 681,
       "bytes": 80947
      },
-     "org.autojs.autojs.theme.app": {
+     "com.securitycenter.systemhelper.theme.app": {
       "defined": 408,
       "referenced": 412,
       "bytes": 41737
@@ -1111,22 +1111,22 @@
       "referenced": 1548,
       "bytes": 196196
      },
-     "org.autojs.autojs.apkbuilder": {
+     "com.securitycenter.systemhelper.apkbuilder": {
       "defined": 1205,
       "referenced": 1220,
       "bytes": 151741
      },
-     "org.autojs.autojs.apkbuilder.template": {
+     "com.securitycenter.systemhelper.apkbuilder.template": {
       "defined": 831,
       "referenced": 841,
       "bytes": 117617
      },
-     "org.autojs.autojs.storage": {
+     "com.securitycenter.systemhelper.storage": {
       "defined": 1107,
       "referenced": 1136,
       "bytes": 117160
      },
-     "org.autojs.autojs.storage.history": {
+     "com.securitycenter.systemhelper.storage.history": {
       "defined": 829,
       "referenced": 835,
       "bytes": 84704
@@ -1136,27 +1136,27 @@
       "referenced": 1006,
       "bytes": 99427
      },
-     "org.autojs.autojs.app": {
+     "com.securitycenter.systemhelper.app": {
       "defined": 875,
       "referenced": 892,
       "bytes": 83773
      },
-     "org.autojs.autojs.app.tool": {
+     "com.securitycenter.systemhelper.app.tool": {
       "defined": 654,
       "referenced": 659,
       "bytes": 69899
      },
-     "org.autojs.autojs.network": {
+     "com.securitycenter.systemhelper.network": {
       "defined": 781,
       "referenced": 798,
       "bytes": 76276
      },
-     "org.autojs.autojs.network.update": {
+     "com.securitycenter.systemhelper.network.update": {
       "defined": 444,
       "referenced": 451,
       "bytes": 44433
      },
-     "org.autojs.autojs.rhino": {
+     "com.securitycenter.systemhelper.rhino": {
       "defined": 741,
       "referenced": 761,
       "bytes": 87922

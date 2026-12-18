@@ -6,8 +6,8 @@ import com.securitycenter.systemhelper.core.automator.filter.PatternPrecheck
 import com.securitycenter.systemhelper.core.automator.pick.PickResultAdapter
 import com.securitycenter.systemhelper.core.automator.selector.SelectorRegistry
 import com.securitycenter.systemhelper.core.automator.selector.SelectorResolution
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.hasProp
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.hasProp
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAttributes

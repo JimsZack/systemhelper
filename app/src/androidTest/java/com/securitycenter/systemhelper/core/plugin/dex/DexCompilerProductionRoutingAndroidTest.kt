@@ -2,12 +2,12 @@ package com.securitycenter.systemhelper.core.plugin.dex
 
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.rhino.AndroidClassLoader
+import com.securitycenter.systemhelper.rhino.AndroidClassLoader
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import com.securitycenter.systemhelper.script.JavaScriptSource

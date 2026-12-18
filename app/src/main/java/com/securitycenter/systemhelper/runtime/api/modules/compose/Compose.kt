@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.compose
 
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.core.plugin.compose.ComposeUiError
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ui.TypeScriptTsxFragment

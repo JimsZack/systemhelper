@@ -20,7 +20,7 @@ import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.view.doOnPreDraw
 import androidx.core.view.isVisible
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCategory
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

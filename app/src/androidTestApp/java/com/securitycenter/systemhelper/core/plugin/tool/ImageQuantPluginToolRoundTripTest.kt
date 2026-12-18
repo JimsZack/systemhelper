@@ -6,7 +6,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.os.Environment
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.engine.NodeBridgeModelPathPolicy
 import com.securitycenter.systemhelper.engine.NodeBridgeModules
 import com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest

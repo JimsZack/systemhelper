@@ -8,9 +8,9 @@ import com.securitycenter.systemhelper.core.automator.flow.FlowScope
 import com.securitycenter.systemhelper.core.automator.flow.FlowStep
 import com.securitycenter.systemhelper.core.automator.flow.StableMode
 import com.securitycenter.systemhelper.core.automator.query.PollPolicy
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsArray
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsArray
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.runtime.api.modules.automator.EventWaitApi
 import com.securitycenter.systemhelper.runtime.api.modules.global.Global

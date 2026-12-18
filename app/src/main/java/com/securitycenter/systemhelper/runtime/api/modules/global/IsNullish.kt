@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.global
 
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import org.mozilla.javascript.Scriptable.NOT_FOUND
 import org.mozilla.javascript.Undefined
 

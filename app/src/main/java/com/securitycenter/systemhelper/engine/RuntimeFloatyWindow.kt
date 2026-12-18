@@ -8,8 +8,8 @@ import android.view.ViewTreeObserver
 import android.view.WindowManager
 import com.securitycenter.systemhelper.core.floaty.BaseResizableFloatyWindow
 import com.securitycenter.systemhelper.core.floaty.RawWindow
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyWindow
 import com.securitycenter.systemhelper.util.ViewUtils.setViewMeasure
 
 /**

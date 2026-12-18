@@ -19,7 +19,7 @@ import com.securitycenter.systemhelper.core.pref.archive.SettingsEffects
 import com.securitycenter.systemhelper.core.pref.deploy.DeploymentException
 import com.securitycenter.systemhelper.core.pref.deploy.DeploymentResult
 import com.securitycenter.systemhelper.core.pref.SettingsJson
-import org.autojs.autojs.ui.settings.transfer.SettingsTransferOutcome
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsTransferOutcome
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

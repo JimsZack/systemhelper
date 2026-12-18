@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.core.accessibility.codegen.store
 
 import com.google.gson.JsonParser
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogSignatureException
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogSignatureException
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals

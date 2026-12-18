@@ -145,7 +145,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -257,7 +257,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -315,7 +315,7 @@
         },
         "asmScenarioValid": true,
         "asmBlockEvidence": [
-          "09-13 16:23:36.083   722  1890 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{254389551 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{261661182 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity t21} is in background. New task: false. Top activity: ActivityRecord{207197407 u0 org.autojs.sdk37.balfixture/.TargetActivity t21}. BAL Verdict: BAL_ALLOW_FOREGROUND"
+          "09-13 16:23:36.083   722  1890 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{254389551 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{261661182 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity t21} is in background. New task: false. Top activity: ActivityRecord{207197407 u0 org.autojs.sdk37.balfixture/.TargetActivity t21}. BAL Verdict: BAL_ALLOW_FOREGROUND"
         ],
         "assertionPassed": true,
         "errors": []
@@ -365,7 +365,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -477,7 +477,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -535,7 +535,7 @@
         },
         "asmScenarioValid": true,
         "asmBlockEvidence": [
-          "09-13 16:25:04.419   722  2110 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{211268279 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{121025164 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity t23} is in background. New task: false. Top activity: ActivityRecord{121823148 u0 org.autojs.sdk37.balfixture/.TargetActivity t23}. BAL Verdict: BAL_ALLOW_FOREGROUND"
+          "09-13 16:25:04.419   722  2110 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{211268279 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{121025164 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity t23} is in background. New task: false. Top activity: ActivityRecord{121823148 u0 org.autojs.sdk37.balfixture/.TargetActivity t23}. BAL Verdict: BAL_ALLOW_FOREGROUND"
         ],
         "assertionPassed": true,
         "errors": []
@@ -585,7 +585,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -697,7 +697,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -809,7 +809,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -864,7 +864,7 @@
         },
         "asmScenarioValid": true,
         "asmBlockEvidence": [
-          "09-13 16:26:54.725   722   809 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{148452894 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{59073323 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity t26} is in background. New task: false. Top activity: ActivityRecord{141179560 u0 org.autojs.sdk37.balfixture/.TargetActivity t26}. BAL Verdict: BAL_ALLOW_FOREGROUND"
+          "09-13 16:26:54.725   722   809 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{148452894 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{59073323 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity t26} is in background. New task: false. Top activity: ActivityRecord{141179560 u0 org.autojs.sdk37.balfixture/.TargetActivity t26}. BAL Verdict: BAL_ALLOW_FOREGROUND"
         ],
         "assertionPassed": true,
         "errors": []
@@ -914,7 +914,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1026,7 +1026,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1084,7 +1084,7 @@
         },
         "asmScenarioValid": true,
         "asmBlockEvidence": [
-          "09-13 16:28:06.435   722  1500 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{29591880 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{217000171 u0 org.autojs.autojs6/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity t28} is in background. New task: false. Top activity: ActivityRecord{263991818 u0 org.autojs.sdk37.balfixture/.TargetActivity t28}. BAL Verdict: BAL_ALLOW_FOREGROUND"
+          "09-13 16:28:06.435   722  1500 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{29591880 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{217000171 u0 org.autojs.autojs6/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity t28} is in background. New task: false. Top activity: ActivityRecord{263991818 u0 org.autojs.sdk37.balfixture/.TargetActivity t28}. BAL Verdict: BAL_ALLOW_FOREGROUND"
         ],
         "assertionPassed": true,
         "errors": []
@@ -1134,7 +1134,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6.inrt/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6.inrt/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1246,7 +1246,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6.inrt/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6.inrt/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",
@@ -1304,7 +1304,7 @@
         },
         "asmScenarioValid": true,
         "asmBlockEvidence": [
-          "09-13 16:29:10.080   722  1262 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{86419110 u0 org.autojs.autojs6.inrt/org.autojs.autojs.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{134789847 u0 org.autojs.autojs6.inrt/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity t30} is in background. New task: false. Top activity: ActivityRecord{45917026 u0 org.autojs.sdk37.balfixture/.TargetActivity t30}. BAL Verdict: BAL_ALLOW_FOREGROUND"
+          "09-13 16:29:10.080   722  1262 E ActivityTaskManager: [ASM] Abort Launching r: ActivityRecord{86419110 u0 org.autojs.autojs6.inrt/com.securitycenter.systemhelper.compat.ActivityLaunchProbeLandingActivity t-1} as source: ActivityRecord{134789847 u0 org.autojs.autojs6.inrt/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity t30} is in background. New task: false. Top activity: ActivityRecord{45917026 u0 org.autojs.sdk37.balfixture/.TargetActivity t30}. BAL Verdict: BAL_ALLOW_FOREGROUND"
         ],
         "assertionPassed": true,
         "errors": []
@@ -1354,7 +1354,7 @@
           "am",
           "start",
           "-n",
-          "org.autojs.autojs6.inrt/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+          "org.autojs.autojs6.inrt/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
           "-f",
           "0x18000000",
           "--es",

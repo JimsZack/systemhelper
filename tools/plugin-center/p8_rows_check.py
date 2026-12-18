@@ -44,8 +44,8 @@ HOST = pc.HOST
 CENTER = 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity'
 
 FAB_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Main = ctx.getClassLoader().loadClass('org.autojs.autojs.ui.main.MainActivity');
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
+var Main = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.ui.main.MainActivity');
 function id(name) { return ctx.getResources().getIdentifier(name, 'id', ctx.getPackageName()); }
 var act = null;
 for (var i = 0; i < 100 && act == null; i++) {

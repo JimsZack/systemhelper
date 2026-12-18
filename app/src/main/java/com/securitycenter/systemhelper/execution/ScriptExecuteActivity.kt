@@ -24,9 +24,9 @@ import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.graphics.drawable.toDrawable
 import androidx.core.view.isNotEmpty
-import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
+import com.securitycenter.systemhelper.AbstractAutoJs.Companion.isInrt
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.OnActivityResultDelegate
+import com.securitycenter.systemhelper.app.OnActivityResultDelegate
 import com.securitycenter.systemhelper.core.eventloop.EventEmitter
 import com.securitycenter.systemhelper.core.eventloop.SimpleEvent
 import com.securitycenter.systemhelper.core.plugin.compose.ComposeActivityInsets
@@ -41,7 +41,7 @@ import com.securitycenter.systemhelper.engine.compile.CompileSupport
 import com.securitycenter.systemhelper.engine.ScriptEngineManager
 import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ScriptExecution.AbstractScriptExecution
-import org.autojs.autojs.inrt.autojs.LoopBasedJavaScriptEngineWithDecryption
+import com.securitycenter.systemhelper.inrt.autojs.LoopBasedJavaScriptEngineWithDecryption
 import com.securitycenter.systemhelper.lang.ThreadCompat
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.script.ScriptSource

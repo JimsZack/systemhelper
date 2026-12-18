@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.terminal
 
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalError
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.plugin.terminal.api.TerminalErrorCodes
 import org.junit.After

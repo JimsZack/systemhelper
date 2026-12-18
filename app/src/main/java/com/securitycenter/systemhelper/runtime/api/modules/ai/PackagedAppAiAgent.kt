@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.ai
 
 import com.google.gson.JsonObject
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.AugmentMembers
 import com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailable

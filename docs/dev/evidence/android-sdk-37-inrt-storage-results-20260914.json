@@ -304,41 +304,41 @@
         {
           "numtests": "3",
           "test": "existingProjectsDefaultToNoStorageGate",
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "status": 1
         },
         {
           "numtests": "3",
           "test": "existingProjectsDefaultToNoStorageGate",
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "status": 0
         },
         {
           "numtests": "3",
           "test": "projectAndRemoteSerializationPreserveExplicitChoice",
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "status": 1
         },
         {
           "numtests": "3",
           "test": "projectAndRemoteSerializationPreserveExplicitChoice",
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "status": 0
         },
         {
           "numtests": "3",
           "test": "savedBuildProfilePreservesStorageStateAndFieldPolicy",
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "status": 1
         },
         {
           "numtests": "3",
           "test": "savedBuildProfilePreservesStorageStateAndFieldPolicy",
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "status": 0
         }
       ],
-      "output": "INSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\norg.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest:\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_RESULT: stream=\n\nTime: 0.103\n\nOK (3 tests)\n\n\nINSTRUMENTATION_CODE: -1\n"
+      "output": "INSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\ncom.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest:\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_RESULT: stream=\n\nTime: 0.103\n\nOK (3 tests)\n\n\nINSTRUMENTATION_CODE: -1\n"
     },
     {
       "api": 37,
@@ -346,43 +346,43 @@
       "passed": 3,
       "statuses": [
         {
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "numtests": "3",
           "test": "existingProjectsDefaultToNoStorageGate",
           "status": 1
         },
         {
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "numtests": "3",
           "test": "existingProjectsDefaultToNoStorageGate",
           "status": 0
         },
         {
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "numtests": "3",
           "test": "projectAndRemoteSerializationPreserveExplicitChoice",
           "status": 1
         },
         {
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "numtests": "3",
           "test": "projectAndRemoteSerializationPreserveExplicitChoice",
           "status": 0
         },
         {
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "numtests": "3",
           "test": "savedBuildProfilePreservesStorageStateAndFieldPolicy",
           "status": 1
         },
         {
-          "class": "org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest",
+          "class": "com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest",
           "numtests": "3",
           "test": "savedBuildProfilePreservesStorageStateAndFieldPolicy",
           "status": 0
         }
       ],
-      "output": "INSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\norg.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest:\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=org.autojs.autojs.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_RESULT: stream=\n\nTime: 0.09\n\nOK (3 tests)\n\n\nINSTRUMENTATION_CODE: -1\n"
+      "output": "INSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\ncom.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest:\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=existingProjectsDefaultToNoStorageGate\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=2\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=projectAndRemoteSerializationPreserveExplicitChoice\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=com.securitycenter.systemhelper.ui.project.SharedStorageBuildConfigDeviceTest\nINSTRUMENTATION_STATUS: current=3\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=3\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=savedBuildProfilePreservesStorageStateAndFieldPolicy\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_RESULT: stream=\n\nTime: 0.09\n\nOK (3 tests)\n\n\nINSTRUMENTATION_CODE: -1\n"
     }
   ],
   "upgradeAllFiles": {

@@ -11,13 +11,13 @@ import android.widget.ImageView
 import com.securitycenter.systemhelper.concurrent.VolatileDispose
 import com.securitycenter.systemhelper.core.ui.inflater.Exceptions
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.enhancedfloaty.ResizableFloaty
-import org.autojs.autojs.ui.enhancedfloaty.ResizableFloatyWindow
-import org.autojs.autojs.ui.enhancedfloaty.WindowBridge
-import org.autojs.autojs.ui.enhancedfloaty.WindowBridge.DefaultImpl
-import org.autojs.autojs.ui.enhancedfloaty.gesture.DragGesture
-import org.autojs.autojs.ui.enhancedfloaty.gesture.ResizeGesture
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.ResizableFloaty
+import com.securitycenter.systemhelper.ui.enhancedfloaty.ResizableFloatyWindow
+import com.securitycenter.systemhelper.ui.enhancedfloaty.WindowBridge
+import com.securitycenter.systemhelper.ui.enhancedfloaty.WindowBridge.DefaultImpl
+import com.securitycenter.systemhelper.ui.enhancedfloaty.gesture.DragGesture
+import com.securitycenter.systemhelper.ui.enhancedfloaty.gesture.ResizeGesture
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FloatyWindowBinding
 

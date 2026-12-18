@@ -6,10 +6,10 @@ import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.core.pref.keys.UpdatesKeys
-import org.autojs.autojs.network.UpdateChecker
-import org.autojs.autojs.network.UpdateChecker.PromptMode
-import org.autojs.autojs.network.entity.VersionInfo
-import org.autojs.autojs.network.update.AppUpdates
+import com.securitycenter.systemhelper.network.UpdateChecker
+import com.securitycenter.systemhelper.network.UpdateChecker.PromptMode
+import com.securitycenter.systemhelper.network.entity.VersionInfo
+import com.securitycenter.systemhelper.network.update.AppUpdates
 import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.util.DialogUtils.toggleActionButtonAbilityByItems

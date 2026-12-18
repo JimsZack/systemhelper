@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.companion
 
 import com.securitycenter.systemhelper.core.companion.CompanionPermissionCollector.Row
-import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
+import com.securitycenter.systemhelper.ui.wizard.permission.PermissionWizardEntry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

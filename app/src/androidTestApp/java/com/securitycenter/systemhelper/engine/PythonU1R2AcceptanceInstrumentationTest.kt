@@ -26,7 +26,7 @@ import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.core.app.NotificationManagerCompat
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService as AutoJsAccessibilityService
 import com.securitycenter.systemhelper.core.plugin.python.PythonHostNoticePolicy
 import com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeExecutionResult
@@ -38,7 +38,7 @@ import com.securitycenter.systemhelper.script.PythonFileSource
 import com.securitycenter.systemhelper.script.PythonProjectLaunchPolicy
 import com.securitycenter.systemhelper.script.PythonProjectSource
 import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.PythonSha256

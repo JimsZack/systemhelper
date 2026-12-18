@@ -29,8 +29,8 @@
   },
   "unmapped": {
     "kotlin.Any?": "no type: the parameter takes any script value, the function checks it itself (raw parameter) or returns any value",
-    "org.autojs.autojs.rhino.ProxyObject": "a dynamic script object whose members the implementation defines at run time",
-    "org.autojs.autojs.rhino.ProxyJavaObject": "a dynamic script object whose members the implementation defines at run time",
+    "com.securitycenter.systemhelper.rhino.ProxyObject": "a dynamic script object whose members the implementation defines at run time",
+    "com.securitycenter.systemhelper.rhino.ProxyJavaObject": "a dynamic script object whose members the implementation defines at run time",
     "kotlin.collections.Set": "returned as a Java Set: RhinoUtils.toJsValue converts only arrays, lists and string-keyed maps",
     "kotlin.collections.MutableSet": "returned as a Java Set (see kotlin.collections.Set)"
   },

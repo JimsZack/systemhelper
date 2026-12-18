@@ -1,20 +1,20 @@
 """Host pages smoke after the manifest moves of docs/inrt-slim/ROADMAP.md P1.1 / P1.3.
 
-Runs `org.autojs.autojs.ui.HostPagesSmokeDeviceTest` (host test APK, app flavor) and prints one PASS / FAIL line per page
+Runs `com.securitycenter.systemhelper.ui.HostPagesSmokeDeviceTest` (host test APK, app flavor) and prints one PASS / FAIL line per page
 with the time to RESUMED: home, settings, about, editor (read-only content), build page (no source), Plugin Center and its
 settings, theme colors, color libraries, trash and its settings, documentation, log. The device must be unlocked.
 
-With --suite host-ui it runs `org.autojs.autojs.ui.HostUiSmokeDeviceTest` instead, one line per host entry that code shared
+With --suite host-ui it runs `com.securitycenter.systemhelper.ui.HostUiSmokeDeviceTest` instead, one line per host entry that code shared
 with packaged apps reaches through HostUi after the cut of P4.2: the registration, the main page, the page openers, the
 plugin install wizard, the APK info dialog, the floating button (SKIP without the overlay permission), the settings export
 then import of shortcuts and color libraries, and the editor font download (needs the network).
-With --suite host-files it runs `org.autojs.autojs.ui.HostFilesSmokeDeviceTest`, one line per host file check after
+With --suite host-files it runs `com.securitycenter.systemhelper.ui.HostFilesSmokeDeviceTest`, one line per host file check after
 the moves of P6.14 / P6.17: the app flavor registrations (workspace refresh, Explorer Action host, automatic settings
 backups), the workspace refresh through the notifier and the Batch Rename environment, new and rename through the
 Explorer model, the file page following a new file, a batch rename and a delete in the working directory (SKIP when it
 is not writable), the script loop dialog, the version history page, the timed task date and time pickers, the settings
 transfer page and an operation backup of the settings.
-With --suite host-center it runs `org.autojs.autojs.ui.HostCenterSmokeDeviceTest`, one line per host check after the
+With --suite host-center it runs `com.securitycenter.systemhelper.ui.HostCenterSmokeDeviceTest`, one line per host check after the
 moves of P6.15 / P6.16 / P6.22: the app flavor registrations (HostUi, the Offline Documentation provider of the Node
 bridge), the plugin center entries reached through HostUi (the plugin center limited to a source and searching, the
 install wizard, its notification intent, the settings page of a plugin), the plugin center settings, plugin details and
@@ -32,17 +32,17 @@ Usage:
   py -3.12 -I tools/inrt-slim/host_pages_check.py -s SERIAL --work DIR [--suite pages|host-ui|host-files|host-center] [--host-apk APK --test-apk APK]
   py -3.12 -I tools/inrt-slim/host_pages_check.py restore -s SERIAL --work DIR
 
-zh-CN: docs/inrt-slim/ROADMAP.md P1.1 / P1.3 清单移动之后的宿主页面冒烟. 运行 `org.autojs.autojs.ui.HostPagesSmokeDeviceTest`
+zh-CN: docs/inrt-slim/ROADMAP.md P1.1 / P1.3 清单移动之后的宿主页面冒烟. 运行 `com.securitycenter.systemhelper.ui.HostPagesSmokeDeviceTest`
 (宿主测试包, app 风味), 每页输出一行 PASS / FAIL 与到达 RESUMED 的耗时: 主页, 设置, 关于, 编辑器 (只读内容), 打包页 (不带源文件),
 插件中心及其设置, 主题色, 颜色库, 回收站及其设置, 文档, 日志. 设备须处于解锁状态.
-带 --suite host-ui 时改为运行 `org.autojs.autojs.ui.HostUiSmokeDeviceTest`, 每个宿主入口一行: P4.2 切断之后与打包应用共用的代码经
+带 --suite host-ui 时改为运行 `com.securitycenter.systemhelper.ui.HostUiSmokeDeviceTest`, 每个宿主入口一行: P4.2 切断之后与打包应用共用的代码经
 HostUi 到达的入口, 即登记, 主页, 各页面入口, 插件安装向导, 安装包信息对话框, 悬浮按钮 (没有悬浮窗权限时为 SKIP), 快捷方式与颜色库的
 设置导出再导入, 编辑器字体下载 (需要网络).
-带 --suite host-files 时改为运行 `org.autojs.autojs.ui.HostFilesSmokeDeviceTest`, P6.14 / P6.17 搬迁之后的宿主文件检查每项一行:
+带 --suite host-files 时改为运行 `com.securitycenter.systemhelper.ui.HostFilesSmokeDeviceTest`, P6.14 / P6.17 搬迁之后的宿主文件检查每项一行:
 app 风味的登记 (工作区刷新, Explorer Action 宿主, 设置自动备份), 经通知器与 Batch Rename 环境的工作区刷新, 经 Explorer 模型的新建与
 重命名, 文件页跟随工作目录中的新建, 批量重命名与删除 (工作目录不可写时为 SKIP), 脚本循环对话框, 版本历史页, 定时任务的日期与时间
 选择器, 设置迁移页与一次设置的操作后备份.
-带 --suite host-center 时改为运行 `org.autojs.autojs.ui.HostCenterSmokeDeviceTest`, P6.15 / P6.16 / P6.22 搬迁之后的宿主检查每项一行:
+带 --suite host-center 时改为运行 `com.securitycenter.systemhelper.ui.HostCenterSmokeDeviceTest`, P6.15 / P6.16 / P6.22 搬迁之后的宿主检查每项一行:
 app 风味的登记 (HostUi, Node 桥的离线文档提供者), 经 HostUi 到达的插件中心入口 (限定来源并搜索的插件中心, 安装向导, 供通知用的向导
 intent, 插件设置页), 插件中心设置, 插件详情与插件使用说明页, Node 桥报告中的插件中心组件与 `docs` 家族, Node 桥的 `app.listDocs()`
 与文档监视器一致, 以及调试用的更新来源覆盖.
@@ -65,10 +65,10 @@ sys.path.insert(0, str(HERE.parent / "issue594"))
 from device_common import HOST, HOST_FILES, TEST, adb, backup, install, instrument, restore  # noqa: E402
 
 SUITES = {
-    "pages": ("org.autojs.autojs.ui.HostPagesSmokeDeviceTest", "inrt-slim-host-pages.json", "host pages", "opened"),
-    "host-ui": ("org.autojs.autojs.ui.HostUiSmokeDeviceTest", "inrt-slim-host-ui.json", "host UI entries", "passed"),
-    "host-files": ("org.autojs.autojs.ui.HostFilesSmokeDeviceTest", "inrt-slim-host-files.json", "host file checks", "passed"),
-    "host-center": ("org.autojs.autojs.ui.HostCenterSmokeDeviceTest", "inrt-slim-host-center.json", "host center checks", "passed"),
+    "pages": ("com.securitycenter.systemhelper.ui.HostPagesSmokeDeviceTest", "inrt-slim-host-pages.json", "host pages", "opened"),
+    "host-ui": ("com.securitycenter.systemhelper.ui.HostUiSmokeDeviceTest", "inrt-slim-host-ui.json", "host UI entries", "passed"),
+    "host-files": ("com.securitycenter.systemhelper.ui.HostFilesSmokeDeviceTest", "inrt-slim-host-files.json", "host file checks", "passed"),
+    "host-center": ("com.securitycenter.systemhelper.ui.HostCenterSmokeDeviceTest", "inrt-slim-host-center.json", "host center checks", "passed"),
 }
 
 

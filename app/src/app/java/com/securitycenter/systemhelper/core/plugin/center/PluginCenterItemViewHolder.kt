@@ -49,7 +49,7 @@ import com.securitycenter.systemhelper.core.plugin.center.PluginCenterRowDownloa
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterRowCompaction.Width
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloadFailure
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloadState
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely

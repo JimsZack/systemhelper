@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.engine
 
 import android.os.Bundle
 import android.os.Process
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import org.autojs.plugin.bun.runtime.api.BunRuntimeContract
 import org.junit.Assert.assertEquals

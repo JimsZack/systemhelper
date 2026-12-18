@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.tool
 import android.content.Intent
 import android.os.Looper
 import android.util.Log
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely

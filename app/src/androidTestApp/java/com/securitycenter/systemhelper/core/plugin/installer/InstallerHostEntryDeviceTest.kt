@@ -27,8 +27,8 @@ import androidx.test.runner.lifecycle.Stage
 import androidx.viewpager.widget.ViewPager
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.ui.explorer.ExplorerView
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.explorer.ExplorerView
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject

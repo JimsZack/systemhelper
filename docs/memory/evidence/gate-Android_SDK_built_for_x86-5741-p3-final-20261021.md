@@ -105,7 +105,7 @@ THREAD_OBJECT
   com.securitycenter.systemhelper.core.looper.Timer$PendingCallback.callback
   com.securitycenter.systemhelper.core.looper.Timer$$ExternalSyntheticLambda5.f$1
   org.mozilla.javascript.JSFunction.declarationScope
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver

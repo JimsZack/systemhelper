@@ -6,7 +6,7 @@ import android.content.Intent
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
 import org.autojs.plugin.epub.api.EpubCapabilityKeys
 import org.autojs.plugin.epub.api.EpubContract
 import org.autojs.plugin.epub.api.EpubErrorCodes

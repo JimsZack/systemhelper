@@ -47,8 +47,8 @@ import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallTa
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardInstallAwaiter
 import com.securitycenter.systemhelper.core.plugin.installer.InstallerPluginHost
 import com.securitycenter.systemhelper.core.plugin.installer.PackageChangeObserver
-import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
+import com.securitycenter.systemhelper.ui.wizard.WizardUi
+import com.securitycenter.systemhelper.ui.wizard.WizardUi.showAndAwait
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely

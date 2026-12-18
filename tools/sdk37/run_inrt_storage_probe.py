@@ -19,8 +19,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 PACKAGE = 'com.securitycenter.systemhelper.inrt'
-SPLASH = 'org.autojs.autojs.inrt.SplashActivity'
-LOG = 'org.autojs.autojs.inrt.LogActivity'
+SPLASH = 'com.securitycenter.systemhelper.inrt.SplashActivity'
+LOG = 'com.securitycenter.systemhelper.inrt.LogActivity'
 
 
 def main():
@@ -363,7 +363,7 @@ def main():
         assert SPLASH not in launcher()
         record('log-entry-checks-grant-and-hides-launcher', receipt=row)
 
-        start('org.autojs.autojs.inrt.SettingsActivity')
+        start('com.securitycenter.systemhelper.inrt.SettingsActivity')
         root = wait_ui('settings-run-entry', lambda r: any(n.get('text') == 'Run script' for n in r.iter('node')))
         run = next(n for n in root.iter('node') if n.get('text') == 'Run script')
         tap(run)

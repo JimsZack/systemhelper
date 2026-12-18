@@ -44,7 +44,7 @@ class ComposePackagedAppDeviceTest {
         }
         try {
             shell("am force-stop $packageName")
-            shell("am start -W -n $packageName/org.autojs.autojs.inrt.SplashActivity")
+            shell("am start -W -n $packageName/com.securitycenter.systemhelper.inrt.SplashActivity")
             val identity = "App: 1; runtime: ${BuildConfig.VERSION_CODE}"
             if (mode == "present") {
                 await("The separately installed INRT app mounts the external Compose renderer") { nodeText("count") == "Count: 0" }

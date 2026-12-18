@@ -1132,8 +1132,8 @@
         {
           "name": "themeColor",
           "kind": "variable",
-          "doc": "themeColor: org.autojs.autojs.theme.ThemeColor;",
-          "signature": "themeColor: org.autojs.autojs.theme.ThemeColor;"
+          "doc": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;",
+          "signature": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;"
         },
         {
           "name": "requestHandlers",
@@ -2121,8 +2121,8 @@
         {
           "name": "themeColor",
           "kind": "variable",
-          "doc": "themeColor: org.autojs.autojs.theme.ThemeColor;",
-          "signature": "themeColor: org.autojs.autojs.theme.ThemeColor;"
+          "doc": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;",
+          "signature": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;"
         },
         {
           "name": "requestHandlers",
@@ -3996,8 +3996,8 @@
         {
           "name": "themeColor",
           "kind": "variable",
-          "doc": "themeColor: org.autojs.autojs.theme.ThemeColor;",
-          "signature": "themeColor: org.autojs.autojs.theme.ThemeColor;"
+          "doc": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;",
+          "signature": "themeColor: com.securitycenter.systemhelper.theme.ThemeColor;"
         },
         {
           "name": "theme",
@@ -35369,14 +35369,14 @@
         {
           "name": "topLevelScope",
           "kind": "variable",
-          "doc": "topLevelScope: org.autojs.autojs.rhino.TopLevelScope;",
-          "signature": "topLevelScope: org.autojs.autojs.rhino.TopLevelScope;"
+          "doc": "topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope;",
+          "signature": "topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope;"
         },
         {
           "name": "createContinuation",
           "kind": "function",
-          "doc": "createContinuation(scope?: org.mozilla.javascript.Scriptable): org.autojs.autojs.rhino.continuation.Continuation;",
-          "signature": "createContinuation(scope?: org.mozilla.javascript.Scriptable): org.autojs.autojs.rhino.continuation.Continuation;"
+          "doc": "createContinuation(scope?: org.mozilla.javascript.Scriptable): com.securitycenter.systemhelper.rhino.continuation.Continuation;",
+          "signature": "createContinuation(scope?: org.mozilla.javascript.Scriptable): com.securitycenter.systemhelper.rhino.continuation.Continuation;"
         },
         {
           "name": "exit",
@@ -35471,8 +35471,8 @@
         {
           "name": "setTopLevelScope",
           "kind": "function",
-          "doc": "setTopLevelScope(topLevelScope: org.autojs.autojs.rhino.TopLevelScope): void;",
-          "signature": "setTopLevelScope(topLevelScope: org.autojs.autojs.rhino.TopLevelScope): void;"
+          "doc": "setTopLevelScope(topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope): void;",
+          "signature": "setTopLevelScope(topLevelScope: com.securitycenter.systemhelper.rhino.TopLevelScope): void;"
         },
         {
           "name": "shell",
@@ -37207,26 +37207,26 @@
         {
           "name": "addDailyTask",
           "kind": "function",
-          "doc": "addDailyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;",
-          "signature": "addDailyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;"
+          "doc": "addDailyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;",
+          "signature": "addDailyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Daily<TResult> | null): TimedTask$;"
         },
         {
           "name": "addWeeklyTask",
           "kind": "function",
-          "doc": "addWeeklyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;",
-          "signature": "addWeeklyTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;"
+          "doc": "addWeeklyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;",
+          "signature": "addWeeklyTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Weekly<TResult> | null): TimedTask$;"
         },
         {
           "name": "addDisposableTask",
           "kind": "function",
-          "doc": "addDisposableTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;",
-          "signature": "addDisposableTask<TResult = org.autojs.autojs.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;"
+          "doc": "addDisposableTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;",
+          "signature": "addDisposableTask<TResult = com.securitycenter.systemhelper.timing.TimedTask>(options: Tasks.TimedTask.Disposable<TResult> | null): TimedTask$;"
         },
         {
           "name": "addIntentTask",
           "kind": "function",
-          "doc": "addIntentTask<TResult = org.autojs.autojs.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;",
-          "signature": "addIntentTask<TResult = org.autojs.autojs.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;"
+          "doc": "addIntentTask<TResult = com.securitycenter.systemhelper.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;",
+          "signature": "addIntentTask<TResult = com.securitycenter.systemhelper.timing.IntentTask>(options: Tasks.IntentTask.Basic<TResult> | null): IntentTask$;"
         },
         {
           "name": "getTimedTask",

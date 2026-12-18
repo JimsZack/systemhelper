@@ -12,7 +12,7 @@
         android:fitsSystemWindows="true"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -50,7 +50,7 @@
                         android:textAppearance="@style/TextAppearance.AppCompat.Body2"
                         android:textColor="?android:textColorSecondary" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:hint="@string/text_app_name"
@@ -62,9 +62,9 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
@@ -75,14 +75,14 @@
                         <!--  ! Input limitation will be handled in Java/Kotlin class. -->
                         <!--  ! zh-CN: 将于 Java/Kotlin 类中处理输入限制. -->
                         <!--  # android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890_." -->
-                        <org.autojs.autojs.ui.widget.PackageNameEditTextView
+                        <com.securitycenter.systemhelper.ui.widget.PackageNameEditTextView
                             android:id="@+id/package_name"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:inputType="text"
                             android:imeOptions="actionNext" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -96,7 +96,7 @@
                             android:layout_weight="1"
                             android:orientation="vertical">
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
@@ -110,9 +110,9 @@
                                     android:inputType="text"
                                     android:text="1.0.0" />
 
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="8dp"
@@ -126,7 +126,7 @@
                                     android:inputType="number"
                                     android:text="1" />
 
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                         </LinearLayout>
 
@@ -160,7 +160,7 @@
 
                     </LinearLayout>
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:id="@+id/project_location_wrapper"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -176,7 +176,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                 </LinearLayout>
 
@@ -195,7 +195,7 @@
                         android:textAppearance="@style/TextAppearance.AppCompat.Body2"
                         android:textColor="?android:textColorSecondary" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:hint="@string/text_main_file_name"
@@ -208,7 +208,7 @@
                             android:layout_height="wrap_content"
                             android:text="@string/default_main_file_name" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                     <!-- More of project.json, the same keys as the build page (maintainer, 2026-11-19). -->
                     <!-- zh-CN: project.json 的更多字段, 与打包页的同名选项写同一组键 (维护者, 2026-11-19). -->
@@ -233,13 +233,13 @@
 
                     </GridLayout>
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_use_feature_continuation"
                         style="@style/ProjectConfigCheckBox"
                         android:layout_marginTop="4dp"
                         android:text="@string/text_use_feature_continuation" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_requires_shared_storage"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_requires_shared_storage" />
@@ -252,37 +252,37 @@
                         android:text="@string/text_launch_requires_shared_storage_summary"
                         android:textAppearance="@style/TextAppearance.AppCompat.Caption" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_run_on_boot"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_run_on_boot" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_logs_visible"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_logs_visible" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_splash_visible"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_splash_visible" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_launcher_visible"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_launcher_visible" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_log_shortcut_visible"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_log_shortcut_visible" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                         android:id="@+id/checkbox_launch_settings_shortcut_visible"
                         style="@style/ProjectConfigCheckBox"
                         android:text="@string/text_launch_settings_shortcut_visible" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="6dp"
@@ -296,7 +296,7 @@
                             android:inputType="text"
                             android:maxLines="2" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.securitycenter.systemhelper.theme.widget.ThemeColorTextInputLayout>
 
                 </LinearLayout>
 
@@ -428,12 +428,12 @@
                             android:paddingEnd="0dp"
                             android:visibility="gone">
 
-                            <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                 android:id="@+id/checkbox_accessibility_service"
                                 style="@style/ProjectConfigCheckBox"
                                 android:text="@string/text_apk_accessibility_service" />
 
-                            <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+                            <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
                                 android:id="@+id/checkbox_notification_listener_service"
                                 style="@style/ProjectConfigCheckBox"
                                 android:text="@string/text_apk_notification_listener_service" />
@@ -456,7 +456,7 @@
 
         </ScrollView>
 
-        <org.autojs.autojs.theme.widget.ThemeColorFloatingActionButton
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorFloatingActionButton
             android:id="@+id/fab"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

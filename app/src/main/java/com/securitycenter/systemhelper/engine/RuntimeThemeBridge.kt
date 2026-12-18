@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.engine
 
 import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorsThemeValues
-import org.autojs.autojs.theme.ThemeColorCoordinator
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
+import com.securitycenter.systemhelper.theme.ThemeColorCoordinator
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.intelligent.IntelligentColorEngine
 import org.json.JSONArray
 import org.json.JSONObject
 

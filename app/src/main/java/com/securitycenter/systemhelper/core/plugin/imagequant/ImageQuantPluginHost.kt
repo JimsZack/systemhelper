@@ -9,7 +9,7 @@ import android.content.pm.ServiceInfo
 import android.os.Build
 import android.util.Log
 import androidx.core.content.pm.PackageInfoCompat
-import org.autojs.autojs.AbstractAutoJs
+import com.securitycenter.systemhelper.AbstractAutoJs
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuide
 import com.securitycenter.systemhelper.core.plugin.nativealign.NativeLibraryAlignment
 import com.securitycenter.systemhelper.core.plugin.nativealign.NativePageAlignmentException

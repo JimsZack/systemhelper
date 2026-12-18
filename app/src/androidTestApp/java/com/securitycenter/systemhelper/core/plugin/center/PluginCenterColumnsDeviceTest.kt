@@ -27,9 +27,9 @@ import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWi
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCategory
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardItem
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.ui.widget.ColumnGridDividers
-import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
-import org.autojs.autojs.ui.widget.ColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.ColumnGridDividers
+import com.securitycenter.systemhelper.ui.widget.ColumnGridLayoutManager
+import com.securitycenter.systemhelper.ui.widget.ColumnPolicy
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -434,7 +434,7 @@ class PluginCenterColumnsDeviceTest {
         val title = row.findViewById<TextView>(R.id.title).currentTextColor
         val windowBackground = row.context.getColor(R.color.window_background)
         fun adjusted(color: Int) = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(windowBackground, color, 4.5)
-        val newInstall = adjusted(org.autojs.autojs.theme.ThemeColorManager.colorPrimary)
+        val newInstall = adjusted(com.securitycenter.systemhelper.theme.ThemeColorManager.colorPrimary)
         val caution = PluginCenterTitleColors.caution(
             newInstall, (listOf(row.context.getColor(R.color.dialog_button_caution)) + PluginCenterTitleColors.CAUTION_ALTERNATIVES.toList()).map(::adjusted),
         )

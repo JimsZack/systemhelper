@@ -32,7 +32,7 @@ import org.junit.Before
 import org.junit.Test
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import java.util.ArrayDeque
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger

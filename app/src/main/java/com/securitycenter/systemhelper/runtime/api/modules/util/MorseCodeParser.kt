@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.util
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import com.securitycenter.systemhelper.runtime.api.Device
 import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.mozilla.javascript.Context

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.bootstrap
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.modules.differential.DifferentialRhino
 import com.securitycenter.systemhelper.runtime.api.modules.differential.DifferentialRhino.Side
 import org.junit.Assert.assertTrue

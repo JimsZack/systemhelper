@@ -69,7 +69,7 @@ import zipfile
 
 HOST = "com.securitycenter.systemhelper"
 RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
-PRODUCER = "org.autojs.autojs.apkbuilder.template.PaddleOcrOnnxPackagingDeviceTest"
+PRODUCER = "com.securitycenter.systemhelper.apkbuilder.template.PaddleOcrOnnxPackagingDeviceTest"
 SMOKE = "com.securitycenter.systemhelper.paddleocrpackagingsmoke"
 TEMPLATE = "org.autojs.plugin.apkbuilder.template"
 PADDLE_PREFIX = "io.github.supermonster003.autojs6.plugin.paddleocr."

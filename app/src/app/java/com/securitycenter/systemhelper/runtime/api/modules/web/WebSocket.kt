@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.web
 
 import com.securitycenter.systemhelper.core.http.MutableOkHttp
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.ShouldNeverHappenException
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceString

@@ -183,7 +183,7 @@ py -3.12 -I tools/memory/static_audit.py [--out docs/memory/evidence] [--json]
 ### Q11 探针: 标准对象在脚本线程上首次创建 (ROADMAP 附录 C Q11, P4.4)
 
 ```
-adb -s SERIAL shell am instrument -w -r -e class org.autojs.autojs.memory.RhinoStandardObjectsDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
+adb -s SERIAL shell am instrument -w -r -e class com.securitycenter.systemhelper.memory.RhinoStandardObjectsDeviceTest com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 `RhinoStandardObjectsDeviceTest` 在一个尚未创建 `RhinoUtils.standardObjects` 的进程中, 先由一个脚本在其线程上首次读取它, 再连续运行 3 个脚本 (observe polyfill, `util.inspect`, JSON, Promise, `util.versionCodes`), 任一失败即不通过; 进程里已有代码先创建了标准对象时跳过 (该情形无法再现). 每次单独起一个 instrumentation 进程运行, 运行前 `am force-stop com.securitycenter.systemhelper`.

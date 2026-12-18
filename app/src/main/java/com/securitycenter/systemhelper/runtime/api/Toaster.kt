@@ -4,7 +4,7 @@ import android.util.TypedValue
 import android.view.Gravity
 import com.hjq.toast.Toaster
 import com.hjq.window.EasyWindow
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import java.lang.ref.WeakReference
 

@@ -29,7 +29,7 @@ import time
 PKG = 'com.securitycenter.systemhelper'
 PLUGIN_PKG = 'io.github.supermonster003.autojs6.plugin.three.probe.debugger'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
-TEST = 'org.autojs.autojs.app.tool.DebugAdapterToolDeviceTest'
+TEST = 'com.securitycenter.systemhelper.app.tool.DebugAdapterToolDeviceTest'
 TAG = 'DebugAdapterToolDeviceTest'
 KILL_REQUEST = re.compile(TAG + r'\s*: kill request (\d+)')
 PORTS = re.compile(TAG + r'\s*: (ports .*)')

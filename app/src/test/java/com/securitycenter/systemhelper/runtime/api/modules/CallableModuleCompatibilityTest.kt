@@ -2,11 +2,11 @@ package com.securitycenter.systemhelper.runtime.api.modules
 
 import android.content.Context as AndroidContext
 import android.content.ContextWrapper
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.accessibility.UiSelector
 import com.securitycenter.systemhelper.core.automator.UiObject
 import com.securitycenter.systemhelper.core.automator.pick.PickRequest
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.RhinoTestRuntime
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.console.Console

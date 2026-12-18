@@ -5,7 +5,7 @@ import android.os.Debug
 import android.os.SystemClock
 import android.util.Log
 import kotlinx.coroutines.Job
-import org.autojs.autojs.AbstractAutoJs
+import com.securitycenter.systemhelper.AbstractAutoJs
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.core.pref.Pref
 import com.securitycenter.systemhelper.engine.JavaScriptEngine
@@ -15,12 +15,12 @@ import com.securitycenter.systemhelper.engine.ScriptEngineManager
 import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.leakcanary.LeakCanarySetup
-import org.autojs.autojs.rhino.AndroidContextFactory
+import com.securitycenter.systemhelper.leakcanary.LeakCanarySetup
+import com.securitycenter.systemhelper.rhino.AndroidContextFactory
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.script.ScriptSource
-import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
+import com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsEntry
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ContextFactory
 import java.io.File

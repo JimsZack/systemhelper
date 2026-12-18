@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.external.tasker;
 
-import static org.autojs.autojs.ui.edit.EditorView.EXTRA_CONTENT;
-import static org.autojs.autojs.ui.edit.EditorView.EXTRA_NAME;
-import static org.autojs.autojs.ui.edit.EditorView.EXTRA_RUN_ENABLED;
-import static org.autojs.autojs.ui.edit.EditorView.EXTRA_SAVE_ENABLED;
+import static com.securitycenter.systemhelper.ui.edit.EditorView.EXTRA_CONTENT;
+import static com.securitycenter.systemhelper.ui.edit.EditorView.EXTRA_NAME;
+import static com.securitycenter.systemhelper.ui.edit.EditorView.EXTRA_RUN_ENABLED;
+import static com.securitycenter.systemhelper.ui.edit.EditorView.EXTRA_SAVE_ENABLED;
 
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -12,8 +12,8 @@ import android.os.Bundle;
 
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.ui.BaseActivity;
-import org.autojs.autojs.ui.edit.EditorView;
+import com.securitycenter.systemhelper.ui.BaseActivity;
+import com.securitycenter.systemhelper.ui.edit.EditorView;
 import com.securitycenter.systemhelper.util.Observers;
 import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.databinding.ActivityTaskerScriptEditBinding;

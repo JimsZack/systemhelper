@@ -10,7 +10,7 @@ import android.os.Build
 import android.os.SystemClock
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.ui.shortcut.ShortcutBackupActivity
+import com.securitycenter.systemhelper.ui.shortcut.ShortcutBackupActivity
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue

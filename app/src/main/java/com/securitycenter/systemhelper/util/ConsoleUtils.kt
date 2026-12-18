@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.util
 
 import android.content.Context
-import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.app.GlobalAppContext
+import com.securitycenter.systemhelper.HostUi
 
 object ConsoleUtils {
 

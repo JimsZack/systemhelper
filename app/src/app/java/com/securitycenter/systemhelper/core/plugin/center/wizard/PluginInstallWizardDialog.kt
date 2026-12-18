@@ -11,11 +11,11 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import com.securitycenter.systemhelper.core.plugin.center.PluginInfoDialogManager
 import com.securitycenter.systemhelper.core.plugin.guide.UpgradeGuideDocs
-import org.autojs.autojs.ui.dialog.InfoDialog
-import org.autojs.autojs.ui.wizard.WizardProfile
-import org.autojs.autojs.ui.wizard.WizardProfileController
-import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
-import org.autojs.autojs.ui.wizard.WizardUi
+import com.securitycenter.systemhelper.ui.dialog.InfoDialog
+import com.securitycenter.systemhelper.ui.wizard.WizardProfile
+import com.securitycenter.systemhelper.ui.wizard.WizardProfileController
+import com.securitycenter.systemhelper.ui.wizard.WizardSelectionPolicy
+import com.securitycenter.systemhelper.ui.wizard.WizardUi
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

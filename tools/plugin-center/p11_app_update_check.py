@@ -72,8 +72,8 @@ POSITIVE = 'md_buttonDefaultPositive'
 NEGATIVE = 'md_buttonDefaultNegative'
 
 OPEN_ABOUT_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var About = ctx.getClassLoader().loadClass('org.autojs.autojs.ui.settings.AboutActivity');
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
+var About = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.ui.settings.AboutActivity');
 function about() {
     var a = runtime.app.getCurrentActivity();
     return a != null && a.getClass() == About ? a : null;
@@ -97,12 +97,12 @@ sleep(500);
 """
 
 SAVE_JS = OPEN_ABOUT_JS + """
-var Updates = org.autojs.autojs.network.update.AppUpdates.INSTANCE;
+var Updates = com.securitycenter.systemhelper.network.update.AppUpdates.INSTANCE;
 var state = Updates.downloader(ctx).restore();
 if (state.getClass().getSimpleName() != 'Downloaded') throw new Error('No downloaded package: ' + state);
 for (var n = 0; n < 2; n++) {
     act.runOnUiThread(new java.lang.Runnable({ run: function () {
-        org.autojs.autojs.network.update.AppUpdateUi.INSTANCE.saveToDownload(act, state.getTarget(), state.getKey());
+        com.securitycenter.systemhelper.network.update.AppUpdateUi.INSTANCE.saveToDownload(act, state.getTarget(), state.getKey());
     } }));
     sleep(4000);
 }
@@ -111,15 +111,15 @@ for (var n = 0; n < 2; n++) {
 
 CHECK_DIALOG_JS = OPEN_ABOUT_JS + """
 act.runOnUiThread(new java.lang.Runnable({ run: function () {
-    new org.autojs.autojs.network.UpdateChecker.Builder(act)
-        .setPromptMode(org.autojs.autojs.network.UpdateChecker.PromptMode.DIALOG)
+    new com.securitycenter.systemhelper.network.UpdateChecker.Builder(act)
+        .setPromptMode(com.securitycenter.systemhelper.network.UpdateChecker.PromptMode.DIALOG)
         .setGitHubMainBranch('master').build().checkNow();
 } }));
 sleep(500);
 """
 
 PROBE_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var act = null;
 for (var i = 0; i < 50 && act == null; i++) {
     var a = runtime.app.getCurrentActivity();

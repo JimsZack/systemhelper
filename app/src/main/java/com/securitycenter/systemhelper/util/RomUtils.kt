@@ -9,7 +9,7 @@ import android.os.Process
 import android.provider.Settings
 import androidx.core.net.toUri
 import ezy.assist.compat.RomUtil
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.pref.Language
 import com.securitycenter.systemhelper.runtime.api.modules.sysprops.SystemProperties
 

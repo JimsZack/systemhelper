@@ -8,7 +8,7 @@ import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.view.ViewConfiguration
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.window.WindowRootProvider
 import com.securitycenter.systemhelper.core.accessibility.window.A11yWindowRootPolicy

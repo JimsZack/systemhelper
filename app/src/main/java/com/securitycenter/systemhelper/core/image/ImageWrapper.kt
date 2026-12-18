@@ -11,8 +11,8 @@ import com.securitycenter.systemhelper.annotation.ScriptInterface
 import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureTiming
 import com.securitycenter.systemhelper.core.opencv.Mat
 import com.securitycenter.systemhelper.core.opencv.OpenCVHelper
-import org.autojs.autojs.rhino.AutoJsContext
-import org.autojs.autojs.rhino.extension.AnyExtensions.toRuntimePath
+import com.securitycenter.systemhelper.rhino.AutoJsContext
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.toRuntimePath
 import com.securitycenter.systemhelper.pio.UncheckedIOException
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.Images

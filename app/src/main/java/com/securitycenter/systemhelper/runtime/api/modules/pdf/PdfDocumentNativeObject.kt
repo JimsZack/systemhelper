@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.pdf
 
 import com.securitycenter.systemhelper.core.plugin.pdf.PdfBitmapReceiver
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsLengthInRange
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsLengthInRange
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.pdf.PdfDocumentHandle
 import com.securitycenter.systemhelper.runtime.api.pdf.PdfMethods

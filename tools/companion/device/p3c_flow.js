@@ -10,14 +10,14 @@
 var app = context.getApplicationContext();
 var R = Packages.com.securitycenter.systemhelper.R;
 var companion = Packages.com.securitycenter.systemhelper.core.companion;
-var applyPkg = Packages.org.autojs.autojs.ui.companion.apply;
-var exportPkg = Packages.org.autojs.autojs.ui.companion.export;
-var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
+var applyPkg = Packages.com.securitycenter.systemhelper.ui.companion.apply;
+var exportPkg = Packages.com.securitycenter.systemhelper.ui.companion.export;
+var transfer = Packages.com.securitycenter.systemhelper.ui.settings.transfer;
 var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
 var OUT_DIR = new java.io.File(app.getFilesDir(), 'companion-p3c');
 OUT_DIR.mkdirs();
-var APPLY_ACTIVITY = 'org.autojs.autojs.ui.companion.apply.CompanionPackApplyActivity';
+var APPLY_ACTIVITY = 'com.securitycenter.systemhelper.ui.companion.apply.CompanionPackApplyActivity';
 var result = { phase: AJ6.phase, checks: [], data: {} };
 
 function check(name, ok, detail) {
@@ -96,8 +96,8 @@ function models() {
         var provider = new Packages.androidx.lifecycle.ViewModelProvider(act);
         return {
             act: act,
-            model: provider.get(classOf('org.autojs.autojs.ui.companion.apply.CompanionPackApplyModel')),
-            flow: provider.get(classOf('org.autojs.autojs.ui.companion.apply.CompanionApplyFlowModel')),
+            model: provider.get(classOf('com.securitycenter.systemhelper.ui.companion.apply.CompanionPackApplyModel')),
+            flow: provider.get(classOf('com.securitycenter.systemhelper.ui.companion.apply.CompanionApplyFlowModel')),
         };
     });
 }
@@ -513,7 +513,7 @@ function filesSetupPhase() {
 
 function filesCheckPhase() {
     var root = workingDirectory();
-    var repository = new Packages.org.autojs.autojs.storage.history.TrashRepository(app);
+    var repository = new Packages.com.securitycenter.systemhelper.storage.history.TrashRepository(app);
     var out = {};
     Object.keys(AJ6.files || {}).forEach(function (path) {
         var info = AJ6.files[path];

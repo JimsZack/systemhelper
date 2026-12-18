@@ -37,8 +37,8 @@ THREAD_OBJECT
   android.app.Instrumentation$InstrumentationThread.contextClassLoader
   dalvik.system.PathClassLoader.runtimeInternalObjects
   java.lang.Object[][]
-  org.autojs.autojs.AutoJs.instance (static)
-  org.autojs.autojs.AutoJs.devPluginService$delegate
+  com.securitycenter.systemhelper.AutoJs.instance (static)
+  com.securitycenter.systemhelper.AutoJs.devPluginService$delegate
   kotlin.SynchronizedLazyImpl._value
   org.autojs.autojs.pluginclient.DevPluginService.responseHandler
   org.autojs.autojs.pluginclient.DevPluginResponseHandler.mScriptExecutions

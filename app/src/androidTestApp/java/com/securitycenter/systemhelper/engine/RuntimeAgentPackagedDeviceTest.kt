@@ -7,7 +7,7 @@ import android.os.ParcelFileDescriptor
 import android.view.WindowManager
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
+import com.securitycenter.systemhelper.apkbuilder.template.RemoteApkBuildClient
 import com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentLinkController
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig

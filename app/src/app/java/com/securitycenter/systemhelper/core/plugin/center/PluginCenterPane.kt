@@ -10,10 +10,10 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import com.securitycenter.systemhelper.core.plugin.center.PluginCenterFragment.Sort
 import com.securitycenter.systemhelper.core.plugin.center.category.PluginCenterCategoryController
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.ui.widget.ColumnGridDividers
-import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
-import org.autojs.autojs.ui.widget.PlaceKeepingGridLayoutManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.ui.widget.ColumnGridDividers
+import com.securitycenter.systemhelper.ui.widget.ColumnGridLayoutManager
+import com.securitycenter.systemhelper.ui.widget.PlaceKeepingGridLayoutManager
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.PluginCenterPaneBinding
 

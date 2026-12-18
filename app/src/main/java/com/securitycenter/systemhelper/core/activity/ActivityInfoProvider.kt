@@ -11,7 +11,7 @@ import android.os.Build.VERSION_CODES.TIRAMISU
 import android.util.Log
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityWindowInfo
-import org.autojs.autojs.app.AppOps.isUsageStatsPermissionGranted
+import com.securitycenter.systemhelper.app.AppOps.isUsageStatsPermissionGranted
 import com.securitycenter.systemhelper.core.accessibility.event.AccessibilityDelegate
 import com.securitycenter.systemhelper.core.accessibility.node.NodeLifecycle
 import com.securitycenter.systemhelper.core.accessibility.node.default

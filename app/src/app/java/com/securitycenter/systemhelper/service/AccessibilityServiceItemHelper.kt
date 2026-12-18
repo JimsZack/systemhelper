@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.service
 import android.content.Context
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityTool
-import org.autojs.autojs.ui.main.drawer.ServiceItemHelper
+import com.securitycenter.systemhelper.ui.main.drawer.ServiceItemHelper
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 

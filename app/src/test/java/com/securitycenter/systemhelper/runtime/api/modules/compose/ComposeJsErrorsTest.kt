@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.compose
 
 import com.securitycenter.systemhelper.core.plugin.compose.ComposeUiError
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import org.autojs.plugin.compose.api.ComposeUiContractException
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes as Codes

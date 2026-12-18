@@ -61,7 +61,7 @@ def main():
     adb('shell', 'run-as', args.package, 'rm', '-f', 'files/sdk37-audio-probe.json')
     adb('shell', 'input', 'keyevent', 'KEYCODE_WAKEUP')
     adb('shell', 'wm', 'dismiss-keyguard')
-    component = args.package + '/org.autojs.autojs.compat.AudioCompatibilityProbeActivity'
+    component = args.package + '/com.securitycenter.systemhelper.compat.AudioCompatibilityProbeActivity'
     # NEW_TASK | MULTIPLE_TASK guarantees onCreate even when the previous probe is on top.
     command = ['shell', 'am', 'start', '-W', '-f', '0x18000000', '-n', component, '--es', 'scenario', args.scenario,
                '--ez', 'tts', str(args.tts).lower()]

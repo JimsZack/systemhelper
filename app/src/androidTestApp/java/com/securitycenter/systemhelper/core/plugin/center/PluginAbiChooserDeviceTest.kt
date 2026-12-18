@@ -8,7 +8,7 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.R
 import kotlinx.coroutines.runBlocking

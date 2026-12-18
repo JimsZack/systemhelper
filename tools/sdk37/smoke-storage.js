@@ -6,7 +6,7 @@ threads.start(function () {
     const Environment = android.os.Environment;
     const MediaStore = android.provider.MediaStore;
     const resolver = context.getContentResolver();
-    const historyPackage = Packages.org.autojs.autojs.storage.history;
+    const historyPackage = Packages.com.securitycenter.systemhelper.storage.history;
     const directory = new File(Environment.getExternalStorageDirectory(), "sdk37-storage-" + config.caseId);
     requireProbe(directory.mkdir(), "Could not reserve a new shared-storage test directory");
     const path = new File(directory, "中文-file.js").getAbsolutePath();

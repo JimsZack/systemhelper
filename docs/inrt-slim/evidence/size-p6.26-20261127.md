@@ -166,7 +166,7 @@ resources.arsc 2,372,928 字节 (不压缩存储, zip 内 2,372,928 字节), 全
 | org.opencv | 6,649 | 0.31 |
 | com.bumptech | 3,672 | 0.30 |
 | com.bumptech.glide | 3,672 | 0.30 |
-| org.autojs.autojs.theme | 2,660 | 0.27 |
+| com.securitycenter.systemhelper.theme | 2,660 | 0.27 |
 | okhttp3 | 2,759 | 0.27 |
 | androidx.work | 2,736 | 0.26 |
 | com.securitycenter.systemhelper.util | 1,909 | 0.25 |
@@ -177,7 +177,7 @@ resources.arsc 2,372,928 字节 (不压缩存储, zip 内 2,372,928 字节), 全
 | androidx.recyclerview.widget | 2,154 | 0.21 |
 | androidx.room | 2,193 | 0.21 |
 | androidx.work.impl | 1,856 | 0.20 |
-| org.autojs.autojs.ui | 2,174 | 0.19 |
+| com.securitycenter.systemhelper.ui | 2,174 | 0.19 |
 | com.bumptech.glide.load | 2,205 | 0.18 |
 | androidx.window | 2,015 | 0.18 |
 | okhttp3.internal | 1,539 | 0.17 |
@@ -215,10 +215,10 @@ resources.arsc 2,372,928 字节 (不压缩存储, zip 内 2,372,928 字节), 全
 | kotlinx.coroutines.channels | 900 | 0.09 |
 | org.autojs.autojs.model | 712 | 0.09 |
 | android | 102 | 0.09 |
-| org.autojs.autojs.storage | 853 | 0.09 |
+| com.securitycenter.systemhelper.storage | 853 | 0.09 |
 | kotlin.collections.unsigned | 827 | 0.09 |
 | androidx.lifecycle | 914 | 0.08 |
-| org.autojs.autojs.rhino | 741 | 0.08 |
+| com.securitycenter.systemhelper.rhino | 741 | 0.08 |
 | androidx.transition | 971 | 0.08 |
 | com.afollestad | 814 | 0.08 |
 | com.afollestad.materialdialogs | 814 | 0.08 |

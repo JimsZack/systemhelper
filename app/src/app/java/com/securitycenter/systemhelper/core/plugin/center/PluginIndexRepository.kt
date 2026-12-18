@@ -17,7 +17,7 @@ import com.securitycenter.systemhelper.core.pref.optLong
 import com.securitycenter.systemhelper.core.pref.optObject
 import com.securitycenter.systemhelper.core.pref.optString
 import com.securitycenter.systemhelper.core.pref.putOrRemove
-import org.autojs.autojs.network.GitHubTokenStore
+import com.securitycenter.systemhelper.network.GitHubTokenStore
 import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

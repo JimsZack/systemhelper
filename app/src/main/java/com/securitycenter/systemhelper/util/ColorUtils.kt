@@ -12,8 +12,8 @@ import androidx.annotation.ColorInt
 import androidx.annotation.FloatRange
 import androidx.core.graphics.ColorUtils
 import com.securitycenter.systemhelper.core.image.ColorTable
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import java.math.RoundingMode
 import kotlin.math.abs
 import kotlin.math.roundToInt

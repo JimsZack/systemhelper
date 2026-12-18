@@ -2,12 +2,12 @@ package com.securitycenter.systemhelper.runtime.api
 
 import com.securitycenter.systemhelper.runtime.api.AppUtils.Companion.ActivityShortForm
 import com.securitycenter.systemhelper.runtime.api.ActivityShortForms.Lookup
-import org.autojs.autojs.ui.doc.DocumentationActivity
-import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.ui.project.BuildActivity
-import org.autojs.autojs.ui.settings.AboutActivity
-import org.autojs.autojs.ui.settings.PreferencesActivity
+import com.securitycenter.systemhelper.ui.doc.DocumentationActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.project.BuildActivity
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.settings.PreferencesActivity
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertSame
 import org.junit.Test

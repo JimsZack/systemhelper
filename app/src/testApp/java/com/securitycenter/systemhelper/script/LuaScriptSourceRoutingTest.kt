@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.script
 
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.runtime.api.Engines
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.ui.main.task.Task
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.ui.main.task.Task
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

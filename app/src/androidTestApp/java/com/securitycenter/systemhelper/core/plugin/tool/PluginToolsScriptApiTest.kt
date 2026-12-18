@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.tool
 
 import android.content.Context
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.center.PluginAuthorizationStore
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.plugin.center.PluginSignatureUtils

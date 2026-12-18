@@ -11,8 +11,8 @@ import android.os.Build
 import android.os.Bundle
 import com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager
 import com.securitycenter.systemhelper.core.pref.Language
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.AutoJs6HostSettingsContract

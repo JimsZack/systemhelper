@@ -3,9 +3,9 @@ package com.securitycenter.systemhelper.runtime.api.modules.colors
 import android.graphics.Color.BLACK
 import com.securitycenter.systemhelper.annotation.RhinoFunctionObjectBody
 import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.ensureArgumentsOnlyOne
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsIsEmpty
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.ensureArgumentsOnlyOne
 import com.securitycenter.systemhelper.runtime.api.StringReadable
 import com.securitycenter.systemhelper.runtime.api.modules.colors.Colors.parseRelativePercentage
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException

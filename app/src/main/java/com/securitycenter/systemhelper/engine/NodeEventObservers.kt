@@ -9,7 +9,7 @@ import android.os.BatteryManager
 import android.os.Build
 import android.service.notification.StatusBarNotification
 import android.view.KeyEvent
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityNotificationObserver
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceCallback

@@ -4,7 +4,7 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.rhino.AndroidClassLoader
+import com.securitycenter.systemhelper.rhino.AndroidClassLoader
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract
 import org.junit.Assert.assertEquals

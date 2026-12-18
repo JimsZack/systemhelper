@@ -3,9 +3,9 @@ package com.securitycenter.systemhelper.core.plugin.compose
 import android.content.ComponentCallbacks
 import android.content.Context
 import android.content.res.Configuration
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.ThemeColorMutable
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorMutable
 import org.autojs.plugin.compose.api.model.ThemeSpec
 
 /** One main-thread bridge per mounted view. ThemeColorManager stores a weak reference. */

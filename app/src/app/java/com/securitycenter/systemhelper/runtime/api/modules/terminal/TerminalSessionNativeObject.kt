@@ -4,7 +4,7 @@ import androidx.annotation.GuardedBy
 import com.securitycenter.systemhelper.core.eventloop.EventEmitter
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalJson
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalPluginException
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptDispatchQueueOverflowException
 import com.securitycenter.systemhelper.runtime.api.terminal.TerminalOutputReader

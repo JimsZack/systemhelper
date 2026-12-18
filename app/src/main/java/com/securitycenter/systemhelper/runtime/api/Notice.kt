@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api
 
 import android.app.NotificationManager
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 
 class Notice(scriptRuntime: ScriptRuntime) {

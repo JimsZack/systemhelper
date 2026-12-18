@@ -25,10 +25,10 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.ui.JsViewHelper
 import com.securitycenter.systemhelper.core.ui.UiContentHost
-import org.autojs.autojs.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.IUiPreviewService
 import org.autojs.plugin.ui.preview.UiPreviewContract

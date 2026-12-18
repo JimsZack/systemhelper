@@ -9,7 +9,7 @@ import io.reactivex.Observable
 import io.reactivex.schedulers.Schedulers
 import io.reactivex.subjects.BehaviorSubject
 import io.reactivex.subjects.Subject
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.annotation.ScriptInterface
 import com.securitycenter.systemhelper.core.http.LocalNetworkDiagnostics
 import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys

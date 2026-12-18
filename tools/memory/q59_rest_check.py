@@ -116,7 +116,7 @@ let waitPhase = (pred, timeoutMs) => {
 # DialogException, bad window token). Not connectIfNotNormallyClosed() either: the automatic start honours the plugin's
 # USER_STOPPED, which every stop sets, and stays STOPPED. detail() is the state of the owner's McpServerSessionController:
 # "starting" from just before its plugin call (McpServerPluginHost.openServer) until the opening is published.
-MCP_OWNER = r'''let tool = onMain(() => new org.autojs.autojs.app.tool.McpServerTool(app));
+MCP_OWNER = r'''let tool = onMain(() => new com.securitycenter.systemhelper.app.tool.McpServerTool(app));
 let ownerField = tool.getClass().getDeclaredField("owner");
 ownerField.setAccessible(true);
 let mcpOwner = ownerField.get(tool);
@@ -270,7 +270,7 @@ let open = () => suspending(Packages.kotlin.coroutines.EmptyCoroutineContext.INS
     new com.securitycenter.systemhelper.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions(null), cont));
 let close = (it) => { try { it.close(); } catch (e) { state.closeError = String(e); } };
 ''',
-    "apkbuild": r'''let Host = org.autojs.autojs.apkbuilder.template.ApkBuilderTemplatePluginHost.INSTANCE;
+    "apkbuild": r'''let Host = com.securitycenter.systemhelper.apkbuilder.template.ApkBuilderTemplatePluginHost.INSTANCE;
 let warnings = suspending(Packages.kotlinx.coroutines.Dispatchers.getIO(), (cont) => Host.unavailableWarnings(app, cont));
 if (warnings.size() > 0) { state.skip = String(warnings.get(0)); save(); exit(); }
 let open = () => {

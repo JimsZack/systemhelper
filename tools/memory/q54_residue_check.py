@@ -45,7 +45,7 @@ MARKERS = {
 
 SERVER_SCRIPT = r'''"ui";
 ui.layout(<frame><text text="Q54 server check" gravity="center"/></frame>);
-let Tool = org.autojs.autojs.app.tool.JsonSocketServerTool;
+let Tool = com.securitycenter.systemhelper.app.tool.JsonSocketServerTool;
 let app = context.getApplicationContext();
 let out = new java.io.File(app.getFilesDir(), "q54-server.json").getPath();
 let probe = new Tool(app);
@@ -61,7 +61,7 @@ setTimeout(() => {
 }, 2500);
 '''
 
-SERVER_STOP_SCRIPT = r'''let Tool = org.autojs.autojs.app.tool.JsonSocketServerTool;
+SERVER_STOP_SCRIPT = r'''let Tool = com.securitycenter.systemhelper.app.tool.JsonSocketServerTool;
 let app = context.getApplicationContext();
 let out = new java.io.File(app.getFilesDir(), "q54-server-stop.json").getPath();
 let state = JSON.parse(files.read(new java.io.File(app.getFilesDir(), "q54-server.json").getPath()));

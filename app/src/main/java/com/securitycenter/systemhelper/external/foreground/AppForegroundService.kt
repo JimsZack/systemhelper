@@ -6,7 +6,7 @@ import android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
 import android.os.Build
 import android.os.IBinder
 import android.util.Log
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.tool.ForegroundServiceCreator
 import com.securitycenter.systemhelper.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
 import com.securitycenter.systemhelper.R

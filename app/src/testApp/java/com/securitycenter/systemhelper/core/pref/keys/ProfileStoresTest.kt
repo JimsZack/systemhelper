@@ -7,10 +7,10 @@ import com.securitycenter.systemhelper.core.plugin.jvm.JvmSourceProviderSelectio
 import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.SettingKind
 import com.securitycenter.systemhelper.core.pref.SettingsRegistry
-import org.autojs.autojs.network.UpdateIgnoreStore
-import org.autojs.autojs.ui.project.BuildConfigStore
-import org.autojs.autojs.ui.wizard.WizardProfile
-import org.autojs.autojs.ui.wizard.WizardProfileStore
+import com.securitycenter.systemhelper.network.UpdateIgnoreStore
+import com.securitycenter.systemhelper.ui.project.BuildConfigStore
+import com.securitycenter.systemhelper.ui.wizard.WizardProfile
+import com.securitycenter.systemhelper.ui.wizard.WizardProfileStore
 import org.autojs.plugin.jvmsource.api.JvmSourceLanguage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

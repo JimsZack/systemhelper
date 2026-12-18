@@ -23,8 +23,8 @@ import com.securitycenter.systemhelper.R
  */
 object LauncherIconComponents {
 
-    const val ALIAS_ADAPTIVE = "org.autojs.autojs.launcher.AdaptiveIconAlias"
-    const val ALIAS_TRANSPARENT_BACKGROUND = "org.autojs.autojs.launcher.TransparentBackgroundIconAlias"
+    const val ALIAS_ADAPTIVE = "com.securitycenter.systemhelper.launcher.AdaptiveIconAlias"
+    const val ALIAS_TRANSPARENT_BACKGROUND = "com.securitycenter.systemhelper.launcher.TransparentBackgroundIconAlias"
 
     /**
      * True when the transparent background component is the enabled one (or the only one, before Android 8.0). The

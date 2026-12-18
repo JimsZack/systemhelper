@@ -23,9 +23,9 @@ import com.securitycenter.systemhelper.core.plugin.installer.PackageChangeObserv
 import com.securitycenter.systemhelper.core.pref.DeploymentKind
 import com.securitycenter.systemhelper.core.pref.archive.ImportEnvironment
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorFont
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager
-import org.autojs.autojs.ui.edit.editor.ace.font.FontDownloadEvent
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFont
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontManager
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontDownloadEvent
 import com.securitycenter.systemhelper.util.EnvironmentUtils
 import com.securitycenter.systemhelper.util.WorkingDirectoryPathPolicy
 import java.io.File

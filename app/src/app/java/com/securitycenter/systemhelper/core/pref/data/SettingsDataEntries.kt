@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.pref.data
 import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveException
 import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveWriter
-import org.autojs.autojs.theme.library.ColorLibraryJson
+import com.securitycenter.systemhelper.theme.library.ColorLibraryJson
 import java.time.ZoneId
 
 /**

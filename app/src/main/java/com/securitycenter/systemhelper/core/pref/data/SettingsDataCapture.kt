@@ -6,8 +6,8 @@ import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveWriter
 import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
-import org.autojs.autojs.theme.library.ColorLibraryJson
-import org.autojs.autojs.theme.library.ColorLibraryRepository
+import com.securitycenter.systemhelper.theme.library.ColorLibraryJson
+import com.securitycenter.systemhelper.theme.library.ColorLibraryRepository
 import com.securitycenter.systemhelper.BuildConfig
 
 /**

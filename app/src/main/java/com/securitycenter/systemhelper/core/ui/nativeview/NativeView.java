@@ -4,7 +4,7 @@ import android.view.View;
 import com.securitycenter.systemhelper.core.ui.JsViewHelper;
 import com.securitycenter.systemhelper.core.ui.ViewExtras;
 import com.securitycenter.systemhelper.core.ui.attribute.ViewAttributes;
-import org.autojs.autojs.rhino.NativeJavaObjectWithPrototype;
+import com.securitycenter.systemhelper.rhino.NativeJavaObjectWithPrototype;
 import com.securitycenter.systemhelper.runtime.ScriptRuntime;
 import com.securitycenter.systemhelper.util.RhinoUtils;
 import org.mozilla.javascript.Scriptable;

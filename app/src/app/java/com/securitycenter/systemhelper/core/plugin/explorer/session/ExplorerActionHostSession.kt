@@ -31,8 +31,8 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import com.securitycenter.systemhelper.runtime.api.Mime
-import org.autojs.autojs.storage.history.TrashMoveRecoveryRequiredException
-import org.autojs.autojs.storage.history.TrashRepository
+import com.securitycenter.systemhelper.storage.history.TrashMoveRecoveryRequiredException
+import com.securitycenter.systemhelper.storage.history.TrashRepository
 import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionKeys
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionValues

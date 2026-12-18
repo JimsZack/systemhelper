@@ -15,10 +15,10 @@ import android.os.SystemClock
 import android.util.Log
 import android.view.Display
 import androidx.annotation.VisibleForTesting
-import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
-import org.autojs.autojs.App
+import com.securitycenter.systemhelper.AbstractAutoJs.Companion.isInrt
+import com.securitycenter.systemhelper.App
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.shizuku.IUserService
 import com.securitycenter.systemhelper.core.shizuku.UserService
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest

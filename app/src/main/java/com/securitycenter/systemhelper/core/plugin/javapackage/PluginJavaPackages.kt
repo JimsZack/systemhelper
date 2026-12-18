@@ -11,7 +11,7 @@ import android.util.Log
 import androidx.core.content.pm.PackageInfoCompat
 import dalvik.system.DexClassLoader
 import dalvik.system.PathClassLoader
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.center.PluginDefaultEnabledPolicy
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.plugin.center.PluginStateChangeRegistry

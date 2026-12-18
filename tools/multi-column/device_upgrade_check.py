@@ -34,7 +34,7 @@ import sys
 import tempfile
 import time
 
-TEST_CLASS = "org.autojs.autojs.ui.widget.MultiColumnUpgradeDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.ui.widget.MultiColumnUpgradeDeviceTest"
 TEMP = "/data/local/tmp/mc-upgrade-prefs.xml"
 COLUMN = "key_$_explorer_columns_"
 # The column settings stored by the old version: (key, value, expected argument). zh-CN: 旧版本写入的列数设置.

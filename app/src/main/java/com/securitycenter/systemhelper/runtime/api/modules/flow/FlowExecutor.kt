@@ -13,7 +13,7 @@ import com.securitycenter.systemhelper.core.automator.flow.FlowScope
 import com.securitycenter.systemhelper.core.automator.flow.FlowTaskStack
 import com.securitycenter.systemhelper.core.looper.Loopers
 import com.securitycenter.systemhelper.core.looper.Timer
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE

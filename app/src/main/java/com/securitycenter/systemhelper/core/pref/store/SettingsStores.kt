@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.pref.store
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import java.io.File
 import java.util.concurrent.CopyOnWriteArrayList
 

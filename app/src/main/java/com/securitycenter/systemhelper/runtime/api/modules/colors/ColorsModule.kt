@@ -27,15 +27,15 @@ import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorValues.ra
 import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorValues.red as redOf
 import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorValues.typeError
 import com.securitycenter.systemhelper.runtime.api.modules.jsox.JsoxValues
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.color.ColorHarmony
-import org.autojs.autojs.theme.color.ColorQuantizer
-import org.autojs.autojs.theme.color.ColorVisionSimulation
-import org.autojs.autojs.theme.color.OkColor
-import org.autojs.autojs.theme.color.OkLab
-import org.autojs.autojs.theme.color.OkLch
-import org.autojs.autojs.theme.color.ThemeColorDerivation
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.color.ColorHarmony
+import com.securitycenter.systemhelper.theme.color.ColorQuantizer
+import com.securitycenter.systemhelper.theme.color.ColorVisionSimulation
+import com.securitycenter.systemhelper.theme.color.OkColor
+import com.securitycenter.systemhelper.theme.color.OkLab
+import com.securitycenter.systemhelper.theme.color.OkLch
+import com.securitycenter.systemhelper.theme.color.ThemeColorDerivation
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject

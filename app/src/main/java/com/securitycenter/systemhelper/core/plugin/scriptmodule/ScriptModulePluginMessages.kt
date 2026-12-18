@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.plugin.scriptmodule
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.scriptmodule.ScriptModulePluginState.Reason
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

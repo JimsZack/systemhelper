@@ -20,8 +20,8 @@ TEST_APK = REPO / 'app/build/outputs/apk/androidTest/app/debug/app-app-debug-and
 PKG = 'com.securitycenter.systemhelper'
 RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
 CLASSES = [
-    'org.autojs.autojs.ui.floating.CircularMenuMoreDialogInstrumentationTest',
-    'org.autojs.autojs.app.CircularMenuOperationDialogInstrumentationTest',
+    'com.securitycenter.systemhelper.ui.floating.CircularMenuMoreDialogInstrumentationTest',
+    'com.securitycenter.systemhelper.app.CircularMenuOperationDialogInstrumentationTest',
     'com.securitycenter.systemhelper.runtime.api.WrappedShizukuTopActivityInstrumentationTest',
 ]
 

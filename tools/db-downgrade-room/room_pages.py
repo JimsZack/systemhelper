@@ -43,7 +43,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_DIR = ROOT / "app/schemas"
 DEFAULT_PACKAGE = "com.securitycenter.systemhelper"
 RUNNER = "androidx.test.runner.AndroidJUnitRunner"
-PAGES_TEST = "org.autojs.autojs.storage.database.RoomDowngradePagesDeviceTest"
+PAGES_TEST = "com.securitycenter.systemhelper.storage.database.RoomDowngradePagesDeviceTest"
 PAGES_ARGUMENT = "autojs.dbDowngrade.pages"
 DEVICE_TMP = "/data/local/tmp/aj6-db-downgrade-room"
 COMPANIONS = ("-wal", "-shm", "-journal")
@@ -253,9 +253,9 @@ def keystore_seeds(package):
 
 def databases(package):
     return [
-        Database("history", "org.autojs.autojs.storage.history.HistoryDatabase", "history-database.db", "revision", history_seeds),
-        Database("color", "org.autojs.autojs.theme.app.ColorHistoryDatabase", "color-history-database.db", "color_library", color_seeds),
-        Database("keystore", "org.autojs.autojs.apkbuilder.keystore.KeyStoreDatabase", "keystore-database", "KeyStore", keystore_seeds(package)),
+        Database("history", "com.securitycenter.systemhelper.storage.history.HistoryDatabase", "history-database.db", "revision", history_seeds),
+        Database("color", "com.securitycenter.systemhelper.theme.app.ColorHistoryDatabase", "color-history-database.db", "color_library", color_seeds),
+        Database("keystore", "com.securitycenter.systemhelper.apkbuilder.keystore.KeyStoreDatabase", "keystore-database", "KeyStore", keystore_seeds(package)),
     ]
 
 

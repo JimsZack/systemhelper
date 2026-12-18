@@ -58,7 +58,7 @@
             android:permission="org.autojs.permission.PLUGIN"
             android:process=":agent_callback_death" />
         <activity
-            android:name="org.autojs.autojs.ui.pager.ScrollControllableViewPagerTestActivity"
+            android:name="com.securitycenter.systemhelper.ui.pager.ScrollControllableViewPagerTestActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Material.Light.NoActionBar" />
         <activity android:name="com.securitycenter.systemhelper.engine.BunAutomationFixtureActivity" android:exported="true" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:process=":bun_automation_fixture" android:launchMode="singleTask" android:label="Bun Automation Fixture">

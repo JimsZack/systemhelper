@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.ParcelFileDescriptor
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants as Grants
 import org.json.JSONArray
 import org.json.JSONObject

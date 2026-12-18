@@ -33,7 +33,7 @@ try {
         if (!Packages.com.securitycenter.systemhelper.util.DocsUtils.isOfflineSourceSelected()) {
             throw new Error("Select offline documentation before running this case");
         }
-        let intent = new android.content.Intent(activity, Packages.org.autojs.autojs.ui.doc.DocumentationActivity);
+        let intent = new android.content.Intent(activity, Packages.com.securitycenter.systemhelper.ui.doc.DocumentationActivity);
         intent.putExtra("url", "https://offline-docs.autojs6.local/" + config.docsPage);
         activity.startActivity(intent);
     } else if (config.route === "html") {

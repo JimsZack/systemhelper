@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.engine
 
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.core.console.ConsoleInputRequest
 import com.securitycenter.systemhelper.core.console.ConsoleLogFormat

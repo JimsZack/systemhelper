@@ -13,9 +13,9 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
 import com.securitycenter.systemhelper.model.explorer.ExplorerRecentList
 import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction
 import com.securitycenter.systemhelper.runtime.api.modules.files.BatchRenameJournalLimits
-import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization
-import org.autojs.autojs.ui.widget.MultiColumnPolicy
-import org.autojs.autojs.ui.widget.MultiColumnStore
+import com.securitycenter.systemhelper.ui.explorer.ExplorerMenuCustomization
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.MultiColumnStore
 import com.securitycenter.systemhelper.util.EnvironmentUtils
 import com.securitycenter.systemhelper.util.WorkingDirectoryPathPolicy
 import com.securitycenter.systemhelper.R
@@ -125,16 +125,16 @@ object ExplorerKeys : SettingsDomain {
     // zh-CN: 文件管理器的排序方式, 以类 `ExplorerItemManager.SortConfig` 命名 (P4.2, 附录 C Q18); 排序类型为 `ExplorerItemManager.SORT_TYPE_*` 的值 (0x10 = 按名称).
 
     @JvmField
-    val EXPLORER_FILE_SORT_TYPE = SettingKey.Int(name = "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.file_sort_type", category = EXPLORER, default = SettingDefault.of(0x10))
+    val EXPLORER_FILE_SORT_TYPE = SettingKey.Int(name = "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.file_sort_type", category = EXPLORER, default = SettingDefault.of(0x10))
 
     @JvmField
-    val EXPLORER_DIR_SORT_TYPE = SettingKey.Int(name = "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_sort_type", category = EXPLORER, default = SettingDefault.of(0x10))
+    val EXPLORER_DIR_SORT_TYPE = SettingKey.Int(name = "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_sort_type", category = EXPLORER, default = SettingDefault.of(0x10))
 
     @JvmField
-    val EXPLORER_FILE_ASCENDING = SettingKey.Bool(name = "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.file_ascending", category = EXPLORER, default = SettingDefault.of(true))
+    val EXPLORER_FILE_ASCENDING = SettingKey.Bool(name = "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.file_ascending", category = EXPLORER, default = SettingDefault.of(true))
 
     @JvmField
-    val EXPLORER_DIR_ASCENDING = SettingKey.Bool(name = "org.autojs.autojs.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_ascending", category = EXPLORER, default = SettingDefault.of(true))
+    val EXPLORER_DIR_ASCENDING = SettingKey.Bool(name = "com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager\$SortConfig.dir_ascending", category = EXPLORER, default = SettingDefault.of(true))
 
     // The favorites and the recent items of the path menu (docs/explorer/ROADMAP.md P2.1, T5 / T6). The lists are read
     // and changed through favorites() / editFavorites() and recentItems() / editRecentItems() below.

@@ -5,7 +5,7 @@ import android.graphics.drawable.GradientDrawable
 import android.text.format.Formatter
 import android.view.ViewStub
 import androidx.core.view.isVisible
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

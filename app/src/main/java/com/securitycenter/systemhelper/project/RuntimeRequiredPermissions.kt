@@ -1,4 +1,4 @@
-package org.autojs.autojs.project
+package com.securitycenter.systemhelper.project
 
 /**
  * Permissions that every packaged app keeps whatever the `permissions` of its project, because the runtime

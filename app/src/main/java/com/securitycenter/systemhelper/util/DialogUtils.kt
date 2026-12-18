@@ -24,11 +24,11 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.event.BackCompat
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs.theme.preference.LongClickablePreferenceLike
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.dialog.DialogWidgetColors
+import com.securitycenter.systemhelper.theme.preference.LongClickablePreferenceLike
 import com.securitycenter.systemhelper.util.ViewUtils.setLinesEllipsizedIndividually
 import com.securitycenter.systemhelper.R
 import java.util.Locale

@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.plugin.guide
 
 import android.content.Context
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 
 /**
  * The documentation page "Upgrading from 6.7 to 6.8" (docs/feedback-680/ROADMAP.md P5.2 / P5.3), opened from the Plugin

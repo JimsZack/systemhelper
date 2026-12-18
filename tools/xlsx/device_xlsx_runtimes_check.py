@@ -494,7 +494,7 @@ def launcher(serial):
     listed = adb(serial, "shell", "cmd", "package", "query-activities", "--brief", "-a", "android.intent.action.MAIN",
                  "-c", "android.intent.category.LAUNCHER", HOST)
     own = [line.strip() for line in listed.splitlines() if line.strip().startswith(HOST + "/") and "leakcanary" not in line]
-    return own[0] if own else f"{HOST}/org.autojs.autojs.ui.splash.SplashActivity"
+    return own[0] if own else f"{HOST}/com.securitycenter.systemhelper.ui.splash.SplashActivity"
 
 
 def push_text(serial, text, remote):
@@ -523,7 +523,7 @@ def foreground(serial, stop=False):
     deadline = time.time() + 30
     while time.time() < deadline:
         resumed = adb(serial, "shell", "dumpsys activity activities | grep -E 'topResumedActivity|ResumedActivity:'", check=False)
-        if f"{HOST}/org.autojs.autojs.ui.main.MainActivity" in resumed:
+        if f"{HOST}/com.securitycenter.systemhelper.ui.main.MainActivity" in resumed:
             break
         time.sleep(0.5)
     time.sleep(1.5)

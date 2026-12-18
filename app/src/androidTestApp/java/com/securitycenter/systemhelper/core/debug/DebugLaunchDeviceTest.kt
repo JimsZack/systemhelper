@@ -1,13 +1,13 @@
 package com.securitycenter.systemhelper.core.debug
 
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.script.StringScriptSource
-import org.autojs.autojs.timing.TimedTask
-import org.autojs.autojs.timing.TimedTaskScheduler
+import com.securitycenter.systemhelper.timing.TimedTask
+import com.securitycenter.systemhelper.timing.TimedTaskScheduler
 import org.joda.time.LocalDateTime
 import org.junit.After
 import org.junit.Assert.assertEquals

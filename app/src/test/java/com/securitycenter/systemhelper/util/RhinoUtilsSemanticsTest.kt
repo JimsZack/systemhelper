@@ -22,7 +22,7 @@ import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.TopLevel
 import org.mozilla.javascript.Undefined
 import org.mozilla.javascript.Wrapper
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime
 
 class RhinoUtilsSemanticsTest {

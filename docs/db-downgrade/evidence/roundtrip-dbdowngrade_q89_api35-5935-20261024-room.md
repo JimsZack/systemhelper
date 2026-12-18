@@ -76,7 +76,7 @@
 
 ## androidTest (同一 AVD, 10:48)
 
-`am instrument -w -r -e class org.autojs.autojs.storage.database.RoomDowngradeTest,org.autojs.autojs.storage.database.TaskDatabaseRecoveryTest,org.autojs.autojs.storage.history.HistoryDatabaseMigrationTest,org.autojs.autojs.theme.app.ColorHistoryDatabaseMigrationTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner`: OK (20 tests).
+`am instrument -w -r -e class com.securitycenter.systemhelper.storage.database.RoomDowngradeTest,com.securitycenter.systemhelper.storage.database.TaskDatabaseRecoveryTest,com.securitycenter.systemhelper.storage.history.HistoryDatabaseMigrationTest,com.securitycenter.systemhelper.theme.app.ColorHistoryDatabaseMigrationTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner`: OK (20 tests).
 
 | 类 | 用例数 | 结果 |
 | --- | --- | --- |

@@ -11,7 +11,7 @@ import android.os.Bundle
 import android.os.IBinder
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.app.tool.DebugAdapterOwner
+import com.securitycenter.systemhelper.app.tool.DebugAdapterOwner
 import com.securitycenter.systemhelper.core.debug.DebugCore
 import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
 import com.securitycenter.systemhelper.core.plugin.ServiceBindingLease

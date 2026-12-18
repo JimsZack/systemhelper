@@ -6,7 +6,7 @@ import androidx.annotation.StringRes
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.core.ui.JsViewHelper
 import com.securitycenter.systemhelper.core.ui.ViewExtras
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.compose.Compose
 import com.securitycenter.systemhelper.runtime.api.modules.compose.ComposeNode

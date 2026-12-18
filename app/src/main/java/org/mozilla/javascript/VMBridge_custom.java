@@ -2,7 +2,7 @@ package org.mozilla.javascript;
 
 import android.util.Log;
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
-import org.autojs.autojs.rhino.AutoJsContext;
+import com.securitycenter.systemhelper.rhino.AutoJsContext;
 import org.mozilla.javascript.jdk18.VMBridge_jdk18;
 
 import java.lang.ref.WeakReference;

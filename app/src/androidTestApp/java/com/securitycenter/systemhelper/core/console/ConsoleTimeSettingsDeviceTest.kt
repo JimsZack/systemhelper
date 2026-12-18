@@ -9,7 +9,7 @@ import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import com.securitycenter.systemhelper.core.ui.widget.JsConsoleView
 import com.securitycenter.systemhelper.core.ui.widget.JsGlobalConsoleView
 import com.securitycenter.systemhelper.tool.UiHandler
-import org.autojs.autojs.ui.log.LogPageConsoleSettings
+import com.securitycenter.systemhelper.ui.log.LogPageConsoleSettings
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Test

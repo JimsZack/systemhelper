@@ -9,7 +9,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalLauncher
 import com.securitycenter.systemhelper.core.plugin.terminal.TerminalPluginHost
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import org.json.JSONObject
 import org.junit.Assert.*
 import org.junit.Test

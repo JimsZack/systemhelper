@@ -4,7 +4,7 @@ import android.content.Context;
 import android.os.Handler;
 import android.util.Log;
 import android.view.KeyEvent;
-import org.autojs.autojs.AutoJs;
+import com.securitycenter.systemhelper.AutoJs;
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService;
 import com.securitycenter.systemhelper.core.accessibility.OnKeyListener;
 import com.securitycenter.systemhelper.core.inputevent.InputEventObserver;

@@ -986,67 +986,67 @@
       "referenced": 12068,
       "bytes": 1663543
      },
-     "org.autojs.autojs.ui": {
+     "com.securitycenter.systemhelper.ui": {
       "defined": 3797,
       "referenced": 4214,
       "bytes": 365236
      },
-     "org.autojs.autojs.ui.floating": {
+     "com.securitycenter.systemhelper.ui.floating": {
       "defined": 885,
       "referenced": 1001,
       "bytes": 92353
      },
-     "org.autojs.autojs.ui.floating.layoutinspector": {
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector": {
       "defined": 797,
       "referenced": 906,
       "bytes": 83953
      },
-     "org.autojs.autojs.ui.floating.layoutinspector.search": {
+     "com.securitycenter.systemhelper.ui.floating.layoutinspector.search": {
       "defined": 392,
       "referenced": 412,
       "bytes": 41342
      },
-     "org.autojs.autojs.ui.widget": {
+     "com.securitycenter.systemhelper.ui.widget": {
       "defined": 532,
       "referenced": 692,
       "bytes": 45857
      },
-     "org.autojs.autojs.ui.accessibility": {
+     "com.securitycenter.systemhelper.ui.accessibility": {
       "defined": 504,
       "referenced": 515,
       "bytes": 50020
      },
-     "org.autojs.autojs.ui.edit": {
+     "com.securitycenter.systemhelper.ui.edit": {
       "defined": 369,
       "referenced": 377,
       "bytes": 40295
      },
-     "org.autojs.autojs.ui.edit.editor": {
+     "com.securitycenter.systemhelper.ui.edit.editor": {
       "defined": 369,
       "referenced": 377,
       "bytes": 40295
      },
-     "org.autojs.autojs.ui.settings": {
+     "com.securitycenter.systemhelper.ui.settings": {
       "defined": 307,
       "referenced": 311,
       "bytes": 36234
      },
-     "org.autojs.autojs.theme": {
+     "com.securitycenter.systemhelper.theme": {
       "defined": 3097,
       "referenced": 3242,
       "bytes": 325245
      },
-     "org.autojs.autojs.theme.intelligent": {
+     "com.securitycenter.systemhelper.theme.intelligent": {
       "defined": 1017,
       "referenced": 1027,
       "bytes": 112211
      },
-     "org.autojs.autojs.theme.library": {
+     "com.securitycenter.systemhelper.theme.library": {
       "defined": 681,
       "referenced": 681,
       "bytes": 80964
      },
-     "org.autojs.autojs.theme.app": {
+     "com.securitycenter.systemhelper.theme.app": {
       "defined": 408,
       "referenced": 412,
       "bytes": 41737
@@ -1071,37 +1071,37 @@
       "referenced": 1006,
       "bytes": 99139
      },
-     "org.autojs.autojs.storage": {
+     "com.securitycenter.systemhelper.storage": {
       "defined": 888,
       "referenced": 916,
       "bytes": 97102
      },
-     "org.autojs.autojs.storage.history": {
+     "com.securitycenter.systemhelper.storage.history": {
       "defined": 610,
       "referenced": 615,
       "bytes": 64652
      },
-     "org.autojs.autojs.app": {
+     "com.securitycenter.systemhelper.app": {
       "defined": 875,
       "referenced": 892,
       "bytes": 83505
      },
-     "org.autojs.autojs.app.tool": {
+     "com.securitycenter.systemhelper.app.tool": {
       "defined": 654,
       "referenced": 659,
       "bytes": 69694
      },
-     "org.autojs.autojs.network": {
+     "com.securitycenter.systemhelper.network": {
       "defined": 781,
       "referenced": 798,
       "bytes": 76208
      },
-     "org.autojs.autojs.network.update": {
+     "com.securitycenter.systemhelper.network.update": {
       "defined": 444,
       "referenced": 451,
       "bytes": 44397
      },
-     "org.autojs.autojs.rhino": {
+     "com.securitycenter.systemhelper.rhino": {
       "defined": 741,
       "referenced": 761,
       "bytes": 87165

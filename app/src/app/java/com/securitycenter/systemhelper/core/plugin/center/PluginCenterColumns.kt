@@ -3,10 +3,10 @@ package com.securitycenter.systemhelper.core.plugin.center
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.ui.explorer.ExplorerDialogWidth
-import org.autojs.autojs.ui.widget.ColumnPolicy
-import org.autojs.autojs.ui.widget.ColumnsDialog
-import org.autojs.autojs.ui.widget.MultiColumnPolicy
+import com.securitycenter.systemhelper.ui.explorer.ExplorerDialogWidth
+import com.securitycenter.systemhelper.ui.widget.ColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.ColumnsDialog
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPolicy
 import com.securitycenter.systemhelper.R
 
 /**

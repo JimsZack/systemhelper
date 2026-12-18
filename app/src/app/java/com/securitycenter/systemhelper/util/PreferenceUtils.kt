@@ -1,10 +1,10 @@
 package com.securitycenter.systemhelper.util
 
 import androidx.preference.Preference
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.preference.PreferenceButtonColorMutable
-import org.autojs.autojs.theme.preference.PreferenceSummaryColorMutable
-import org.autojs.autojs.theme.preference.PreferenceTitleColorMutable
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.preference.PreferenceButtonColorMutable
+import com.securitycenter.systemhelper.theme.preference.PreferenceSummaryColorMutable
+import com.securitycenter.systemhelper.theme.preference.PreferenceTitleColorMutable
 import com.securitycenter.systemhelper.R
 
 object PreferenceUtils {

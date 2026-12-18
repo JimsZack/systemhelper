@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.util;
 
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 
 import io.reactivex.Observer;
 import io.reactivex.disposables.Disposable;

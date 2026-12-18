@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.util;
 
 import android.os.Handler;
 import androidx.annotation.NonNull;
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.ExecutorService;

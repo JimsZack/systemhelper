@@ -18,7 +18,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.debug.DebugCore
 import com.securitycenter.systemhelper.core.debug.DebugServerHost
 import com.securitycenter.systemhelper.core.plugin.AidlPluginHost

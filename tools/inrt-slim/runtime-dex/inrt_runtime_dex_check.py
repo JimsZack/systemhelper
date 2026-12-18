@@ -38,7 +38,7 @@ ROOT = Path(__file__).resolve().parents[3]
 INRT = "com.securitycenter.systemhelper.inrt"
 INRT_TEST = INRT + ".test"
 RUNNER = f"{INRT_TEST}/androidx.test.runner.AndroidJUnitRunner"
-DEFAULT_CLASSES = ["org.autojs.autojs.rhino.ClassFileDexerDeviceTest"]
+DEFAULT_CLASSES = ["com.securitycenter.systemhelper.rhino.ClassFileDexerDeviceTest"]
 STATUS = {0: "PASS", -2: "FAIL", -1: "ERROR", -3: "SKIP", -4: "SKIP"}
 
 

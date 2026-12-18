@@ -18,7 +18,7 @@
         <intent
                 android:action="android.intent.action.VIEW"
                 android:targetPackage="com.securitycenter.systemhelper"
-                android:targetClass="org.autojs.autojs.ui.settings.PreferencesActivity" />
+                android:targetClass="com.securitycenter.systemhelper.ui.settings.PreferencesActivity" />
         <categories android:name="android.shortcut.conversation" />
     </shortcut>
     <shortcut
@@ -31,7 +31,7 @@
         <intent
                 android:action="android.intent.action.VIEW"
                 android:targetPackage="com.securitycenter.systemhelper"
-                android:targetClass="org.autojs.autojs.ui.doc.DocumentationActivity" />
+                android:targetClass="com.securitycenter.systemhelper.ui.doc.DocumentationActivity" />
         <categories android:name="android.shortcut.conversation" />
     </shortcut>
     <shortcut
@@ -44,7 +44,7 @@
         <intent
                 android:action="android.intent.action.VIEW"
                 android:targetPackage="com.securitycenter.systemhelper"
-                android:targetClass="org.autojs.autojs.ui.log.LogActivity" />
+                android:targetClass="com.securitycenter.systemhelper.ui.log.LogActivity" />
         <categories android:name="android.shortcut.conversation" />
     </shortcut>
     <shortcut

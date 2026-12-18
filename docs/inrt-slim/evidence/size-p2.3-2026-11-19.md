@@ -165,7 +165,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | androidx | 40,779 | 3.91 |
 | com.securitycenter.systemhelper.runtime | 36,651 | 3.56 |
 | com | 29,880 | 2.93 |
-| org.autojs.autojs.ui | 27,770 | 2.73 |
+| com.securitycenter.systemhelper.ui | 27,770 | 2.73 |
 | kotlin | 26,845 | 2.36 |
 | com.securitycenter.systemhelper.engine | 12,478 | 1.65 |
 | org.autojs.plugin | 14,801 | 1.54 |
@@ -183,7 +183,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | androidx.constraintlayout | 4,723 | 0.66 |
 | kotlinx | 6,922 | 0.59 |
 | io.reactivex.internal.operators | 6,096 | 0.58 |
-| org.autojs.autojs.theme | 5,696 | 0.58 |
+| com.securitycenter.systemhelper.theme | 5,696 | 0.58 |
 | androidx.core | 7,251 | 0.56 |
 | kotlinx.coroutines | 5,259 | 0.47 |
 | com.legacy | 4,399 | 0.46 |
@@ -220,13 +220,13 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | androidx.core.view | 2,337 | 0.16 |
 | okio | 1,476 | 0.15 |
 | org.mozilla.universalchardet | 303 | 0.15 |
-| org.autojs.autojs.storage | 1,486 | 0.15 |
+| com.securitycenter.systemhelper.storage | 1,486 | 0.15 |
 | androidx.fragment | 1,445 | 0.14 |
 | org.mozilla.universalchardet.prober | 240 | 0.14 |
 | kotlinx.coroutines.flow | 1,476 | 0.14 |
 | androidx.fragment.app | 1,438 | 0.14 |
 | androidx.constraintlayout.motion | 1,030 | 0.14 |
-| org.autojs.autojs.apkbuilder | 1,156 | 0.14 |
+| com.securitycenter.systemhelper.apkbuilder | 1,156 | 0.14 |
 | androidx.constraintlayout.motion.widget | 910 | 0.13 |
 | org.autojs.plugin.r8compiler | 1,113 | 0.13 |
 | org.autojs.plugin.packagearchive | 1,035 | 0.13 |
@@ -242,7 +242,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | com.google.gson | 1,246 | 0.12 |
 | androidx.core.app | 1,409 | 0.11 |
 | android | 103 | 0.11 |
-| org.autojs.autojs.app | 1,231 | 0.11 |
+| com.securitycenter.systemhelper.app | 1,231 | 0.11 |
 | org.autojs.plugin.compose | 983 | 0.11 |
 | org.autojs.plugin.ai | 961 | 0.11 |
 | org.autojs.plugin.jvmsource | 889 | 0.11 |
@@ -260,7 +260,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | kotlinx.coroutines.channels | 900 | 0.09 |
 | kotlin.collections.unsigned | 827 | 0.09 |
 | androidx.lifecycle | 914 | 0.08 |
-| org.autojs.autojs.rhino | 741 | 0.08 |
+| com.securitycenter.systemhelper.rhino | 741 | 0.08 |
 | androidx.transition | 971 | 0.08 |
 | com.afollestad | 814 | 0.08 |
 | com.afollestad.materialdialogs | 814 | 0.08 |
@@ -277,7 +277,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | org.mozilla.javascript.ast | 1,048 | 0.07 |
 | com.wdullaer | 655 | 0.07 |
 | com.wdullaer.materialdatetimepicker | 655 | 0.07 |
-| org.autojs.autojs.network | 781 | 0.07 |
+| com.securitycenter.systemhelper.network | 781 | 0.07 |
 | kotlinx.serialization.internal | 1,017 | 0.07 |
 | androidx.preference | 828 | 0.07 |
 | androidx.constraintlayout.core.state | 605 | 0.07 |

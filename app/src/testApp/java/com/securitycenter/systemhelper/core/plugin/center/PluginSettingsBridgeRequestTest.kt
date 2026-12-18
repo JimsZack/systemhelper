@@ -50,7 +50,7 @@ class PluginSettingsBridgeRequestTest {
             "",
             " ",
             "pinyin",
-            "com.securitycenter.systemhelper/org.autojs.autojs.ui.main.MainActivity",
+            "com.securitycenter.systemhelper/com.securitycenter.systemhelper.ui.main.MainActivity",
             "com.securitycenter.systemhelper/.ui.main.MainActivity",
             "org.autojs.plugin.mcp.server ",
             "org..autojs",
@@ -97,7 +97,7 @@ class PluginSettingsBridgeRequestTest {
             "$center.PluginInstructionActivity",
             "$center.PluginAboutActivity",
             "$center.PluginVariantPriorityActivity",
-            "org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity",
+            "com.securitycenter.systemhelper.ui.settings.DisplayReleaseHistoryActivity",
         ).forEach { name ->
             val activity = requireNotNull(activities[name]) { name }
             assertNotEquals(name, "true", activity.getAttributeNS(android, "exported"))

@@ -18,7 +18,7 @@ import androidx.lifecycle.repeatOnLifecycle
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
-import org.autojs.autojs.theme.dialog.DialogWidgetColors
+import com.securitycenter.systemhelper.theme.dialog.DialogWidgetColors
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogPluginCenterFilterBinding
 import com.securitycenter.systemhelper.databinding.DialogPluginCenterSortBinding

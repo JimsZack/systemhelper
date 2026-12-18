@@ -11,12 +11,12 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.apkbuilder.template.ApkBuilderTemplateSourceStore
+import com.securitycenter.systemhelper.apkbuilder.template.ApkBuilderTemplateSourceStore
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloads
 import com.securitycenter.systemhelper.core.plugin.center.download.PluginPackageStores
 import com.securitycenter.systemhelper.core.plugin.center.update.PluginUpdatePrefetchWorker
-import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.theme.preference.ThemeColorSwitchPreference
+import com.securitycenter.systemhelper.theme.preference.MaterialPreference
+import com.securitycenter.systemhelper.theme.preference.ThemeColorSwitchPreference
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.util.DialogUtils.toggleContentViewByItems
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor

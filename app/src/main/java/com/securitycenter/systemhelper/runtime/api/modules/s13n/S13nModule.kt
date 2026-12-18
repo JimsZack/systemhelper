@@ -6,7 +6,7 @@ import com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptModule
 import com.securitycenter.systemhelper.runtime.api.modules.colors.ColorNativeObject
 import com.securitycenter.systemhelper.runtime.api.modules.cvt.ByteUnits
-import org.autojs.autojs.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColor
 import com.securitycenter.systemhelper.util.ColorUtils
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

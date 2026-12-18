@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api
 
 import android.util.Log
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.core.plugin.barcode.BarcodePluginHost
 import org.autojs.plugin.mlkit.barcode.api.BarcodeFormats

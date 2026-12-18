@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.camera
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.AutoJs
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.camera.CameraErrorMapper
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter

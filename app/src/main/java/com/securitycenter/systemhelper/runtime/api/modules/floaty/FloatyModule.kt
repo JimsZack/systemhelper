@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.floaty
 
-import org.autojs.autojs.rhino.ProxyJavaObject
+import com.securitycenter.systemhelper.rhino.ProxyJavaObject
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction

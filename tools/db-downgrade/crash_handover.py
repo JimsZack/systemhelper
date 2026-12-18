@@ -40,7 +40,7 @@ from roundtrip import (ROOT, START_ACTION, START_RECEIVER, App, Device, RoundTri
 
 STARTUP_FLAG = "files/db-downgrade-crash-startup"
 FOREGROUND_FLAG = "files/db-downgrade-crash-foreground"
-REPORT_ACTIVITY = "org.autojs.autojs.ui.error.CrashReportActivity"
+REPORT_ACTIVITY = "com.securitycenter.systemhelper.ui.error.CrashReportActivity"
 REPORT_PROCESS_SUFFIX = ":crash_report"
 DROPBOX_HEAD = re.compile(r"^(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) data_app_crash", re.M)
 START_EVENT = re.compile(r"^(\d\d-\d\d \d\d:\d\d:\d\d\.\d+).*?\sam_proc_start\s*:\s*\[(.*)\]")

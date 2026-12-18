@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.runtime.api.modules.memory
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.pref.keys.DeveloperKeys
 import com.securitycenter.systemhelper.engine.ScriptEngine
-import org.autojs.autojs.leakcanary.LeakCanarySetup
+import com.securitycenter.systemhelper.leakcanary.LeakCanarySetup
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics

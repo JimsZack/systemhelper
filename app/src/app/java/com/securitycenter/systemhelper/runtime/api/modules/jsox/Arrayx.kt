@@ -2,11 +2,11 @@ package com.securitycenter.systemhelper.runtime.api.modules.jsox
 
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionWithThisObjInterface
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component1
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component2
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.util.Util.ensureArrayTypeRhino
 import com.securitycenter.systemhelper.util.ArrayUtils.unshiftWith

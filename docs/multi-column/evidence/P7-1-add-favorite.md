@@ -4,7 +4,7 @@
 
 ## 构建
 
-- 隔离克隆 (基于 `5e9bc11e4`, 加上本会话 P7.1 - P7.4 的提交输入共 34 个文件), 经构建闸门在构建工作机上运行 `:app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests org.autojs.autojs.ui.explorer.ExplorerNavigationLayoutTest`, 用时 24 分钟; 加入 P7.3 的对比度修正 (只改 `ExplorerOptionsMenu.kt`) 后重新构建一次, P7.1 - P7.4 的设备测试最后一轮都在这次构建上运行. 没有在共享工作区构建: 其他会话未提交的 `ColumnsDialog.kt` 当时处于编译不过的中间状态. 共享工作区的 HEAD 此后推进到 `d8befcd0c` (只改 docs/issues 下的回复草稿, 不涉及本条目的文件).
+- 隔离克隆 (基于 `5e9bc11e4`, 加上本会话 P7.1 - P7.4 的提交输入共 34 个文件), 经构建闸门在构建工作机上运行 `:app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.ui.explorer.ExplorerNavigationLayoutTest`, 用时 24 分钟; 加入 P7.3 的对比度修正 (只改 `ExplorerOptionsMenu.kt`) 后重新构建一次, P7.1 - P7.4 的设备测试最后一轮都在这次构建上运行. 没有在共享工作区构建: 其他会话未提交的 `ColumnsDialog.kt` 当时处于编译不过的中间状态. 共享工作区的 HEAD 此后推进到 `d8befcd0c` (只改 docs/issues 下的回复草稿, 不涉及本条目的文件).
 - debug 宿主 versionName 6.8.1, versionCode 6642.
 
 ## 单元测试

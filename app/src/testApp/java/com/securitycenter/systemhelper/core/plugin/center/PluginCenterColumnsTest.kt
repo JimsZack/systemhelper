@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.plugin.center
 
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardWidth
-import org.autojs.autojs.ui.widget.ColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.ColumnPolicy
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

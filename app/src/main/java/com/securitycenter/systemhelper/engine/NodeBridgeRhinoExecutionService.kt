@@ -10,7 +10,7 @@ import android.os.Looper
 import android.os.ResultReceiver
 import android.os.SystemClock
 import android.util.Log
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.Shell

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.image.capture
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureAutoRequestGate.Outcome
 import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureAutoRequestGate.Refusal
 import org.junit.Assert.assertEquals

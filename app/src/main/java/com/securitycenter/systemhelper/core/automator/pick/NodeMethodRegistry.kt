@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.automator.pick
 
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import com.securitycenter.systemhelper.core.automator.UiObject
-import org.autojs.autojs.rhino.JsArgumentCoercion
+import com.securitycenter.systemhelper.rhino.JsArgumentCoercion
 import java.lang.reflect.InvocationTargetException
 import java.lang.reflect.Method
 import java.lang.reflect.Modifier

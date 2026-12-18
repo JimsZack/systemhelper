@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.model.explorer;
 
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 
 public class Explorers {
 

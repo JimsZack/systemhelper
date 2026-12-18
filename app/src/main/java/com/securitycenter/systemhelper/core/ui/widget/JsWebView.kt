@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.ui.widget
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.eventloop.EventEmitter
 import com.securitycenter.systemhelper.runtime.api.Resolvable
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter

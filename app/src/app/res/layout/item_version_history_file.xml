@@ -10,7 +10,7 @@
     android:background="?selectableItemBackground"
     android:orientation="horizontal">
 
-    <org.autojs.autojs.ui.widget.FirstCharView
+    <com.securitycenter.systemhelper.ui.widget.FirstCharView
         android:id="@+id/first_char"
         android:layout_width="36dp"
         android:layout_height="36dp"

@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.automator
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import com.securitycenter.systemhelper.core.accessibility.UiSelector
-import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toHashCode
 import com.securitycenter.systemhelper.tool.Consumer
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Scriptable

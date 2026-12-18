@@ -5,7 +5,7 @@ import android.content.ClipboardManager
 import android.content.Intent
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.apkbuilder.template.RemoteApkBuildClient
+import com.securitycenter.systemhelper.apkbuilder.template.RemoteApkBuildClient
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

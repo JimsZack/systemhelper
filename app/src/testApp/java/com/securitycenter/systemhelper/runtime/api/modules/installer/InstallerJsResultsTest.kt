@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.installer
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.installer.api.InstallerContract
 import org.junit.After

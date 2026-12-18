@@ -270,7 +270,7 @@ var rhinoClassCases = (function () {
 
     // Without D8 (an app packaged without "Runtime DEX compilation") runtime.loadJar refuses a jar of class files with the
     // error that names it. zh-CN: 没有 D8 时 (未勾选 "运行时 DEX 编译" 的打包应用) runtime.loadJar 拒绝含 class 文件的 jar, 错误中给出该文件.
-    var D8 = Packages.org.autojs.autojs.rhino.ClassFileDexer.isD8Available();
+    var D8 = Packages.com.securitycenter.systemhelper.rhino.ClassFileDexer.isD8Available();
     var REFUSED = 'refused: no runtime DEX compilation';
 
     function loadJarOrRefusal(file, base, name) {
@@ -278,7 +278,7 @@ var rhinoClassCases = (function () {
             runtime.loadJar(file.getPath());
         } catch (e) {
             var cause = e.javaException && e.javaException.getCause();
-            if (!D8 && cause instanceof Packages.org.autojs.autojs.rhino.RuntimeDexCompilationUnavailableException
+            if (!D8 && cause instanceof Packages.com.securitycenter.systemhelper.rhino.RuntimeDexCompilationUnavailableException
                 && String(cause.getMessage()).indexOf(String(file.getPath())) >= 0) {
                 return REFUSED;
             }

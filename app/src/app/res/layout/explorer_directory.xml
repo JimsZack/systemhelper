@@ -14,7 +14,7 @@
     app:cardElevation="0.618dp"
     app:cardUseCompatPadding="true">
 
-    <org.autojs.autojs.ui.explorer.ExplorerRowLayout
+    <com.securitycenter.systemhelper.ui.explorer.ExplorerRowLayout
         android:id="@+id/row"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -108,5 +108,5 @@
             android:src="@drawable/ic_more_explorer_btn"
             app:tint="@color/explorer_file_operation_button" />
 
-    </org.autojs.autojs.ui.explorer.ExplorerRowLayout>
+    </com.securitycenter.systemhelper.ui.explorer.ExplorerRowLayout>
 </androidx.cardview.widget.CardView>

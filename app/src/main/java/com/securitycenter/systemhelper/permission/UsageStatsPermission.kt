@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.permission
 
 import android.content.Context
-import org.autojs.autojs.app.AppOps.isUsageStatsPermissionGranted
-import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
+import com.securitycenter.systemhelper.app.AppOps.isUsageStatsPermissionGranted
+import com.securitycenter.systemhelper.ui.main.drawer.PermissionItemHelper
 import com.securitycenter.systemhelper.util.IntentUtils
 
 class UsageStatsPermission(override val context: Context) : PermissionItemHelper {

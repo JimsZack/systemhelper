@@ -41,7 +41,7 @@
             android:textSize="15sp"
             tools:text="@string/companion_export_host_include" />
 
-        <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+        <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
             android:id="@+id/companion_form_toggle_check"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.global
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
 import com.securitycenter.systemhelper.runtime.api.Scale
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceNumber
 import kotlin.math.abs

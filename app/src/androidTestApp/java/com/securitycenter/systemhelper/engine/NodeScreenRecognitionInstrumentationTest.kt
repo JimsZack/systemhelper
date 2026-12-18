@@ -7,7 +7,7 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.view.View
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import org.junit.Assert.*
 import org.junit.Test
 import java.io.File

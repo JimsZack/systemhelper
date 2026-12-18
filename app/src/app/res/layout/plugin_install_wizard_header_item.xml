@@ -31,7 +31,7 @@
         android:textSize="12sp"
         tools:text="3/13" />
 
-    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
         android:id="@+id/plugin_install_wizard_header_checkbox"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

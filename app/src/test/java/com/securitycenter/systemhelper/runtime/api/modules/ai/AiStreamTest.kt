@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.ai
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.ScriptBridges
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.junit.After

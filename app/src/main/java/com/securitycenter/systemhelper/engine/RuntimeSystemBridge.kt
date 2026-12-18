@@ -13,7 +13,7 @@ import com.securitycenter.systemhelper.runtime.api.modules.settings.SettingsScri
 import com.securitycenter.systemhelper.runtime.api.modules.sysprops.SystemProperties
 import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics
 import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnosticsCore
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.NotificationUtils
 import com.securitycenter.systemhelper.util.RootUtils

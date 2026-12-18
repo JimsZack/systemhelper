@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.plugin.guide
 import android.content.Context
 import android.os.Build
 import androidx.core.content.ContextCompat
-import org.autojs.autojs.HostUi
+import com.securitycenter.systemhelper.HostUi
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCatalog
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuideLedger.Plugin
 import com.securitycenter.systemhelper.R

@@ -52,7 +52,7 @@ CHECKS = ('receive', 'send', 'stall-in', 'stall-out')
 
 HELPER = """
 // AutoJs.devPluginService is internal (its getter name carries the module suffix), so find it by prefix.
-let host = org.autojs.autojs.AutoJs.getInstance();
+let host = com.securitycenter.systemhelper.AutoJs.getInstance();
 let getters = host.getClass().getMethods();
 let svc = null;
 for (let i = 0; i < getters.length; i++) {

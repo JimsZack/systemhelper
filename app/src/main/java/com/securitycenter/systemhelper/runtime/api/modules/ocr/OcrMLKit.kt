@@ -2,11 +2,11 @@ package com.securitycenter.systemhelper.runtime.api.modules.ocr
 
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.apkbuilder.ApkBuilder
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.apkbuilder.ApkBuilder
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.OcrResult
 import com.securitycenter.systemhelper.runtime.api.modules.ocr.Ocr.Companion.OcrMode

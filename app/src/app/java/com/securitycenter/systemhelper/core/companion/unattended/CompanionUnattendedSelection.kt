@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.core.companion.unattended
 
-import org.autojs.autojs.ui.settings.transfer.SettingsPluginChoice
-import org.autojs.autojs.ui.settings.transfer.SettingsPluginSelection
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsPluginChoice
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsPluginSelection
 
 /**
  * Which plugin settings an unattended import takes (docs/companion/ROADMAP.md appendix C Q38 B, T34): without a

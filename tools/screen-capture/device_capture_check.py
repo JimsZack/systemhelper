@@ -72,7 +72,7 @@ def run_probe(serial, args):
 
     # A still page that follows user_rotation.
     if args.still_page == "autojs6":
-        adb(serial, "shell", "am", "start", "-W", "-n", f"{args.package}/org.autojs.autojs.ui.main.MainActivity")
+        adb(serial, "shell", "am", "start", "-W", "-n", f"{args.package}/com.securitycenter.systemhelper.ui.main.MainActivity")
     else:
         adb(serial, "shell", "am", "start", "-W", "-a", "android.settings.SETTINGS")
     time.sleep(2)

@@ -13,9 +13,9 @@ import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameRegExp
 import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameScriptArguments
 import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameScriptProgress
 import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameScriptService
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher

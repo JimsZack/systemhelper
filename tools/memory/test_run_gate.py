@@ -390,19 +390,19 @@ class AttachTest(unittest.TestCase):
 
     def runner_lines(self, *middle):
         return "\n".join(["I/TestRunner(24001): run started: 1 tests",
-                          "I/TestRunner(24001): started: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+                          "I/TestRunner(24001): started: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
                           *middle, ""])
 
     def test_detached_outcome_from_the_testrunner_lines(self):
-        passed = self.runner_lines("I/TestRunner(24001): finished: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+        passed = self.runner_lines("I/TestRunner(24001): finished: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
                                    "I/TestRunner(24001): run finished: 1 tests, 0 failed, 0 ignored")
         self.assertEqual("pass", run_gate.detached_outcome(passed))
-        failed = self.runner_lines("E/TestRunner(24001): failed: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+        failed = self.runner_lines("E/TestRunner(24001): failed: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
                                    "E/TestRunner(24001): ----- begin exception -----",
-                                   "I/TestRunner(24001): finished: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+                                   "I/TestRunner(24001): finished: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
                                    "I/TestRunner(24001): run finished: 1 tests, 1 failed, 0 ignored")
         self.assertEqual("fail", run_gate.detached_outcome(failed))
-        skipped = self.runner_lines("I/TestRunner(24001): ignored: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+        skipped = self.runner_lines("I/TestRunner(24001): ignored: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
                                     "I/TestRunner(24001): run finished: 1 tests, 0 failed, 1 ignored")
         self.assertEqual("skipped", run_gate.detached_outcome(skipped))
         # Started but never finished (the process died, or the logcat was taken too early): unknown, never pass.
@@ -411,7 +411,7 @@ class AttachTest(unittest.TestCase):
         # A `run finished` line of another test count or without the per-test `finished:` line is not a pass either.
         self.assertEqual("unknown", run_gate.detached_outcome(self.runner_lines("I/TestRunner(24001): run finished: 1 tests, 0 failed, 0 ignored")))
         self.assertEqual("unknown", run_gate.detached_outcome(self.runner_lines(
-            "I/TestRunner(24001): finished: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+            "I/TestRunner(24001): finished: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
             "I/TestRunner(24001): run finished: 2 tests, 0 failed, 0 ignored")))
 
     def test_attach_detached_logs_need_the_end_line_and_take_the_outcome_from_the_logcat(self):
@@ -428,7 +428,7 @@ class AttachTest(unittest.TestCase):
                                                             "end 2026-10-29T23:29:10", ""]))
             self.write(folder, "S4a-normal.json", json.dumps(self.tagged("S4a", "normal")))
             self.write(folder, "S4a-normal.logcat", self.runner_lines(
-                "I/TestRunner(24001): finished: s04aCaptureScreen(org.autojs.autojs.memory.RuntimeLeakGateDeviceTest)",
+                "I/TestRunner(24001): finished: s04aCaptureScreen(com.securitycenter.systemhelper.memory.RuntimeLeakGateDeviceTest)",
                 "I/TestRunner(24001): run finished: 1 tests, 0 failed, 0 ignored"))
             # S4a force: collected after a timeout, the runner never finished and the crash buffer has the reason.
             self.write(folder, "S4a-force.log", "\n".join([start.replace("normal", "force"), "am_rc=0", "end 2026-10-29T23:45:00", ""]))

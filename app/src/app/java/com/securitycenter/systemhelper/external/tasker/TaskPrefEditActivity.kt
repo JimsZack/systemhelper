@@ -13,8 +13,8 @@ import com.securitycenter.systemhelper.external.ScriptIntents.isTaskerJsonObject
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.Explorers
-import org.autojs.autojs.ui.edit.EditorView
-import org.autojs.autojs.ui.explorer.ExplorerView
+import com.securitycenter.systemhelper.ui.edit.EditorView
+import com.securitycenter.systemhelper.ui.explorer.ExplorerView
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.util.ViewUtils.excludeContentViewFromHorizontalNavigationBar
 import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar

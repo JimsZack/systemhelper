@@ -69,7 +69,7 @@ public final class LegacyDxHarness {
         File cases = new File(args[2]);
         if (!"dx".equals(mode) && !"d8".equals(mode) && !"warmup".equals(mode)) throw new IllegalArgumentException(mode);
         long start = System.nanoTime();
-        Class<?> dexer = Class.forName("org.autojs.autojs.rhino.ClassFileDexer");
+        Class<?> dexer = Class.forName("com.securitycenter.systemhelper.rhino.ClassFileDexer");
         legacyDx = dexer.getMethod("convertWithLegacyDx", File.class, File.class);
         d8 = dexer.getMethod("convertToDexJar", File.class, File.class, File.class);
         System.out.println(P + "ENV|sdk=" + Build.VERSION.SDK_INT + "|release=" + Build.VERSION.RELEASE + "|model=" + Build.MODEL

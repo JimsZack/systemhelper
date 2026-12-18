@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.tasks
 
 import com.securitycenter.systemhelper.runtime.api.modules.global.GlobalValues
 import com.securitycenter.systemhelper.runtime.api.modules.global.GlobalValues.isNullish
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTask
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTask
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.Wrapper
 

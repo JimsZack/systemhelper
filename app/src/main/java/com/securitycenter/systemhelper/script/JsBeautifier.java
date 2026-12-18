@@ -176,7 +176,7 @@ public class JsBeautifier {
             topLevel.initStandardObjects(cx, false);
             Scriptable scope = topLevel.getGlobalThis();
             // Rhino 2.0 separates the top level from the global object, and evaluating code needs the global object's
-            // parent scope (the top level), as in org.autojs.autojs.rhino.TopLevelScope. Without it every call failed
+            // parent scope (the top level), as in com.securitycenter.systemhelper.rhino.TopLevelScope. Without it every call failed
             // with "Scriptable scope has no parent VarScope" since 6.8.0 (feedback-680 P33.2).
             // zh-CN: Rhino 2.0 把顶层作用域与全局对象分开, 执行代码需要全局对象的父作用域 (顶层), 同 TopLevelScope.
             //  ! 缺少它时自 6.8.0 起每次格式化都报 "Scriptable scope has no parent VarScope".

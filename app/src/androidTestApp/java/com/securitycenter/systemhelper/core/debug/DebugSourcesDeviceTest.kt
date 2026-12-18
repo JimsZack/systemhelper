@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.debug
 
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.typescript.CompiledTypeScriptSource
 import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptEmittedModule
 import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptExecutableSource

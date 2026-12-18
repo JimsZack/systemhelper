@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.runtime.api.modules.toast
 
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
-import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.app.GlobalAppContext
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.ScriptToast
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException

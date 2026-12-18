@@ -15,7 +15,7 @@ import com.securitycenter.systemhelper.core.automator.toolkit.TextEntry
 import com.securitycenter.systemhelper.core.automator.toolkit.Toggle
 import com.securitycenter.systemhelper.core.automator.toolkit.Toolkit
 import com.securitycenter.systemhelper.core.looper.Loopers
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.flow.FlowExecutor
 import com.securitycenter.systemhelper.runtime.api.modules.flow.FlowJsErrors

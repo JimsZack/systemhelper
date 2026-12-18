@@ -27,9 +27,9 @@ import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.runtime.api.modules.colors.Colors
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.tool.UiHandler
-import org.autojs.autojs.ui.common.NotAskAgainDialog
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.enhancedfloaty.ResizableExpandableFloatyWindow
+import com.securitycenter.systemhelper.ui.common.NotAskAgainDialog
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.ResizableExpandableFloatyWindow
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity

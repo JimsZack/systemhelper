@@ -157,7 +157,7 @@
 
 ## 6. 其他检查
 
-- JVM 单测 (构建 04, 起点 `bce8cbabf` 加本批改动): `:app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.plugin.center.*' --tests 'org.autojs.autojs.ui.explorer.*' --tests 'org.autojs.autojs.ui.widget.*' --tests 'org.autojs.autojs.memory.StaticReferenceGuardTest'` 813 个用例中 811 个通过, 失败的 2 个都在 `StaticReferenceGuardTest` (下面第 7 节, 起点就已失败, 与本批无关); 补上白名单后 (构建 07, 快进到 `cbbf81534` 之后) `StaticReferenceGuardTest` 与 `PluginCenterAttentionTest` 分别 9 / 9 与 12 / 12 通过.
+- JVM 单测 (构建 04, 起点 `bce8cbabf` 加本批改动): `:app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.plugin.center.*' --tests 'com.securitycenter.systemhelper.ui.explorer.*' --tests 'com.securitycenter.systemhelper.ui.widget.*' --tests 'com.securitycenter.systemhelper.memory.StaticReferenceGuardTest'` 813 个用例中 811 个通过, 失败的 2 个都在 `StaticReferenceGuardTest` (下面第 7 节, 起点就已失败, 与本批无关); 补上白名单后 (构建 07, 快进到 `cbbf81534` 之后) `StaticReferenceGuardTest` 与 `PluginCenterAttentionTest` 分别 9 / 9 与 12 / 12 通过.
 - changelog: `.python/check_translations.py` 为 `CHANGELOG_TRANSLATIONS_OK languages=10`, `.python/generate_markdown.py --check` 为 `MARKDOWN_OK languages=10 artifacts=22 mode=check` (三笔提交各自生成时都核对过).
 - ASCII 标点: `tools/plugin-center/ascii_punctuation_check.py` `--since cbbf81534` 对本批新增的 1456 行 (55 个文件: changelog 与生成文件, 源码, 资源, 测试, 白名单, 脚本, 本主题的 ROADMAP 与本证据) 0 处 (宿主没有 `ApplicationTextPunctuationTest`, 按 plugin-center 路线图第 105 行用这个脚本代替).
 - inrt 门禁: `tools/size/inrt_gates.py source` 3 / 3 (move list, strings, resources); 设置清单 `tools/settings/inventory.py --check` 0 个问题 (它重新生成的 `docs/settings/inventory.md` / `defaults.md` 只有日期与行号变化, 未提交).

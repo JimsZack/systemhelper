@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.model.autocomplete;
 
 import android.text.Editable;
 
-import org.autojs.autojs.ui.widget.SimpleTextWatcher;
+import com.securitycenter.systemhelper.ui.widget.SimpleTextWatcher;
 
 import java.util.List;
 import java.util.concurrent.ExecutorService;

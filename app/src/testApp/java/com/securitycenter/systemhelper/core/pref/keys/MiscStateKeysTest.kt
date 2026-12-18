@@ -9,15 +9,15 @@ import com.securitycenter.systemhelper.core.pref.StateKey
 import com.securitycenter.systemhelper.core.pref.store.SettingsStores
 import com.securitycenter.systemhelper.core.pref.store.set
 import com.securitycenter.systemhelper.engine.RootAutomatorEngine
-import org.autojs.autojs.theme.app.ColorSettingRecyclerView
-import org.autojs.autojs.ui.edit.debug.CodeEvaluateDialogBuilder
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences
-import org.autojs.autojs.ui.explorer.ExplorerStoredPageState
-import org.autojs.autojs.ui.explorer.ExplorerStoredViewState
-import org.autojs.autojs.ui.explorer.ExplorerViewStateStore
-import org.autojs.autojs.ui.floating.CircularMenuWindow
-import org.autojs.autojs.ui.floating.controller.FloatingControllerWindow
-import org.autojs.autojs.ui.viewmodel.ExplorerItemManager
+import com.securitycenter.systemhelper.theme.app.ColorSettingRecyclerView
+import com.securitycenter.systemhelper.ui.edit.debug.CodeEvaluateDialogBuilder
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences
+import com.securitycenter.systemhelper.ui.explorer.ExplorerStoredPageState
+import com.securitycenter.systemhelper.ui.explorer.ExplorerStoredViewState
+import com.securitycenter.systemhelper.ui.explorer.ExplorerViewStateStore
+import com.securitycenter.systemhelper.ui.floating.CircularMenuWindow
+import com.securitycenter.systemhelper.ui.floating.controller.FloatingControllerWindow
+import com.securitycenter.systemhelper.ui.viewmodel.ExplorerItemManager
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -72,7 +72,7 @@ class MiscStateKeysTest : DomainKeysTestBase() {
     @Test
     fun p42NamesAreThoseTheReadersUsed() {
         // Literal names built from class names by the former readers (R1).
-        val colorSetting = "org.autojs.autojs.theme.app.ColorSettingRecyclerView"
+        val colorSetting = "com.securitycenter.systemhelper.theme.app.ColorSettingRecyclerView"
         assertEquals(colorSetting, ColorSettingRecyclerView::class.java.name)
         assertEquals("$colorSetting.COLOR_SETTING_CUSTOM_COLOR", MiscStateKeys.COLOR_SELECT_CUSTOM_COLOR.name)
         assertEquals("$colorSetting.SELECTED_COLOR_INDEX", MiscStateKeys.COLOR_SELECT_LEGACY_SELECTED_INDEX.name)

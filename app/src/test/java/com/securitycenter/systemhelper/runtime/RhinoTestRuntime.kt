@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import sun.misc.Unsafe
 
 internal object RhinoTestRuntime {

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.external.open
 
-import org.autojs.autojs.ui.edit.EditorView
+import com.securitycenter.systemhelper.ui.edit.EditorView
 import org.autojs.plugin.common.api.AutoJs6CreateScriptContract
 import java.io.File
 import java.io.IOException

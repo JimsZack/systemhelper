@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.core.pref.SettingsRegistry
 import com.securitycenter.systemhelper.core.pref.archive.SettingsSnapshot
 import com.securitycenter.systemhelper.core.pref.data.SettingsDataCapture
 import com.securitycenter.systemhelper.core.pref.store.SettingsStores
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED

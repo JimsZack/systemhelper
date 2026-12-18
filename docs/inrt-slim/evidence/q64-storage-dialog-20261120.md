@@ -69,7 +69,7 @@ override fun onCreateDialog(savedInstanceState: Bundle?): Dialog = AlertDialog.B
 - 运行: 构建 `:app:assembleAppDebug :app:assembleAppDebugAndroidTest` (经构建闸门), 装好 appDebug 宿主与 `app-app-debug-androidTest.apk` 后:
 
 ```
-adb shell am instrument -w -r -e class org.autojs.autojs.inrt.InrtStorageDialogDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb shell am instrument -w -r -e class com.securitycenter.systemhelper.inrt.InrtStorageDialogDeviceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 - 结果: 修复前 (第 1 轮, AVD_API_33) `Tests run: 2, Failures: 2`, 两项都是 `Resources$NotFoundException: Resource ID #0x0` (`Dialog.show` <- `DialogFragment.onStart`); 修复后 (第 2 轮, AVD_API_33) `OK (2 tests)`, 用时 3.4 s.
@@ -94,7 +94,7 @@ adb shell am instrument -w -r -e class org.autojs.autojs.inrt.InrtStorageDialogD
 
 ## 8. 构建, 单测与体积
 
-- 第 2 轮 (修复后) 在隔离克隆里, 经构建闸门: `:app:generateRuntimeKit :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'org.autojs.autojs.inrt.*' --tests 'org.autojs.autojs.project.*'` 通过, Runtime Kit `autojs6-runtime-kit-v6.8.1+6642-universal`; 模板插件换上该 Runtime Kit 后 `:app:assembleDebug` 通过 (原生库 16 KB 对齐校验通过).
+- 第 2 轮 (修复后) 在隔离克隆里, 经构建闸门: `:app:generateRuntimeKit :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.inrt.*' --tests 'org.autojs.autojs.project.*'` 通过, Runtime Kit `autojs6-runtime-kit-v6.8.1+6642-universal`; 模板插件换上该 Runtime Kit 后 `:app:assembleDebug` 通过 (原生库 16 KB 对齐校验通过).
 - `:app:assembleInrtRelease` 作为 `generateRuntimeKit` 的依赖执行 (`app/build.gradle.kts`). 不要在同一次调用里显式写它: 显式请求 inrt 打包任务时 `isInrtAssembleTaskRequested` 关闭 ABI 拆分, 同一调用里的 `generateRuntimeKit` 随后报 "Missing INRT arm64-v8a APK" (第 2 轮第一次排队即如此, 去掉显式任务后通过).
 - 单测: `ManifestFlavorGuardTest` 3, `AgentManifestParserTest` 11, `AgentScriptCatalogTest` 11, `ProjectConfigFallbackScannerTest` 25, `ProjectJsonMergeTest` 5, 共 55 项, 跳过 1, 失败 0.
 - 门禁 (提交后在共用工作区复跑): `tools/size/inrt_move_list.py --gate` 0 / 0 / 0, `tools/size/inrt_string_owner.py --check` 0 / 0. 本卡没有新增或修改字符串资源.

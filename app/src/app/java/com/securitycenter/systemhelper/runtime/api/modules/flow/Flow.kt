@@ -3,8 +3,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.flow
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.automator.flow.CallbackKind
 import com.securitycenter.systemhelper.core.automator.flow.CombinatorKind
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
 import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction

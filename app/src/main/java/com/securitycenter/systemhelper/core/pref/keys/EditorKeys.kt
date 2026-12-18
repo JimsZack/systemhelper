@@ -15,8 +15,8 @@ import com.securitycenter.systemhelper.core.pref.SettingCategory.Companion.EDITO
 import com.securitycenter.systemhelper.core.pref.SettingDefault
 import com.securitycenter.systemhelper.core.pref.SettingKey
 import com.securitycenter.systemhelper.core.pref.SettingsDomain
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorFont
-import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFont
+import com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences
 import com.securitycenter.systemhelper.R
 
 /**

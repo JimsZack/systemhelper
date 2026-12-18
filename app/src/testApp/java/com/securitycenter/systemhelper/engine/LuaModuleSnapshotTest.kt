@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.engine
 
 import com.securitycenter.systemhelper.script.LuaFileSource
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.autojs.plugin.lua.runtime.api.LuaContractException
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals

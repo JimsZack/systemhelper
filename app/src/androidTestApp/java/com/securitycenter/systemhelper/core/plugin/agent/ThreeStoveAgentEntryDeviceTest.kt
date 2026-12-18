@@ -10,13 +10,13 @@ import android.view.ContextThemeWrapper
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.ui.settings.ThreeStoveAgentGuide
+import com.securitycenter.systemhelper.ui.settings.ThreeStoveAgentGuide
 import com.securitycenter.systemhelper.core.plugin.center.InstalledPluginRepository
 import com.securitycenter.systemhelper.core.plugin.center.PluginDefaultEnabledPolicy
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.core.plugin.center.PluginStateChangeRegistry
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.ui.settings.ThreeStoveAgentLauncher
+import com.securitycenter.systemhelper.ui.settings.ThreeStoveAgentLauncher
 import com.securitycenter.systemhelper.engine.NodeAccessibilitySmokeActivity
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

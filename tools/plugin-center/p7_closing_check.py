@@ -59,7 +59,7 @@ CENTER = 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivit
 
 # Waits for the shown Plugin Center page; RESULT is written as JSON to %OUT%. zh-CN: 等待显示中的插件中心页面; RESULT 以 JSON 写入 %OUT%.
 PAGE_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var Center = ctx.getClassLoader().loadClass('%CENTER%');
 var act = null;
 for (var i = 0; i < 100 && act == null; i++) {

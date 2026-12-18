@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.engine
 
-import org.autojs.autojs.timing.TimedTask
+import com.securitycenter.systemhelper.timing.TimedTask
 import org.json.JSONArray
 import org.json.JSONObject
 

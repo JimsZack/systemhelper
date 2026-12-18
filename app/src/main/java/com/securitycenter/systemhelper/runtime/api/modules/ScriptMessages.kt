@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules
 
 import android.content.res.Resources
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.R
 import java.text.DecimalFormatSymbols
 import java.util.Locale

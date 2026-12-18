@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.runtime.api.modules.util
 
 import com.securitycenter.systemhelper.core.automator.UiObjectCollection
-import org.autojs.autojs.rhino.ProxyObject
-import org.autojs.autojs.rhino.ProxyObject.Companion.AUGMENTED_CUSTOM_TO_STRING_KEY
-import org.autojs.autojs.rhino.ProxyObject.Companion.AUGMENTED_OBJECT_KEY
+import com.securitycenter.systemhelper.rhino.ProxyObject
+import com.securitycenter.systemhelper.rhino.ProxyObject.Companion.AUGMENTED_CUSTOM_TO_STRING_KEY
+import com.securitycenter.systemhelper.rhino.ProxyObject.Companion.AUGMENTED_OBJECT_KEY
 import com.securitycenter.systemhelper.runtime.api.StringReadable
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptGetter
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptInvoke

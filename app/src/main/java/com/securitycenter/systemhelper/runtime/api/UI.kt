@@ -6,8 +6,8 @@ import android.view.View
 import com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater
 import com.securitycenter.systemhelper.core.ui.inflater.ResourceParser
 import com.securitycenter.systemhelper.core.ui.inflater.util.Drawables
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.ProxyObject
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.ProxyObject
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.resource.RuntimeResourceScope.Stage
 import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject

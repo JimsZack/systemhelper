@@ -4,7 +4,7 @@ import com.securitycenter.systemhelper.core.accessibility.UiSelector
 import com.securitycenter.systemhelper.core.automator.UiObject
 import com.securitycenter.systemhelper.core.automator.UiObjectCollection
 import com.securitycenter.systemhelper.core.automator.filter.BooleanFilter
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable

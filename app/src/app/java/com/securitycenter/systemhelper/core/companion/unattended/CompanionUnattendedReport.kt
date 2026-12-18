@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.companion.unattended
 import com.securitycenter.systemhelper.core.companion.CompanionApplyResult
 import com.securitycenter.systemhelper.core.companion.CompanionApplyResult.PluginOutcome
 import com.securitycenter.systemhelper.core.companion.CompanionFileWriter
-import org.autojs.autojs.ui.settings.transfer.SettingsTransferOutcome
+import com.securitycenter.systemhelper.ui.settings.transfer.SettingsTransferOutcome
 
 /**
  * The result of an unattended apply as JSON (docs/dev/companion-unattended-contract-v1.md section 5, ROADMAP P6.3, R4):

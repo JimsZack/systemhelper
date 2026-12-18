@@ -41,7 +41,7 @@ import xml.etree.ElementTree as ElementTree
 PKG = 'com.securitycenter.systemhelper'
 ACE = 'io.github.supermonster003.autojs6.plugin.ace.editor'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
-TEST_CLASS = 'org.autojs.autojs.ui.edit.EditorEnginePresentationDeviceTest'
+TEST_CLASS = 'com.securitycenter.systemhelper.ui.edit.EditorEnginePresentationDeviceTest'
 REMOTE_VIDEO = '/data/local/tmp/aj6-editor-open-flash.mp4'
 REMOTE_APK = '/data/local/tmp/aj6-editor-open-flash-ace.apk'
 REMOTE_DUMP = '/data/local/tmp/aj6-editor-open-flash-window.xml'
@@ -215,7 +215,7 @@ def find_flashes(frames, seconds):
 
 def run_recording(serial, args):
     ffmpeg = args.ffmpeg or os.environ.get('FFMPEG') or 'ffmpeg'
-    if top_activity(serial) != f'{PKG}/org.autojs.autojs.ui.main.MainActivity':
+    if top_activity(serial) != f'{PKG}/com.securitycenter.systemhelper.ui.main.MainActivity':
         print('FAIL the file list of AutoJs6 is not on screen: ' + (top_activity(serial) or 'unknown'))
         return 1
     if args.replace_plugin and not replace_plugin(serial):

@@ -1,11 +1,11 @@
 package com.securitycenter.systemhelper.core.pref.keys
 
 import com.securitycenter.systemhelper.core.pref.SettingCategory
-import org.autojs.autojs.ui.widget.ColumnPolicy
-import org.autojs.autojs.ui.widget.MultiColumnGroup
-import org.autojs.autojs.ui.widget.MultiColumnMode
-import org.autojs.autojs.ui.widget.MultiColumnPinchDirection
-import org.autojs.autojs.ui.widget.MultiColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.ColumnPolicy
+import com.securitycenter.systemhelper.ui.widget.MultiColumnGroup
+import com.securitycenter.systemhelper.ui.widget.MultiColumnMode
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPinchDirection
+import com.securitycenter.systemhelper.ui.widget.MultiColumnPolicy
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertThrows

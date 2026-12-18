@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.external
 import android.content.Context
 import android.content.Intent
 import androidx.annotation.VisibleForTesting
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.model.script.PathChecker
 import com.securitycenter.systemhelper.model.script.Scripts

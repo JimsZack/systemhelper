@@ -84,22 +84,22 @@ function restore() {
 // run-time expression of OLD_EXPRESSIONS (the same expressions the old readers wrote).
 var OLD_EXPRESSIONS = {
     'AutoNightMode.isFunctional()': function () { return android.os.Build.VERSION.SDK_INT >= 28; },
-    'ThemeColorManager.defaultThemeColor.colorPrimary': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorPrimary(); },
-    'ThemeColorManager.defaultThemeColor.colorPrimaryDark': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorPrimaryDark(); },
-    'ThemeColorManager.defaultThemeColor.colorAccent': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorAccent(); },
+    'ThemeColorManager.defaultThemeColor.colorPrimary': function () { return com.securitycenter.systemhelper.theme.ThemeColorManager.defaultThemeColor.getColorPrimary(); },
+    'ThemeColorManager.defaultThemeColor.colorPrimaryDark': function () { return com.securitycenter.systemhelper.theme.ThemeColorManager.defaultThemeColor.getColorPrimaryDark(); },
+    'ThemeColorManager.defaultThemeColor.colorAccent': function () { return com.securitycenter.systemhelper.theme.ThemeColorManager.defaultThemeColor.getColorAccent(); },
     'if (!isInrt) NetworkUtils.getGatewayAddress() else NetworkUtils.DEFAULT_IP_ADDRESS': function () { return com.securitycenter.systemhelper.util.NetworkUtils.INSTANCE.getGatewayAddress(); },
-    'AceEditorFont.IOSEVKA.preferenceValue': function () { return org.autojs.autojs.ui.edit.editor.ace.AceEditorFont.IOSEVKA.getPreferenceValue(); },
+    'AceEditorFont.IOSEVKA.preferenceValue': function () { return com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFont.IOSEVKA.getPreferenceValue(); },
     'DEFAULT_FILE_TYPES': function () { return lspList('getDEFAULT_FILE_TYPES'); },
     'DEFAULT_DECLARATION_GROUPS': function () { return lspList('getDEFAULT_DECLARATION_GROUPS'); },
 };
 ['typescript', 'python', 'lua', 'java', 'kotlin'].forEach(function (language) {
     OLD_EXPRESSIONS['DEFAULT_SEMANTIC_LANGUAGES[' + language + ']'] = function () {
-        return org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE.getDEFAULT_SEMANTIC_LANGUAGES().get(language);
+        return com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE.getDEFAULT_SEMANTIC_LANGUAGES().get(language);
     };
 });
 
 function lspList(getter) {
-    var list = org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE[getter]();
+    var list = com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences.INSTANCE[getter]();
     var items = [];
     for (var i = 0; i < list.size(); i++) items.push(String(list.get(i)));
     return items.join(',');
@@ -197,7 +197,7 @@ var CALLERS = {
         var A = Keys.AppearanceKeys;
         var Language = com.securitycenter.systemhelper.core.pref.Language;
         var ViewUtils = com.securitycenter.systemhelper.util.ViewUtils.INSTANCE;
-        var ThemeColor = org.autojs.autojs.theme.ThemeColor;
+        var ThemeColor = com.securitycenter.systemhelper.theme.ThemeColor;
         check('appearance-language', function () {
             touch(A.APP_LANGUAGE);
             A.APP_LANGUAGE.set(key('key_app_language_ja'), true);
@@ -308,7 +308,7 @@ var CALLERS = {
     },
     HistoryKeys: function () {
         var H = Keys.HistoryKeys;
-        var Retention = org.autojs.autojs.ui.settings.RetentionLimitSettings.INSTANCE;
+        var Retention = com.securitycenter.systemhelper.ui.settings.RetentionLimitSettings.INSTANCE;
         check('history-readers', function () {
             var pairs = [
                 [H.HISTORY_MAX_FILE_SIZE_TO_TRACK_BYTES.get(), sp.getLong(H.HISTORY_MAX_FILE_SIZE_TO_TRACK_BYTES.getName(), 20 * 1024 * 1024)],
@@ -340,10 +340,10 @@ var CALLERS = {
     },
     EditorKeys: function () {
         var K = Keys.EditorKeys;
-        var Display = org.autojs.autojs.ui.edit.editor.EditorDisplayPreferences.INSTANCE;
-        var Lsp = org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences;
-        var Font = org.autojs.autojs.ui.edit.editor.ace.AceEditorFontPreferences;
-        var Themes = org.autojs.autojs.ui.edit.theme.Themes;
+        var Display = com.securitycenter.systemhelper.ui.edit.editor.EditorDisplayPreferences.INSTANCE;
+        var Lsp = com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorLspPreferences;
+        var Font = com.securitycenter.systemhelper.ui.edit.editor.ace.AceEditorFontPreferences;
+        var Themes = com.securitycenter.systemhelper.ui.edit.theme.Themes;
         check('editor-text-size', function () {
             touch(K.EDITOR_TEXT_SIZE);
             var stored = sp.contains(K.EDITOR_TEXT_SIZE.getName());
@@ -479,7 +479,7 @@ var CALLERS = {
         var L = Keys.LayoutInspectorKeys;
         check('layout-inspector-query-mode', function () {
             touch(L.LAYOUT_INSPECTOR_QUERY_MODE);
-            var Store = org.autojs.autojs.ui.floating.layoutinspector.search.QueryModeStore.INSTANCE;
+            var Store = com.securitycenter.systemhelper.ui.floating.layoutinspector.search.QueryModeStore.INSTANCE;
             L.LAYOUT_INSPECTOR_QUERY_MODE.set('REMOVED_MODE', true);
             if (!same(Store.load(), 'KEYWORD')) return 'unknown mode read as ' + Store.load();
             L.LAYOUT_INSPECTOR_QUERY_MODE.remove(true);
@@ -498,7 +498,7 @@ var CALLERS = {
     MiscStateKeys: function () {
         // inrt/Pref reads the default preferences through the store layer now (T13); read-only calls only.
         check('inrt-pref-through-the-store', function () {
-            var I = org.autojs.autojs.inrt.Pref.INSTANCE;
+            var I = com.securitycenter.systemhelper.inrt.Pref.INSTANCE;
             var pairs = [
                 [I.shouldEnableAccessibilityServiceByRoot(), sp.getBoolean(key('key_enable_a11y_service_with_root_access'), true)],
                 [I.shouldHideLogs(), sp.getBoolean(key('key_not_showing_main_activity'), false)],

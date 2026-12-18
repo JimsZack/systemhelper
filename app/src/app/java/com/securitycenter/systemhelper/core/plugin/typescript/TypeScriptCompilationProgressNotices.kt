@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.typescript
 
 import android.content.Context
 import android.os.SystemClock
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.R
 
 /**

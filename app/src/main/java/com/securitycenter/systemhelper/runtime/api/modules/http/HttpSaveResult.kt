@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.http
 
 import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.api.StringReadable
 import com.securitycenter.systemhelper.runtime.api.modules.cvt.core.Bytes
 import com.securitycenter.systemhelper.util.RhinoUtils

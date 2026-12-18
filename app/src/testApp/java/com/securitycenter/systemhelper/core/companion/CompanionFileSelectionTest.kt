@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.companion
 import com.securitycenter.systemhelper.core.companion.CompanionFileSelection.Check
 import com.securitycenter.systemhelper.core.companion.CompanionFileSelection.Node
 import com.securitycenter.systemhelper.core.companion.CompanionFileSelection.Problem
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

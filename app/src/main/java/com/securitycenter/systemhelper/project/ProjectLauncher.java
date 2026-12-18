@@ -1,4 +1,4 @@
-package org.autojs.autojs.project;
+package com.securitycenter.systemhelper.project;
 
 import android.content.Context;
 import android.util.Log;

@@ -12,7 +12,7 @@ import androidx.recyclerview.widget.RecyclerView
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.ui.BaseActivity
+import com.securitycenter.systemhelper.ui.BaseActivity
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityPluginVariantPriorityBinding

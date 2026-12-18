@@ -3,10 +3,10 @@ package com.securitycenter.systemhelper.runtime.api.modules.mediainfo
 import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.plugin.mediainfo.MediainfoPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.ScriptableObjectExtensions.inquire
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
@@ -15,7 +15,7 @@ import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
 import org.autojs.plugin.mediainfo.api.MediainfoOptionKeys
 import org.autojs.plugin.mediainfo.api.MediainfoSnapshotSchemas
 import org.autojs.plugin.mediainfo.api.MediainfoQueryOptions
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.getProp
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.getProp
 import org.json.JSONArray
 import org.json.JSONObject
 import org.mozilla.javascript.NativeObject

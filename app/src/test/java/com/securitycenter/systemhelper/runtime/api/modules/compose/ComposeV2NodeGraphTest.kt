@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.compose
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import org.autojs.plugin.compose.api.*
 import org.autojs.plugin.compose.api.model.UiCommand
 import org.autojs.plugin.compose.api.v2.ComposeUiV2.Components as C

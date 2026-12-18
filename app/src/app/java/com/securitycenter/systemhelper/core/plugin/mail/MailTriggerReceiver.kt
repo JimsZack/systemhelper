@@ -11,8 +11,8 @@ import io.reactivex.schedulers.Schedulers
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.runtime.api.mail.MailScriptValues
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTaskManager
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTaskManager
 import com.securitycenter.systemhelper.util.ViewUtils
 import org.autojs.plugin.mail.api.MailActions
 import org.autojs.plugin.mail.api.MailContract

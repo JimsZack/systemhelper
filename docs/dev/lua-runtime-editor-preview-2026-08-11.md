@@ -17,7 +17,7 @@
 
 ```text
 :app:testAppDebugUnitTest
---tests org.autojs.autojs.ui.edit.editor.service.EditorScriptRunPolicyTest
+--tests com.securitycenter.systemhelper.ui.edit.editor.service.EditorScriptRunPolicyTest
 --tests com.securitycenter.systemhelper.core.plugin.lua.LuaRuntimeFailurePresentationTest
 ```
 

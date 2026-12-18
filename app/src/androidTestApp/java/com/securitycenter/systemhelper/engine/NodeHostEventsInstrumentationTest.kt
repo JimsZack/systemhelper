@@ -5,7 +5,7 @@ import android.app.Activity
 import android.content.Intent
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.notification.NotificationListenerService
-import org.autojs.autojs.ui.log.LogActivity
+import com.securitycenter.systemhelper.ui.log.LogActivity
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

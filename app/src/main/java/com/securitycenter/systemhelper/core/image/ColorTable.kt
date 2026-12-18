@@ -3,7 +3,7 @@
 package com.securitycenter.systemhelper.core.image
 
 import android.content.res.Resources.NotFoundException
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.R
 
 /**

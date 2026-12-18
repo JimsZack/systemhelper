@@ -14,7 +14,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.bumptech.glide.Glide
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals

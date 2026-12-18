@@ -502,7 +502,7 @@ throws(java) RuntimeException
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.convert('a')
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.convert('a', 1)
 throws WrappedIllegalArgumentException
 Argument "type" 1 (Number) for opencc.convert is invalid.
@@ -514,7 +514,7 @@ throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.s2t('a', 'b')
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.s2t(null)
 unavailable(jvm) NoClassDefFoundError
 Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
@@ -545,7 +545,7 @@ throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin.compare('a')
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin.compact()
 throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
@@ -614,7 +614,7 @@ throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin4j.as('a', 'b')
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin4j.of('a', { tone: 'nope' })
 throws IllegalArgumentException
 Invalid tone type: nope
@@ -663,7 +663,7 @@ throws NullPointerException
 Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.countGet('a')
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.countGet('/a', null)
 throws NullPointerException
 Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
@@ -729,13 +729,13 @@ throws MessageLookup
 EpubError [INTERNAL]: EPUB host failure: Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked 
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: epub.toc(1, 2)
 throws JavaException NullPointerException
-EPUB host failure: Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.Argu
+EPUB host failure: Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.Argu
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: epub.read()
 throws MessageLookup
 EpubError [INTERNAL]: EPUB host failure: Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked 
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: gallery.pick(1, 2)
 throws JavaException NullPointerException
-gallery host failure: Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.A
+gallery host failure: Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.A
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: gallery.view()
 throws MessageLookup
 GalleryError [INTERNAL]: gallery host failure: Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-m
@@ -765,7 +765,7 @@ throws MessageLookup
 SpeechError [INTERNAL]: speech host failure: Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-moc
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: speech.models.list(1, 2)
 throws JavaException NullPointerException
-speech host failure: Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.Ar
+speech host failure: Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.Ar
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: speech.models.remove()
 throws MessageLookup
 SpeechError [INTERNAL]: speech host failure: Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-moc
@@ -790,7 +790,7 @@ throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: memory.collect(1, 2)
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: memory.collect('1')
 throws WrappedIllegalArgumentException
 Argument timeout 1 (String) for memory.collect must be a number of milliseconds from 0 to 60000.
@@ -799,7 +799,7 @@ throws WrappedIllegalArgumentException
 Argument timeout NaN (Number) for memory.collect must be a number of milliseconds from 0 to 60000.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: memory.dumpHeap(1, 2)
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: memory.dumpHeap(1)
 throws WrappedIllegalArgumentException
 Argument path 1 (Number) for memory.dumpHeap must be a non-empty string.

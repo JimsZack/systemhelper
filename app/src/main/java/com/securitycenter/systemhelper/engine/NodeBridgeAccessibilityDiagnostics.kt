@@ -8,7 +8,7 @@ import android.os.SystemClock
 import android.util.Log
 import android.view.accessibility.AccessibilityWindowInfo
 import androidx.annotation.RequiresApi
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.A11yScreenshotter
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService as AutoJsAccessibilityService
 import com.securitycenter.systemhelper.core.accessibility.node.NodeLifecycle

@@ -21,11 +21,11 @@ import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.disposables.Disposables
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
-import org.autojs.autojs.ui.accessibility.A11yServiceManagerDialog
-import org.autojs.autojs.ui.accessibility.RestrictedSettingsProbeActivity
-import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.ui.main.ResumedMainActivity
-import org.autojs.autojs.ui.widget.PrefSwitch
+import com.securitycenter.systemhelper.ui.accessibility.A11yServiceManagerDialog
+import com.securitycenter.systemhelper.ui.accessibility.RestrictedSettingsProbeActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.main.ResumedMainActivity
+import com.securitycenter.systemhelper.ui.widget.PrefSwitch
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

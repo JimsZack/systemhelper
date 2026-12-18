@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.mcp
 
 import android.os.Bundle
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.hostbroker.HostCapabilityBrokerCore
 import com.securitycenter.systemhelper.core.plugin.hostbroker.HostCapabilityGrant
 import com.securitycenter.systemhelper.engine.NodeBridgeErrorCategory

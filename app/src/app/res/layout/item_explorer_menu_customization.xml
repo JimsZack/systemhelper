@@ -65,7 +65,7 @@
         android:src="@drawable/ic_explorer_chevron"
         app:tint="@color/text_color_primary_alpha_70" />
 
-    <org.autojs.autojs.theme.widget.ThemeColorSwitch
+    <com.securitycenter.systemhelper.theme.widget.ThemeColorSwitch
         android:id="@+id/shown"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

@@ -411,7 +411,7 @@ class ThreeStoveAgentPluginRoundTripTest {
             waitUntil("Task terminates", 20000) { decode(link.getRun(ref(run))).optString("state") in setOf("completed", "cancelled", "failed", "blocked") }
             model.failure?.let { throw AssertionError("Timeout fixture failed", it) }
             assertEquals(if (cancel) "cancelled" else "completed", decode(link.getRun(ref(run))).getString("state"))
-            waitUntil("Owned engine is stopped") { org.autojs.autojs.AutoJs.instance.scriptEngineService.engines.none { it.id == engineId } }
+            waitUntil("Owned engine is stopped") { com.securitycenter.systemhelper.AutoJs.instance.scriptEngineService.engines.none { it.id == engineId } }
             assertEquals(1, stops.get())
             assertEquals(if (cancel) 1 else 2, model.calls.get())
         } finally { detach(link); core.destroy(null) }

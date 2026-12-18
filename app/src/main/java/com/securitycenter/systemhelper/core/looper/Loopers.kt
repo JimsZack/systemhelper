@@ -5,7 +5,7 @@ import android.os.Looper
 import android.os.MessageQueue
 import android.util.Log
 import com.securitycenter.systemhelper.lang.ThreadCompat
-import org.autojs.autojs.rhino.AutoJsContext
+import com.securitycenter.systemhelper.rhino.AutoJsContext
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages
 import com.securitycenter.systemhelper.runtime.resource.RuntimeResourceScope.Stage

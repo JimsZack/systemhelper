@@ -14,7 +14,7 @@ import android.widget.FrameLayout
 import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.viewpager.widget.PagerAdapter
-import org.autojs.autojs.ui.pager.ScrollControllableViewPager
+import com.securitycenter.systemhelper.ui.pager.ScrollControllableViewPager
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.After
 import org.junit.Assert.assertEquals

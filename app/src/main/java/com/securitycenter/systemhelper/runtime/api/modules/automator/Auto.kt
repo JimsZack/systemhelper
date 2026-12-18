@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.automator
 
 import android.view.accessibility.AccessibilityWindowInfo
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityBridge
@@ -16,17 +16,17 @@ import com.securitycenter.systemhelper.core.accessibility.event.A11yEventBus
 import com.securitycenter.systemhelper.core.accessibility.window.A11yWindowFacts
 import com.securitycenter.systemhelper.core.automator.AccessibilityEventWrapper
 import com.securitycenter.systemhelper.core.automator.UiObject
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
-import org.autojs.autojs.rhino.ArgumentGuards.Companion.component3
-import org.autojs.autojs.rhino.extension.ArrayExtensions.toNativeArray
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component1
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component2
+import com.securitycenter.systemhelper.rhino.ArgumentGuards.Companion.component3
+import com.securitycenter.systemhelper.rhino.extension.ArrayExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.flow.FlowExecutor
 import com.securitycenter.systemhelper.runtime.api.modules.flow.WaitKind

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.plugin.javapackage
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuide
 import com.securitycenter.systemhelper.core.plugin.javapackage.PluginJavaPackageState.Reason
 import com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailable

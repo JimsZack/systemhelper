@@ -71,7 +71,7 @@ def main():
     adb("shell", "am", "force-stop", "org.autojs.sdk37.balfixture")
     if not args.reuse_process:
         adb("shell", "am", "force-stop", args.package)
-    launch = ["shell", "am", "start", "-n", f"{args.package}/org.autojs.autojs.compat.ActivityLaunchCompatibilityProbeActivity",
+    launch = ["shell", "am", "start", "-n", f"{args.package}/com.securitycenter.systemhelper.compat.ActivityLaunchCompatibilityProbeActivity",
               "-f", "0x18000000", "--es", "case", case, "--es", "route", args.route,
               "--es", "senderMode", args.sender_mode, "--ez", "background", str(args.background).lower()]
     if args.allow_below is not None:

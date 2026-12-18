@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.script
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.project.ProjectConfig
-import org.autojs.autojs.timing.TimedTask
+import com.securitycenter.systemhelper.timing.TimedTask
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

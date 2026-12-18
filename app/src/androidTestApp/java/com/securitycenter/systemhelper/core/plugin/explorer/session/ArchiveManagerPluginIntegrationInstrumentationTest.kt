@@ -13,9 +13,9 @@ import kotlinx.coroutines.runBlocking
 import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionPluginHost
 import com.securitycenter.systemhelper.core.plugin.explorer.ForeignAnrDialog
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.storage.history.HistoryDatabase
-import org.autojs.autojs.storage.history.TrashEntities
-import org.autojs.autojs.storage.history.TrashRepository
+import com.securitycenter.systemhelper.storage.history.HistoryDatabase
+import com.securitycenter.systemhelper.storage.history.TrashEntities
+import com.securitycenter.systemhelper.storage.history.TrashRepository
 import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.plugin.explorer.api.ExplorerActionCatalogKeys
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionKeys

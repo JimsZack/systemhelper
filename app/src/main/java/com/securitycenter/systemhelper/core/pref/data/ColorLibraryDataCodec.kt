@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.core.pref.data
 
 import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveWriter
-import org.autojs.autojs.theme.library.ColorLibraryJson
-import org.autojs.autojs.theme.library.ColorLibraryJson.ColorLibraryJsonException
+import com.securitycenter.systemhelper.theme.library.ColorLibraryJson
+import com.securitycenter.systemhelper.theme.library.ColorLibraryJson.ColorLibraryJsonException
 import java.time.ZoneId
 
 /**

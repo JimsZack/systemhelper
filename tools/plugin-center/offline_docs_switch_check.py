@@ -28,7 +28,7 @@ from ui_leak_walk import (  # noqa: E402
     App, Device, OFFLINE_DOCS, PACKAGE, WalkError, Walker, label, log,
 )
 
-DOCS_ACTIVITY = "org.autojs.autojs.ui.doc.DocumentationActivity"
+DOCS_ACTIVITY = "com.securitycenter.systemhelper.ui.doc.DocumentationActivity"
 DEFAULT_TITLE = r"^(Offline Documentation|离线文档)$"
 
 

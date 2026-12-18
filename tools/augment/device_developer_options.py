@@ -19,7 +19,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench"
 RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
-ACTIVITY = "org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
+ACTIVITY = "com.securitycenter.systemhelper.ui.settings.DeveloperOptionsActivity"
 MARK = "AJ6OPEN"
 KEYS = {
     "debug_print": "key_$_script_module_debug_print",

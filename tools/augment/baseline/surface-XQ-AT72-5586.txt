@@ -56,7 +56,7 @@ $app.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 $app.autojs.restart	EW-	function name='restart' length=0
 $app.autojs.rotation	EW-	number '0'
 $app.autojs.setRootMode	EW-	function name='setRootMode' length=0
-$app.autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+$app.autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 $app.autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $app.autojs.versionCode	EW-	number '5586'
 $app.autojs.versionDate	EW-	string 'Oct 19, 2026'
@@ -421,7 +421,7 @@ $autojs.setRootMode	EW-	function name='setRootMode' length=0
 $autojs.setRootMode.arity	--C	number '0'
 $autojs.setRootMode.length	--C	number '0'
 $autojs.setRootMode.name	--C	string 'setRootMode'
-$autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+$autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 $autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $autojs.version.code	EW-	number '5586'
 $autojs.version.date	EW-	string 'Oct 19, 2026'
@@ -1453,7 +1453,7 @@ $colors.theme.next	EW-	function name='next' length=0
 $colors.theme.reset	EW-	function name='reset' length=0
 $colors.theme.set	EW-	function name='set' length=0
 $colors.theme.state	EW-	function name='state' length=0
-$colors.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+$colors.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 $colors.toArgb	EW-	function name='toArgb' length=0
 $colors.toArgb.arity	--C	number '0'
 $colors.toArgb.length	--C	number '0'
@@ -6142,7 +6142,7 @@ app.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 app.autojs.restart	EW-	function name='restart' length=0
 app.autojs.rotation	EW-	number '0'
 app.autojs.setRootMode	EW-	function name='setRootMode' length=0
-app.autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+app.autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 app.autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 app.autojs.versionCode	EW-	number '5586'
 app.autojs.versionDate	EW-	string 'Oct 19, 2026'
@@ -6507,7 +6507,7 @@ autojs.setRootMode	EW-	function name='setRootMode' length=0
 autojs.setRootMode.arity	--C	number '0'
 autojs.setRootMode.length	--C	number '0'
 autojs.setRootMode.name	--C	string 'setRootMode'
-autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 autojs.version.code	EW-	number '5586'
 autojs.version.date	EW-	string 'Oct 19, 2026'
@@ -8025,7 +8025,7 @@ colors.theme.next	EW-	function name='next' length=0
 colors.theme.reset	EW-	function name='reset' length=0
 colors.theme.set	EW-	function name='set' length=0
 colors.theme.state	EW-	function name='state' length=0
-colors.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+colors.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 colors.toArgb	EW-	function name='toArgb' length=0
 colors.toArgb.arity	--C	number '0'
 colors.toArgb.length	--C	number '0'
@@ -8444,7 +8444,7 @@ contentStartsWith	EWC	function name='contentStartsWith' length=0
 contentStartsWith.arity	--C	number '0'
 contentStartsWith.length	--C	number '0'
 contentStartsWith.name	--C	string 'contentStartsWith'
-context	EWC	object [object JavaObject] org.autojs.autojs.App
+context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 contextClick	EWC	function name='contextClick' length=0
 contextClick.arity	--C	number '0'
 contextClick.length	--C	number '0'
@@ -9512,7 +9512,7 @@ global.$autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 global.$autojs.restart	EW-	function name='restart' length=0
 global.$autojs.rotation	EW-	number '0'
 global.$autojs.setRootMode	EW-	function name='setRootMode' length=0
-global.$autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+global.$autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 global.$autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.$autojs.versionCode	EW-	number '5586'
 global.$autojs.versionDate	EW-	string 'Oct 19, 2026'
@@ -9643,7 +9643,7 @@ global.$colors.setRedRelative	EW-	function name='setRedRelative' length=0
 global.$colors.simulate	EW-	function name='simulate' length=0
 global.$colors.summary	EW-	function name='summary' length=0
 global.$colors.theme	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.$colors.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+global.$colors.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 global.$colors.toArgb	EW-	function name='toArgb' length=0
 global.$colors.toArgbString	EW-	function name='toArgbString' length=0
 global.$colors.toColorStateList	EW-	function name='toColorStateList' length=0
@@ -11292,7 +11292,7 @@ global.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 global.autojs.restart	EW-	function name='restart' length=0
 global.autojs.rotation	EW-	number '0'
 global.autojs.setRootMode	EW-	function name='setRootMode' length=0
-global.autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+global.autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 global.autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.autojs.versionCode	EW-	number '5586'
 global.autojs.versionDate	EW-	string 'Oct 19, 2026'
@@ -11741,7 +11741,7 @@ global.colors.setRedRelative	EW-	function name='setRedRelative' length=0
 global.colors.simulate	EW-	function name='simulate' length=0
 global.colors.summary	EW-	function name='summary' length=0
 global.colors.theme	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.colors.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+global.colors.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 global.colors.toArgb	EW-	function name='toArgb' length=0
 global.colors.toArgbString	EW-	function name='toArgbString' length=0
 global.colors.toColorStateList	EW-	function name='toColorStateList' length=0
@@ -11886,7 +11886,7 @@ global.contentStartsWith	EWC	function name='contentStartsWith' length=0
 global.contentStartsWith.arity	--C	number '0'
 global.contentStartsWith.length	--C	number '0'
 global.contentStartsWith.name	--C	string 'contentStartsWith'
-global.context	EWC	object [object JavaObject] org.autojs.autojs.App
+global.context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 global.contextClick	EWC	function name='contextClick' length=0
 global.contextClick.arity	--C	number '0'
 global.contextClick.length	--C	number '0'
@@ -12609,7 +12609,7 @@ global.global.contentInvalid	EWC	function name='contentInvalid' length=0
 global.global.contentMatch	EWC	function name='contentMatch' length=0
 global.global.contentMatches	EWC	function name='contentMatches' length=0
 global.global.contentStartsWith	EWC	function name='contentStartsWith' length=0
-global.global.context	EWC	object [object JavaObject] org.autojs.autojs.App
+global.global.context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 global.global.contextClick	EWC	function name='contextClick' length=0
 global.global.contextClickable	EWC	function name='contextClickable' length=0
 global.global.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
@@ -13264,7 +13264,7 @@ global.globalThis.contentInvalid	EWC	function name='contentInvalid' length=0
 global.globalThis.contentMatch	EWC	function name='contentMatch' length=0
 global.globalThis.contentMatches	EWC	function name='contentMatches' length=0
 global.globalThis.contentStartsWith	EWC	function name='contentStartsWith' length=0
-global.globalThis.context	EWC	object [object JavaObject] org.autojs.autojs.App
+global.globalThis.context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 global.globalThis.contextClick	EWC	function name='contextClick' length=0
 global.globalThis.contextClickable	EWC	function name='contextClickable' length=0
 global.globalThis.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
@@ -15351,7 +15351,7 @@ globalThis.$autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 globalThis.$autojs.restart	EW-	function name='restart' length=0
 globalThis.$autojs.rotation	EW-	number '0'
 globalThis.$autojs.setRootMode	EW-	function name='setRootMode' length=0
-globalThis.$autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+globalThis.$autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 globalThis.$autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.$autojs.versionCode	EW-	number '5586'
 globalThis.$autojs.versionDate	EW-	string 'Oct 19, 2026'
@@ -15482,7 +15482,7 @@ globalThis.$colors.setRedRelative	EW-	function name='setRedRelative' length=0
 globalThis.$colors.simulate	EW-	function name='simulate' length=0
 globalThis.$colors.summary	EW-	function name='summary' length=0
 globalThis.$colors.theme	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.$colors.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+globalThis.$colors.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 globalThis.$colors.toArgb	EW-	function name='toArgb' length=0
 globalThis.$colors.toArgbString	EW-	function name='toArgbString' length=0
 globalThis.$colors.toColorStateList	EW-	function name='toColorStateList' length=0
@@ -17138,7 +17138,7 @@ globalThis.autojs.packageName	EW-	string 'com.securitycenter.systemhelper'
 globalThis.autojs.restart	EW-	function name='restart' length=0
 globalThis.autojs.rotation	EW-	number '0'
 globalThis.autojs.setRootMode	EW-	function name='setRootMode' length=0
-globalThis.autojs.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+globalThis.autojs.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 globalThis.autojs.version	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.autojs.versionCode	EW-	number '5586'
 globalThis.autojs.versionDate	EW-	string 'Oct 19, 2026'
@@ -17587,7 +17587,7 @@ globalThis.colors.setRedRelative	EW-	function name='setRedRelative' length=0
 globalThis.colors.simulate	EW-	function name='simulate' length=0
 globalThis.colors.summary	EW-	function name='summary' length=0
 globalThis.colors.theme	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.colors.themeColor	EW-	object [object JavaObject] org.autojs.autojs.theme.ThemeColor
+globalThis.colors.themeColor	EW-	object [object JavaObject] com.securitycenter.systemhelper.theme.ThemeColor
 globalThis.colors.toArgb	EW-	function name='toArgb' length=0
 globalThis.colors.toArgbString	EW-	function name='toArgbString' length=0
 globalThis.colors.toColorStateList	EW-	function name='toColorStateList' length=0
@@ -17732,7 +17732,7 @@ globalThis.contentStartsWith	EWC	function name='contentStartsWith' length=0
 globalThis.contentStartsWith.arity	--C	number '0'
 globalThis.contentStartsWith.length	--C	number '0'
 globalThis.contentStartsWith.name	--C	string 'contentStartsWith'
-globalThis.context	EWC	object [object JavaObject] org.autojs.autojs.App
+globalThis.context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 globalThis.contextClick	EWC	function name='contextClick' length=0
 globalThis.contextClick.arity	--C	number '0'
 globalThis.contextClick.length	--C	number '0'
@@ -18462,7 +18462,7 @@ globalThis.global.contentInvalid	EWC	function name='contentInvalid' length=0
 globalThis.global.contentMatch	EWC	function name='contentMatch' length=0
 globalThis.global.contentMatches	EWC	function name='contentMatches' length=0
 globalThis.global.contentStartsWith	EWC	function name='contentStartsWith' length=0
-globalThis.global.context	EWC	object [object JavaObject] org.autojs.autojs.App
+globalThis.global.context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 globalThis.global.contextClick	EWC	function name='contextClick' length=0
 globalThis.global.contextClickable	EWC	function name='contextClickable' length=0
 globalThis.global.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
@@ -19117,7 +19117,7 @@ globalThis.globalThis.contentInvalid	EWC	function name='contentInvalid' length=0
 globalThis.globalThis.contentMatch	EWC	function name='contentMatch' length=0
 globalThis.globalThis.contentMatches	EWC	function name='contentMatches' length=0
 globalThis.globalThis.contentStartsWith	EWC	function name='contentStartsWith' length=0
-globalThis.globalThis.context	EWC	object [object JavaObject] org.autojs.autojs.App
+globalThis.globalThis.context	EWC	object [object JavaObject] com.securitycenter.systemhelper.App
 globalThis.globalThis.contextClick	EWC	function name='contextClick' length=0
 globalThis.globalThis.contextClickable	EWC	function name='contextClickable' length=0
 globalThis.globalThis.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype

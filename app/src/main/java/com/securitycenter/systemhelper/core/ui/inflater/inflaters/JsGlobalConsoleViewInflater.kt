@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.ui.inflater.inflaters
 
 import android.content.Context
 import android.view.ViewGroup
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.ui.inflater.ResourceParser
 import com.securitycenter.systemhelper.core.ui.inflater.ViewCreator
 import com.securitycenter.systemhelper.core.ui.widget.JsConsoleView

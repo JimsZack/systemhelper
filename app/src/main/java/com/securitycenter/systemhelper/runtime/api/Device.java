@@ -19,7 +19,7 @@ import android.view.WindowManager;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import ezy.assist.compat.SettingsCompat;
-import org.autojs.autojs.manager.deviceid.AndroidIdReader;
+import com.securitycenter.systemhelper.manager.deviceid.AndroidIdReader;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import com.securitycenter.systemhelper.runtime.ScriptRuntime;
@@ -54,10 +54,10 @@ public class Device {
 
     /**
      * The static screen size fields of Auto.js 4's {@code com.stardust.autojs.runtime.api.Device}, kept because that
-     * class name resolves to this class through {@link org.autojs.autojs.rhino.StardustClassAliases} (roadmap P7.3);
+     * class name resolves to this class through {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} (roadmap P7.3);
      * refreshed whenever a runtime creates its {@code device} object.
      * zh-CN: Auto.js 4 {@code com.stardust.autojs.runtime.api.Device} 的静态屏幕尺寸字段, 因该类名经
-     * {@link org.autojs.autojs.rhino.StardustClassAliases} 解析到本类而保留 (roadmap P7.3); 每次运行时创建 {@code device}
+     * {@link com.securitycenter.systemhelper.rhino.StardustClassAliases} 解析到本类而保留 (roadmap P7.3); 每次运行时创建 {@code device}
      * 对象时刷新.
      */
     public static int width = getWidth();

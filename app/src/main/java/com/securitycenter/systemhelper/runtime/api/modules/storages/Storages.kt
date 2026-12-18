@@ -3,11 +3,11 @@ package com.securitycenter.systemhelper.runtime.api.modules.storages
 import android.content.Context.MODE_PRIVATE
 import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.storage.LocalStorage
-import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

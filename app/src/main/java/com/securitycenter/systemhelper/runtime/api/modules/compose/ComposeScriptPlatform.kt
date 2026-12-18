@@ -5,12 +5,12 @@ import android.os.Looper
 import android.view.View
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.toBitmap
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.image.ImageWrapper
 import com.securitycenter.systemhelper.core.plugin.compose.*
 import com.securitycenter.systemhelper.execution.ScriptExecuteActivity
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.prop
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptDispatchQueueOverflowException
 import com.securitycenter.systemhelper.R
@@ -156,7 +156,7 @@ internal class AndroidComposeScriptPlatform(private val runtime: ScriptRuntime) 
                 ComposeFloatyOptions(raw = true, x = 0, y = 0, width = 1, height = 1, touchable = false, focusable = false),
                 beforeMount, onDestroyed, onFailure, rendererFactory = { environment ->
                     factory.create(environment, org.autojs.plugin.compose.api.dialog.DialogOptionsV1(options.type, options.cancelable,
-                        org.autojs.autojs.ui.enhancedfloaty.util.WindowTypeCompat.getPhoneWindowType(), null))
+                        com.securitycenter.systemhelper.ui.enhancedfloaty.util.WindowTypeCompat.getPhoneWindowType(), null))
                 }, compositionAnchor = true)
             return ComposeScriptPlatform.Opened(renderer, loaded.components, renderer.window, lease,
                 watchInvalidation = { invalidated -> host.watch(loaded.identity, invalidated) })

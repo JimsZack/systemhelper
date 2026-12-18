@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin
 
 import android.content.Context
 import android.provider.Settings
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import kotlin.math.min
 
 /**

@@ -339,7 +339,7 @@ HOST_TESTS_P626 = [
         "BatchRenameScriptApiTest", "BatchRenamePluginRoundTripTest", "BatchRenameExplorerFlowTest",
         "BatchRenameNewerHostPluginDeviceTest", "BatchRenameMetadataReaderDeviceTest", "BatchRenameMetadataSamplesDeviceTest",
         "BatchRenameRemovableStorageDeviceTest")
-] + ["org.autojs.autojs.ui.storage.BatchRenameHistoryActivityTest"] + [
+] + ["com.securitycenter.systemhelper.ui.storage.BatchRenameHistoryActivityTest"] + [
     "com.securitycenter.systemhelper.core.plugin.agent." + n for n in (
         "ThreeStoveAgentConnectionOwnerTest", "ThreeStoveAgentEntryDeviceTest", "ThreeStoveAgentGrantConformanceTest",
         "ThreeStoveAgentLinkControllerTest", "ThreeStoveAgentModelBrokerAndroidTest", "ThreeStoveAgentNativeProviderRoundTripTest",

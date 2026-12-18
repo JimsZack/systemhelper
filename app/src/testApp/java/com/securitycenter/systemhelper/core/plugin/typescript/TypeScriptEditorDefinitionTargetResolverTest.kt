@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.typescript
 
 import java.io.File
 import java.nio.file.Files
-import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
+import com.securitycenter.systemhelper.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.autojs.plugin.editor.api.EditorPluginDefinitionTarget
 import org.autojs.plugin.editor.api.EditorPluginDefinitionTargetKind
 import org.junit.Assert.assertEquals

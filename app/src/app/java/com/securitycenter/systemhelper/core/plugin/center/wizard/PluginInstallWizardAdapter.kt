@@ -19,9 +19,9 @@ import com.securitycenter.systemhelper.core.plugin.center.PluginCenterColumns
 import com.securitycenter.systemhelper.core.plugin.center.PluginIconUrlResolver
 import com.securitycenter.systemhelper.core.plugin.center.PluginInstalledIconResolver
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
-import org.autojs.autojs.ui.wizard.WizardUi
+import com.securitycenter.systemhelper.theme.dialog.DialogWidgetColors
+import com.securitycenter.systemhelper.ui.widget.ColumnGridLayoutManager
+import com.securitycenter.systemhelper.ui.wizard.WizardUi
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.PluginInstallWizardHeaderItemBinding
 import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding

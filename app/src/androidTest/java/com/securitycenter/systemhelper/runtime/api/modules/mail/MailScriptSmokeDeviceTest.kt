@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.mail
 import android.os.ParcelFileDescriptor
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.mail.FakeImapServer
 import com.securitycenter.systemhelper.core.plugin.mail.MailPluginHost
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine

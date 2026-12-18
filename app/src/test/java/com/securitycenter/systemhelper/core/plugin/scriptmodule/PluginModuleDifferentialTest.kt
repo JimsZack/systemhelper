@@ -5,7 +5,7 @@ import com.securitycenter.systemhelper.core.plugin.scriptmodule.ScriptModulePlug
 import com.securitycenter.systemhelper.engine.module.PluginModuleScriptProvider
 import com.securitycenter.systemhelper.engine.module.ProcessWideAssetModuleScriptProvider
 import com.securitycenter.systemhelper.engine.module.RhinoAssetLoader
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapSides
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.require.AssetModuleSource
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.require.ScriptRequire

@@ -6,12 +6,12 @@ import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveWriter
 import com.securitycenter.systemhelper.core.pref.archive.SettingsBackupVault
 import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupEntry
 import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository
-import org.autojs.autojs.theme.app.ColorLibraryExchange
-import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
-import org.autojs.autojs.theme.library.ColorLibraryIds
-import org.autojs.autojs.theme.library.ColorLibraryRepository
-import org.autojs.autojs.theme.library.ColorSelection
-import org.autojs.autojs.theme.library.ColorSelectionStore
+import com.securitycenter.systemhelper.theme.app.ColorLibraryExchange
+import com.securitycenter.systemhelper.theme.intelligent.IntelligentColorEngine
+import com.securitycenter.systemhelper.theme.library.ColorLibraryIds
+import com.securitycenter.systemhelper.theme.library.ColorLibraryRepository
+import com.securitycenter.systemhelper.theme.library.ColorSelection
+import com.securitycenter.systemhelper.theme.library.ColorSelectionStore
 import java.io.ByteArrayInputStream
 
 /**

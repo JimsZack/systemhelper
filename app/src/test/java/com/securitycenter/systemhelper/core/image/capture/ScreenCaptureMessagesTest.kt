@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.image.capture
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureCompatibility.Notice
 import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureCompatibility.Reason
 import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureCompatibility.Spec

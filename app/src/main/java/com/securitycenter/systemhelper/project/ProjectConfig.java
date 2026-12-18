@@ -1,4 +1,4 @@
-package org.autojs.autojs.project;
+package com.securitycenter.systemhelper.project;
 
 import android.content.Context;
 import android.graphics.Bitmap;
@@ -17,7 +17,7 @@ import com.google.gson.annotations.SerializedName;
 import com.securitycenter.systemhelper.annotation.DeserializedMethodName;
 import com.securitycenter.systemhelper.annotation.SerializedNameCompatible;
 import com.securitycenter.systemhelper.annotation.SerializedNameCompatible.With;
-import org.autojs.autojs.apkbuilder.keystore.KeyStore;
+import com.securitycenter.systemhelper.apkbuilder.keystore.KeyStore;
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;

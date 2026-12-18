@@ -101,10 +101,10 @@ object GlobalJavaClasses : ScriptNameLookup {
         "RequestBody" -> okhttp3.RequestBody::class.java
         "Level" -> com.securitycenter.systemhelper.core.console.log.Level::class.java
         "LogManager" -> com.securitycenter.systemhelper.core.console.log.LogManager::class.java
-        "GlobalAppContext" -> org.autojs.autojs.app.GlobalAppContext::class.java
+        "GlobalAppContext" -> com.securitycenter.systemhelper.app.GlobalAppContext::class.java
         "AccessibilityBridge" -> com.securitycenter.systemhelper.core.accessibility.AccessibilityBridge::class.java
         "UiSelector" -> com.securitycenter.systemhelper.core.accessibility.UiSelector::class.java
-        "ApkBuilder" -> org.autojs.autojs.apkbuilder.ApkBuilder::class.java
+        "ApkBuilder" -> com.securitycenter.systemhelper.apkbuilder.ApkBuilder::class.java
         "UiObject" -> com.securitycenter.systemhelper.core.automator.UiObject::class.java
         "UiObjectCollection" -> com.securitycenter.systemhelper.core.automator.UiObjectCollection::class.java
         "Crypto" -> com.securitycenter.systemhelper.core.crypto.Crypto::class.java
@@ -115,20 +115,20 @@ object GlobalJavaClasses : ScriptNameLookup {
         "ImageWrapper" -> com.securitycenter.systemhelper.core.image.ImageWrapper::class.java
         "Mat" -> com.securitycenter.systemhelper.core.opencv.Mat::class.java
         "DynamicLayoutInflater" -> com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater::class.java
-        "ContinuationResult" -> org.autojs.autojs.rhino.continuation.Continuation.Result::class.java
+        "ContinuationResult" -> com.securitycenter.systemhelper.rhino.continuation.Continuation.Result::class.java
         "ContinuationCreator" -> com.securitycenter.systemhelper.runtime.api.modules.continuation.Creator::class.java
         "JavaScriptEngine" -> com.securitycenter.systemhelper.engine.JavaScriptEngine::class.java
         "PFile" -> com.securitycenter.systemhelper.pio.PFile::class.java
         "Pref" -> com.securitycenter.systemhelper.core.pref.Pref::class.java
-        "ProxyJavaObject" -> org.autojs.autojs.rhino.ProxyJavaObject::class.java
-        "ProxyObject" -> org.autojs.autojs.rhino.ProxyObject::class.java
+        "ProxyJavaObject" -> com.securitycenter.systemhelper.rhino.ProxyJavaObject::class.java
+        "ProxyObject" -> com.securitycenter.systemhelper.rhino.ProxyObject::class.java
         "ScriptRuntime" -> com.securitycenter.systemhelper.runtime.ScriptRuntime::class.java
         "AppUtils" -> com.securitycenter.systemhelper.runtime.api.AppUtils::class.java
         "ScreenMetrics" -> com.securitycenter.systemhelper.runtime.api.ScreenMetrics::class.java
         "Shell" -> com.securitycenter.systemhelper.runtime.api.Shell::class.java
         "ScriptInterruptedException" -> com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException::class.java
         "JavaScriptSource" -> com.securitycenter.systemhelper.script.JavaScriptSource::class.java
-        "ThemeColor" -> org.autojs.autojs.theme.ThemeColor::class.java
+        "ThemeColor" -> com.securitycenter.systemhelper.theme.ThemeColor::class.java
         "App" -> com.securitycenter.systemhelper.util.App::class.java
         "AndroidUtils" -> com.securitycenter.systemhelper.util.AndroidUtils::class.java
         "ArrayUtils" -> com.securitycenter.systemhelper.util.ArrayUtils::class.java
@@ -147,7 +147,7 @@ object GlobalJavaClasses : ScriptNameLookup {
         "TextUtils" -> com.securitycenter.systemhelper.util.TextUtils::class.java
         "BuildConfig" -> com.securitycenter.systemhelper.BuildConfig::class.java
         "VolatileBox" -> com.securitycenter.systemhelper.concurrent.VolatileBox::class.java
-        "TopLevelScope" -> org.autojs.autojs.rhino.TopLevelScope::class.java
+        "TopLevelScope" -> com.securitycenter.systemhelper.rhino.TopLevelScope::class.java
         "Imgproc" -> org.opencv.imgproc.Imgproc::class.java
         "Imgcodecs" -> org.opencv.imgcodecs.Imgcodecs::class.java
         "CvType" -> org.opencv.core.CvType::class.java

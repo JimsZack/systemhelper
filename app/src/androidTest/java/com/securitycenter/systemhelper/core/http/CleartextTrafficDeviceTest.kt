@@ -4,7 +4,7 @@ import android.security.NetworkSecurityPolicy
 import okhttp3.Dns
 import okhttp3.OkHttpClient
 import okhttp3.Request
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution

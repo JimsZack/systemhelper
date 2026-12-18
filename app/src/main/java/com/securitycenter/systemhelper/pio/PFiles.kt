@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.res.AssetManager
 import android.text.TextUtils
 import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.api.modules.cvt.core.Bytes
 import com.securitycenter.systemhelper.tool.Func1
 import com.securitycenter.systemhelper.util.EnvironmentUtils

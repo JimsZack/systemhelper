@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.core.ui;
 
-import org.autojs.autojs.rhino.NativeJavaObjectWithPrototype;
+import com.securitycenter.systemhelper.rhino.NativeJavaObjectWithPrototype;
 import org.mozilla.javascript.ScriptRuntime;
 import org.mozilla.javascript.Scriptable;
 

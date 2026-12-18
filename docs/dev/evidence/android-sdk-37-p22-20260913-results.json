@@ -167,7 +167,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:41:49:656 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4",
-        "09-13 12:41:50:077 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dorg.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 1 exemption: 6",
+        "09-13 12:41:50:077 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dcom.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 1 exemption: 6",
         "09-13 12:41:50:311 AudioHardening background playback would be muted for org.autojs.autojs6 (10340), level: full, reason: 6, usage: USAGE_MEDIA",
         "09-13 12:41:52:324 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4"
       ],
@@ -224,7 +224,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:42:24:184 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4",
-        "09-13 12:42:24:585 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e521609org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@fa0500e, level: partial usage: 1 exemption: 6",
+        "09-13 12:42:24:585 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e521609com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@fa0500e, level: partial usage: 1 exemption: 6",
         "09-13 12:42:24:754 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: partial, reason: 6, usage: USAGE_MEDIA",
         "09-13 12:42:26:302 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4"
       ],
@@ -274,7 +274,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:43:06:567 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4",
-        "09-13 12:43:06:957 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dorg.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 4 exemption: 4",
+        "09-13 12:43:06:957 AudioHardening focus request for req 3 would be ignored for org.autojs.autojs6 (10340), android.media.AudioManager@74fac7dcom.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@928b772, level: full usage: 4 exemption: 4",
         "09-13 12:43:07:270 AudioHardening background playback would be muted for org.autojs.autojs6 (10340), level: full, reason: 4, usage: USAGE_ALARM",
         "09-13 12:43:09:079 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4"
       ],
@@ -428,7 +428,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:45:33:640 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4",
-        "09-13 12:45:34:264 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e0de840org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@a2f9379, level: full usage: 1 exemption: 0",
+        "09-13 12:45:34:264 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@e0de840com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@a2f9379, level: full usage: 1 exemption: 0",
         "09-13 12:45:34:593 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: full, reason: 0, usage: USAGE_MEDIA",
         "09-13 12:45:36:651 AudioHardening volume control for api 100 would be ignored for org.autojs.autojs6 (10340), level: full usage: 0 exemption: 4"
       ],
@@ -537,7 +537,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:46:54:835 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4",
-        "09-13 12:46:55:985 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@928b772org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@26707c3, level: partial usage: 1 exemption: 0",
+        "09-13 12:46:55:985 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@928b772com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@26707c3, level: partial usage: 1 exemption: 0",
         "09-13 12:46:59:690 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: partial, reason: 0, usage: USAGE_MEDIA",
         "09-13 12:47:04:434 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4"
       ],
@@ -702,7 +702,7 @@
       ],
       "newAudioHardeningEvents": [
         "09-13 12:53:10:721 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4",
-        "09-13 12:53:11:131 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@3a97d41org.autojs.autojs.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@49a52e6, level: partial usage: 1 exemption: 0",
+        "09-13 12:53:11:131 AudioHardening focus request for req 3 ignored for org.autojs.autojs6 (10340), android.media.AudioManager@3a97d41com.securitycenter.systemhelper.compat.AudioCompatibilityProbe$$ExternalSyntheticLambda1@49a52e6, level: partial usage: 1 exemption: 0",
         "09-13 12:53:11:692 AudioHardening background playback muted for org.autojs.autojs6 (10340), level: partial, reason: 0, usage: USAGE_MEDIA",
         "09-13 12:53:13:244 AudioHardening volume control for api 100 ignored for org.autojs.autojs6 (10340), level: partial usage: 0 exemption: 4"
       ],

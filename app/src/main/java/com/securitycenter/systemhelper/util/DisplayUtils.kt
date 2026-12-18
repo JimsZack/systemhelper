@@ -6,7 +6,7 @@ import android.util.DisplayMetrics.DENSITY_DEFAULT
 import android.util.TypedValue
 import android.util.TypedValue.COMPLEX_UNIT_DIP
 import android.util.TypedValue.COMPLEX_UNIT_SP
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
 import kotlin.math.ceil
 import kotlin.math.floor

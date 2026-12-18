@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.engine
 
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.*

@@ -7,7 +7,7 @@ import com.securitycenter.systemhelper.core.pref.SettingDefault
 import com.securitycenter.systemhelper.core.pref.SettingEffect.APPLY
 import com.securitycenter.systemhelper.core.pref.SettingKey
 import com.securitycenter.systemhelper.core.pref.SettingsDomain
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 

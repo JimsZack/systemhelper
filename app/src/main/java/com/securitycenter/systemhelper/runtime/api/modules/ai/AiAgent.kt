@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.ai
 
 import com.securitycenter.systemhelper.runtime.api.modules.AugmentMembers
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import com.securitycenter.systemhelper.runtime.ScriptRuntime

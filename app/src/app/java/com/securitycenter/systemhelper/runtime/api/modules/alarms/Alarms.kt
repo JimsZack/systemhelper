@@ -6,7 +6,7 @@ import com.securitycenter.systemhelper.core.plugin.alarm.AlarmListenerHandle
 import com.securitycenter.systemhelper.core.plugin.alarm.AlarmPluginHost
 import com.securitycenter.systemhelper.core.plugin.alarm.AlarmTriggerReceiver
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptAsyncDispatcher
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls

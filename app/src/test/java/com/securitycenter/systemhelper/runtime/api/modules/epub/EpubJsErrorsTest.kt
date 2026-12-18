@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.epub
 
 import com.securitycenter.systemhelper.core.plugin.epub.EpubError
 import com.securitycenter.systemhelper.core.plugin.epub.EpubPluginException
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.plugin.epub.api.EpubErrorCodes
 import org.junit.After

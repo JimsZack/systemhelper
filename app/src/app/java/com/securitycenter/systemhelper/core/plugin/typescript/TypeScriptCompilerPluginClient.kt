@@ -16,7 +16,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
-import org.autojs.autojs.App
+import com.securitycenter.systemhelper.App
 import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
 import com.securitycenter.systemhelper.core.plugin.ServiceBindingLease
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuide

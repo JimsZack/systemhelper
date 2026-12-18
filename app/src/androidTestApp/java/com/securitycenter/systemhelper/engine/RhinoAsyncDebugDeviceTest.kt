@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.engine
 import android.os.Handler
 import android.os.Looper
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.debug.DebugAttachOptions
 import com.securitycenter.systemhelper.core.debug.DebugCore
 import com.securitycenter.systemhelper.core.debug.DebugEvent

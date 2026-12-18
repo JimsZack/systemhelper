@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.plugin.python
 import android.os.Process
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics
 import com.securitycenter.systemhelper.script.PythonFileSource
 import org.autojs.plugin.python.runtime.api.IPythonHostCapabilityBroker

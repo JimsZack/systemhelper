@@ -4,7 +4,7 @@ import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechBundles
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechModelQuery
 import com.securitycenter.systemhelper.core.plugin.speech.SpeechPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.speech.SpeechScriptArguments
 import com.securitycenter.systemhelper.runtime.api.speech.SpeechService

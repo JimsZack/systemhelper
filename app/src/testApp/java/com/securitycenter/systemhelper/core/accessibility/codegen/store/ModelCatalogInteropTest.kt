@@ -3,9 +3,9 @@ package com.securitycenter.systemhelper.core.accessibility.codegen.store
 import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackage
 import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageReader
-import org.autojs.autojs.ui.edit.editor.ace.font.EcdsaP256CatalogSignatureVerifier
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogSignatureException
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.EcdsaP256CatalogSignatureVerifier
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogSignatureException
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogFetcher
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue

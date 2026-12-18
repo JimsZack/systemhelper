@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.alarms
 import com.securitycenter.systemhelper.core.plugin.alarm.AlarmBeforeRing
 import com.securitycenter.systemhelper.core.plugin.alarm.AlarmDecisionSender
 import com.securitycenter.systemhelper.core.plugin.alarm.AlarmPluginHost
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls
 import org.autojs.plugin.alarm.api.AlarmFeatures
 import org.mozilla.javascript.Context

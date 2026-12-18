@@ -9,7 +9,7 @@ import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.core.pref.store.StoreId
 import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
-import org.autojs.autojs.ui.explorer.ExplorerViewStateStore
+import com.securitycenter.systemhelper.ui.explorer.ExplorerViewStateStore
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

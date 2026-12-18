@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.runtime.api.modules.pinyin
 
-import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.isJsNullish
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsUnwrapped
 import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 
 internal object PinyinOptions {

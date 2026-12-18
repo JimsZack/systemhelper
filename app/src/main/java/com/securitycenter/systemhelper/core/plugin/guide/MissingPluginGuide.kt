@@ -16,9 +16,9 @@ import androidx.core.content.ContextCompat
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.asContextElement
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.AutoJs
-import org.autojs.autojs.HostUi
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.AutoJs
+import com.securitycenter.systemhelper.HostUi
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCatalog
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuideLedger.Offer
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuideLedger.Plugin

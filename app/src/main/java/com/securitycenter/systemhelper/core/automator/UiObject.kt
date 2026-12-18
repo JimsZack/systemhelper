@@ -7,9 +7,9 @@ import android.os.Bundle
 import android.os.SystemClock
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityBridge
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityNodeInfoAllocator
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityNodeInfoHelper
@@ -30,7 +30,7 @@ import com.securitycenter.systemhelper.core.automator.pick.PickResultType
 import com.securitycenter.systemhelper.core.automator.query.NodeWaits
 import com.securitycenter.systemhelper.core.automator.query.PollPolicy
 import com.securitycenter.systemhelper.core.automator.query.Poller
-import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
+import com.securitycenter.systemhelper.rhino.extension.AnyExtensions.jsBrief
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.automator.DumpArguments
 import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException

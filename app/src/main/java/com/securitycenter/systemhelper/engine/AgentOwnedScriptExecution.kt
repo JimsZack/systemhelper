@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.engine
 
 import android.os.SystemClock
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.console.ConsoleLogFormat
 import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import com.securitycenter.systemhelper.execution.ExecutionConfig

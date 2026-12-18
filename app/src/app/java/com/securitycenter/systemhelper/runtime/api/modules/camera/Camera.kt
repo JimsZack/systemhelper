@@ -8,7 +8,7 @@ import com.securitycenter.systemhelper.core.plugin.camera.CameraPluginException
 import com.securitycenter.systemhelper.core.plugin.camera.CameraPluginHost
 import com.securitycenter.systemhelper.core.plugin.camera.CameraSessionListener
 import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuide
-import org.autojs.autojs.rhino.ArgumentGuards
+import com.securitycenter.systemhelper.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.camera.api.CameraErrorCodes

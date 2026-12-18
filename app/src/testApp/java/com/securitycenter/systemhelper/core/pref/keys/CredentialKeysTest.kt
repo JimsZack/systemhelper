@@ -8,7 +8,7 @@ import com.securitycenter.systemhelper.core.pref.KeyFamily
 import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.SettingKey
 import com.securitycenter.systemhelper.core.pref.SettingsRegistry
-import org.autojs.autojs.network.GitHubTokenStore
+import com.securitycenter.systemhelper.network.GitHubTokenStore
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

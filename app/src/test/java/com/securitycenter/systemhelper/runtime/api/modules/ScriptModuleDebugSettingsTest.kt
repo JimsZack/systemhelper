@@ -48,7 +48,7 @@ class ScriptModuleDebugSettingsTest {
             "app:key=\"@string/key_script_module_debug_print\"",
             "app:key=\"@string/key_script_module_debug_print_disabled_modules\"",
             "app:dependency=\"@string/key_script_module_debug_print\"",
-            "org.autojs.autojs.ui.settings.ScriptModuleDebugPrintModulesPreference",
+            "com.securitycenter.systemhelper.ui.settings.ScriptModuleDebugPrintModulesPreference",
         ).forEach { assertTrue("missing $it", it in xml) }
         val keys = File("src/main/res/values/strings_donottranslate.xml").readText()
         listOf("key_\$_script_module_debug_print", "key_\$_script_module_debug_print_disabled_modules").forEach {

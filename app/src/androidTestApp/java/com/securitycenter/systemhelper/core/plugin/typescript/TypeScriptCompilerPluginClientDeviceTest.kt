@@ -29,8 +29,8 @@ import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
-import org.autojs.autojs.app.AppOps
+import com.securitycenter.systemhelper.AutoJs
+import com.securitycenter.systemhelper.app.AppOps
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.console.StackFrameParser
 import com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService
@@ -53,10 +53,10 @@ import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
 import com.securitycenter.systemhelper.script.SequenceScriptSource
 import com.securitycenter.systemhelper.script.TypeScriptFileSource
 import com.securitycenter.systemhelper.script.TypeScriptStringSource
-import org.autojs.autojs.timing.IntentTask
-import org.autojs.autojs.timing.TimedTask
-import org.autojs.autojs.ui.log.StackFrameTargetResolver
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.timing.IntentTask
+import com.securitycenter.systemhelper.timing.TimedTask
+import com.securitycenter.systemhelper.ui.log.StackFrameTargetResolver
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.typescript.api.TypeScriptCompilerContract
 import org.autojs.plugin.typescript.api.TypeScriptR2Contract

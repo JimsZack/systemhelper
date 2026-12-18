@@ -55,7 +55,7 @@
         android:visibility="gone"
         tools:visibility="visible" />
 
-    <org.autojs.autojs.theme.widget.ThemeColorCheckBox
+    <com.securitycenter.systemhelper.theme.widget.ThemeColorCheckBox
         android:id="@+id/settings_category_picker_item_checkbox"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"

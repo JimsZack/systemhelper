@@ -6,7 +6,7 @@ import android.content.res.ColorStateList
 import android.graphics.Paint
 import android.net.Uri
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File

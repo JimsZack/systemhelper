@@ -17,7 +17,7 @@ import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
 import org.autojs.plugin.compose.api.ComposeUiComponents as C
 import org.autojs.plugin.compose.api.ComposeUiEventFields as F
 import org.autojs.plugin.compose.api.ComposeUiEvents as E

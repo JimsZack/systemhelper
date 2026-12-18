@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.runtime.api.modules.util.UtilValues
 import com.securitycenter.systemhelper.runtime.exception.ScriptException
 import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException

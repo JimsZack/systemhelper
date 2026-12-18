@@ -17,11 +17,11 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.doOnLayout
 import androidx.core.view.isVisible
 import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.enhancedfloaty.ResizableExpandableFloaty.AbstractResizableExpandableFloaty
-import org.autojs.autojs.ui.enhancedfloaty.ResizableExpandableFloatyWindow
-import org.autojs.autojs.ui.enhancedfloaty.WindowBridge
-import org.autojs.autojs.ui.enhancedfloaty.gesture.DragGesture
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.enhancedfloaty.ResizableExpandableFloaty.AbstractResizableExpandableFloaty
+import com.securitycenter.systemhelper.ui.enhancedfloaty.ResizableExpandableFloatyWindow
+import com.securitycenter.systemhelper.ui.enhancedfloaty.WindowBridge
+import com.securitycenter.systemhelper.ui.enhancedfloaty.gesture.DragGesture
 import com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.util.ViewUtils

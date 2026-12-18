@@ -31,7 +31,7 @@ import com.securitycenter.systemhelper.core.plugin.center.download.PluginDownloa
 import com.securitycenter.systemhelper.core.plugin.center.selection.PluginCenterSelectionToolbar
 import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.ui.widget.ColumnGridDividers
+import com.securitycenter.systemhelper.ui.widget.ColumnGridDividers
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -467,7 +467,7 @@ class PluginCenterRowPolishDeviceTest {
                 }
                 if (item.isUpdatable) {
                     val theme = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(
-                        row.context.getColor(R.color.window_background), org.autojs.autojs.theme.ThemeColorManager.colorPrimary, 4.5,
+                        row.context.getColor(R.color.window_background), com.securitycenter.systemhelper.theme.ThemeColorManager.colorPrimary, 4.5,
                     )
                     assertEquals("$label: an update colors the title", theme, row.findViewById<TextView>(R.id.title).currentTextColor)
                 }
@@ -547,9 +547,9 @@ class PluginCenterRowPolishDeviceTest {
                         val welcomeDone = MiscStateKeys.SETUP_WIZARD_WELCOME_DONE.storedOrNull()
                         MiscStateKeys.SETUP_WIZARD_WELCOME_DONE.set(true, commit = true)
                         try {
-                            ActivityScenario.launch(org.autojs.autojs.ui.main.MainActivity::class.java).use { scenario ->
+                            ActivityScenario.launch(com.securitycenter.systemhelper.ui.main.MainActivity::class.java).use { scenario ->
                                 scenario.onActivity { activity ->
-                                    activity.findViewById<org.autojs.autojs.ui.pager.ScrollControllableViewPager>(R.id.viewpager).setCurrentItem(2, false)
+                                    activity.findViewById<com.securitycenter.systemhelper.ui.pager.ScrollControllableViewPager>(R.id.viewpager).setCurrentItem(2, false)
                                 }
                                 SystemClock.sleep(4500L)
                                 showList(scenario, page, menu, kinds, frames, output, tag, ::shot, selectionShots)

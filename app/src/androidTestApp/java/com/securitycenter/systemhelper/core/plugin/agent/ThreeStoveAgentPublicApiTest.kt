@@ -4,7 +4,7 @@ import android.content.*
 import android.os.*
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
 import com.securitycenter.systemhelper.core.pref.Pref
 import com.securitycenter.systemhelper.execution.ExecutionConfig

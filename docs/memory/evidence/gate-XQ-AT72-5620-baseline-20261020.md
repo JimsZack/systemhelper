@@ -70,7 +70,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -102,7 +102,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -334,7 +334,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -366,7 +366,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -398,7 +398,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -430,7 +430,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -462,7 +462,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -494,7 +494,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -526,7 +526,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -558,7 +558,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -691,7 +691,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -723,7 +723,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -755,7 +755,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -787,7 +787,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -819,7 +819,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -851,7 +851,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -883,7 +883,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -915,7 +915,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -947,7 +947,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -979,7 +979,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1011,7 +1011,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1055,7 +1055,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1087,7 +1087,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1119,7 +1119,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1140,7 +1140,7 @@ JNI_GLOBAL
   com.securitycenter.systemhelper.core.plugin.Plugin.pluginInstance
   io.github.supermonster003.autojs6.plugin.imgui.ImGuiPluginConnection.runtime
   com.securitycenter.systemhelper.runtime.api.Plugins$PluginRuntime.topLevelScope
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1167,7 +1167,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1188,7 +1188,7 @@ JNI_GLOBAL
   com.securitycenter.systemhelper.core.plugin.Plugin.pluginInstance
   io.github.supermonster003.autojs6.plugin.imgui.ImGuiPluginConnection.runtime
   com.securitycenter.systemhelper.runtime.api.Plugins$PluginRuntime.topLevelScope
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
@@ -1215,7 +1215,7 @@ THREAD_OBJECT
   java.lang.Object[][]
   com.securitycenter.systemhelper.runtime.api.augment.util.VersionCodesInfo.obj (static)
   org.mozilla.javascript.NativeObject.parentScopeObject
-  org.autojs.autojs.rhino.TopLevelScope.associatedValues
+  com.securitycenter.systemhelper.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
   com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
   com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver

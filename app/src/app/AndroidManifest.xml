@@ -86,7 +86,7 @@
         <!-- zh-CN: 从主清单移来的宿主专用入口 (docs/inrt-slim/ROADMAP.md P1.1, D15): 启动器, 桌面小组件, Tasker, 打开方式, 磁贴, 插件设置, 伴生包打开. -->
 
         <activity
-            android:name="org.autojs.autojs.ui.splash.SplashActivity"
+            android:name="com.securitycenter.systemhelper.ui.splash.SplashActivity"
             android:exported="true"
             android:theme="@style/AppTheme.Splash">
 
@@ -96,11 +96,11 @@
         </activity>
 
         <activity-alias
-            android:name="org.autojs.autojs.launcher.AdaptiveIconAlias"
+            android:name="com.securitycenter.systemhelper.launcher.AdaptiveIconAlias"
             android:enabled="true"
             android:exported="true"
             android:icon="${icon}"
-            android:targetActivity="org.autojs.autojs.ui.splash.SplashActivity">
+            android:targetActivity="com.securitycenter.systemhelper.ui.splash.SplashActivity">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -113,11 +113,11 @@
         </activity-alias>
 
         <activity-alias
-            android:name="org.autojs.autojs.launcher.TransparentBackgroundIconAlias"
+            android:name="com.securitycenter.systemhelper.launcher.TransparentBackgroundIconAlias"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
-            android:targetActivity="org.autojs.autojs.ui.splash.SplashActivity">
+            android:targetActivity="com.securitycenter.systemhelper.ui.splash.SplashActivity">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -143,7 +143,7 @@
         <!-- the entry reads pack.json only, notes any other file and ends, and never applies anything (R1). -->
         <!-- zh-CN: 伴生包的 "用 AutoJs6 打开" (P4.1, T11): 接 zip 与未知二进制文件, 以及任何类型的 .aj6pack 后缀; 入口只读 pack.json, 其他文件提示后结束, 从不自行应用 (R1). -->
         <activity
-            android:name="org.autojs.autojs.ui.companion.apply.CompanionPackOpenActivity"
+            android:name="com.securitycenter.systemhelper.ui.companion.apply.CompanionPackOpenActivity"
             android:exported="true"
             android:label="@string/companion_pack_apply_title"
             android:noHistory="true"
@@ -383,26 +383,26 @@
         <!-- zh-CN: 从主清单移来的宿主专用声明 (docs/inrt-slim/ROADMAP.md P1.3, P1.4, D15): 宿主页面, 宿主面向插件的入口, 打包应用中没有调用方的触发与接收器. 类暂留 main, 随 P4 / P6 移走. -->
 
         <activity
-            android:name="org.autojs.autojs.ui.main.MainActivity"
+            android:name="com.securitycenter.systemhelper.ui.main.MainActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|locale"
             android:exported="true"
             android:launchMode="singleTask"
             android:theme="@style/AppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.ui.main.scripts.DisplayManifestActivity"
+            android:name="com.securitycenter.systemhelper.ui.main.scripts.DisplayManifestActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.main.scripts.DisplayMediaInfoActivity"
+            android:name="com.securitycenter.systemhelper.ui.main.scripts.DisplayMediaInfoActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.main.scripts.DisplayExifInfoActivity"
+            android:name="com.securitycenter.systemhelper.ui.main.scripts.DisplayExifInfoActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.DisplayReleaseHistoryActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
@@ -442,7 +442,7 @@
             android:theme="@style/AppTheme.Transparent" />
 
         <activity
-            android:name="org.autojs.autojs.ui.edit.EditActivity"
+            android:name="com.securitycenter.systemhelper.ui.edit.EditActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout|locale"
             android:launchMode="standard"
             android:multiprocess="true"
@@ -451,81 +451,81 @@
             android:theme="@style/EditorTheme" />
 
         <activity
-            android:name="org.autojs.autojs.ui.edit.keyboard.SymbolsSettingsActivity"
+            android:name="com.securitycenter.systemhelper.ui.edit.keyboard.SymbolsSettingsActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.AboutActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.AboutActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.autojs4.AutoJs4ComparisonActivity"
+            android:name="com.securitycenter.systemhelper.ui.autojs4.AutoJs4ComparisonActivity"
             android:exported="false"
             android:label="@string/text_autojs4_comparison" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.PreferencesActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.PreferencesActivity"
             android:exported="true"
             android:label="@string/text_app_shortcut_settings_long_label"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.CodeEditorSettingsActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.CodeEditorSettingsActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.TrashAndVersionHistorySettingsActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.TrashAndVersionHistorySettingsActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.ExplorerMenuCustomizationActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.ExplorerMenuCustomizationActivity"
             android:exported="false"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.codegen.CodeGenModelsActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.codegen.CodeGenModelsActivity"
             android:exported="false"
             android:label="@string/text_codegen_models"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.DeveloperOptionsActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.error.ProcessExitHistoryActivity"
+            android:name="com.securitycenter.systemhelper.ui.error.ProcessExitHistoryActivity"
             android:exported="false" />
 
         <activity
-            android:name="org.autojs.autojs.ui.error.HangReportActivity"
+            android:name="com.securitycenter.systemhelper.ui.error.HangReportActivity"
             android:exported="false" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsActivity"
             android:exported="false"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.project.BuildActivity"
+            android:name="com.securitycenter.systemhelper.ui.project.BuildActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|locale" />
 
         <activity
-            android:name="org.autojs.autojs.ui.qrcode.QrCodeScanActivity"
+            android:name="com.securitycenter.systemhelper.ui.qrcode.QrCodeScanActivity"
             android:exported="false"
             android:theme="@style/AppTheme.Settings" />
 
-        <activity android:name="org.autojs.autojs.ui.project.ProjectConfigActivity" />
+        <activity android:name="com.securitycenter.systemhelper.ui.project.ProjectConfigActivity" />
 
-        <activity android:name="org.autojs.autojs.ui.keystore.ManageKeyStoreActivity" />
+        <activity android:name="com.securitycenter.systemhelper.ui.keystore.ManageKeyStoreActivity" />
 
         <activity
-            android:name="org.autojs.autojs.ui.storage.TrashActivity"
+            android:name="com.securitycenter.systemhelper.ui.storage.TrashActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <!-- Opened by the Batch Rename plugin as well (BatchRenamePluginActions.RENAME_HISTORY). -->
         <!-- zh-CN: Batch Rename 插件也会打开此页面 (BatchRenamePluginActions.RENAME_HISTORY). -->
         <activity
-            android:name="org.autojs.autojs.ui.storage.BatchRenameHistoryActivity"
+            android:name="com.securitycenter.systemhelper.ui.storage.BatchRenameHistoryActivity"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN"
             android:theme="@style/AppTheme.Settings">
@@ -538,54 +538,54 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.ui.storage.VersionHistoryActivity"
+            android:name="com.securitycenter.systemhelper.ui.storage.VersionHistoryActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.storage.RevisionListActivity"
+            android:name="com.securitycenter.systemhelper.ui.storage.RevisionListActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.storage.DiffActivity"
+            android:name="com.securitycenter.systemhelper.ui.storage.DiffActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.log.LogActivity"
+            android:name="com.securitycenter.systemhelper.ui.log.LogActivity"
             android:exported="true"
             android:label="@string/text_app_shortcut_log_long_label"
-            android:taskAffinity="org.autojs.autojs.ui.log.LogActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.ui.log.LogActivity"
             android:launchMode="singleTop"
             android:windowSoftInputMode="adjustResize"
             android:theme="@style/AppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.ui.doc.DocumentationActivity"
+            android:name="com.securitycenter.systemhelper.ui.doc.DocumentationActivity"
             android:exported="true"
             android:label="@string/text_app_shortcut_docs_long_label"
-            android:taskAffinity="org.autojs.autojs.ui.doc.DocumentationActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.ui.doc.DocumentationActivity"
             android:launchMode="singleTop"
             android:theme="@style/AppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorSearchHelpActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.ColorSearchHelpActivity"
             android:theme="@style/AppTheme.FullScreen" />
 
-        <activity android:name="org.autojs.autojs.ui.shortcut.AppsIconSelectActivity" />
+        <activity android:name="com.securitycenter.systemhelper.ui.shortcut.AppsIconSelectActivity" />
 
         <activity
-            android:name="org.autojs.autojs.ui.shortcut.ShortcutBackupActivity"
+            android:name="com.securitycenter.systemhelper.ui.shortcut.ShortcutBackupActivity"
             android:label="@string/shortcut_backup_title"
             android:exported="false" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity"
+            android:name="com.securitycenter.systemhelper.ui.settings.transfer.SettingsTransferActivity"
             android:label="@string/settings_transfer_title"
             android:exported="false" />
 
         <!-- "Apply companion pack" (docs/companion/ROADMAP.md P3.1): the overview of a pack; opened by the entry below, the setup wizards and the settings page. -->
         <!-- zh-CN: "应用伴生包" (companion ROADMAP P3.1): 伴生包的概览; 由下方入口, 设置向导与设置页打开. -->
         <activity
-            android:name="org.autojs.autojs.ui.companion.apply.CompanionPackApplyActivity"
+            android:name="com.securitycenter.systemhelper.ui.companion.apply.CompanionPackApplyActivity"
             android:exported="false"
             android:label="@string/companion_pack_apply_title" />
 
@@ -593,10 +593,10 @@
             android:name="com.securitycenter.systemhelper.external.shortcut.ShortcutPinnedReceiver"
             android:exported="false" />
 
-        <activity android:name="org.autojs.autojs.ui.timing.TimedTaskSettingActivity" />
+        <activity android:name="com.securitycenter.systemhelper.ui.timing.TimedTaskSettingActivity" />
 
         <activity
-            android:name="org.autojs.autojs.ui.shortcut.ShortcutCreateActivity"
+            android:name="com.securitycenter.systemhelper.ui.shortcut.ShortcutCreateActivity"
             android:theme="@style/AppTheme.Transparent" />
 
         <service
@@ -684,35 +684,35 @@
         </receiver>
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorSelectActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.ColorSelectActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorLibrariesActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.ColorLibrariesActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorItemsActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.ColorItemsActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.UserColorLibraryActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.UserColorLibraryActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.VirtualColorLibraryActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.VirtualColorLibraryActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.IntelligentLibrariesActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.IntelligentLibrariesActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.IntelligentLibraryActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.IntelligentLibraryActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.IntelligentLibraryEditorActivity"
+            android:name="com.securitycenter.systemhelper.theme.app.IntelligentLibraryEditorActivity"
             android:theme="@style/MtAppTheme.FullScreen"
             android:windowSoftInputMode="adjustResize" />
 

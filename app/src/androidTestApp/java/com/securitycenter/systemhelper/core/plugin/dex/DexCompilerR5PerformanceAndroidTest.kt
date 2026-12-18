@@ -7,7 +7,7 @@ import android.os.Debug
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.pref.Pref
-import org.autojs.autojs.rhino.AndroidClassLoader
+import com.securitycenter.systemhelper.rhino.AndroidClassLoader
 import com.securitycenter.systemhelper.BuildConfig
 import org.json.JSONObject
 import org.junit.Assert.assertArrayEquals

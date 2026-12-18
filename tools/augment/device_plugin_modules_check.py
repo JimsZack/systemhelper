@@ -102,7 +102,7 @@ def set_plugin_enabled(serial, enabled):
     value = "true" if enabled else "false"
     text = (
         "var store = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;\n"
-        "var context = org.autojs.autojs.app.GlobalAppContext.get();\n"
+        "var context = com.securitycenter.systemhelper.app.GlobalAppContext.get();\n"
         f"store.setEnabled(context, '{PLUGIN}', {value});\n"
         f"console.log('{SWITCH_MARK} ' + store.isEnabled(context, '{PLUGIN}', true));\n"
     )

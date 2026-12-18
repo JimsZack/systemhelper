@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.runtime.api.modules.differential
 
 import android.content.ContextWrapper
 import android.content.res.Resources
-import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.app.GlobalAppContext
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.RhinoTestRuntime
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptModuleLayer

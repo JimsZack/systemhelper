@@ -7,10 +7,10 @@ import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCat
 import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogJson.integer
 import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogJson.obj
 import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogJson.string
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogSignatureVerifier
-import org.autojs.autojs.ui.edit.editor.ace.font.FontIo
-import org.autojs.autojs.ui.edit.editor.ace.font.OkHttpFontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogFetcher
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogSignatureVerifier
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontIo
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.OkHttpFontCatalogFetcher
 import java.io.DataInputStream
 import java.io.DataOutputStream
 import java.io.File

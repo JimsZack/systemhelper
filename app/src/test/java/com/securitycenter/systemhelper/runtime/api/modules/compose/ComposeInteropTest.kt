@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.runtime.api.modules.compose
 import android.view.View
 import com.securitycenter.systemhelper.core.plugin.compose.ComposeSessionRenderer
 import com.securitycenter.systemhelper.core.plugin.compose.ScriptUiDispatcher
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.RhinoTestRuntime
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.*

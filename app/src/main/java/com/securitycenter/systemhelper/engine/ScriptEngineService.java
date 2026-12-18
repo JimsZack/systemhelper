@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.core.plugin.guide.MissingPluginGuide;
 import com.securitycenter.systemhelper.core.plugin.javapackage.PluginJavaPackageMessages;
 import com.securitycenter.systemhelper.engine.compile.CompileSupport;
 import com.securitycenter.systemhelper.execution.ExecutionConfig;
-import org.autojs.autojs.leakcanary.LeakCanarySetup;
+import com.securitycenter.systemhelper.leakcanary.LeakCanarySetup;
 import com.securitycenter.systemhelper.execution.LoopedBasedJavaScriptExecution;
 import com.securitycenter.systemhelper.execution.RunnableScriptExecution;
 import com.securitycenter.systemhelper.execution.ScriptExecuteActivity;

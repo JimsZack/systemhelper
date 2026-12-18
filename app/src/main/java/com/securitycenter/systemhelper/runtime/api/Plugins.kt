@@ -16,7 +16,7 @@ import com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.pio.PFiles.copyAssetDir
 import com.securitycenter.systemhelper.pio.PFiles.deleteRecursively
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.resource.RuntimeResourceScope
 import com.securitycenter.systemhelper.runtime.resource.RuntimeResourceScope.Stage
 import com.securitycenter.systemhelper.R

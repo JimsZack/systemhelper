@@ -131,7 +131,7 @@ def cmd_resign(args):
 # ---- probe ----
 
 PROBE_JS = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var pm = ctx.getPackageManager();
 var dir = new java.io.File(ctx.getFilesDir(), 'q65');
 var sdk = android.os.Build.VERSION.SDK_INT;

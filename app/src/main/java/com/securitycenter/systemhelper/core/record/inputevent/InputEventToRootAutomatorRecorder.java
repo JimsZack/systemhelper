@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.core.record.inputevent;
 import android.content.Context;
 import android.os.SystemClock;
 import androidx.annotation.NonNull;
-import org.autojs.autojs.app.GlobalAppContext;
+import com.securitycenter.systemhelper.app.GlobalAppContext;
 import com.securitycenter.systemhelper.core.inputevent.InputEventCodes;
 import com.securitycenter.systemhelper.core.inputevent.InputEventObserver;
 import com.securitycenter.systemhelper.engine.RootAutomatorEngine;

@@ -14,7 +14,7 @@ import android.view.Surface.ROTATION_0
 import android.view.Surface.ROTATION_270
 import android.view.Surface.ROTATION_90
 import android.view.WindowManager
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import java.lang.ref.WeakReference
 import kotlin.math.absoluteValue
 

@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.dex
 
 import android.os.Looper
 import android.system.Os
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileOutputStream

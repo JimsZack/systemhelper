@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.engine
 import android.os.Bundle
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.pref.SettingsJson
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
@@ -11,7 +11,7 @@ import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.timing.TimedTask
+import com.securitycenter.systemhelper.timing.TimedTask
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.Assert.*

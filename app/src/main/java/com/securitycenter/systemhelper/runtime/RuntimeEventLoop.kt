@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.runtime
 
 import android.util.Log
 import com.securitycenter.systemhelper.core.looper.TimerCallbackRejectedException
-import org.autojs.autojs.rhino.AutoJsContext
-import org.autojs.autojs.rhino.ScriptEventLoop
+import com.securitycenter.systemhelper.rhino.AutoJsContext
+import com.securitycenter.systemhelper.rhino.ScriptEventLoop
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages
 import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.R

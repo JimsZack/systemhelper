@@ -5,7 +5,7 @@ import com.google.gson.JsonNull
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import com.securitycenter.systemhelper.core.accessibility.codegen.features.FeatureSchema
-import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogSignatureVerifier
+import com.securitycenter.systemhelper.ui.edit.editor.ace.font.FontCatalogSignatureVerifier
 import java.util.Base64
 
 /** Structural fixtures use a deterministic injected verifier; the separate interop test uses JCA. */

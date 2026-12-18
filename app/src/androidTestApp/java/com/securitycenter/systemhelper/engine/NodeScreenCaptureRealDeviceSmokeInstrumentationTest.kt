@@ -12,7 +12,7 @@ import com.securitycenter.systemhelper.core.image.capture.ScreenCaptureRequester
 import com.securitycenter.systemhelper.core.image.capture.ScreenCapturer
 import com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService
 import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

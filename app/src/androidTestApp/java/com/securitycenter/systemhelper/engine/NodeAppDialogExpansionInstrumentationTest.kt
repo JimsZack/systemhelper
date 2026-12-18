@@ -41,7 +41,7 @@ class NodeAppDialogExpansionInstrumentationTest {
         val filter = IntentFilter(action).apply { addDataScheme("autojs6-test"); addDataType("text/plain") }
         if (Build.VERSION.SDK_INT >= 33) context.registerReceiver(receiver, filter, Context.RECEIVER_NOT_EXPORTED)
         else @Suppress("DEPRECATION") context.registerReceiver(receiver, filter)
-        val visible = instrumentation.startActivitySync(Intent(context, org.autojs.autojs.ui.log.LogActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        val visible = instrumentation.startActivitySync(Intent(context, com.securitycenter.systemhelper.ui.log.LogActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         try {
             val enabled = AccessibilityService.registry.isOperational
             val result = NodePluginTestHarness.runPluginScript("""

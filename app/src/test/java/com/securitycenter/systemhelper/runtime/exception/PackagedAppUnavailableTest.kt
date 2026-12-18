@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.exception
 
-import org.autojs.autojs.app.GlobalAppContext
+import com.securitycenter.systemhelper.app.GlobalAppContext
 import com.securitycenter.systemhelper.core.plugin.javapackage.PluginJavaPackageCatalog
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals

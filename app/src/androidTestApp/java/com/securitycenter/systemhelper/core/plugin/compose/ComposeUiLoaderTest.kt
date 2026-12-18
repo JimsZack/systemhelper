@@ -14,9 +14,9 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.securitycenter.systemhelper.core.floaty.BaseResizableFloatyWindow
 import com.securitycenter.systemhelper.core.floaty.RawWindow
 import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.ui.enhancedfloaty.FloatyService
-import org.autojs.autojs.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.ui.enhancedfloaty.FloatyService
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
 import org.autojs.plugin.common.api.IPluginInfoProvider
 import org.autojs.plugin.common.api.PluginCapabilityKeys
 import org.autojs.plugin.compose.api.*

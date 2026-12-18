@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.runtime.api.modules.promise
 
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.callMethod
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.literal
 import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.BootstrapCalls.method

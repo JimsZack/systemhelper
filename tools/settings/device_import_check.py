@@ -72,7 +72,7 @@ import archive_inspect  # noqa: E402
 import device_store_check as base  # noqa: E402
 
 REMOTE_DIR = "/sdcard/Download/aj6-import-check"
-ACTIVITY = "org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity"
+ACTIVITY = "com.securitycenter.systemhelper.ui.settings.transfer.SettingsTransferActivity"
 
 
 def js(value):

@@ -64,7 +64,7 @@ ID_PREFIX = HOST + ':id/'
 SAVED_MEMBERS = 'notification_access,ignore_battery_optimizations'
 
 WIZARD_JS = p1.OPEN_JS + """
-var P = org.autojs.autojs.ui.wizard.permission;
+var P = com.securitycenter.systemhelper.ui.wizard.permission;
 var store = P.PermissionWizardDialog.INSTANCE.getStore();
 function probe() {
     var customs = store.getCustomProfiles(ctx);
@@ -75,7 +75,7 @@ function probe() {
 var previousLast = store.getLastProfileId(ctx);
 var members = new java.util.LinkedHashSet();
 '%SAVED%'.split(',').forEach(function (id) { members.add(id); });
-var W = org.autojs.autojs.ui.wizard;
+var W = com.securitycenter.systemhelper.ui.wizard;
 var saved = W.WizardProfile.Companion.custom('p3a saved', members, W.WizardProfile.Companion.newCustomId());
 store.addCustomProfile(ctx, saved);
 store.setLastProfileId(ctx, saved.getId());

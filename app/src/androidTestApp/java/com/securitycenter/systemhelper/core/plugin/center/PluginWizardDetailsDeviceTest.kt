@@ -7,7 +7,7 @@ import com.afollestad.materialdialogs.DialogAction
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardAdapter
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardItem
 import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardLoader
-import org.autojs.autojs.ui.main.MainActivity
+import com.securitycenter.systemhelper.ui.main.MainActivity
 import com.securitycenter.systemhelper.databinding.PluginInstallWizardPluginItemBinding
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

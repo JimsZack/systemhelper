@@ -34,7 +34,7 @@ RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-q8-fresh-install"
 TMP_STORE = "/data/local/tmp/aj6-q8-enable-store.xml"
 OPEN_SCRIPT = """
-var ctx = org.autojs.autojs.app.GlobalAppContext.get();
+var ctx = com.securitycenter.systemhelper.app.GlobalAppContext.get();
 var open = new android.content.Intent(ctx, ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity'));
 open.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
 ctx.startActivity(open);

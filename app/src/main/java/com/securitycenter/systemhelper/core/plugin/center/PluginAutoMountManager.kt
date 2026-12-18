@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.core.plugin.center
 
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.plugins.Plugins
-import org.autojs.autojs.rhino.TopLevelScope
+import com.securitycenter.systemhelper.rhino.TopLevelScope
 import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.ScriptableObject

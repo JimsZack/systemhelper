@@ -7,7 +7,7 @@ import android.os.SystemClock
 import android.view.InputDevice
 import android.view.KeyEvent
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
 import com.securitycenter.systemhelper.core.notification.Notification
 import com.securitycenter.systemhelper.engine.BunAutomationFixtureActivity

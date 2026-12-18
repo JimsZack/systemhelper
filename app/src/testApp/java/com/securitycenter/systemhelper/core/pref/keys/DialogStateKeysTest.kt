@@ -4,8 +4,8 @@ import com.securitycenter.systemhelper.core.pref.SettingCategory
 import com.securitycenter.systemhelper.core.pref.SettingKind
 import com.securitycenter.systemhelper.core.pref.SettingsRegistry
 import com.securitycenter.systemhelper.core.pref.StateKey
-import org.autojs.autojs.ui.main.drawer.DrawerMenuToggleableItem
-import org.autojs.autojs.ui.settings.AboutActivity
+import com.securitycenter.systemhelper.ui.main.drawer.DrawerMenuToggleableItem
+import com.securitycenter.systemhelper.ui.settings.AboutActivity
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame

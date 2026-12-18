@@ -89,7 +89,7 @@ throws NullPointerException
 Cannot invoke "com.securitycenter.systemhelper.runtime.api.Threads.getMainThread()" because "this.mThreads" is null
 === timersGiveTheSameResultsAsTheCurrentModule current: setTimeout()
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === timersGiveTheSameResultsAsTheCurrentModule current: setTimeout(1)
 throws IllegalArgumentException
 Failed to coerce 1 (Number) into a JavaScript function
@@ -119,7 +119,7 @@ throws IllegalArgumentException
 Failed to coerce nullish (Null) into a valid number
 === timersGiveTheSameResultsAsTheCurrentModule current: clearTimeout(1, 2)
 throws NullPointerException
-Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
+Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "com.securitycenter.systemhelper.rhino.ArgumentGuards$Companio
 === timersGiveTheSameResultsAsTheCurrentModule current: clearImmediate(NaN)
 throws IllegalArgumentException
 Failed to coerce NaN (Number) into a valid number

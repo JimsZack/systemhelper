@@ -7,9 +7,9 @@ import com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceCa
 import com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator.Companion.AccessibilityEventCallback
 import com.securitycenter.systemhelper.core.automator.UiObject
 import com.securitycenter.systemhelper.core.automator.pick.PickArguments
-import org.autojs.autojs.rhino.extension.ArrayExtensions.toNativeArray
-import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
-import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
+import com.securitycenter.systemhelper.rhino.extension.ArrayExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.IterableExtensions.toNativeArray
+import com.securitycenter.systemhelper.rhino.extension.ScriptableExtensions.defineProp
 import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs
 import com.securitycenter.systemhelper.runtime.api.modules.ScriptFunction

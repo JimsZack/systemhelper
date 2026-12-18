@@ -43,7 +43,7 @@ import device_path_menu_check as base  # noqa: E402
 FIXTURE_NAME = "mc-cold-start"
 FIXTURE = f"/storage/emulated/0/{FIXTURE_NAME}"
 PREFS_BACKUP = "files/mc-cold-start-prefs"
-SETUP_CLASS = "org.autojs.autojs.ui.explorer.ExplorerColdStartSetupDeviceTest"
+SETUP_CLASS = "com.securitycenter.systemhelper.ui.explorer.ExplorerColdStartSetupDeviceTest"
 
 results = []
 

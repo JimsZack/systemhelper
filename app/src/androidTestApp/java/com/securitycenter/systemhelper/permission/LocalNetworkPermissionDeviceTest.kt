@@ -21,7 +21,7 @@ import com.securitycenter.systemhelper.engine.NodeBridgeRequest
 import com.securitycenter.systemhelper.engine.NodeBridgeResponse
 import org.json.JSONArray
 import org.json.JSONObject
-import org.autojs.autojs.ui.settings.PreferencesActivity
+import com.securitycenter.systemhelper.ui.settings.PreferencesActivity
 import org.eclipse.paho.client.mqttv3.MqttClient
 import org.eclipse.paho.client.mqttv3.MqttConnectOptions
 import org.eclipse.paho.client.mqttv3.MqttException
@@ -252,7 +252,7 @@ class LocalNetworkPermissionDeviceTest {
     @Test fun permissionRequestCanBeDeniedRetriedAndGranted() {
         requireFixture()
         assumeTrue(LocalNetworkPermission.isRequired(context) && !allowed)
-        val activityClass = if (com.securitycenter.systemhelper.BuildConfig.isInrt) org.autojs.autojs.inrt.SettingsActivity::class.java else PreferencesActivity::class.java
+        val activityClass = if (com.securitycenter.systemhelper.BuildConfig.isInrt) com.securitycenter.systemhelper.inrt.SettingsActivity::class.java else PreferencesActivity::class.java
         val activity = instrumentation.startActivitySync(Intent(context, activityClass).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) as androidx.fragment.app.FragmentActivity
         try {
             val denied = CountDownLatch(1)
