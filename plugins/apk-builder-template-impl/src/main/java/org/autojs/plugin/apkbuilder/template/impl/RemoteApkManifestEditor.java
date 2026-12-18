@@ -16,7 +16,7 @@ import java.util.Set;
 class RemoteApkManifestEditor {
 
     private static final String NS_ANDROID = "http://schemas.android.com/apk/res/android";
-    private static final String EMBEDDED_NODE_SCRIPT_SERVICE = "org.autojs.autojs.engine.NativeNodeEmbeddedScriptService";
+    private static final String EMBEDDED_NODE_SCRIPT_SERVICE = "com.securitycenter.systemhelper.engine.NativeNodeEmbeddedScriptService";
     private static final String EMBEDDED_NODE_PROCESS = ":nodejs_embedded";
     private static final String FOREGROUND_SERVICE_PERMISSION = "android.permission.FOREGROUND_SERVICE";
     private static final String FOREGROUND_SERVICE_SPECIAL_USE_PERMISSION = "android.permission.FOREGROUND_SERVICE_SPECIAL_USE";

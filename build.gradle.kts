@@ -921,16 +921,16 @@ tasks {
             }
 
             val expectedHostPolicyResults = setOf(
-                "TEST-org.autojs.autojs.core.plugin.python.PythonProjectWorkspacePolicyTest.xml",
-                "TEST-org.autojs.autojs.core.plugin.python.PythonRuntimeProviderSelectionPolicyTest.xml",
-                "TEST-org.autojs.autojs.core.plugin.python.PythonRuntimeHostPlanningTest.xml",
-                "TEST-org.autojs.autojs.core.plugin.python.PythonRuntimePluginStateChangePolicyTest.xml",
+                "TEST-com.securitycenter.systemhelper.core.plugin.python.PythonProjectWorkspacePolicyTest.xml",
+                "TEST-com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeProviderSelectionPolicyTest.xml",
+                "TEST-com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeHostPlanningTest.xml",
+                "TEST-com.securitycenter.systemhelper.core.plugin.python.PythonRuntimePluginStateChangePolicyTest.xml",
             )
             val hostPolicyResultDirectory = file("app/build/test-results/testAppDebugUnitTest")
             requireExactSuites(
                 hostPolicyResultDirectory,
                 expectedHostPolicyResults,
-                "TEST-org.autojs.autojs.core.plugin.python.",
+                "TEST-com.securitycenter.systemhelper.core.plugin.python.",
                 "Python host policy",
             )
 
