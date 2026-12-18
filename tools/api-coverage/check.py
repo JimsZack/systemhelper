@@ -3,6 +3,8 @@
 
 This gate checks public names and usable types/completion paths. Dedicated
 signature, negative-type and runtime tests remain necessary for semantics.
+Probe convention: returned-objects.json "probe" queries use the documented
+surface entry ("files.open.()"), not the runtime implementation FQCN.
 """
 import argparse
 from collections import Counter
