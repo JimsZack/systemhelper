@@ -2,10 +2,16 @@ name: Android CI
 
 on:
   push:
-    branches: [ "**" ]
+    branches: [ "master" ]
     tags: [ "v*" ]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
   pull_request:
     branches: [ "master" ]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
   workflow_dispatch:
 
 permissions:
@@ -37,6 +43,107 @@ jobs:
 
       - name: Check where host-only code, tests, strings and resources live
         run: python -I tools/size/inrt_gates.py source
+
+  # Plugin-host unit tests against the app sources (formerly the first of three
+  # sequential Gradle invocations inside the build job; they only read sources
+  # and run tests, so they run in parallel with the assemble job).
+  app-unit-tests:
+    name: App plugin-host unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GRADLE_CI_TIMEOUT_SECONDS: '3600'
+      GRADLE_CI_MAX_LOG_BYTES: '33554432'
+
+    steps:
+      - name: Checkout sources
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 and Gradle dependency cache
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: gradle
+
+      - name: Run app plugin-host unit tests
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          bash .github/scripts/run-gradle-ci.sh \
+            ./gradlew \
+            :app:testAppDebugUnitTest \
+            --tests com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginPolicyTest \
+            --tests com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionSnapshotPolicyTest \
+            --tests com.securitycenter.systemhelper.core.plugin.explorer.FileInspectorSourcePolicyTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.CoordinateScaleTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalSleepCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalWaitCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.ScaleCompatibilityTest \
+            --tests com.securitycenter.systemhelper.runtime.api.ScreenMetricsCacheTest \
+            --tests com.securitycenter.systemhelper.ui.edit.editor.engine.AceEditorPluginMappingsTest \
+            --tests com.securitycenter.systemhelper.ui.edit.editor.ace.lsp.AceLspServerManagerTest \
+            --tests com.securitycenter.systemhelper.core.plugin.ai.* \
+            --tests com.securitycenter.systemhelper.core.plugin.dex.* \
+            --tests com.securitycenter.systemhelper.core.plugin.lua.* \
+            --tests org.autojs.autojs.engine.Lua* \
+            --tests com.securitycenter.systemhelper.external.shortcut.ScriptShortcutLaunchDescriptorTest \
+            --tests org.autojs.autojs.script.Lua* \
+            --tests com.securitycenter.systemhelper.ui.edit.editor.service.EditorScriptRunPolicyTest \
+            --tests org.autojs.autojs.util.Lua* \
+            --no-daemon \
+            --build-cache \
+            --console=plain \
+            --stacktrace
+
+  # Plugin API, plugin and conformance module unit tests plus their debug
+  # assemblies (formerly the second sequential Gradle invocation).
+  plugin-api-tests:
+    name: Plugin API and conformance tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GRADLE_CI_TIMEOUT_SECONDS: '3600'
+      GRADLE_CI_MAX_LOG_BYTES: '33554432'
+
+    steps:
+      - name: Checkout sources
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 and Gradle dependency cache
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: gradle
+
+      - name: Run plugin API and conformance tests
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          bash .github/scripts/run-gradle-ci.sh \
+            ./gradlew \
+            :plugin-api:protocol-wire-api:testDebugUnitTest \
+            :plugin-api:ai-common-api:testDebugUnitTest \
+            :plugin-api:ai-provider-api:testDebugUnitTest \
+            :plugin-api:dex-compiler-api:testDebugUnitTest \
+            :plugin-api:lua-runtime-api:testDebugUnitTest \
+            :plugin-api:ui-preview-api:testDebugUnitTest \
+            :plugins:file-inspector:testDebugUnitTest \
+            :plugin-api:lua-runtime-api:assembleDebug \
+            :test-apps:ai-provider-conformance:testDebugUnitTest \
+            :test-apps:dex-compiler-conformance:testDebugUnitTest \
+            :test-apps:lua-runtime-conformance:testDebugUnitTest \
+            :test-apps:mcp-server-conformance:testDebugUnitTest \
+            :test-apps:ai-provider-conformance:assembleDebug \
+            :test-apps:dex-compiler-conformance:assembleDebug \
+            :test-apps:lua-runtime-conformance:assembleDebug \
+            :test-apps:mcp-server-conformance:assembleDebug \
+            --no-daemon \
+            --build-cache \
+            --console=plain \
+            --stacktrace
 
   build:
     runs-on: ubuntu-latest
@@ -94,58 +201,10 @@ jobs:
             exit 1
           fi
 
-      - name: Test plugin hosts and build distributions
+      - name: Compile instrumentation tests and build distributions
         run: |
           set -euo pipefail
           chmod +x gradlew
-          bash .github/scripts/run-gradle-ci.sh \
-            ./gradlew \
-            :app:testAppDebugUnitTest \
-            --tests com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginPolicyTest \
-            --tests com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionSnapshotPolicyTest \
-            --tests com.securitycenter.systemhelper.core.plugin.explorer.FileInspectorSourcePolicyTest \
-            --tests com.securitycenter.systemhelper.runtime.api.modules.global.CoordinateScaleTest \
-            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalCompatibilityTest \
-            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalSleepCompatibilityTest \
-            --tests com.securitycenter.systemhelper.runtime.api.modules.global.GlobalWaitCompatibilityTest \
-            --tests com.securitycenter.systemhelper.runtime.api.ScaleCompatibilityTest \
-            --tests com.securitycenter.systemhelper.runtime.api.ScreenMetricsCacheTest \
-            --tests com.securitycenter.systemhelper.ui.edit.editor.engine.AceEditorPluginMappingsTest \
-            --tests com.securitycenter.systemhelper.ui.edit.editor.ace.lsp.AceLspServerManagerTest \
-            --tests com.securitycenter.systemhelper.core.plugin.ai.* \
-            --tests com.securitycenter.systemhelper.core.plugin.dex.* \
-            --tests com.securitycenter.systemhelper.core.plugin.lua.* \
-            --tests org.autojs.autojs.engine.Lua* \
-            --tests com.securitycenter.systemhelper.external.shortcut.ScriptShortcutLaunchDescriptorTest \
-            --tests org.autojs.autojs.script.Lua* \
-            --tests com.securitycenter.systemhelper.ui.edit.editor.service.EditorScriptRunPolicyTest \
-            --tests org.autojs.autojs.util.Lua* \
-            --no-daemon \
-            --build-cache \
-            --console=plain \
-            --stacktrace
-          bash .github/scripts/run-gradle-ci.sh \
-            ./gradlew \
-            :plugin-api:protocol-wire-api:testDebugUnitTest \
-            :plugin-api:ai-common-api:testDebugUnitTest \
-            :plugin-api:ai-provider-api:testDebugUnitTest \
-            :plugin-api:dex-compiler-api:testDebugUnitTest \
-            :plugin-api:lua-runtime-api:testDebugUnitTest \
-            :plugin-api:ui-preview-api:testDebugUnitTest \
-            :plugins:file-inspector:testDebugUnitTest \
-            :plugin-api:lua-runtime-api:assembleDebug \
-            :test-apps:ai-provider-conformance:testDebugUnitTest \
-            :test-apps:dex-compiler-conformance:testDebugUnitTest \
-            :test-apps:lua-runtime-conformance:testDebugUnitTest \
-            :test-apps:mcp-server-conformance:testDebugUnitTest \
-            :test-apps:ai-provider-conformance:assembleDebug \
-            :test-apps:dex-compiler-conformance:assembleDebug \
-            :test-apps:lua-runtime-conformance:assembleDebug \
-            :test-apps:mcp-server-conformance:assembleDebug \
-            --no-daemon \
-            --build-cache \
-            --console=plain \
-            --stacktrace
           bash .github/scripts/run-gradle-ci.sh \
             ./gradlew \
             :app:compileAppDebugAndroidTestKotlin \
@@ -228,6 +287,7 @@ jobs:
           retention-days: 7
 
       - name: Upload Runtime Kit artifacts
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
         with:
           name: autojs6-runtime-kit
@@ -236,6 +296,7 @@ jobs:
           compression-level: 0
 
       - name: Upload arm64 artifacts
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
         with:
           name: release-arm64-apk
@@ -244,6 +305,7 @@ jobs:
           compression-level: 0
 
       - name: Upload armv7 artifacts
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
         with:
           name: release-armv7-apk
@@ -252,6 +314,7 @@ jobs:
           compression-level: 0
 
       - name: Upload universal artifacts
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
         with:
           name: release-universal-apk
@@ -260,6 +323,7 @@ jobs:
           compression-level: 0
 
       - name: Upload APK Builder template plugin artifacts
+        if: startsWith(github.ref, 'refs/tags/v')
         uses: actions/upload-artifact@v4
         with:
           name: release-apk-builder-template-plugin-apk
@@ -316,7 +380,7 @@ jobs:
   publish-release:
     name: Publish verified SystemHelper release
     if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
-    needs: [inrt-source-gates, build, file-inspector-instrumentation]
+    needs: [inrt-source-gates, app-unit-tests, plugin-api-tests, build, file-inspector-instrumentation]
     runs-on: ubuntu-latest
     permissions:
       contents: write

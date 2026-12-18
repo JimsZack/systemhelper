@@ -169,6 +169,11 @@ tee_pid=""
 trap - INT TERM
 
 if [ "$status" -ne 0 ]; then
+    if grep -q "Received status code 429" "$log_file" \
+        && [ "${GRADLE_CI_429_RETRIED:-0}" != "1" ]; then
+        echo "Dependency resolution hit an HTTP 429 rate limit; retrying the Gradle invocation once." >&2
+        exec env GRADLE_CI_429_RETRIED=1 "$0" "$@"
+    fi
     print_failure_tail
 fi
 
