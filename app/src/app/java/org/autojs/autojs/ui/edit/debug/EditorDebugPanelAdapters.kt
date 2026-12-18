@@ -9,9 +9,9 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs.core.debug.DebugFrameInfo
-import org.autojs.autojs.core.debug.DebugThreadInfo
-import org.autojs.autojs.core.debug.DebugThreadState
+import com.securitycenter.systemhelper.core.debug.DebugFrameInfo
+import com.securitycenter.systemhelper.core.debug.DebugThreadInfo
+import com.securitycenter.systemhelper.core.debug.DebugThreadState
 import com.securitycenter.systemhelper.R
 
 /**

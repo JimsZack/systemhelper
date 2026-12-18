@@ -60,8 +60,8 @@ import device_unattended_check as u  # noqa: E402  (adb helpers, run_js, report)
 HOST = u.HOST
 PREFIX = u.PREFIX
 TEST_DIR = 'aj6-companion-p8'
-A11Y_SERVICE = HOST + '/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
-LISTENER = HOST + '/org.autojs.autojs.core.notification.NotificationListenerService'
+A11Y_SERVICE = HOST + '/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
+LISTENER = HOST + '/com.securitycenter.systemhelper.core.notification.NotificationListenerService'
 APPOPS = {
     'all_files_access': 'MANAGE_EXTERNAL_STORAGE',
     'display_over_other_apps': 'SYSTEM_ALERT_WINDOW',

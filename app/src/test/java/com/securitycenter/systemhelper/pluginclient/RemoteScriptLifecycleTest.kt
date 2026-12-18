@@ -4,13 +4,13 @@ import com.google.gson.JsonObject
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.engine.ScriptEngine
+import com.securitycenter.systemhelper.engine.ScriptEngine
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_RERUN
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_RUN
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_RUN_PROJECT
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_SCRIPT_RUN
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.NOT_STARTED
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.script.ScriptSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

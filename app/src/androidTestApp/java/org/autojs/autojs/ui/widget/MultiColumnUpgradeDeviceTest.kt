@@ -2,9 +2,9 @@ package org.autojs.autojs.ui.widget
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.ExplorerKeys.PaneStartDirectory
-import org.autojs.autojs.core.pref.keys.PluginCenterKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys.PaneStartDirectory
+import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assume.assumeTrue

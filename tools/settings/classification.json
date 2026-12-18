@@ -348,7 +348,7 @@
  "literalKeys": {
   "...": {"kind": "State", "category": "other", "store": "default", "note": "代码编辑器查找 / 替换对话框的查找文本, 键名就是三个点 (FindOrReplaceDialogBuilder); P0 清单未识别, P2.6 声明为 MiscStateKeys (附录 C Q15)"},
   "find_or_replace_using_regex": {"kind": "State", "category": "other", "store": "default", "note": "查找 / 替换对话框的正则开关 (FindOrReplaceDialogBuilder); P2.6 声明为 MiscStateKeys (附录 C Q15)"},
-  "org.autojs.autojs.engine.RootAutomatorEngine.touch_device": {"kind": "Cache", "store": "default", "note": "Root 自动化探测到的触摸设备 id, 本机才有效 (RootAutomatorEngine); P2.6 声明为 MiscStateKeys (附录 C Q15)"},
+  "com.securitycenter.systemhelper.engine.RootAutomatorEngine.touch_device": {"kind": "Cache", "store": "default", "note": "Root 自动化探测到的触摸设备 id, 本机才有效 (RootAutomatorEngine); P2.6 声明为 MiscStateKeys (附录 C Q15)"},
   "org.autojs.autojs.ui.edit.debug.CodeEvaluateDialogBuilder.code": {"kind": "State", "category": "other", "store": "default", "note": "代码求值对话框的上次输入 (CodeEvaluateDialogBuilder); P2.6 声明为 MiscStateKeys (附录 C Q15)"},
   "editor.debug.long_click_hint": {"kind": "State", "category": "other", "store": "default", "note": "代码编辑器 \"启动调试器\" 菜单的不再提示 (EditorMenu); P0 清单未识别, P4.1 声明为 DialogStateKeys (附录 C Q22)"},
   "AboutActivity.start_feedback_activity": {"kind": "State", "category": "other", "store": "default", "note": "关于页 \"反馈\" 打开 GitHub issue 页前的不再提示, 名称为 AboutActivity 的简单类名加后缀; P0 清单未识别, P4.1 声明为 DialogStateKeys (附录 C Q22)"},

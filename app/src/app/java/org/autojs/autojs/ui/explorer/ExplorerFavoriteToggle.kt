@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.explorer
 
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.FavoriteAction
 import org.autojs.autojs.ui.main.FloatingActionMenu

@@ -14,9 +14,9 @@ import androidx.core.view.children
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import org.autojs.autojs.core.accessibility.node.NodeLifecycle
-import org.autojs.autojs.core.accessibility.node.default
-import org.autojs.autojs.core.accessibility.node.release
+import com.securitycenter.systemhelper.core.accessibility.node.NodeLifecycle
+import com.securitycenter.systemhelper.core.accessibility.node.default
+import com.securitycenter.systemhelper.core.accessibility.node.release
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ExplorerViewBinding
 import org.junit.Assert.assertEquals

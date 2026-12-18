@@ -5,11 +5,11 @@ import android.os.Handler;
 import android.util.Log;
 import android.view.KeyEvent;
 import org.autojs.autojs.AutoJs;
-import org.autojs.autojs.core.accessibility.AccessibilityService;
-import org.autojs.autojs.core.accessibility.OnKeyListener;
-import org.autojs.autojs.core.inputevent.InputEventObserver;
-import org.autojs.autojs.core.inputevent.ShellKeyObserver;
-import org.autojs.autojs.core.pref.keys.RunningKeys;
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityService;
+import com.securitycenter.systemhelper.core.accessibility.OnKeyListener;
+import com.securitycenter.systemhelper.core.inputevent.InputEventObserver;
+import com.securitycenter.systemhelper.core.inputevent.ShellKeyObserver;
+import com.securitycenter.systemhelper.core.pref.keys.RunningKeys;
 
 /**
  * Created by Stardust on Aug 14, 2017.

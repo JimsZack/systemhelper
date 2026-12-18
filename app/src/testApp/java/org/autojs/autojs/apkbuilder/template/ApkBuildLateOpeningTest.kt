@@ -3,10 +3,10 @@ package org.autojs.autojs.apkbuilder.template
 import android.content.pm.ServiceInfo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.AidlPluginHost
-import org.autojs.autojs.core.plugin.FakeRemote
-import org.autojs.autojs.core.plugin.allocate
-import org.autojs.autojs.core.plugin.registeredLease
+import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
+import com.securitycenter.systemhelper.core.plugin.FakeRemote
+import com.securitycenter.systemhelper.core.plugin.allocate
+import com.securitycenter.systemhelper.core.plugin.registeredLease
 import org.autojs.plugin.apkbuilder.template.IApkBuildSession
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

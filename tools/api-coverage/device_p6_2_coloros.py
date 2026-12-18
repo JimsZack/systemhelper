@@ -66,12 +66,12 @@ MAPLE, BATCH, MACAW, HANZI = PLUGIN + "three.maple.image", PLUGIN + "batch.renam
 OCR_PACKAGES = [PLUGIN + "paddleocr.v3", PLUGIN + "paddleocr.v5", PLUGIN + "paddleocr.v6.tiny"]
 TOOL_PACKAGES = [PLUGIN + "imagequant", PLUGIN + "three.stack.archive", PLUGIN + "yolo.ncnn"]
 SHIZUKU = "moe.shizuku.privileged.api"
-A11Y = "com.securitycenter.systemhelper/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
-LISTENER = "com.securitycenter.systemhelper/org.autojs.autojs.core.notification.NotificationListenerService"
-MUSIC_SERVICE = "org.autojs.autojs.core.media.ScriptMusicService"
+A11Y = "com.securitycenter.systemhelper/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
+LISTENER = "com.securitycenter.systemhelper/com.securitycenter.systemhelper.core.notification.NotificationListenerService"
+MUSIC_SERVICE = "com.securitycenter.systemhelper.core.media.ScriptMusicService"
 APP_SERVICE = "org.autojs.autojs.external.foreground.AppForegroundService"
-CAPTURE_SERVICE = "org.autojs.autojs.core.image.capture.ScreenCapturerForegroundService"
-WAKE_TEST = "org.autojs.autojs.core.plugin.PluginAutoWakeDeviceTest"
+CAPTURE_SERVICE = "com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService"
+WAKE_TEST = "com.securitycenter.systemhelper.core.plugin.PluginAutoWakeDeviceTest"
 FORMS = ["rhino", "node", "node-worker", "bun", "bun-worker"]
 SETTINGS = [("secure", "enabled_accessibility_services"), ("secure", "accessibility_enabled"), ("secure", "enabled_notification_listeners"),
             ("global", "stay_on_while_plugged_in")]

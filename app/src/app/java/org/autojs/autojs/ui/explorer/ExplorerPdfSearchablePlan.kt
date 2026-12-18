@@ -2,10 +2,10 @@ package org.autojs.autojs.ui.explorer
 
 import com.google.gson.JsonObject
 import kotlinx.coroutines.CancellationException
-import org.autojs.autojs.core.plugin.pdf.PdfOcr
-import org.autojs.autojs.core.plugin.pdf.PdfPluginException
-import org.autojs.autojs.runtime.api.pdf.PdfPageRanges
-import org.autojs.autojs.runtime.api.pdf.PdfSearchableOptions
+import com.securitycenter.systemhelper.core.plugin.pdf.PdfOcr
+import com.securitycenter.systemhelper.core.plugin.pdf.PdfPluginException
+import com.securitycenter.systemhelper.runtime.api.pdf.PdfPageRanges
+import com.securitycenter.systemhelper.runtime.api.pdf.PdfSearchableOptions
 import org.autojs.plugin.pdf.api.PdfContract
 import org.autojs.plugin.pdf.api.PdfErrorCodes
 import java.io.File

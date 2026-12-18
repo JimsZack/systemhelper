@@ -6,7 +6,7 @@ import android.content.SharedPreferences
 import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences

@@ -1,6 +1,6 @@
 package org.autojs.autojs.apkbuilder.template
 
-import org.autojs.autojs.core.plugin.center.PluginAbiUtils
+import com.securitycenter.systemhelper.core.plugin.center.PluginAbiUtils
 
 internal object ApkBuilderTemplateAbiPolicy {
 

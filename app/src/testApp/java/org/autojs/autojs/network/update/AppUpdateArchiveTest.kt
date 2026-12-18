@@ -1,7 +1,7 @@
 package org.autojs.autojs.network.update
 
-import org.autojs.autojs.core.plugin.center.PluginArchiveFacts
-import org.autojs.autojs.core.plugin.center.PluginPackageVerifier
+import com.securitycenter.systemhelper.core.plugin.center.PluginArchiveFacts
+import com.securitycenter.systemhelper.core.plugin.center.PluginPackageVerifier
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

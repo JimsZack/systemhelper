@@ -14,9 +14,9 @@ import android.view.View
 import android.view.WindowManager
 import androidx.core.view.isVisible
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.pref.keys.FloatingKeys
+import com.securitycenter.systemhelper.core.pref.keys.FloatingKeys
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.runtime.api.ScreenMetrics
+import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
 import org.autojs.autojs.ui.enhancedfloaty.WindowBridge

@@ -19,8 +19,8 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.disposables.Disposables
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.autojs.autojs.ui.accessibility.A11yServiceManagerDialog
 import org.autojs.autojs.ui.accessibility.RestrictedSettingsProbeActivity
 import org.autojs.autojs.ui.main.MainActivity

@@ -4,7 +4,7 @@ import com.google.gson.JsonArray
 import com.google.gson.JsonObject
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import java.lang.ref.WeakReference
 
 /**

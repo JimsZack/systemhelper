@@ -15,8 +15,8 @@ import com.afollestad.materialdialogs.DefaultActionColorProvider
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import com.afollestad.materialdialogs.internal.MDButton
-import org.autojs.autojs.core.ui.dialog.BlockedMaterialDialog
-import org.autojs.autojs.core.ui.dialog.JsDialogBuilder
+import com.securitycenter.systemhelper.core.ui.dialog.BlockedMaterialDialog
+import com.securitycenter.systemhelper.core.ui.dialog.JsDialogBuilder
 import org.autojs.autojs.theme.ThemeColorManager
 import com.securitycenter.systemhelper.R
 import android.app.AlertDialog as FrameworkAlertDialog

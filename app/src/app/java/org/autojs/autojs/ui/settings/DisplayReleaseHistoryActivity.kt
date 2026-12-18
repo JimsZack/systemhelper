@@ -25,9 +25,9 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.pref.Language
-import org.autojs.autojs.core.pref.Language.Companion.getPrefLanguageOrNull
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.pref.Language
+import com.securitycenter.systemhelper.core.pref.Language.Companion.getPrefLanguageOrNull
 import org.autojs.autojs.theme.widget.ThemeColorToolbar
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.Category

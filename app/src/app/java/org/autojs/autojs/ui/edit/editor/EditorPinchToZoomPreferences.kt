@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.edit.editor
 
-import org.autojs.autojs.core.pref.keys.EditorKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 

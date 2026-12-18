@@ -22,8 +22,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.plugin.center.PluginCenterItem
-import org.autojs.autojs.core.plugin.center.PluginInfoDialogManager
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterItem
+import com.securitycenter.systemhelper.core.plugin.center.PluginInfoDialogManager
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.autojs.autojs.theme.app.ColorInfoDialogManager
 import org.autojs.autojs.ui.main.MainActivity

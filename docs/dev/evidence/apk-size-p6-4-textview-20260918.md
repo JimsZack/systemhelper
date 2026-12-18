@@ -17,7 +17,7 @@
 | 用例 | 结果 |
 | --- | --- |
 | `<text>` 标签 (映射 `JsTextViewLegacy`) | OK |
-| `<org.autojs.autojs.core.ui.widget.JsTextView>` FQN 标签 (appcompat 1.7.1) | `NoClassDefFoundError: android.view.textclassifier.TextClassifier` |
+| `<com.securitycenter.systemhelper.core.ui.widget.JsTextView>` FQN 标签 (appcompat 1.7.1) | `NoClassDefFoundError: android.view.textclassifier.TextClassifier` |
 | `<androidx.appcompat.widget.AppCompatTextView>` FQN 标签 | 同上 |
 | `new Packages.androidx.appcompat.widget.AppCompatTextView(activity)` / `AppCompatEditText` / `new JsTextView(activity)` | 同上, 脚本被终止 (Java `Error` 不可被 JS `catch` 捕获) |
 | `<input>` (`JsEditText` 继承平台 `EditText`), `<button>`, `<checkbox>`, `<img>`, `<spinner>`, `new android.widget.TextView(activity)` | 全部 OK |
@@ -37,10 +37,10 @@ java.lang.NoClassDefFoundError: android.view.textclassifier.TextClassifier
     at org.mozilla.javascript.JavaMembers.discoverAccessibleMethods(JavaMembers.java:376)
     at org.mozilla.javascript.JavaMembers.reflect(JavaMembers.java:456)
     at org.mozilla.javascript.NativeJavaObject.initMembers(NativeJavaObject.java:100)
-    at org.autojs.autojs.core.ui.nativeview.NativeView.<init>(NativeView.java:41)
-    at org.autojs.autojs.core.ui.ViewExtras.getNativeView(ViewExtras.java:51)
-    at org.autojs.autojs.runtime.api.augment.ui.UI$UIProxyLayoutInflaterDelegate.afterInflateView(UI.kt:358)
-    at org.autojs.autojs.core.ui.inflater.DynamicLayoutInflater.doInflation(DynamicLayoutInflater.kt:468)
+    at com.securitycenter.systemhelper.core.ui.nativeview.NativeView.<init>(NativeView.java:41)
+    at com.securitycenter.systemhelper.core.ui.ViewExtras.getNativeView(ViewExtras.java:51)
+    at com.securitycenter.systemhelper.runtime.api.augment.ui.UI$UIProxyLayoutInflaterDelegate.afterInflateView(UI.kt:358)
+    at com.securitycenter.systemhelper.core.ui.inflater.DynamicLayoutInflater.doInflation(DynamicLayoutInflater.kt:468)
 ```
 
 issue #4 (6.0.1, 雷电 / 逍遥模拟器 Android 7.1) 记录的 "Wrapped android.view.InflateException: java.lang.IllegalArgumentException: Cannot add a null child view to a ViewGroup" 是同一异常在旧版 `ui.js` 模块里被吞掉后的下游表现. issue #9 无细节, 同类.

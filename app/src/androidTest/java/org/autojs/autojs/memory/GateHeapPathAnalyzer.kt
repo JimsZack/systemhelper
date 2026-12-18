@@ -31,7 +31,7 @@ import java.io.File
  */
 internal object GateHeapPathAnalyzer {
 
-    const val RUNTIME_CLASS = "org.autojs.autojs.runtime.ScriptRuntime"
+    const val RUNTIME_CLASS = "com.securitycenter.systemhelper.runtime.ScriptRuntime"
     const val MAX_STEPS = 20
     private const val MAX_LEAKS = 6
 

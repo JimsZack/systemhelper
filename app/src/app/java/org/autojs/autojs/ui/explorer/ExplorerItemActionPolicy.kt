@@ -1,9 +1,9 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
-import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerFileItem
-import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerItem
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.plugin.explorer.archive.ArchiveExplorerFileItem
+import com.securitycenter.systemhelper.core.plugin.explorer.archive.ArchiveExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import org.autojs.plugin.explorer.api.ExplorerActionValues

@@ -18,7 +18,7 @@ import android.widget.ListView
 import android.widget.TextView
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.model.explorer.Explorer
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage

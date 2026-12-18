@@ -126,8 +126,8 @@ if (list != null) {
     var latch = new java.util.concurrent.CountDownLatch(1);
     act.runOnUiThread(new java.lang.Runnable({ run: function () {
         try {
-            var keys = Packages.org.autojs.autojs.core.pref.keys.PluginCenterKeys;
-            var policy = Packages.org.autojs.autojs.core.plugin.center.PluginCenterColumns.INSTANCE.getPolicy();
+            var keys = Packages.com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys;
+            var policy = Packages.com.securitycenter.systemhelper.core.plugin.center.PluginCenterColumns.INSTANCE.getPolicy();
             var density = ctx.getResources().getDisplayMetrics().density;
             var manager = list.getLayoutManager();
             var w = list.getWidth(), h = list.getHeight();
@@ -224,7 +224,7 @@ out.close();
 """
 
 COLUMNS_JS = FIND_LIST_JS + """
-var keys = Packages.org.autojs.autojs.core.pref.keys.PluginCenterKeys;
+var keys = Packages.com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys;
 keys.setColumnsSetting(false, %PORTRAIT%);
 keys.setColumnsSetting(true, %LANDSCAPE%);
 var result = { found: list != null, settings: [keys.columnsSetting(false), keys.columnsSetting(true)] };

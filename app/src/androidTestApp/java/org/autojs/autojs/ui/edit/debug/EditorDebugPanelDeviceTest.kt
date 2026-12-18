@@ -16,11 +16,11 @@ import androidx.appcompat.app.AppCompatDelegate
 import androidx.recyclerview.widget.RecyclerView
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.console.ConsoleImpl
-import org.autojs.autojs.core.debug.DebugSourceNames
-import org.autojs.autojs.core.debug.DebugThreadRole
-import org.autojs.autojs.core.debug.DebugThreadState
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.console.ConsoleImpl
+import com.securitycenter.systemhelper.core.debug.DebugSourceNames
+import com.securitycenter.systemhelper.core.debug.DebugThreadRole
+import com.securitycenter.systemhelper.core.debug.DebugThreadState
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences
@@ -720,7 +720,7 @@ class EditorDebugPanelDeviceTest {
         waitUntil("count is marked gone") {
             onMain {
                 val item = dataItem(controller, "count")
-                controller.dataBreakpoints.list.single().info?.problem == org.autojs.autojs.core.debug.DataBreakpointProblem.GONE &&
+                controller.dataBreakpoints.list.single().info?.problem == com.securitycenter.systemhelper.core.debug.DataBreakpointProblem.GONE &&
                     item?.error == true && item.detail?.toString() == context.getString(R.string.text_editor_data_breakpoint_gone)
             }
         }

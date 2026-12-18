@@ -229,14 +229,14 @@ if (delay < 0) {
 '''
 
 SETUPS = {
-    "mcp": r'''let inspection = String(org.autojs.autojs.core.plugin.mcp.McpServerPluginInspector.INSTANCE.inspect(app).getState().name());
+    "mcp": r'''let inspection = String(com.securitycenter.systemhelper.core.plugin.mcp.McpServerPluginInspector.INSTANCE.inspect(app).getState().name());
 if (inspection !== "AVAILABLE") fail("MCP Server inspection: " + inspection);
 ''' + MCP_OWNER + r'''state.normallyClosed = !!tool.isNormallyClosed();
 if (phase() === OPEN || phase() === "STARTING") fail("the MCP Server is already running");
 ''',
-    "stove": r'''let inspection = String(org.autojs.autojs.core.plugin.agent.ThreeStoveAgentPluginInspector.INSTANCE.inspect(app).getState().name());
+    "stove": r'''let inspection = String(com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentPluginInspector.INSTANCE.inspect(app).getState().name());
 if (inspection !== "AVAILABLE") fail("3-Stove Agent inspection: " + inspection);
-let owner = org.autojs.autojs.core.plugin.agent.ThreeStoveAgentConnectionOwner.Companion.get(app);
+let owner = com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentConnectionOwner.Companion.get(app);
 let start = () => { owner.connect(null); };
 let stop = () => owner.disconnect();
 let phase = () => String(owner.getState().getValue().getStatus().getState());
@@ -246,10 +246,10 @@ let idle = (p) => p === "detached" || p === "failed";
 let detail = () => null;
 if (phase() === OPEN) fail("the 3-Stove Agent link is already attached");
 ''',
-    "archive": r'''let Registry = org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry.INSTANCE;
+    "archive": r'''let Registry = com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionRegistry.INSTANCE;
 let Values = Packages.org.autojs.plugin.explorer.api.ExplorerActionValues;
-let EntryPoint = org.autojs.autojs.core.plugin.explorer.ExplorerActionEntryPoint;
-let surface = org.autojs.autojs.core.plugin.explorer.ExplorerSurface.MAIN_FILES;
+let EntryPoint = com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionEntryPoint;
+let surface = com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface.MAIN_FILES;
 let item = new org.autojs.autojs.model.explorer.ExplorerFileItem(__ARCHIVE__, null);
 let entryPoint = null;
 let action = null;
@@ -267,7 +267,7 @@ for (let i = 0; i < entryPoints.length && action == null; i++) {
 }
 if (action == null) fail("no host-explorer archive action of " + __PLUGIN__ + " matches the archive");
 let open = () => suspending(Packages.kotlin.coroutines.EmptyCoroutineContext.INSTANCE, (cont) => Registry.openArchive(app, surface, entryPoint, item, action,
-    new org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions(null), cont));
+    new com.securitycenter.systemhelper.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions(null), cont));
 let close = (it) => { try { it.close(); } catch (e) { state.closeError = String(e); } };
 ''',
     "apkbuild": r'''let Host = org.autojs.autojs.apkbuilder.template.ApkBuilderTemplatePluginHost.INSTANCE;
@@ -283,10 +283,10 @@ let close = (it) => {
     try { it.getSession().close(); } catch (e) { state.closeError = String(e); } finally { it.getBindingLease().close(); }
 };
 ''',
-    "q60": r'''let Host = org.autojs.autojs.core.plugin.mcp.McpServerPluginHost.INSTANCE;
+    "q60": r'''let Host = com.securitycenter.systemhelper.core.plugin.mcp.McpServerPluginHost.INSTANCE;
 // Warm what the call runs before its bindService (the host object, the inspection, runBlocking), so the cold part left is the
 // plugin process starting: the window between bindService and the connection.
-org.autojs.autojs.core.plugin.mcp.McpServerPluginInspector.INSTANCE.inspect(app);
+com.securitycenter.systemhelper.core.plugin.mcp.McpServerPluginInspector.INSTANCE.inspect(app);
 suspending(Packages.kotlinx.coroutines.Dispatchers.getIO(), (cont) => 0);
 let open = () => suspending(Packages.kotlinx.coroutines.Dispatchers.getIO(), (cont) => Host.getCapabilities(app, cont));
 let close = (it) => {};

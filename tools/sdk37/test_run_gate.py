@@ -84,7 +84,7 @@ class SourceListingTest(unittest.TestCase):
         self.assertTrue(all(method.startswith(gate.MEDIA_CLASS + "#") for method in media))
         self.assertEqual(len(gate.test_methods(gate.LOOPER_PLATFORM_CLASS)) + len(gate.test_methods(gate.LOOPER_SCRIPT_CLASS)), 14)
         with self.assertRaises((ValueError, OSError)):
-            gate.test_methods("org.autojs.autojs.core.media.MissingDeviceTest")
+            gate.test_methods("com.securitycenter.systemhelper.core.media.MissingDeviceTest")
 
 
 class AccessibilityStateTest(unittest.TestCase):

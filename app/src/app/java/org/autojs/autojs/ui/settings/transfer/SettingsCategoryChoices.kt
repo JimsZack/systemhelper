@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.SettingCategory
-import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
-import org.autojs.autojs.core.pref.archive.SettingsResetPlanner
+import com.securitycenter.systemhelper.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveManifest
+import com.securitycenter.systemhelper.core.pref.archive.SettingsResetPlanner
 
 /**
  * One row of the category step (docs/settings/ROADMAP.md T10): a category, the number of its entries (null when the

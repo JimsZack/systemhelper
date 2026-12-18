@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.concurrent;
 
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException;
 
 import java.util.concurrent.TimeUnit;
 

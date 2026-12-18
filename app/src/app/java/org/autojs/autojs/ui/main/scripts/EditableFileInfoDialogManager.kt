@@ -12,7 +12,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.runtime.api.Mime
+import com.securitycenter.systemhelper.runtime.api.Mime
 import org.autojs.autojs.ui.dialog.InfoDialog
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.util.IntentUtils

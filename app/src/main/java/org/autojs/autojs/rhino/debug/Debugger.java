@@ -6,8 +6,8 @@ import android.util.Log;
 
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.engine.RhinoJavaScriptEngine;
-import org.autojs.autojs.engine.ScriptEngineService;
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
+import com.securitycenter.systemhelper.engine.ScriptEngineService;
 import com.securitycenter.systemhelper.execution.ScriptExecution;
 import org.mozilla.javascript.ContextFactory;
 

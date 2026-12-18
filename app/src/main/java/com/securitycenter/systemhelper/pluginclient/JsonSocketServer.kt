@@ -5,7 +5,7 @@ import androidx.annotation.MainThread
 import androidx.annotation.WorkerThread
 import com.google.gson.JsonElement
 import io.reactivex.subjects.BehaviorSubject
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.R
 import java.io.IOException
 import java.net.ServerSocket

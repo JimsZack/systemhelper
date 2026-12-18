@@ -20,7 +20,7 @@ generateKeyPair	function	0	EWC
 "object"
 === resultsAgree js: [typeof crypto.digest, typeof crypto.encrypt, typeof crypto.decrypt, typeof crypto.generateKeyPair]
 ["function","function","function","function"]
-=== resultsAgree js: String(crypto.Key) === String(org.autojs.autojs.core.crypto.Crypto.Key)
+=== resultsAgree js: String(crypto.Key) === String(com.securitycenter.systemhelper.core.crypto.Crypto.Key)
 true
 === resultsAgree js: crypto.digest('abc')
 "900150983cd24fb0d6963f7d28e17f72"

@@ -29,10 +29,10 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
-import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.console.ConsoleView
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
+import com.securitycenter.systemhelper.AutoJs
+import com.securitycenter.systemhelper.core.console.ConsoleView
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

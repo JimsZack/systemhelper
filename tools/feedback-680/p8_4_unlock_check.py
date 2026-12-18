@@ -45,7 +45,7 @@ STATE_FILE = "files/p8_4_state.txt"
 # Written by a script run in the host: whether Shizuku is operational for AutoJs6 and whether su is executable for it.
 # zh-CN: 在宿主内运行的脚本写出 Shizuku 对 AutoJs6 是否可用, 以及 su 对它是否可执行.
 STATE_SCRIPT = (
-    "var w = org.autojs.autojs.runtime.api.WrappedShizuku.INSTANCE;"
+    "var w = com.securitycenter.systemhelper.runtime.api.WrappedShizuku.INSTANCE;"
     "var su = new java.io.File('/system/xbin/su');"
     "files.write(context.getFilesDir() + '/p8_4_state.txt',"
     " 'shizuku=' + w.isOperational() + ' su=' + (su.exists() && su.canExecute()));"

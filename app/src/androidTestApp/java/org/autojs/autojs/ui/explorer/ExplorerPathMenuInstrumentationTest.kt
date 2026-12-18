@@ -14,8 +14,8 @@ import android.view.accessibility.AccessibilityNodeInfo
 import android.widget.Button
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.model.explorer.Explorer
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider

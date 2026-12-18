@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.companion.export
 
-import org.autojs.autojs.core.companion.CompanionPack
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.companion.CompanionPack
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
 
 /**

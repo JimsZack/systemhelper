@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.model.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -41,7 +41,7 @@ p1 = p3.p1
 p1.DEVICE_DIR = '/sdcard/Download/aj6-pc2-p8'
 p3.PROBE_OUT = p1.DEVICE_DIR + '/rows.json'
 HOST = pc.HOST
-CENTER = 'org.autojs.autojs.core.plugin.center.PluginCenterActivity'
+CENTER = 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity'
 
 FAB_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();

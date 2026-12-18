@@ -8,9 +8,9 @@ import android.os.Looper
 import android.os.SystemClock
 import android.view.HapticFeedbackConstants
 import android.view.View
-import org.autojs.autojs.core.plugin.editor.AceEditorPluginHost
-import org.autojs.autojs.core.plugin.typescript.TypeScriptEditorProjectSnapshotProvider
-import org.autojs.autojs.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginHost
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptEditorProjectSnapshotProvider
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import com.securitycenter.systemhelper.model.autocomplete.AutoCompletion
 import org.autojs.autojs.ui.edit.editor.EditorFormatFailures
 import org.autojs.autojs.ui.edit.editor.ace.diagnostics.AceDiagnostics

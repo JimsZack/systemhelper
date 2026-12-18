@@ -21,14 +21,14 @@
       "scriptConfigChanges": 3492,
       "manifestExcerpt": [
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f130011",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
       ]
     },
     {
@@ -42,14 +42,14 @@
       "scriptConfigChanges": 3492,
       "manifestExcerpt": [
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f130011",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
       ]
     },
     {
@@ -63,14 +63,14 @@
       "scriptConfigChanges": 3492,
       "manifestExcerpt": [
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f130011",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=810)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=814)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
       ]
     },
     {
@@ -84,14 +84,14 @@
       "scriptConfigChanges": 3492,
       "manifestExcerpt": [
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f130011",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
       ]
     },
     {
@@ -105,14 +105,14 @@
       "scriptConfigChanges": 3492,
       "manifestExcerpt": [
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f130011",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
       ]
     }
   ],
@@ -1646,7 +1646,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -1685,7 +1685,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -1724,7 +1724,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -1763,7 +1763,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -2396,7 +2396,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -2435,7 +2435,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -2474,7 +2474,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -2513,7 +2513,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -2755,7 +2755,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -2999,7 +2999,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -3038,7 +3038,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -3077,7 +3077,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -3116,7 +3116,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -12185,7 +12185,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -12225,7 +12225,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -12265,7 +12265,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -12305,7 +12305,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -12548,7 +12548,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -12667,7 +12667,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -12707,7 +12707,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -12747,7 +12747,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -12787,7 +12787,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -12827,7 +12827,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -12867,7 +12867,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -13206,7 +13206,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -13336,7 +13336,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -13376,7 +13376,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -13416,7 +13416,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -13456,7 +13456,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -13699,7 +13699,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -13818,7 +13818,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -13858,7 +13858,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -13898,7 +13898,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -13938,7 +13938,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -13978,7 +13978,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -14018,7 +14018,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -14357,7 +14357,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -16702,7 +16702,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16742,7 +16742,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16782,7 +16782,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16822,7 +16822,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -17065,7 +17065,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -17184,7 +17184,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17224,7 +17224,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17264,7 +17264,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17304,7 +17304,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17344,7 +17344,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17384,7 +17384,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17723,7 +17723,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,

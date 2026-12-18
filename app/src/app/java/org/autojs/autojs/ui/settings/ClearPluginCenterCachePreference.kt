@@ -8,7 +8,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.center.PluginCenterCache
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterCache
 import org.autojs.autojs.theme.preference.MaterialPreference
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive

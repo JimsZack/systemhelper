@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.floating.layoutinspector
 
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 import org.autojs.autojs.rhino.extension.NumberExtensions.jsString
 import kotlin.math.ceil
 import kotlin.math.floor

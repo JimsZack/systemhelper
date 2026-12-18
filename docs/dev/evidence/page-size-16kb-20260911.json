@@ -2955,7 +2955,7 @@
     },
     {
       "repository": "host",
-      "name": "org.autojs.autojs.core.plugin.center.PluginCenterItemSemanticsTest",
+      "name": "com.securitycenter.systemhelper.core.plugin.center.PluginCenterItemSemanticsTest",
       "reportSha256": "b45b495c9a61e6fdf1571eaa80e9e5f0acc41eac12860e1afc456550c9370748",
       "tests": 3,
       "failures": 0,
@@ -2964,7 +2964,7 @@
     },
     {
       "repository": "host",
-      "name": "org.autojs.autojs.core.plugin.center.PluginNativeAlignmentPolicyTest",
+      "name": "com.securitycenter.systemhelper.core.plugin.center.PluginNativeAlignmentPolicyTest",
       "reportSha256": "cf21651a22d453577e4ec3b67cec0838e406c481f42adab87c122e1409b15db6",
       "tests": 2,
       "failures": 0,
@@ -2973,7 +2973,7 @@
     },
     {
       "repository": "host",
-      "name": "org.autojs.autojs.core.plugin.imagequant.ImageQuantPluginPolicyTest",
+      "name": "com.securitycenter.systemhelper.core.plugin.imagequant.ImageQuantPluginPolicyTest",
       "reportSha256": "659e01a4a4747bce8c59f0c21816b93ffab480964089e0812f089a86f1a66af3",
       "tests": 10,
       "failures": 0,
@@ -2982,7 +2982,7 @@
     },
     {
       "repository": "host",
-      "name": "org.autojs.autojs.core.plugin.nativealign.ElfLoadAlignmentTest",
+      "name": "com.securitycenter.systemhelper.core.plugin.nativealign.ElfLoadAlignmentTest",
       "reportSha256": "ad5e1aeff9f56865722ee7bbd69057032c8c077138f1d8d649a776fd1b9a88d0",
       "tests": 3,
       "failures": 0,

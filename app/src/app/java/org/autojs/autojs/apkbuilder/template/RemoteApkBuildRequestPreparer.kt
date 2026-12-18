@@ -15,17 +15,17 @@ import android.os.IBinder
 import android.os.ParcelFileDescriptor
 import androidx.core.content.pm.PackageInfoCompat
 import com.google.gson.GsonBuilder
-import org.autojs.autojs.core.plugin.PluginAutoWake
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.center.PluginWakeManager
-import org.autojs.autojs.core.plugin.imagequant.ImageQuantPluginHost
-import org.autojs.autojs.core.plugin.javapackage.PackagedJavaPackages
-import org.autojs.autojs.core.plugin.nativealign.ElfDynamicInfo
-import org.autojs.autojs.core.plugin.opencv.BundledOpenCvRuntime
-import org.autojs.autojs.core.plugin.opencv.OpenCvPluginHost
-import org.autojs.autojs.core.plugin.scriptmodule.PackagedScriptModules
-import org.autojs.autojs.core.plugin.typescript.TypeScriptApkBuildCompiler
-import org.autojs.autojs.core.plugin.typescript.TypeScriptApkBuildPlan
+import com.securitycenter.systemhelper.core.plugin.PluginAutoWake
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginWakeManager
+import com.securitycenter.systemhelper.core.plugin.imagequant.ImageQuantPluginHost
+import com.securitycenter.systemhelper.core.plugin.javapackage.PackagedJavaPackages
+import com.securitycenter.systemhelper.core.plugin.nativealign.ElfDynamicInfo
+import com.securitycenter.systemhelper.core.plugin.opencv.BundledOpenCvRuntime
+import com.securitycenter.systemhelper.core.plugin.opencv.OpenCvPluginHost
+import com.securitycenter.systemhelper.core.plugin.scriptmodule.PackagedScriptModules
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptApkBuildCompiler
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptApkBuildPlan
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
 import org.autojs.autojs.apkbuilder.ApkBuildLibraryCatalog
 import org.autojs.autojs.apkbuilder.ApkPluginLibrary
@@ -217,64 +217,64 @@ object RemoteApkBuildRequestPreparer {
             var nodeFilesAllowed = false
             if (nodeRuntime) {
                 remoteConfig.setLibs((remoteConfig.libs + ApkBuildLibrary.NODEJS_RUNTIME.label).distinct())
-                val shellManifest=org.autojs.autojs.engine.NodeBridgePermissionManifest.fromJsonSources(projectConfig.toJson(false),File(source,"package.json").takeIf { it.isFile }?.readText())
+                val shellManifest=com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.fromJsonSources(projectConfig.toJson(false),File(source,"package.json").takeIf { it.isFile }?.readText())
                 remoteConfig.setPermissions((remoteConfig.permissions + shellManifest.androidPermissions.filter {
                     it in setOf("android.permission.RECEIVE_BOOT_COMPLETED", "android.permission.SCHEDULE_EXACT_ALARM", "android.permission.WAKE_LOCK", "android.permission.VIBRATE", "android.permission.WRITE_SETTINGS", "android.permission.MODIFY_AUDIO_SETTINGS")
                 }).distinct())
                 if ("android.permission.POST_NOTIFICATIONS" in shellManifest.androidPermissions) remoteConfig.setPermissions((remoteConfig.permissions + "android.permission.POST_NOTIFICATIONS").distinct())
                 if("moe.shizuku.manager.permission.API_V23" in shellManifest.androidPermissions)remoteConfig.setPermissions((remoteConfig.permissions+"moe.shizuku.manager.permission.API_V23").distinct())
                 remoteConfig.setPermissions((remoteConfig.permissions + NodeJsPluginActions.PACKAGED_RUNTIME_PERMISSION).distinct())
-                if (!shellManifest.enforced || org.autojs.autojs.engine.NodeBridgePermissionManifest.missingCapabilities(
-                        shellManifest.permissions, listOf(org.autojs.autojs.engine.NodeBridgePermissionManifest.AI_AGENT)).isEmpty()) {
-                    remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.autojs.engine.RuntimeAgentRemote.PERMISSION).distinct())
+                if (!shellManifest.enforced || com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.missingCapabilities(
+                        shellManifest.permissions, listOf(com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.AI_AGENT)).isEmpty()) {
+                    remoteConfig.setPermissions((remoteConfig.permissions + com.securitycenter.systemhelper.engine.RuntimeAgentRemote.PERMISSION).distinct())
                 }
-                if (!shellManifest.enforced || org.autojs.autojs.engine.NodeBridgePermissionManifest.missingCapabilities(
-                        shellManifest.permissions, listOf(org.autojs.autojs.engine.NodeBridgePermissionManifest.AI)).isEmpty()) {
-                    remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.autojs.core.plugin.ai.ThreeStoneAiOfficialPlugin.RUNTIME_PERMISSION).distinct())
+                if (!shellManifest.enforced || com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.missingCapabilities(
+                        shellManifest.permissions, listOf(com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.AI)).isEmpty()) {
+                    remoteConfig.setPermissions((remoteConfig.permissions + com.securitycenter.systemhelper.core.plugin.ai.ThreeStoneAiOfficialPlugin.RUNTIME_PERMISSION).distinct())
                 }
-                if (!shellManifest.enforced || org.autojs.autojs.engine.NodeBridgePermissionManifest.missingCapabilities(
-                        shellManifest.permissions, listOf(org.autojs.autojs.engine.NodeBridgePermissionManifest.MAIL)).isEmpty()) {
+                if (!shellManifest.enforced || com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.missingCapabilities(
+                        shellManifest.permissions, listOf(com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.MAIL)).isEmpty()) {
                     remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.mail.api.MailActions.PACKAGED_PERMISSION).distinct())
                 }
-                if (!shellManifest.enforced || org.autojs.autojs.engine.NodeBridgePermissionManifest.missingCapabilities(
-                        shellManifest.permissions, listOf(org.autojs.autojs.engine.NodeBridgePermissionManifest.EPUB)).isEmpty()) {
+                if (!shellManifest.enforced || com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.missingCapabilities(
+                        shellManifest.permissions, listOf(com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.EPUB)).isEmpty()) {
                     remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.epub.api.EpubActions.PACKAGED_PERMISSION).distinct())
                 }
-                if (!shellManifest.enforced || org.autojs.autojs.engine.NodeBridgePermissionManifest.missingCapabilities(
-                        shellManifest.permissions, listOf(org.autojs.autojs.engine.NodeBridgePermissionManifest.SPEECH)).isEmpty()) {
+                if (!shellManifest.enforced || com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.missingCapabilities(
+                        shellManifest.permissions, listOf(com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.SPEECH)).isEmpty()) {
                     remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.speech.api.SpeechPluginActions.PACKAGED_PERMISSION).distinct())
                 }
                 // The xlsx and pdf modules have no capability of their own: they need files (3-Tally Sheet P1.4), so a project
                 // that may read files also receives the normal permissions of their packaged entries (see below).
                 // zh-CN: xlsx 与 pdf 模块没有专属能力, 只需要 files (3-Tally Sheet P1.4), 因此可以读文件的项目同时获得它们打包入口的普通权限 (见下文).
-                if (!shellManifest.enforced || org.autojs.autojs.engine.NodeBridgePermissionManifest.missingCapabilities(
-                        shellManifest.permissions, listOf(org.autojs.autojs.engine.NodeBridgePermissionManifest.FILES)).isEmpty()) {
+                if (!shellManifest.enforced || com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.missingCapabilities(
+                        shellManifest.permissions, listOf(com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.FILES)).isEmpty()) {
                     nodeFilesAllowed = true
                 }
             }
             if (bunRuntime) {
-                org.autojs.autojs.core.plugin.bun.BunHostCapabilityGrants.validatePackagedCapabilities(projectConfig.bunConfig?.hostCapabilities.orEmpty())
-                val deviceCapabilities = org.autojs.autojs.engine.BunAutomationBridge.nodeCapabilities(projectConfig.bunConfig?.hostCapabilities.orEmpty())
-                val devicePermissions = org.autojs.autojs.engine.NodeBridgePermissionManifest.fromDeclaredCapabilities(deviceCapabilities).androidPermissions.filter {
+                com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants.validatePackagedCapabilities(projectConfig.bunConfig?.hostCapabilities.orEmpty())
+                val deviceCapabilities = com.securitycenter.systemhelper.engine.BunAutomationBridge.nodeCapabilities(projectConfig.bunConfig?.hostCapabilities.orEmpty())
+                val devicePermissions = com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.fromDeclaredCapabilities(deviceCapabilities).androidPermissions.filter {
                     it in setOf("android.permission.RECEIVE_BOOT_COMPLETED", "android.permission.SCHEDULE_EXACT_ALARM", "android.permission.WAKE_LOCK", "android.permission.VIBRATE", "android.permission.WRITE_SETTINGS", "android.permission.MODIFY_AUDIO_SETTINGS")
                 }
                 remoteConfig.setPermissions((remoteConfig.permissions + devicePermissions).distinct())
                 if ("notifications.post" in projectConfig.bunConfig?.hostCapabilities.orEmpty()) remoteConfig.setPermissions((remoteConfig.permissions + "android.permission.POST_NOTIFICATIONS").distinct())
                 if("shell.shizuku" in projectConfig.bunConfig?.hostCapabilities.orEmpty())remoteConfig.setPermissions((remoteConfig.permissions+"moe.shizuku.manager.permission.API_V23").distinct())
                 remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.bun.runtime.api.BunPluginActions.PACKAGED_RUNTIME_PERMISSION).distinct())
-                if (org.autojs.autojs.engine.NodeBridgePermissionManifest.AI_AGENT in deviceCapabilities) {
-                    remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.autojs.engine.RuntimeAgentRemote.PERMISSION).distinct())
+                if (com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.AI_AGENT in deviceCapabilities) {
+                    remoteConfig.setPermissions((remoteConfig.permissions + com.securitycenter.systemhelper.engine.RuntimeAgentRemote.PERMISSION).distinct())
                 }
-                if (org.autojs.autojs.engine.NodeBridgePermissionManifest.AI in deviceCapabilities) {
-                    remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.autojs.core.plugin.ai.ThreeStoneAiOfficialPlugin.RUNTIME_PERMISSION).distinct())
+                if (com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.AI in deviceCapabilities) {
+                    remoteConfig.setPermissions((remoteConfig.permissions + com.securitycenter.systemhelper.core.plugin.ai.ThreeStoneAiOfficialPlugin.RUNTIME_PERMISSION).distinct())
                 }
-                if (org.autojs.autojs.engine.NodeBridgePermissionManifest.MAIL in deviceCapabilities) {
+                if (com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.MAIL in deviceCapabilities) {
                     remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.mail.api.MailActions.PACKAGED_PERMISSION).distinct())
                 }
-                if (org.autojs.autojs.engine.NodeBridgePermissionManifest.EPUB in deviceCapabilities) {
+                if (com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.EPUB in deviceCapabilities) {
                     remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.epub.api.EpubActions.PACKAGED_PERMISSION).distinct())
                 }
-                if (org.autojs.autojs.engine.NodeBridgePermissionManifest.SPEECH in deviceCapabilities) {
+                if (com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest.SPEECH in deviceCapabilities) {
                     remoteConfig.setPermissions((remoteConfig.permissions + org.autojs.plugin.speech.api.SpeechPluginActions.PACKAGED_PERMISSION).distinct())
                 }
             }
@@ -542,7 +542,7 @@ object RemoteApkBuildRequestPreparer {
         bunHostCapabilities: Collection<String>,
     ): Boolean = (!nodeRuntime && !bunRuntime) ||
         (nodeRuntime && nodeFilesAllowed) ||
-        (bunRuntime && org.autojs.autojs.core.plugin.bun.BunHostCapabilityGrants.XLSX_CONTROL in bunHostCapabilities)
+        (bunRuntime && com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants.XLSX_CONTROL in bunHostCapabilities)
 
     /**
      * Whether a packaged request receives the normal permission of the packaged 3-Paper PDF entry
@@ -564,7 +564,7 @@ object RemoteApkBuildRequestPreparer {
         bunHostCapabilities: Collection<String>,
     ): Boolean = (!nodeRuntime && !bunRuntime) ||
         (nodeRuntime && nodeFilesAllowed) ||
-        (bunRuntime && org.autojs.autojs.core.plugin.bun.BunHostCapabilityGrants.PDF_CONTROL in bunHostCapabilities)
+        (bunRuntime && com.securitycenter.systemhelper.core.plugin.bun.BunHostCapabilityGrants.PDF_CONTROL in bunHostCapabilities)
 
     internal fun hasLegacyEmbeddedNodeLibrary(libraries: List<String>): Boolean = libraries.any { selected ->
         val normalized = selected.trim()

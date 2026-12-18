@@ -24,10 +24,10 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.center.PluginCenterColumns
-import org.autojs.autojs.core.plugin.center.PluginCenterSettingsActivity
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.PluginCenterKeys
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterColumns
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterSettingsActivity
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.ui.explorer.ExplorerColumnPolicy
 import org.autojs.autojs.ui.explorer.ExplorerColumnsDialog
 import com.securitycenter.systemhelper.R

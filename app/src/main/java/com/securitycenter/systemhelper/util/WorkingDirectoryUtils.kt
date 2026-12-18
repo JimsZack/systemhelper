@@ -8,9 +8,9 @@ import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
 import com.securitycenter.systemhelper.annotation.MinSize
-import org.autojs.autojs.core.pref.Language
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.Language
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import com.securitycenter.systemhelper.util.EnvironmentUtils.externalStorageDirectory
 import com.securitycenter.systemhelper.util.EnvironmentUtils.externalStoragePath

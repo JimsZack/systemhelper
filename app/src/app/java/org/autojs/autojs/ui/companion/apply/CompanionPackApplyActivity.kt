@@ -20,8 +20,8 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.accessibility.AccessibilityTool
-import org.autojs.autojs.core.companion.CompanionPackManifest
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityTool
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifest
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.companion.apply.CompanionPackApplyModel.Check

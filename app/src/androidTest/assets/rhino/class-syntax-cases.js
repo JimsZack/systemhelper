@@ -191,8 +191,8 @@ var rhinoClassCases = (function () {
     // array destructuring uses as well; an array-like object without Symbol.iterator is a TypeError there.
     // zh-CN: Rhino 路线图附录 C Q29: 宿主交给脚本的集合都走迭代器协议 (数组解构同样如此); 没有 Symbol.iterator 的类数组对象在这里报 TypeError.
     add('hostCollections', 'all iterable|TypeError|TypeError|1', function () {
-        var UiObjectCollection = Packages.org.autojs.autojs.core.automator.UiObjectCollection;
-        var MatchingResult = Packages.org.autojs.autojs.runtime.api.modules.images.MatchingResult;
+        var UiObjectCollection = Packages.com.securitycenter.systemhelper.core.automator.UiObjectCollection;
+        var MatchingResult = Packages.com.securitycenter.systemhelper.runtime.api.modules.images.MatchingResult;
         var nodes = new java.util.ArrayList(), javaSet = new java.util.LinkedHashSet(), javaMap = new java.util.LinkedHashMap();
         nodes.add(null);
         nodes.add(null);

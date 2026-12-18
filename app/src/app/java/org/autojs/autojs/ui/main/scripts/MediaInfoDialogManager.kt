@@ -17,7 +17,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.mediainfo.MediainfoPluginHost
+import com.securitycenter.systemhelper.core.plugin.mediainfo.MediainfoPluginHost
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.ui.dialog.InfoDialog
 import org.autojs.autojs.ui.dialog.InfoDialogItems

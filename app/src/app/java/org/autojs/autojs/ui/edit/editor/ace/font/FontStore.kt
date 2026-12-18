@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.edit.editor.ace.font
 
 import android.content.Context
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.core.pref.putOrRemove
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.putOrRemove
 import java.io.File
 import java.io.FileInputStream
 import java.io.RandomAccessFile

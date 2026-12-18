@@ -339,14 +339,14 @@
         },
         "enabled-before-protection": {
           "protection": "false",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
         },
         "protection-enabled": {
           "protection": "true",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
@@ -360,21 +360,21 @@
         },
         "enable-request-while-protected": {
           "protection": "true",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
         },
         "protection-disabled": {
           "protection": "false",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
         },
         "enabled-after-protection": {
           "protection": "false",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
@@ -466,14 +466,14 @@
         },
         "enabled-before-protection": {
           "protection": "false",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
         },
         "protection-enabled": {
           "protection": "true",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
@@ -487,21 +487,21 @@
         },
         "enable-request-while-protected": {
           "protection": "true",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
         },
         "protection-disabled": {
           "protection": "false",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false
         },
         "enabled-after-protection": {
           "protection": "false",
-          "enabled": "org.autojs.autojs6/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher",
+          "enabled": "org.autojs.autojs6/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher",
           "boundLine": "Bound services:{Service[label=AutoJs6, feedbackType[FEEDBACK_SPOKEN, FEEDBACK_HAPTIC, FEEDBACK_AUDIBLE, FEEDBACK_VISUAL, FEEDBACK_GENERIC, FEEDBACK_BRAILLE], capabilities=169, eventTypes=TYPES_ALL_MASK, notificationTimeout=0, requestA11yBtn=false]}",
           "hostBound": true,
           "nonToolRestriction": false

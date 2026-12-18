@@ -45,7 +45,7 @@
     "separateUid": true
   },
   "script": {
-    "engineClass": "org.autojs.autojs.engine.LoopBasedJavaScriptEngine",
+    "engineClass": "com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine",
     "sha256": "4beea2bd192726d86c0d07da809a88565d2b0163614c1252013bc045beb14d14",
     "publicApiPresent": true,
     "idempotentClose": true,
@@ -103,7 +103,7 @@
   },
   "instrumentation": {
     "runner": "androidx.test.runner.AndroidJUnitRunner",
-    "class": "org.autojs.autojs.runtime.api.augment.yolo.YoloRhinoR3AndroidTest",
+    "class": "com.securitycenter.systemhelper.runtime.api.augment.yolo.YoloRhinoR3AndroidTest",
     "method": "publicYoloApiRunsProductionRhinoThroughExactRemoteProvider",
     "singleMethodOnly": true,
     "passedTests": 1

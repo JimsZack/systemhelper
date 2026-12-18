@@ -1,14 +1,14 @@
 package org.autojs.autojs.ui.floating.codegen
 
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Action
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Attr
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Mode
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Receiver
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Scope
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Style
-import org.autojs.autojs.core.accessibility.codegen.TargetSet
-import org.autojs.autojs.core.automator.UiNode
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Action
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Attr
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Mode
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Receiver
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Scope
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Style
+import com.securitycenter.systemhelper.core.accessibility.codegen.TargetSet
+import com.securitycenter.systemhelper.core.automator.UiNode
 
 /**
  * Input retained independently of the Android controls. Inactive text fields are retained but do

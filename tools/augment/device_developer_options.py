@@ -81,7 +81,7 @@ def main():
         value = getattr(args, option)
         if value:
             result = run_script(s, "aj6_pref.js", [
-                "var pref = org.autojs.autojs.core.pref.Pref.INSTANCE;",
+                "var pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;",
                 f"pref.putBooleanSync('{key}', {'true' if value == 'on' else 'false'});",
                 f"console.log('{MARK} ' + pref.getBoolean('{key}', false));",
             ])

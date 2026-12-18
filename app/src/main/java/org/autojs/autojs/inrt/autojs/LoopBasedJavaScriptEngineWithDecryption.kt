@@ -1,8 +1,8 @@
 package org.autojs.autojs.inrt.autojs
 
 import android.content.Context
-import org.autojs.autojs.engine.LoopBasedJavaScriptEngine
-import org.autojs.autojs.engine.encryption.ScriptEncryption
+import com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
+import com.securitycenter.systemhelper.engine.encryption.ScriptEncryption
 import com.securitycenter.systemhelper.pio.PFiles
 import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader.BLOCK_SIZE

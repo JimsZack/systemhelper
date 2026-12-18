@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.companion.CompanionPackManifest
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifest
 
 /**
  * What the overview page of a companion pack shows (docs/companion/ROADMAP.md P3.1): the name, the export time, the

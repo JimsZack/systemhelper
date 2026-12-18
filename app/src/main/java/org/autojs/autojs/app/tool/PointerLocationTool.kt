@@ -2,9 +2,9 @@ package org.autojs.autojs.app.tool
 
 import android.content.Context
 import android.provider.Settings
-import org.autojs.autojs.runtime.api.ProcessShell
-import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.runtime.api.modules.device.Device.Companion.KEY_POINTER_LOCATION
+import com.securitycenter.systemhelper.runtime.api.ProcessShell
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.modules.device.Device.Companion.KEY_POINTER_LOCATION
 import org.autojs.autojs.ui.main.drawer.ShowableItemHelper
 import com.securitycenter.systemhelper.util.IntentUtils
 

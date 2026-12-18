@@ -1,7 +1,7 @@
 package org.autojs.autojs.network
 
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.pref.keys.UpdatesKeys
+import com.securitycenter.systemhelper.core.pref.keys.UpdatesKeys
 import com.securitycenter.systemhelper.R
 
 /**

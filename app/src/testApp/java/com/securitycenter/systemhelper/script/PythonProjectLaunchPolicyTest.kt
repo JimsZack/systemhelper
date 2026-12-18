@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.script
 
-import org.autojs.autojs.core.plugin.python.PythonExecutionInputPolicy
+import com.securitycenter.systemhelper.core.plugin.python.PythonExecutionInputPolicy
 import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.autojs.plugin.python.runtime.api.PythonEntryMode
 import org.autojs.plugin.python.runtime.api.PythonExecutionMode

@@ -108,27 +108,27 @@
     "passedTests": 5,
     "tests": [
       {
-        "class": "org.autojs.autojs.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest",
+        "class": "com.securitycenter.systemhelper.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest",
         "method": "duplicateAndLateTerminalsFailClosedWithoutCompletingAnotherRequest",
         "status": "PASS"
       },
       {
-        "class": "org.autojs.autojs.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest",
+        "class": "com.securitycenter.systemhelper.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest",
         "method": "busyAndBothTimeoutCancellationOutcomesAreDeterministic",
         "status": "PASS"
       },
       {
-        "class": "org.autojs.autojs.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest",
+        "class": "com.securitycenter.systemhelper.core.plugin.yolo.YoloProviderR5ConformanceAndroidTest",
         "method": "wrongCallbackUidAndProviderDeathInvalidateThePinnedSession",
         "status": "PASS"
       },
       {
-        "class": "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR5DescriptorAndroidTest",
+        "class": "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR5DescriptorAndroidTest",
         "method": "hostileRegularDescriptorsFailVersionedThenProductionHostDetectsAndReopens",
         "status": "PASS"
       },
       {
-        "class": "org.autojs.autojs.core.plugin.yolo.YoloRealProviderR5ResourceAndroidTest",
+        "class": "com.securitycenter.systemhelper.core.plugin.yolo.YoloRealProviderR5ResourceAndroidTest",
         "method": "productionHostMaintainsBoundedResourcesAcrossTwoHundredFrames",
         "status": "PASS"
       }

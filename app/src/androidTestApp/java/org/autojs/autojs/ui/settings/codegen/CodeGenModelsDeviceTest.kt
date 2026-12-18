@@ -18,10 +18,10 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import com.google.gson.JsonParser
-import org.autojs.autojs.core.accessibility.codegen.store.InstalledModel
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfiguration
-import org.autojs.autojs.core.accessibility.codegen.store.ModelDownloadSubscription
-import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.InstalledModel
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogConfiguration
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelDownloadSubscription
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelSource
 import org.autojs.autojs.ui.floating.codegen.ModelComparisonView
 import org.autojs.autojs.ui.floating.codegen.ModelTransferDialog
 import com.securitycenter.systemhelper.BuildConfig

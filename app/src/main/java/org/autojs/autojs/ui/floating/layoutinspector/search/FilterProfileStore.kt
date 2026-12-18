@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.floating.layoutinspector.search
 
-import org.autojs.autojs.core.accessibility.inspector.FilterProfile
-import org.autojs.autojs.core.accessibility.inspector.FilterProfileCatalog
-import org.autojs.autojs.core.pref.keys.LayoutInspectorKeys
+import com.securitycenter.systemhelper.core.accessibility.inspector.FilterProfile
+import com.securitycenter.systemhelper.core.accessibility.inspector.FilterProfileCatalog
+import com.securitycenter.systemhelper.core.pref.keys.LayoutInspectorKeys
 
 /**
  * Persists the inspector [FilterProfileCatalog] (roadmap P3.3, D5): the user profiles as JSON and

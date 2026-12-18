@@ -9,10 +9,10 @@ import io.reactivex.Observable
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.CompositeDisposable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import com.securitycenter.systemhelper.util.DialogUtils
 import com.securitycenter.systemhelper.util.FileUtils
-import org.autojs.autojs.core.pref.PrefRx
+import com.securitycenter.systemhelper.core.pref.PrefRx
 import org.autojs.autojs.storage.history.HistoryCleanupUi
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.HistoryEntities

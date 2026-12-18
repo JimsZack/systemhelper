@@ -8,7 +8,7 @@
 // 且新 Pref 写出相同的文本. "before" 阶段在旧版本上记录三个真实列表键的原始文本与 Gson 解码结果 (缺失的键先写入样例) 并写入探针
 // 列表; "after" 阶段在新版本上比较. 样例键与探针键由 "after" 阶段删除, 已有的值只读不改.
 
-var Pref = org.autojs.autojs.core.pref.Pref.INSTANCE;
+var Pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;
 var R = com.securitycenter.systemhelper.R;
 var MARK = 'AJ6SET';
 var PROBE = 'key_$_settings_probe_list';
@@ -92,7 +92,7 @@ if (AJ6_PHASE === 'before') {
     console.log(MARK + ' state probe_list ' + encodeURIComponent(JSON.stringify(probe)));
     report('written-to-disk', waitForDisk(written), written.length + ' keys');
 } else {
-    var Json = org.autojs.autojs.core.pref.SettingsJson;
+    var Json = com.securitycenter.systemhelper.core.pref.SettingsJson;
     KEYS.concat([{ id: 'probe_list', res: 0, read: null }]).forEach(function (k) {
         var s = AJ6_STATE[k.id];
         if (!s) {

@@ -29,7 +29,7 @@ function check(name, ok, detail) {
     out((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' ' + detail : ''));
 }
 
-var companion = Packages.org.autojs.autojs.core.companion;
+var companion = Packages.com.securitycenter.systemhelper.core.companion;
 var exportPkg = Packages.org.autojs.autojs.ui.companion.export;
 var sources = exportPkg.CompanionExportSources;
 var exporter = exportPkg.CompanionPackExporter;
@@ -113,7 +113,7 @@ function permissionsPhase() {
         out('PERM ' + id + ' ' + (row.getVisible() ? 'visible' : 'hidden') + ' ' + (row.getGranted() ? 'granted' : 'missing') + ' drawer=' + drawer);
     });
     check('permission-rows-match-drawer', differ === 0, differ + ' differ');
-    var tool = new Packages.org.autojs.autojs.core.accessibility.AccessibilityTool(app);
+    var tool = new Packages.com.securitycenter.systemhelper.core.accessibility.AccessibilityTool(app);
     var enabled = sources.accessibilityEnabled(app);
     out('A11Y enabled=' + enabled + ' running=' + tool.isRunning());
     var preselect = companion.CompanionPermissionCollector.INSTANCE.preselect(rows);
@@ -202,7 +202,7 @@ function exportPhase() {
     var plugins = embedded.map(function (n) { return [n, 'embed']; }).concat([[manifestOnly, 'manifest']]);
 
     var categories = [];
-    Packages.org.autojs.autojs.core.pref.SettingCategory.ALL.forEach(function (c) {
+    Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL.forEach(function (c) {
         if (!c.getSensitive()) categories.push(String(c.getId()));
     });
     var settingsState = Packages.org.autojs.autojs.ui.settings.transfer.SettingsWizardState.fromText(
@@ -221,7 +221,7 @@ function exportPhase() {
         step: 'write',
         plugins: plugins,
         settings: JSON.parse(String(settingsState.toText())),
-        settingsPart: JSON.parse(String(Packages.org.autojs.autojs.core.pref.SettingsJson.stringify(part.toJson()))),
+        settingsPart: JSON.parse(String(Packages.com.securitycenter.systemhelper.core.pref.SettingsJson.stringify(part.toJson()))),
         permissions: permissionIds,
         accessibility: Boolean(facts.getAccessibility()),
         files: [FIXTURE],

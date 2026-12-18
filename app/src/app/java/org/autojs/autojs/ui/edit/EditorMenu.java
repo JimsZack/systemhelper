@@ -12,7 +12,7 @@ import com.afollestad.materialdialogs.MaterialDialog;
 import com.securitycenter.systemhelper.model.indices.AndroidClass;
 import com.securitycenter.systemhelper.model.indices.ClassSearchingItem;
 import com.securitycenter.systemhelper.script.JavaScriptFileSource;
-import org.autojs.autojs.core.pref.keys.DialogStateKeys;
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys;
 import org.autojs.autojs.ui.common.NotAskAgainDialog;
 import org.autojs.autojs.ui.edit.editor.command.EditorCommandDispatcher;
 import org.autojs.autojs.ui.edit.editor.engine.ScriptEditorEngine;

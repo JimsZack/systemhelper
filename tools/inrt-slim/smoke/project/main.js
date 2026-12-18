@@ -79,8 +79,8 @@ function expectUndeclaredError(name, body) {
     }
 }
 
-var A11Y_DECLARED = serviceDeclared('org.autojs.autojs.core.accessibility.AccessibilityServiceUsher');
-var LISTENER_DECLARED = serviceDeclared('org.autojs.autojs.core.notification.NotificationListenerService');
+var A11Y_DECLARED = serviceDeclared('com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher');
+var LISTENER_DECLARED = serviceDeclared('com.securitycenter.systemhelper.core.notification.NotificationListenerService');
 result.declared = { accessibility: A11Y_DECLARED, notificationListener: LISTENER_DECLARED };
 
 function waitUntil(test, timeout) {
@@ -108,7 +108,7 @@ function launchSource(source) {
             outcome = { error: e };
         },
     });
-    Packages.org.autojs.autojs.engine.ScriptEngineService.getInstance()
+    Packages.com.securitycenter.systemhelper.engine.ScriptEngineService.getInstance()
         .execute(source, listener, new Packages.org.autojs.autojs.execution.ExecutionConfig());
     if (!waitUntil(function () {
         return outcome !== null;
@@ -123,7 +123,7 @@ function launchSource(source) {
 // zh-CN: 把 [name] 写进缓存目录并像 engines.execScriptFile 那样启动; 结果背后的 PackagedAppUnavailableException 的 feature (没有时为
 // 'none'), 以及它是否在创建启动源时抛出.
 function launchFile(name, text) {
-    var type = Packages.org.autojs.autojs.runtime.exception.PackagedAppUnavailableException;
+    var type = Packages.com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException;
     var file = new java.io.File(context.getCacheDir(), name);
     files.write(file.getAbsolutePath(), text);
     var source;
@@ -280,7 +280,7 @@ threads.start(function () {
                 ok = false;
                 details.push(name + ' returned');
             } catch (e) {
-                var error = causeOf(e, Packages.org.autojs.autojs.runtime.exception.PackagedAppUnavailableException);
+                var error = causeOf(e, Packages.com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException);
                 var feature = error ? String(error.getFeature()) : 'none';
                 ok = ok && feature === 'R8_COMPILER';
                 details.push(name + ': ' + feature + (error ? '' : ' (' + e + ')'));
@@ -346,7 +346,7 @@ threads.start(function () {
                 ok = false;
                 return step + ' returned';
             } catch (e) {
-                var error = causeOf(e, Packages.org.autojs.autojs.runtime.exception.PackagedAppUnavailableException);
+                var error = causeOf(e, Packages.com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException);
                 var feature = error ? String(error.getFeature()) : 'none';
                 ok = ok && feature === 'APK_BUILDER';
                 return step + ': ' + feature + (error ? '' : ' (' + e + ')');
@@ -370,7 +370,7 @@ threads.start(function () {
     attempt('hostOnlyPackages', function () {
         var names = ['com.journeyapps.barcodescanner.BarcodeEncoder', 'com.android.apksig.ApkVerifier', 'io.noties.markwon.Markwon',
             'retrofit2.Retrofit', 'com.wdullaer.materialdatetimepicker.date.DatePickerDialog'];
-        var service = Packages.org.autojs.autojs.engine.ScriptEngineService.getInstance();
+        var service = Packages.com.securitycenter.systemhelper.engine.ScriptEngineService.getInstance();
         var ok = true;
         var details = names.map(function (name, index) {
             var outcome = launchSource(new Packages.com.securitycenter.systemhelper.script.StringScriptSource('inrt-slim-host-only-' + index,

@@ -45,7 +45,7 @@ def adb(serial, *args, check=False, text=True):
 def set_pref(serial, key, value, label):
     """Sets the boolean preference [key] through Pref.putBooleanSync in a small script and returns its previous value."""
     lines = [
-        "var pref = org.autojs.autojs.core.pref.Pref.INSTANCE;",
+        "var pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;",
         f"var before = {pref_value_js(key)};",
         f"pref.putBooleanSync('{key}', {'true' if value else 'false'});",
         f"console.log('{SWITCH_MARK} ' + before + ' ' + {pref_value_js(key)});",

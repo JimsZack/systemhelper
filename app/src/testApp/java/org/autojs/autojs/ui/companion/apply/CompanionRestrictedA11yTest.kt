@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.accessibility.control.RestrictedSettings
+import com.securitycenter.systemhelper.core.accessibility.control.RestrictedSettings
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test

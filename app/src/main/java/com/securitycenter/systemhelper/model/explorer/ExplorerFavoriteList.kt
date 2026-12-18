@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.model.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 
 /**
  * The favorites of the file manager (docs/explorer/ROADMAP.md D4 / T5): directories and files added by hand, at most

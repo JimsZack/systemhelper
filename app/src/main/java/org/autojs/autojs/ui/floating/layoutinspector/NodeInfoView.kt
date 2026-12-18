@@ -11,7 +11,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import androidx.viewbinding.ViewBinding
 import com.yqritc.recyclerviewflexibledivider.HorizontalDividerItemDecoration
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 import org.autojs.autojs.rhino.extension.NumberExtensions.jsString
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.ViewUtils

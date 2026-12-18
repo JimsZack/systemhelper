@@ -14,7 +14,7 @@ import android.view.ScaleGestureDetector.SimpleOnScaleGestureListener
 import android.view.WindowManager
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.Observable
-import org.autojs.autojs.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import com.securitycenter.systemhelper.script.JsBeautifier
 import org.autojs.autojs.ui.edit.theme.Theme
 import com.securitycenter.systemhelper.util.ClipboardUtils.setClip

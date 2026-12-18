@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.companion.apply
 import android.content.Context
 import android.net.Uri
 import android.provider.OpenableColumns
-import org.autojs.autojs.core.companion.CompanionPackReader
+import com.securitycenter.systemhelper.core.companion.CompanionPackReader
 import java.io.File
 import java.io.FileInputStream
 import java.io.FileNotFoundException

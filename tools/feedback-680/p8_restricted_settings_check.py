@@ -42,7 +42,7 @@ from ui_leak_walk import DEVICE_DIR, Device, PACKAGE, RES, WalkError, log  # noq
 
 MAIN = f"{PACKAGE}/org.autojs.autojs.ui.main.MainActivity"
 RUNNER = f"{PACKAGE}/org.autojs.autojs.external.open.RunIntentActivity"
-SERVICE = f"{PACKAGE}/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+SERVICE = f"{PACKAGE}/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 REMOTE_APK = "/sdcard/Download/aj6-p8.apk"
 APK_NAME = REMOTE_APK.rsplit("/", 1)[-1]
 DOWNLOAD_DIR_URI = "content://com.android.externalstorage.documents/document/primary%3ADownload"

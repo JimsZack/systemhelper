@@ -6,7 +6,7 @@ import android.view.ViewGroup
 import android.widget.ImageButton
 import android.widget.LinearLayout
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.StateKey
+import com.securitycenter.systemhelper.core.pref.StateKey
 import org.autojs.autojs.theme.widget.ThemeColorScrollView
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R

@@ -5534,7 +5534,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -5574,7 +5574,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -5614,7 +5614,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -5654,7 +5654,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -5985,7 +5985,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -6025,7 +6025,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -6065,7 +6065,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -6105,7 +6105,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -6145,7 +6145,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -6185,7 +6185,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -16449,7 +16449,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16489,7 +16489,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16529,7 +16529,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16569,7 +16569,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -16900,7 +16900,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -16940,7 +16940,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -16980,7 +16980,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17020,7 +17020,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17060,7 +17060,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -17100,7 +17100,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -44934,7 +44934,7 @@
           "imeVisible": true,
           "imeBottom": 883,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -44974,7 +44974,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -45014,7 +45014,7 @@
           "imeVisible": true,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -45054,7 +45054,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 63,
@@ -45385,7 +45385,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -45425,7 +45425,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -45465,7 +45465,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -45505,7 +45505,7 @@
           "imeVisible": false,
           "imeBottom": 0,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -45545,7 +45545,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -45585,7 +45585,7 @@
           "imeVisible": true,
           "imeBottom": 492,
           "input": {
-            "className": "org.autojs.autojs.core.ui.widget.JsEditText",
+            "className": "com.securitycenter.systemhelper.core.ui.widget.JsEditText",
             "focused": true,
             "bounds": {
               "x": 36,
@@ -45991,8 +45991,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46023,8 +46023,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46055,8 +46055,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46087,8 +46087,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46119,8 +46119,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46151,8 +46151,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46183,8 +46183,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46215,8 +46215,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46247,8 +46247,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46279,8 +46279,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46311,8 +46311,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46343,8 +46343,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46375,8 +46375,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46407,8 +46407,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46439,8 +46439,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46471,8 +46471,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",
@@ -46503,8 +46503,8 @@
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")",
-          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"org.autojs.autojs.core.permission.PermissionRequestActivity\" (Raw: \"org.autojs.autojs.core.permission.PermissionRequestActivity\")"
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:taskAffinity(0x01010012)=\"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\" (Raw: \"com.securitycenter.systemhelper.core.permission.PermissionRequestActivity\")"
         ],
         "org.autojs.autojs.ui.log.LogActivity": [
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f13000e",

@@ -13,7 +13,7 @@ import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.FragmentActivity
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.editor.AceEditorPluginStateMonitor
+import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginStateMonitor
 import org.autojs.autojs.ui.edit.theme.EditorChromePalette
 import org.autojs.autojs.ui.edit.theme.EditorDialogViewThemeApplier
 import org.autojs.autojs.ui.edit.theme.Theme

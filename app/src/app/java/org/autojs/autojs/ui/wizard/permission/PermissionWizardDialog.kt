@@ -11,7 +11,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.pref.keys.WizardKeys
+import com.securitycenter.systemhelper.core.pref.keys.WizardKeys
 import org.autojs.autojs.ui.wizard.WizardProfile
 import org.autojs.autojs.ui.wizard.WizardProfileController
 import org.autojs.autojs.ui.wizard.WizardProfileStore

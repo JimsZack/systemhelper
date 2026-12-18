@@ -201,7 +201,7 @@ try {
     sleep(800);
     var intactAfterCancel = oldFile.exists() && newFile.exists();
 
-    var Cache = org.autojs.autojs.core.plugin.center.PluginCenterCache.INSTANCE;
+    var Cache = com.securitycenter.systemhelper.core.plugin.center.PluginCenterCache.INSTANCE;
     var before = usage(Cache.measure(app, java.lang.System.currentTimeMillis()));
     var freed = Number(Cache.clear(app, java.lang.System.currentTimeMillis()));
     var after = usage(Cache.measure(app, java.lang.System.currentTimeMillis()));
@@ -214,7 +214,7 @@ try {
         oldDeleted: !oldFile.exists(), newKept: newFile.exists(),
     });
 
-    var pluginSettings = open('org.autojs.autojs.core.plugin.center.PluginCenterSettingsActivity');
+    var pluginSettings = open('com.securitycenter.systemhelper.core.plugin.center.PluginCenterSettingsActivity');
     var source = onUi(function () {
         var fragment = fragmentOf(pluginSettings, R.id.fragment_plugin_center_settings);
         var cats = categories(fragment.getPreferenceScreen());
@@ -226,7 +226,7 @@ try {
     report('plugin-settings', source.ok, { onlineSourceItems: source.children, last: source.last });
     waitGo('plugin-settings');
 
-    open('org.autojs.autojs.core.plugin.center.PluginCenterActivity');
+    open('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity');
     sleep(6000);
     var reloaded = usage(Cache.measure(app, java.lang.System.currentTimeMillis()));
     report('plugin-center', true, { indexBytes: reloaded.ONLINE_INDEX.bytes, metadataBytes: reloaded.INSTALLED_METADATA.bytes });

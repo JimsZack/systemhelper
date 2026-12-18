@@ -12,8 +12,8 @@ import androidx.recyclerview.widget.RecyclerView;
 import kotlin.Unit;
 import kotlin.jvm.functions.Function2;
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorDialogBuilder;
-import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoDataItem;
-import org.autojs.autojs.core.accessibility.WindowInfo.Companion.WindowInfoDataSummary;
+import com.securitycenter.systemhelper.core.accessibility.WindowInfo.Companion.WindowInfoDataItem;
+import com.securitycenter.systemhelper.core.accessibility.WindowInfo.Companion.WindowInfoDataSummary;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.DialogListViewBinding;
 

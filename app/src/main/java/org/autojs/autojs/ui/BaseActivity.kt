@@ -14,8 +14,8 @@ import android.view.View.SYSTEM_UI_FLAG_LAYOUT_STABLE
 import android.view.WindowManager
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
-import org.autojs.autojs.core.accessibility.AccessibilityServiceAutoStart
-import org.autojs.autojs.core.pref.Language
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceAutoStart
+import com.securitycenter.systemhelper.core.pref.Language
 import org.autojs.autojs.theme.ThemeChangeNotifier
 import org.autojs.autojs.theme.ThemeColorManager
 import com.securitycenter.systemhelper.util.LocaleUtils

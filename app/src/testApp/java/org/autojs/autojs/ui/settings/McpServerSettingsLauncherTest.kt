@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.settings
 
-import org.autojs.autojs.core.plugin.center.PluginAuthorizedState
+import com.securitycenter.systemhelper.core.plugin.center.PluginAuthorizedState
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

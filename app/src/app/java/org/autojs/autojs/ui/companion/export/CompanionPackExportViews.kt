@@ -12,7 +12,7 @@ import android.widget.TextView
 import androidx.annotation.DrawableRes
 import androidx.core.view.isVisible
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs.core.companion.CompanionFileSelection.Check
+import com.securitycenter.systemhelper.core.companion.CompanionFileSelection.Check
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.ui.wizard.WizardUi
 import com.securitycenter.systemhelper.R

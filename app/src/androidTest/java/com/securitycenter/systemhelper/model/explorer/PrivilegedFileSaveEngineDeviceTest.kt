@@ -5,7 +5,7 @@ import android.system.Os
 import android.system.OsConstants
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

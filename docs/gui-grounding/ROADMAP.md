@@ -121,7 +121,7 @@
 
 每条的验收都包含:
 
-- 宿主: `:plugin-api:ai-common-api:test :plugin-api:ai-provider-api:test` 与 `:app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.plugin.ai.*' --tests 'org.autojs.autojs.runtime.api.ai.*' --tests 'org.autojs.autojs.memory.StaticReferenceGuardTest'` 通过; `:app:assembleAppDebug` 通过 (改了设备测试时加 `:app:assembleAppDebugAndroidTest`). 改了 changelog 时 10 种语言齐全, 先 `py -3.12 -I .python/check_translations.py --record-sync` 再 `py -3.12 .python/generate_markdown.py`, 之后 `py -3.12 -I .python/check_translations.py` 与 `py -3.12 .python/generate_markdown.py --check` 通过. ASCII 标点用 `py -3.12 -I tools/plugin-center/ascii_punctuation_check.py --since <本条目开工时的 HEAD>` 检查新增行.
+- 宿主: `:plugin-api:ai-common-api:test :plugin-api:ai-provider-api:test` 与 `:app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.plugin.ai.*' --tests 'com.securitycenter.systemhelper.runtime.api.ai.*' --tests 'org.autojs.autojs.memory.StaticReferenceGuardTest'` 通过; `:app:assembleAppDebug` 通过 (改了设备测试时加 `:app:assembleAppDebugAndroidTest`). 改了 changelog 时 10 种语言齐全, 先 `py -3.12 -I .python/check_translations.py --record-sync` 再 `py -3.12 .python/generate_markdown.py`, 之后 `py -3.12 -I .python/check_translations.py` 与 `py -3.12 .python/generate_markdown.py --check` 通过. ASCII 标点用 `py -3.12 -I tools/plugin-center/ascii_punctuation_check.py --since <本条目开工时的 HEAD>` 检查新增行.
 - 3-Stone AI 与 3-Stove Agent: 各自 `AGENTS.md` "Validation" 一节的命令 (`generate_markdown.py --check`, `check_repository.py`, `:app:assembleDebug :app:testDebugUnitTest`, 改了界面或清单时加 `:app:lintDebug`); 提交前按其规则设置 `VERSION_BUILD`.
 - 证据写入本仓库 `docs/gui-grounding/evidence/<条目>-<设备或环境>-<日期>.md` (插件的证据放插件仓库自己的证据目录, 这里只记路径), 数字回填附录 B.
 - 每完成一个条目就在本文件勾选并写一行落点 (提交 hash, 关键数字); 不是 "本文件唯一写者" 的卡片把结论写进看板, 由下一批的写者回填.

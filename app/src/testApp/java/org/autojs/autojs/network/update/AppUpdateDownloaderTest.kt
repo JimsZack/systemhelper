@@ -8,7 +8,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
-import org.autojs.autojs.core.plugin.center.download.TinyHttpServer
+import com.securitycenter.systemhelper.core.plugin.center.download.TinyHttpServer
 import org.autojs.plugin.downloadkit.DownloadFetcher
 import org.autojs.plugin.downloadkit.DownloadKey
 import org.autojs.plugin.downloadkit.DownloadStore

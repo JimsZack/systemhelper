@@ -2,12 +2,12 @@ package com.securitycenter.systemhelper.execution;
 
 import android.util.Log;
 import androidx.annotation.Nullable;
-import org.autojs.autojs.core.plugin.typescript.TypeScriptPreparation;
-import org.autojs.autojs.engine.ScriptEngine;
-import org.autojs.autojs.engine.ScriptEngineManager;
-import org.autojs.autojs.engine.compile.CompileSupport;
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptPreparation;
+import com.securitycenter.systemhelper.engine.ScriptEngine;
+import com.securitycenter.systemhelper.engine.ScriptEngineManager;
+import com.securitycenter.systemhelper.engine.compile.CompileSupport;
 import com.securitycenter.systemhelper.lang.ThreadCompat;
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException;
 import com.securitycenter.systemhelper.script.ScriptSource;
 
 /**

@@ -49,10 +49,10 @@ output:
 $serial = "DEVICE_SERIAL"
 $runner = "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
 
-adb -s $serial shell am instrument -w -r -e class org.autojs.autojs.engine.NodeRuntimePluginBridgeInstrumentationTest $runner
-adb -s $serial shell am instrument -w -r -e class org.autojs.autojs.engine.NodeR6EngineSwitchInstrumentationTest $runner
-adb -s $serial shell am instrument -w -r -e class org.autojs.autojs.engine.NodeHostPluginIntegrationInstrumentationTest $runner
-adb -s $serial shell am instrument -w -r -e class org.autojs.autojs.engine.NodeR6RequiredPluginSecurityInstrumentationTest $runner
+adb -s $serial shell am instrument -w -r -e class com.securitycenter.systemhelper.engine.NodeRuntimePluginBridgeInstrumentationTest $runner
+adb -s $serial shell am instrument -w -r -e class com.securitycenter.systemhelper.engine.NodeR6EngineSwitchInstrumentationTest $runner
+adb -s $serial shell am instrument -w -r -e class com.securitycenter.systemhelper.engine.NodeHostPluginIntegrationInstrumentationTest $runner
+adb -s $serial shell am instrument -w -r -e class com.securitycenter.systemhelper.engine.NodeR6RequiredPluginSecurityInstrumentationTest $runner
 ~~~
 
 These classes cover host source routing, plugin discovery/Binder execution, workspace

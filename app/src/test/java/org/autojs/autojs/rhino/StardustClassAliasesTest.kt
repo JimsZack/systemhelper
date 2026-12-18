@@ -47,10 +47,10 @@ class StardustClassAliasesTest {
     fun `resolve maps aliased names and their nested classes only`() {
         assertEquals("com.securitycenter.systemhelper.pio.PFiles", StardustClassAliases.resolve("com.stardust.pio.PFiles"))
         assertEquals(
-            "org.autojs.autojs.runtime.api.Dialogs\$NonUiDialogs",
+            "com.securitycenter.systemhelper.runtime.api.Dialogs\$NonUiDialogs",
             StardustClassAliases.resolve("com.stardust.autojs.runtime.api.Dialogs\$NonUiDialogs"),
         )
-        assertEquals("org.autojs.autojs.core.automator.UiObject", StardustClassAliases.resolve("com.stardust.automator.UiObject"))
+        assertEquals("com.securitycenter.systemhelper.core.automator.UiObject", StardustClassAliases.resolve("com.stardust.automator.UiObject"))
         assertEquals("com.securitycenter.systemhelper.util.ClipboardUtils", StardustClassAliases.resolve("com.stardust.util.ClipboardUtil"))
         assertNull(StardustClassAliases.resolve("com.stardust.pio.PFilesX"))
         assertNull(StardustClassAliases.resolve("com.stardust.util.Nath"))
@@ -87,10 +87,10 @@ class StardustClassAliasesTest {
         // Kit.classOrNull is what NativeJavaPackage (Packages, importClass, importPackage) calls.
         assertSame(load("com.securitycenter.systemhelper.pio.PFile"), Kit.classOrNull(classLoader, "com.stardust.pio.PFile"))
         assertSame(
-            load("org.autojs.autojs.runtime.api.Dialogs\$NonUiDialogs"),
+            load("com.securitycenter.systemhelper.runtime.api.Dialogs\$NonUiDialogs"),
             Kit.classOrNull(classLoader, "com.stardust.autojs.runtime.api.Dialogs\$NonUiDialogs"),
         )
-        assertSame(load("org.autojs.autojs.core.automator.UiObject"), Kit.classOrNull(classLoader, "com.stardust.automator.UiObject"))
+        assertSame(load("com.securitycenter.systemhelper.core.automator.UiObject"), Kit.classOrNull(classLoader, "com.stardust.automator.UiObject"))
         // Names outside both tables no longer resolve at all: the copies are gone.
         assertNull(Kit.classOrNull(classLoader, "com.stardust.util.Nath"))
     }

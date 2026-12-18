@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.settings
 import android.content.Context
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.RunningKeys
+import com.securitycenter.systemhelper.core.pref.keys.RunningKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
 import com.securitycenter.systemhelper.R
 

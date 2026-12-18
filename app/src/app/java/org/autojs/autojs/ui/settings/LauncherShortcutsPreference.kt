@@ -5,7 +5,7 @@ import android.util.AttributeSet
 import android.view.LayoutInflater
 import androidx.core.content.pm.ShortcutManagerCompat
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.doc.DocumentationActivity
 import org.autojs.autojs.ui.log.LogActivity

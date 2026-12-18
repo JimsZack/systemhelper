@@ -155,7 +155,7 @@ From the host root, with JDK 21 and the configured Android SDK:
 
 ```powershell
 $env:CODEGEN_DOWNLOAD_INTEGRATION = '1'
-.\gradlew.bat --offline :app:assembleAppDebug :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.accessibility.codegen.*' --tests 'org.autojs.autojs.ui.settings.codegen.*' --tests 'org.autojs.autojs.ui.floating.codegen.*'
+.\gradlew.bat --offline :app:assembleAppDebug :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.*' --tests 'org.autojs.autojs.ui.settings.codegen.*' --tests 'org.autojs.autojs.ui.floating.codegen.*'
 .\gradlew.bat --offline :app:assembleAppDebugAndroidTest
 ```
 

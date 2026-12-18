@@ -49,7 +49,7 @@ _spec.loader.exec_module(p4)
 
 REPO = HERE.parents[1]
 PKG = p4.PKG
-PREFIX = 'org.autojs.autojs.core.plugin.center.'
+PREFIX = 'com.securitycenter.systemhelper.core.plugin.center.'
 POLISH_TEST = PREFIX + 'PluginCenterRowPolishDeviceTest'
 TEST_CLASSES = [
     POLISH_TEST,

@@ -104,7 +104,7 @@ def check(cases):
     item("callback: onDowngrade 参数与顺序", callback,
          callback.get("events") == ["downgrade 3->2", "open"] and callback.get("argCount") == 3
          and callback.get("argTypes") == ["number", "number"]
-         and callback.get("databaseClass") == "org.autojs.autojs.core.database.Database"
+         and callback.get("databaseClass") == "com.securitycenter.systemhelper.core.database.Database"
          and callback.get("versionInside") == 3 and callback.get("inTransaction") is True
          and callback.get("versionInOpen") == 2 and callback.get("version") == 2 and callback.get("rows") == 3,
          f"事件 {callback.get('events')}, 参数 {callback.get('argCount')} 个 {callback.get('argTypes')}, "

@@ -20,7 +20,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.app.ActivityOptionsCompat
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig

@@ -1,10 +1,10 @@
 package com.securitycenter.systemhelper.execution;
 
-import org.autojs.autojs.core.looper.Loopers;
-import org.autojs.autojs.engine.LoopBasedJavaScriptEngine;
-import org.autojs.autojs.engine.LoopBasedJavaScriptEngine.ExecuteCallback;
-import org.autojs.autojs.engine.ScriptEngine;
-import org.autojs.autojs.engine.ScriptEngineManager;
+import com.securitycenter.systemhelper.core.looper.Loopers;
+import com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine;
+import com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine.ExecuteCallback;
+import com.securitycenter.systemhelper.engine.ScriptEngine;
+import com.securitycenter.systemhelper.engine.ScriptEngineManager;
 import com.securitycenter.systemhelper.script.JavaScriptSource;
 import com.securitycenter.systemhelper.script.ScriptSource;
 

@@ -9,7 +9,7 @@ import androidx.annotation.StringRes
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.flow.MutableStateFlow
-import org.autojs.autojs.core.pref.DeploymentKind
+import com.securitycenter.systemhelper.core.pref.DeploymentKind
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.util.DisplayUtils

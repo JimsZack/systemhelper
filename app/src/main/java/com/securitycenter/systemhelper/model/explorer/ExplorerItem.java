@@ -7,7 +7,7 @@ import androidx.annotation.Nullable;
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider;
 import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.script.PythonScriptSource;
-import org.autojs.autojs.runtime.api.Mime;
+import com.securitycenter.systemhelper.runtime.api.Mime;
 import com.securitycenter.systemhelper.util.FileUtils;
 import com.securitycenter.systemhelper.util.IntentUtils;
 import com.securitycenter.systemhelper.util.IntentUtils.SnackExceptionHolder;

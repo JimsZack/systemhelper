@@ -6,8 +6,8 @@
 // 引擎打开示例脚本. 首次运行输出引擎, 选择模式与字号的快照; 带 AJ6_RESTORE 时改为写回快照.
 
 var MARK = 'AJ6SET';
-var sp = org.autojs.autojs.core.pref.Pref.INSTANCE.get();
-var K = org.autojs.autojs.core.pref.keys.EditorKeys;
+var sp = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.get();
+var K = com.securitycenter.systemhelper.core.pref.keys.EditorKeys;
 var Engines = org.autojs.autojs.ui.edit.editor.engine;
 var SIZE = String(K.EDITOR_TEXT_SIZE.getName());
 var NAMES = [String(K.EDITOR_ENGINE.getName()), String(K.EDITOR_ENGINE_SELECTION_MODE.getName()), SIZE];

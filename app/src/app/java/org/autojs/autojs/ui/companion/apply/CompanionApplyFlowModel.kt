@@ -11,14 +11,14 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.accessibility.AccessibilityTool
-import org.autojs.autojs.core.companion.CompanionApplyEngine
-import org.autojs.autojs.core.companion.CompanionApplyResult
-import org.autojs.autojs.core.companion.CompanionPackManifest
-import org.autojs.autojs.core.companion.CompanionPlan
-import org.autojs.autojs.core.plugin.center.wizard.PluginInstallSteps
-import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardInstaller
-import org.autojs.autojs.core.plugin.installer.InstallerPluginHost
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityTool
+import com.securitycenter.systemhelper.core.companion.CompanionApplyEngine
+import com.securitycenter.systemhelper.core.companion.CompanionApplyResult
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifest
+import com.securitycenter.systemhelper.core.companion.CompanionPlan
+import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallSteps
+import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardInstaller
+import com.securitycenter.systemhelper.core.plugin.installer.InstallerPluginHost
 import org.autojs.autojs.ui.settings.transfer.DeploymentRun
 import org.autojs.autojs.ui.settings.transfer.SettingsCategoryChoices
 import org.autojs.autojs.ui.settings.transfer.SettingsImporter
@@ -65,9 +65,9 @@ internal class CompanionApplyFlowModel(application: Application) : AndroidViewMo
 
         /** True when the plan does anything at all. zh-CN: 计划有任何要做的事时为 true. */
         val hasWork: Boolean
-            get() = plan.installs.isNotEmpty() || plan.settings.action == org.autojs.autojs.core.companion.SettingsStep.Action.IMPORT ||
+            get() = plan.installs.isNotEmpty() || plan.settings.action == com.securitycenter.systemhelper.core.companion.SettingsStep.Action.IMPORT ||
                 (plan.permissions.included && (plan.permissions.preselect.isNotEmpty() || plan.permissions.accessibilityService)) ||
-                plan.files.any { it.action != org.autojs.autojs.core.companion.FileAction.EXCLUDED }
+                plan.files.any { it.action != com.securitycenter.systemhelper.core.companion.FileAction.EXCLUDED }
     }
 
     /** The settings part: the state of the nested category step and what the archive holds. zh-CN: 设置部分: 嵌套分类步骤的状态与归档内容. */

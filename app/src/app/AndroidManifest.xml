@@ -69,12 +69,12 @@
         </intent>
     </queries>
     <application>
-        <provider android:name="org.autojs.autojs.engine.RuntimeAgentProvider"
+        <provider android:name="com.securitycenter.systemhelper.engine.RuntimeAgentProvider"
             android:authorities="com.securitycenter.systemhelper.agent.runtime" android:exported="true"
             android:permission="org.autojs.permission.AGENT_RUNTIME" />
-        <activity android:name="org.autojs.autojs.engine.RuntimeAgentAccessActivity"
+        <activity android:name="com.securitycenter.systemhelper.engine.RuntimeAgentAccessActivity"
             android:exported="true" android:permission="org.autojs.permission.AGENT_RUNTIME" />
-        <activity android:name="org.autojs.autojs.engine.RuntimeAgentAccessManagementActivity" android:exported="false" />
+        <activity android:name="com.securitycenter.systemhelper.engine.RuntimeAgentAccessManagementActivity" android:exported="false" />
         <!-- Unattended apply of companion packs (docs/companion/ROADMAP.md P6, T13): adb calls it with "content call"; only the shell and root uids pass, -->
         <!-- the provider checks the calling uid itself (R2). The app flavor only: packaged apps have no such entry (T32). -->
         <!-- zh-CN: 伴生包的无人值守应用 (companion ROADMAP P6, T13): adb 以 "content call" 调用; 只放行 shell 与 root 的 uid, 由 provider 自行检查调用方 uid (R2). -->
@@ -130,7 +130,7 @@
         </activity-alias>
 
         <provider
-            android:name="org.autojs.autojs.core.plugin.settings.OfficialPluginSettingsProvider"
+            android:name="com.securitycenter.systemhelper.core.plugin.settings.OfficialPluginSettingsProvider"
             android:authorities="${applicationId}.plugin.settings"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN" />
@@ -418,7 +418,7 @@
         </activity>
 
         <provider
-            android:name="org.autojs.autojs.core.plugin.explorer.output.ExplorerActionOutputProvider"
+            android:name="com.securitycenter.systemhelper.core.plugin.explorer.output.ExplorerActionOutputProvider"
             android:authorities="${applicationId}.explorer_action_output"
             android:exported="false"
             android:grantUriPermissions="true" />
@@ -436,7 +436,7 @@
             android:grantUriPermissions="true" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.explorer.output.ExplorerActionOutputProxyActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.explorer.output.ExplorerActionOutputProxyActivity"
             android:excludeFromRecents="true"
             android:exported="false"
             android:theme="@style/AppTheme.Transparent" />
@@ -615,7 +615,7 @@
         <!-- Exported behind the host's signature permission: only a package signed like the host can send it. -->
         <!-- zh-CN: 邮件插件的后台守望经此接收器唤醒 "邮件到达" 任务 (邮件路线图 P8). 以宿主签名权限导出: 只有与宿主同签名的包能发送. -->
         <receiver
-            android:name="org.autojs.autojs.core.plugin.mail.MailTriggerReceiver"
+            android:name="com.securitycenter.systemhelper.core.plugin.mail.MailTriggerReceiver"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN">
 
@@ -630,7 +630,7 @@
         <!-- zh-CN: 闹钟插件经此接收器启动绑定到闹钟的脚本 (3-Chime Alarm 路线图 T11). 以宿主签名权限导出: 只有与宿主同签名的包能发送. -->
         <!-- zh-CN: 不做动态注册; 不支持直接启动模式, 收不到应答时由插件记为 "locked". -->
         <receiver
-            android:name="org.autojs.autojs.core.plugin.alarm.AlarmTriggerReceiver"
+            android:name="com.securitycenter.systemhelper.core.plugin.alarm.AlarmTriggerReceiver"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN">
 
@@ -643,7 +643,7 @@
         <!-- Exported behind the host's signature permission: only a package signed like the host can send it. -->
         <!-- zh-CN: 3-Macaw Speech 经此接收器运行常驻唤醒词的脚本 (其路线图 P11.3.2, D220). 以宿主签名权限导出: 只有与宿主同签名的包能发送. -->
         <receiver
-            android:name="org.autojs.autojs.core.plugin.speech.SpeechResidentRunReceiver"
+            android:name="com.securitycenter.systemhelper.core.plugin.speech.SpeechResidentRunReceiver"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN">
 
@@ -662,7 +662,7 @@
              "ui" layout with its own inflater and embeds it (API 30+) or snapshots it for the designer canvas.
              zh-CN: 供 3-Block Compose 设计器使用的 ui 模式布局预览 (插件路线图 P10.2): 宿主用自己的布局器 inflate "ui" 布局并嵌入 (API 30+) 或快照到设计器画布. -->
         <service
-            android:name="org.autojs.autojs.core.ui.preview.UiPreviewService"
+            android:name="com.securitycenter.systemhelper.core.ui.preview.UiPreviewService"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN">
             <intent-filter>
@@ -671,7 +671,7 @@
         </service>
 
         <receiver
-            android:name="org.autojs.autojs.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver"
+            android:name="com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver"
             android:exported="true"
             android:permission="org.autojs.permission.PLUGIN">
             <intent-filter>
@@ -717,15 +717,15 @@
             android:windowSoftInputMode="adjustResize" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginCenterActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginCenterSettingsActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginCenterSettingsActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginSettingsActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginSettingsActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <!-- Exported entry of the plugin settings page for official plugins (plugin-center T58, AutoJs6PluginSettingsPageContract). -->
@@ -733,7 +733,7 @@
         <!-- zh-CN: 官方插件打开插件通用设置页的导出入口 (plugin-center T58, AutoJs6PluginSettingsPageContract). -->
         <!-- zh-CN: 只打开插件中心列为已安装插件的包; PluginSettingsActivity 本身仍不导出. -->
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginSettingsBridgeActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginSettingsBridgeActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout|locale|layoutDirection|uiMode|density"
             android:excludeFromRecents="true"
             android:exported="true"
@@ -749,22 +749,22 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginInstructionActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginInstructionActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginAboutActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginAboutActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginVariantPriorityActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.core.plugin.center.PluginStorageAccessActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.center.PluginStorageAccessActivity"
             android:excludeFromRecents="true"
             android:exported="false"
-            android:taskAffinity="org.autojs.autojs.core.plugin.center.PluginStorageAccessActivity"
+            android:taskAffinity="com.securitycenter.systemhelper.core.plugin.center.PluginStorageAccessActivity"
             android:theme="@style/ScriptTheme.Transparent" />
     </application>
 </manifest>

@@ -86,7 +86,7 @@ files EW- [object Object]
 $files EW- [object Object]
 storages EW- [object Object]
 $storages EW- [object Object]
-app object proto [object JavaObject]<org.autojs.autojs.runtime.api.AppUtils> > Object.prototype
+app object proto [object JavaObject]<com.securitycenter.systemhelper.runtime.api.AppUtils> > Object.prototype
 app keys versionCode,versionName,intent,startActivity,startDualActivity,intentToShell,startService,sendEmail,sendBroadcast,sendLocalBroadcastSync,parseUri,openUrl,openDualUrl,getUriForFile,getAppByAlias,launch,launchDual,launchPackage,launchDualPackage,launchApp,launchDualApp,getPackageName,getAppName,getInstalledApps,getInstalledPackages,getApkInfo,launchAppDetailsSettings,launchSettings,openAppSetting,openAppSettings,launchDualAppDetailsSettings,launchDualSettings,openDualAppSetting,openDualAppSettings,isInstalled,isDualInstalled,uninstall,uninstallDual,viewFile,editFile,kill,killDual,autojs
 app.versionCode EW- number {VERSION_CODE}
 app.versionName EW- string {VERSION_NAME}
@@ -131,7 +131,7 @@ app.editFile EW- function editFile
 app.kill EW- function kill
 app.killDual EW- function killDual
 app.autojs EWC [object Object]
-files object proto [object JavaObject]<org.autojs.autojs.runtime.api.Files> > Object.prototype
+files object proto [object JavaObject]<com.securitycenter.systemhelper.runtime.api.Files> > Object.prototype
 files keys open,path,join,toFile,batchRename
 files.open EW- function open
 files.path EW- function path

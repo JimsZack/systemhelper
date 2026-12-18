@@ -1,6 +1,6 @@
 package org.autojs.autojs.theme.library
 
-import org.autojs.autojs.core.image.ColorItems
+import com.securitycenter.systemhelper.core.image.ColorItems
 import com.securitycenter.systemhelper.R
 
 /**

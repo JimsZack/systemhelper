@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.editor.ace.font
 
-import org.autojs.autojs.core.plugin.center.download.TinyHttpServer
+import com.securitycenter.systemhelper.core.plugin.center.download.TinyHttpServer
 import org.junit.After
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals

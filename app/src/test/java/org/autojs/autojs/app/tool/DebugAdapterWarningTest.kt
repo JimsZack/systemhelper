@@ -1,7 +1,7 @@
 package org.autojs.autojs.app.tool
 
 import org.autojs.autojs.app.tool.DebugAdapterWarning.Kind
-import org.autojs.autojs.core.plugin.PluginStopRecovery
+import com.securitycenter.systemhelper.core.plugin.PluginStopRecovery
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,9 +1,9 @@
 package org.autojs.autojs.rhino;
 
 import android.util.Log;
-import org.autojs.autojs.core.debug.DebugHooks;
-import org.autojs.autojs.core.ui.preview.UiPreviewBusyWatch;
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
+import com.securitycenter.systemhelper.core.debug.DebugHooks;
+import com.securitycenter.systemhelper.core.ui.preview.UiPreviewBusyWatch;
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException;
 import org.mozilla.javascript.Context;
 
 import java.io.File;

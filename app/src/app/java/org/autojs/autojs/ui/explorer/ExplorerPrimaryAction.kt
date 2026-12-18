@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.plugin.explorer.ExplorerM3uPlaylistPolicy
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerM3uPlaylistPolicy
 import com.securitycenter.systemhelper.util.FileUtils
 
 internal enum class ExplorerPrimaryAction {

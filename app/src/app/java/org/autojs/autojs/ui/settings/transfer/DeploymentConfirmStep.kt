@@ -13,9 +13,9 @@ import kotlinx.coroutines.cancelChildren
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.pref.deploy.DeploymentItem
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.pref.deploy.DeploymentItem
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step

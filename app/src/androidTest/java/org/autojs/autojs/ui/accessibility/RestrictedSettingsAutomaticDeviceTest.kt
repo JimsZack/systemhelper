@@ -7,10 +7,10 @@ import android.os.SystemClock
 import android.provider.Settings
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.accessibility.control.RestrictedSettings
-import org.autojs.autojs.core.accessibility.control.RestrictedSettingsChannels
-import org.autojs.autojs.core.accessibility.control.RestrictedSettingsEcmProbe
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.core.accessibility.control.RestrictedSettings
+import com.securitycenter.systemhelper.core.accessibility.control.RestrictedSettingsChannels
+import com.securitycenter.systemhelper.core.accessibility.control.RestrictedSettingsEcmProbe
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.util.RootUtils
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue

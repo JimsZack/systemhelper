@@ -58,7 +58,7 @@ ROADMAP P6.2 的设计. 本文比较三种可组合的形态, 第 4 节是拍板
 更新命令 (有意改动表面时, 与改动放在同一个提交里):
 
 ```
-gradlew :app:testAppDebugUnitTest --tests org.autojs.autojs.runtime.api.modules.ScriptSurfaceGateTest
+gradlew :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.runtime.api.modules.ScriptSurfaceGateTest
 py -3.12 -I tools/augment/surface_gate.py --update
 ```
 

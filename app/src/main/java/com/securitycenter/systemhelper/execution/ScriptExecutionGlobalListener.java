@@ -1,9 +1,9 @@
 package com.securitycenter.systemhelper.execution;
 
 import org.autojs.autojs.AutoJs;
-import org.autojs.autojs.core.pref.Language;
-import org.autojs.autojs.engine.ScriptEngine;
-import org.autojs.autojs.runtime.api.Console;
+import com.securitycenter.systemhelper.core.pref.Language;
+import com.securitycenter.systemhelper.engine.ScriptEngine;
+import com.securitycenter.systemhelper.runtime.api.Console;
 import com.securitycenter.systemhelper.script.ScriptSource;
 import com.securitycenter.systemhelper.R;
 

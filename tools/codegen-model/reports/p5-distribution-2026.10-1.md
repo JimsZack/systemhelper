@@ -120,8 +120,8 @@ skips** (parser 8, repository 21, Python/OpenSSL interoperability 3). Public met
 negative zero before fingerprinting, matching Python's numeric equality for immutable fields.
 
 ```powershell
-.\gradlew.bat --offline :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.accessibility.codegen.*' --tests 'org.autojs.autojs.ui.edit.editor.ace.font.*' --tests 'org.autojs.autojs.core.accessibility.inspector.*' --tests 'org.autojs.autojs.core.automator.filter.*'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.accessibility.codegen.store.*'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.*' --tests 'org.autojs.autojs.ui.edit.editor.ace.font.*' --tests 'com.securitycenter.systemhelper.core.accessibility.inspector.*' --tests 'com.securitycenter.systemhelper.core.automator.filter.*'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.store.*'
 ```
 
 This is JVM evidence. Neither a production catalog endpoint nor a phone was used. Application

@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.floating.layoutinspector.search
 
-import org.autojs.autojs.core.accessibility.inspector.InspectorQuery
-import org.autojs.autojs.core.pref.keys.LayoutInspectorKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorQuery
+import com.securitycenter.systemhelper.core.pref.keys.LayoutInspectorKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 
 /**
  * Persists the inspector query mode across sessions (roadmap P4.1, D2) and the one-time field /

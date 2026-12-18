@@ -4,7 +4,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import com.securitycenter.systemhelper.annotation.ReservedForCompatibility;
-import org.autojs.autojs.runtime.api.Mime;
+import com.securitycenter.systemhelper.runtime.api.Mime;
 
 /**
  * Created by Stardust on Feb 12, 2018.

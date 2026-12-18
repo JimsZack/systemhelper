@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.content.SharedPreferences.OnSharedPreferenceChangeListener
 import android.util.AttributeSet
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.network.UpdateChecker
 import org.autojs.autojs.network.UpdateChecker.PromptMode
 import org.autojs.autojs.theme.preference.MaterialPreference

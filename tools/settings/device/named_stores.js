@@ -12,8 +12,8 @@
 // device_store_check.py 运行两次, 中间强制停止应用: 'change' 阶段核对并记录将要改动的原始值后改动一项; 'verify' 阶段核对改动
 // 已保持, 再恢复全部记录的值. 不输出任何存储值 (R6).
 
-var Keys = org.autojs.autojs.core.pref.keys;
-var SettingsStores = org.autojs.autojs.core.pref.store.SettingsStores;
+var Keys = com.securitycenter.systemhelper.core.pref.keys;
+var SettingsStores = com.securitycenter.systemhelper.core.pref.store.SettingsStores;
 var MARK = 'AJ6SET';
 var RESULT_FILE = files.join(files.cwd(), 'aj6set-result.txt');
 var resultLines = [];
@@ -48,7 +48,7 @@ function same(a, b) {
 
 function prefs(storeName) {
     return storeName === 'default'
-        ? org.autojs.autojs.core.pref.Pref.INSTANCE.get()
+        ? com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.get()
         : context.getSharedPreferences(storeName, android.content.Context.MODE_PRIVATE);
 }
 
@@ -122,7 +122,7 @@ function compareKey(id, k, oldRead) {
     });
 }
 
-var Registry = org.autojs.autojs.core.pref.SettingsRegistry;
+var Registry = com.securitycenter.systemhelper.core.pref.SettingsRegistry;
 var NamedStores = Keys.NamedStores;
 
 function storeId(storeName) {
@@ -144,7 +144,7 @@ function declaredKeyOf(name, id) {
 // counts are printed.
 function compareStore(storeName, filter) {
     check('stored-entries-' + storeName, function () {
-        var id = storeName === 'default' ? org.autojs.autojs.core.pref.store.StoreId.DEFAULT : storeId(storeName);
+        var id = storeName === 'default' ? com.securitycenter.systemhelper.core.pref.store.StoreId.DEFAULT : storeId(storeName);
         var names = prefs(storeName).getAll().keySet().toArray();
         // Names registered as excluded (left-over keys no code reads any more) are counted apart.
         var excludedNames = {};
@@ -186,10 +186,10 @@ var GROUPS = {
         var A = Keys.AppearanceKeys, E = Keys.ExtensibilityKeys, D = Keys.DeveloperKeys;
         var sp = prefs('default');
         var ThemeColorManager = org.autojs.autojs.theme.ThemeColorManager.INSTANCE;
-        var Dex = org.autojs.autojs.core.plugin.dex.DexCompilerOptInStore.INSTANCE;
-        var DexComponent = org.autojs.autojs.core.plugin.dex.DexCompilerComponent;
-        var DexCodec = org.autojs.autojs.core.plugin.dex.DexCompilerComponentCodec.INSTANCE;
-        var R8 = org.autojs.autojs.core.plugin.r8.R8CompilerOptInStore.INSTANCE;
+        var Dex = com.securitycenter.systemhelper.core.plugin.dex.DexCompilerOptInStore.INSTANCE;
+        var DexComponent = com.securitycenter.systemhelper.core.plugin.dex.DexCompilerComponent;
+        var DexCodec = com.securitycenter.systemhelper.core.plugin.dex.DexCompilerComponentCodec.INSTANCE;
+        var R8 = com.securitycenter.systemhelper.core.plugin.r8.R8CompilerOptInStore.INSTANCE;
         var probe = new DexComponent('org.autojs.settings.probe', 'org.autojs.settings.probe.CompilerService');
         if (AJ6_PHASE === 'change') {
             [A.THEME_COLOR_DERIVED_ACCENT_AND_DARK, A.COLOR_HISTORY_MERGE_SIMILAR, D.DEX_COMPILER_EXPERIMENTAL_ENABLED, D.R8_COMPILER_EXPLICIT_ENABLED].forEach(function (k) {
@@ -240,7 +240,7 @@ var GROUPS = {
 // are changed.
 GROUPS.plugin_center = function () {
     var P = Keys.PluginCenterKeys;
-    var center = org.autojs.autojs.core.plugin.center;
+    var center = com.securitycenter.systemhelper.core.plugin.center;
     var Sort = center.PluginCenterFragment.Sort;
     var probe = 'org.autojs.settings.probe.plugin';
     var families = [P.MOUNT_ENABLED, P.MOUNT_OBJECT_NAME, P.MOUNT_POINT, P.UPDATE_CHECK, P.VARIANT_PRIORITY];
@@ -345,7 +345,7 @@ GROUPS.editor_keyboard = function () {
 GROUPS.profiles = function () {
     var W = Keys.WizardKeys, U = Keys.UpdatesKeys, A = Keys.ApkBuildKeys;
     var Build = org.autojs.autojs.ui.project.BuildConfigStore;
-    var Install = org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardProfileStore.INSTANCE;
+    var Install = com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardProfileStore.INSTANCE;
     var Ignore = org.autojs.autojs.network.UpdateIgnoreStore.INSTANCE;
     var probe = 'org.autojs.settings.probe.plugin';
     var ignoredStore = String(NamedStores.IGNORED_UPDATES.getName());

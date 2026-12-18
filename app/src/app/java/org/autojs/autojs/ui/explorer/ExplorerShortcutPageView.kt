@@ -27,7 +27,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
 import com.google.android.material.snackbar.Snackbar
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerShortcutClickAction

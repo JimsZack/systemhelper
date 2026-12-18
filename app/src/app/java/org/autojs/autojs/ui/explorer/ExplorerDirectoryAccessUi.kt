@@ -27,7 +27,7 @@ import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.functions.BiFunction
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.plugin.explorer.explorerArchiveFailureReason
+import com.securitycenter.systemhelper.core.plugin.explorer.explorerArchiveFailureReason
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirectoryAccessException
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage

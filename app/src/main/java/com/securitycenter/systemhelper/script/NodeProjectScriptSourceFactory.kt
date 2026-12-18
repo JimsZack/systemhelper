@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.script
 
-import org.autojs.autojs.engine.NodeProjectRunner
+import com.securitycenter.systemhelper.engine.NodeProjectRunner
 import java.io.File
 
 object NodeProjectScriptSourceFactory {

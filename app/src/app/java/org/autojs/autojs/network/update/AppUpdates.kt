@@ -12,8 +12,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.plugin.center.PluginPackageVerifier
-import org.autojs.autojs.core.plugin.installer.PackageInstallRouter
+import com.securitycenter.systemhelper.core.plugin.center.PluginPackageVerifier
+import com.securitycenter.systemhelper.core.plugin.installer.PackageInstallRouter
 import org.autojs.plugin.downloadkit.DownloadFetcher
 import org.autojs.plugin.downloadkit.DownloadStore
 import java.io.File

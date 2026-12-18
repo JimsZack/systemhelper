@@ -19,7 +19,7 @@ The debug adapter is a separate plugin APK (3-Probe Debugger,
 The DAP listener (default port 8347), the Node.js Inspector relay (default port 8348), the
 pairing store and the DAP state machine live in that plugin and are never loaded into the
 AutoJs6 process. The host contributes one debug broker Binder per opened server. The broker
-maps a small set of methods onto the host debug core (`org.autojs.autojs.core.debug`) and
+maps a small set of methods onto the host debug core (`com.securitycenter.systemhelper.core.debug`) and
 pushes debug events through its own oneway event sink (roadmap T3), because the generic
 `host-capability-api` broker only has request / response.
 

@@ -9,11 +9,11 @@ import android.content.pm.PackageManager
 import android.os.Build
 import android.util.Log
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.plugin.center.PluginTrustManager
-import org.autojs.autojs.core.plugin.xlsx.XlsxOdsSupport
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager
+import com.securitycenter.systemhelper.core.plugin.xlsx.XlsxOdsSupport
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor

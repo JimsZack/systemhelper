@@ -1,7 +1,7 @@
 package org.autojs.autojs.network
 
 import android.content.Context
-import org.autojs.autojs.core.pref.keys.CredentialKeys
+import com.securitycenter.systemhelper.core.pref.keys.CredentialKeys
 
 /**
  * The GitHub token in the named store `github_auth`, declared as [CredentialKeys.GITHUB_TOKEN] (docs/settings/ROADMAP.md

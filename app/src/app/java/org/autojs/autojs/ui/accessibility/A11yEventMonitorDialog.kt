@@ -12,9 +12,9 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.accessibility.A11yEventRecord
-import org.autojs.autojs.core.accessibility.AccessibilityService
-import org.autojs.autojs.core.accessibility.diagnostics.A11yServiceInfoFormat
+import com.securitycenter.systemhelper.core.accessibility.A11yEventRecord
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
+import com.securitycenter.systemhelper.core.accessibility.diagnostics.A11yServiceInfoFormat
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.util.ViewUtils

@@ -2,11 +2,11 @@ package org.autojs.autojs.ui.explorer
 
 import android.content.ComponentName
 import android.content.pm.ServiceInfo
-import org.autojs.autojs.core.plugin.AidlPluginHost
-import org.autojs.autojs.core.plugin.allocate
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionDescriptor
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
+import com.securitycenter.systemhelper.core.plugin.allocate
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionDescriptor
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
 import com.securitycenter.systemhelper.util.FileUtils
 import org.autojs.plugin.explorer.api.ExplorerActionValues
 import org.junit.Assert.assertFalse

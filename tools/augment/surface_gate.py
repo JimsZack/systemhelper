@@ -11,7 +11,7 @@ tools/augment/baseline/:
                                 accessors, installs and Java classes
 --diff (the default) prints the differences between the actual files and the baselines. After an intended change of the
 surface:
-    gradlew :app:testAppDebugUnitTest --tests org.autojs.autojs.runtime.api.modules.ScriptSurfaceGateTest
+    gradlew :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.runtime.api.modules.ScriptSurfaceGateTest
     py -3.12 -I tools/augment/surface_gate.py --update
 and commit the baseline diff together with the change. Lines starting with "#" are comments and not compared.
 """

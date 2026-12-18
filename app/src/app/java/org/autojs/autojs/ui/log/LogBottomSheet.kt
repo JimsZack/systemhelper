@@ -25,11 +25,11 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.console.ConsoleImpl
-import org.autojs.autojs.core.console.ConsoleTimeSettings
-import org.autojs.autojs.core.pref.keys.EditorKeys
-import org.autojs.autojs.runtime.api.Mime
+import com.securitycenter.systemhelper.AutoJs
+import com.securitycenter.systemhelper.core.console.ConsoleImpl
+import com.securitycenter.systemhelper.core.console.ConsoleTimeSettings
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ContextUtils.getColorsForMode
 import com.securitycenter.systemhelper.util.ViewUtils

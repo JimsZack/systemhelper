@@ -18,7 +18,7 @@ P6.3 **已于 2026-10-03 完成**. API 24 AVD, Sony API 31 / 33, Redmi API 33 �
 设备测试为 `app/src/androidTest/java/org/autojs/autojs/ui/floating/layoutinspector/InspectorUiDeviceTest.kt`, 每台 3 项, 六台共 18 项通过. 相关 JVM 测试 78 项通过.
 
 ```powershell
-.\gradlew.bat :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.accessibility.inspector.*' --tests 'org.autojs.autojs.ui.floating.layoutinspector.*' --console=plain
+.\gradlew.bat :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.accessibility.inspector.*' --tests 'org.autojs.autojs.ui.floating.layoutinspector.*' --console=plain
 ```
 
 界面改动对应的 2026-10-02 构建通过, 用时 3 分 49 秒. APK 通过构建中的 16 KB 原生库对齐检查. 设备测试使用手动安装测试 APK 后的 `am instrument`, 没有执行会卸载宿主的 connectedAndroidTest 清理流程. 2026-10-03 使用同一宿主构建进行实际界面复核.

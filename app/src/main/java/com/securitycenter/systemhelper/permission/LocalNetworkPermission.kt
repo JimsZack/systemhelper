@@ -14,7 +14,7 @@ import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.runtime.api.Permissions
+import com.securitycenter.systemhelper.runtime.api.Permissions
 import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
 import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor

@@ -42,7 +42,7 @@ function javaClassName(e) {
 
 var P = Packages.org.autojs.autojs.storage.history;
 var OperationController = Packages.com.securitycenter.systemhelper.util.DialogUtils.OperationController;
-var Pref = Packages.org.autojs.autojs.core.pref.Pref;
+var Pref = Packages.com.securitycenter.systemhelper.core.pref.Pref;
 var R = Packages.org.autojs.autojs6.R;
 var JFile = java.io.File;
 var Arrays = java.util.Arrays;

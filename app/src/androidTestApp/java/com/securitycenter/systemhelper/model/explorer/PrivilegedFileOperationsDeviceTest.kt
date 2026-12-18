@@ -7,8 +7,8 @@ import android.system.OsConstants
 import android.util.Base64
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.shizuku.IUserService
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.core.shizuku.IUserService
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.json.JSONObject
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals

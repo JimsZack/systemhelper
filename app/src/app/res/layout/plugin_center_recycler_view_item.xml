@@ -27,7 +27,7 @@
     android:orientation="horizontal"
     android:padding="8dp">
 
-    <org.autojs.autojs.core.plugin.center.PluginIconView
+    <com.securitycenter.systemhelper.core.plugin.center.PluginIconView
         android:id="@+id/icon"
         android:layout_width="@dimen/plugin_center_item_side_length"
         android:layout_height="@dimen/plugin_center_item_side_length"
@@ -63,7 +63,7 @@
 
             <!-- The plugin icon, small, before the title of a cell that leaves out the large one (T112); it takes no taps. -->
             <!-- zh-CN: 省略大图标的单元格在标题前显示的小插件图标 (T112); 不接收点按. -->
-            <org.autojs.autojs.core.plugin.center.PluginIconView
+            <com.securitycenter.systemhelper.core.plugin.center.PluginIconView
                 android:id="@+id/title_icon"
                 android:layout_width="@dimen/plugin_center_title_icon_size"
                 android:layout_height="@dimen/plugin_center_title_icon_size"
@@ -194,7 +194,7 @@
                          text (T49). The pill is as high as the text line, so the lines keep one spacing; its touch area is 32dp high
                          (appendix A Q55). -->
                     <!-- zh-CN: 新版本与其末尾的 "更新" 按钮, 放不进完整文字之后时不显示 (T49). 胶囊与文字行同高, 各行间距一致; 可点范围 32dp 高 (附录 A Q55). -->
-                    <org.autojs.autojs.core.plugin.center.PluginCenterUpdateLine
+                    <com.securitycenter.systemhelper.core.plugin.center.PluginCenterUpdateLine
                         android:id="@+id/update_line"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -225,7 +225,7 @@
                             android:text="@string/text_update"
                             android:textColor="#03A5EF"
                             android:textSize="12sp" />
-                    </org.autojs.autojs.core.plugin.center.PluginCenterUpdateLine>
+                    </com.securitycenter.systemhelper.core.plugin.center.PluginCenterUpdateLine>
                 </LinearLayout>
 
                 <android.widget.TextView

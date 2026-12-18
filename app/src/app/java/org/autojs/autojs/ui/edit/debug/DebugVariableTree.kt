@@ -1,10 +1,10 @@
 package org.autojs.autojs.ui.edit.debug
 
-import org.autojs.autojs.core.debug.DebugEvaluation
-import org.autojs.autojs.core.debug.DebugScopeInfo
-import org.autojs.autojs.core.debug.DebugScopeKind
-import org.autojs.autojs.core.debug.DebugVariable
-import org.autojs.autojs.core.debug.VariablesFilter
+import com.securitycenter.systemhelper.core.debug.DebugEvaluation
+import com.securitycenter.systemhelper.core.debug.DebugScopeInfo
+import com.securitycenter.systemhelper.core.debug.DebugScopeKind
+import com.securitycenter.systemhelper.core.debug.DebugVariable
+import com.securitycenter.systemhelper.core.debug.VariablesFilter
 
 /**
  * A row of the variable tree of the debug panel (3-Probe Debugger ROADMAP P8.2): a scope, a variable, a watch expression, a

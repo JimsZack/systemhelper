@@ -16,8 +16,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.Single
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.pref.optArray
-import org.autojs.autojs.core.pref.optString
+import com.securitycenter.systemhelper.core.pref.optArray
+import com.securitycenter.systemhelper.core.pref.optString
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import com.securitycenter.systemhelper.model.explorer.Explorers
@@ -28,7 +28,7 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperationException
 import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperationJournal
 import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperations
-import org.autojs.autojs.runtime.api.Mime
+import com.securitycenter.systemhelper.runtime.api.Mime
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive

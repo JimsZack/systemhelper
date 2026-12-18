@@ -1,7 +1,7 @@
 package org.autojs.autojs.manager.deviceid
 
-import org.autojs.autojs.runtime.api.AbstractShell
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException
+import com.securitycenter.systemhelper.runtime.api.AbstractShell
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertThrows

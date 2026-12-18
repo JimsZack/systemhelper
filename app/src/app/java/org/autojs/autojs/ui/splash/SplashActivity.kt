@@ -4,7 +4,7 @@ import android.annotation.SuppressLint
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
-import org.autojs.autojs.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver
+import com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.floating.CircularMenuManager
 import org.autojs.autojs.ui.main.MainActivity

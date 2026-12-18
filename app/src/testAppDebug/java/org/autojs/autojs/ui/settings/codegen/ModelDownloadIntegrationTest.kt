@@ -1,11 +1,11 @@
 package org.autojs.autojs.ui.settings.codegen
 
-import org.autojs.autojs.core.accessibility.codegen.model.ModelPackageReader
-import org.autojs.autojs.core.accessibility.codegen.store.CurrentModelSelection
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogBuildTestMaterials
-import org.autojs.autojs.core.accessibility.codegen.store.ModelDownloader
-import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
-import org.autojs.autojs.core.accessibility.codegen.store.ModelStore
+import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageReader
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.CurrentModelSelection
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogBuildTestMaterials
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelDownloader
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelSource
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelStore
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue
 import org.junit.Rule

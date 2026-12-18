@@ -1,9 +1,9 @@
 package org.autojs.autojs.ui.settings.codegen
 
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogBuildTestMaterials
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfiguration
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogJson
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogRepository
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogBuildTestMaterials
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogConfiguration
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogJson
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogRepository
 import org.autojs.autojs.ui.edit.editor.ace.font.FontCatalogFetcher
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals

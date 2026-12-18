@@ -38,7 +38,7 @@
 - 宿主: 隔离克隆构建 (提交 de0f183cd 的代码), debug 6.8.1 (6641), x86. 插件: TypeScript Engine 0.7.1 release x86 (versionCode 127, `app/releases/0.7.1/`).
 - 设备: AVD_API_24 只读实例 (emulator-5622, `-read-only -no-snapshot -no-window`, 系统 WebView 为 com.android.chrome 69.0.3497.100, 英文), 用完即关.
 - 驱动: TypeScript Engine 仓库的 `tools/check-device-ts-scripts.py --expect-old-webview` (只读使用), 之后读 logcat 的 `GlobalConsole` 与 `ScriptEngineService` 行.
-- JVM: `TypeScriptCompilerUnavailableMessageTest` (4) 与 `org.autojs.autojs.core.plugin.typescript.*` 共 96 个用例, 0 失败 (1 个按设计跳过).
+- JVM: `TypeScriptCompilerUnavailableMessageTest` (4) 与 `com.securitycenter.systemhelper.core.plugin.typescript.*` 共 96 个用例, 0 失败 (1 个按设计跳过).
 
 | 情形 | 结论 | 控制台首行 (`GlobalConsole` 的 `/E:` 行) 与 toast |
 | --- | --- | --- |

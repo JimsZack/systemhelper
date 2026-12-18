@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

@@ -18,10 +18,10 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
 import com.afollestad.materialdialogs.DialogAction
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
-import org.autojs.autojs.core.plugin.center.PluginWakeManager
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginStateChangeRegistry
+import com.securitycenter.systemhelper.core.plugin.center.PluginWakeManager
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.drawer.DrawerMenuAdapter
 import org.autojs.autojs.ui.main.drawer.DrawerMenuDisposableItem

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.SettingCategory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

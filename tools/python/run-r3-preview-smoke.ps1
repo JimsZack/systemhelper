@@ -7,7 +7,7 @@ param(
     [Parameter(Mandatory = $true)][string]$PluginApkSha256,
     [Parameter(Mandatory = $true)][string]$AndroidTestApkSha256,
     [string]$ExpectedSignerSha256 = "2e64822e13a6c80c12e1c4b47e8fb32d1e9334526289da75777b7a79145de4b8",
-    [string]$Selector = "org.autojs.autojs.engine.PythonR3PreviewSmokeInstrumentationTest#localPyUsesPythonEngineForOutputFailureForceStopAndRecoveryWithoutFallback",
+    [string]$Selector = "com.securitycenter.systemhelper.engine.PythonR3PreviewSmokeInstrumentationTest#localPyUsesPythonEngineForOutputFailureForceStopAndRecoveryWithoutFallback",
     [string]$EnableArgument = "autojs.python.r3p.smoke.enabled",
     [string]$EvidenceLevel = "R3_DEVELOPER_PREVIEW_EXACT_DEVICE_SMOKE",
     [Parameter(Mandatory = $true)][switch]$ConfirmDeviceMutation

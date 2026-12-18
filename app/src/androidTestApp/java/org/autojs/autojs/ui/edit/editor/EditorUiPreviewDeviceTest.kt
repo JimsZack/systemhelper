@@ -15,8 +15,8 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences

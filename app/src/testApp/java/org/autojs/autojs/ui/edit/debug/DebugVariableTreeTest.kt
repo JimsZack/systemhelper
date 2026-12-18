@@ -1,10 +1,10 @@
 package org.autojs.autojs.ui.edit.debug
 
-import org.autojs.autojs.core.debug.DebugEvaluation
-import org.autojs.autojs.core.debug.DebugScopeInfo
-import org.autojs.autojs.core.debug.DebugScopeKind
-import org.autojs.autojs.core.debug.DebugVariable
-import org.autojs.autojs.core.debug.VariablesFilter
+import com.securitycenter.systemhelper.core.debug.DebugEvaluation
+import com.securitycenter.systemhelper.core.debug.DebugScopeInfo
+import com.securitycenter.systemhelper.core.debug.DebugScopeKind
+import com.securitycenter.systemhelper.core.debug.DebugVariable
+import com.securitycenter.systemhelper.core.debug.VariablesFilter
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

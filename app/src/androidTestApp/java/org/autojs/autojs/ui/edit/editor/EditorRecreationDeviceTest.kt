@@ -5,7 +5,7 @@ import android.os.SystemClock
 import android.util.Log
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.storage.file.StableDraftFileHelper
 import org.autojs.autojs.ui.ActivityRecreationSupport
 import org.autojs.autojs.ui.ActivityRecreationSupport.Path

@@ -1,9 +1,9 @@
 package org.autojs.autojs.ui.viewmodel
 
 import android.content.Context
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.set
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.set
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerSorter

@@ -18,9 +18,9 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
 import androidx.viewpager.widget.ViewPager
-import org.autojs.autojs.core.pref.PrefKey
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.PrefKey
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.widget.ColumnPolicy
 import org.autojs.autojs.ui.widget.DeviceTestDisplaySize

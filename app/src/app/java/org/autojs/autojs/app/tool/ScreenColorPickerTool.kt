@@ -6,8 +6,8 @@ import android.os.Handler
 import android.os.Looper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.screencolorpicker.ScreenColorPickerPluginHost
-import org.autojs.autojs.core.plugin.screencolorpicker.ScreenColorPickerPluginStateMonitor
+import com.securitycenter.systemhelper.core.plugin.screencolorpicker.ScreenColorPickerPluginHost
+import com.securitycenter.systemhelper.core.plugin.screencolorpicker.ScreenColorPickerPluginStateMonitor
 import org.autojs.autojs.ui.main.drawer.ShowableItemHelper
 import org.autojs.plugin.screencolorpicker.api.ScreenColorPickerStates
 import java.util.concurrent.CountDownLatch

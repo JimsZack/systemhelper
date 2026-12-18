@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.script;
 
-import static org.autojs.autojs.engine.RhinoJavaScriptEngine.JS_BEAUTIFY_PATH;
-import static org.autojs.autojs.engine.RhinoJavaScriptEngine.JS_BEAUTIFY_FILE;
+import static com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine.JS_BEAUTIFY_PATH;
+import static com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine.JS_BEAUTIFY_FILE;
 
 import android.content.Context;
 import android.view.View;
@@ -9,7 +9,7 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.engine.module.AssetAndUrlModuleSourceProvider;
+import com.securitycenter.systemhelper.engine.module.AssetAndUrlModuleSourceProvider;
 import com.securitycenter.systemhelper.pio.PFiles;
 import org.mozilla.javascript.CompilerEnvirons;
 import org.mozilla.javascript.EvaluatorException;

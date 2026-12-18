@@ -3,9 +3,9 @@ package org.autojs.autojs.ui.explorer
 import android.os.Environment
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.ExplorerKeys.PaneStartDirectory
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys.PaneStartDirectory
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.widget.MultiColumnGroup
 import org.autojs.autojs.ui.widget.MultiColumnMode
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils

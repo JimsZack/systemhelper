@@ -9,8 +9,8 @@ import org.autojs.autojs.app.tool.DebugAdapterInspector
 import org.autojs.autojs.app.tool.DebugAdapterOwner
 import org.autojs.autojs.app.tool.DebugAdapterUiPolicy
 import org.autojs.autojs.app.tool.DebugAdapterUiState
-import org.autojs.autojs.core.plugin.RemoteDebugEntry
-import org.autojs.autojs.core.pref.keys.ConnectionKeys
+import com.securitycenter.systemhelper.core.plugin.RemoteDebugEntry
+import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
 import java.util.IdentityHashMap
 import java.util.concurrent.Executors
 import org.autojs.plugin.debug.adapter.api.DebugAdapterContract as C

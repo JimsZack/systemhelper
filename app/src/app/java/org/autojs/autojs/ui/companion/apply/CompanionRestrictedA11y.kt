@@ -7,8 +7,8 @@ import android.content.Intent
 import android.os.Build
 import android.provider.Settings
 import androidx.annotation.RequiresApi
-import org.autojs.autojs.core.accessibility.control.RestrictedSettings
-import org.autojs.autojs.core.companion.CompanionApplyResult
+import com.securitycenter.systemhelper.core.accessibility.control.RestrictedSettings
+import com.securitycenter.systemhelper.core.companion.CompanionApplyResult
 
 /**
  * Plugins installed by an apply whose accessibility switch the system most likely holds behind "restricted settings"

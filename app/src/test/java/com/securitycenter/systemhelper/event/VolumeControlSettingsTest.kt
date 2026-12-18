@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.event
 
-import org.autojs.autojs.core.pref.keys.DomainKeysTestBase
-import org.autojs.autojs.core.pref.keys.RecordKeys
-import org.autojs.autojs.core.pref.keys.RunningKeys
+import com.securitycenter.systemhelper.core.pref.keys.DomainKeysTestBase
+import com.securitycenter.systemhelper.core.pref.keys.RecordKeys
+import com.securitycenter.systemhelper.core.pref.keys.RunningKeys
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

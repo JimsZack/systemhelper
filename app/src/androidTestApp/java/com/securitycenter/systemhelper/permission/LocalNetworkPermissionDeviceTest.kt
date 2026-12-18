@@ -11,14 +11,14 @@ import okhttp3.Request
 import okhttp3.Response
 import okhttp3.WebSocket
 import okhttp3.WebSocketListener
-import org.autojs.autojs.core.http.LocalNetworkDiagnostics
-import org.autojs.autojs.core.http.MutableOkHttp
+import com.securitycenter.systemhelper.core.http.LocalNetworkDiagnostics
+import com.securitycenter.systemhelper.core.http.MutableOkHttp
 import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import com.securitycenter.systemhelper.pluginclient.JsonSocketClient
-import org.autojs.autojs.engine.AndroidNodeBridgeCapabilityProvider
-import org.autojs.autojs.engine.NodeBridgeError
-import org.autojs.autojs.engine.NodeBridgeRequest
-import org.autojs.autojs.engine.NodeBridgeResponse
+import com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider
+import com.securitycenter.systemhelper.engine.NodeBridgeError
+import com.securitycenter.systemhelper.engine.NodeBridgeRequest
+import com.securitycenter.systemhelper.engine.NodeBridgeResponse
 import org.json.JSONArray
 import org.json.JSONObject
 import org.autojs.autojs.ui.settings.PreferencesActivity
@@ -56,7 +56,7 @@ class LocalNetworkPermissionDeviceTest {
     }
 
     @Test fun runtimePermissionNameUsesTheExistingApiAndSkipsLegacyTargets() {
-        val requests = org.autojs.autojs.core.permission.Permissions.getPermissionsNeedToRequest(context, arrayOf("access_local_network"))
+        val requests = com.securitycenter.systemhelper.core.permission.Permissions.getPermissionsNeedToRequest(context, arrayOf("access_local_network"))
         val expected = if (LocalNetworkPermission.isGranted(context)) emptyArray() else arrayOf(LocalNetworkPermission.PERMISSION)
         assertArrayEquals(expected, requests)
         assertArrayEquals(expected, Base.getPermissionsToRequest(context, arrayOf("access_local_network")))
@@ -242,7 +242,7 @@ class LocalNetworkPermissionDeviceTest {
             assertTrue(completed.await(8, TimeUnit.SECONDS))
             assertEquals(allowed, result.get().ok)
             if (!allowed) {
-                assertEquals(org.autojs.autojs.engine.NodeRuntimeErrorCodes.NETWORK_TIMEOUT, result.get().error?.code)
+                assertEquals(com.securitycenter.systemhelper.engine.NodeRuntimeErrorCodes.NETWORK_TIMEOUT, result.get().error?.code)
                 assertTrue("Missing permission hint: ${result.get()}", result.get().error?.message.orEmpty().contains("access_local_network"))
             }
             Log.i(TAG, "Node fetch allowed=$allowed; result=${result.get()}")

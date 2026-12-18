@@ -19,7 +19,7 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.apkbuilder.keystore.AESUtils
 import org.autojs.autojs.apkbuilder.keystore.KeyStore
 import org.autojs.autojs.apkbuilder.template.ApkBuilderKeyStoreClient
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.keystore.NewKeyStoreDialog.NewKeyStoreConfigs
 import org.autojs.autojs.ui.viewmodel.KeyStoreViewModel

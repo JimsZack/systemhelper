@@ -7,8 +7,8 @@ import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginCenterSettingsActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterSettingsActivity
 import org.autojs.autojs.theme.app.ColorLibrariesActivity
 import org.autojs.autojs.theme.app.ColorSelectActivity
 import org.autojs.autojs.ui.doc.DocumentationActivity

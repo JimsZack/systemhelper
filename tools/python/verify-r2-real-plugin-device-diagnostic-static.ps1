@@ -39,7 +39,7 @@ $requiredRunnerContracts = @(
     '''com.securitycenter.systemhelper''',
     '''com.securitycenter.systemhelper.test''',
     '''io.github.supermonster003.autojs6.plugin.python.runtime''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginDiagnosticTest''',
     '''realPluginMetadataActionNullBindAndCpythonPfdExecution''',
     '''autojs.python.r2.real.enabled''',
     '@(''-s'', $script:ExactSerial) + $AdbArguments',

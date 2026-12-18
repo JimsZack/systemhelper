@@ -7,7 +7,7 @@ import androidx.annotation.StringRes
 import androidx.core.net.toUri
 import com.securitycenter.systemhelper.annotation.LocaleNonRelated
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.pref.Language
+import com.securitycenter.systemhelper.core.pref.Language
 import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetector
 import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetection
 import com.securitycenter.systemhelper.util.NumberUtils.roundToString

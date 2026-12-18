@@ -96,8 +96,8 @@ var result = {};
 OPEN_JS = PREFIX + """
 var kind = '%KIND%', pkg = '%PKG%', title = '%TITLE%', source = '%SOURCE%', hard = %HARD%;
 var names = {
-    instruction: 'org.autojs.autojs.core.plugin.center.PluginInstructionActivity',
-    about: 'org.autojs.autojs.core.plugin.center.PluginAboutActivity',
+    instruction: 'com.securitycenter.systemhelper.core.plugin.center.PluginInstructionActivity',
+    about: 'com.securitycenter.systemhelper.core.plugin.center.PluginAboutActivity',
     history: 'org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity',
     'own-history': 'org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity',
 };
@@ -168,9 +168,9 @@ if (kind == 'code') {
     }
 }
 var markdown = String(field(act, 'markdownContent'));
-var blocks = org.autojs.autojs.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.extract(markdown);
+var blocks = com.securitycenter.systemhelper.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.extract(markdown);
 result.markdown = markdown;
-result.expectedCode = String(org.autojs.autojs.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.join(blocks));
+result.expectedCode = String(com.securitycenter.systemhelper.core.plugin.center.PluginInstructionCodeBlocks.INSTANCE.join(blocks));
 result.blocks = blocks.size();
 var got = clip();
 result.clipboard = got == marker ? null : got;
@@ -299,10 +299,10 @@ write(result);
 
 THIRD_PARTY_JS = PREFIX + """
 var on = %ON%;
-var key = org.autojs.autojs.core.pref.keys.PluginCenterKeys.PLUGIN_CENTER_SHOW_THIRD_PARTY_PLUGINS;
+var key = com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys.PLUGIN_CENTER_SHOW_THIRD_PARTY_PLUGINS;
 key.set(java.lang.Boolean.valueOf(on), true);
-var sources = org.autojs.autojs.core.plugin.center.PluginOnlineSettingsStore.INSTANCE.selectedSources();
-var repo = new org.autojs.autojs.core.plugin.center.PluginIndexRepository();
+var sources = com.securitycenter.systemhelper.core.plugin.center.PluginOnlineSettingsStore.INSTANCE.selectedSources();
+var repo = new com.securitycenter.systemhelper.core.plugin.center.PluginIndexRepository();
 var block = new Packages.kotlin.jvm.functions.Function2({ invoke: function (scope, cont) {
     return repo.fetchOnlineIndex(ctx, true, sources, null, cont);
 } });

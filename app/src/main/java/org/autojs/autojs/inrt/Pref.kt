@@ -2,8 +2,8 @@ package org.autojs.autojs.inrt
 
 import android.content.ComponentName
 import android.content.pm.PackageManager
-import org.autojs.autojs.core.pref.store.SettingsStore
-import org.autojs.autojs.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.SettingsStore
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.LaunchConfig
 import org.autojs.autojs.app.GlobalAppContext

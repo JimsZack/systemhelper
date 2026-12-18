@@ -12,10 +12,10 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorDialogBuilder
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.accessibility.inspector.InspectorNode
-import org.autojs.autojs.core.accessibility.inspector.SelectorExport
-import org.autojs.autojs.core.automator.diagnostics.SelectorExplainer
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorNode
+import com.securitycenter.systemhelper.core.accessibility.inspector.SelectorExport
+import com.securitycenter.systemhelper.core.automator.diagnostics.SelectorExplainer
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyView
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme

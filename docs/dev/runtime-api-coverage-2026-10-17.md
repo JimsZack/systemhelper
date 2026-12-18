@@ -58,10 +58,10 @@ The device checks exercise current compiled code and actual Binder/providers. Th
 python tools/api-coverage/check.py
 python -m unittest discover -s tools/api-coverage -p 'test_*.py'
 node tools/api-coverage/check-runtime-bridges.mjs
-.\gradlew.bat --offline :app:testAppDebugUnitTest --tests org.autojs.autojs.runtime.api.ScreenMetricsCacheTest --tests org.autojs.autojs.runtime.api.augment.global.CoordinateScaleTest
+.\gradlew.bat --offline :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.runtime.api.ScreenMetricsCacheTest --tests com.securitycenter.systemhelper.runtime.api.augment.global.CoordinateScaleTest
 ```
 
-The Android classes are `RuntimeCoordinateBridgeTest`, `BunOutputCallbackDeviceTest` and `RuntimeApiBridgeDeviceTest` in `org.autojs.autojs.engine`. The last class requires the current Node, Bun, Pinyin and Pinyin4j plugins. It restores Bun grants and screen rotation settings and stops only its owned UI fixture.
+The Android classes are `RuntimeCoordinateBridgeTest`, `BunOutputCallbackDeviceTest` and `RuntimeApiBridgeDeviceTest` in `com.securitycenter.systemhelper.engine`. The last class requires the current Node, Bun, Pinyin and Pinyin4j plugins. It restores Bun grants and screen rotation settings and stops only its owned UI fixture.
 
 Detailed local build logs, APK identities and device JSON/screenshots are retained under ignored `.bak/runtime-api-20261017/`. Generated README/changelog files match their sources. The host's repository-wide translation-count check still reports pre-existing differences: before this work, the nine non-Simplified-Chinese files already lacked 12 feature, 8 fix and 6 improvement entries relative to the Simplified Chinese draft. This delivery adds the same six entries to all ten languages and leaves the unrelated draft/order changes untouched.
 

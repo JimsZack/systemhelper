@@ -526,457 +526,457 @@
       "referenced": 117712,
       "bytes": 12396349
      },
-     "org.autojs.autojs.core": {
+     "com.securitycenter.systemhelper.core": {
       "defined": 47112,
       "referenced": 48287,
       "bytes": 4932982
      },
-     "org.autojs.autojs.core.plugin": {
+     "com.securitycenter.systemhelper.core.plugin": {
       "defined": 25257,
       "referenced": 25645,
       "bytes": 2857776
      },
-     "org.autojs.autojs.core.plugin.center": {
+     "com.securitycenter.systemhelper.core.plugin.center": {
       "defined": 7808,
       "referenced": 7996,
       "bytes": 902837
      },
-     "org.autojs.autojs.core.plugin.center.download": {
+     "com.securitycenter.systemhelper.core.plugin.center.download": {
       "defined": 1123,
       "referenced": 1129,
       "bytes": 106262
      },
-     "org.autojs.autojs.core.plugin.center.wizard": {
+     "com.securitycenter.systemhelper.core.plugin.center.wizard": {
       "defined": 331,
       "referenced": 335,
       "bytes": 37191
      },
-     "org.autojs.autojs.core.plugin.center.batch": {
+     "com.securitycenter.systemhelper.core.plugin.center.batch": {
       "defined": 303,
       "referenced": 304,
       "bytes": 49144
      },
-     "org.autojs.autojs.core.plugin.ai": {
+     "com.securitycenter.systemhelper.core.plugin.ai": {
       "defined": 2830,
       "referenced": 2881,
       "bytes": 279762
      },
-     "org.autojs.autojs.core.plugin.speech": {
+     "com.securitycenter.systemhelper.core.plugin.speech": {
       "defined": 1034,
       "referenced": 1043,
       "bytes": 111488
      },
-     "org.autojs.autojs.core.plugin.alarm": {
+     "com.securitycenter.systemhelper.core.plugin.alarm": {
       "defined": 930,
       "referenced": 935,
       "bytes": 99824
      },
-     "org.autojs.autojs.core.plugin.installer": {
+     "com.securitycenter.systemhelper.core.plugin.installer": {
       "defined": 823,
       "referenced": 826,
       "bytes": 94101
      },
-     "org.autojs.autojs.core.plugin.agent": {
+     "com.securitycenter.systemhelper.core.plugin.agent": {
       "defined": 810,
       "referenced": 817,
       "bytes": 106290
      },
-     "org.autojs.autojs.core.plugin.xlsx": {
+     "com.securitycenter.systemhelper.core.plugin.xlsx": {
       "defined": 760,
       "referenced": 796,
       "bytes": 83037
      },
-     "org.autojs.autojs.core.plugin.camera": {
+     "com.securitycenter.systemhelper.core.plugin.camera": {
       "defined": 766,
       "referenced": 768,
       "bytes": 84720
      },
-     "org.autojs.autojs.core.plugin.batchrename": {
+     "com.securitycenter.systemhelper.core.plugin.batchrename": {
       "defined": 703,
       "referenced": 707,
       "bytes": 87487
      },
-     "org.autojs.autojs.core.plugin.mediastudio": {
+     "com.securitycenter.systemhelper.core.plugin.mediastudio": {
       "defined": 688,
       "referenced": 693,
       "bytes": 96623
      },
-     "org.autojs.autojs.core.plugin.mail": {
+     "com.securitycenter.systemhelper.core.plugin.mail": {
       "defined": 639,
       "referenced": 642,
       "bytes": 67359
      },
-     "org.autojs.autojs.core.plugin.compose": {
+     "com.securitycenter.systemhelper.core.plugin.compose": {
       "defined": 575,
       "referenced": 589,
       "bytes": 61552
      },
-     "org.autojs.autojs.core.plugin.pdf": {
+     "com.securitycenter.systemhelper.core.plugin.pdf": {
       "defined": 566,
       "referenced": 569,
       "bytes": 67310
      },
-     "org.autojs.autojs.core.plugin.terminal": {
+     "com.securitycenter.systemhelper.core.plugin.terminal": {
       "defined": 524,
       "referenced": 530,
       "bytes": 51587
      },
-     "org.autojs.autojs.core.plugin.gallery": {
+     "com.securitycenter.systemhelper.core.plugin.gallery": {
       "defined": 468,
       "referenced": 469,
       "bytes": 49153
      },
-     "org.autojs.autojs.core.plugin.epub": {
+     "com.securitycenter.systemhelper.core.plugin.epub": {
       "defined": 412,
       "referenced": 413,
       "bytes": 43337
      },
-     "org.autojs.autojs.core.plugin.tool": {
+     "com.securitycenter.systemhelper.core.plugin.tool": {
       "defined": 368,
       "referenced": 372,
       "bytes": 48672
      },
-     "org.autojs.autojs.core.plugin.yolo": {
+     "com.securitycenter.systemhelper.core.plugin.yolo": {
       "defined": 365,
       "referenced": 365,
       "bytes": 38864
      },
-     "org.autojs.autojs.core.plugin.mcp": {
+     "com.securitycenter.systemhelper.core.plugin.mcp": {
       "defined": 360,
       "referenced": 362,
       "bytes": 36923
      },
-     "org.autojs.autojs.core.plugin.docs": {
+     "com.securitycenter.systemhelper.core.plugin.docs": {
       "defined": 332,
       "referenced": 341,
       "bytes": 36526
      },
-     "org.autojs.autojs.core.plugin.javapackage": {
+     "com.securitycenter.systemhelper.core.plugin.javapackage": {
       "defined": 299,
       "referenced": 301,
       "bytes": 34454
      },
-     "org.autojs.autojs.core.plugin.ocr": {
+     "com.securitycenter.systemhelper.core.plugin.ocr": {
       "defined": 276,
       "referenced": 276,
       "bytes": 39525
      },
-     "org.autojs.autojs.core.ui": {
+     "com.securitycenter.systemhelper.core.ui": {
       "defined": 5938,
       "referenced": 6285,
       "bytes": 556297
      },
-     "org.autojs.autojs.core.ui.attribute": {
+     "com.securitycenter.systemhelper.core.ui.attribute": {
       "defined": 2893,
       "referenced": 3027,
       "bytes": 245802
      },
-     "org.autojs.autojs.core.ui.inflater": {
+     "com.securitycenter.systemhelper.core.ui.inflater": {
       "defined": 1632,
       "referenced": 1655,
       "bytes": 189003
      },
-     "org.autojs.autojs.core.ui.inflater.inflaters": {
+     "com.securitycenter.systemhelper.core.ui.inflater.inflaters": {
       "defined": 584,
       "referenced": 590,
       "bytes": 51432
      },
-     "org.autojs.autojs.core.ui.widget": {
+     "com.securitycenter.systemhelper.core.ui.widget": {
       "defined": 439,
       "referenced": 578,
       "bytes": 36430
      },
-     "org.autojs.autojs.core.ui.preview": {
+     "com.securitycenter.systemhelper.core.ui.preview": {
       "defined": 357,
       "referenced": 383,
       "bytes": 40305
      },
-     "org.autojs.autojs.core.automator": {
+     "com.securitycenter.systemhelper.core.automator": {
       "defined": 4644,
       "referenced": 4736,
       "bytes": 423960
      },
-     "org.autojs.autojs.core.automator.filter": {
+     "com.securitycenter.systemhelper.core.automator.filter": {
       "defined": 664,
       "referenced": 679,
       "bytes": 61220
      },
-     "org.autojs.autojs.core.automator.toolkit": {
+     "com.securitycenter.systemhelper.core.automator.toolkit": {
       "defined": 654,
       "referenced": 662,
       "bytes": 58208
      },
-     "org.autojs.autojs.core.automator.flow": {
+     "com.securitycenter.systemhelper.core.automator.flow": {
       "defined": 604,
       "referenced": 616,
       "bytes": 57791
      },
-     "org.autojs.autojs.core.automator.selector": {
+     "com.securitycenter.systemhelper.core.automator.selector": {
       "defined": 607,
       "referenced": 610,
       "bytes": 52875
      },
-     "org.autojs.autojs.core.automator.diagnostics": {
+     "com.securitycenter.systemhelper.core.automator.diagnostics": {
       "defined": 451,
       "referenced": 464,
       "bytes": 52092
      },
-     "org.autojs.autojs.core.automator.pick": {
+     "com.securitycenter.systemhelper.core.automator.pick": {
       "defined": 440,
       "referenced": 444,
       "bytes": 46445
      },
-     "org.autojs.autojs.core.accessibility": {
+     "com.securitycenter.systemhelper.core.accessibility": {
       "defined": 2669,
       "referenced": 2721,
       "bytes": 236385
      },
-     "org.autojs.autojs.core.accessibility.inspector": {
+     "com.securitycenter.systemhelper.core.accessibility.inspector": {
       "defined": 528,
       "referenced": 544,
       "bytes": 52909
      },
-     "org.autojs.autojs.core.pref": {
+     "com.securitycenter.systemhelper.core.pref": {
       "defined": 2170,
       "referenced": 2229,
       "bytes": 220716
      },
-     "org.autojs.autojs.core.pref.archive": {
+     "com.securitycenter.systemhelper.core.pref.archive": {
       "defined": 467,
       "referenced": 469,
       "bytes": 50724
      },
-     "org.autojs.autojs.core.pref.keys": {
+     "com.securitycenter.systemhelper.core.pref.keys": {
       "defined": 374,
       "referenced": 374,
       "bytes": 53190
      },
-     "org.autojs.autojs.core.debug": {
+     "com.securitycenter.systemhelper.core.debug": {
       "defined": 1954,
       "referenced": 1985,
       "bytes": 191457
      },
-     "org.autojs.autojs.core.console": {
+     "com.securitycenter.systemhelper.core.console": {
       "defined": 1222,
       "referenced": 1290,
       "bytes": 104514
      },
-     "org.autojs.autojs.core.image": {
+     "com.securitycenter.systemhelper.core.image": {
       "defined": 945,
       "referenced": 984,
       "bytes": 124153
      },
-     "org.autojs.autojs.core.image.capture": {
+     "com.securitycenter.systemhelper.core.image.capture": {
       "defined": 647,
       "referenced": 654,
       "bytes": 56984
      },
-     "org.autojs.autojs.core.record": {
+     "com.securitycenter.systemhelper.core.record": {
       "defined": 690,
       "referenced": 705,
       "bytes": 69596
      },
-     "org.autojs.autojs.runtime": {
+     "com.securitycenter.systemhelper.runtime": {
       "defined": 37447,
       "referenced": 37625,
       "bytes": 3843731
      },
-     "org.autojs.autojs.runtime.api": {
+     "com.securitycenter.systemhelper.runtime.api": {
       "defined": 36600,
       "referenced": 36755,
       "bytes": 3767264
      },
-     "org.autojs.autojs.runtime.api.modules": {
+     "com.securitycenter.systemhelper.runtime.api.modules": {
       "defined": 29276,
       "referenced": 29368,
       "bytes": 2867174
      },
-     "org.autojs.autojs.runtime.api.modules.generated": {
+     "com.securitycenter.systemhelper.runtime.api.modules.generated": {
       "defined": 3398,
       "referenced": 3398,
       "bytes": 356960
      },
-     "org.autojs.autojs.runtime.api.modules.compose": {
+     "com.securitycenter.systemhelper.runtime.api.modules.compose": {
       "defined": 1430,
       "referenced": 1445,
       "bytes": 157450
      },
-     "org.autojs.autojs.runtime.api.modules.speech": {
+     "com.securitycenter.systemhelper.runtime.api.modules.speech": {
       "defined": 1299,
       "referenced": 1301,
       "bytes": 110775
      },
-     "org.autojs.autojs.runtime.api.modules.images": {
+     "com.securitycenter.systemhelper.runtime.api.modules.images": {
       "defined": 1281,
       "referenced": 1281,
       "bytes": 137652
      },
-     "org.autojs.autojs.runtime.api.modules.alarms": {
+     "com.securitycenter.systemhelper.runtime.api.modules.alarms": {
       "defined": 1186,
       "referenced": 1186,
       "bytes": 124890
      },
-     "org.autojs.autojs.runtime.api.modules.util": {
+     "com.securitycenter.systemhelper.runtime.api.modules.util": {
       "defined": 954,
       "referenced": 957,
       "bytes": 98201
      },
-     "org.autojs.autojs.runtime.api.modules.pdf": {
+     "com.securitycenter.systemhelper.runtime.api.modules.pdf": {
       "defined": 940,
       "referenced": 943,
       "bytes": 73357
      },
-     "org.autojs.autojs.runtime.api.modules.colors": {
+     "com.securitycenter.systemhelper.runtime.api.modules.colors": {
       "defined": 928,
       "referenced": 929,
       "bytes": 92555
      },
-     "org.autojs.autojs.runtime.api.modules.mediastudio": {
+     "com.securitycenter.systemhelper.runtime.api.modules.mediastudio": {
       "defined": 910,
       "referenced": 910,
       "bytes": 78879
      },
-     "org.autojs.autojs.runtime.api.modules.mail": {
+     "com.securitycenter.systemhelper.runtime.api.modules.mail": {
       "defined": 863,
       "referenced": 866,
       "bytes": 76584
      },
-     "org.autojs.autojs.runtime.api.modules.flow": {
+     "com.securitycenter.systemhelper.runtime.api.modules.flow": {
       "defined": 859,
       "referenced": 866,
       "bytes": 93317
      },
-     "org.autojs.autojs.runtime.api.modules.global": {
+     "com.securitycenter.systemhelper.runtime.api.modules.global": {
       "defined": 833,
       "referenced": 835,
       "bytes": 71971
      },
-     "org.autojs.autojs.runtime.api.modules.automator": {
+     "com.securitycenter.systemhelper.runtime.api.modules.automator": {
       "defined": 828,
       "referenced": 829,
       "bytes": 82424
      },
-     "org.autojs.autojs.runtime.api.modules.epub": {
+     "com.securitycenter.systemhelper.runtime.api.modules.epub": {
       "defined": 772,
       "referenced": 775,
       "bytes": 63128
      },
-     "org.autojs.autojs.runtime.api.modules.camera": {
+     "com.securitycenter.systemhelper.runtime.api.modules.camera": {
       "defined": 717,
       "referenced": 722,
       "bytes": 74562
      },
-     "org.autojs.autojs.runtime.api.modules.jsox": {
+     "com.securitycenter.systemhelper.runtime.api.modules.jsox": {
       "defined": 684,
       "referenced": 684,
       "bytes": 70160
      },
-     "org.autojs.autojs.runtime.api.modules.terminal": {
+     "com.securitycenter.systemhelper.runtime.api.modules.terminal": {
       "defined": 638,
       "referenced": 640,
       "bytes": 53939
      },
-     "org.autojs.autojs.runtime.api.modules.ui": {
+     "com.securitycenter.systemhelper.runtime.api.modules.ui": {
       "defined": 575,
       "referenced": 577,
       "bytes": 55719
      },
-     "org.autojs.autojs.runtime.api.modules.http": {
+     "com.securitycenter.systemhelper.runtime.api.modules.http": {
       "defined": 494,
       "referenced": 496,
       "bytes": 46290
      },
-     "org.autojs.autojs.runtime.api.modules.xlsx": {
+     "com.securitycenter.systemhelper.runtime.api.modules.xlsx": {
       "defined": 451,
       "referenced": 457,
       "bytes": 40588
      },
-     "org.autojs.autojs.runtime.api.modules.ocr": {
+     "com.securitycenter.systemhelper.runtime.api.modules.ocr": {
       "defined": 451,
       "referenced": 452,
       "bytes": 43446
      },
-     "org.autojs.autojs.runtime.api.modules.toolkit": {
+     "com.securitycenter.systemhelper.runtime.api.modules.toolkit": {
       "defined": 451,
       "referenced": 451,
       "bytes": 51658
      },
-     "org.autojs.autojs.runtime.api.modules.shell": {
+     "com.securitycenter.systemhelper.runtime.api.modules.shell": {
       "defined": 445,
       "referenced": 447,
       "bytes": 40139
      },
-     "org.autojs.autojs.runtime.api.modules.ai": {
+     "com.securitycenter.systemhelper.runtime.api.modules.ai": {
       "defined": 432,
       "referenced": 438,
       "bytes": 41341
      },
-     "org.autojs.autojs.runtime.api.modules.installer": {
+     "com.securitycenter.systemhelper.runtime.api.modules.installer": {
       "defined": 415,
       "referenced": 418,
       "bytes": 41640
      },
-     "org.autojs.autojs.runtime.api.modules.files": {
+     "com.securitycenter.systemhelper.runtime.api.modules.files": {
       "defined": 398,
       "referenced": 398,
       "bytes": 34143
      },
-     "org.autojs.autojs.runtime.api.modules.app": {
+     "com.securitycenter.systemhelper.runtime.api.modules.app": {
       "defined": 395,
       "referenced": 396,
       "bytes": 39404
      },
-     "org.autojs.autojs.runtime.api.modules.console": {
+     "com.securitycenter.systemhelper.runtime.api.modules.console": {
       "defined": 389,
       "referenced": 389,
       "bytes": 33684
      },
-     "org.autojs.autojs.runtime.api.modules.gallery": {
+     "com.securitycenter.systemhelper.runtime.api.modules.gallery": {
       "defined": 385,
       "referenced": 386,
       "bytes": 34162
      },
-     "org.autojs.autojs.runtime.api.modules.bootstrap": {
+     "com.securitycenter.systemhelper.runtime.api.modules.bootstrap": {
       "defined": 316,
       "referenced": 321,
       "bytes": 34250
      },
-     "org.autojs.autojs.runtime.api.modules.dialogs": {
+     "com.securitycenter.systemhelper.runtime.api.modules.dialogs": {
       "defined": 295,
       "referenced": 295,
       "bytes": 37169
      },
-     "org.autojs.autojs.runtime.api.xlsx": {
+     "com.securitycenter.systemhelper.runtime.api.xlsx": {
       "defined": 1435,
       "referenced": 1450,
       "bytes": 194635
      },
-     "org.autojs.autojs.runtime.api.tts": {
+     "com.securitycenter.systemhelper.runtime.api.tts": {
       "defined": 1224,
       "referenced": 1240,
       "bytes": 124231
      },
-     "org.autojs.autojs.runtime.api.pdf": {
+     "com.securitycenter.systemhelper.runtime.api.pdf": {
       "defined": 854,
       "referenced": 856,
       "bytes": 125170
      },
-     "org.autojs.autojs.runtime.api.ai": {
+     "com.securitycenter.systemhelper.runtime.api.ai": {
       "defined": 420,
       "referenced": 423,
       "bytes": 50078
      },
-     "org.autojs.autojs.runtime.api.installer": {
+     "com.securitycenter.systemhelper.runtime.api.installer": {
       "defined": 322,
       "referenced": 324,
       "bytes": 40732
      },
-     "org.autojs.autojs.runtime.api.terminal": {
+     "com.securitycenter.systemhelper.runtime.api.terminal": {
       "defined": 316,
       "referenced": 317,
       "bytes": 41519
      },
-     "org.autojs.autojs.engine": {
+     "com.securitycenter.systemhelper.engine": {
       "defined": 11851,
       "referenced": 12053,
       "bytes": 1660509

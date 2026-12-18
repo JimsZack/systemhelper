@@ -43,7 +43,7 @@ $requiredRunnerContracts = @(
     '''com.securitycenter.systemhelper''',
     '''com.securitycenter.systemhelper.test''',
     '''io.github.supermonster003.autojs6.plugin.python.runtime''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginCancelRebindDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginCancelRebindDiagnosticTest''',
     '''cancelAfterStartedKillsOldBinderThenExactRebindRunsFiniteRequestOnce''',
     '''autojs.python.r2.cancelRebind.enabled''',
     '@(''-s'', $script:ExactSerial) + $AdbArguments',

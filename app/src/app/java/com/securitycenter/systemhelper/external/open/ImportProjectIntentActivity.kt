@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.external.open
 import android.content.ContentResolver
 import android.os.Bundle
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.Explorers

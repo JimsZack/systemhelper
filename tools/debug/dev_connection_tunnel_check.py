@@ -94,7 +94,7 @@ if (mode === 'status') {
     svc.setServerSocketNormallyClosed(mode.substring(12) === 'true');
     console.log(marker + ' server stopped listening=' + svc.isServerSocketConnected());
 } else if (mode === 'plugin-enable' || mode.indexOf('plugin-restore:') === 0) {
-    let store = org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE;
+    let store = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;
     let prefs = context.getSharedPreferences('plugin_center_enable_state', 0);
     let key = 'key_$_enabled_plugin_$_' + plugin;
     if (mode === 'plugin-enable') {

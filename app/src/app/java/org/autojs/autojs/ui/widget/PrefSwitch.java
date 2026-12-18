@@ -5,8 +5,8 @@ import android.content.SharedPreferences;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
 
-import org.autojs.autojs.core.ui.widget.JsSwitch;
-import org.autojs.autojs.core.pref.Pref;
+import com.securitycenter.systemhelper.core.ui.widget.JsSwitch;
+import com.securitycenter.systemhelper.core.pref.Pref;
 import org.autojs.autojs.theme.ThemeColor;
 import org.autojs.autojs.theme.ThemeColorHelper;
 import org.autojs.autojs.theme.ThemeColorManager;

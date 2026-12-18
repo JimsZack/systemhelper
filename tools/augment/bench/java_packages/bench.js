@@ -108,7 +108,7 @@ perOp('miss-catalog-name', 500, function (n) {
 
 // The guidance read at the end of a failed script (pilot hosts only).
 (function () {
-    var Messages = org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageMessages;
+    var Messages = com.securitycenter.systemhelper.core.plugin.javapackage.PluginJavaPackageMessages;
     if (typeof Messages.forError !== 'function') return;
     var plain = new java.lang.RuntimeException('TypeError: Cannot read property "x" from undefined');
     var marked = new java.lang.RuntimeException('TypeError: Cannot call property toHanyuPinyinStringArray in object [JavaPackage net.sourceforge.pinyin4j.PinyinHelper]. It is not a function, it is "object".');

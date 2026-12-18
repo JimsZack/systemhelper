@@ -5,9 +5,9 @@ import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.pdf.PdfErrorMapper
-import org.autojs.autojs.core.plugin.pdf.PdfOcr
-import org.autojs.autojs.runtime.api.pdf.PdfSearchableOptions
+import com.securitycenter.systemhelper.core.plugin.pdf.PdfErrorMapper
+import com.securitycenter.systemhelper.core.plugin.pdf.PdfOcr
+import com.securitycenter.systemhelper.runtime.api.pdf.PdfSearchableOptions
 import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.Entry
 import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.Failure
 import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.Inspector

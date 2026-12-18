@@ -6,9 +6,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.Observable
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.PrefKey
-import org.autojs.autojs.core.pref.keys.DialogStateKeys
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.PrefKey
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.util.ViewUtils

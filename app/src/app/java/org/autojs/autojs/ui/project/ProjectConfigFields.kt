@@ -9,7 +9,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.DrawableCompat
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
-import org.autojs.autojs.core.pref.Language
+import com.securitycenter.systemhelper.core.pref.Language
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.project.ScriptConfig

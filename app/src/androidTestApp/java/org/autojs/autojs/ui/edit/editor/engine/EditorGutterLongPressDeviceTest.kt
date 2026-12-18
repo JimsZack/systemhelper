@@ -14,10 +14,10 @@ import android.widget.TextView
 import androidx.core.view.GravityCompat
 import androidx.drawerlayout.widget.DrawerLayout
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.debug.DebugSourceNames
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.editor.AceEditorPluginStateMonitor
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.debug.DebugSourceNames
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginStateMonitor
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.edit.debug.EditorBreakpointDialogs

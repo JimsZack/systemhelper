@@ -20,10 +20,10 @@ import android.widget.AdapterView
 import android.widget.TextView
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.core.shizuku.IUserService
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.shizuku.IUserService
 import com.securitycenter.systemhelper.model.explorer.Explorer
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider
@@ -33,7 +33,7 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager.Ba
 import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager.RetentionPolicy
 import com.securitycenter.systemhelper.model.explorer.PrivilegedEditSessions
 import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperationException
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences

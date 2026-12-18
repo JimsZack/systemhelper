@@ -2,12 +2,12 @@ package org.autojs.autojs.ui.edit.editor.engine
 
 import android.content.Context
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.plugin.editor.AceEditorPluginStateMonitor
-import org.autojs.autojs.core.pref.StateKey
-import org.autojs.autojs.core.pref.keys.EditorKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.set
+import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginStateMonitor
+import com.securitycenter.systemhelper.core.pref.StateKey
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.set
 
 object EditorEnginePreferences {
 

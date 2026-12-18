@@ -42,7 +42,7 @@
         System: () => java.lang.System,
         Thread: () => java.lang.Thread,
         EncryptedScriptFileHeader: () => Packages.com.securitycenter.systemhelper.script.EncryptedScriptFileHeader,
-        ScriptEncryption: () => Packages.org.autojs.autojs.engine.encryption.ScriptEncryption,
+        ScriptEncryption: () => Packages.com.securitycenter.systemhelper.engine.encryption.ScriptEncryption,
         StandardCharsets: () => java.nio.charset.StandardCharsets,
     });
 

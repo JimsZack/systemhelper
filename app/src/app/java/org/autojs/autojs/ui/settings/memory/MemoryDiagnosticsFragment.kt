@@ -18,10 +18,10 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.runtime.memory.MemoryDiagnostics
-import org.autojs.autojs.runtime.memory.MemorySnapshot
-import org.autojs.autojs.runtime.memory.RetainedBridgeSession
-import org.autojs.autojs.runtime.memory.RetainedRuntime
+import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics
+import com.securitycenter.systemhelper.runtime.memory.MemorySnapshot
+import com.securitycenter.systemhelper.runtime.memory.RetainedBridgeSession
+import com.securitycenter.systemhelper.runtime.memory.RetainedRuntime
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.theme.preference.ThemeColorPreferenceCategory
 import org.autojs.autojs.ui.error.ProcessExitHistoryActivity

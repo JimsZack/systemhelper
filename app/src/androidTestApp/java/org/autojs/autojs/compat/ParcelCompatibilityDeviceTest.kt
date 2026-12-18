@@ -12,7 +12,7 @@ import android.os.Process
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.center.InstalledPluginRepository
+import com.securitycenter.systemhelper.core.plugin.center.InstalledPluginRepository
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.external.shortcut.ScriptShortcutIntentFactory

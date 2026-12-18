@@ -30,7 +30,7 @@ try {
         page = runtime.app.getCurrentActivity();
         return page && String(page.getClass().getName()) === activityName;
     });
-    let accessibility = org.autojs.autojs.core.accessibility;
+    let accessibility = com.securitycenter.systemhelper.core.accessibility;
     waitUntil("Accessibility bound", function () { return accessibility.AccessibilityService.Companion.getInstance() !== null; });
     sleep(400);
     let cg = accessibility.codegen;

@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.script
 
-import org.autojs.autojs.core.plugin.python.PythonExecutionArguments
-import org.autojs.autojs.engine.NodeProjectRunner
+import com.securitycenter.systemhelper.core.plugin.python.PythonExecutionArguments
+import com.securitycenter.systemhelper.engine.NodeProjectRunner
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils

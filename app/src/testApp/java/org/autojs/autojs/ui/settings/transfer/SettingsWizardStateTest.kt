@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.SettingCategory
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Kind
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step

@@ -1,14 +1,14 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.companion.CompanionPackException
-import org.autojs.autojs.core.companion.CompanionPackManifest
-import org.autojs.autojs.core.companion.CompanionPackManifest.Warning
-import org.autojs.autojs.core.companion.CompanionPackManifestTest.Companion.repoFile
-import org.autojs.autojs.core.companion.CompanionPackReader
-import org.autojs.autojs.core.companion.CompanionPackTestKit
-import org.autojs.autojs.core.companion.CompanionPackTestKit.HOST
-import org.autojs.autojs.core.companion.CompanionPackTestKit.tempDir
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.companion.CompanionPackException
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifest
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifest.Warning
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifestTest.Companion.repoFile
+import com.securitycenter.systemhelper.core.companion.CompanionPackReader
+import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit
+import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.HOST
+import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.tempDir
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

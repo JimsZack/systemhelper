@@ -6,7 +6,7 @@ import android.text.InputType
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import org.autojs.autojs.storage.history.HistoryRepository
 import org.autojs.autojs.storage.history.HistoryRetentionPolicy
 import org.autojs.autojs.storage.history.HistoryUriUtils

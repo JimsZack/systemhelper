@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.companion.CompanionPackException
-import org.autojs.autojs.core.companion.CompanionPackException.Reason
+import com.securitycenter.systemhelper.core.companion.CompanionPackException
+import com.securitycenter.systemhelper.core.companion.CompanionPackException.Reason
 
 /**
  * Why a companion pack could not be opened, as the failure page tells it (docs/companion/ROADMAP.md P3.1): one

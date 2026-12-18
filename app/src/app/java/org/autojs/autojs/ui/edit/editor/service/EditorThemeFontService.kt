@@ -10,7 +10,7 @@ import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import io.reactivex.Observable
-import org.autojs.autojs.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.edit.completion.CodeCompletionBar
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager

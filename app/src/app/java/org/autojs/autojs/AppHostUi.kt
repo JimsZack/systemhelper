@@ -6,10 +6,10 @@ import android.content.Intent
 import android.content.res.Configuration
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.CoroutineScope
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.plugin.center.PluginSettingsActivity
-import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardDialog
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.center.PluginSettingsActivity
+import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardDialog
 import org.autojs.autojs.ui.doc.DocumentationActivity
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.floating.CircularMenuManager

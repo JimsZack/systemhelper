@@ -52,9 +52,9 @@ Commands used (both build auto-increment properties are disabled):
 
 ```text
 :app:testAppDebugUnitTest
-  --tests org.autojs.autojs.core.plugin.compose.*
-  --tests org.autojs.autojs.runtime.api.augment.compose.*
-  --tests org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntimeTest
+  --tests com.securitycenter.systemhelper.core.plugin.compose.*
+  --tests com.securitycenter.systemhelper.runtime.api.augment.compose.*
+  --tests com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntimeTest
   --tests org.autojs.autojs.*ComposeUiSharedClasspathTest
 :plugin-api:compose-ui-api:testDebugUnitTest
 :app:assembleAppDebug :app:assembleAppDebugAndroidTest

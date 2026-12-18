@@ -10,7 +10,7 @@
 
 - 宿主: 隔离克隆构建 (共享 master 44fe4d565 加上表两笔), debug 6.8.1 (6641, 克隆内临时改版本号, 未提交), arm64-v8a, md5 15598447; 宿主测试包 md5 9e913398.
 - 驱动: `tools/debug/editor_debug_panel_check.py <序列号> --tests e4[,panel,ui] [--shots <前缀> --out <目录>]`. 本次新增 `EditorE4FixesDeviceTest` (类键 `e4`, 7 项, Ace 的 3 项在未装 Ace Editor 插件时跳过), `--case` 可写 `e4#<方法名>`.
-- JVM: `EditorBreakpointLineTrackerTest` (9: 插入一行后其后的行下移, 空行与行首回车, 拆分与合并跟随语句开头, 整行删除带走断点, 行内编辑与相距很远的两处编辑, 存储移动断点时保留属性, 往返移动与不保存离开时回退, 无源文档移动行号栏标记, 调试运行的行对应随编辑更新), 以及 `org.autojs.autojs.ui.edit.*`, `org.autojs.autojs.core.debug.*`, `org.autojs.autojs.core.pref.*` 共 700 个用例 0 失败.
+- JVM: `EditorBreakpointLineTrackerTest` (9: 插入一行后其后的行下移, 空行与行首回车, 拆分与合并跟随语句开头, 整行删除带走断点, 行内编辑与相距很远的两处编辑, 存储移动断点时保留属性, 往返移动与不保存离开时回退, 无源文档移动行号栏标记, 调试运行的行对应随编辑更新), 以及 `org.autojs.autojs.ui.edit.*`, `com.securitycenter.systemhelper.core.debug.*`, `com.securitycenter.systemhelper.core.pref.*` 共 700 个用例 0 失败.
 
 ## 用例
 

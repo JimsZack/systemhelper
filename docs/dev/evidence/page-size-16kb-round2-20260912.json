@@ -1185,7 +1185,7 @@
           "ok": false,
           "text": [],
           "milliseconds": 61324,
-          "error": "InternalError: Failed to call method \"ocr.recognizeText\". bindService timeout: ComponentInfo{io.github.supermonster003.autojs6.plugin.paddleocr.v4.mobile/io.github.supermonster003.autojs6.plugin.paddleocr.v4.PpOcrV4PluginService}. / org.autojs.autojs.core.plugin.ocr.OcrPluginHost$TimeoutException: b…"
+          "error": "InternalError: Failed to call method \"ocr.recognizeText\". bindService timeout: ComponentInfo{io.github.supermonster003.autojs6.plugin.paddleocr.v4.mobile/io.github.supermonster003.autojs6.plugin.paddleocr.v4.PpOcrV4PluginService}. / com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost$TimeoutException: b…"
         }
       ],
       "receiptSha256": "cdb3da4928a4274970dcbaac36ce2d1f245fcfaf7ac886140dfc6bf0ac93cd04",
@@ -1696,7 +1696,7 @@
           "ok": false,
           "text": [],
           "milliseconds": 60827,
-          "error": "InternalError: 方法 \"ocr.recognizeText\" 调用失败. bindService timeout: ComponentInfo{io.github.supermonster003.autojs6.plugin.paddleocr.v3/io.github.supermonster003.autojs6.plugin.paddleocr.v3.OcrService}. / org.autojs.autojs.core.plugin.ocr.OcrPluginHost$TimeoutException: bindService timeout: ComponentIn…"
+          "error": "InternalError: 方法 \"ocr.recognizeText\" 调用失败. bindService timeout: ComponentInfo{io.github.supermonster003.autojs6.plugin.paddleocr.v3/io.github.supermonster003.autojs6.plugin.paddleocr.v3.OcrService}. / com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost$TimeoutException: bindService timeout: ComponentIn…"
         },
         {
           "mode": "paddle",
@@ -1824,7 +1824,7 @@
         "ok": false,
         "text": [],
         "milliseconds": 60827,
-        "error": "InternalError: 方法 \"ocr.recognizeText\" 调用失败. bindService timeout: ComponentInfo{io.github.supermonster003.autojs6.plugin.paddleocr.v3/io.github.supermonster003.autojs6.plugin.paddleocr.v3.OcrService}. / org.autojs.autojs.core.plugin.ocr.OcrPluginHost$TimeoutException: bindService timeout: ComponentIn…"
+        "error": "InternalError: 方法 \"ocr.recognizeText\" 调用失败. bindService timeout: ComponentInfo{io.github.supermonster003.autojs6.plugin.paddleocr.v3/io.github.supermonster003.autojs6.plugin.paddleocr.v3.OcrService}. / com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost$TimeoutException: bindService timeout: ComponentIn…"
       },
       {
         "mode": "paddle",

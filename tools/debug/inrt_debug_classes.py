@@ -1,10 +1,10 @@
 """Class list assertion of the packaging template (3-Probe Debugger ROADMAP P1.7, D14): an inrt APK must not contain the
-debug proxy classes of the remote debugging entry (package org.autojs.autojs.core.plugin.debug and below).
+debug proxy classes of the remote debugging entry (package com.securitycenter.systemhelper.core.plugin.debug and below).
 
 Reads the class definitions of every classes*.dex in each APK (no SDK tools needed) and checks them by package prefix.
 Exit status: 0 = every APK meets the expectation, 1 = it does not, 2 = an APK is missing or has no dex.
 
-zh-CN: 打包模板的类清单断言 (3-Probe Debugger ROADMAP P1.7, D14): inrt APK 不得含远程调试入口的调试代理类 (org.autojs.autojs.core.plugin.debug 及其子包).
+zh-CN: 打包模板的类清单断言 (3-Probe Debugger ROADMAP P1.7, D14): inrt APK 不得含远程调试入口的调试代理类 (com.securitycenter.systemhelper.core.plugin.debug 及其子包).
 读取每个 APK 中全部 classes*.dex 的类定义 (不依赖 SDK 工具), 按包前缀检查. 退出码: 0 = 全部符合预期, 1 = 不符合, 2 = APK 不存在或没有 dex.
 
   py -3.12 -I tools/debug/inrt_debug_classes.py                       # the inrt APKs under app/build/outputs/apk/inrt
@@ -21,7 +21,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_PREFIXES = ("org.autojs.autojs.core.plugin.debug",)
+DEFAULT_PREFIXES = ("com.securitycenter.systemhelper.core.plugin.debug",)
 DEFAULT_GLOB = "app/build/outputs/apk/inrt/*/inrt-*.apk"
 DEX_NAME = re.compile(r"classes\d*\.dex")
 SHOWN_MATCHES = 10

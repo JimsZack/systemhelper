@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.explorer
 
 import android.view.View
 import android.widget.FrameLayout
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.ui.widget.MultiColumnGroup
 import org.autojs.autojs.ui.widget.MultiColumnMode
 import org.autojs.autojs.ui.widget.MultiColumnPanes

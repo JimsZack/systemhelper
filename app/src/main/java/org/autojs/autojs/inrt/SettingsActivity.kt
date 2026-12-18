@@ -8,7 +8,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.Preference
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs.runtime.api.Permissions
+import com.securitycenter.systemhelper.runtime.api.Permissions
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.service.ForegroundServiceManifest

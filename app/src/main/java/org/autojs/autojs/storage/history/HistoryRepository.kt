@@ -1,7 +1,7 @@
 package org.autojs.autojs.storage.history
 
 import android.content.Context
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingDetector
 import java.io.File
 import java.security.MessageDigest

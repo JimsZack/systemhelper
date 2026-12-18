@@ -43,7 +43,7 @@ $requiredRunnerContracts = @(
     '''com.securitycenter.systemhelper''',
     '''com.securitycenter.systemhelper.test''',
     '''io.github.supermonster003.autojs6.plugin.python.runtime''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginTimeoutRebindDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginTimeoutRebindDiagnosticTest''',
     '''providerTimeoutFailsBeforeOldBinderDeathThenExactRebindRunsFiniteRequest''',
     '''autojs.python.r2.timeoutRebind.enabled''',
     '@(''-s'', $script:ExactSerial) + $AdbArguments',

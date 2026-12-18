@@ -5,10 +5,10 @@ import android.content.Context
 import android.os.Build
 import android.os.Process
 import android.provider.Settings
-import org.autojs.autojs.runtime.api.AbstractShell
-import org.autojs.autojs.runtime.api.ProcessShell
-import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException
+import com.securitycenter.systemhelper.runtime.api.AbstractShell
+import com.securitycenter.systemhelper.runtime.api.ProcessShell
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.util.RootUtils
 import java.util.Locale
 

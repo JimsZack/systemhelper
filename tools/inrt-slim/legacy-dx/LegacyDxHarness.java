@@ -78,7 +78,7 @@ public final class LegacyDxHarness {
         if ("warmup".equals(mode)) {
             Class.forName("com.legacy.android.dx.command.dexer.Main");
             Class.forName("com.android.tools.r8.D8");
-            Class.forName("org.autojs.autojs.engine.RuntimeJavaSubclassGenerator");
+            Class.forName("com.securitycenter.systemhelper.engine.RuntimeJavaSubclassGenerator");
             System.out.println(P + "END|warmup|" + ms(System.nanoTime() - start));
             System.out.flush();
             System.exit(0);
@@ -199,11 +199,11 @@ public final class LegacyDxHarness {
     // RuntimeJavaSession (the Java bridge of the Node / Bun engines) defines these through ClassFileDexer.convertGeneratedToDexJar.
     // zh-CN: RuntimeJavaSession (Node / Bun 引擎的 Java 桥接) 经 ClassFileDexer.convertGeneratedToDexJar 定义这些类.
     static void bridgeCases() throws Exception {
-        Class<?> generator = Class.forName("org.autojs.autojs.engine.RuntimeJavaSubclassGenerator");
+        Class<?> generator = Class.forName("com.securitycenter.systemhelper.engine.RuntimeJavaSubclassGenerator");
         final Object instance = generator.getField("INSTANCE").get(null);
         final Method methods = generator.getMethod("methods", Class.class, List.class, Set.class);
         final Method generate = generator.getMethod("generate", String.class, Class.class, List.class, List.class);
-        final Class<?> handlerType = Class.forName("org.autojs.autojs.engine.RuntimeJavaCallbackHandler");
+        final Class<?> handlerType = Class.forName("com.securitycenter.systemhelper.engine.RuntimeJavaCallbackHandler");
 
         bridgeCase("bridgeAbstractListRunnable", instance, methods, generate, handlerType, java.util.AbstractList.class,
                 Collections.<Class<?>>singletonList(Runnable.class), new String[]{"get", "size", "run"}, "[b0, b1]|ran", new Check() {

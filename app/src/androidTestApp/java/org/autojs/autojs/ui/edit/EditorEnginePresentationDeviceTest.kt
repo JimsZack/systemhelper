@@ -11,10 +11,10 @@ import android.view.View
 import android.view.ViewGroup
 import android.view.ViewTreeObserver
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.editor.AceEditorPluginStateMonitor
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginStateMonitor
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import org.autojs.autojs.ui.edit.editor.engine.AceScriptEditorEngine
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType

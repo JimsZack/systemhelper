@@ -1,6 +1,6 @@
 package org.autojs.autojs.rhino.debug
 
-import org.autojs.autojs.engine.RhinoJavaScriptEngine
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

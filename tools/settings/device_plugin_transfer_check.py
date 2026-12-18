@@ -324,7 +324,7 @@ def timing(run, args):
 
 
 def backup_dir(run):
-    lines = base.run_script(run.serial, "var d = Packages.org.autojs.autojs.core.pref.archive.AndroidSettingsAutoBackup.directory();"
+    lines = base.run_script(run.serial, "var d = Packages.com.securitycenter.systemhelper.core.pref.archive.AndroidSettingsAutoBackup.directory();"
                             "console.log('AJ6SET dir ' + d.getPath()); console.log('AJ6SET done');", 30)
     for line in lines:
         if line.startswith("dir "):

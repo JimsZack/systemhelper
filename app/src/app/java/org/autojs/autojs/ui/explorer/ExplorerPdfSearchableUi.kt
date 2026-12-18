@@ -27,17 +27,17 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.plugin.ocr.OcrPluginHost
-import org.autojs.autojs.core.plugin.pdf.PdfPluginException
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost
+import com.securitycenter.systemhelper.core.plugin.pdf.PdfPluginException
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.Explorers
-import org.autojs.autojs.runtime.api.pdf.PdfProgressSink
-import org.autojs.autojs.runtime.api.pdf.PdfSearchableOptions
-import org.autojs.autojs.runtime.api.pdf.PdfService
+import com.securitycenter.systemhelper.runtime.api.pdf.PdfProgressSink
+import com.securitycenter.systemhelper.runtime.api.pdf.PdfSearchableOptions
+import com.securitycenter.systemhelper.runtime.api.pdf.PdfService
 import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.NameCheck
 import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.PagesCheck
 import org.autojs.autojs.ui.explorer.ExplorerPdfSearchablePlan.PasswordCheck
@@ -60,7 +60,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 /**
  * The file manager command "Make searchable PDF" (3-Paper PDF roadmap D67, P6.11), declared by the official 3-Paper
- * PDF plugin as a host engine action ([ExplorerHostEngineActionPolicy][org.autojs.autojs.core.plugin.explorer.ExplorerHostEngineActionPolicy])
+ * PDF plugin as a host engine action ([ExplorerHostEngineActionPolicy][com.securitycenter.systemhelper.core.plugin.explorer.ExplorerHostEngineActionPolicy])
  * and run by the host with `pdf.makeSearchable`: a form (what it does, the source and the folder as a key-value block,
  * the output name `<source name>-searchable.pdf` numbered when taken; page range, DPI, engine and "also pages with
  * text" folded under "Advanced", "Automatic" naming the engine it uses), then a progress dialog per recognized page

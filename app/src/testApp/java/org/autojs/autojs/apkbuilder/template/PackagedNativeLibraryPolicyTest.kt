@@ -3,7 +3,7 @@ package org.autojs.autojs.apkbuilder.template
 import org.autojs.autojs.apkbuilder.template.PackagedNativeLibraryPolicy.Candidate
 import org.autojs.autojs.apkbuilder.template.PackagedNativeLibraryPolicy.Failure
 import org.autojs.autojs.apkbuilder.template.PackagedNativeLibraryPolicy.Source
-import org.autojs.autojs.core.plugin.nativealign.ElfDynamicInfo
+import com.securitycenter.systemhelper.core.plugin.nativealign.ElfDynamicInfo
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue

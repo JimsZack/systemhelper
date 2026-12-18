@@ -9,9 +9,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.pref.SettingCategory
-import org.autojs.autojs.core.pref.archive.SettingsArchive
-import org.autojs.autojs.core.pref.archive.SettingsPassword
+import com.securitycenter.systemhelper.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchive
+import com.securitycenter.systemhelper.core.pref.archive.SettingsPassword
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait

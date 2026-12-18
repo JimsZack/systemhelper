@@ -5,8 +5,8 @@ import android.os.Build
 import android.os.Bundle
 import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.pref.keys.PluginCenterKeys
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

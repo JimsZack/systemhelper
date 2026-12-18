@@ -7,10 +7,10 @@ import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionEntryPoint
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionEntryPoint
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionRegistry
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

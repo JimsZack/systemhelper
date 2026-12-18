@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.model.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.core.pref.optBoolean
-import org.autojs.autojs.core.pref.optString
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.optBoolean
+import com.securitycenter.systemhelper.core.pref.optString
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

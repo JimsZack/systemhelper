@@ -4,8 +4,8 @@ import android.content.Context
 import android.util.AttributeSet
 import androidx.preference.Preference
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.DeveloperKeys
-import org.autojs.autojs.runtime.api.modules.ScriptModuleDebugSettings
+import com.securitycenter.systemhelper.core.pref.keys.DeveloperKeys
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptModuleDebugSettings
 import org.autojs.autojs.theme.preference.MaterialPreference
 import com.securitycenter.systemhelper.util.DialogUtils
 import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor

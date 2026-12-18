@@ -12,7 +12,7 @@ import androidx.annotation.RequiresApi
 import androidx.core.content.ContextCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.runtime.api.Mime
+import com.securitycenter.systemhelper.runtime.api.Mime
 import java.io.File
 import java.io.IOException
 

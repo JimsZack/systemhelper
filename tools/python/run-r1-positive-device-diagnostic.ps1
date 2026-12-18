@@ -56,7 +56,7 @@ $hostPackage = 'com.securitycenter.systemhelper'
 $testPackage = 'com.securitycenter.systemhelper.test'
 $fakePackage = 'org.autojs.plugin.python.runtime.fake'
 $runnerComponent = "$testPackage/androidx.test.runner.AndroidJUnitRunner"
-$testClass = 'org.autojs.autojs.core.plugin.python.PythonRuntimeAndroidConformanceTest'
+$testClass = 'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeAndroidConformanceTest'
 $optInArgument = 'autojs.python.r1.conformance.enabled'
 $methods = @(
     'exactActionDiscoveryBindsWithNullActionAndReturnsValidatedMetadata',

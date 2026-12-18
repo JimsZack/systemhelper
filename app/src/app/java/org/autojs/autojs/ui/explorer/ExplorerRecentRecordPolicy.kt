@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerItem
+import com.securitycenter.systemhelper.core.plugin.explorer.archive.ArchiveExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem

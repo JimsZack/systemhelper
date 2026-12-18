@@ -1,15 +1,15 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.DeploymentKind
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.core.pref.deploy.DeploymentException
-import org.autojs.autojs.core.pref.deploy.DeploymentResult
-import org.autojs.autojs.core.pref.archive.ImportPlan
-import org.autojs.autojs.core.pref.archive.ImportPlan.SkipReason
-import org.autojs.autojs.core.pref.archive.SettingsArchive
-import org.autojs.autojs.core.pref.archive.SettingsEffects
-import org.autojs.autojs.core.pref.archive.SettingsEffects.EffectException
-import org.autojs.autojs.core.pref.plugin.PluginSettingsImports
+import com.securitycenter.systemhelper.core.pref.DeploymentKind
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.deploy.DeploymentException
+import com.securitycenter.systemhelper.core.pref.deploy.DeploymentResult
+import com.securitycenter.systemhelper.core.pref.archive.ImportPlan
+import com.securitycenter.systemhelper.core.pref.archive.ImportPlan.SkipReason
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchive
+import com.securitycenter.systemhelper.core.pref.archive.SettingsEffects
+import com.securitycenter.systemhelper.core.pref.archive.SettingsEffects.EffectException
+import com.securitycenter.systemhelper.core.pref.plugin.PluginSettingsImports
 
 /**
  * What an import or an undo did (docs/settings/ROADMAP.md T10, P7.5), as its result page shows it: the number of

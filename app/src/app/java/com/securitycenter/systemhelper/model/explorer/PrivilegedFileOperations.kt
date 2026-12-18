@@ -5,8 +5,8 @@ import android.os.ParcelFileDescriptor
 import android.system.Os
 import android.system.OsConstants
 import android.util.Base64
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.json.JSONObject
 import java.io.File
 import java.io.FileOutputStream

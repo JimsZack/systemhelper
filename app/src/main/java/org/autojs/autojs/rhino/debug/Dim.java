@@ -6,10 +6,10 @@ package org.autojs.autojs.rhino.debug;
  * License, v. 2.0. If a copy of the MPL was not distributed with this
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import org.autojs.autojs.engine.RhinoJavaScriptEngine;
-import org.autojs.autojs.engine.ScriptEngine;
-import org.autojs.autojs.engine.ScriptEngineManager;
-import org.autojs.autojs.engine.ScriptEngineService;
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
+import com.securitycenter.systemhelper.engine.ScriptEngine;
+import com.securitycenter.systemhelper.engine.ScriptEngineManager;
+import com.securitycenter.systemhelper.engine.ScriptEngineService;
 import com.securitycenter.systemhelper.script.ScriptSource;
 import org.mozilla.javascript.Context;
 import org.mozilla.javascript.ContextAction;

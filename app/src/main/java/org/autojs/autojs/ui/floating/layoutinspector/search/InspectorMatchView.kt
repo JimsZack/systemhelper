@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.floating.layoutinspector.search
 
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 
 /**
  * What the inspector views need to know about the current search (roadmap D3 / D4), in terms of

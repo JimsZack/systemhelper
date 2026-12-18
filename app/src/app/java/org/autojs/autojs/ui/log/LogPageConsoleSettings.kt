@@ -1,11 +1,11 @@
 package org.autojs.autojs.ui.log
 
 import android.content.Context
-import org.autojs.autojs.core.console.ConsoleSettingsDialog
-import org.autojs.autojs.core.console.ConsoleTimeSettings
-import org.autojs.autojs.core.console.ConsoleView
-import org.autojs.autojs.core.pref.SettingKey
-import org.autojs.autojs.core.pref.keys.ConsoleKeys
+import com.securitycenter.systemhelper.core.console.ConsoleSettingsDialog
+import com.securitycenter.systemhelper.core.console.ConsoleTimeSettings
+import com.securitycenter.systemhelper.core.console.ConsoleView
+import com.securitycenter.systemhelper.core.pref.SettingKey
+import com.securitycenter.systemhelper.core.pref.keys.ConsoleKeys
 import kotlin.math.roundToInt
 
 /**

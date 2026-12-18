@@ -22,7 +22,7 @@ import androidx.core.app.ActivityCompat;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import org.autojs.autojs.runtime.api.Mime;
+import com.securitycenter.systemhelper.runtime.api.Mime;
 import org.autojs.autojs.ui.BaseActivity;
 import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;

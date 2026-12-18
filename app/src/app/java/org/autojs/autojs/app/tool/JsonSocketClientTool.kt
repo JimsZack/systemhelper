@@ -13,8 +13,8 @@ import io.reactivex.Observable
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.Disposable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.pref.keys.ConnectionKeys
-import org.autojs.autojs.core.pref.keys.DialogStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import com.securitycenter.systemhelper.pluginclient.JsonSocketClient

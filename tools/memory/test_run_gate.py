@@ -19,7 +19,7 @@ def report(scenario="S2", mode="normal", status="fail", retained=20):
                         "scriptThreadDelta": 0, "rhinoContextDelta": 1, "engines": 0},
             "heap": {"dumpMs": 900, "analysis": {"exitedRuntimeInstances": 22, "analysisMs": 4000, "leaks": [
                 {"runtimes": 22, "gcRoot": "STICKY_CLASS", "summary": "LooperHelper.sLoopers -> ScriptRuntime",
-                 "path": ["org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)", "-> org.autojs.autojs.runtime.ScriptRuntime"]}]}}}
+                 "path": ["com.securitycenter.systemhelper.core.looper.LooperHelper.sLoopers (static)", "-> com.securitycenter.systemhelper.runtime.ScriptRuntime"]}]}}}
 
 
 class ParseTest(unittest.TestCase):
@@ -127,7 +127,7 @@ def bridge_report(scenario="ND1", mode="normal", status="pass", retained=0):
         result["heap"] = {"dumpMs": 700, "analysis": {"instances": {"NodeJsHostCapabilityBroker": 2, "ScriptRuntime": 0},
                                                       "analysisMs": 3000, "leaks": [
             {"runtimes": 2, "gcRoot": "JNI_GLOBAL", "summary": "Binder.mOwner -> NodeJsHostCapabilityBroker",
-             "path": ["android.os.Binder.mOwner", "-> org.autojs.autojs.engine.NodeJsHostCapabilityBroker"]}]}}
+             "path": ["android.os.Binder.mOwner", "-> com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker"]}]}}
     return result
 
 

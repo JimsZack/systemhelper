@@ -327,7 +327,7 @@ Both sides reject anything beyond them with `INVALID_ARGUMENT` (plugin roadmap D
 
 ## Host Client (P1.2)
 
-Package `org.autojs.autojs.core.plugin.terminal` of the host app (2026-10-01):
+Package `com.securitycenter.systemhelper.core.plugin.terminal` of the host app (2026-10-01):
 
 - `TerminalPluginHost`: the `AidlPluginHost<ITerminalPlugin>` wrapper (action
   `org.autojs.plugin.TERMINAL`, category `terminal`, pre-bind validation of export / permission /
@@ -509,7 +509,7 @@ older host. Independent terminal use does not require a running host.
 - `plugin-api/terminal-api`: `TerminalAidlOrderTest` freezes the transaction order of both
   interfaces; `TerminalContractTest` pins the literals, the closed value sets, the ceilings and
   the host-only error codes.
-- Host JVM (`org.autojs.autojs.core.plugin.terminal`, 25 tests): `TerminalAvailabilityPolicyTest`
+- Host JVM (`com.securitycenter.systemhelper.core.plugin.terminal`, 25 tests): `TerminalAvailabilityPolicyTest`
   (every row of the D25 table), `TerminalOpenRequestTest` (extras in contract order, ceilings,
   forbidden combinations), `TerminalJsonTest` (documents, ceilings, malformed answers),
   `TerminalErrorMapperTest` (phases, encoded codes, host-only codes from a plugin, message

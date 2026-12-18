@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.script
 
-import org.autojs.autojs.runtime.api.Engines
+import com.securitycenter.systemhelper.runtime.api.Engines
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue

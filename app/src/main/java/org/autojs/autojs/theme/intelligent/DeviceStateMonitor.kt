@@ -9,11 +9,11 @@ import android.os.Handler
 import android.os.Looper
 import android.os.PowerManager
 import androidx.core.content.ContextCompat
-import org.autojs.autojs.core.accessibility.AccessibilityService
-import org.autojs.autojs.core.accessibility.registry.A11yServiceRegistry
-import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.engine.ScriptEngineManager
-import org.autojs.autojs.engine.ScriptEngineService
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
+import com.securitycenter.systemhelper.core.accessibility.registry.A11yServiceRegistry
+import com.securitycenter.systemhelper.engine.ScriptEngine
+import com.securitycenter.systemhelper.engine.ScriptEngineManager
+import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.script.ScriptSource
 
 /**

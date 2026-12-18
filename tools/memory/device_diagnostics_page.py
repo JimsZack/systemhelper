@@ -175,7 +175,7 @@ def a_lines(b_remote, pin_s):
 
 
 PROBE_LINES = [
-    "var d = org.autojs.autojs.runtime.memory.MemoryDiagnostics.INSTANCE;",
+    "var d = com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics.INSTANCE;",
     "var s = d.collect(10000);",
     "var names = [];",
     "var r = d.retained();",
@@ -192,7 +192,7 @@ def warning_lines(serial, since):
 def warning_check(serial, pin_s, quiet_s, out):
     ok = True
     pref = run_script(serial, "aj6_pref.js", [
-        f"console.log('{MARK} pref ' + org.autojs.autojs.core.pref.Pref.INSTANCE.getBoolean('{WARNING_KEY}', true));",
+        f"console.log('{MARK} pref ' + com.securitycenter.systemhelper.core.pref.Pref.INSTANCE.getBoolean('{WARNING_KEY}', true));",
     ], "pref")
     print(f"{'PASS' if pref == 'true' else 'FAIL'} warning switch: {pref}")
     ok &= pref == "true"

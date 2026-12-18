@@ -76,7 +76,7 @@ WIZARD_JS = p1.OPEN_JS + """
 var preselect = new java.util.HashSet();
 %PACKAGES%.forEach(function (p) { preselect.add(p); });
 act.runOnUiThread(new java.lang.Runnable({ run: function () {
-    org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardDialog.INSTANCE.show(
+    com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardDialog.INSTANCE.show(
         act, Packages.androidx.lifecycle.LifecycleOwnerKt.getLifecycleScope(act), false, preselect,
         new Packages.kotlin.jvm.functions.Function0({ invoke: function () { return Packages.kotlin.Unit.INSTANCE; } }));
 } }));
@@ -122,7 +122,7 @@ SWITCH_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
 var off = %OFF%;
 %PACKAGES%.forEach(function (p) {
-    org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE.setEnabled(ctx, p, off.indexOf(p) < 0);
+    com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE.setEnabled(ctx, p, off.indexOf(p) < 0);
 });
 var out = new java.io.FileOutputStream('%OUT%');
 out.write(new java.lang.String('done').getBytes('UTF-8'));
@@ -133,7 +133,7 @@ ENABLED_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
 var result = {};
 %PACKAGES%.forEach(function (p) {
-    result[p] = org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE.isEnabled(ctx, p, true);
+    result[p] = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE.isEnabled(ctx, p, true);
 });
 var out = new java.io.FileOutputStream('%OUT%');
 out.write(new java.lang.String(JSON.stringify(result)).getBytes('UTF-8'));
@@ -544,7 +544,7 @@ function id(name) { return res.getIdentifier(name, 'id', pkg); }
 function text(v) { return v == null ? null : String(v.getText()); }
 var result = { page: false, banner: null, bannerShown: false, menu: null, menuEnabled: null, rows: [], total: null, note: null, positive: null };
 var a = runtime.app.getCurrentActivity();
-if (a != null && a.getClass().getName() == 'org.autojs.autojs.core.plugin.center.PluginCenterActivity') {
+if (a != null && a.getClass().getName() == 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity') {
     result.page = true;
     var f = a.getClass().getDeclaredField('updateAllMenuItem');
     f.setAccessible(true);
@@ -607,7 +607,7 @@ def phone_open(args):
 
 CLOSE_JS = """
 var a = runtime.app.getCurrentActivity();
-var closed = a != null && a.getClass().getName() == 'org.autojs.autojs.core.plugin.center.PluginCenterActivity';
+var closed = a != null && a.getClass().getName() == 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity';
 if (closed) a.finish();
 var out = new java.io.FileOutputStream('%OUT%');
 out.write(new java.lang.String(closed ? 'closed' : 'none').getBytes('UTF-8'));

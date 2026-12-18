@@ -6,7 +6,7 @@ import android.view.LayoutInflater
 import android.widget.SeekBar
 import android.widget.SeekBar.OnSeekBarChangeListener
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.GeneralKeys
+import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import org.autojs.autojs.theme.widget.ThemeColorRadioButton
 import org.autojs.autojs.theme.widget.ThemeColorSeekBar
 import com.securitycenter.systemhelper.util.StringUtils.key

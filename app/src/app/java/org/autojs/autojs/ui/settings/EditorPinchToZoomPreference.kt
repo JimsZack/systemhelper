@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.settings
 import android.content.Context
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
 import com.securitycenter.systemhelper.util.DialogUtils
 import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor

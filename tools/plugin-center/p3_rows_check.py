@@ -64,7 +64,7 @@ PROBE_OUT = p1.DEVICE_DIR + '/rows.json'
 
 OPEN_QUERY_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Center = ctx.getClassLoader().loadClass('org.autojs.autojs.core.plugin.center.PluginCenterActivity');
+var Center = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity');
 var open = new android.content.Intent(ctx, Center);
 open.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
 open.putExtra('extra_initial_query', '%QUERY%');
@@ -75,7 +75,7 @@ ctx.startActivity(open);
 # zh-CN: 把已有的插件中心页面带回前台 (页面已不在时才新建).
 RETURN_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Center = ctx.getClassLoader().loadClass('org.autojs.autojs.core.plugin.center.PluginCenterActivity');
+var Center = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity');
 var open = new android.content.Intent(ctx, Center);
 open.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_REORDER_TO_FRONT);
 ctx.startActivity(open);
@@ -86,7 +86,7 @@ ctx.startActivity(open);
 # zh-CN: 在显示中的插件中心页面的 UI 线程读取每个显示中的行 (标题, 按钮描述, 进度行, 徽标), 并点按标题在 TAP 中的行的按钮; 结果以 JSON 写入 PROBE_OUT.
 PROBE_JS = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var Center = ctx.getClassLoader().loadClass('org.autojs.autojs.core.plugin.center.PluginCenterActivity');
+var Center = ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity');
 var tap = %TAP%;
 var act = null;
 for (var i = 0; i < 100 && act == null; i++) {

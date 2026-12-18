@@ -4,8 +4,8 @@ import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.runtime.api.ProcessShell
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.ProcessShell
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.RootUtils

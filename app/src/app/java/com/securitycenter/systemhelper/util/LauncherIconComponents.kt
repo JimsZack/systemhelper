@@ -7,7 +7,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ShortcutInfo
 import android.content.pm.ShortcutManager
 import android.os.Build
-import org.autojs.autojs.core.pref.keys.GeneralKeys
+import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.external.shortcut.ShortcutActivity
 import com.securitycenter.systemhelper.R
 

@@ -5,7 +5,7 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.runtime.api.Permissions
+import com.securitycenter.systemhelper.runtime.api.Permissions
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.BaseActivity
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely

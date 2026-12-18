@@ -4,7 +4,7 @@
 
 - 宿主: 隔离克隆构建 (共享 master 19a7c6e65 加本次改动), debug 6.8.1 (6641, 克隆内临时改版本号, 未提交), arm64-v8a, md5 47dba552; 宿主测试包 md5 a3fa3aa6.
 - 驱动: `tools/debug/editor_debug_panel_check.py <序列号> [--shots <前缀> --out <目录>]`, 运行 `EditorDebugPanelDeviceTest` (10, 含截图用例, 未给 `--shots` 时跳过) 与 `EditorDebugUiDeviceTest` (3), 每项输出 PASS / FAIL. 本次新增 `dataBreakpointsOnAPropertyAnElementAndALocal` 与 `dataBreakpointConditionDisableAndGone`, `screenshotsLightAndDark` 加上数据断点的截图. 截图之后缩小为调色板 PNG (短边 640).
-- JVM: `EditorDataBreakpointsTest` (7: 添加顺序与编辑留在原位, 上限取核心的 32, 只下发启用项且都是写入, 只采用最新一张表的答复, 失效事件与等待暂停, 每种问题都有文案, 停下原因的文案), `EditorDebugPanelStringsTest` (1, 11 个目录同名同占位符, 无全角标点), 以及 `org.autojs.autojs.ui.edit.*`, `org.autojs.autojs.core.debug.*`, `org.autojs.autojs.core.pref.*` 共 691 个用例 0 失败.
+- JVM: `EditorDataBreakpointsTest` (7: 添加顺序与编辑留在原位, 上限取核心的 32, 只下发启用项且都是写入, 只采用最新一张表的答复, 失效事件与等待暂停, 每种问题都有文案, 停下原因的文案), `EditorDebugPanelStringsTest` (1, 11 个目录同名同占位符, 无全角标点), 以及 `org.autojs.autojs.ui.edit.*`, `com.securitycenter.systemhelper.core.debug.*`, `com.securitycenter.systemhelper.core.pref.*` 共 691 个用例 0 失败.
 
 | 设备 | 结论 | 说明 |
 | --- | --- | --- |

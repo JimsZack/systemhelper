@@ -241,7 +241,7 @@ object GateScenarios {
             """
             if (!images.requestScreenCapture()) throw new Error('memory gate: screen capture was not granted');
             gateReady();
-            var Wrapper = Packages.org.autojs.autojs.core.image.ImageWrapper;
+            var Wrapper = Packages.com.securitycenter.systemhelper.core.image.ImageWrapper;
             var frames = 0, nulls = 0, slowest = 0, maxOpen = 0, total = Date.now();
             while (FORCE || frames < 200) {
                 var begun = Date.now();
@@ -330,7 +330,7 @@ object GateScenarios {
             failingStats = listOf("extraSessions", "childNotJoined", "nullFrames"),
         ) { _, _ ->
             """
-            var Sessions = Packages.org.autojs.autojs.core.image.capture.ScreenCaptureSessions;
+            var Sessions = Packages.com.securitycenter.systemhelper.core.image.capture.ScreenCaptureSessions;
             if (!images.requestScreenCapture()) throw new Error('memory gate: screen capture was not granted');
             var childSource = [
                 'var me = engines.myEngine(), argv = me.execArgv || {}, force = !!argv.force, frames = 0, nulls = 0;',

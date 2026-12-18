@@ -13,10 +13,10 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.AidlPluginHost
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionCatalogPolicy
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionCatalogPolicy
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.ui.common.ScriptOperations

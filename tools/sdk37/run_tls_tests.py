@@ -8,7 +8,7 @@ import sys
 from physical_device import Device, parse_instrumentation, snapshot, utc_now, write_json
 
 
-TEST_CLASS = "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest"
 SUITES = {
     "transport": ["defaultTrustRejectsThePrivateCa", "debugCaTrustIsLimitedToItsDeclaredDomains",
                   "explicitCtRejectsAnUnloggedButTrustedChain"],

@@ -43,7 +43,7 @@ capability grant，也没有提前开放参数、timer、文件、网络或 Andr
 精确 selector：
 
 ```text
-org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
+com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions
 ```
 
 脚本先执行 `return 7`，随后执行：

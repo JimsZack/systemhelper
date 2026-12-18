@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.wizard
 
 import android.content.Context
-import org.autojs.autojs.core.pref.keys.WizardKeys
+import com.securitycenter.systemhelper.core.pref.keys.WizardKeys
 
 /**
  * Persists the custom profiles, the last chosen profile and the "show done entries"

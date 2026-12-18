@@ -9,7 +9,7 @@ import android.view.MenuItem
 import androidx.activity.OnBackPressedCallback
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.storage.history.HistoryDatabase

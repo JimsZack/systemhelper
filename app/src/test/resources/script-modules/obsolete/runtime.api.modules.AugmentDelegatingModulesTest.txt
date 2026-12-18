@@ -39,37 +39,37 @@ throws NullPointerException
 Cannot invoke "kotlin.Lazy.getValue()" because "this.pluginCatalogRuntimeDelegate" is null
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: (function () { var t = 's2'; t += 't'; return opencc.convert('a', t) })()
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: opencc.convert('a', new java.lang.String('s2t'))
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: opencc.convert(1, 's2t')
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: opencc.convert({}, 's2t')
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: (function () { var t = 'a'; t += 'b'; return opencc.s2t(t) })()
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: pinyin.fromCodePoint(new java.lang.Integer(65))
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: pinyin('a', { mode: undefined })
 throws(java) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: pinyin.fromCodePoint('65')
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { streamNumber: new java.lang.Integer(1) })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { infoKind: new java.lang.String('TEXT') })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { streamNumber: undefined, infoKind: null })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: memory.collect(new java.lang.Integer(5))
 unavailable(jvm) not mocked
 Method elapsedRealtime in android.os.SystemClock not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
@@ -79,7 +79,7 @@ false
 false
 === acceptedCallsGetPastTheArgumentChecksAsOnTheCurrentModules current: memory.dumpHeap(new java.lang.String('a'))
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "this.scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "this.scriptRuntime.files" is null
 === surfacesMatchTheCurrentModules surface: ai
 ask	function	0	EW-
 chat	function	0	EW-
@@ -508,7 +508,7 @@ throws WrappedIllegalArgumentException
 Argument "type" 1 (Number) for opencc.convert is invalid.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.convert(null, 's2t')
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.s2t()
 throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
@@ -517,7 +517,7 @@ throws NullPointerException
 Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.s2t(null)
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.OpenccPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: opencc.convert('a', new String('s2t'))
 throws WrappedIllegalArgumentException
 Argument "type" s2t (String) for opencc.convert is invalid.
@@ -575,25 +575,25 @@ throws IllegalArgumentException
 Failed to coerce nullish (Null) into a string
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin('a', { customDictionary: 1 })
 throws(java) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin('a', { customDictionary: { a: 1 } })
 throws(java) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin.fromCodePoint(1e20)
 throws IllegalArgumentException
 Failed to coerce 100000000000000000000 (Number) into a Int number without overflow
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin('a', { mode: 'nope' })
 throws(java) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin.convert('a', { style: 99 })
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin('a', { mode: new java.lang.String('nope') })
 throws(java) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: (function () { var m = 'no'; m += 'pe'; return pinyin('a', { style: m }) })()
 throws(java) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.PinyinPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin4j.of('')
 ""
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin4j('', { tone: 'nope' })
@@ -628,10 +628,10 @@ Invalid v char type: x
 unavailable(jvm) ExceptionInInitializerError
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin4j.readings('a', { romanization: 'yale', tone: 'num' })
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.Pinyin4jPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.Pinyin4jPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: pinyin4j.readings('a', { tone: 'x' })
 unavailable(jvm) NoClassDefFoundError
-Could not initialize class org.autojs.autojs.core.plugin.text.Pinyin4jPluginHost
+Could not initialize class com.securitycenter.systemhelper.core.plugin.text.Pinyin4jPluginHost
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: typeof mediainfo.SNAPSHOT_SCHEMA_V1
 "string"
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo()
@@ -648,31 +648,31 @@ throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', null, 'x')
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', undefined)
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', 1)
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { streamNumber: 'x' })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { infoKind: 1 })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.countGet('a')
 throws NullPointerException
 Cannot invoke "android.content.res.Resources.getQuantityString(int, int, Object[])" because the return value of "org.autojs.autojs.rhino.ArgumentGuards$Companio
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.countGet('/a', null)
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.snapshot()
 throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.snapshot('/a', 1)
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.capabilities(1)
 throws MessageLookup
 Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked for details.
@@ -684,16 +684,16 @@ throws IllegalArgumentException
 Argument "path"   (String) for mediainfo cannot be empty
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { streamNumber: -1 })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { streamNumber: 1.5 })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { infoKind: 'nope' })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mediainfo.get('/a', 'General', 'x', { streamNumber: new java.lang.Integer(-1) })
 throws NullPointerException
-Cannot invoke "org.autojs.autojs.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
+Cannot invoke "com.securitycenter.systemhelper.runtime.api.Files.nonNullPath(String)" because "scriptRuntime.files" is null
 === failingCallsGiveTheSameResultsAsTheCurrentModules current: mail.connect()
 throws MessageLookup
 MailError [INTERNAL]: mail host failure: Method getString in android.content.Context not mocked. See https://developer.android.com/r/studio-ui/build/not-mocked 

@@ -4,7 +4,7 @@
 
 ## 身份与操作边界
 
-`org.autojs.autojs.core.plugin.installer.InstallerProcessProbeActivity` 受 `android.permission.DUMP` 保护, 在独立 `:installer_process_probe` 进程中运行, 使用真实 AutoJs6 UID. 插件发现/选择, 已启用状态, 签名信任, 正式 `HostCallerGuard`, 来源只读 PFD 与 session lease 均经过生产代码. 不替换调用 UID 或使用插件内部测试 Binder 入口. 固定选中的插件 id 必须为 `three-setup-installer`.
+`com.securitycenter.systemhelper.core.plugin.installer.InstallerProcessProbeActivity` 受 `android.permission.DUMP` 保护, 在独立 `:installer_process_probe` 进程中运行, 使用真实 AutoJs6 UID. 插件发现/选择, 已启用状态, 签名信任, 正式 `HostCallerGuard`, 来源只读 PFD 与 session lease 均经过生产代码. 不替换调用 UID 或使用插件内部测试 Binder 入口. 固定选中的插件 id 必须为 `three-setup-installer`.
 
 `InstallerProcessProbeProvider` 不导出, 在另一个 `:installer_process_source` 进程中提供专用只读 pipe. 来源固定在宿主私有 `files/p6-installer-probe/<caseId>/fixture.apk`, `<caseId>` 只接受 1-64 位小写字母/数字/连字符. 探针只接受 `io.github.supermonster003.autojs6.installer.performance.fixture` v1, 约 100 MiB, 无代码, 无声明权限, 无组件. 桌面驱动在开始前必须核对所有用户均无该包或保留数据; 探针再次核对当前用户和 APK 内容.
 
@@ -54,7 +54,7 @@ pwsh -File tools/run-release-performance.ps1 -Serial $serial -Authorizer shizuku
 
 ```powershell
 $caseId = 'ORIGINAL_CASE_ID'
-$component = 'org.autojs.autojs6/org.autojs.autojs.core.plugin.installer.InstallerProcessProbeActivity'
+$component = 'org.autojs.autojs6/com.securitycenter.systemhelper.core.plugin.installer.InstallerProcessProbeActivity'
 & 'E:\.android\sdk\platform-tools\adb.exe' -s $serial shell am start -W -f 0x18000000 -n $component --es caseId $caseId --es mode restore
 & 'E:\.android\sdk\platform-tools\adb.exe' -s $serial shell run-as org.autojs.autojs6 cat "files/p6-installer-probe/$caseId/enable-restore.json"
 ```

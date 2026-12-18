@@ -8,7 +8,7 @@ decisions D27, D28, appendix C); contract version 2 (3-Paper PDF 1.1.0, roadmap 
 `PdfIds`, `PdfContract`, `PdfCapabilityKeys`, `PdfErrorCodes` and `PdfOps`; `PdfAidlOrderTest` freezes the
 transaction order and the `oneway` markers, `PdfContractTest` snapshots the literals. Transactions are numbered in
 declaration order, so a later contract version may only append methods and optional keys. The host side (discovery,
-binding, handles, viewer launch, bitmap transfer) is roadmap P1.2 and lives in `org.autojs.autojs.core.plugin.pdf`; the
+binding, handles, viewer launch, bitmap transfer) is roadmap P1.2 and lives in `com.securitycenter.systemhelper.core.plugin.pdf`; the
 script module `pdf` (roadmap P1.3 to P1.5) is documented in AutoJs6-Documentation, not here. The Plugin Center
 registration, the install wizard row, the file manager type and the minimum host build are roadmap P1.6 ("Host
 Registration And File Manager (P1.6)").
@@ -682,7 +682,7 @@ warningArgs  = ["{\"count\":2}"]
 
 ## Host Client (P1.2)
 
-The host side lives in `org.autojs.autojs.core.plugin.pdf`.
+The host side lives in `com.securitycenter.systemhelper.core.plugin.pdf`.
 
 - `PdfPluginHost` wraps one `AidlPluginHost` with the action, category and checks of "Discovery And Binding"
   (`preBindValidator` for the service, `validatePluginInfo` for engine, variant, contract version and minimum host),

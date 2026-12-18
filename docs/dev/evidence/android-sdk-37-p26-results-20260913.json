@@ -42,24 +42,24 @@
             "-s",
             "emulator-5572",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -133,24 +133,24 @@
             "-s",
             "emulator-5572",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -224,24 +224,24 @@
             "-s",
             "emulator-5572",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -315,24 +315,24 @@
             "-s",
             "emulator-5572",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -406,24 +406,24 @@
             "-s",
             "emulator-5572",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 1 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -497,24 +497,24 @@
             "-s",
             "emulator-5572",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -601,24 +601,24 @@
             "-s",
             "emulator-5574",
             "shell",
-            "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 0 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+            "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt false -e sdk37.echMode 0 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
           ],
           "success": true,
           "expected": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
           ],
           "finished": [
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-            "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+            "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
           ],
           "statusCodes": [
             1,
@@ -818,21 +818,21 @@
           "-s",
           "emulator-5572",
           "shell",
-          "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.defaultEch true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+          "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.defaultEch true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
         ],
         "success": false,
         "expected": [
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
         ],
         "finished": [
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
         ],
         "statusCodes": [
           1,
@@ -873,12 +873,12 @@
           "-s",
           "emulator-5572",
           "shell",
-          "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.defaultEch true -e debug true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+          "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.defaultEch true -e debug true org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
         ],
         "success": false,
         "expected": [
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
         ],
         "finished": [],
         "statusCodes": [
@@ -911,16 +911,16 @@
           "-s",
           "emulator-5572",
           "shell",
-          "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+          "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
         ],
         "success": false,
         "expected": [
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
         ],
         "finished": [],
         "statusCodes": [
@@ -955,22 +955,22 @@
           "-s",
           "emulator-5572",
           "shell",
-          "am instrument -w -r -e class 'org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
+          "am instrument -w -r -e class 'com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest,com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest' -e sdk37.tlsHost 10.0.2.2 -e sdk37.defaultCt true -e sdk37.echMode 2 org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner"
         ],
         "success": false,
         "expected": [
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureOptionDoesNotLeakToTheNextRhinoRequest",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#insecureAliasDoesNotLeakToTheNextRhinoRequest"
         ],
         "finished": [
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
-          "org.autojs.autojs.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#debugCaTrustIsLimitedToItsDeclaredDomains",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#explicitCtRejectsAnUnloggedButTrustedChain",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#ctAndEchPolicyDefaultsMatchTheRecordedCompatState",
+          "com.securitycenter.systemhelper.core.http.NetworkSecurityCompatibilityDeviceTest#defaultTrustRejectsThePrivateCa"
         ],
         "statusCodes": [
           1,
@@ -1001,14 +1001,14 @@
   },
   "hostJvmTests": [
     {
-      "name": "org.autojs.autojs.core.http.LocalNetworkDiagnosticsTest",
+      "name": "com.securitycenter.systemhelper.core.http.LocalNetworkDiagnosticsTest",
       "tests": "5",
       "failures": "0",
       "errors": "0",
       "skipped": "0"
     },
     {
-      "name": "org.autojs.autojs.runtime.api.augment.http.HttpContinuationCompatibilityTest",
+      "name": "com.securitycenter.systemhelper.runtime.api.augment.http.HttpContinuationCompatibilityTest",
       "tests": "1",
       "failures": "0",
       "errors": "0",

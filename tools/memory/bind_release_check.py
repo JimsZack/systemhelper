@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "sdk37"))
 import physical_device  # noqa: E402
 
-TEST_CLASS = "org.autojs.autojs.core.plugin.PluginBindReleaseDeviceTest"
+TEST_CLASS = "com.securitycenter.systemhelper.core.plugin.PluginBindReleaseDeviceTest"
 TESTS = ("theSystemKeepsARefusedConnectionRegistered", "bindServiceWakingUnbindsARefusedConnection",
          "aTransportUnbindsItsRefusedConnection")
 PLUGIN = "io.github.supermonster003.autojs6.plugin.dexcompiler"

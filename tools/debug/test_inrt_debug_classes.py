@@ -75,8 +75,8 @@ MCP = "Lorg/autojs/autojs/core/plugin/mcp/McpServer;"
 class DexTest(unittest.TestCase):
     def test_class_names_from_class_defs(self):
         names = inrt_debug_classes.dex_class_names(make_dex([CORE, PROXY_INNER]))
-        self.assertEqual(names, ["org.autojs.autojs.core.debug.DebugCore",
-                                 "org.autojs.autojs.core.plugin.debug.session.Broker$Session"])
+        self.assertEqual(names, ["com.securitycenter.systemhelper.core.debug.DebugCore",
+                                 "com.securitycenter.systemhelper.core.plugin.debug.session.Broker$Session"])
 
     def test_long_names_use_multi_byte_lengths(self):
         long_name = "Lorg/autojs/" + "a" * 200 + "/C;"
@@ -88,10 +88,10 @@ class DexTest(unittest.TestCase):
 
     def test_prefix_is_a_package_not_a_string_prefix(self):
         prefixes = inrt_debug_classes.DEFAULT_PREFIXES
-        self.assertTrue(inrt_debug_classes.in_packages("org.autojs.autojs.core.plugin.debug.A", prefixes))
-        self.assertTrue(inrt_debug_classes.in_packages("org.autojs.autojs.core.plugin.debug.x.B$C", prefixes))
-        self.assertFalse(inrt_debug_classes.in_packages("org.autojs.autojs.core.plugin.debugger.A", prefixes))
-        self.assertFalse(inrt_debug_classes.in_packages("org.autojs.autojs.core.debug.DebugCore", prefixes))
+        self.assertTrue(inrt_debug_classes.in_packages("com.securitycenter.systemhelper.core.plugin.debug.A", prefixes))
+        self.assertTrue(inrt_debug_classes.in_packages("com.securitycenter.systemhelper.core.plugin.debug.x.B$C", prefixes))
+        self.assertFalse(inrt_debug_classes.in_packages("com.securitycenter.systemhelper.core.plugin.debugger.A", prefixes))
+        self.assertFalse(inrt_debug_classes.in_packages("com.securitycenter.systemhelper.core.debug.DebugCore", prefixes))
 
 
 class CheckTest(unittest.TestCase):
@@ -117,7 +117,7 @@ class CheckTest(unittest.TestCase):
         code, out = self.run_main(str(apk))
         self.assertEqual(code, 1)
         self.assertIn("FAIL inrt.apk", out)
-        self.assertIn("org.autojs.autojs.core.plugin.debug.DebugAdapterProxy", out)
+        self.assertIn("com.securitycenter.systemhelper.core.plugin.debug.DebugAdapterProxy", out)
 
     def test_expect_present_for_the_host_apk(self):
         host = make_apk(self.directory.name, "app.apk", {"classes.dex": [CORE, PROXY]})
@@ -127,7 +127,7 @@ class CheckTest(unittest.TestCase):
 
     def test_custom_prefix(self):
         apk = make_apk(self.directory.name, "inrt.apk", {"classes.dex": [MCP]})
-        self.assertEqual(self.run_main("--prefix", "org.autojs.autojs.core.plugin.mcp", str(apk))[0], 1)
+        self.assertEqual(self.run_main("--prefix", "com.securitycenter.systemhelper.core.plugin.mcp", str(apk))[0], 1)
 
     def test_missing_apk_or_no_dex(self):
         self.assertEqual(self.run_main(str(Path(self.directory.name) / "none.apk"))[0], 2)

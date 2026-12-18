@@ -9,7 +9,7 @@ if (config.format !== 1 || !/^[a-f0-9]{32}$/.test(config.runId) ||
     !control.endsWith("/files/codegen-real/" + config.runId + "/")) {
     throw new Error("Invalid real capture configuration");
 }
-let api = org.autojs.autojs.core.accessibility;
+let api = com.securitycenter.systemhelper.core.accessibility;
 let accessibilityTool = new api.AccessibilityTool(context);
 let gson = new com.google.gson.GsonBuilder().disableHtmlEscaping().create();
 let lastRequest = "";

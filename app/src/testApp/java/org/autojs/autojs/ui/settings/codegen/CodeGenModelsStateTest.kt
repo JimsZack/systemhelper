@@ -1,13 +1,13 @@
 package org.autojs.autojs.ui.settings.codegen
 
-import org.autojs.autojs.core.accessibility.codegen.store.CatalogModelVersion
-import org.autojs.autojs.core.accessibility.codegen.store.InstalledModel
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalog
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogCompatibility
-import org.autojs.autojs.core.accessibility.codegen.store.ModelComparisonTestFixtures.HOST_VERSION
-import org.autojs.autojs.core.accessibility.codegen.store.ModelComparisonTestFixtures.catalog
-import org.autojs.autojs.core.accessibility.codegen.store.ModelComparisonTestFixtures.installed
-import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.CatalogModelVersion
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.InstalledModel
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalog
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogCompatibility
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelComparisonTestFixtures.HOST_VERSION
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelComparisonTestFixtures.catalog
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelComparisonTestFixtures.installed
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelSource
 import org.autojs.autojs.ui.settings.codegen.CodeGenModelsViewModel.RowStatus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

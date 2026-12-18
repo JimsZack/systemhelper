@@ -13,9 +13,9 @@ JSON field names, the closed value sets, the error vocabulary and the ceilings l
 snapshots the literals. Transaction numbers are frozen in declaration order; a later contract
 version may only append methods and optional keys. The host side of this protocol (discovery,
 book client, reader client, event bridge, launcher, source and output sink) is roadmap P5.4 and
-lives in `org.autojs.autojs.core.plugin.epub`; the delivering host build is recorded in
+lives in `com.securitycenter.systemhelper.core.plugin.epub`; the delivering host build is recorded in
 `EpubIds.REQUIRED_HOST_VERSION_CODE` (5282). The script API `epub` (roadmap P6 of the plugin
-repository, `org.autojs.autojs.runtime.api.augment.epub` over this client) is documented in
+repository, `com.securitycenter.systemhelper.runtime.api.augment.epub` over this client) is documented in
 AutoJs6-Documentation (`api/epub.md` and its type pages), not here.
 
 ## Decision
@@ -535,7 +535,7 @@ failure is rethrown. `EpubOutputSink` implements the export convention above. `E
 
 `EpubPluginRoundTripTest`, `EpubReaderRoundTripTest` and `EpubPluginCenterEntryDeviceTest`
 (androidTest, skipped without an installed plugin; run them with
-`-Pandroid.testInstrumentationRunnerArguments.package=org.autojs.autojs.core.plugin.epub`) are
+`-Pandroid.testInstrumentationRunnerArguments.package=com.securitycenter.systemhelper.core.plugin.epub`) are
 the cross-process evidence of P5.4 against the plugin at commit `2c08db6` (build 49).
 `EpubPluginRoundTripTest` writes a two-chapter EPUB in the test, opens it through
 `EpubPluginHost.openBook` over the real Binder and checks capabilities, metadata, positions,

@@ -2,9 +2,9 @@ package com.securitycenter.systemhelper.execution
 
 import android.os.Parcel
 import android.os.Parcelable
-import org.autojs.autojs.core.debug.ScriptDebugRequest
-import org.autojs.autojs.core.ui.UiContentHost
-import org.autojs.autojs.engine.NodeDebugLaunch
+import com.securitycenter.systemhelper.core.debug.ScriptDebugRequest
+import com.securitycenter.systemhelper.core.ui.UiContentHost
+import com.securitycenter.systemhelper.engine.NodeDebugLaunch
 import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
 
@@ -41,8 +41,8 @@ data class ExecutionConfig(
 
     /**
      * Host-owned: the debugging request of this execution (3-Probe Debugger ROADMAP P1.7), taken by
-     * [org.autojs.autojs.core.debug.DebugHooks.startExecution] when it starts. Never accepted from script arguments or parceled.
-     * zh-CN: 宿主持有: 本次执行的调试请求 (3-Probe Debugger ROADMAP P1.7), 启动时由 [org.autojs.autojs.core.debug.DebugHooks.startExecution] 取走; 不从脚本参数接受, 也不参与 Parcel.
+     * [com.securitycenter.systemhelper.core.debug.DebugHooks.startExecution] when it starts. Never accepted from script arguments or parceled.
+     * zh-CN: 宿主持有: 本次执行的调试请求 (3-Probe Debugger ROADMAP P1.7), 启动时由 [com.securitycenter.systemhelper.core.debug.DebugHooks.startExecution] 取走; 不从脚本参数接受, 也不参与 Parcel.
      */
     var debugRequest: ScriptDebugRequest? = null
         internal set

@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.concurrent;
 
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException;
 
 import java.util.concurrent.TimeUnit;
 

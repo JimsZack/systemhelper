@@ -14,7 +14,7 @@
     android:paddingEnd="16dp"
     android:paddingBottom="8dp">
 
-    <org.autojs.autojs.core.plugin.center.PluginIconView
+    <com.securitycenter.systemhelper.core.plugin.center.PluginIconView
         android:id="@+id/plugin_update_all_item_icon"
         android:layout_width="40dp"
         android:layout_height="40dp"

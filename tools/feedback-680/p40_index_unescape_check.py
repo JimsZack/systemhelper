@@ -43,7 +43,7 @@ HOST_FILES = f"/sdcard/Android/data/{HOST}/files"
 AUTOJS4 = "io.github.supermonster003.autojs6.plugin.autojs4.runtime"
 COLOR_PICKER = "io.github.supermonster003.autojs6.plugin.three.color.picker"
 BUN = "io.github.supermonster003.autojs6.plugin.bun.runtime"
-CENTER = "org.autojs.autojs.core.plugin.center"
+CENTER = "com.securitycenter.systemhelper.core.plugin.center"
 BACKSLASH = chr(92)
 BIDI_CONTROLS = dict.fromkeys(map(ord, chr(0x2066) + chr(0x2067) + chr(0x2068) + chr(0x2069)))
 UI_DUMP = "/sdcard/Download/p40ui.xml"
@@ -72,8 +72,8 @@ try {
             }
         }
         if (r.instruction && __OPEN__) {
-            Packages.org.autojs.autojs.core.plugin.center.PluginInstructionActivity.Companion.launch(context, "__PKG__",
-                String(r.title), Packages.org.autojs.autojs.core.plugin.center.PluginIndexSource.OFFICIAL,
+            Packages.com.securitycenter.systemhelper.core.plugin.center.PluginInstructionActivity.Companion.launch(context, "__PKG__",
+                String(r.title), Packages.com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource.OFFICIAL,
                 String(r.instruction), null);
             r.opened = true;
         }

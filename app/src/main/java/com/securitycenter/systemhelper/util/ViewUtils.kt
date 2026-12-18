@@ -71,9 +71,9 @@ import com.google.android.material.floatingactionbutton.FloatingActionButton
 import com.google.android.material.snackbar.BaseTransientBottomBar
 import com.google.android.material.snackbar.Snackbar
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.pref.keys.AppearanceKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.runtime.ScriptRuntime
+import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.intelligent.NightModeState
 import com.securitycenter.systemhelper.util.StringUtils.key

@@ -23,7 +23,7 @@ object AutoJs6AccessibilityCompanionContract {
     const val PLUGIN_PERMISSION = AutoJs6HostSettingsContract.PLUGIN_PERMISSION
 
     /** Fully qualified component of the AutoJs6 accessibility service. zh-CN: AutoJs6 无障碍服务的完整组件名. */
-    const val HOST_SERVICE_COMPONENT = "$HOST_PACKAGE_NAME/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+    const val HOST_SERVICE_COMPONENT = "$HOST_PACKAGE_NAME/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 
     /**
      * Additional category on the `org.autojs.plugin.INFO` intent filter of every companion, so that

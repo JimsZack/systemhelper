@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
-import org.autojs.autojs.core.pref.plugin.PluginSettingsCollector
-import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveManifest
+import com.securitycenter.systemhelper.core.pref.plugin.PluginSettingsCollector
+import com.securitycenter.systemhelper.core.pref.plugin.PluginSettingsTransferIOException
 
 /**
  * One plugin row of the category step (docs/settings/ROADMAP.md T26, P16.3 / P16.4), listed after the categories under

@@ -96,7 +96,7 @@
 
 ```
 JNI_GLOBAL
-  -> org.autojs.autojs.engine.BunHostCapabilityBroker
+  -> com.securitycenter.systemhelper.engine.BunHostCapabilityBroker
 ```
 
 ### BN1 F: BunHostCapabilityBroker 4, BunPluginScriptEngine$OutputCallback 0, BunAutomationBridge 4, BunHostCallExecutor 4, AndroidNodeBridgeCapabilityProvider 0, BunPluginScriptEngine 0 in the dump, dump 1431 ms, analysis 6939 ms
@@ -105,7 +105,7 @@ JNI_GLOBAL
 
 ```
 JNI_GLOBAL
-  -> org.autojs.autojs.engine.BunHostCapabilityBroker
+  -> com.securitycenter.systemhelper.engine.BunHostCapabilityBroker
 ```
 
 ### BN2 N: BunHostCapabilityBroker 3, BunPluginScriptEngine$OutputCallback 0, BunAutomationBridge 3, BunHostCallExecutor 3, AndroidNodeBridgeCapabilityProvider 0, BunPluginScriptEngine 0 in the dump, dump 1512 ms, analysis 7168 ms
@@ -114,7 +114,7 @@ JNI_GLOBAL
 
 ```
 JNI_GLOBAL
-  -> org.autojs.autojs.engine.BunHostCapabilityBroker
+  -> com.securitycenter.systemhelper.engine.BunHostCapabilityBroker
 ```
 
 ### BN2 F: BunHostCapabilityBroker 3, BunPluginScriptEngine$OutputCallback 0, BunAutomationBridge 3, BunHostCallExecutor 3, AndroidNodeBridgeCapabilityProvider 0, BunPluginScriptEngine 0 in the dump, dump 2022 ms, analysis 10558 ms
@@ -123,7 +123,7 @@ JNI_GLOBAL
 
 ```
 JNI_GLOBAL
-  -> org.autojs.autojs.engine.BunHostCapabilityBroker
+  -> com.securitycenter.systemhelper.engine.BunHostCapabilityBroker
 ```
 
 ### BN3 N: BunHostCapabilityBroker 1, BunPluginScriptEngine$OutputCallback 0, BunAutomationBridge 1, BunHostCallExecutor 1, AndroidNodeBridgeCapabilityProvider 0, BunPluginScriptEngine 0 in the dump, dump 2197 ms, analysis 9010 ms
@@ -132,7 +132,7 @@ JNI_GLOBAL
 
 ```
 JNI_GLOBAL
-  -> org.autojs.autojs.engine.BunHostCapabilityBroker
+  -> com.securitycenter.systemhelper.engine.BunHostCapabilityBroker
 ```
 
 ### BN3 F: BunHostCapabilityBroker 2, BunPluginScriptEngine$OutputCallback 0, BunAutomationBridge 2, BunHostCallExecutor 2, AndroidNodeBridgeCapabilityProvider 0, BunPluginScriptEngine 0 in the dump, dump 1979 ms, analysis 10174 ms
@@ -141,7 +141,7 @@ JNI_GLOBAL
 
 ```
 JNI_GLOBAL
-  -> org.autojs.autojs.engine.BunHostCapabilityBroker
+  -> com.securitycenter.systemhelper.engine.BunHostCapabilityBroker
 ```
 
 

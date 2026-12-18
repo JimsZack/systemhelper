@@ -1,11 +1,11 @@
 package org.autojs.autojs.rhino
 
 import android.util.Log
-import org.autojs.autojs.core.automator.UiObjectCollection
-import org.autojs.autojs.core.debug.DebugHooks
-import org.autojs.autojs.core.pref.keys.ExtensibilityKeys
-import org.autojs.autojs.runtime.ScriptBridges
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException
+import com.securitycenter.systemhelper.core.automator.UiObjectCollection
+import com.securitycenter.systemhelper.core.debug.DebugHooks
+import com.securitycenter.systemhelper.core.pref.keys.ExtensibilityKeys
+import com.securitycenter.systemhelper.runtime.ScriptBridges
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import com.securitycenter.systemhelper.util.RhinoUtils.isBackgroundThread
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Context

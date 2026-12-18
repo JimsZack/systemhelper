@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.pref.keys.ExplorerKeys.PaneStartDirectory
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys.PaneStartDirectory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

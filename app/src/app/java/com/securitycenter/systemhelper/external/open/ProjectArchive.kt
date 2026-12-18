@@ -4,7 +4,7 @@ import android.content.Context
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
-import org.autojs.autojs.engine.ScriptEngineService
+import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.util.IntentUtils

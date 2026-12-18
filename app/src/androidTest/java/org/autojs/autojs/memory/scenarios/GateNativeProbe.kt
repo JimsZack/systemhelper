@@ -6,8 +6,8 @@ import android.os.Debug
 import android.os.ParcelFileDescriptor
 import android.os.Process
 import android.os.SystemClock
-import org.autojs.autojs.core.image.ImageWrapper
-import org.autojs.autojs.core.opencv.Mat
+import com.securitycenter.systemhelper.core.image.ImageWrapper
+import com.securitycenter.systemhelper.core.opencv.Mat
 import org.json.JSONObject
 import org.mozilla.javascript.ContextFactory
 import java.lang.reflect.Method
@@ -26,7 +26,7 @@ internal object GateNativeProbe {
     /** Classes whose instances hold native memory or framework buffers (counted through VMDebug when allowed). */
     private val INSTANCE_CLASSES = linkedMapOf(
         "bitmap" to "android.graphics.Bitmap",
-        "imageWrapper" to "org.autojs.autojs.core.image.ImageWrapper",
+        "imageWrapper" to "com.securitycenter.systemhelper.core.image.ImageWrapper",
         "cvMat" to "org.opencv.core.Mat",
         "mediaImage" to "android.media.Image",
         "accessibilityNode" to "android.view.accessibility.AccessibilityNodeInfo",
@@ -50,8 +50,8 @@ internal object GateNativeProbe {
     }
 
     /**
-     * Host counters: cheap, read after every run. Mat counters cover org.autojs.autojs.core.opencv.Mat only.
-     * zh-CN: 宿主计数器: 开销很小, 每次运行后读取. Mat 计数只覆盖 org.autojs.autojs.core.opencv.Mat.
+     * Host counters: cheap, read after every run. Mat counters cover com.securitycenter.systemhelper.core.opencv.Mat only.
+     * zh-CN: 宿主计数器: 开销很小, 每次运行后读取. Mat 计数只覆盖 com.securitycenter.systemhelper.core.opencv.Mat.
      */
     fun counters(): JSONObject = JSONObject()
         .put("imagesLive", ImageWrapper.liveCount())

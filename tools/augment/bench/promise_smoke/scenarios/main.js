@@ -56,7 +56,7 @@ out('K3-threads', new Promise(function (r) { threads.start(function () { r('from
 out('K3-java-thread', new Promise(function (r) { javaThread(function () { r('from java thread'); }); }).await());
 
 // A Promise of the host settled on another thread through ScriptPromiseAdapter (as tts / toJsPromise).
-var adapter = new org.autojs.autojs.runtime.api.ScriptPromiseAdapter();
+var adapter = new com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter();
 var adapted = ResultAdapter.promise(adapter);
 javaThread(function () { java.lang.Thread.sleep(20); adapter.resolve('adapter'); });
 out('K5-adapter', adapted.await());

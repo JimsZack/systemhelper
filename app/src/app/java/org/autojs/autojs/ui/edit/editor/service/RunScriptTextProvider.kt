@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.edit.editor.service
 import android.content.Context
 import io.reactivex.Observable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.plugin.jvm.JvmSourceR1Policy
+import com.securitycenter.systemhelper.core.plugin.jvm.JvmSourceR1Policy
 import com.securitycenter.systemhelper.pio.PFiles.write
 import com.securitycenter.systemhelper.script.JvmSourceKind
 import org.autojs.autojs.storage.file.TmpScriptFiles

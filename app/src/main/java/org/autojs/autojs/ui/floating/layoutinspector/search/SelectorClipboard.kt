@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.floating.layoutinspector.search
 
 import android.content.Context
 import android.util.Log
-import org.autojs.autojs.core.accessibility.inspector.SelectorExport
+import com.securitycenter.systemhelper.core.accessibility.inspector.SelectorExport
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

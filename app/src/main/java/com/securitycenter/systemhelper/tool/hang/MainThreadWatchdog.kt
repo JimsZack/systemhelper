@@ -13,9 +13,9 @@ import android.os.Process
 import android.os.SystemClock
 import android.util.Log
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.debug.DebugHooks
-import org.autojs.autojs.core.pref.keys.RunningKeys
-import org.autojs.autojs.engine.ScriptEngineService
+import com.securitycenter.systemhelper.core.debug.DebugHooks
+import com.securitycenter.systemhelper.core.pref.keys.RunningKeys
+import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 import java.util.Locale

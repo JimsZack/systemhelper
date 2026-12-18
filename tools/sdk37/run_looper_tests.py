@@ -24,7 +24,7 @@ def main():
     args.output.mkdir(parents=True, exist_ok=False)
     prefix = [args.adb, '-s', args.serial]
     package = 'com.securitycenter.systemhelper'
-    service = package + '/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher'
+    service = package + '/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher'
 
     def adb(*command, check=True):
         return subprocess.run(prefix + list(command), capture_output=True, text=True,
@@ -44,8 +44,8 @@ def main():
     if service not in services.split(':'):
         raise SystemExit('Enable AutoJs6 accessibility on this emulator before running the probes')
     command = prefix + ['shell', 'am', 'instrument', '-w', '-r', '-e', 'class',
-                        'org.autojs.autojs.core.looper.LooperPlatformCompatibilityDeviceTest,'
-                        'org.autojs.autojs.core.looper.ScriptLooperCompatibilityDeviceTest',
+                        'com.securitycenter.systemhelper.core.looper.LooperPlatformCompatibilityDeviceTest,'
+                        'com.securitycenter.systemhelper.core.looper.ScriptLooperCompatibilityDeviceTest',
                         '-e', 'sdk37.clearInterrupt', args.clear_interrupt,
                         '-e', 'sdk37.poolStarts', args.pool_starts,
                         '-e', 'sdk37.soakMillis', str(args.soak_ms),

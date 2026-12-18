@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.debug
 
-import org.autojs.autojs.core.debug.BreakpointRequest
+import com.securitycenter.systemhelper.core.debug.BreakpointRequest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

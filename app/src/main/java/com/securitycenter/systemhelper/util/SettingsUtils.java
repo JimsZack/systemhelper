@@ -8,7 +8,7 @@ import android.content.pm.PackageManager;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.runtime.api.ProcessShell;
+import com.securitycenter.systemhelper.runtime.api.ProcessShell;
 
 import java.text.MessageFormat;
 

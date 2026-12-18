@@ -4,8 +4,8 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.util.AttributeSet
 import androidx.preference.Preference.SummaryProvider
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.UpdatesKeys
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.UpdatesKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
 import com.securitycenter.systemhelper.util.UpdateUtils
 import com.securitycenter.systemhelper.R

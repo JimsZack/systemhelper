@@ -8,11 +8,11 @@
 // key helpers with the raw stored values instead.
 // zh-CN: P14.1 删除了 Pref 的旧读取入口, P5.2 删除了旧的 *Prefs 对象; "*-readers" 检查改为比较键的帮助函数与原始存储值.
 
-var Pref = org.autojs.autojs.core.pref.Pref.INSTANCE;
-var Keys = org.autojs.autojs.core.pref.keys;
-var Registry = org.autojs.autojs.core.pref.SettingsRegistry;
-var SettingDefault = org.autojs.autojs.core.pref.SettingDefault;
-var Json = org.autojs.autojs.core.pref.SettingsJson;
+var Pref = com.securitycenter.systemhelper.core.pref.Pref.INSTANCE;
+var Keys = com.securitycenter.systemhelper.core.pref.keys;
+var Registry = com.securitycenter.systemhelper.core.pref.SettingsRegistry;
+var SettingDefault = com.securitycenter.systemhelper.core.pref.SettingDefault;
+var Json = com.securitycenter.systemhelper.core.pref.SettingsJson;
 var MARK = 'AJ6SET';
 var sp = Pref.get();
 var res = context.getResources();
@@ -153,7 +153,7 @@ function jsonText(value) {
 }
 
 function readValue(k) {
-    if (k instanceof org.autojs.autojs.core.pref.SettingKey.Enum) return k.storedKeyOrDefault();
+    if (k instanceof com.securitycenter.systemhelper.core.pref.SettingKey.Enum) return k.storedKeyOrDefault();
     // A java.lang.Float may reach the script wrapped, whose String() is "0.0" rather than "0".
     // zh-CN: java.lang.Float 可能以包装对象到达脚本, 其 String() 为 "0.0" 而不是 "0".
     var value = k.getOrNull();
@@ -195,7 +195,7 @@ function checkDomain(domainName) {
 var CALLERS = {
     AppearanceKeys: function () {
         var A = Keys.AppearanceKeys;
-        var Language = org.autojs.autojs.core.pref.Language;
+        var Language = com.securitycenter.systemhelper.core.pref.Language;
         var ViewUtils = com.securitycenter.systemhelper.util.ViewUtils.INSTANCE;
         var ThemeColor = org.autojs.autojs.theme.ThemeColor;
         check('appearance-language', function () {
@@ -447,18 +447,18 @@ var CALLERS = {
             var raw = sp.getString(U.IGNORED_UPDATES.getName(), null);
             var set = U.ignoredUpdates();
             if (raw === null) return set.size() === 0 || 'missing key is not empty';
-            var encoded = org.autojs.autojs.core.pref.SettingsJson.INSTANCE.encodeStringList(set);
+            var encoded = com.securitycenter.systemhelper.core.pref.SettingsJson.INSTANCE.encodeStringList(set);
             return expect(encoded, raw, 'text written back');
         });
     },
     ConsoleKeys: function () {
         check('console-time-settings', function () {
-            var entries = org.autojs.autojs.core.console.ConsoleTimeSettings.values();
+            var entries = com.securitycenter.systemhelper.core.console.ConsoleTimeSettings.values();
             var bad = [];
             for (var i = 0; i < entries.length; i++) {
                 var e = entries[i];
                 if (!same(e.isTimeVisible(), sp.getBoolean(e.getVisibleKey().getName(), e.getDefaultVisible()))) bad.push(e + ' visible');
-                var pattern = org.autojs.autojs.core.console.ConsoleLogFormat.INSTANCE.normalizeTimePattern(sp.getString(e.getFormatKey().getName(), 'HH:mm:ss.SSS'));
+                var pattern = com.securitycenter.systemhelper.core.console.ConsoleLogFormat.INSTANCE.normalizeTimePattern(sp.getString(e.getFormatKey().getName(), 'HH:mm:ss.SSS'));
                 if (!same(e.getTimeFormat(), pattern)) bad.push(e + ' format');
             }
             return bad.length === 0 || bad.join(' ');
@@ -489,7 +489,7 @@ var CALLERS = {
     PluginCenterKeys: function () {
         var P = Keys.PluginCenterKeys;
         check('plugin-center-online-settings', function () {
-            var S = org.autojs.autojs.core.plugin.center.PluginOnlineSettingsStore.INSTANCE;
+            var S = com.securitycenter.systemhelper.core.plugin.center.PluginOnlineSettingsStore.INSTANCE;
             return same(S.isOfficialEnabled(), P.PLUGIN_CENTER_SHOW_OFFICIAL_PLUGINS.get())
                 && same(S.isThirdPartyEnabled(), P.PLUGIN_CENTER_SHOW_THIRD_PARTY_PLUGINS.get())
                 && same(S.isAutoCheckUpdatesEnabled(), P.PLUGIN_CENTER_AUTO_CHECK_UPDATES.get()) || 'online settings';

@@ -11,12 +11,12 @@ import io.reactivex.subjects.BehaviorSubject
 import io.reactivex.subjects.Subject
 import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.core.http.LocalNetworkDiagnostics
-import org.autojs.autojs.core.pref.keys.ConnectionKeys
+import com.securitycenter.systemhelper.core.http.LocalNetworkDiagnostics
+import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.pluginclient.JsonSocket.HANDSHAKE_TIMEOUT
-import org.autojs.autojs.runtime.ScriptRuntime
+import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.NetworkUtils
 import com.securitycenter.systemhelper.util.ThreadUtils
 import com.securitycenter.systemhelper.util.ViewUtils

@@ -2,12 +2,12 @@ package org.autojs.autojs.apkbuilder
 
 import android.os.IBinder
 import androidx.annotation.VisibleForTesting
-import org.autojs.autojs.core.plugin.barcode.BarcodePluginHost
-import org.autojs.autojs.core.plugin.mediainfo.MediainfoPluginHost
-import org.autojs.autojs.core.plugin.ocr.OcrPluginHost
-import org.autojs.autojs.core.plugin.text.OpenccPluginHost
-import org.autojs.autojs.core.plugin.text.Pinyin4jPluginHost
-import org.autojs.autojs.core.plugin.text.PinyinPluginHost
+import com.securitycenter.systemhelper.core.plugin.barcode.BarcodePluginHost
+import com.securitycenter.systemhelper.core.plugin.mediainfo.MediainfoPluginHost
+import com.securitycenter.systemhelper.core.plugin.ocr.OcrPluginHost
+import com.securitycenter.systemhelper.core.plugin.text.OpenccPluginHost
+import com.securitycenter.systemhelper.core.plugin.text.Pinyin4jPluginHost
+import com.securitycenter.systemhelper.core.plugin.text.PinyinPluginHost
 import org.autojs.plugin.common.api.IPluginInfoProvider
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract

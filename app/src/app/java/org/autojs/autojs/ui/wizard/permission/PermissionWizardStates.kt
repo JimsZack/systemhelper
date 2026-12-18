@@ -15,7 +15,7 @@ import com.securitycenter.systemhelper.permission.VivoBackgroundPopupPermission
 import com.securitycenter.systemhelper.permission.WriteSecureSettingsPermission
 import com.securitycenter.systemhelper.permission.WriteSystemSettingsPermission
 import com.securitycenter.systemhelper.permission.XiaomiBackgroundPopupPermission
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.service.NotificationService
 import com.securitycenter.systemhelper.util.RomUtils
 import com.securitycenter.systemhelper.util.RootUtils

@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.edit.keyboard
 
 import android.content.Context
-import org.autojs.autojs.core.pref.keys.EditorKeyboardKeys
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeyboardKeys
 import org.json.JSONArray
 import org.json.JSONObject
 

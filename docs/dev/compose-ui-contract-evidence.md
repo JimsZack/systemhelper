@@ -85,7 +85,7 @@ adb -s <serial> shell am instrument -w -r -e class org.autojs.plugin.compose.api
 ```
 
 Host integration uses the existing isolated `-PcomposeUiSpike=true` package and
-`:app:testAppDebugUnitTest --tests org.autojs.autojs.core.plugin.compose.ComposeUiSharedClasspathTest`,
+`:app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.core.plugin.compose.ComposeUiSharedClasspathTest`,
 `:app:assembleAppDebug`, `:app:assembleAppDebugAndroidTest`, and ComposeUiSpikeDeviceTest.
 Plugin verification uses its normal JVM/build/lint/distribution gates and
 `.python/verify_apk_classpath.py`. No external app, release/index or remote Git write was performed.

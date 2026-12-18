@@ -21,7 +21,7 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.util.Log
 import android.widget.TextView
-import org.autojs.autojs.runtime.api.Device
+import com.securitycenter.systemhelper.runtime.api.Device
 import com.securitycenter.systemhelper.service.ForegroundService
 import org.json.JSONObject
 import java.io.File

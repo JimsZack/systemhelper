@@ -14,7 +14,7 @@ import android.os.IBinder
 import android.os.Looper
 import android.util.Log
 import androidx.core.app.NotificationCompat
-import org.autojs.autojs.core.plugin.python.PythonLongRunningExecutionRegistry
+import com.securitycenter.systemhelper.core.plugin.python.PythonLongRunningExecutionRegistry
 import org.autojs.autojs.HostUi
 import com.securitycenter.systemhelper.R
 

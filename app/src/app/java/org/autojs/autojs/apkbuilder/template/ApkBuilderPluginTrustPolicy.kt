@@ -1,8 +1,8 @@
 package org.autojs.autojs.apkbuilder.template
 
 import android.content.Context
-import org.autojs.autojs.core.plugin.center.PluginSignatureUtils
-import org.autojs.autojs.core.plugin.center.PluginTrustManager
+import com.securitycenter.systemhelper.core.plugin.center.PluginSignatureUtils
+import com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager
 import com.securitycenter.systemhelper.BuildConfig
 
 /**

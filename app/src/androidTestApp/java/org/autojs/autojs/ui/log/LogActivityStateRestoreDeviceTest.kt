@@ -9,10 +9,10 @@ import android.widget.TextView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.console.ConsoleView
-import org.autojs.autojs.ui.ActivityRecreationSupport
-import org.autojs.autojs.ui.ActivityRecreationSupport.Path
+import com.securitycenter.systemhelper.AutoJs
+import com.securitycenter.systemhelper.core.console.ConsoleView
+import com.securitycenter.systemhelper.ui.ActivityRecreationSupport
+import com.securitycenter.systemhelper.ui.ActivityRecreationSupport.Path
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

@@ -2,13 +2,13 @@ package org.autojs.autojs.ui.settings.codegen
 
 import android.content.Context
 import android.content.SharedPreferences
-import org.autojs.autojs.core.accessibility.codegen.model.ModelPackageReader
-import org.autojs.autojs.core.accessibility.codegen.store.CurrentModelSelection
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogRepository
-import org.autojs.autojs.core.accessibility.codegen.store.ModelStore
-import org.autojs.autojs.core.pref.keys.LayoutInspectorKeys
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.SharedPreferencesStore
+import com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelPackageReader
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.CurrentModelSelection
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogRepository
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelStore
+import com.securitycenter.systemhelper.core.pref.keys.LayoutInspectorKeys
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.SharedPreferencesStore
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.io.IOException

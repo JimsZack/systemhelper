@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.util;
 
-import org.autojs.autojs.runtime.api.modules.util.VersionCodesInfoGenerated;
+import com.securitycenter.systemhelper.runtime.api.modules.util.VersionCodesInfoGenerated;
 
 /**
  * Created by Stardust on Apr 3, 2017.

@@ -1,7 +1,7 @@
 package org.autojs.autojs.theme.app
 
 import android.content.Context
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.theme.ScriptUndoRules
 import org.autojs.autojs.theme.ScriptUndoSnapshot
 import org.autojs.autojs.theme.ThemeChangeNotifier

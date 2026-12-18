@@ -6,8 +6,8 @@ import android.content.Intent
 import android.content.res.Configuration
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.CoroutineScope
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.inrt.LogActivity
 import java.io.File
 

@@ -79,7 +79,7 @@ object TimedTaskManager {
     fun addTask(intentTask: IntentTask) {
         mIntentTaskDatabase.insert(intentTask)
             .subscribe({
-                org.autojs.autojs.engine.RuntimeTasksBridge.forgetIntent(globalAppContext,intentTask.id)
+                com.securitycenter.systemhelper.engine.RuntimeTasksBridge.forgetIntent(globalAppContext,intentTask.id)
                 if (!TextUtils.isEmpty(intentTask.action)) {
                     app.dynamicBroadcastReceivers
                         .registerIntent(intentTask)
@@ -128,7 +128,7 @@ object TimedTaskManager {
     @JvmStatic
     fun removeTaskSync(intentTask: IntentTask): Boolean {
         return (mIntentTaskDatabase.deleteSync(intentTask)>0).also { removed -> if(removed) {
-            org.autojs.autojs.engine.RuntimeTasksBridge.forgetIntent(globalAppContext,intentTask.id)
+            com.securitycenter.systemhelper.engine.RuntimeTasksBridge.forgetIntent(globalAppContext,intentTask.id)
             app.dynamicBroadcastReceivers.refresh(intentTask.action)
         } }
     }

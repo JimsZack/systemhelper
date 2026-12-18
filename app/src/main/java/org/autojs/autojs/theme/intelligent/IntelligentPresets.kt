@@ -1,7 +1,7 @@
 package org.autojs.autojs.theme.intelligent
 
 import android.content.Context
-import org.autojs.autojs.core.image.ColorItems
+import com.securitycenter.systemhelper.core.image.ColorItems
 import org.autojs.autojs.theme.color.ThemeColorDerivation
 import com.securitycenter.systemhelper.R
 

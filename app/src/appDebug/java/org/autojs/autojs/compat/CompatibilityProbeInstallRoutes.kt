@@ -2,7 +2,7 @@ package org.autojs.autojs.compat
 
 import android.content.Context
 import android.net.Uri
-import org.autojs.autojs.core.plugin.installer.PackageInstallRouter
+import com.securitycenter.systemhelper.core.plugin.installer.PackageInstallRouter
 import java.io.File
 
 /**

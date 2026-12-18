@@ -3,8 +3,8 @@ package org.autojs.autojs.ui.jvm
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.core.plugin.jvm.AndroidJvmSourceTransport
-import org.autojs.autojs.core.plugin.jvm.JvmSourceProviderLanguagePolicy
+import com.securitycenter.systemhelper.core.plugin.jvm.AndroidJvmSourceTransport
+import com.securitycenter.systemhelper.core.plugin.jvm.JvmSourceProviderLanguagePolicy
 import com.securitycenter.systemhelper.script.JvmSourceKind
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R

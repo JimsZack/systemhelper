@@ -1,10 +1,10 @@
 package org.autojs.autojs.ui.edit.debug
 
-import org.autojs.autojs.core.debug.DataAccessType
-import org.autojs.autojs.core.debug.DataBreakpointHit
-import org.autojs.autojs.core.debug.DataBreakpointInfo
-import org.autojs.autojs.core.debug.DataBreakpointProblem
-import org.autojs.autojs.core.debug.DataBreakpointRequest
+import com.securitycenter.systemhelper.core.debug.DataAccessType
+import com.securitycenter.systemhelper.core.debug.DataBreakpointHit
+import com.securitycenter.systemhelper.core.debug.DataBreakpointInfo
+import com.securitycenter.systemhelper.core.debug.DataBreakpointProblem
+import com.securitycenter.systemhelper.core.debug.DataBreakpointRequest
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

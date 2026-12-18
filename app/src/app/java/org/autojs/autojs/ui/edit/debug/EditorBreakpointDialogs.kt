@@ -10,8 +10,8 @@ import android.widget.RadioButton
 import android.widget.TextView
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.debug.HitCondition
-import org.autojs.autojs.core.debug.LogMessageTemplate
+import com.securitycenter.systemhelper.core.debug.HitCondition
+import com.securitycenter.systemhelper.core.debug.LogMessageTemplate
 import com.securitycenter.systemhelper.pio.PFiles
 import com.securitycenter.systemhelper.util.DialogUtils
 import com.securitycenter.systemhelper.R

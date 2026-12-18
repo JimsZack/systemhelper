@@ -5,10 +5,10 @@ import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import androidx.core.content.pm.PackageInfoCompat
-import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
-import org.autojs.autojs.core.plugin.center.PluginDefaultEnabledPolicy
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.center.PluginTrustManager
+import com.securitycenter.systemhelper.core.plugin.center.PluginCapabilityResolver
+import com.securitycenter.systemhelper.core.plugin.center.PluginDefaultEnabledPolicy
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.debug.adapter.api.DebugAdapterActions
 import org.autojs.plugin.debug.adapter.api.DebugAdapterContract

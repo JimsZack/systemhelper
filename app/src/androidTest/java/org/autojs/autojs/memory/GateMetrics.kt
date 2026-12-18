@@ -1,8 +1,8 @@
 package org.autojs.autojs.memory
 
 import android.os.SystemClock
-import org.autojs.autojs.runtime.memory.MemoryDiagnostics
-import org.autojs.autojs.runtime.memory.MemoryDiagnosticsCore
+import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnostics
+import com.securitycenter.systemhelper.runtime.memory.MemoryDiagnosticsCore
 import org.json.JSONObject
 import java.lang.ref.Reference
 

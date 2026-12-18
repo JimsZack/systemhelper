@@ -22,7 +22,7 @@ RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnit
 CLASSES = [
     'org.autojs.autojs.ui.floating.CircularMenuMoreDialogInstrumentationTest',
     'org.autojs.autojs.app.CircularMenuOperationDialogInstrumentationTest',
-    'org.autojs.autojs.runtime.api.WrappedShizukuTopActivityInstrumentationTest',
+    'com.securitycenter.systemhelper.runtime.api.WrappedShizukuTopActivityInstrumentationTest',
 ]
 
 

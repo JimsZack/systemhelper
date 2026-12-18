@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.edit.editor.service
 
 import java.io.File
-import org.autojs.autojs.core.plugin.typescript.TypeScriptEditorDefinitionTargetResolver
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptEditorDefinitionTargetResolver
 
 internal object EditorDefinitionNavigationDispatcher {
 

@@ -18,7 +18,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 43 object(s): androidx.lifecycle.ReportFragment, androidx.work.impl.background.systemjob.SystemJobService, com.evernote.android.job.JobRescheduleService, org.autojs.autojs.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, org.autojs.autojs.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, org.autojs.autojs.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, org.autojs.autojs.engine.LuaPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
+watched 43 object(s): androidx.lifecycle.ReportFragment, androidx.work.impl.background.systemjob.SystemJobService, com.evernote.android.job.JobRescheduleService, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, com.securitycenter.systemhelper.engine.LuaPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
 max retained reported: 0
 watched lua bridge objects: 18 (BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, BinderLuaEngineRuntimeBackend$BinderRemoteSession)
 script output lines: 6 / 6 runs, errors 0
@@ -33,7 +33,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, org.autojs.autojs.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, org.autojs.autojs.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, org.autojs.autojs.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, org.autojs.autojs.engine.LuaPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, com.securitycenter.systemhelper.engine.LuaPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
 max retained reported: 0
 watched lua bridge objects: 18 (BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, BinderLuaEngineRuntimeBackend$BinderRemoteSession)
 script output lines: 8 / 6 runs, errors 0
@@ -47,7 +47,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, org.autojs.autojs.engine.AndroidNodeBridgeCapabilityProvider, org.autojs.autojs.engine.NodeJsHostCapabilityBroker, org.autojs.autojs.engine.NodePluginJavaScriptEngine, org.autojs.autojs.external.open.RunIntentActivity, org.autojs.autojs.runtime.ScriptRuntime
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider, com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker, com.securitycenter.systemhelper.engine.NodePluginJavaScriptEngine, org.autojs.autojs.external.open.RunIntentActivity, com.securitycenter.systemhelper.runtime.ScriptRuntime
 max retained reported: 0
 watched node bridge objects: 12 (AndroidNodeBridgeCapabilityProvider, NodeJsHostCapabilityBroker)
 script output lines: 6 / 6 runs, errors 0
@@ -61,7 +61,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, org.autojs.autojs.engine.AndroidNodeBridgeCapabilityProvider, org.autojs.autojs.engine.NodeJsHostCapabilityBroker, org.autojs.autojs.engine.NodePluginJavaScriptEngine, org.autojs.autojs.external.open.RunIntentActivity, org.autojs.autojs.runtime.ScriptRuntime
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider, com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker, com.securitycenter.systemhelper.engine.NodePluginJavaScriptEngine, org.autojs.autojs.external.open.RunIntentActivity, com.securitycenter.systemhelper.runtime.ScriptRuntime
 max retained reported: 0
 watched node bridge objects: 12 (AndroidNodeBridgeCapabilityProvider, NodeJsHostCapabilityBroker)
 script output lines: 8 / 6 runs, errors 0

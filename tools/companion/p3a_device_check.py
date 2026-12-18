@@ -106,7 +106,7 @@ files.write(new java.io.File(ctx.getFilesDir(), '%RESULT%').getPath(), JSON.stri
 """
 
 LOCAL_JS = p1.OPEN_JS + """
-var Wz = org.autojs.autojs.core.plugin.center.wizard;
+var Wz = com.securitycenter.systemhelper.core.plugin.center.wizard;
 var dir = new java.io.File(ctx.getFilesDir(), 'companion-p3a');
 var src = new java.io.File(dir, '%NAME%.apk');
 var resultFile = new java.io.File(dir, 'result-%NAME%.json');

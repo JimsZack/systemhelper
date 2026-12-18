@@ -115,8 +115,8 @@ Full host JVM/lint, inrt assembly/device execution and remote CI were not rerun 
 the reported counts describe the selected Compose/augmentation tests and app build variants only.
 
 Reproduction uses host tasks `:app:testAppDebugUnitTest` (filters
-`org.autojs.autojs.core.plugin.compose.*`, `org.autojs.autojs.runtime.api.augment.compose.*`,
-`org.autojs.autojs.runtime.api.augment.Augmentable*Test`),
+`com.securitycenter.systemhelper.core.plugin.compose.*`, `com.securitycenter.systemhelper.runtime.api.augment.compose.*`,
+`com.securitycenter.systemhelper.runtime.api.augment.Augmentable*Test`),
 `:plugin-api:compose-ui-api:testDebugUnitTest`, `:app:assembleAppDebug`,
 `:app:assembleAppDebugAndroidTest`, `:app:assembleAppRelease` and
 `:app:verifyComposeUiSharedClasspath`. Set `-PcomposeUiSpike=true` and disable build-number/time

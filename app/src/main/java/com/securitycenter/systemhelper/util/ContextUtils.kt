@@ -8,7 +8,7 @@ import androidx.annotation.ColorInt
 import androidx.annotation.ColorRes
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.ContextCompat
-import org.autojs.autojs.core.pref.Language
+import com.securitycenter.systemhelper.core.pref.Language
 
 object ContextUtils {
 

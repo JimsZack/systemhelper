@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 
 /**
  * The user's layout of the file and directory menus of the file manager (docs/explorer/ROADMAP.md D20 / T23): a tree of

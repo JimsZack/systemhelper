@@ -12,9 +12,9 @@ import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.disposables.CompositeDisposable
-import org.autojs.autojs.core.accessibility.diagnostics.A11yServiceInfoFormat
-import org.autojs.autojs.core.pref.SettingKey
-import org.autojs.autojs.core.pref.StateKey
+import com.securitycenter.systemhelper.core.accessibility.diagnostics.A11yServiceInfoFormat
+import com.securitycenter.systemhelper.core.pref.SettingKey
+import com.securitycenter.systemhelper.core.pref.StateKey
 import org.autojs.autojs.ui.common.ManagerSettingsSection
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import com.securitycenter.systemhelper.util.ClipboardUtils

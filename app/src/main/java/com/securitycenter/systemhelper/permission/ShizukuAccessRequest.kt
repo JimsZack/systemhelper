@@ -6,7 +6,7 @@ import android.os.Handler
 import android.os.Looper
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku

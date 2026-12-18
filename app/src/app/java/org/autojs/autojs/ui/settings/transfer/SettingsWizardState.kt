@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.core.pref.archive.SettingsArchiveException
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveException
 
 /**
  * The state of a settings wizard (docs/settings/ROADMAP.md T10): which wizard runs, the step it shows and every choice

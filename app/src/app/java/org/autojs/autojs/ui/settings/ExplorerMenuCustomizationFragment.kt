@@ -25,9 +25,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionRegistry
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.theme.widget.ThemeColorSwitch
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
 import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization

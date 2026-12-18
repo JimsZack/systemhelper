@@ -6,7 +6,7 @@
 let img = (function () {
     let b = android.graphics.Bitmap.createBitmap(64, 64, android.graphics.Bitmap.Config.ARGB_8888);
     new android.graphics.Canvas(b).drawARGB(255, 255, 255, 255);
-    return org.autojs.autojs.core.image.ImageWrapper.ofBitmap(runtime, b);
+    return com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(runtime, b);
 })();
 time("ok images.pixel", () => { try { images.pixel(img, 4, 4); } catch (e) { } });
 time("ok images.getSize", () => { try { images.getSize(img); } catch (e) { } });

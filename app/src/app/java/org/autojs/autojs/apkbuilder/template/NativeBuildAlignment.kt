@@ -1,6 +1,6 @@
 package org.autojs.autojs.apkbuilder.template
 
-import org.autojs.autojs.core.plugin.nativealign.NativeLibraryAlignment
+import com.securitycenter.systemhelper.core.plugin.nativealign.NativeLibraryAlignment
 import java.io.File
 import java.util.zip.ZipFile
 

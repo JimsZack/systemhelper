@@ -41,7 +41,7 @@ py -3.12 -I -u tools/augment/device_r2.py -s QV710AF65F --verify --warmup 100 --
 py -3.12 -I tools/augment/device_profile.py -s SERIAL [--seconds 8] "base64.encode()" "isNullish(null)"
 ```
 
-每个表达式单独一个脚本, 在 try / catch 循环中运行 `--seconds` 秒以上, 期间以 `simpleperf record --app` 采样宿主进程 (debug 宿主可调试, 解释执行与 JIT 编译的 Java 帧都带方法名). 每个表达式只打印两项: 脚本自己测得的每次耗时, 以及仍在 ART 解释器中执行 (帧在 `base.apk!classesNN.dex` 中) 的模块层 (`org.autojs.autojs.runtime.api.modules`) 与 Rhino (`org.mozilla.javascript`) 方法及其包含占比. 按附录 A 暖机后的进程中模块层应当一项都没有. ROADMAP P2.4 发现过一个长时间运行的宿主进程, 其中模块层热路径上的方法一直停在解释器, 失败调用因此为 Rhino 自身错误的 1.13-1.46 倍; 计时 (R2) 前后各跑一次, 可排除这种状态. 设备上只临时写 `/data/local/tmp/aj6_profile.data`, 用完即删. 需要系统自带的 simpleperf: XQ-AT72 (Android 12) 有, G8441 (Android 9) 没有, NDK r26 的 simpleperf 在 G8441 上无法链接.
+每个表达式单独一个脚本, 在 try / catch 循环中运行 `--seconds` 秒以上, 期间以 `simpleperf record --app` 采样宿主进程 (debug 宿主可调试, 解释执行与 JIT 编译的 Java 帧都带方法名). 每个表达式只打印两项: 脚本自己测得的每次耗时, 以及仍在 ART 解释器中执行 (帧在 `base.apk!classesNN.dex` 中) 的模块层 (`com.securitycenter.systemhelper.runtime.api.modules`) 与 Rhino (`org.mozilla.javascript`) 方法及其包含占比. 按附录 A 暖机后的进程中模块层应当一项都没有. ROADMAP P2.4 发现过一个长时间运行的宿主进程, 其中模块层热路径上的方法一直停在解释器, 失败调用因此为 Rhino 自身错误的 1.13-1.46 倍; 计时 (R2) 前后各跑一次, 可排除这种状态. 设备上只临时写 `/data/local/tmp/aj6_profile.data`, 用完即删. 需要系统自带的 simpleperf: XQ-AT72 (Android 12) 有, G8441 (Android 9) 没有, NDK r26 的 simpleperf 在 G8441 上无法链接.
 
 ## device_surface_snapshot.py: 真机 API 表面快照
 
@@ -239,7 +239,7 @@ py -3.12 -I tools/augment/surface_gate.py [--diff | --update] [--limit N]
 有意改动脚本 API 表面时, 先跑单测, 再用 `--update` 把实际结果复制成基线, 与改动放在同一个提交里:
 
 ```
-gradlew :app:testAppDebugUnitTest --tests org.autojs.autojs.runtime.api.modules.ScriptSurfaceGateTest
+gradlew :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.runtime.api.modules.ScriptSurfaceGateTest
 py -3.12 -I tools/augment/surface_gate.py --update
 ```
 

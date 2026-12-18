@@ -5,7 +5,7 @@ import android.content.Context
 import android.graphics.Paint
 import android.view.View
 import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
-import org.autojs.autojs.core.pref.keys.AppearanceKeys
+import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.theme.color.ThemeColorDerivation
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.util.ViewUtils

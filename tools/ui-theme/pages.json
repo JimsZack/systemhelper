@@ -63,7 +63,7 @@
     {
       "id": "plugin-center",
       "title": "Plugin Center",
-      "activity": "org.autojs.autojs.core.plugin.center.PluginCenterActivity",
+      "activity": "com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity",
       "fixtures": ["pluginIndex"],
       "guards": ["pluginCenterEmptyHint"]
     }

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.archive.SettingsPassword
+import com.securitycenter.systemhelper.core.pref.archive.SettingsPassword
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap
 

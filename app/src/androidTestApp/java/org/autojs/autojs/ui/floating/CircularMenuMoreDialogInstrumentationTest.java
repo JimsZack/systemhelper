@@ -10,7 +10,7 @@ import androidx.annotation.Nullable;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.test.platform.app.InstrumentationRegistry;
 import com.afollestad.materialdialogs.MaterialDialog;
-import org.autojs.autojs.runtime.api.WrappedShizuku;
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku;
 import com.securitycenter.systemhelper.R;
 import org.junit.After;
 import org.junit.Before;

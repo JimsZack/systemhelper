@@ -131,11 +131,11 @@ resources.arsc 2,563,892 字节 (不压缩存储, zip 内 2,563,892 字节), 全
 | org.autojs | 114,872 | 11.80 |
 | org.autojs.autojs | 105,916 | 10.82 |
 | androidx | 40,779 | 3.91 |
-| org.autojs.autojs.core | 39,024 | 3.82 |
-| org.autojs.autojs.runtime | 37,457 | 3.67 |
+| com.securitycenter.systemhelper.core | 39,024 | 3.82 |
+| com.securitycenter.systemhelper.runtime | 37,457 | 3.67 |
 | kotlin | 26,845 | 2.37 |
 | com | 24,445 | 2.20 |
-| org.autojs.autojs.engine | 11,890 | 1.59 |
+| com.securitycenter.systemhelper.engine | 11,890 | 1.59 |
 | org.mozilla | 14,477 | 1.47 |
 | kotlin.reflect | 16,440 | 1.45 |
 | kotlin.reflect.jvm | 16,117 | 1.42 |

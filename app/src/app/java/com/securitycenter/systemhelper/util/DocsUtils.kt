@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.util
 
-import org.autojs.autojs.core.pref.keys.GeneralKeys
+import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 

@@ -2,7 +2,7 @@ package org.autojs.autojs.storage.history
 
 import android.content.Context
 import android.util.Log
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import org.autojs.autojs.storage.file.EmergencyDraftDirectoryGuard
 import org.autojs.autojs.storage.history.TrashBlobStore.Companion.TRASH_BLOB_DIR_REL
 import java.io.File

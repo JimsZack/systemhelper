@@ -50,15 +50,15 @@ INRT_TIMEOUT_SECONDS = 180
 APP_PACKAGE = "com.securitycenter.systemhelper"
 CALLBACK_FIXTURES = f"/sdcard/Android/data/{APP_PACKAGE}/files/java-callback-fixtures"
 RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
-LOOPER = "org.autojs.autojs.core.looper.ScriptLooperCompatibilityDeviceTest"
-JAVA_CALLBACKS = "org.autojs.autojs.engine.RuntimeJavaCallbacksNativeTest"
+LOOPER = "com.securitycenter.systemhelper.core.looper.ScriptLooperCompatibilityDeviceTest"
+JAVA_CALLBACKS = "com.securitycenter.systemhelper.engine.RuntimeJavaCallbacksNativeTest"
 DEFAULT_CLASSES = [
-    "org.autojs.autojs.engine.RhinoConstScopingDeviceTest",
-    "org.autojs.autojs.engine.RhinoClassSyntaxDeviceTest",
-    "org.autojs.autojs.engine.RhinoAsyncDeviceTest",
-    "org.autojs.autojs.engine.RhinoUnicodePropertyEscapeDeviceTest",
-    "org.autojs.autojs.core.ui.widget.JsListViewDataBindingDeviceTest",
-    "org.autojs.autojs.runtime.api.modules.images.ImagesResizeRhinoInstrumentationTest",
+    "com.securitycenter.systemhelper.engine.RhinoConstScopingDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoClassSyntaxDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoAsyncDeviceTest",
+    "com.securitycenter.systemhelper.engine.RhinoUnicodePropertyEscapeDeviceTest",
+    "com.securitycenter.systemhelper.core.ui.widget.JsListViewDataBindingDeviceTest",
+    "com.securitycenter.systemhelper.runtime.api.modules.images.ImagesResizeRhinoInstrumentationTest",
     "org.autojs.autojs.rhino.KotlinReflectionDeviceTest",
     "org.autojs.autojs.rhino.AndroidClassLoaderRawDexDeviceTest",
     "org.autojs.autojs.rhino.ClassFileDexerDeviceTest",

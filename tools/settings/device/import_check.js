@@ -44,7 +44,7 @@ function check(name, ok, detail) {
     out((ok ? 'PASS ' : 'FAIL ') + name + (detail ? ' ' + detail : ''));
 }
 
-var pref = Packages.org.autojs.autojs.core.pref;
+var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
 var keys = pref.keys;
 var Category = pref.SettingCategory;
@@ -418,7 +418,7 @@ function deployPrepare() {
     var state = readState();
     var directory = 'aj6-deploy-check-' + java.lang.System.currentTimeMillis();
     var fonts = Packages.org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager.get(context);
-    var installer = new Packages.org.autojs.autojs.core.pref.deploy.AndroidEditorFontInstaller(context);
+    var installer = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidEditorFontInstaller(context);
     var catalog = fonts.catalog();
     var font = null;
     if (catalog) {
@@ -469,9 +469,9 @@ function deployVerify() {
     var state = readState();
     var directoryKey = String(stored(keys.ExplorerKeys.WORKING_DIRECTORY));
     var fontKey = String(stored(keys.EditorKeys.ACE_EDITOR_FONT));
-    var device = new Packages.org.autojs.autojs.core.pref.deploy.AndroidDeployments(context);
+    var device = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidDeployments(context);
     var created = device.directory(state.deployDirectory).isDirectory();
-    var installer = new Packages.org.autojs.autojs.core.pref.deploy.AndroidEditorFontInstaller(context);
+    var installer = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidEditorFontInstaller(context);
     var fontInstalled = state.deployFont ? installer.isInstalled(state.deployFont) : false;
     out('INFO storage access ' + device.hasStorageAccess() + ', Ace editor plugin ' + device.hasAceEditorPlugin());
     if (AJ6_EXPECT === 'deployed') {
@@ -780,7 +780,7 @@ function restore() {
     });
     // A directory and a font that c.zip deployed (P7.6) are removed again.
     if (state.deployDirectory) {
-        var made = new Packages.org.autojs.autojs.core.pref.deploy.AndroidDeployments(context).directory(state.deployDirectory);
+        var made = new Packages.com.securitycenter.systemhelper.core.pref.deploy.AndroidDeployments(context).directory(state.deployDirectory);
         if (made.isDirectory()) deleteDirectory(made);
     }
     if (state.deployFont) Packages.org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager.get(context).delete(state.deployFont);

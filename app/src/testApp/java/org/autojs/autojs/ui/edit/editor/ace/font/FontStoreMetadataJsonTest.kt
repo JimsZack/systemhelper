@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.edit.editor.ace.font
 
 import com.google.gson.Gson
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

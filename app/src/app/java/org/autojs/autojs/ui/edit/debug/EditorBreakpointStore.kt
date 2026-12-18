@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.edit.debug
 
 import android.content.Context
 import android.util.Log
-import org.autojs.autojs.core.debug.BreakpointRequest
+import com.securitycenter.systemhelper.core.debug.BreakpointRequest
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File

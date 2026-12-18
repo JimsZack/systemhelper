@@ -27,11 +27,11 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeoutOrNull
-import org.autojs.autojs.core.plugin.PluginAutoWake
-import org.autojs.autojs.core.plugin.PluginStopRecovery
-import org.autojs.autojs.core.plugin.RemoteDebugEntry
-import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.plugin.PluginAutoWake
+import com.securitycenter.systemhelper.core.plugin.PluginStopRecovery
+import com.securitycenter.systemhelper.core.plugin.RemoteDebugEntry
+import com.securitycenter.systemhelper.core.plugin.center.PluginStateChangeRegistry
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.pluginclient.DebugTunnelFrame
 import com.securitycenter.systemhelper.pluginclient.DevDebugTunnels
 import com.securitycenter.systemhelper.util.ViewUtils

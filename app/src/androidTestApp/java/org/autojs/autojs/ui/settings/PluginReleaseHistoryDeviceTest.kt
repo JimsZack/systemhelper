@@ -16,8 +16,8 @@ import androidx.test.runner.lifecycle.Stage
 import androidx.recyclerview.widget.RecyclerView
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.center.PluginCenterItem
-import org.autojs.autojs.core.plugin.center.PluginInfoDialogManager
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterItem
+import com.securitycenter.systemhelper.core.plugin.center.PluginInfoDialogManager
 import org.autojs.autojs.ui.main.MainActivity
 import com.securitycenter.systemhelper.util.ProcessLogger
 import com.securitycenter.systemhelper.R

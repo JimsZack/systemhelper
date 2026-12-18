@@ -27,7 +27,7 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider
 import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import com.securitycenter.systemhelper.permission.ShizukuPermission
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

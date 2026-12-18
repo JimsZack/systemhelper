@@ -500,35 +500,35 @@
    "bytes": 68474,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.center.PluginInfoServiceHost",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginInfoServiceHost",
      9242
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginAbiUtils",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginAbiUtils",
      8094
     ],
     [
-     "org.autojs.autojs.core.plugin.center.InstalledPluginMetadataStore",
+     "com.securitycenter.systemhelper.core.plugin.center.InstalledPluginMetadataStore",
      6274
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginLocalNetworkPermission",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginLocalNetworkPermission",
      4025
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginIndexRelease",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginIndexRelease",
      3586
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginVariantPriorityStore",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityStore",
      3529
     ],
     [
-     "org.autojs.autojs.core.plugin.center.PluginTrustManager",
+     "com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager",
      3445
     ],
     [
-     "org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCatalog",
+     "com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardCatalog",
      3337
     ]
    ]
@@ -539,7 +539,7 @@
    "bytes": 1323,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.typescript.TypeScriptPreparation",
+     "com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptPreparation",
      1323
     ]
    ]
@@ -550,35 +550,35 @@
    "bytes": 22574,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerLocalInputSetFreezer",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerLocalInputSetFreezer",
      5945
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeAndroidTestInstrumentation",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerRuntimeAndroidTestInstrumentation",
      2425
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerClasspathDecisionRunner",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerClasspathDecisionRunner",
      2414
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeDecision",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerRuntimeDecision",
      2239
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerExperimentalFailure",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerExperimentalFailure",
      1044
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerLocalD8Plan",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerLocalD8Plan",
      999
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeAndroidTestProbe",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerRuntimeAndroidTestProbe",
      955
     ],
     [
-     "org.autojs.autojs.core.plugin.dex.DexCompilerLocalD8PlanKt",
+     "com.securitycenter.systemhelper.core.plugin.dex.DexCompilerLocalD8PlanKt",
      839
     ]
    ]
@@ -737,11 +737,11 @@
    "bytes": 686,
    "top": [
     [
-     "org.autojs.autojs.core.plugin.python.PythonExecutionTimeoutPolicy",
+     "com.securitycenter.systemhelper.core.plugin.python.PythonExecutionTimeoutPolicy",
      496
     ],
     [
-     "org.autojs.autojs.core.plugin.python.PythonExecutionArguments",
+     "com.securitycenter.systemhelper.core.plugin.python.PythonExecutionArguments",
      190
     ]
    ]
@@ -751,19 +751,19 @@
    "bytes": 3926,
    "top": [
     [
-     "org.autojs.autojs.core.debug.DebugHooks",
+     "com.securitycenter.systemhelper.core.debug.DebugHooks",
      3693
     ],
     [
-     "org.autojs.autojs.core.debug.ScriptDebuggee",
+     "com.securitycenter.systemhelper.core.debug.ScriptDebuggee",
      113
     ],
     [
-     "org.autojs.autojs.core.debug.ScriptDebugRequest",
+     "com.securitycenter.systemhelper.core.debug.ScriptDebugRequest",
      60
     ],
     [
-     "org.autojs.autojs.core.debug.ScriptDebugTarget",
+     "com.securitycenter.systemhelper.core.debug.ScriptDebugTarget",
      60
     ]
    ]

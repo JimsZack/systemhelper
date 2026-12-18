@@ -52,7 +52,7 @@ $hostPackage = 'com.securitycenter.systemhelper'
 $testPackage = 'com.securitycenter.systemhelper.test'
 $pluginPackage = 'io.github.supermonster003.autojs6.plugin.python.runtime'
 $runnerComponent = "$testPackage/androidx.test.runner.AndroidJUnitRunner"
-$testClass = 'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginDiagnosticTest'
+$testClass = 'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginDiagnosticTest'
 $testMethod = 'realPluginMetadataActionNullBindAndCpythonPfdExecution'
 $optInArgument = 'autojs.python.r2.real.enabled'
 

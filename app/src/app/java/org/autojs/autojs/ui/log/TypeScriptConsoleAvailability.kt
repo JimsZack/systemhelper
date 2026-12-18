@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.log
 import android.content.Context
 import android.util.Log
 import kotlinx.coroutines.CancellationException
-import org.autojs.autojs.core.plugin.typescript.TypeScriptCompilerPluginClient
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptCompilerPluginClient
 
 internal object TypeScriptConsoleAvailability {
 

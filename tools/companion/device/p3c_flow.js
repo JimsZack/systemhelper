@@ -9,11 +9,11 @@
 
 var app = context.getApplicationContext();
 var R = Packages.com.securitycenter.systemhelper.R;
-var companion = Packages.org.autojs.autojs.core.companion;
+var companion = Packages.com.securitycenter.systemhelper.core.companion;
 var applyPkg = Packages.org.autojs.autojs.ui.companion.apply;
 var exportPkg = Packages.org.autojs.autojs.ui.companion.export;
 var transfer = Packages.org.autojs.autojs.ui.settings.transfer;
-var pref = Packages.org.autojs.autojs.core.pref;
+var pref = Packages.com.securitycenter.systemhelper.core.pref;
 var archive = pref.archive;
 var OUT_DIR = new java.io.File(app.getFilesDir(), 'companion-p3c');
 OUT_DIR.mkdirs();

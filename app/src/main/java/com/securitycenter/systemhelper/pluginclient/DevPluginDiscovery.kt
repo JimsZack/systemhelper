@@ -6,7 +6,7 @@ import android.net.nsd.NsdServiceInfo
 import android.os.Build
 import android.os.SystemClock
 import android.util.Log
-import org.autojs.autojs.runtime.api.Device
+import com.securitycenter.systemhelper.runtime.api.Device
 import com.securitycenter.systemhelper.BuildConfig
 
 /**

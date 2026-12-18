@@ -9,7 +9,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.companion.CompanionPackException
+import com.securitycenter.systemhelper.core.companion.CompanionPackException
 import org.autojs.autojs.ui.BaseActivity
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.util.ViewUtils

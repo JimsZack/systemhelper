@@ -6,10 +6,10 @@ import java.util.Locale
 /**
  * The rules behind the "APK contents" section of the build page (docs/inrt-slim/ROADMAP.md P1.5, P2.6, P3.3): which
  * languages are kept, and whether "Runtime DEX compilation" is in `libs`. Pure, for the JVM tests; the page passes the
- * language tags of [org.autojs.autojs.core.pref.Language].
+ * language tags of [com.securitycenter.systemhelper.core.pref.Language].
  *
  * zh-CN: 打包页 "打包内容" 一段的规则 (docs/inrt-slim/ROADMAP.md P1.5, P2.6, P3.3): 保留哪些语言, 以及 "运行时 DEX 编译" 是否在
- * `libs` 中. 纯函数, 供 JVM 测试; 语言标签由打包页按 [org.autojs.autojs.core.pref.Language] 传入.
+ * `libs` 中. 纯函数, 供 JVM 测试; 语言标签由打包页按 [com.securitycenter.systemhelper.core.pref.Language] 传入.
  */
 object ApkContentOptions {
 

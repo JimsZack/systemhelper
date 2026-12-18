@@ -14,7 +14,7 @@ import android.util.Log
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorCoordinator
 import org.autojs.autojs.theme.ThemeColorManager
@@ -25,9 +25,9 @@ import java.time.Instant
 import java.time.ZoneId
 import java.time.ZoneOffset
 import java.util.concurrent.FutureTask
-import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.engine.ScriptEngineManager
-import org.autojs.autojs.engine.ScriptEngineService
+import com.securitycenter.systemhelper.engine.ScriptEngine
+import com.securitycenter.systemhelper.engine.ScriptEngineManager
+import com.securitycenter.systemhelper.engine.ScriptEngineService
 import com.securitycenter.systemhelper.script.ScriptSource
 import org.autojs.autojs.theme.library.ColorSelectionStore
 

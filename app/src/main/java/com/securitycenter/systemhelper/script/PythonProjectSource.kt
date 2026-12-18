@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.script
 
-import org.autojs.autojs.core.plugin.python.PythonExecutionTimeoutPolicy
+import com.securitycenter.systemhelper.core.plugin.python.PythonExecutionTimeoutPolicy
 import org.autojs.plugin.python.runtime.api.PythonEntryMode
 import org.autojs.plugin.python.runtime.api.PythonExecutionMode
 import org.autojs.plugin.python.runtime.api.PythonRuntimeValidation

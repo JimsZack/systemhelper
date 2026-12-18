@@ -9,7 +9,7 @@ import android.os.LocaleList
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.os.LocaleListCompat
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.pref.Language
+import com.securitycenter.systemhelper.core.pref.Language
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 

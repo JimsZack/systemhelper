@@ -12,10 +12,10 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.plugin.center.PluginAuthorizationStore
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.center.PluginSignatureUtils
-import org.autojs.autojs.core.plugin.mediainfo.MediainfoPluginHost
+import com.securitycenter.systemhelper.core.plugin.center.PluginAuthorizationStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginSignatureUtils
+import com.securitycenter.systemhelper.core.plugin.mediainfo.MediainfoPluginHost
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener

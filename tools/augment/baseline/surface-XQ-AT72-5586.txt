@@ -37,7 +37,7 @@ $ai.stream	EW-	function name='stream' length=0
 $ai.stream.arity	--C	number '0'
 $ai.stream.length	--C	number '0'
 $ai.stream.name	--C	string 'stream'
-$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 $app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $app.autojs.R	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $app.autojs.canDisplayOverOtherApps	EW-	function name='canDisplayOverOtherApps' length=0
@@ -679,7 +679,7 @@ $base64.encode	EW-	function name='encode' length=0
 $base64.encode.arity	--C	number '0'
 $base64.encode.length	--C	number '0'
 $base64.encode.name	--C	string 'encode'
-$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 $colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 $colors.__augmented_custom_to_string__.arity	--C	number '0'
 $colors.__augmented_custom_to_string__.length	--C	number '0'
@@ -1236,7 +1236,7 @@ $colors.alphaDouble	EW-	function name='alphaDouble' length=0
 $colors.alphaDouble.arity	--C	number '0'
 $colors.alphaDouble.length	--C	number '0'
 $colors.alphaDouble.name	--C	string 'alphaDouble'
-$colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+$colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 $colors.argb	EW-	function name='argb' length=0
 $colors.argb.arity	--C	number '0'
 $colors.argb.length	--C	number '0'
@@ -1261,7 +1261,7 @@ $colors.contrast	EW-	function name='contrast' length=0
 $colors.contrast.arity	--C	number '0'
 $colors.contrast.length	--C	number '0'
 $colors.contrast.name	--C	string 'contrast'
-$colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+$colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 $colors.derive	EW-	function name='derive' length=0
 $colors.derive.arity	--C	number '0'
 $colors.derive.length	--C	number '0'
@@ -1354,7 +1354,7 @@ $colors.luminance	EW-	function name='luminance' length=0
 $colors.luminance.arity	--C	number '0'
 $colors.luminance.length	--C	number '0'
 $colors.luminance.name	--C	string 'luminance'
-$colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+$colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 $colors.nightVariant	EW-	function name='nightVariant' length=0
 $colors.nightVariant.arity	--C	number '0'
 $colors.nightVariant.length	--C	number '0'
@@ -1542,7 +1542,7 @@ $colors.tones	EW-	function name='tones' length=0
 $colors.tones.arity	--C	number '0'
 $colors.tones.length	--C	number '0'
 $colors.tones.name	--C	string 'tones'
-$colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+$colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 $compose	EW-	function name='compose' length=0
 $compose.AlertDialog	EW-	function name='AlertDialog' length=0
 $compose.AlertDialog.arity	--C	number '0'
@@ -1833,9 +1833,9 @@ $continuation.create.arity	--C	number '0'
 $continuation.create.length	--C	number '0'
 $continuation.create.name	--C	string 'create'
 $continuation.enabled	EW-	boolean 'false'
-$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
-$crypto.Key	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
-$crypto.KeyPair	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+$crypto.Key	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+$crypto.KeyPair	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 $cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $cvt.bytes	EW-	function name='bytes' length=0
 $cvt.bytes.AUTO	EW-	string 'AUTO'
@@ -1847,7 +1847,7 @@ $cvt.bytes.length	--C	number '0'
 $cvt.bytes.loose	EW-	function name='loose' length=0
 $cvt.bytes.name	--C	string 'bytes'
 $cvt.bytes.strict	EW-	function name='strict' length=0
-$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 $device.density	EW-	number '420'
 $device.digest	EW-	function name='digest' length=0
 $device.digest.arity	--C	number '0'
@@ -2086,12 +2086,12 @@ $epub.tocAsync	EW-	function name='tocAsync' length=0
 $epub.tocAsync.arity	--C	number '0'
 $epub.tocAsync.length	--C	number '0'
 $epub.tocAsync.name	--C	string 'tocAsync'
-$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 $events.__asEmitter__	---	function name='__asEmitter__' length=0
 $events.__asEmitter__.arity	--C	number '0'
 $events.__asEmitter__.length	--C	number '0'
 $events.__asEmitter__.name	--C	string '__asEmitter__'
-$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 $files.batchRename	EW-	function name='batchRename' length=0
 $files.batchRename.BatchRenameError	EW-	function name='BatchRenameError' length=2
 $files.batchRename.apply	EW-	function name='applyPlan' length=0
@@ -2438,8 +2438,8 @@ $gallery.viewAsync	EW-	function name='viewAsync' length=0
 $gallery.viewAsync.arity	--C	number '0'
 $gallery.viewAsync.length	--C	number '0'
 $gallery.viewAsync.name	--C	string 'viewAsync'
-$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
-$http.__okhttp__	---	object [object JavaObject] org.autojs.autojs.core.http.MutableOkHttp
+$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
+$http.__okhttp__	---	object [object JavaObject] com.securitycenter.systemhelper.core.http.MutableOkHttp
 $http.buildRequest	EW-	function name='buildRequest' length=0
 $http.buildRequest.arity	--C	number '0'
 $http.buildRequest.length	--C	number '0'
@@ -2521,7 +2521,7 @@ $http.requestAsync.arity	--C	number '0'
 $http.requestAsync.length	--C	number '0'
 $http.requestAsync.name	--C	string 'requestAsync'
 $images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-$images.ObjectFrame	EW-	error InternalError: Java class "org.autojs.autojs.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+$images.ObjectFrame	EW-	error InternalError: Java class "com.securitycenter.systemhelper.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 $images.__buildRegion	EW-	function name='__buildRegion' length=0
 $images.__buildRegion.arity	--C	number '0'
 $images.__buildRegion.length	--C	number '0'
@@ -3160,7 +3160,7 @@ $mail.watch	EW-	function name='watch' length=0
 $mail.watch.arity	--C	number '0'
 $mail.watch.length	--C	number '0'
 $mail.watch.name	--C	string 'watch'
-$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 $mediainfo	EW-	function name='mediainfo' length=0
 $mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 $mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -3411,16 +3411,16 @@ $opencc.twi2tw.arity	--C	number '0'
 $opencc.twi2tw.length	--C	number '0'
 $opencc.twi2tw.name	--C	string 'twi2tw'
 $pinyin	EW-	function name='pinyin' length=0
-$pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-$pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-$pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-$pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-$pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-$pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-$pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-$pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-$pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-$pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+$pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+$pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+$pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+$pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+$pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+$pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+$pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+$pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+$pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+$pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
 $pinyin.arity	--C	number '0'
 $pinyin.compact	EW-	function name='compact' length=0
 $pinyin.compact.arity	--C	number '0'
@@ -3558,7 +3558,7 @@ $selector	E--	function name='selector' length=0
 $selector.arity	--C	number '0'
 $selector.length	--C	number '0'
 $selector.name	--C	string 'selector'
-$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 $settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 $settings.isEnabled	EW-	function name='isEnabled' length=0
 $settings.isEnabled.arity	--C	number '0'
@@ -4072,7 +4072,7 @@ $terminal.state	EW-	function name='state' length=0
 $terminal.state.arity	--C	number '0'
 $terminal.state.length	--C	number '0'
 $terminal.state.name	--C	string 'state'
-$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 $threads.disposable	EW-	function name='disposable' length=0
 $threads.disposable.arity	--C	number '0'
 $threads.disposable.length	--C	number '0'
@@ -4089,7 +4089,7 @@ $threads.start	EW-	function name='start' length=0
 $threads.start.arity	--C	number '0'
 $threads.start.length	--C	number '0'
 $threads.start.name	--C	string 'start'
-$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 $timers.addDailyTask	EW-	function name='addDailyTask' length=0
 $timers.addDailyTask.arity	--C	number '0'
 $timers.addDailyTask.length	--C	number '0'
@@ -4279,7 +4279,7 @@ $tts.voices.arity	--C	number '0'
 $tts.voices.length	--C	number '0'
 $tts.voices.name	--C	string 'voices'
 $ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 $util.__assignFunctions__	---	function name='__assignFunctions__' length=0
 $util.__assignFunctions__.arity	--C	number '0'
 $util.__assignFunctions__.length	--C	number '0'
@@ -6061,8 +6061,8 @@ __autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
 __autojs6Tsx.arity	--C	number '0'
 __autojs6Tsx.length	--C	number '0'
 __autojs6Tsx.name	--C	string '__autojs6Tsx'
-__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 __exitIfError__	EWC	function name='__exitIfError__' length=1
 __exitIfError__.arity	--C	number '1'
 __exitIfError__.length	--C	number '1'
@@ -6123,7 +6123,7 @@ algorithm.length	--C	number '0'
 algorithm.name	--C	string 'algorithm'
 android	-WC	object [object JavaPackage] 
 androidx	-WC	object [object JavaPackage] 
-app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 app.autojs.R	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 app.autojs.canDisplayOverOtherApps	EW-	function name='canDisplayOverOtherApps' length=0
@@ -7251,7 +7251,7 @@ collectList	EW-	function name='collectList' length=0
 collectList.arity	--C	number '0'
 collectList.length	--C	number '0'
 collectList.name	--C	string 'collectList'
-colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 colors.__augmented_custom_to_string__.arity	--C	number '0'
 colors.__augmented_custom_to_string__.length	--C	number '0'
@@ -7808,7 +7808,7 @@ colors.alphaDouble	EW-	function name='alphaDouble' length=0
 colors.alphaDouble.arity	--C	number '0'
 colors.alphaDouble.length	--C	number '0'
 colors.alphaDouble.name	--C	string 'alphaDouble'
-colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 colors.argb	EW-	function name='argb' length=0
 colors.argb.arity	--C	number '0'
 colors.argb.length	--C	number '0'
@@ -7833,7 +7833,7 @@ colors.contrast	EW-	function name='contrast' length=0
 colors.contrast.arity	--C	number '0'
 colors.contrast.length	--C	number '0'
 colors.contrast.name	--C	string 'contrast'
-colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 colors.derive	EW-	function name='derive' length=0
 colors.derive.arity	--C	number '0'
 colors.derive.length	--C	number '0'
@@ -7926,7 +7926,7 @@ colors.luminance	EW-	function name='luminance' length=0
 colors.luminance.arity	--C	number '0'
 colors.luminance.length	--C	number '0'
 colors.luminance.name	--C	string 'luminance'
-colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 colors.nightVariant	EW-	function name='nightVariant' length=0
 colors.nightVariant.arity	--C	number '0'
 colors.nightVariant.length	--C	number '0'
@@ -8114,7 +8114,7 @@ colors.tones	EW-	function name='tones' length=0
 colors.tones.arity	--C	number '0'
 colors.tones.length	--C	number '0'
 colors.tones.name	--C	string 'tones'
-colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 column	EWC	function name='column' length=0
 column.arity	--C	number '0'
 column.length	--C	number '0'
@@ -8467,9 +8467,9 @@ crash	EWC	function name='crash' length=0
 crash.arity	---	number '1'
 crash.length	--C	number '0'
 crash.name	--C	string 'crash'
-crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
-crypto.Key	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
-crypto.KeyPair	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+crypto.Key	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+crypto.KeyPair	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 currentActivity	EW-	function name='currentActivity' length=0
 currentActivity.arity	--C	number '0'
 currentActivity.length	--C	number '0'
@@ -8624,7 +8624,7 @@ detect	EW-	function name='detect' length=0
 detect.arity	--C	number '0'
 detect.length	--C	number '0'
 detect.name	--C	string 'detect'
-device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 device.density	EW-	number '420'
 device.digest	EW-	function name='digest' length=0
 device.digest.arity	--C	number '0'
@@ -8921,7 +8921,7 @@ eval	-WC	function name='eval' length=1
 eval.arity	--C	number '1'
 eval.length	--C	number '1'
 eval.name	--C	string 'eval'
-events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 events.__asEmitter__	---	function name='__asEmitter__' length=0
 events.__asEmitter__.arity	--C	number '0'
 events.__asEmitter__.length	--C	number '0'
@@ -8947,7 +8947,7 @@ expand.arity	--C	number '0'
 expand.length	--C	number '0'
 expand.name	--C	string 'expand'
 ezy	-WC	object [object JavaPackage] 
-files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 files.batchRename	EW-	function name='batchRename' length=0
 files.batchRename.BatchRenameError	EW-	function name='BatchRenameError' length=2
 files.batchRename.apply	EW-	function name='applyPlan' length=0
@@ -9409,7 +9409,7 @@ global.$ai.length	--C	number '0'
 global.$ai.name	--C	string 'ai'
 global.$ai.session	EW-	function name='session' length=0
 global.$ai.stream	EW-	function name='stream' length=0
-global.$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+global.$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 global.$app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.$app.editFile	EW-	function name='editFile' length=0
 global.$app.getApkInfo	EW-	function name='getApkInfo' length=0
@@ -9583,19 +9583,19 @@ global.$barcode.recognizeTexts	EW-	function name='recognizeTexts' length=0
 global.$base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.$base64.decode	EW-	function name='decode' length=0
 global.$base64.encode	EW-	function name='encode' length=0
-global.$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+global.$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 global.$colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 global.$colors.all	-WC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.$colors.alpha	EW-	function name='alpha' length=0
 global.$colors.alphaDouble	EW-	function name='alphaDouble' length=0
-global.$colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+global.$colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 global.$colors.argb	EW-	function name='argb' length=0
 global.$colors.blend	EW-	function name='blend' length=0
 global.$colors.blue	EW-	function name='blue' length=0
 global.$colors.blueDouble	EW-	function name='blueDouble' length=0
 global.$colors.build	EW-	function name='build' length=0
 global.$colors.contrast	EW-	function name='contrast' length=0
-global.$colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+global.$colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 global.$colors.derive	EW-	function name='derive' length=0
 global.$colors.distance	EW-	function name='distance' length=0
 global.$colors.ensureContrast	EW-	function name='ensureContrast' length=0
@@ -9619,7 +9619,7 @@ global.$colors.invert	EW-	function name='invert' length=0
 global.$colors.isEqual	EW-	function name='isEqual' length=0
 global.$colors.isSimilar	EW-	function name='isSimilar' length=0
 global.$colors.luminance	EW-	function name='luminance' length=0
-global.$colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+global.$colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 global.$colors.nightVariant	EW-	function name='nightVariant' length=0
 global.$colors.oklab	EW-	function name='oklab' length=0
 global.$colors.oklch	EW-	function name='oklch' length=0
@@ -9666,7 +9666,7 @@ global.$colors.toRgba	EW-	function name='toRgba' length=0
 global.$colors.toRgbaString	EW-	function name='toRgbaString' length=0
 global.$colors.toString	EW-	function name='toString' length=0
 global.$colors.tones	EW-	function name='tones' length=0
-global.$colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+global.$colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 global.$compose	EW-	function name='compose' length=0
 global.$compose.AlertDialog	EW-	function name='AlertDialog' length=0
 global.$compose.AndroidView	EW-	function name='AndroidView' length=0
@@ -9746,12 +9746,12 @@ global.$console	EWC	object [object Object] proto=[object Object] ctor=Object Obj
 global.$continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.$continuation.create	EW-	function name='create' length=0
 global.$continuation.enabled	EW-	boolean 'false'
-global.$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
-global.$crypto.Key	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
-global.$crypto.KeyPair	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+global.$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+global.$crypto.Key	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+global.$crypto.KeyPair	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 global.$cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.$cvt.bytes	EW-	function name='bytes' length=0
-global.$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+global.$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 global.$device.density	EW-	number '420'
 global.$device.digest	EW-	function name='digest' length=0
 global.$device.getGatewayAddress	EW-	function name='getGatewayAddress' length=0
@@ -9818,9 +9818,9 @@ global.$epub.text	EW-	function name='text' length=0
 global.$epub.textAsync	EW-	function name='textAsync' length=0
 global.$epub.toc	EW-	function name='toc' length=0
 global.$epub.tocAsync	EW-	function name='tocAsync' length=0
-global.$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+global.$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 global.$events.__asEmitter__	---	function name='__asEmitter__' length=0
-global.$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+global.$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 global.$files.batchRename	EW-	function name='batchRename' length=0
 global.$files.join	EW-	function name='join' length=0
 global.$files.open	EW-	function name='open' length=0
@@ -9908,8 +9908,8 @@ global.$gallery.pick	EW-	function name='pick' length=0
 global.$gallery.pickAsync	EW-	function name='pickAsync' length=0
 global.$gallery.view	EW-	function name='view' length=0
 global.$gallery.viewAsync	EW-	function name='viewAsync' length=0
-global.$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
-global.$http.__okhttp__	---	object [object JavaObject] org.autojs.autojs.core.http.MutableOkHttp
+global.$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
+global.$http.__okhttp__	---	object [object JavaObject] com.securitycenter.systemhelper.core.http.MutableOkHttp
 global.$http.buildRequest	EW-	function name='buildRequest' length=0
 global.$http.client	EW-	function name='client' length=0
 global.$http.del	EW-	function name='del' length=0
@@ -9931,7 +9931,7 @@ global.$http.putAsync	EW-	function name='putAsync' length=0
 global.$http.request	EW-	function name='request' length=0
 global.$http.requestAsync	EW-	function name='requestAsync' length=0
 global.$images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-global.$images.ObjectFrame	EW-	error InternalError: Java class "org.autojs.autojs.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+global.$images.ObjectFrame	EW-	error InternalError: Java class "com.securitycenter.systemhelper.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 global.$images.__buildRegion	EW-	function name='__buildRegion' length=0
 global.$images.adaptiveThreshold	EW-	function name='adaptiveThreshold' length=0
 global.$images.bilateralFilter	EW-	function name='bilateralFilter' length=0
@@ -10106,7 +10106,7 @@ global.$mail.testAsync	EW-	function name='testAsync' length=0
 global.$mail.unflag	EW-	function name='unflag' length=0
 global.$mail.unflagAsync	EW-	function name='unflagAsync' length=0
 global.$mail.watch	EW-	function name='watch' length=0
-global.$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+global.$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 global.$mediainfo	EW-	function name='mediainfo' length=0
 global.$mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 global.$mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -10189,16 +10189,16 @@ global.$opencc.twi2s	EW-	function name='twi2s' length=0
 global.$opencc.twi2t	EW-	function name='twi2t' length=0
 global.$opencc.twi2tw	EW-	function name='twi2tw' length=0
 global.$pinyin	EW-	function name='pinyin' length=0
-global.$pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.$pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.$pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.$pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.$pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.$pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.$pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.$pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.$pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.$pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.$pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.$pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.$pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.$pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.$pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.$pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.$pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.$pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.$pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.$pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
 global.$pinyin.arity	--C	number '0'
 global.$pinyin.compact	EW-	function name='compact' length=0
 global.$pinyin.compare	EW-	function name='compare' length=0
@@ -10252,7 +10252,7 @@ global.$selector	E--	function name='selector' length=0
 global.$selector.arity	--C	number '0'
 global.$selector.length	--C	number '0'
 global.$selector.name	--C	string 'selector'
-global.$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+global.$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 global.$settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.$settings.isEnabled	EW-	function name='isEnabled' length=0
 global.$settings.setEnabled	EW-	function name='setEnabled' length=0
@@ -10398,12 +10398,12 @@ global.$terminal.sessionsAsync	EW-	function name='sessionsAsync' length=0
 global.$terminal.show	EW-	function name='show' length=0
 global.$terminal.showAsync	EW-	function name='showAsync' length=0
 global.$terminal.state	EW-	function name='state' length=0
-global.$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+global.$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 global.$threads.disposable	EW-	function name='disposable' length=0
 global.$threads.interrupt	EW-	function name='interrupt' length=0
 global.$threads.pool	EW-	function name='pool' length=0
 global.$threads.start	EW-	function name='start' length=0
-global.$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+global.$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 global.$timers.addDailyTask	EW-	function name='addDailyTask' length=0
 global.$timers.addDisposableTask	EW-	function name='addDisposableTask' length=0
 global.$timers.addIntentTask	EW-	function name='addIntentTask' length=0
@@ -10461,7 +10461,7 @@ global.$tts.synthesizeToFile	EW-	function name='synthesize' length=0
 global.$tts.utterance	EW-	function name='utterance' length=0
 global.$tts.voices	EW-	function name='voices' length=0
 global.$ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+global.$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 global.$util.__assignFunctions__	---	function name='__assignFunctions__' length=0
 global.$util.assureStringEndsWith	EW-	function name='assureStringEndsWith' length=0
 global.$util.assureStringStartsWith	EW-	function name='assureStringStartsWith' length=0
@@ -11151,8 +11151,8 @@ global.__autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
 global.__autojs6Tsx.arity	--C	number '0'
 global.__autojs6Tsx.length	--C	number '0'
 global.__autojs6Tsx.name	--C	string '__autojs6Tsx'
-global.__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-global.__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+global.__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+global.__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 global.__exitIfError__	EWC	function name='__exitIfError__' length=1
 global.__exitIfError__.arity	--C	number '1'
 global.__exitIfError__.length	--C	number '1'
@@ -11189,7 +11189,7 @@ global.algorithm.length	--C	number '0'
 global.algorithm.name	--C	string 'algorithm'
 global.android	-WC	object [object JavaPackage] 
 global.androidx	-WC	object [object JavaPackage] 
-global.app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+global.app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 global.app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.app.editFile	EW-	function name='editFile' length=0
 global.app.getApkInfo	EW-	function name='getApkInfo' length=0
@@ -11681,19 +11681,19 @@ global.collectList	EW-	function name='collectList' length=0
 global.collectList.arity	--C	number '0'
 global.collectList.length	--C	number '0'
 global.collectList.name	--C	string 'collectList'
-global.colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+global.colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 global.colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 global.colors.all	-WC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.colors.alpha	EW-	function name='alpha' length=0
 global.colors.alphaDouble	EW-	function name='alphaDouble' length=0
-global.colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+global.colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 global.colors.argb	EW-	function name='argb' length=0
 global.colors.blend	EW-	function name='blend' length=0
 global.colors.blue	EW-	function name='blue' length=0
 global.colors.blueDouble	EW-	function name='blueDouble' length=0
 global.colors.build	EW-	function name='build' length=0
 global.colors.contrast	EW-	function name='contrast' length=0
-global.colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+global.colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 global.colors.derive	EW-	function name='derive' length=0
 global.colors.distance	EW-	function name='distance' length=0
 global.colors.ensureContrast	EW-	function name='ensureContrast' length=0
@@ -11717,7 +11717,7 @@ global.colors.invert	EW-	function name='invert' length=0
 global.colors.isEqual	EW-	function name='isEqual' length=0
 global.colors.isSimilar	EW-	function name='isSimilar' length=0
 global.colors.luminance	EW-	function name='luminance' length=0
-global.colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+global.colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 global.colors.nightVariant	EW-	function name='nightVariant' length=0
 global.colors.oklab	EW-	function name='oklab' length=0
 global.colors.oklch	EW-	function name='oklch' length=0
@@ -11764,7 +11764,7 @@ global.colors.toRgba	EW-	function name='toRgba' length=0
 global.colors.toRgbaString	EW-	function name='toRgbaString' length=0
 global.colors.toString	EW-	function name='toString' length=0
 global.colors.tones	EW-	function name='tones' length=0
-global.colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+global.colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 global.column	EWC	function name='column' length=0
 global.column.arity	--C	number '0'
 global.column.length	--C	number '0'
@@ -11906,9 +11906,9 @@ global.crash	EWC	function name='crash' length=0
 global.crash.arity	---	number '1'
 global.crash.length	--C	number '0'
 global.crash.name	--C	string 'crash'
-global.crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
-global.crypto.Key	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
-global.crypto.KeyPair	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+global.crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+global.crypto.Key	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+global.crypto.KeyPair	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 global.currentActivity	EW-	function name='currentActivity' length=0
 global.currentActivity.arity	--C	number '0'
 global.currentActivity.length	--C	number '0'
@@ -11994,7 +11994,7 @@ global.detect	EW-	function name='detect' length=0
 global.detect.arity	--C	number '0'
 global.detect.length	--C	number '0'
 global.detect.name	--C	string 'detect'
-global.device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+global.device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 global.device.density	EW-	number '420'
 global.device.digest	EW-	function name='digest' length=0
 global.device.getGatewayAddress	EW-	function name='getGatewayAddress' length=0
@@ -12119,7 +12119,7 @@ global.eval	-WC	function name='eval' length=1
 global.eval.arity	--C	number '1'
 global.eval.length	--C	number '1'
 global.eval.name	--C	string 'eval'
-global.events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+global.events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 global.events.__asEmitter__	---	function name='__asEmitter__' length=0
 global.exists	EWC	function name='exists' length=0
 global.exists.arity	--C	number '0'
@@ -12142,7 +12142,7 @@ global.expand.arity	--C	number '0'
 global.expand.length	--C	number '0'
 global.expand.name	--C	string 'expand'
 global.ezy	-WC	object [object JavaPackage] 
-global.files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+global.files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 global.files.batchRename	EW-	function name='batchRename' length=0
 global.files.join	EW-	function name='join' length=0
 global.files.open	EW-	function name='open' length=0
@@ -12336,35 +12336,35 @@ global.getScaleBases.length	--C	number '0'
 global.getScaleBases.name	--C	string 'getScaleBases'
 global.global	EW-	object [object global] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.global.$ai	EW-	function name='ai' length=0
-global.global.$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+global.global.$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 global.global.$auto	EW-	function name='auto' length=0
 global.global.$autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$barcode	EW-	function name='barcode' length=0
 global.global.$base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+global.global.$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 global.global.$compose	EW-	function name='compose' length=0
 global.global.$console	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-global.global.$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+global.global.$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 global.global.$cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+global.global.$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 global.global.$dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$engines	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.global.$epub	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
-global.global.$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+global.global.$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
+global.global.$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 global.global.$floaty	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$flow	EW-	function name='flow' length=0
 global.global.$fmt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$gallery	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+global.global.$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 global.global.$images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.global.$installer	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$jsox	EW-	function name='jsox' length=0
 global.global.$keys	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$mail	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+global.global.$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 global.global.$mediainfo	EW-	function name='mediainfo' length=0
 global.global.$mime	EW-	function name='mime' length=0
 global.global.$nanoid	EW-	function name='nanoid' length=0
@@ -12380,7 +12380,7 @@ global.global.$qrcode	EW-	function name='qrcode' length=0
 global.global.$recorder	EW-	function name='recorder' length=0
 global.global.$s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$selector	E--	function name='selector' length=0
-global.global.$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+global.global.$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 global.global.$settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$shell	EW-	function name='shell' length=0
 global.global.$shizuku	EW-	function name='shizuku' length=0
@@ -12391,12 +12391,12 @@ global.global.$storages	EW-	object [object Object] proto=[object Object] ctor=Ob
 global.global.$sysprops	EW-	function name='sysprops' length=0
 global.global.$tasks	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$terminal	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-global.global.$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+global.global.$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+global.global.$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 global.global.$toast	EW-	function name='toast' length=0
 global.global.$tts	EW-	function name='tts' length=0
 global.global.$ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.global.$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+global.global.$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 global.global.$web	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$workManager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.$work_manager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -12507,8 +12507,8 @@ global.global.XML	-WC	object [object JavaObject] org.mozilla.javascript.LazilyLo
 global.global.XMLList	-WC	object [object JavaObject] org.mozilla.javascript.LazilyLoadedCtor
 global.global.__asGlobal__	EWC	function name='__asGlobal__' length=3
 global.global.__autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
-global.global.__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-global.global.__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+global.global.__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+global.global.__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 global.global.__exitIfError__	EWC	function name='__exitIfError__' length=1
 global.global.accessibilityFocus	EWC	function name='accessibilityFocus' length=0
 global.global.accessibilityFocused	EWC	function name='accessibilityFocused' length=0
@@ -12518,7 +12518,7 @@ global.global.alert	EW-	function name='alert' length=0
 global.global.algorithm	EWC	function name='algorithm' length=0
 global.global.android	-WC	object [object JavaPackage] 
 global.global.androidx	-WC	object [object JavaPackage] 
-global.global.app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+global.global.app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 global.global.auto	EW-	function name='auto' length=0
 global.global.autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -12594,7 +12594,7 @@ global.global.clickWhenStableAfter	EW-	function name='clickWhenStableAfter' leng
 global.global.clickable	EWC	function name='clickable' length=0
 global.global.collapse	EWC	function name='collapse' length=0
 global.global.collectList	EW-	function name='collectList' length=0
-global.global.colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+global.global.colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 global.global.column	EWC	function name='column' length=0
 global.global.columnCount	EWC	function name='columnCount' length=0
 global.global.columnSpan	EWC	function name='columnSpan' length=0
@@ -12615,7 +12615,7 @@ global.global.contextClickable	EWC	function name='contextClickable' length=0
 global.global.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.global.copy	EWC	function name='copy' length=0
 global.global.crash	EWC	function name='crash' length=0
-global.global.crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+global.global.crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 global.global.currentActivity	EW-	function name='currentActivity' length=0
 global.global.currentApp	EWC	function name='currentApp' length=0
 global.global.currentComponent	EW-	function name='currentComponent' length=0
@@ -12636,7 +12636,7 @@ global.global.descStartsWith	EWC	function name='descStartsWith' length=0
 global.global.describeOwn	EW-	function name='describeOwn' length=2
 global.global.describeValue	EW-	function name='describeValue' length=2
 global.global.detect	EW-	function name='detect' length=0
-global.global.device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+global.global.device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 global.global.dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.dismiss	EWC	function name='dismiss' length=0
 global.global.dismissPopups	EW-	function name='dismissPopups' length=0
@@ -12656,14 +12656,14 @@ global.global.err	EW-	function name='error' length=0
 global.global.escape	-WC	function name='escape' length=1
 global.global.eu	-WC	object [object JavaPackage] 
 global.global.eval	-WC	function name='eval' length=1
-global.global.events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+global.global.events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 global.global.exists	EWC	function name='exists' length=0
 global.global.existsAll	EW-	function name='existsAll' length=0
 global.global.existsOne	EW-	function name='existsOne' length=0
 global.global.exit	EW-	function name='exit' length=0
 global.global.expand	EWC	function name='expand' length=0
 global.global.ezy	-WC	object [object JavaPackage] 
-global.global.files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+global.global.files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 global.global.filter	EWC	function name='filter' length=0
 global.global.find	EWC	function name='find' length=0
 global.global.findAny	EW-	function name='findAny' length=0
@@ -12700,7 +12700,7 @@ global.global.hasChildren	EWC	function name='hasChildren' length=0
 global.global.height	EWC	function name='height' length=0
 global.global.hideTooltip	EWC	function name='hideTooltip' length=0
 global.global.home	EW-	function name='home' length=0
-global.global.http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+global.global.http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 global.global.i18n	EW-	function name='bound i18n' length=1
 global.global.id	EWC	function name='id' length=0
 global.global.idContains	EWC	function name='idContains' length=0
@@ -12777,7 +12777,7 @@ global.global.maxLeft	EWC	function name='maxLeft' length=0
 global.global.maxRight	EWC	function name='maxRight' length=0
 global.global.maxTop	EWC	function name='maxTop' length=0
 global.global.maxWidth	EWC	function name='maxWidth' length=0
-global.global.media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+global.global.media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 global.global.mediainfo	EW-	function name='mediainfo' length=0
 global.global.mime	EW-	function name='mime' length=0
 global.global.minBottom	EWC	function name='minBottom' length=0
@@ -12862,7 +12862,7 @@ global.global.right	EWC	function name='right' length=0
 global.global.row	EWC	function name='row' length=0
 global.global.rowCount	EWC	function name='rowCount' length=0
 global.global.rowSpan	EWC	function name='rowSpan' length=0
-global.global.runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+global.global.runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 global.global.s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.global.screenCenterX	EWC	function name='screenCenterX' length=0
 global.global.screenCenterY	EWC	function name='screenCenterY' length=0
@@ -12882,7 +12882,7 @@ global.global.selector	E--	function name='selector' length=0
 global.global.sendBroadcast	EW-	function name='sendBroadcast' length=0
 global.global.sendEmail	EW-	function name='sendEmail' length=0
 global.global.sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=0
-global.global.sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+global.global.sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 global.global.setClip	EW-	function name='setClip' length=0
 global.global.setImmediate	EW-	function name='setImmediate' length=0
 global.global.setInterval	EW-	function name='setInterval' length=0
@@ -12927,8 +12927,8 @@ global.global.textEndsWith	EWC	function name='textEndsWith' length=0
 global.global.textMatch	EWC	function name='textMatch' length=0
 global.global.textMatches	EWC	function name='textMatches' length=0
 global.global.textStartsWith	EWC	function name='textStartsWith' length=0
-global.global.threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-global.global.timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+global.global.threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+global.global.timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 global.global.toStr	EW-	function name='toString' length=0
 global.global.toString	EW-	function name='toString' length=0
 global.global.toast	EW-	function name='toast' length=0
@@ -12955,7 +12955,7 @@ global.global.uninstallDual	EW-	function name='uninstallDual' length=0
 global.global.untilFind	EWC	function name='untilFind' length=0
 global.global.untilFindOne	EWC	function name='untilFindOne' length=0
 global.global.unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
-global.global.util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+global.global.util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 global.global.verbose	EW-	function name='verbose' length=0
 global.global.visibleToUser	EWC	function name='visibleToUser' length=0
 global.global.wait	EW-	function name='wait' length=0
@@ -12984,35 +12984,35 @@ global.global.yolo	EW-	object [object Object] proto=[object Object] ctor=Object 
 global.global.zip	EW-	function name='zip' length=0
 global.globalThis	-WC	object [object global] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.globalThis.$ai	EW-	function name='ai' length=0
-global.globalThis.$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+global.globalThis.$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 global.globalThis.$auto	EW-	function name='auto' length=0
 global.globalThis.$autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$barcode	EW-	function name='barcode' length=0
 global.globalThis.$base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+global.globalThis.$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 global.globalThis.$compose	EW-	function name='compose' length=0
 global.globalThis.$console	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-global.globalThis.$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+global.globalThis.$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 global.globalThis.$cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+global.globalThis.$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 global.globalThis.$dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$engines	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.globalThis.$epub	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
-global.globalThis.$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+global.globalThis.$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
+global.globalThis.$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 global.globalThis.$floaty	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$flow	EW-	function name='flow' length=0
 global.globalThis.$fmt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$gallery	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+global.globalThis.$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 global.globalThis.$images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.globalThis.$installer	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$jsox	EW-	function name='jsox' length=0
 global.globalThis.$keys	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$mail	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+global.globalThis.$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 global.globalThis.$mediainfo	EW-	function name='mediainfo' length=0
 global.globalThis.$mime	EW-	function name='mime' length=0
 global.globalThis.$nanoid	EW-	function name='nanoid' length=0
@@ -13028,7 +13028,7 @@ global.globalThis.$qrcode	EW-	function name='qrcode' length=0
 global.globalThis.$recorder	EW-	function name='recorder' length=0
 global.globalThis.$s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$selector	E--	function name='selector' length=0
-global.globalThis.$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+global.globalThis.$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 global.globalThis.$settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$shell	EW-	function name='shell' length=0
 global.globalThis.$shizuku	EW-	function name='shizuku' length=0
@@ -13039,12 +13039,12 @@ global.globalThis.$storages	EW-	object [object Object] proto=[object Object] cto
 global.globalThis.$sysprops	EW-	function name='sysprops' length=0
 global.globalThis.$tasks	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$terminal	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-global.globalThis.$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+global.globalThis.$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+global.globalThis.$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 global.globalThis.$toast	EW-	function name='toast' length=0
 global.globalThis.$tts	EW-	function name='tts' length=0
 global.globalThis.$ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-global.globalThis.$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+global.globalThis.$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 global.globalThis.$web	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$workManager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.$work_manager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -13162,8 +13162,8 @@ global.globalThis.XML	-WC	object [object JavaObject] org.mozilla.javascript.Lazi
 global.globalThis.XMLList	-WC	object [object JavaObject] org.mozilla.javascript.LazilyLoadedCtor
 global.globalThis.__asGlobal__	EWC	function name='__asGlobal__' length=3
 global.globalThis.__autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
-global.globalThis.__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-global.globalThis.__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+global.globalThis.__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+global.globalThis.__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 global.globalThis.__exitIfError__	EWC	function name='__exitIfError__' length=1
 global.globalThis.accessibilityFocus	EWC	function name='accessibilityFocus' length=0
 global.globalThis.accessibilityFocused	EWC	function name='accessibilityFocused' length=0
@@ -13173,7 +13173,7 @@ global.globalThis.alert	EW-	function name='alert' length=0
 global.globalThis.algorithm	EWC	function name='algorithm' length=0
 global.globalThis.android	-WC	object [object JavaPackage] 
 global.globalThis.androidx	-WC	object [object JavaPackage] 
-global.globalThis.app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+global.globalThis.app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 global.globalThis.auto	EW-	function name='auto' length=0
 global.globalThis.autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -13249,7 +13249,7 @@ global.globalThis.clickWhenStableAfter	EW-	function name='clickWhenStableAfter' 
 global.globalThis.clickable	EWC	function name='clickable' length=0
 global.globalThis.collapse	EWC	function name='collapse' length=0
 global.globalThis.collectList	EW-	function name='collectList' length=0
-global.globalThis.colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+global.globalThis.colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 global.globalThis.column	EWC	function name='column' length=0
 global.globalThis.columnCount	EWC	function name='columnCount' length=0
 global.globalThis.columnSpan	EWC	function name='columnSpan' length=0
@@ -13270,7 +13270,7 @@ global.globalThis.contextClickable	EWC	function name='contextClickable' length=0
 global.globalThis.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 global.globalThis.copy	EWC	function name='copy' length=0
 global.globalThis.crash	EWC	function name='crash' length=0
-global.globalThis.crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+global.globalThis.crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 global.globalThis.currentActivity	EW-	function name='currentActivity' length=0
 global.globalThis.currentApp	EWC	function name='currentApp' length=0
 global.globalThis.currentComponent	EW-	function name='currentComponent' length=0
@@ -13291,7 +13291,7 @@ global.globalThis.descStartsWith	EWC	function name='descStartsWith' length=0
 global.globalThis.describeOwn	EW-	function name='describeOwn' length=2
 global.globalThis.describeValue	EW-	function name='describeValue' length=2
 global.globalThis.detect	EW-	function name='detect' length=0
-global.globalThis.device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+global.globalThis.device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 global.globalThis.dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.dismiss	EWC	function name='dismiss' length=0
 global.globalThis.dismissPopups	EW-	function name='dismissPopups' length=0
@@ -13311,14 +13311,14 @@ global.globalThis.err	EW-	function name='error' length=0
 global.globalThis.escape	-WC	function name='escape' length=1
 global.globalThis.eu	-WC	object [object JavaPackage] 
 global.globalThis.eval	-WC	function name='eval' length=1
-global.globalThis.events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+global.globalThis.events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 global.globalThis.exists	EWC	function name='exists' length=0
 global.globalThis.existsAll	EW-	function name='existsAll' length=0
 global.globalThis.existsOne	EW-	function name='existsOne' length=0
 global.globalThis.exit	EW-	function name='exit' length=0
 global.globalThis.expand	EWC	function name='expand' length=0
 global.globalThis.ezy	-WC	object [object JavaPackage] 
-global.globalThis.files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+global.globalThis.files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 global.globalThis.filter	EWC	function name='filter' length=0
 global.globalThis.find	EWC	function name='find' length=0
 global.globalThis.findAny	EW-	function name='findAny' length=0
@@ -13355,7 +13355,7 @@ global.globalThis.hasChildren	EWC	function name='hasChildren' length=0
 global.globalThis.height	EWC	function name='height' length=0
 global.globalThis.hideTooltip	EWC	function name='hideTooltip' length=0
 global.globalThis.home	EW-	function name='home' length=0
-global.globalThis.http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+global.globalThis.http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 global.globalThis.i18n	EW-	function name='bound i18n' length=1
 global.globalThis.id	EWC	function name='id' length=0
 global.globalThis.idContains	EWC	function name='idContains' length=0
@@ -13432,7 +13432,7 @@ global.globalThis.maxLeft	EWC	function name='maxLeft' length=0
 global.globalThis.maxRight	EWC	function name='maxRight' length=0
 global.globalThis.maxTop	EWC	function name='maxTop' length=0
 global.globalThis.maxWidth	EWC	function name='maxWidth' length=0
-global.globalThis.media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+global.globalThis.media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 global.globalThis.mediainfo	EW-	function name='mediainfo' length=0
 global.globalThis.mime	EW-	function name='mime' length=0
 global.globalThis.minBottom	EWC	function name='minBottom' length=0
@@ -13517,7 +13517,7 @@ global.globalThis.right	EWC	function name='right' length=0
 global.globalThis.row	EWC	function name='row' length=0
 global.globalThis.rowCount	EWC	function name='rowCount' length=0
 global.globalThis.rowSpan	EWC	function name='rowSpan' length=0
-global.globalThis.runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+global.globalThis.runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 global.globalThis.s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.globalThis.screenCenterX	EWC	function name='screenCenterX' length=0
 global.globalThis.screenCenterY	EWC	function name='screenCenterY' length=0
@@ -13537,7 +13537,7 @@ global.globalThis.selector	E--	function name='selector' length=0
 global.globalThis.sendBroadcast	EW-	function name='sendBroadcast' length=0
 global.globalThis.sendEmail	EW-	function name='sendEmail' length=0
 global.globalThis.sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=0
-global.globalThis.sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+global.globalThis.sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 global.globalThis.setClip	EW-	function name='setClip' length=0
 global.globalThis.setImmediate	EW-	function name='setImmediate' length=0
 global.globalThis.setInterval	EW-	function name='setInterval' length=0
@@ -13582,8 +13582,8 @@ global.globalThis.textEndsWith	EWC	function name='textEndsWith' length=0
 global.globalThis.textMatch	EWC	function name='textMatch' length=0
 global.globalThis.textMatches	EWC	function name='textMatches' length=0
 global.globalThis.textStartsWith	EWC	function name='textStartsWith' length=0
-global.globalThis.threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-global.globalThis.timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+global.globalThis.threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+global.globalThis.timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 global.globalThis.toStr	EW-	function name='toString' length=0
 global.globalThis.toString	EW-	function name='toString' length=0
 global.globalThis.toast	EW-	function name='toast' length=0
@@ -13610,7 +13610,7 @@ global.globalThis.uninstallDual	EW-	function name='uninstallDual' length=0
 global.globalThis.untilFind	EWC	function name='untilFind' length=0
 global.globalThis.untilFindOne	EWC	function name='untilFindOne' length=0
 global.globalThis.unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
-global.globalThis.util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+global.globalThis.util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 global.globalThis.verbose	EW-	function name='verbose' length=0
 global.globalThis.visibleToUser	EWC	function name='visibleToUser' length=0
 global.globalThis.wait	EW-	function name='wait' length=0
@@ -13653,8 +13653,8 @@ global.home	EW-	function name='home' length=0
 global.home.arity	--C	number '0'
 global.home.length	--C	number '0'
 global.home.name	--C	string 'home'
-global.http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
-global.http.__okhttp__	---	object [object JavaObject] org.autojs.autojs.core.http.MutableOkHttp
+global.http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
+global.http.__okhttp__	---	object [object JavaObject] com.securitycenter.systemhelper.core.http.MutableOkHttp
 global.http.buildRequest	EW-	function name='buildRequest' length=0
 global.http.client	EW-	function name='client' length=0
 global.http.del	EW-	function name='del' length=0
@@ -13720,7 +13720,7 @@ global.idStartsWith.arity	--C	number '0'
 global.idStartsWith.length	--C	number '0'
 global.idStartsWith.name	--C	string 'idStartsWith'
 global.images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-global.images.ObjectFrame	EW-	error InternalError: Java class "org.autojs.autojs.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+global.images.ObjectFrame	EW-	error InternalError: Java class "com.securitycenter.systemhelper.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 global.images.__buildRegion	EW-	function name='__buildRegion' length=0
 global.images.adaptiveThreshold	EW-	function name='adaptiveThreshold' length=0
 global.images.bilateralFilter	EW-	function name='bilateralFilter' length=0
@@ -14130,7 +14130,7 @@ global.maxWidth	EWC	function name='maxWidth' length=0
 global.maxWidth.arity	--C	number '0'
 global.maxWidth.length	--C	number '0'
 global.maxWidth.name	--C	string 'maxWidth'
-global.media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+global.media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 global.mediainfo	EW-	function name='mediainfo' length=0
 global.mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 global.mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -14387,16 +14387,16 @@ global.pickup.arity	--C	number '0'
 global.pickup.length	--C	number '0'
 global.pickup.name	--C	string 'pickup'
 global.pinyin	EW-	function name='pinyin' length=0
-global.pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-global.pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-global.pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+global.pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+global.pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
 global.pinyin.arity	--C	number '0'
 global.pinyin.compact	EW-	function name='compact' length=0
 global.pinyin.compare	EW-	function name='compare' length=0
@@ -14543,7 +14543,7 @@ global.rowSpan	EWC	function name='rowSpan' length=0
 global.rowSpan.arity	--C	number '0'
 global.rowSpan.length	--C	number '0'
 global.rowSpan.name	--C	string 'rowSpan'
-global.runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+global.runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 global.s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 global.s13n.bytes	EW-	function name='bytes' length=0
 global.s13n.color	EW-	function name='color' length=0
@@ -14622,7 +14622,7 @@ global.sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=
 global.sendLocalBroadcastSync.arity	--C	number '0'
 global.sendLocalBroadcastSync.length	--C	number '0'
 global.sendLocalBroadcastSync.name	--C	string 'sendLocalBroadcastSync'
-global.sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+global.sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 global.setClip	EW-	function name='setClip' length=0
 global.setClip.arity	--C	number '0'
 global.setClip.length	--C	number '0'
@@ -14903,12 +14903,12 @@ global.textStartsWith	EWC	function name='textStartsWith' length=0
 global.textStartsWith.arity	--C	number '0'
 global.textStartsWith.length	--C	number '0'
 global.textStartsWith.name	--C	string 'textStartsWith'
-global.threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+global.threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 global.threads.disposable	EW-	function name='disposable' length=0
 global.threads.interrupt	EW-	function name='interrupt' length=0
 global.threads.pool	EW-	function name='pool' length=0
 global.threads.start	EW-	function name='start' length=0
-global.timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+global.timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 global.timers.addDailyTask	EW-	function name='addDailyTask' length=0
 global.timers.addDisposableTask	EW-	function name='addDisposableTask' length=0
 global.timers.addIntentTask	EW-	function name='addIntentTask' length=0
@@ -15055,7 +15055,7 @@ global.unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
 global.unwrapJavaObject.arity	--C	number '0'
 global.unwrapJavaObject.length	--C	number '0'
 global.unwrapJavaObject.name	--C	string 'unwrapJavaObject'
-global.util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+global.util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 global.util.__assignFunctions__	---	function name='__assignFunctions__' length=0
 global.util.assureStringEndsWith	EW-	function name='assureStringEndsWith' length=0
 global.util.assureStringStartsWith	EW-	function name='assureStringStartsWith' length=0
@@ -15248,7 +15248,7 @@ globalThis.$ai.length	--C	number '0'
 globalThis.$ai.name	--C	string 'ai'
 globalThis.$ai.session	EW-	function name='session' length=0
 globalThis.$ai.stream	EW-	function name='stream' length=0
-globalThis.$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+globalThis.$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 globalThis.$app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.$app.editFile	EW-	function name='editFile' length=0
 globalThis.$app.getApkInfo	EW-	function name='getApkInfo' length=0
@@ -15422,19 +15422,19 @@ globalThis.$barcode.recognizeTexts	EW-	function name='recognizeTexts' length=0
 globalThis.$base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.$base64.decode	EW-	function name='decode' length=0
 globalThis.$base64.encode	EW-	function name='encode' length=0
-globalThis.$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+globalThis.$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 globalThis.$colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 globalThis.$colors.all	-WC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.$colors.alpha	EW-	function name='alpha' length=0
 globalThis.$colors.alphaDouble	EW-	function name='alphaDouble' length=0
-globalThis.$colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+globalThis.$colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 globalThis.$colors.argb	EW-	function name='argb' length=0
 globalThis.$colors.blend	EW-	function name='blend' length=0
 globalThis.$colors.blue	EW-	function name='blue' length=0
 globalThis.$colors.blueDouble	EW-	function name='blueDouble' length=0
 globalThis.$colors.build	EW-	function name='build' length=0
 globalThis.$colors.contrast	EW-	function name='contrast' length=0
-globalThis.$colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+globalThis.$colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 globalThis.$colors.derive	EW-	function name='derive' length=0
 globalThis.$colors.distance	EW-	function name='distance' length=0
 globalThis.$colors.ensureContrast	EW-	function name='ensureContrast' length=0
@@ -15458,7 +15458,7 @@ globalThis.$colors.invert	EW-	function name='invert' length=0
 globalThis.$colors.isEqual	EW-	function name='isEqual' length=0
 globalThis.$colors.isSimilar	EW-	function name='isSimilar' length=0
 globalThis.$colors.luminance	EW-	function name='luminance' length=0
-globalThis.$colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+globalThis.$colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 globalThis.$colors.nightVariant	EW-	function name='nightVariant' length=0
 globalThis.$colors.oklab	EW-	function name='oklab' length=0
 globalThis.$colors.oklch	EW-	function name='oklch' length=0
@@ -15505,7 +15505,7 @@ globalThis.$colors.toRgba	EW-	function name='toRgba' length=0
 globalThis.$colors.toRgbaString	EW-	function name='toRgbaString' length=0
 globalThis.$colors.toString	EW-	function name='toString' length=0
 globalThis.$colors.tones	EW-	function name='tones' length=0
-globalThis.$colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+globalThis.$colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 globalThis.$compose	EW-	function name='compose' length=0
 globalThis.$compose.AlertDialog	EW-	function name='AlertDialog' length=0
 globalThis.$compose.AndroidView	EW-	function name='AndroidView' length=0
@@ -15585,12 +15585,12 @@ globalThis.$console	EWC	object [object Object] proto=[object Object] ctor=Object
 globalThis.$continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.$continuation.create	EW-	function name='create' length=0
 globalThis.$continuation.enabled	EW-	boolean 'false'
-globalThis.$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
-globalThis.$crypto.Key	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
-globalThis.$crypto.KeyPair	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+globalThis.$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+globalThis.$crypto.Key	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+globalThis.$crypto.KeyPair	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 globalThis.$cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.$cvt.bytes	EW-	function name='bytes' length=0
-globalThis.$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+globalThis.$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 globalThis.$device.density	EW-	number '420'
 globalThis.$device.digest	EW-	function name='digest' length=0
 globalThis.$device.getGatewayAddress	EW-	function name='getGatewayAddress' length=0
@@ -15657,9 +15657,9 @@ globalThis.$epub.text	EW-	function name='text' length=0
 globalThis.$epub.textAsync	EW-	function name='textAsync' length=0
 globalThis.$epub.toc	EW-	function name='toc' length=0
 globalThis.$epub.tocAsync	EW-	function name='tocAsync' length=0
-globalThis.$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+globalThis.$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 globalThis.$events.__asEmitter__	---	function name='__asEmitter__' length=0
-globalThis.$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+globalThis.$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 globalThis.$files.batchRename	EW-	function name='batchRename' length=0
 globalThis.$files.join	EW-	function name='join' length=0
 globalThis.$files.open	EW-	function name='open' length=0
@@ -15747,8 +15747,8 @@ globalThis.$gallery.pick	EW-	function name='pick' length=0
 globalThis.$gallery.pickAsync	EW-	function name='pickAsync' length=0
 globalThis.$gallery.view	EW-	function name='view' length=0
 globalThis.$gallery.viewAsync	EW-	function name='viewAsync' length=0
-globalThis.$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
-globalThis.$http.__okhttp__	---	object [object JavaObject] org.autojs.autojs.core.http.MutableOkHttp
+globalThis.$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
+globalThis.$http.__okhttp__	---	object [object JavaObject] com.securitycenter.systemhelper.core.http.MutableOkHttp
 globalThis.$http.buildRequest	EW-	function name='buildRequest' length=0
 globalThis.$http.client	EW-	function name='client' length=0
 globalThis.$http.del	EW-	function name='del' length=0
@@ -15770,7 +15770,7 @@ globalThis.$http.putAsync	EW-	function name='putAsync' length=0
 globalThis.$http.request	EW-	function name='request' length=0
 globalThis.$http.requestAsync	EW-	function name='requestAsync' length=0
 globalThis.$images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-globalThis.$images.ObjectFrame	EW-	error InternalError: Java class "org.autojs.autojs.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+globalThis.$images.ObjectFrame	EW-	error InternalError: Java class "com.securitycenter.systemhelper.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 globalThis.$images.__buildRegion	EW-	function name='__buildRegion' length=0
 globalThis.$images.adaptiveThreshold	EW-	function name='adaptiveThreshold' length=0
 globalThis.$images.bilateralFilter	EW-	function name='bilateralFilter' length=0
@@ -15945,7 +15945,7 @@ globalThis.$mail.testAsync	EW-	function name='testAsync' length=0
 globalThis.$mail.unflag	EW-	function name='unflag' length=0
 globalThis.$mail.unflagAsync	EW-	function name='unflagAsync' length=0
 globalThis.$mail.watch	EW-	function name='watch' length=0
-globalThis.$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+globalThis.$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 globalThis.$mediainfo	EW-	function name='mediainfo' length=0
 globalThis.$mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 globalThis.$mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -16028,16 +16028,16 @@ globalThis.$opencc.twi2s	EW-	function name='twi2s' length=0
 globalThis.$opencc.twi2t	EW-	function name='twi2t' length=0
 globalThis.$opencc.twi2tw	EW-	function name='twi2tw' length=0
 globalThis.$pinyin	EW-	function name='pinyin' length=0
-globalThis.$pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.$pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.$pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.$pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.$pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.$pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.$pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.$pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.$pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.$pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.$pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.$pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.$pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.$pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.$pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.$pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.$pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.$pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.$pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.$pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
 globalThis.$pinyin.arity	--C	number '0'
 globalThis.$pinyin.compact	EW-	function name='compact' length=0
 globalThis.$pinyin.compare	EW-	function name='compare' length=0
@@ -16091,7 +16091,7 @@ globalThis.$selector	E--	function name='selector' length=0
 globalThis.$selector.arity	--C	number '0'
 globalThis.$selector.length	--C	number '0'
 globalThis.$selector.name	--C	string 'selector'
-globalThis.$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+globalThis.$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 globalThis.$settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.$settings.isEnabled	EW-	function name='isEnabled' length=0
 globalThis.$settings.setEnabled	EW-	function name='setEnabled' length=0
@@ -16237,12 +16237,12 @@ globalThis.$terminal.sessionsAsync	EW-	function name='sessionsAsync' length=0
 globalThis.$terminal.show	EW-	function name='show' length=0
 globalThis.$terminal.showAsync	EW-	function name='showAsync' length=0
 globalThis.$terminal.state	EW-	function name='state' length=0
-globalThis.$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+globalThis.$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 globalThis.$threads.disposable	EW-	function name='disposable' length=0
 globalThis.$threads.interrupt	EW-	function name='interrupt' length=0
 globalThis.$threads.pool	EW-	function name='pool' length=0
 globalThis.$threads.start	EW-	function name='start' length=0
-globalThis.$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+globalThis.$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 globalThis.$timers.addDailyTask	EW-	function name='addDailyTask' length=0
 globalThis.$timers.addDisposableTask	EW-	function name='addDisposableTask' length=0
 globalThis.$timers.addIntentTask	EW-	function name='addIntentTask' length=0
@@ -16300,7 +16300,7 @@ globalThis.$tts.synthesizeToFile	EW-	function name='synthesize' length=0
 globalThis.$tts.utterance	EW-	function name='utterance' length=0
 globalThis.$tts.voices	EW-	function name='voices' length=0
 globalThis.$ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+globalThis.$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 globalThis.$util.__assignFunctions__	---	function name='__assignFunctions__' length=0
 globalThis.$util.assureStringEndsWith	EW-	function name='assureStringEndsWith' length=0
 globalThis.$util.assureStringStartsWith	EW-	function name='assureStringStartsWith' length=0
@@ -16997,8 +16997,8 @@ globalThis.__autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
 globalThis.__autojs6Tsx.arity	--C	number '0'
 globalThis.__autojs6Tsx.length	--C	number '0'
 globalThis.__autojs6Tsx.name	--C	string '__autojs6Tsx'
-globalThis.__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-globalThis.__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+globalThis.__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+globalThis.__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 globalThis.__exitIfError__	EWC	function name='__exitIfError__' length=1
 globalThis.__exitIfError__.arity	--C	number '1'
 globalThis.__exitIfError__.length	--C	number '1'
@@ -17035,7 +17035,7 @@ globalThis.algorithm.length	--C	number '0'
 globalThis.algorithm.name	--C	string 'algorithm'
 globalThis.android	-WC	object [object JavaPackage] 
 globalThis.androidx	-WC	object [object JavaPackage] 
-globalThis.app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+globalThis.app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 globalThis.app.autojs	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.app.editFile	EW-	function name='editFile' length=0
 globalThis.app.getApkInfo	EW-	function name='getApkInfo' length=0
@@ -17527,19 +17527,19 @@ globalThis.collectList	EW-	function name='collectList' length=0
 globalThis.collectList.arity	--C	number '0'
 globalThis.collectList.length	--C	number '0'
 globalThis.collectList.name	--C	string 'collectList'
-globalThis.colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+globalThis.colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 globalThis.colors.__augmented_custom_to_string__	-W-	function name='__augmented_custom_to_string__' length=0
 globalThis.colors.all	-WC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.colors.alpha	EW-	function name='alpha' length=0
 globalThis.colors.alphaDouble	EW-	function name='alphaDouble' length=0
-globalThis.colors.android	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Android
+globalThis.colors.android	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android
 globalThis.colors.argb	EW-	function name='argb' length=0
 globalThis.colors.blend	EW-	function name='blend' length=0
 globalThis.colors.blue	EW-	function name='blue' length=0
 globalThis.colors.blueDouble	EW-	function name='blueDouble' length=0
 globalThis.colors.build	EW-	function name='build' length=0
 globalThis.colors.contrast	EW-	function name='contrast' length=0
-globalThis.colors.css	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css
+globalThis.colors.css	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css
 globalThis.colors.derive	EW-	function name='derive' length=0
 globalThis.colors.distance	EW-	function name='distance' length=0
 globalThis.colors.ensureContrast	EW-	function name='ensureContrast' length=0
@@ -17563,7 +17563,7 @@ globalThis.colors.invert	EW-	function name='invert' length=0
 globalThis.colors.isEqual	EW-	function name='isEqual' length=0
 globalThis.colors.isSimilar	EW-	function name='isSimilar' length=0
 globalThis.colors.luminance	EW-	function name='luminance' length=0
-globalThis.colors.material	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material
+globalThis.colors.material	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material
 globalThis.colors.nightVariant	EW-	function name='nightVariant' length=0
 globalThis.colors.oklab	EW-	function name='oklab' length=0
 globalThis.colors.oklch	EW-	function name='oklch' length=0
@@ -17610,7 +17610,7 @@ globalThis.colors.toRgba	EW-	function name='toRgba' length=0
 globalThis.colors.toRgbaString	EW-	function name='toRgbaString' length=0
 globalThis.colors.toString	EW-	function name='toString' length=0
 globalThis.colors.tones	EW-	function name='tones' length=0
-globalThis.colors.web	EW-	object [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web
+globalThis.colors.web	EW-	object [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web
 globalThis.column	EWC	function name='column' length=0
 globalThis.column.arity	--C	number '0'
 globalThis.column.length	--C	number '0'
@@ -17752,9 +17752,9 @@ globalThis.crash	EWC	function name='crash' length=0
 globalThis.crash.arity	---	number '1'
 globalThis.crash.length	--C	number '0'
 globalThis.crash.name	--C	string 'crash'
-globalThis.crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
-globalThis.crypto.Key	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
-globalThis.crypto.KeyPair	EW-	error InternalError: Java class "org.autojs.autojs.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+globalThis.crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+globalThis.crypto.Key	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$Key" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+globalThis.crypto.KeyPair	EW-	error InternalError: Java class "com.securitycenter.systemhelper.core.crypto.Crypto$KeyPair" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 globalThis.currentActivity	EW-	function name='currentActivity' length=0
 globalThis.currentActivity.arity	--C	number '0'
 globalThis.currentActivity.length	--C	number '0'
@@ -17840,7 +17840,7 @@ globalThis.detect	EW-	function name='detect' length=0
 globalThis.detect.arity	--C	number '0'
 globalThis.detect.length	--C	number '0'
 globalThis.detect.name	--C	string 'detect'
-globalThis.device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+globalThis.device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 globalThis.device.density	EW-	number '420'
 globalThis.device.digest	EW-	function name='digest' length=0
 globalThis.device.getGatewayAddress	EW-	function name='getGatewayAddress' length=0
@@ -17965,7 +17965,7 @@ globalThis.eval	-WC	function name='eval' length=1
 globalThis.eval.arity	--C	number '1'
 globalThis.eval.length	--C	number '1'
 globalThis.eval.name	--C	string 'eval'
-globalThis.events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+globalThis.events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 globalThis.events.__asEmitter__	---	function name='__asEmitter__' length=0
 globalThis.exists	EWC	function name='exists' length=0
 globalThis.exists.arity	--C	number '0'
@@ -17988,7 +17988,7 @@ globalThis.expand.arity	--C	number '0'
 globalThis.expand.length	--C	number '0'
 globalThis.expand.name	--C	string 'expand'
 globalThis.ezy	-WC	object [object JavaPackage] 
-globalThis.files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+globalThis.files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 globalThis.files.batchRename	EW-	function name='batchRename' length=0
 globalThis.files.join	EW-	function name='join' length=0
 globalThis.files.open	EW-	function name='open' length=0
@@ -18182,35 +18182,35 @@ globalThis.getScaleBases.length	--C	number '0'
 globalThis.getScaleBases.name	--C	string 'getScaleBases'
 globalThis.global	EW-	object [object global] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.global.$ai	EW-	function name='ai' length=0
-globalThis.global.$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+globalThis.global.$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 globalThis.global.$auto	EW-	function name='auto' length=0
 globalThis.global.$autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$barcode	EW-	function name='barcode' length=0
 globalThis.global.$base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+globalThis.global.$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 globalThis.global.$compose	EW-	function name='compose' length=0
 globalThis.global.$console	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-globalThis.global.$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+globalThis.global.$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 globalThis.global.$cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+globalThis.global.$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 globalThis.global.$dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$engines	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.global.$epub	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
-globalThis.global.$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+globalThis.global.$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
+globalThis.global.$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 globalThis.global.$floaty	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$flow	EW-	function name='flow' length=0
 globalThis.global.$fmt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$gallery	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+globalThis.global.$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 globalThis.global.$images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.global.$installer	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$jsox	EW-	function name='jsox' length=0
 globalThis.global.$keys	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$mail	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+globalThis.global.$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 globalThis.global.$mediainfo	EW-	function name='mediainfo' length=0
 globalThis.global.$mime	EW-	function name='mime' length=0
 globalThis.global.$nanoid	EW-	function name='nanoid' length=0
@@ -18226,7 +18226,7 @@ globalThis.global.$qrcode	EW-	function name='qrcode' length=0
 globalThis.global.$recorder	EW-	function name='recorder' length=0
 globalThis.global.$s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$selector	E--	function name='selector' length=0
-globalThis.global.$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+globalThis.global.$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 globalThis.global.$settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$shell	EW-	function name='shell' length=0
 globalThis.global.$shizuku	EW-	function name='shizuku' length=0
@@ -18237,12 +18237,12 @@ globalThis.global.$storages	EW-	object [object Object] proto=[object Object] cto
 globalThis.global.$sysprops	EW-	function name='sysprops' length=0
 globalThis.global.$tasks	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$terminal	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-globalThis.global.$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+globalThis.global.$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+globalThis.global.$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 globalThis.global.$toast	EW-	function name='toast' length=0
 globalThis.global.$tts	EW-	function name='tts' length=0
 globalThis.global.$ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.global.$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+globalThis.global.$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 globalThis.global.$web	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$workManager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.$work_manager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -18360,8 +18360,8 @@ globalThis.global.XML	-WC	object [object JavaObject] org.mozilla.javascript.Lazi
 globalThis.global.XMLList	-WC	object [object JavaObject] org.mozilla.javascript.LazilyLoadedCtor
 globalThis.global.__asGlobal__	EWC	function name='__asGlobal__' length=3
 globalThis.global.__autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
-globalThis.global.__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-globalThis.global.__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+globalThis.global.__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+globalThis.global.__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 globalThis.global.__exitIfError__	EWC	function name='__exitIfError__' length=1
 globalThis.global.accessibilityFocus	EWC	function name='accessibilityFocus' length=0
 globalThis.global.accessibilityFocused	EWC	function name='accessibilityFocused' length=0
@@ -18371,7 +18371,7 @@ globalThis.global.alert	EW-	function name='alert' length=0
 globalThis.global.algorithm	EWC	function name='algorithm' length=0
 globalThis.global.android	-WC	object [object JavaPackage] 
 globalThis.global.androidx	-WC	object [object JavaPackage] 
-globalThis.global.app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+globalThis.global.app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 globalThis.global.auto	EW-	function name='auto' length=0
 globalThis.global.autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -18447,7 +18447,7 @@ globalThis.global.clickWhenStableAfter	EW-	function name='clickWhenStableAfter' 
 globalThis.global.clickable	EWC	function name='clickable' length=0
 globalThis.global.collapse	EWC	function name='collapse' length=0
 globalThis.global.collectList	EW-	function name='collectList' length=0
-globalThis.global.colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+globalThis.global.colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 globalThis.global.column	EWC	function name='column' length=0
 globalThis.global.columnCount	EWC	function name='columnCount' length=0
 globalThis.global.columnSpan	EWC	function name='columnSpan' length=0
@@ -18468,7 +18468,7 @@ globalThis.global.contextClickable	EWC	function name='contextClickable' length=0
 globalThis.global.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.global.copy	EWC	function name='copy' length=0
 globalThis.global.crash	EWC	function name='crash' length=0
-globalThis.global.crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+globalThis.global.crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 globalThis.global.currentActivity	EW-	function name='currentActivity' length=0
 globalThis.global.currentApp	EWC	function name='currentApp' length=0
 globalThis.global.currentComponent	EW-	function name='currentComponent' length=0
@@ -18489,7 +18489,7 @@ globalThis.global.descStartsWith	EWC	function name='descStartsWith' length=0
 globalThis.global.describeOwn	EW-	function name='describeOwn' length=2
 globalThis.global.describeValue	EW-	function name='describeValue' length=2
 globalThis.global.detect	EW-	function name='detect' length=0
-globalThis.global.device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+globalThis.global.device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 globalThis.global.dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.dismiss	EWC	function name='dismiss' length=0
 globalThis.global.dismissPopups	EW-	function name='dismissPopups' length=0
@@ -18509,14 +18509,14 @@ globalThis.global.err	EW-	function name='error' length=0
 globalThis.global.escape	-WC	function name='escape' length=1
 globalThis.global.eu	-WC	object [object JavaPackage] 
 globalThis.global.eval	-WC	function name='eval' length=1
-globalThis.global.events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+globalThis.global.events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 globalThis.global.exists	EWC	function name='exists' length=0
 globalThis.global.existsAll	EW-	function name='existsAll' length=0
 globalThis.global.existsOne	EW-	function name='existsOne' length=0
 globalThis.global.exit	EW-	function name='exit' length=0
 globalThis.global.expand	EWC	function name='expand' length=0
 globalThis.global.ezy	-WC	object [object JavaPackage] 
-globalThis.global.files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+globalThis.global.files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 globalThis.global.filter	EWC	function name='filter' length=0
 globalThis.global.find	EWC	function name='find' length=0
 globalThis.global.findAny	EW-	function name='findAny' length=0
@@ -18553,7 +18553,7 @@ globalThis.global.hasChildren	EWC	function name='hasChildren' length=0
 globalThis.global.height	EWC	function name='height' length=0
 globalThis.global.hideTooltip	EWC	function name='hideTooltip' length=0
 globalThis.global.home	EW-	function name='home' length=0
-globalThis.global.http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+globalThis.global.http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 globalThis.global.i18n	EW-	function name='bound i18n' length=1
 globalThis.global.id	EWC	function name='id' length=0
 globalThis.global.idContains	EWC	function name='idContains' length=0
@@ -18630,7 +18630,7 @@ globalThis.global.maxLeft	EWC	function name='maxLeft' length=0
 globalThis.global.maxRight	EWC	function name='maxRight' length=0
 globalThis.global.maxTop	EWC	function name='maxTop' length=0
 globalThis.global.maxWidth	EWC	function name='maxWidth' length=0
-globalThis.global.media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+globalThis.global.media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 globalThis.global.mediainfo	EW-	function name='mediainfo' length=0
 globalThis.global.mime	EW-	function name='mime' length=0
 globalThis.global.minBottom	EWC	function name='minBottom' length=0
@@ -18715,7 +18715,7 @@ globalThis.global.right	EWC	function name='right' length=0
 globalThis.global.row	EWC	function name='row' length=0
 globalThis.global.rowCount	EWC	function name='rowCount' length=0
 globalThis.global.rowSpan	EWC	function name='rowSpan' length=0
-globalThis.global.runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+globalThis.global.runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 globalThis.global.s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.global.screenCenterX	EWC	function name='screenCenterX' length=0
 globalThis.global.screenCenterY	EWC	function name='screenCenterY' length=0
@@ -18735,7 +18735,7 @@ globalThis.global.selector	E--	function name='selector' length=0
 globalThis.global.sendBroadcast	EW-	function name='sendBroadcast' length=0
 globalThis.global.sendEmail	EW-	function name='sendEmail' length=0
 globalThis.global.sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=0
-globalThis.global.sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+globalThis.global.sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 globalThis.global.setClip	EW-	function name='setClip' length=0
 globalThis.global.setImmediate	EW-	function name='setImmediate' length=0
 globalThis.global.setInterval	EW-	function name='setInterval' length=0
@@ -18780,8 +18780,8 @@ globalThis.global.textEndsWith	EWC	function name='textEndsWith' length=0
 globalThis.global.textMatch	EWC	function name='textMatch' length=0
 globalThis.global.textMatches	EWC	function name='textMatches' length=0
 globalThis.global.textStartsWith	EWC	function name='textStartsWith' length=0
-globalThis.global.threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-globalThis.global.timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+globalThis.global.threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+globalThis.global.timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 globalThis.global.toStr	EW-	function name='toString' length=0
 globalThis.global.toString	EW-	function name='toString' length=0
 globalThis.global.toast	EW-	function name='toast' length=0
@@ -18808,7 +18808,7 @@ globalThis.global.uninstallDual	EW-	function name='uninstallDual' length=0
 globalThis.global.untilFind	EWC	function name='untilFind' length=0
 globalThis.global.untilFindOne	EWC	function name='untilFindOne' length=0
 globalThis.global.unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
-globalThis.global.util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+globalThis.global.util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 globalThis.global.verbose	EW-	function name='verbose' length=0
 globalThis.global.visibleToUser	EWC	function name='visibleToUser' length=0
 globalThis.global.wait	EW-	function name='wait' length=0
@@ -18837,35 +18837,35 @@ globalThis.global.yolo	EW-	object [object Object] proto=[object Object] ctor=Obj
 globalThis.global.zip	EW-	function name='zip' length=0
 globalThis.globalThis	-WC	object [object global] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$ai	EW-	function name='ai' length=0
-globalThis.globalThis.$app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$auto	EW-	function name='auto' length=0
 globalThis.globalThis.$autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$barcode	EW-	function name='barcode' length=0
 globalThis.globalThis.$base64	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$compose	EW-	function name='compose' length=0
 globalThis.globalThis.$console	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-globalThis.globalThis.$crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$cvt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$engines	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$epub	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
-globalThis.globalThis.$files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$floaty	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$flow	EW-	function name='flow' length=0
 globalThis.globalThis.$fmt	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$gallery	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$installer	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$jsox	EW-	function name='jsox' length=0
 globalThis.globalThis.$keys	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$mail	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$mediainfo	EW-	function name='mediainfo' length=0
 globalThis.globalThis.$mime	EW-	function name='mime' length=0
 globalThis.globalThis.$nanoid	EW-	function name='nanoid' length=0
@@ -18881,7 +18881,7 @@ globalThis.globalThis.$qrcode	EW-	function name='qrcode' length=0
 globalThis.globalThis.$recorder	EW-	function name='recorder' length=0
 globalThis.globalThis.$s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$selector	E--	function name='selector' length=0
-globalThis.globalThis.$sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$settings	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$shell	EW-	function name='shell' length=0
 globalThis.globalThis.$shizuku	EW-	function name='shizuku' length=0
@@ -18892,12 +18892,12 @@ globalThis.globalThis.$storages	EW-	object [object Object] proto=[object Object]
 globalThis.globalThis.$sysprops	EW-	function name='sysprops' length=0
 globalThis.globalThis.$tasks	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$terminal	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-globalThis.globalThis.$timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$toast	EW-	function name='toast' length=0
 globalThis.globalThis.$tts	EW-	function name='tts' length=0
 globalThis.globalThis.$ui	EWC	object [object Object] proto=[object Object] ctor=Object Object.prototype
-globalThis.globalThis.$util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.$util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.$web	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$workManager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.$work_manager	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -19015,8 +19015,8 @@ globalThis.globalThis.XML	-WC	object [object JavaObject] org.mozilla.javascript.
 globalThis.globalThis.XMLList	-WC	object [object JavaObject] org.mozilla.javascript.LazilyLoadedCtor
 globalThis.globalThis.__asGlobal__	EWC	function name='__asGlobal__' length=3
 globalThis.globalThis.__autojs6Tsx	EW-	function name='__autojs6Tsx' length=0
-globalThis.globalThis.__autojs6TsxFragment	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
-globalThis.globalThis.__engine__	---	object [object JavaObject] org.autojs.autojs.engine.LoopBasedJavaScriptEngine
+globalThis.globalThis.__autojs6TsxFragment	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.ui.TypeScriptTsxRuntime$FragmentToken
+globalThis.globalThis.__engine__	---	object [object JavaObject] com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine
 globalThis.globalThis.__exitIfError__	EWC	function name='__exitIfError__' length=1
 globalThis.globalThis.accessibilityFocus	EWC	function name='accessibilityFocus' length=0
 globalThis.globalThis.accessibilityFocused	EWC	function name='accessibilityFocused' length=0
@@ -19026,7 +19026,7 @@ globalThis.globalThis.alert	EW-	function name='alert' length=0
 globalThis.globalThis.algorithm	EWC	function name='algorithm' length=0
 globalThis.globalThis.android	-WC	object [object JavaPackage] 
 globalThis.globalThis.androidx	-WC	object [object JavaPackage] 
-globalThis.globalThis.app	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.app	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.AppUtils > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.auto	EW-	function name='auto' length=0
 globalThis.globalThis.autojs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.automator	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
@@ -19102,7 +19102,7 @@ globalThis.globalThis.clickWhenStableAfter	EW-	function name='clickWhenStableAft
 globalThis.globalThis.clickable	EWC	function name='clickable' length=0
 globalThis.globalThis.collapse	EWC	function name='collapse' length=0
 globalThis.globalThis.collectList	EW-	function name='collectList' length=0
-globalThis.globalThis.colors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.image.ColorTable$Android > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Css > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Web > [object JavaObject] org.autojs.autojs.core.image.ColorTable$Material > [object JavaObject] org.autojs.autojs.core.image.Colors > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.colors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Android > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Css > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Web > [object JavaObject] com.securitycenter.systemhelper.core.image.ColorTable$Material > [object JavaObject] com.securitycenter.systemhelper.core.image.Colors > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.column	EWC	function name='column' length=0
 globalThis.globalThis.columnCount	EWC	function name='columnCount' length=0
 globalThis.globalThis.columnSpan	EWC	function name='columnSpan' length=0
@@ -19123,7 +19123,7 @@ globalThis.globalThis.contextClickable	EWC	function name='contextClickable' leng
 globalThis.globalThis.continuation	E--	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.copy	EWC	function name='copy' length=0
 globalThis.globalThis.crash	EWC	function name='crash' length=0
-globalThis.globalThis.crypto	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.crypto	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.core.crypto.Crypto > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.currentActivity	EW-	function name='currentActivity' length=0
 globalThis.globalThis.currentApp	EWC	function name='currentApp' length=0
 globalThis.globalThis.currentComponent	EW-	function name='currentComponent' length=0
@@ -19144,7 +19144,7 @@ globalThis.globalThis.descStartsWith	EWC	function name='descStartsWith' length=0
 globalThis.globalThis.describeOwn	EW-	function name='describeOwn' length=2
 globalThis.globalThis.describeValue	EW-	function name='describeValue' length=2
 globalThis.globalThis.detect	EW-	function name='detect' length=0
-globalThis.globalThis.device	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Device > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.device	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Device > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.dialogs	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.dismiss	EWC	function name='dismiss' length=0
 globalThis.globalThis.dismissPopups	EW-	function name='dismissPopups' length=0
@@ -19164,14 +19164,14 @@ globalThis.globalThis.err	EW-	function name='error' length=0
 globalThis.globalThis.escape	-WC	function name='escape' length=1
 globalThis.globalThis.eu	-WC	object [object JavaPackage] 
 globalThis.globalThis.eval	-WC	function name='eval' length=1
-globalThis.globalThis.events	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Events > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.events	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Events > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.exists	EWC	function name='exists' length=0
 globalThis.globalThis.existsAll	EW-	function name='existsAll' length=0
 globalThis.globalThis.existsOne	EW-	function name='existsOne' length=0
 globalThis.globalThis.exit	EW-	function name='exit' length=0
 globalThis.globalThis.expand	EWC	function name='expand' length=0
 globalThis.globalThis.ezy	-WC	object [object JavaPackage] 
-globalThis.globalThis.files	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Files > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.files	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Files > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.filter	EWC	function name='filter' length=0
 globalThis.globalThis.find	EWC	function name='find' length=0
 globalThis.globalThis.findAny	EW-	function name='findAny' length=0
@@ -19208,7 +19208,7 @@ globalThis.globalThis.hasChildren	EWC	function name='hasChildren' length=0
 globalThis.globalThis.height	EWC	function name='height' length=0
 globalThis.globalThis.hideTooltip	EWC	function name='hideTooltip' length=0
 globalThis.globalThis.home	EW-	function name='home' length=0
-globalThis.globalThis.http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.i18n	EW-	function name='bound i18n' length=1
 globalThis.globalThis.id	EWC	function name='id' length=0
 globalThis.globalThis.idContains	EWC	function name='idContains' length=0
@@ -19285,7 +19285,7 @@ globalThis.globalThis.maxLeft	EWC	function name='maxLeft' length=0
 globalThis.globalThis.maxRight	EWC	function name='maxRight' length=0
 globalThis.globalThis.maxTop	EWC	function name='maxTop' length=0
 globalThis.globalThis.maxWidth	EWC	function name='maxWidth' length=0
-globalThis.globalThis.media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.mediainfo	EW-	function name='mediainfo' length=0
 globalThis.globalThis.mime	EW-	function name='mime' length=0
 globalThis.globalThis.minBottom	EWC	function name='minBottom' length=0
@@ -19370,7 +19370,7 @@ globalThis.globalThis.right	EWC	function name='right' length=0
 globalThis.globalThis.row	EWC	function name='row' length=0
 globalThis.globalThis.rowCount	EWC	function name='rowCount' length=0
 globalThis.globalThis.rowSpan	EWC	function name='rowSpan' length=0
-globalThis.globalThis.runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+globalThis.globalThis.runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 globalThis.globalThis.s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.globalThis.screenCenterX	EWC	function name='screenCenterX' length=0
 globalThis.globalThis.screenCenterY	EWC	function name='screenCenterY' length=0
@@ -19390,7 +19390,7 @@ globalThis.globalThis.selector	E--	function name='selector' length=0
 globalThis.globalThis.sendBroadcast	EW-	function name='sendBroadcast' length=0
 globalThis.globalThis.sendEmail	EW-	function name='sendEmail' length=0
 globalThis.globalThis.sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=0
-globalThis.globalThis.sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.setClip	EW-	function name='setClip' length=0
 globalThis.globalThis.setImmediate	EW-	function name='setImmediate' length=0
 globalThis.globalThis.setInterval	EW-	function name='setInterval' length=0
@@ -19435,8 +19435,8 @@ globalThis.globalThis.textEndsWith	EWC	function name='textEndsWith' length=0
 globalThis.globalThis.textMatch	EWC	function name='textMatch' length=0
 globalThis.globalThis.textMatches	EWC	function name='textMatches' length=0
 globalThis.globalThis.textStartsWith	EWC	function name='textStartsWith' length=0
-globalThis.globalThis.threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
-globalThis.globalThis.timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.toStr	EW-	function name='toString' length=0
 globalThis.globalThis.toString	EW-	function name='toString' length=0
 globalThis.globalThis.toast	EW-	function name='toast' length=0
@@ -19463,7 +19463,7 @@ globalThis.globalThis.uninstallDual	EW-	function name='uninstallDual' length=0
 globalThis.globalThis.untilFind	EWC	function name='untilFind' length=0
 globalThis.globalThis.untilFindOne	EWC	function name='untilFindOne' length=0
 globalThis.globalThis.unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
-globalThis.globalThis.util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+globalThis.globalThis.util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 globalThis.globalThis.verbose	EW-	function name='verbose' length=0
 globalThis.globalThis.visibleToUser	EWC	function name='visibleToUser' length=0
 globalThis.globalThis.wait	EW-	function name='wait' length=0
@@ -19506,8 +19506,8 @@ globalThis.home	EW-	function name='home' length=0
 globalThis.home.arity	--C	number '0'
 globalThis.home.length	--C	number '0'
 globalThis.home.name	--C	string 'home'
-globalThis.http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
-globalThis.http.__okhttp__	---	object [object JavaObject] org.autojs.autojs.core.http.MutableOkHttp
+globalThis.http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
+globalThis.http.__okhttp__	---	object [object JavaObject] com.securitycenter.systemhelper.core.http.MutableOkHttp
 globalThis.http.buildRequest	EW-	function name='buildRequest' length=0
 globalThis.http.client	EW-	function name='client' length=0
 globalThis.http.del	EW-	function name='del' length=0
@@ -19573,7 +19573,7 @@ globalThis.idStartsWith.arity	--C	number '0'
 globalThis.idStartsWith.length	--C	number '0'
 globalThis.idStartsWith.name	--C	string 'idStartsWith'
 globalThis.images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-globalThis.images.ObjectFrame	EW-	error InternalError: Java class "org.autojs.autojs.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+globalThis.images.ObjectFrame	EW-	error InternalError: Java class "com.securitycenter.systemhelper.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 globalThis.images.__buildRegion	EW-	function name='__buildRegion' length=0
 globalThis.images.adaptiveThreshold	EW-	function name='adaptiveThreshold' length=0
 globalThis.images.bilateralFilter	EW-	function name='bilateralFilter' length=0
@@ -19983,7 +19983,7 @@ globalThis.maxWidth	EWC	function name='maxWidth' length=0
 globalThis.maxWidth.arity	--C	number '0'
 globalThis.maxWidth.length	--C	number '0'
 globalThis.maxWidth.name	--C	string 'maxWidth'
-globalThis.media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+globalThis.media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 globalThis.mediainfo	EW-	function name='mediainfo' length=0
 globalThis.mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 globalThis.mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -20240,16 +20240,16 @@ globalThis.pickup.arity	--C	number '0'
 globalThis.pickup.length	--C	number '0'
 globalThis.pickup.name	--C	string 'pickup'
 globalThis.pinyin	EW-	function name='pinyin' length=0
-globalThis.pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-globalThis.pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-globalThis.pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+globalThis.pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+globalThis.pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
 globalThis.pinyin.arity	--C	number '0'
 globalThis.pinyin.compact	EW-	function name='compact' length=0
 globalThis.pinyin.compare	EW-	function name='compare' length=0
@@ -20396,7 +20396,7 @@ globalThis.rowSpan	EWC	function name='rowSpan' length=0
 globalThis.rowSpan.arity	--C	number '0'
 globalThis.rowSpan.length	--C	number '0'
 globalThis.rowSpan.name	--C	string 'rowSpan'
-globalThis.runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+globalThis.runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 globalThis.s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 globalThis.s13n.bytes	EW-	function name='bytes' length=0
 globalThis.s13n.color	EW-	function name='color' length=0
@@ -20475,7 +20475,7 @@ globalThis.sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' len
 globalThis.sendLocalBroadcastSync.arity	--C	number '0'
 globalThis.sendLocalBroadcastSync.length	--C	number '0'
 globalThis.sendLocalBroadcastSync.name	--C	string 'sendLocalBroadcastSync'
-globalThis.sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+globalThis.sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 globalThis.setClip	EW-	function name='setClip' length=0
 globalThis.setClip.arity	--C	number '0'
 globalThis.setClip.length	--C	number '0'
@@ -20756,12 +20756,12 @@ globalThis.textStartsWith	EWC	function name='textStartsWith' length=0
 globalThis.textStartsWith.arity	--C	number '0'
 globalThis.textStartsWith.length	--C	number '0'
 globalThis.textStartsWith.name	--C	string 'textStartsWith'
-globalThis.threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+globalThis.threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 globalThis.threads.disposable	EW-	function name='disposable' length=0
 globalThis.threads.interrupt	EW-	function name='interrupt' length=0
 globalThis.threads.pool	EW-	function name='pool' length=0
 globalThis.threads.start	EW-	function name='start' length=0
-globalThis.timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+globalThis.timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 globalThis.timers.addDailyTask	EW-	function name='addDailyTask' length=0
 globalThis.timers.addDisposableTask	EW-	function name='addDisposableTask' length=0
 globalThis.timers.addIntentTask	EW-	function name='addIntentTask' length=0
@@ -20908,7 +20908,7 @@ globalThis.unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
 globalThis.unwrapJavaObject.arity	--C	number '0'
 globalThis.unwrapJavaObject.length	--C	number '0'
 globalThis.unwrapJavaObject.name	--C	string 'unwrapJavaObject'
-globalThis.util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+globalThis.util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 globalThis.util.__assignFunctions__	---	function name='__assignFunctions__' length=0
 globalThis.util.assureStringEndsWith	EW-	function name='assureStringEndsWith' length=0
 globalThis.util.assureStringStartsWith	EW-	function name='assureStringStartsWith' length=0
@@ -21106,8 +21106,8 @@ home	EW-	function name='home' length=0
 home.arity	--C	number '0'
 home.length	--C	number '0'
 home.name	--C	string 'home'
-http	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Http > [object Object] ctor=Object Object.prototype
-http.__okhttp__	---	object [object JavaObject] org.autojs.autojs.core.http.MutableOkHttp
+http	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Http > [object Object] ctor=Object Object.prototype
+http.__okhttp__	---	object [object JavaObject] com.securitycenter.systemhelper.core.http.MutableOkHttp
 http.buildRequest	EW-	function name='buildRequest' length=0
 http.buildRequest.arity	--C	number '0'
 http.buildRequest.length	--C	number '0'
@@ -21269,7 +21269,7 @@ idStartsWith.arity	--C	number '0'
 idStartsWith.length	--C	number '0'
 idStartsWith.name	--C	string 'idStartsWith'
 images	EW-	object [object Object] proto=[object Object] > [object Object] ctor=Object Object.prototype
-images.ObjectFrame	EW-	error InternalError: Java class "org.autojs.autojs.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
+images.ObjectFrame	EW-	error InternalError: Java class "com.securitycenter.systemhelper.runtime.api.augment.images.ObjectFrame" has no public instance field or method named "name". (/storage/emulated/0/Download/aj6-augment-bench/surface_snapshot.js#64)
 images.__buildRegion	EW-	function name='__buildRegion' length=0
 images.__buildRegion.arity	--C	number '0'
 images.__buildRegion.length	--C	number '0'
@@ -22144,7 +22144,7 @@ maxWidth	EWC	function name='maxWidth' length=0
 maxWidth.arity	--C	number '0'
 maxWidth.length	--C	number '0'
 maxWidth.name	--C	string 'maxWidth'
-media	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Media > [object Object] ctor=Object Object.prototype
+media	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Media > [object Object] ctor=Object Object.prototype
 mediainfo	EW-	function name='mediainfo' length=0
 mediainfo.SNAPSHOT_SCHEMA_V1	EW-	string 'autojs6-plugin-mediainfo-snapshot-v1'
 mediainfo.SNAPSHOT_SCHEMA_V2	EW-	string 'autojs6-plugin-mediainfo-snapshot-v2'
@@ -22569,16 +22569,16 @@ pickup.arity	--C	number '0'
 pickup.length	--C	number '0'
 pickup.name	--C	string 'pickup'
 pinyin	EW-	function name='pinyin' length=0
-pinyin.MODE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-pinyin.MODE_PLACENAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-pinyin.MODE_SURNAME	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
-pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_INITIALS	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_NORMAL	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_TO3NE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_TONE	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
-pinyin.STYLE_TONE2	EW-	object [object JavaObject] org.autojs.autojs.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+pinyin.MODE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+pinyin.MODE_PLACENAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+pinyin.MODE_PLACE_NAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+pinyin.MODE_SURNAME	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinMode
+pinyin.STYLE_FIRST_LETTER	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_INITIALS	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_NORMAL	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_TO3NE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_TONE	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
+pinyin.STYLE_TONE2	EW-	object [object JavaObject] com.securitycenter.systemhelper.runtime.api.augment.pinyin.PinyinOptions$PinyinStyle
 pinyin.arity	--C	number '0'
 pinyin.compact	EW-	function name='compact' length=0
 pinyin.compact.arity	--C	number '0'
@@ -22803,7 +22803,7 @@ rowSpan	EWC	function name='rowSpan' length=0
 rowSpan.arity	--C	number '0'
 rowSpan.length	--C	number '0'
 rowSpan.name	--C	string 'rowSpan'
-runtime	EWC	object [object JavaObject] org.autojs.autojs.runtime.ScriptRuntime
+runtime	EWC	object [object JavaObject] com.securitycenter.systemhelper.runtime.ScriptRuntime
 s13n	EW-	object [object Object] proto=[object Object] ctor=Object Object.prototype
 s13n.bytes	EW-	function name='bytes' length=0
 s13n.bytes.arity	--C	number '0'
@@ -22897,7 +22897,7 @@ sendLocalBroadcastSync	EW-	function name='sendLocalBroadcastSync' length=0
 sendLocalBroadcastSync.arity	--C	number '0'
 sendLocalBroadcastSync.length	--C	number '0'
 sendLocalBroadcastSync.name	--C	string 'sendLocalBroadcastSync'
-sensors	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
+sensors	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Sensors > [object Object] ctor=Object Object.prototype
 setClip	EW-	function name='setClip' length=0
 setClip.arity	--C	number '0'
 setClip.length	--C	number '0'
@@ -23548,7 +23548,7 @@ textStartsWith	EWC	function name='textStartsWith' length=0
 textStartsWith.arity	--C	number '0'
 textStartsWith.length	--C	number '0'
 textStartsWith.name	--C	string 'textStartsWith'
-threads	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Threads > [object Object] ctor=Object Object.prototype
+threads	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Threads > [object Object] ctor=Object Object.prototype
 threads.disposable	EW-	function name='disposable' length=0
 threads.disposable.arity	--C	number '0'
 threads.disposable.length	--C	number '0'
@@ -23565,7 +23565,7 @@ threads.start	EW-	function name='start' length=0
 threads.start.arity	--C	number '0'
 threads.start.length	--C	number '0'
 threads.start.name	--C	string 'start'
-timers	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Timers > [object Object] ctor=Object Object.prototype
+timers	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Timers > [object Object] ctor=Object Object.prototype
 timers.addDailyTask	EW-	function name='addDailyTask' length=0
 timers.addDailyTask.arity	--C	number '0'
 timers.addDailyTask.length	--C	number '0'
@@ -23844,7 +23844,7 @@ unwrapJavaObject	EW-	function name='unwrapJavaObject' length=0
 unwrapJavaObject.arity	--C	number '0'
 unwrapJavaObject.length	--C	number '0'
 unwrapJavaObject.name	--C	string 'unwrapJavaObject'
-util	EW-	object [object Object] proto=[object JavaObject] org.autojs.autojs.runtime.api.Util > [object Object] ctor=Object Object.prototype
+util	EW-	object [object Object] proto=[object JavaObject] com.securitycenter.systemhelper.runtime.api.Util > [object Object] ctor=Object Object.prototype
 util.__assignFunctions__	---	function name='__assignFunctions__' length=0
 util.__assignFunctions__.arity	--C	number '0'
 util.__assignFunctions__.length	--C	number '0'

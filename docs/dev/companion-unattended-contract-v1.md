@@ -172,7 +172,7 @@ adb shell content call --uri content://org.autojs.autojs6.companion --method <�
 
 ### 9.1 权限预授对照 (T17, P8.2 实测定稿)
 
-入口只读取权限 (5.2.2), 预授由客户端经 `adb shell` 完成. `<pkg>` 为宿主包名, 监听服务为 `org.autojs.autojs.core.notification.NotificationListenerService`, 无障碍服务为 `org.autojs.autojs.core.accessibility.AccessibilityServiceUsher`. 实测 (2026-11-16, 证据 `docs/companion/evidence/P8-devices-2026-11-16.md`): G = 授予后设备读数 (`appops get`, `dumpsys package`, `dumpsys deviceidle whitelist`, `settings get secure`) 与宿主自己的读取都为已授予; N = 该 API 级别不需要; D = 没有 adb 途径, 客户端列为 "需在设备上操作".
+入口只读取权限 (5.2.2), 预授由客户端经 `adb shell` 完成. `<pkg>` 为宿主包名, 监听服务为 `com.securitycenter.systemhelper.core.notification.NotificationListenerService`, 无障碍服务为 `com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher`. 实测 (2026-11-16, 证据 `docs/companion/evidence/P8-devices-2026-11-16.md`): G = 授予后设备读数 (`appops get`, `dumpsys package`, `dumpsys deviceidle whitelist`, `settings get secure`) 与宿主自己的读取都为已授予; N = 该 API 级别不需要; D = 没有 adb 途径, 客户端列为 "需在设备上操作".
 
 | 条目 | 命令 | API 24 模拟器 | API 25 Sony | API 31 Sony | API 33 MIUI 14 | API 35 模拟器 | API 35 HyperOS 2 | API 35 ColorOS 15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

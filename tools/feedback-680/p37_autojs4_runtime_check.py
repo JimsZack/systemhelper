@@ -55,7 +55,7 @@ try {
     var pm = context.getPackageManager();
     r.pluginVersionName = String(pm.getPackageInfo(pkg, 0).versionName);
     r.hostVersionCode = Number(pm.getPackageInfo(context.getPackageName(), 0).versionCode);
-    var store = Packages.org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE;
+    var store = Packages.com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;
     r.enabledBefore = Boolean(store.isEnabled(context, pkg, true));
     if (!r.enabledBefore) store.setEnabled(context, pkg, true);
     var ui4 = Packages.org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi.INSTANCE;

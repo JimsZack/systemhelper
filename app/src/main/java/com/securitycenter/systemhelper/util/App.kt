@@ -3,8 +3,8 @@ package com.securitycenter.systemhelper.util
 import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.pref.Language
-import org.autojs.autojs.runtime.api.AppUtils
+import com.securitycenter.systemhelper.core.pref.Language
+import com.securitycenter.systemhelper.runtime.api.AppUtils
 import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 

@@ -8,7 +8,7 @@ import android.system.Os
 import android.util.Base64
 import androidx.annotation.VisibleForTesting
 import com.securitycenter.systemhelper.model.explorer.PrivilegedReadProtocol as Protocol
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.json.JSONObject
 import java.io.BufferedInputStream
 import java.io.Closeable

@@ -4,7 +4,7 @@ import android.content.Context;
 
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.core.pref.keys.EditorKeys;
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.app.GlobalAppContext;
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType;

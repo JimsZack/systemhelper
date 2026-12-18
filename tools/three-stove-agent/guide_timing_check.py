@@ -29,14 +29,14 @@ HOST = "com.securitycenter.systemhelper"
 PLUGIN = "io.github.supermonster003.autojs6.plugin.three.stove.agent"
 RUNNER = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
 HOME = f"{HOST}/org.autojs.autojs.ui.main.MainActivity"
-PLUGIN_CENTER = "org.autojs.autojs.core.plugin.center.PluginCenterActivity"
+PLUGIN_CENTER = "com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity"
 WORKBENCH = f"{PLUGIN}/.ui.LauncherActivity"
 FILES = f"/sdcard/Android/data/{HOST}/files"
 ATTACH_ACTION = "com.securitycenter.systemhelper.action.THREE_STOVE_AGENT_ATTACH"
 DISABLED_HINT = "3-Stove Agent is disabled in AutoJs6 Plugin Center; enable it there"
 
 TEMPLATE = r'''
-var P = Packages.org.autojs.autojs.core.plugin;
+var P = Packages.com.securitycenter.systemhelper.core.plugin;
 var receipt = {mode: "__MODE__"};
 var output = new java.io.File(context.getExternalFilesDir(null), "__RECEIPT__").getAbsolutePath();
 function state() { return String(P.agent.ThreeStoveAgentPluginInspector.INSTANCE.inspect(context).getState().name()); }

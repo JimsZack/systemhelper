@@ -33,7 +33,7 @@ NUMBERS = {"int", "long", "short", "byte", "float", "double", "java.lang.Integer
 BOOLEANS = {"boolean", "java.lang.Boolean"}
 STRINGS = {"java.lang.String", "java.lang.CharSequence"}
 # Classes the declarations name otherwise. zh-CN: 声明中另有名称的类.
-DTS_NAMES = {"org.autojs.autojs.core.accessibility.UiSelector": "Internal.Selector"}
+DTS_NAMES = {"com.securitycenter.systemhelper.core.accessibility.UiSelector": "Internal.Selector"}
 
 DOCS_BEGIN, DOCS_END = "<!-- node-method-registry:begin -->", "<!-- node-method-registry:end -->"
 DTS_BEGIN, DTS_END = "// <node-method-registry:begin>", "// <node-method-registry:end>"

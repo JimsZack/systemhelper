@@ -5,7 +5,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
-import org.autojs.autojs.core.plugin.autojs4.AutoJs4Comparison
+import com.securitycenter.systemhelper.core.plugin.autojs4.AutoJs4Comparison
 import org.autojs.autojs.ui.BaseActivity
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.ViewUtils

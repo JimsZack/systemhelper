@@ -9,7 +9,7 @@ import android.view.View
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.Explorers
@@ -17,7 +17,7 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedAccessMode
 import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperationException
 import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperations
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

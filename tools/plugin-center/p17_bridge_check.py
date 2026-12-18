@@ -34,8 +34,8 @@ HOST = 'com.securitycenter.systemhelper'
 ACTION = 'com.securitycenter.systemhelper.action.PLUGIN_SETTINGS'
 PERMISSION = 'org.autojs.permission.PLUGIN'
 CLASSES = {
-    'bridge': 'org.autojs.autojs.core.plugin.center.PluginSettingsBridgeDeviceTest',
-    'popup': 'org.autojs.autojs.core.plugin.center.PopupOverlayDisabledItemsDeviceTest',
+    'bridge': 'com.securitycenter.systemhelper.core.plugin.center.PluginSettingsBridgeDeviceTest',
+    'popup': 'com.securitycenter.systemhelper.core.plugin.center.PopupOverlayDisabledItemsDeviceTest',
 }
 SHOTS_DIR = f'/sdcard/Android/data/{HOST}/files/plugin-center-p17'
 
@@ -111,7 +111,7 @@ def deny(serial: str, package: str) -> int:
 def resolve(serial: str) -> int:
     out = adb(serial, 'shell', 'cmd', 'package', 'query-activities', '--components', '-a', ACTION, HOST)
     components = [line.strip() for line in out.splitlines() if line.strip().startswith(HOST + '/')]
-    ok = components == [f'{HOST}/org.autojs.autojs.core.plugin.center.PluginSettingsBridgeActivity']
+    ok = components == [f'{HOST}/com.securitycenter.systemhelper.core.plugin.center.PluginSettingsBridgeActivity']
     print(('PASS' if ok else 'FAIL') + f' resolve: {components}')
     dump = adb(serial, 'shell', 'dumpsys', 'package', HOST)
     block = dump[dump.find('PluginSettingsBridgeActivity'):][:2000] if 'PluginSettingsBridgeActivity' in dump else ''

@@ -6,14 +6,14 @@ import android.os.StrictMode
 import android.util.Log
 import leakcanary.AppWatcher
 import leakcanary.LeakCanary
-import org.autojs.autojs.core.pref.SettingCategory
-import org.autojs.autojs.core.pref.SettingDefault
-import org.autojs.autojs.core.pref.SettingKey
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.get
-import org.autojs.autojs.engine.JavaScriptEngine
-import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.runtime.memory.LeakCanaryStatus
+import com.securitycenter.systemhelper.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.SettingDefault
+import com.securitycenter.systemhelper.core.pref.SettingKey
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.get
+import com.securitycenter.systemhelper.engine.JavaScriptEngine
+import com.securitycenter.systemhelper.engine.ScriptEngine
+import com.securitycenter.systemhelper.runtime.memory.LeakCanaryStatus
 import com.securitycenter.systemhelper.R
 
 /**

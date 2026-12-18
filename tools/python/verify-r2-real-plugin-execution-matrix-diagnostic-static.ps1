@@ -42,7 +42,7 @@ $requiredRunnerContracts = @(
     '''com.securitycenter.systemhelper''',
     '''com.securitycenter.systemhelper.test''',
     '''io.github.supermonster003.autojs6.plugin.python.runtime''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest''',
     '''systemExitReturnsBoundedExitCode''',
     '''syntaxErrorReturnsStructuredProjectTraceback''',
     '''runtimeExceptionReturnsStructuredProjectTraceback''',

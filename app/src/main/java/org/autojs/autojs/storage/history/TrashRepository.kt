@@ -2,7 +2,7 @@ package org.autojs.autojs.storage.history
 
 import android.content.Context
 import android.util.Log
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import com.securitycenter.systemhelper.util.DialogUtils
 import java.io.BufferedInputStream
 import java.io.File

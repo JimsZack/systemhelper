@@ -5,8 +5,8 @@ import android.graphics.BitmapFactory
 import android.os.Build
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
-import org.autojs.autojs.core.plugin.nativealign.ElfLoadAlignment
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.nativealign.ElfLoadAlignment
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

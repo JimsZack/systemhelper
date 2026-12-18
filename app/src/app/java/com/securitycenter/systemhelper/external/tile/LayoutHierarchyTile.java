@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.external.tile;
 
 import android.content.Context;
-import org.autojs.autojs.core.accessibility.Capture;
+import com.securitycenter.systemhelper.core.accessibility.Capture;
 import org.autojs.autojs.ui.floating.FullScreenFloatyWindow;
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow;
 

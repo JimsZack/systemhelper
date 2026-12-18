@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.settings
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.edit.TextSizeSettingDialogBuilder
 import com.securitycenter.systemhelper.util.DialogUtils

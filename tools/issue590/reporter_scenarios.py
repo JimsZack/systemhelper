@@ -43,9 +43,9 @@ import tempfile
 import time
 
 PACKAGE = "com.securitycenter.systemhelper"
-SERVICE = PACKAGE + "/org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+SERVICE = PACKAGE + "/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 TEST_PACKAGE = PACKAGE + ".test"
-FIXTURE_ACTIVITY = TEST_PACKAGE + "/org.autojs.autojs.engine.BunAutomationFixtureActivity"
+FIXTURE_ACTIVITY = TEST_PACKAGE + "/com.securitycenter.systemhelper.engine.BunAutomationFixtureActivity"
 RUN_ACTIVITY = PACKAGE + "/org.autojs.autojs.external.open.RunIntentActivity"
 REMOTE_DIR = "/sdcard/Download/issue590"
 RECEIPT_DIR = f"/sdcard/Android/data/{PACKAGE}/files"

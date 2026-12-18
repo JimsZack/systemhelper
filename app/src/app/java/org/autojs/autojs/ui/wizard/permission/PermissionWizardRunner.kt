@@ -8,7 +8,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import com.securitycenter.systemhelper.permission.Base
 import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
@@ -21,7 +21,7 @@ import com.securitycenter.systemhelper.permission.VivoBackgroundPopupPermission
 import com.securitycenter.systemhelper.permission.WriteSecureSettingsPermission
 import com.securitycenter.systemhelper.permission.WriteSystemSettingsPermission
 import com.securitycenter.systemhelper.permission.XiaomiBackgroundPopupPermission
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.service.NotificationService
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.ui.wizard.WizardUi.ReturnResult

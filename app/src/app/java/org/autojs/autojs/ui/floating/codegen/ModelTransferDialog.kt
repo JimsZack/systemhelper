@@ -12,8 +12,8 @@ import androidx.annotation.MainThread
 import androidx.appcompat.widget.AppCompatTextView
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionInfo
-import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelVersionInfo
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.VersionComparison
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R

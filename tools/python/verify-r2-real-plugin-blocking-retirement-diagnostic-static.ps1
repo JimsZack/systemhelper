@@ -43,7 +43,7 @@ $requiredRunnerContracts = @(
     '''com.securitycenter.systemhelper''',
     '''com.securitycenter.systemhelper.test''',
     '''io.github.supermonster003.autojs6.plugin.python.runtime''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginBlockingRetirementDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginBlockingRetirementDiagnosticTest''',
     '''blockingOsReadTimesOutBeforeBinderDeathThenExactRebindRunsFiniteRequestOnce''',
     '''nativePbkdf2TimesOutBeforeBinderDeathThenExactRebindRunsFiniteRequestOnce''',
     '''autojs.python.r2.blockingRetirement.enabled''',

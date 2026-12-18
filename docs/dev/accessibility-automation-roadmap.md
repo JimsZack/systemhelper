@@ -26,7 +26,7 @@
 | D5 | `automator.isServiceRunning()` 的判定允许修正 | 现实现 (`SimpleActionAutomator.kt:216`) 只检查 `hasInstance()`, 与 `auto.service` / 抽屉开关等处的 "运行中" 语义不一致; P1.2 中统一为注册表的 `isRunning` 语义, 记入 changelog `fix`. |
 | D6 | 罗盘 `k` 段范围内无可点击节点时返回 `null` | 此前返回节点自身 (仅当向上越过根节点时才返回 `null`). 已于 2026-09-05 随 P0 落地并记入 changelog `fix`. 与 D5 一样是 D2 之外被明确批准的既有行为调整. |
 | D7 | 建立独立的 `docs/dev/accessibility-architecture.md` | 承载分层图, 现有类映射, 线程模型, 事件流, 基准数据与已知平台行为; 每阶段结束时更新其 "现状" 与 "目标" 章节, 避免本 Roadmap 膨胀. (原 Q7) |
-| D8 | 核心 `org.autojs.autojs.core.accessibility.AccessibilityService` 不重命名 | `auto.service` 返回其实例, 脚本可能通过 FQN 引用; 仅重命名抽屉辅助类 `service/AccessibilityService.kt`. (原 Q5) |
+| D8 | 核心 `com.securitycenter.systemhelper.core.accessibility.AccessibilityService` 不重命名 | `auto.service` 返回其实例, 脚本可能通过 FQN 引用; 仅重命名抽屉辅助类 `service/AccessibilityService.kt`. (原 Q5) |
 | D9 | `UiSelector` builder 方法先手写委托, 但自动生成是强烈期望 | P2.2 的 `SelectorRegistry` 必须以 "可生成" 为设计目标 (方法名, 别名, 参数类型, 过滤器工厂全部为数据); P2 结束时必须给出生成方案评估 (候选: KSP 处理器读取注册表生成 `UiSelector` 的 builder 与 d.ts 签名清单; 或 Gradle 任务 + 模板生成 Kotlin 源码), 评估通过即实施, 而非仅停留在评估. (原 Q6) 已实施 (2026-09-05, P2.2): 生成器位于测试源码集, 生成物 `UiSelectorBuilders.kt` 提交到仓库, 漂移由 `UiSelectorBuildersTest` 守住; 评估与理由见架构文档 3.1. |
 | D10 | toolkit 的同步表面提升为全局函数 | 除 `automator.*` 外, `smartClick` / `clickIfExists` / `clickAny` / `findAny` / `scrollUntil` / `typeInto` / `dismissPopups` / `collectList` / `launchAndWait` / `backUntil` / `toggle` / `retry` 等同时注册为全局函数; 便捷性优先于命名空间膨胀. 落地前用当前全局名快照核对冲突 (如 `click` / `toggle` 等已存在或语义相近的名字须避让或统一). (原 Q3) |
 | D11 | `flow` 命名空间提供 `$flow` 别名 | 与其它 `Augmentable` 模块的 `$` 前缀别名保持一致. (原 Q2) |

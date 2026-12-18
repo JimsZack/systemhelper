@@ -682,10 +682,10 @@ $specs = @(
         ObservationProperty = 'observations'
         IdentifierProperty = 'Selector'
         ExpectedIdentifiers = @(
-            'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#systemExitReturnsBoundedExitCode',
-            'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#syntaxErrorReturnsStructuredProjectTraceback',
-            'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#runtimeExceptionReturnsStructuredProjectTraceback',
-            'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#outputLimitFailsAfterDeliveringOnlyBudgetedChunks'
+            'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#systemExitReturnsBoundedExitCode',
+            'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#syntaxErrorReturnsStructuredProjectTraceback',
+            'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#runtimeExceptionReturnsStructuredProjectTraceback',
+            'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginExecutionMatrixDiagnosticTest#outputLimitFailsAfterDeliveringOnlyBudgetedChunks'
         )
     },
     [pscustomobject]@{
@@ -716,7 +716,7 @@ $specs = @(
         UserRestoration = 'VERIFIED_UNCHANGED'
         ObservationProperty = 'observation'
         IdentifierProperty = 'Selector'
-        ExpectedIdentifiers = @('org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginReliablePipeDiagnosticTest#producerErrorRejectsBeforeCpythonThenExactRebindExecutesFiniteSource')
+        ExpectedIdentifiers = @('com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginReliablePipeDiagnosticTest#producerErrorRejectsBeforeCpythonThenExactRebindExecutesFiniteSource')
     },
     [pscustomobject]@{
         Name = 'stagingTimeout'
@@ -726,7 +726,7 @@ $specs = @(
         UserRestoration = $null
         ObservationProperty = 'observation'
         IdentifierProperty = 'Selector'
-        ExpectedIdentifiers = @('org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginStagingTimeoutDiagnosticTest#stagingDeadlineFailsBeforeOldBinderDeathThenExactRebindRunsFiniteReliablePipeOnce')
+        ExpectedIdentifiers = @('com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginStagingTimeoutDiagnosticTest#stagingDeadlineFailsBeforeOldBinderDeathThenExactRebindRunsFiniteReliablePipeOnce')
     },
     [pscustomobject]@{
         Name = 'blockingRetirement'

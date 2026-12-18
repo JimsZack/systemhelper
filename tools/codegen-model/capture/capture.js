@@ -10,7 +10,7 @@ let config = JSON.parse(files.read(control + "config.json"));
 if (config.format !== 1 || !/^[A-Za-z0-9._-]+$/.test(config.runId) ||
     config.fixturePackage !== "org.autojs.test.codegen.fixture" ||
     control.slice(-config.runId.length - 1) !== config.runId + "/") throw new Error("Invalid worker configuration");
-let serviceApi = org.autojs.autojs.core.accessibility;
+let serviceApi = com.securitycenter.systemhelper.core.accessibility;
 let accessibilityTool = new serviceApi.AccessibilityTool(context);
 let requestPath = control + "request.json";
 let responsePath = control + "response.json";

@@ -5,7 +5,7 @@ package org.autojs.autojs.rhino.debug;
  * License, v. 2.0. If a copy of the MPL was not distributed with this
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
-import org.autojs.autojs.engine.RhinoJavaScriptEngine;
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
 
 /**
  * Interface for communication between the debugger and its GUI.  This

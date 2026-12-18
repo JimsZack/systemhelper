@@ -6,9 +6,9 @@ import android.os.SystemClock
 import android.view.MotionEvent
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.accessibility.Capture
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.accessibility.NodeInfoSnapshot
+import com.securitycenter.systemhelper.core.accessibility.Capture
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfoSnapshot
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.ui.floating.LayoutFloatyWindow
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow

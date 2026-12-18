@@ -2,9 +2,9 @@ package org.autojs.autojs.ui.explorer
 
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.center.PluginCenterActivity
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.plugin.explorer.ExplorerM3uPlaylistPolicy
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerM3uPlaylistPolicy
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicBoolean

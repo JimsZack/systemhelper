@@ -161,7 +161,7 @@ class StaticReferenceGuardTest {
     @Test
     fun scannerRulesOnSamples() {
         val java = """
-            package org.autojs.autojs.runtime;
+            package com.securitycenter.systemhelper.runtime;
             import android.view.View;
             import android.app.Activity;
             import java.lang.ref.WeakReference;
@@ -178,7 +178,7 @@ class StaticReferenceGuardTest {
             StaticReferenceScanner.scanText("runtime/Sample.java", java).map { it.generated },
         )
         val kotlin = """
-            package org.autojs.autojs.runtime
+            package com.securitycenter.systemhelper.runtime
             class Sample(private val runtime: ScriptRuntime) {
                 val instanceListeners = mutableListOf<Listener>()
                 companion object {
@@ -205,7 +205,7 @@ class StaticReferenceGuardTest {
         assertEquals(listOf("Sample.Companion", "Sample.Companion", "Registry"), rows.map { it.owner })
         // ROADMAP Q45: an initializer on the next non-blank line gives the type and the weak keys, as on one line.
         val nextLine = """
-            package org.autojs.autojs.runtime
+            package com.securitycenter.systemhelper.runtime
             object Pending {
                 private val launchers =
                     WeakHashMap<FragmentActivity, ActivityResultLauncher<Array<String>>>()
@@ -248,7 +248,7 @@ class StaticReferenceGuardTest {
         // docs/memory-phase2/ROADMAP.md T7: object bodies on their header line (C17 was declared that way), the Binder category
         // (the AIDL interface names come from the .aidl files in a full scan) and the bridge directories as script packages.
         val bridge = """
-            package org.autojs.autojs.engine
+            package com.securitycenter.systemhelper.engine
             class Host : Activity() {
                 companion object { val sessions = ConcurrentHashMap<String, Session>(); private var connection: ServiceConnection? = null }
             }

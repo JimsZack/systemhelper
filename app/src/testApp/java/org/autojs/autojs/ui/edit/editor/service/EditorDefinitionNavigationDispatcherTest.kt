@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.editor.service
 
-import org.autojs.autojs.core.plugin.typescript.TypeScriptEditorDefinitionTargetResolver
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptEditorDefinitionTargetResolver
 import org.autojs.plugin.editor.api.EditorPluginDefinitionTargetKind
 import org.junit.Assert.assertEquals
 import org.junit.Assert.fail

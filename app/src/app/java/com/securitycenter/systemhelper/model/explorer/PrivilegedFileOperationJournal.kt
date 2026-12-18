@@ -2,8 +2,8 @@ package com.securitycenter.systemhelper.model.explorer
 
 import android.content.Context
 import android.util.AtomicFile
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.core.pref.putOrRemove
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.putOrRemove
 import java.io.File
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap

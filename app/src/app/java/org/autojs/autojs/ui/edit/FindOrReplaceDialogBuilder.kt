@@ -8,9 +8,9 @@ import android.view.LayoutInflater
 import android.widget.CheckBox
 import androidx.appcompat.widget.AppCompatEditText
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.set
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.set
 import org.autojs.autojs.ui.edit.editor.engine.EditorSearchSyntaxException
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogFindOrReplaceBinding

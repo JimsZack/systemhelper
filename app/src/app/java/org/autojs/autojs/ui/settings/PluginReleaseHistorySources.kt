@@ -3,10 +3,10 @@ package org.autojs.autojs.ui.settings
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.plugin.center.PluginGitHubRepository
-import org.autojs.autojs.core.plugin.center.PluginIndexEntry
-import org.autojs.autojs.core.plugin.center.PluginIndexRepository
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.center.PluginGitHubRepository
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexEntry
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexRepository
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
 
 /**
  * Where the classic release history page finds the release history of a plugin opened by its package name

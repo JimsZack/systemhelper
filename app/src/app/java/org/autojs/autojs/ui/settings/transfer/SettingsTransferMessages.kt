@@ -2,15 +2,15 @@ package org.autojs.autojs.ui.settings.transfer
 
 import android.content.Context
 import androidx.annotation.StringRes
-import org.autojs.autojs.core.pref.DeploymentKind
-import org.autojs.autojs.core.pref.SettingCategory
-import org.autojs.autojs.core.pref.archive.ImportPlan.SkipReason
-import org.autojs.autojs.core.pref.archive.SettingsArchive
-import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
-import org.autojs.autojs.core.pref.archive.SettingsBackupVault
-import org.autojs.autojs.core.pref.archive.SettingsEffects
-import org.autojs.autojs.core.pref.deploy.DeploymentException
-import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException
+import com.securitycenter.systemhelper.core.pref.DeploymentKind
+import com.securitycenter.systemhelper.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.archive.ImportPlan.SkipReason
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchive
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveManifest
+import com.securitycenter.systemhelper.core.pref.archive.SettingsBackupVault
+import com.securitycenter.systemhelper.core.pref.archive.SettingsEffects
+import com.securitycenter.systemhelper.core.pref.deploy.DeploymentException
+import com.securitycenter.systemhelper.core.pref.plugin.PluginSettingsTransferIOException
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract

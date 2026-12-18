@@ -102,15 +102,15 @@
 THREAD_OBJECT
   jackpal.androidterm.emulatorview.TermSession$2 <local>
   android.os.Message.callback
-  org.autojs.autojs.core.looper.Timer$PendingCallback.callback
-  org.autojs.autojs.core.looper.Timer$$ExternalSyntheticLambda5.f$1
+  com.securitycenter.systemhelper.core.looper.Timer$PendingCallback.callback
+  com.securitycenter.systemhelper.core.looper.Timer$$ExternalSyntheticLambda5.f$1
   org.mozilla.javascript.JSFunction.declarationScope
   org.autojs.autojs.rhino.TopLevelScope.associatedValues
   java.util.HashMap[]
-  org.autojs.autojs.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
-  org.autojs.autojs.runtime.api.augment.compose.Compose$2.receiver
-  org.autojs.autojs.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.runtime.api.augment.compose.ComposeJsErrors$Localizer.format
+  com.securitycenter.systemhelper.runtime.api.augment.compose.Compose$2.receiver
+  com.securitycenter.systemhelper.runtime.api.augment.compose.AndroidComposeScriptPlatform.runtime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 

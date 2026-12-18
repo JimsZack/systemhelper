@@ -30,19 +30,19 @@ class	object	-	EW-
 false
 === callsGiveTheSameResultsAsTheCurrentModules current: media.playMusic()
 throws InternalError
-Can't find method org.autojs.autojs.runtime.api.Media.playMusic(). (kt-side#3)
+Can't find method com.securitycenter.systemhelper.runtime.api.Media.playMusic(). (kt-side#3)
 === callsGiveTheSameResultsAsTheCurrentModules current: media.scanFile()
 throws InternalError
-Can't find method org.autojs.autojs.runtime.api.Media.scanFile(). (kt-side#3)
+Can't find method com.securitycenter.systemhelper.runtime.api.Media.scanFile(). (kt-side#3)
 === callsGiveTheSameResultsAsTheCurrentModules current: media.musicSeekTo('x')
 throws InternalError
 Cannot convert x to java.lang.Integer (kt-side#3)
 === callsGiveTheSameResultsAsTheCurrentModules current: sensors.register()
 throws InternalError
-Can't find method org.autojs.autojs.runtime.api.Sensors.register(). (kt-side#3)
+Can't find method com.securitycenter.systemhelper.runtime.api.Sensors.register(). (kt-side#3)
 === callsGiveTheSameResultsAsTheCurrentModules current: sensors.unregister()
 throws InternalError
-Can't find method org.autojs.autojs.runtime.api.Sensors.unregister(). (kt-side#3)
+Can't find method com.securitycenter.systemhelper.runtime.api.Sensors.unregister(). (kt-side#3)
 === surfaceMatchesTheCurrentModules surface: media
 getClass	function	0	EW-
 wait	function	0	EW-

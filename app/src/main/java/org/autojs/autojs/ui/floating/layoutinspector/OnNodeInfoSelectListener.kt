@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.floating.layoutinspector
 
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 
 /**
  * Created by Stardust on Mar 10, 2017.

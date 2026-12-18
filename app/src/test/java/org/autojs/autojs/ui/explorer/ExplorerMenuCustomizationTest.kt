@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization.Group
 import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization.Item
 import org.junit.Assert.assertEquals

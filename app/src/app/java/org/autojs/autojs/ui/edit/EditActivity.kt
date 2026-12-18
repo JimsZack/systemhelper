@@ -29,11 +29,11 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.App
 import org.autojs.autojs.app.OnActivityResultDelegate
 import org.autojs.autojs.app.OnActivityResultDelegate.DelegateHost
-import org.autojs.autojs.core.permission.OnRequestPermissionsResultCallback
-import org.autojs.autojs.core.permission.PermissionRequestProxyActivity
-import org.autojs.autojs.core.permission.RequestPermissionCallbacks
-import org.autojs.autojs.core.plugin.typescript.TypeScriptCompilerStartupPrewarm
-import org.autojs.autojs.core.plugin.typescript.TypeScriptProjectSessionPolicy
+import com.securitycenter.systemhelper.core.permission.OnRequestPermissionsResultCallback
+import com.securitycenter.systemhelper.core.permission.PermissionRequestProxyActivity
+import com.securitycenter.systemhelper.core.permission.RequestPermissionCallbacks
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptCompilerStartupPrewarm
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptProjectSessionPolicy
 import com.securitycenter.systemhelper.model.explorer.PrivilegedEditSessions
 import org.autojs.autojs.theme.widget.ThemeColorToolbar
 import org.autojs.autojs.ui.BaseActivity

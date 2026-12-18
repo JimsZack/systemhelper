@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.script
 
 import android.content.res.AssetManager
-import org.autojs.autojs.engine.NodeBridgePermissionManifest
-import org.autojs.autojs.engine.NodeRuntimeCapabilities
+import com.securitycenter.systemhelper.engine.NodeBridgePermissionManifest
+import com.securitycenter.systemhelper.engine.NodeRuntimeCapabilities
 import org.json.JSONObject
 import java.io.File
 

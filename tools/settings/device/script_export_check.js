@@ -54,7 +54,7 @@ var NAME = /^autojs6-settings-[0-9]{8}-[0-9]{6}(-[0-9]+)?[.]zip$/;
 try {
     // settings.categories(): every category in page order, counted as the export wizard counts them.
     var all = settings.categories();
-    var known = Packages.org.autojs.autojs.core.pref.SettingCategory.ALL;
+    var known = Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL;
     var knownIds = [];
     for (var i = 0; i < known.size(); i++) knownIds.push(String(known.get(i).getId()));
     var byId = {};

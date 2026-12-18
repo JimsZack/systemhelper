@@ -5,7 +5,7 @@ import android.content.Intent
 import android.os.Bundle
 import androidx.activity.OnBackPressedCallback
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.runtime.api.modules.util.VersionCodesInfo.briefOfCurrentVersionInt
+import com.securitycenter.systemhelper.runtime.api.modules.util.VersionCodesInfo.briefOfCurrentVersionInt
 import org.autojs.autojs.ui.BaseActivity
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely

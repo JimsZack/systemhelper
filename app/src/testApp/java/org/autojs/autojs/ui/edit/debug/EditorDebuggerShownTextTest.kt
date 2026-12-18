@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.debug
 
-import org.autojs.autojs.runtime.api.modules.bootstrap.require.ScriptRequire
+import com.securitycenter.systemhelper.runtime.api.modules.bootstrap.require.ScriptRequire
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

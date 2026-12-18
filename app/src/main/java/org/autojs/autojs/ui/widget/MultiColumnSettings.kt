@@ -108,11 +108,11 @@ internal enum class MultiColumnPinchDirection {
 /**
  * The multi-column settings of one page as stored: the display mode and the three groups of numbers, with the direction
  * of the pinch, which all pages share. Implemented by the settings domains
- * ([org.autojs.autojs.core.pref.keys.ExplorerKeys], [org.autojs.autojs.core.pref.keys.PluginCenterKeys]) and read by the
+ * ([com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys], [com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys]) and read by the
  * dialog, the floating bar and the pinch of the page (docs/multi-column/ROADMAP.md T3 / T4 / T8 / T9, P11.1).
  *
  * zh-CN: 一个界面存储的多栏显示设置: 显示模式与三组数字, 以及各界面共用的双指缩放方向. 由各设置领域
- * ([org.autojs.autojs.core.pref.keys.ExplorerKeys], [org.autojs.autojs.core.pref.keys.PluginCenterKeys]) 实现, 由该界面的对话框,
+ * ([com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys], [com.securitycenter.systemhelper.core.pref.keys.PluginCenterKeys]) 实现, 由该界面的对话框,
  * 浮动条与双指缩放读写 (docs/multi-column/ROADMAP.md T3 / T4 / T8 / T9, P11.1).
  */
 internal interface MultiColumnStore {

@@ -45,7 +45,7 @@ def write_host(root, modules, kotlin=None):
         path = runtime / 'api/augment/sample' / (class_name + '.kt')
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(source, encoding='utf-8')
-        imports.append('import org.autojs.autojs.runtime.api.augment.sample.' + class_name)
+        imports.append('import com.securitycenter.systemhelper.runtime.api.augment.sample.' + class_name)
         mounts.append(f'    {class_name}(this).augment(target)')
     (runtime / 'ScriptRuntime.kt').write_text('\n'.join(imports) + '\nprivate fun augment(target: ScriptableObject) {\n' + '\n'.join(mounts) + '\n}\n', encoding='utf-8')
     return metadata

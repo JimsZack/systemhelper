@@ -1,8 +1,8 @@
 package com.securitycenter.systemhelper.service
 
 import android.content.Context
-import org.autojs.autojs.core.accessibility.AccessibilityService
-import org.autojs.autojs.core.accessibility.AccessibilityTool
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityTool
 import org.autojs.autojs.ui.main.drawer.ServiceItemHelper
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

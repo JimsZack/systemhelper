@@ -8,10 +8,10 @@ import android.text.style.ForegroundColorSpan
 import android.util.Log
 import android.view.Menu
 import android.view.View
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerHostEngineActionPolicy
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionRegistry
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerHostEngineActionPolicy
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
 import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R

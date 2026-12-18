@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.settings
 import android.content.Context
 import android.content.SharedPreferences
 import android.util.AttributeSet
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.theme.app.ColorSelectBaseActivity
 import org.autojs.autojs.theme.library.ColorSelectionStore
 import org.autojs.autojs.theme.preference.MaterialPreference

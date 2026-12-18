@@ -11,8 +11,8 @@ import android.os.BatteryManager
 import android.os.Build
 import android.telephony.TelephonyManager
 import androidx.annotation.IntRange
-import org.autojs.autojs.runtime.api.ScreenMetrics
-import org.autojs.autojs.runtime.exception.ScriptException
+import com.securitycenter.systemhelper.runtime.api.ScreenMetrics
+import com.securitycenter.systemhelper.runtime.exception.ScriptException
 import com.securitycenter.systemhelper.R
 import java.util.Arrays
 

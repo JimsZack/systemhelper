@@ -14,11 +14,11 @@ import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.core.plugin.PluginActivationWake
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
-import org.autojs.autojs.core.plugin.center.PluginLocalNetworkPermission
-import org.autojs.autojs.core.plugin.center.PluginWakeManager
+import com.securitycenter.systemhelper.core.plugin.PluginActivationWake
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.center.PluginLocalNetworkPermission
+import com.securitycenter.systemhelper.core.plugin.center.PluginWakeManager
 import org.autojs.autojs.ui.main.drawer.SocketItemHelper
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
@@ -30,7 +30,7 @@ import org.autojs.plugin.debug.adapter.api.DebugAdapterIds
 /**
  * The drawer facade of the debug service (3-Probe P2.3, T20), after `McpServerTool`: the switch opens and closes the
  * 3-Probe Debugger listener through the process-level [DebugAdapterOwner], and an unavailable plugin leads the user to the
- * install wizard, its app details or Plugin Center. The drawer hides the item where [RemoteDebugEntry][org.autojs.autojs.core.plugin.RemoteDebugEntry]
+ * install wizard, its app details or Plugin Center. The drawer hides the item where [RemoteDebugEntry][com.securitycenter.systemhelper.core.plugin.RemoteDebugEntry]
  * is not supported (packaged apps).
  * zh-CN: 调试服务的抽屉门面 (3-Probe P2.3, T20), 仿 `McpServerTool`: 开关经进程级的 [DebugAdapterOwner] 打开与关闭 3-Probe Debugger
  * 的监听, 插件不可用时把用户引到安装向导, 应用详情或插件中心. 不支持 `RemoteDebugEntry` 的地方 (打包应用) 抽屉隐藏此项.

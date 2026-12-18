@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.explorer
 import android.content.Context
 import android.view.MenuItem
 import io.reactivex.android.schedulers.AndroidSchedulers
-import org.autojs.autojs.core.debug.ui.DebugRun
+import com.securitycenter.systemhelper.core.debug.ui.DebugRun
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
@@ -15,7 +15,7 @@ import org.autojs.autojs.ui.common.ScriptLoopDialog
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.floating.controller.FloatingControllerManager
 import org.autojs.autojs.ui.project.BuildActivity
-import org.autojs.autojs.core.plugin.autojs4.AutoJs4Comparison
+import com.securitycenter.systemhelper.core.plugin.autojs4.AutoJs4Comparison
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
 import com.securitycenter.systemhelper.util.Observers
 import com.securitycenter.systemhelper.R

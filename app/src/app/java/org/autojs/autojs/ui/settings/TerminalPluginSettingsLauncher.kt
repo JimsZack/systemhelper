@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.settings
 
 import android.content.Context
-import org.autojs.autojs.core.plugin.terminal.ThreeShellTerminalOfficialPlugin
+import com.securitycenter.systemhelper.core.plugin.terminal.ThreeShellTerminalOfficialPlugin
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.terminal.api.TerminalActions
 

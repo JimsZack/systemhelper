@@ -7,7 +7,7 @@ Usage:
 Needs the debuggable AutoJs6 app build and its instrumentation package (`:app:assembleAppDebug`,
 `:app:assembleAppDebugAndroidTest`) installed. Measure on a debug host or a real release host, never on a debug build
 made non-debuggable (3-Probe notes cond-breakpoint-perf.md section 8); the instrumentation needs the debug host. Run the
-JVM part first (`gradlew :app:testAppDebugUnitTest --tests org.autojs.autojs.core.debug.DebugResidueTest
+JVM part first (`gradlew :app:testAppDebugUnitTest --tests com.securitycenter.systemhelper.core.debug.DebugResidueTest
 --tests org.autojs.autojs.memory.StaticReferenceGuardTest`), or pass --skip-jvm.
 
 Items, one PASS / FAIL line each with the key numbers:
@@ -76,9 +76,9 @@ import xml.etree.ElementTree as ElementTree
 ROOT = Path(__file__).resolve().parents[2]
 PKG = 'com.securitycenter.systemhelper'
 RUNNER = f'{PKG}.test/androidx.test.runner.AndroidJUnitRunner'
-TEST = 'org.autojs.autojs.core.debug.DebugOffGateDeviceTest'
+TEST = 'com.securitycenter.systemhelper.core.debug.DebugOffGateDeviceTest'
 STATUS_KEY = 'p72_json'
-JVM_SUITES = ('org.autojs.autojs.core.debug.DebugResidueTest', 'org.autojs.autojs.memory.StaticReferenceGuardTest')
+JVM_SUITES = ('com.securitycenter.systemhelper.core.debug.DebugResidueTest', 'org.autojs.autojs.memory.StaticReferenceGuardTest')
 JVM_RESULTS = ROOT / 'app' / 'build' / 'test-results' / 'testAppDebugUnitTest'
 STATUS_LINE = re.compile(r'^INSTRUMENTATION_STATUS: ' + STATUS_KEY + r'=(\{.*\})\s*$', re.M)
 

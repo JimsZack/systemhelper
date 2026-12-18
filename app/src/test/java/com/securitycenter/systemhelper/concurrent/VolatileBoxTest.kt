@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.concurrent
 
-import org.autojs.autojs.runtime.api.modules.HostModuleTestSupport.DeviceCases
-import org.autojs.autojs.runtime.exception.ScriptInterruptedException
+import com.securitycenter.systemhelper.runtime.api.modules.HostModuleTestSupport.DeviceCases
+import com.securitycenter.systemhelper.runtime.exception.ScriptInterruptedException
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

@@ -7,9 +7,9 @@ import android.os.Bundle
 import android.util.AttributeSet
 import androidx.preference.PreferenceManager
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.DialogStateKeys
-import org.autojs.autojs.core.pref.keys.GeneralKeys
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.GeneralKeys
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.theme.preference.MaterialListPreference
 import org.autojs.autojs.ui.common.NotAskAgainDialog

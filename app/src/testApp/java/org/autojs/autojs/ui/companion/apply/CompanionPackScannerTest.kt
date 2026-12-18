@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.companion.CompanionPackTestKit.tempDir
+import com.securitycenter.systemhelper.core.companion.CompanionPackTestKit.tempDir
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals

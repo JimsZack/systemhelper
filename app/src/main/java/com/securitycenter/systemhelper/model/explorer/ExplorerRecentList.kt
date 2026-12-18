@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.model.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 
 /**
  * The recent items of the file manager (docs/explorer/ROADMAP.md D9 / T6): directories visited and files opened, newest

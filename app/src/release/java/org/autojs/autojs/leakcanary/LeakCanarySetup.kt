@@ -2,8 +2,8 @@ package org.autojs.autojs.leakcanary
 
 import android.app.Application
 import android.content.Context
-import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.runtime.memory.LeakCanaryStatus
+import com.securitycenter.systemhelper.engine.ScriptEngine
+import com.securitycenter.systemhelper.runtime.memory.LeakCanaryStatus
 
 object LeakCanarySetup {
 

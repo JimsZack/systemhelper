@@ -5,9 +5,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.android.schedulers.AndroidSchedulers
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.app.tool.JsonSocketClientTool
-import org.autojs.autojs.core.plugin.RemoteDebugEntry
-import org.autojs.autojs.core.pref.keys.ConnectionKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.plugin.RemoteDebugEntry
+import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.pluginclient.DevPluginClientReconnector
 import com.securitycenter.systemhelper.pluginclient.JsonSocketClient
 import com.securitycenter.systemhelper.R

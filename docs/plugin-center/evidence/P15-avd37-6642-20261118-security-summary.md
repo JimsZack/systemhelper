@@ -17,7 +17,7 @@
 |---|---|
 | `PluginSettingsPageDeviceTest` 整类, 中文浅色 | 10 / 10 通过 (32.3 s) |
 | `securityAppearsFor3AdaptA11yFromAndroid17Only`, 中文深色 / 英文深色 / 英文浅色 | 各 1 / 1 通过 |
-| 单测 `org.autojs.autojs.core.plugin.center.*` + `StaticReferenceGuardTest` | 80 类 439 例, 0 失败 |
+| 单测 `com.securitycenter.systemhelper.core.plugin.center.*` + `StaticReferenceGuardTest` | 80 类 439 例, 0 失败 |
 
 摘要: 中文 "已关闭", 英文 "Off"; 对话框首行 "当前状态: 已关闭" / "Current status: Off".
 

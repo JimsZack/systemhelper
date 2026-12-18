@@ -13,11 +13,11 @@ import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.plugin.batchrename.AndroidBatchRenameEnvironment
-import org.autojs.autojs.core.plugin.center.PluginCenterServiceHosts
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionPluginHost
-import org.autojs.autojs.core.pref.archive.AndroidSettingsAutoBackup
-import org.autojs.autojs.core.pref.archive.SettingsAutoBackup
+import com.securitycenter.systemhelper.core.plugin.batchrename.AndroidBatchRenameEnvironment
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterServiceHosts
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionPluginHost
+import com.securitycenter.systemhelper.core.pref.archive.AndroidSettingsAutoBackup
+import com.securitycenter.systemhelper.core.pref.archive.SettingsAutoBackup
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.model.explorer.ExplorerChangeEvent
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.settings
 
-import org.autojs.autojs.core.plugin.terminal.ThreeShellTerminalOfficialPlugin
+import com.securitycenter.systemhelper.core.plugin.terminal.ThreeShellTerminalOfficialPlugin
 import org.autojs.plugin.terminal.api.TerminalActions
 import org.junit.Assert.assertEquals
 import org.junit.Test

@@ -8,8 +8,8 @@ import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
 import org.autojs.autojs.app.GlobalAppContext
 import com.securitycenter.systemhelper.project.ProjectConfig
-import org.autojs.autojs.runtime.exception.PackagedAppFeature
-import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
+import com.securitycenter.systemhelper.runtime.exception.PackagedAppFeature
+import com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailable
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.autojs.plugin.common.api.PluginInfo
@@ -31,7 +31,7 @@ import java.util.concurrent.atomic.AtomicBoolean
  *
  * The plugin client lives in the app flavor and is registered through [registerRemoteBuildBackend]
  * (FlavorRegistrations). Packaged apps do not include it: there the build steps throw
- * [org.autojs.autojs.runtime.exception.PackagedAppUnavailableException] for
+ * [com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailableException] for
  * [PackagedAppFeature.APK_BUILDER] (docs/inrt-slim/ROADMAP.md P6.11).
  */
 open class ApkBuilder

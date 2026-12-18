@@ -90,7 +90,7 @@ import threading
 import time
 
 RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
-TEST = "org.autojs.autojs.core.plugin.debug.DebugNodeLaunchDeviceTest"
+TEST = "com.securitycenter.systemhelper.core.plugin.debug.DebugNodeLaunchDeviceTest"
 METHODS = {
     "too_old": "anOlderPluginAnswersEngineUnavailableTooOld",
     "port": "aDebugLaunchAnnouncesItsPortAndEndsAfterTheFrontendReleasesIt",

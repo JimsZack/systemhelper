@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.settings.codegen
 
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogConfiguration
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogConfiguration
 import com.securitycenter.systemhelper.R
 
 /** Change this source-only switch for distribution smoke tests, then rebuild the debug APK.

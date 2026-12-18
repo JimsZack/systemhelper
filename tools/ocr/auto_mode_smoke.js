@@ -2,7 +2,7 @@
 // Plugin Center enablement preferences are restored even if an assertion fails.
 var receipt = { checks: [], observations: [], complete: false, ok: false };
 var output = new java.io.File(context.getExternalFilesDir(null), '__RECEIPT__').getAbsolutePath();
-var store = Packages.org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE;
+var store = Packages.com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;
 var prefs = context.getSharedPreferences('plugin_center_enable_state', 0);
 var priority = ['mlkit', 'paddle', 'rapid'];
 var packages = [];
@@ -66,7 +66,7 @@ try {
     paint.setAntiAlias(true);
     paint.setTextSize(48);
     canvas.drawText('Hello AutoJs6', 30, 90, paint);
-    image = Packages.org.autojs.autojs.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
+    image = Packages.com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
 
     setEngines([]);
     check(ocr.mode === '', 'No enabled plugins yields an empty string');

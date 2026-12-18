@@ -198,7 +198,7 @@ tap(wait_id('dataItemName'), long=True)
 tap(find('text', info['labels']['text_save_layout_to_file']))
 time.sleep(3)
 opener = OUT / 'inspector-open-region-layout.js'
-opener.write_text('''let storage = Packages.org.autojs.autojs.core.accessibility.LayoutSnapshotFiles.INSTANCE;
+opener.write_text('''let storage = Packages.com.securitycenter.systemhelper.core.accessibility.LayoutSnapshotFiles.INSTANCE;
 let entries = storage.directory().listFiles();
 let newest = null;
 for (let i = 0; i < entries.length; i++) {

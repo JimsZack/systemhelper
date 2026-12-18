@@ -9,7 +9,7 @@ import android.widget.TextView
 import androidx.coordinatorlayout.widget.CoordinatorLayout
 import androidx.test.platform.app.InstrumentationRegistry
 import com.google.android.material.floatingactionbutton.FloatingActionButton
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.wizard.WizardUi
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertTrue

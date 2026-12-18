@@ -60,16 +60,16 @@ $consumerTestPackage = 'org.autojs.plugin.python.runtime.consumer.test'
 $hostRunner = "$hostTestPackage/androidx.test.runner.AndroidJUnitRunner"
 $consumerRunner = "$consumerTestPackage/androidx.test.runner.AndroidJUnitRunner"
 $availabilityTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeR6ProviderAvailabilityInstrumentationTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeR6ProviderAvailabilityInstrumentationTest#' +
     'productionClientMatchesExplicitProviderAvailabilityPhase'
 $relayTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeR6SessionRelayInstrumentationTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeR6SessionRelayInstrumentationTest#' +
     'alternateUidCannotMutateRelayedSessionAndOwnerStillCompletesExactlyOnce'
 $cancelRebindTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginCancelRebindDiagnosticTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginCancelRebindDiagnosticTest#' +
     'cancelAfterStartedKillsOldBinderThenExactRebindRunsFiniteRequestOnce'
 $timeoutRebindTest =
-    'org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginTimeoutRebindDiagnosticTest#' +
+    'com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginTimeoutRebindDiagnosticTest#' +
     'providerTimeoutFailsBeforeOldBinderDeathThenExactRebindRunsFiniteRequest'
 $sameSignerTest =
     'org.autojs.plugin.python.runtime.consumer.PythonRuntimeSameSignerDifferentUidAndroidTest#' +

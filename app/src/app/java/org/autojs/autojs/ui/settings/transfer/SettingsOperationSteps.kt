@@ -12,7 +12,7 @@ import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.flow.filterNotNull
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.pref.deploy.DeploymentException
+import com.securitycenter.systemhelper.core.pref.deploy.DeploymentException
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.delay

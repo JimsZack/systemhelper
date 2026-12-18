@@ -2,7 +2,7 @@
 
 Date: 2026-11-05 (Asia/Taipei). This is item P1.2 (D26) of the 3-Slate Studio
 roadmap. The host's screen and audio recording engine moves out of the Node bridge
-and becomes the shared kernel `org.autojs.autojs.core.record`. The host's Rhino
+and becomes the shared kernel `com.securitycenter.systemhelper.core.record`. The host's Rhino
 modules (P1.3) and the plugin's own copy of the kernel (D41) will build on it. No
 Rhino API, plugin release or changelog entry is part of this step.
 

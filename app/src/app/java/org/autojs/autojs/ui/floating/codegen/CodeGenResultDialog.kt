@@ -14,11 +14,11 @@ import androidx.appcompat.widget.AppCompatTextView
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.accessibility.codegen.CodeGenCandidate
-import org.autojs.autojs.core.accessibility.codegen.CodeGenResult
-import org.autojs.autojs.core.accessibility.codegen.plan.LocatePlan
-import org.autojs.autojs.core.accessibility.inspector.InspectorNode
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenCandidate
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenResult
+import com.securitycenter.systemhelper.core.accessibility.codegen.plan.LocatePlan
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorNode
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorDialogBuilder
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import com.securitycenter.systemhelper.util.ClipboardUtils

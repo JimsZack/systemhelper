@@ -4,7 +4,7 @@ import android.content.Context
 import androidx.annotation.ColorRes
 import androidx.core.content.ContextCompat
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.core.pref.keys.AppearanceKeys
+import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
 
 /**

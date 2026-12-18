@@ -22,7 +22,7 @@ import io.reactivex.Single
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.CompositeDisposable
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.core.pref.keys.RunningKeys
+import com.securitycenter.systemhelper.core.pref.keys.RunningKeys
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.theme.widget.ThemeColorScrollView
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive

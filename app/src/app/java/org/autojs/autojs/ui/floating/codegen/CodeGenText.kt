@@ -1,16 +1,16 @@
 package org.autojs.autojs.ui.floating.codegen
 
 import android.content.Context
-import org.autojs.autojs.core.accessibility.codegen.CodeGenFailure
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest
-import org.autojs.autojs.core.accessibility.codegen.TargetSet
-import org.autojs.autojs.core.accessibility.codegen.plan.LocatePlan
-import org.autojs.autojs.core.accessibility.codegen.plan.PlanReceiver
-import org.autojs.autojs.core.accessibility.codegen.plan.PlanStep
-import org.autojs.autojs.core.accessibility.codegen.plan.SelectorText
-import org.autojs.autojs.core.accessibility.codegen.rank.Explanation
-import org.autojs.autojs.core.accessibility.codegen.verify.Rejected
-import org.autojs.autojs.core.accessibility.codegen.verify.RejectionReason
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenFailure
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest
+import com.securitycenter.systemhelper.core.accessibility.codegen.TargetSet
+import com.securitycenter.systemhelper.core.accessibility.codegen.plan.LocatePlan
+import com.securitycenter.systemhelper.core.accessibility.codegen.plan.PlanReceiver
+import com.securitycenter.systemhelper.core.accessibility.codegen.plan.PlanStep
+import com.securitycenter.systemhelper.core.accessibility.codegen.plan.SelectorText
+import com.securitycenter.systemhelper.core.accessibility.codegen.rank.Explanation
+import com.securitycenter.systemhelper.core.accessibility.codegen.verify.Rejected
+import com.securitycenter.systemhelper.core.accessibility.codegen.verify.RejectionReason
 import com.securitycenter.systemhelper.R
 
 /** Localizes structured engine facts; diagnostic strings are never shown to the user.

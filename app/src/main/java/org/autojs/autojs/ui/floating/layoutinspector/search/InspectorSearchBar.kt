@@ -20,9 +20,9 @@ import android.widget.FrameLayout
 import android.widget.ListView
 import android.widget.TextView
 import androidx.core.view.isVisible
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.accessibility.inspector.InspectorQuery
-import org.autojs.autojs.core.accessibility.inspector.InspectorQueryError
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorQuery
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorQueryError
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

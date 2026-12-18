@@ -22,7 +22,7 @@ import io.reactivex.android.schedulers.AndroidSchedulers;
 import io.reactivex.subjects.PublishSubject;
 import io.reactivex.subjects.Subject;
 import okio.ByteString;
-import org.autojs.autojs.runtime.api.Device;
+import com.securitycenter.systemhelper.runtime.api.Device;
 import com.securitycenter.systemhelper.tool.MapBuilder;
 import com.securitycenter.systemhelper.BuildConfig;
 import com.securitycenter.systemhelper.R;

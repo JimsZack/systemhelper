@@ -8,11 +8,11 @@ import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import org.autojs.autojs.core.plugin.batchrename.BatchRenameBatchState
-import org.autojs.autojs.core.plugin.batchrename.BatchRenameEntryState
-import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalEntry
-import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalRecord
-import org.autojs.autojs.core.plugin.batchrename.BatchRenameSource
+import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameBatchState
+import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameEntryState
+import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameJournalEntry
+import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameJournalRecord
+import com.securitycenter.systemhelper.core.plugin.batchrename.BatchRenameSource
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ItemTrashBinding
 import java.io.File

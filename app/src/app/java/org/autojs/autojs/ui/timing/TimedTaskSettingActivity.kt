@@ -27,11 +27,11 @@ import androidx.lifecycle.lifecycleScope
 import com.afollestad.materialdialogs.MaterialDialog
 import com.github.aakira.expandablelayout.ExpandableRelativeLayout
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.plugin.mail.MailPluginHost
-import org.autojs.autojs.core.plugin.mail.MailTriggerFilter
-import org.autojs.autojs.core.plugin.mail.MailTriggerTaskExtras
-import org.autojs.autojs.core.plugin.mail.MailTriggerWatchEntry
-import org.autojs.autojs.core.ui.BiMaps
+import com.securitycenter.systemhelper.core.plugin.mail.MailPluginHost
+import com.securitycenter.systemhelper.core.plugin.mail.MailTriggerFilter
+import com.securitycenter.systemhelper.core.plugin.mail.MailTriggerTaskExtras
+import com.securitycenter.systemhelper.core.plugin.mail.MailTriggerWatchEntry
+import com.securitycenter.systemhelper.core.ui.BiMaps
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ExecutionConfig.CREATOR.default
 import com.securitycenter.systemhelper.external.ScriptIntents

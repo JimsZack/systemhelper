@@ -1,16 +1,16 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.PluginSettingsProvider
-import org.autojs.autojs.core.pref.TypedValue
-import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
-import org.autojs.autojs.core.pref.archive.SettingsArchiveReader
-import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
-import org.autojs.autojs.core.pref.archive.SettingsDeviceKey
-import org.autojs.autojs.core.pref.archive.SettingsPassword
-import org.autojs.autojs.core.pref.archive.SettingsSealedFile
-import org.autojs.autojs.core.pref.archive.SettingsSnapshot
-import org.autojs.autojs.core.pref.plugin.PluginSettingsCollector
-import org.autojs.autojs.core.pref.plugin.PluginSettingsTransferIOException
+import com.securitycenter.systemhelper.core.pref.PluginSettingsProvider
+import com.securitycenter.systemhelper.core.pref.TypedValue
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveManifest
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveReader
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveWriter
+import com.securitycenter.systemhelper.core.pref.archive.SettingsDeviceKey
+import com.securitycenter.systemhelper.core.pref.archive.SettingsPassword
+import com.securitycenter.systemhelper.core.pref.archive.SettingsSealedFile
+import com.securitycenter.systemhelper.core.pref.archive.SettingsSnapshot
+import com.securitycenter.systemhelper.core.pref.plugin.PluginSettingsCollector
+import com.securitycenter.systemhelper.core.pref.plugin.PluginSettingsTransferIOException
 import org.autojs.plugin.common.api.AutoJs6PluginSettingsTransferContract as Contract
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

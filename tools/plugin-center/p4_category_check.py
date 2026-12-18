@@ -24,11 +24,11 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 PKG = 'com.securitycenter.systemhelper'
 RUNNER = 'com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner'
-CATEGORY_TEST = 'org.autojs.autojs.core.plugin.center.PluginCenterCategoryDeviceTest'
+CATEGORY_TEST = 'com.securitycenter.systemhelper.core.plugin.center.PluginCenterCategoryDeviceTest'
 TEST_CLASSES = [
     CATEGORY_TEST,
-    'org.autojs.autojs.core.plugin.center.PluginCenterActionPositionDeviceTest',
-    'org.autojs.autojs.core.plugin.center.PluginCenterPresentationDeviceTest',
+    'com.securitycenter.systemhelper.core.plugin.center.PluginCenterActionPositionDeviceTest',
+    'com.securitycenter.systemhelper.core.plugin.center.PluginCenterPresentationDeviceTest',
 ]
 DEVICE_SHOTS_NAME = 'pc-p4-shots'
 DEVICE_SHOTS = f'/sdcard/Android/data/{PKG}/files/{DEVICE_SHOTS_NAME}'

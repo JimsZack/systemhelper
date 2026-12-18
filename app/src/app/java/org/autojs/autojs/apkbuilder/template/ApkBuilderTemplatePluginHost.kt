@@ -3,10 +3,10 @@ package org.autojs.autojs.apkbuilder.template
 import android.content.Context
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
-import org.autojs.autojs.core.plugin.AidlPluginHost
-import org.autojs.autojs.core.plugin.center.PluginAbiUtils
-import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.AidlPluginHost
+import com.securitycenter.systemhelper.core.plugin.center.PluginAbiUtils
+import com.securitycenter.systemhelper.core.plugin.center.PluginCapabilityResolver
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

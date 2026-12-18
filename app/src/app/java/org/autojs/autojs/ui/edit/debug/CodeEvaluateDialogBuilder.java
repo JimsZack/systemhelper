@@ -11,7 +11,7 @@ import androidx.annotation.NonNull;
 
 import com.afollestad.materialdialogs.MaterialDialog;
 
-import org.autojs.autojs.core.pref.keys.MiscStateKeys;
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys;
 import com.securitycenter.systemhelper.R;
 
 public class CodeEvaluateDialogBuilder extends MaterialDialog.Builder {

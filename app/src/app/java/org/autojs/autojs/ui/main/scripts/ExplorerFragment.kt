@@ -18,9 +18,9 @@ import com.google.android.material.tabs.TabLayout
 import io.reactivex.android.schedulers.AndroidSchedulers
 import kotlinx.coroutines.launch
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.center.PluginStateChangeRegistry
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionRegistry
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.script.Scripts

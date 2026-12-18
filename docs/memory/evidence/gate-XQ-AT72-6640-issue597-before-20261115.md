@@ -44,8 +44,8 @@ THREAD_OBJECT
   org.autojs.autojs.pluginclient.DevPluginResponseHandler.mScriptExecutions
   java.util.HashMap[]
   org.autojs.autojs.execution.LoopedBasedJavaScriptExecution.mScriptEngine
-  org.autojs.autojs.engine.LoopBasedJavaScriptEngine.mRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine.mRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 

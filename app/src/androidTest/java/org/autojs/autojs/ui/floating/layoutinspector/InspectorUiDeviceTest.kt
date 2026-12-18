@@ -9,8 +9,8 @@ import android.widget.TextView
 import androidx.core.graphics.ColorUtils
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.core.accessibility.NodeInfoSnapshot
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.accessibility.NodeInfoSnapshot
+import com.securitycenter.systemhelper.core.pref.Pref
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Test

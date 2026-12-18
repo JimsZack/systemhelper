@@ -82,7 +82,7 @@ threads.start(function () {
     probe("media", function () {
         let bitmap = android.graphics.Bitmap.createBitmap(16, 12, android.graphics.Bitmap.Config.ARGB_8888);
         bitmap["eraseColor(int)"](android.graphics.Color.GREEN);
-        let wrapped = Packages.org.autojs.autojs.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
+        let wrapped = Packages.com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
         images.save(wrapped, imagePath, "png");
         wrapped.recycle();
         media.scanFile(imagePath);

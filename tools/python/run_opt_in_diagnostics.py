@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "sdk37"))
 import physical_device  # noqa: E402
 
-PACKAGE = "org.autojs.autojs.core.plugin.python."
+PACKAGE = "com.securitycenter.systemhelper.core.plugin.python."
 RUNNER = "com.securitycenter.systemhelper.test/androidx.test.runner.AndroidJUnitRunner"
 DIAGNOSTICS = {
     "PythonRuntimeU1R1StartLeaseInstrumentationTest": ("autojs.python.u1r1.startLease.enabled", 1),

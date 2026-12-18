@@ -48,12 +48,12 @@ threads.start(function () {
     var sizes = __SIZES__;
     var enablePackages = __ENABLE_PACKAGES__;
     enablePackages.forEach(function (packageName) {
-        Packages.org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE.setEnabled(context, packageName, true);
+        Packages.com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE.setEnabled(context, packageName, true);
     });
     receipt.enabledPackages = enablePackages;
     sizes.forEach(function (size) {
         var bitmap = makeBitmap(size);
-        var image = Packages.org.autojs.autojs.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
+        var image = Packages.com.securitycenter.systemhelper.core.image.ImageWrapper.ofBitmap(runtime, bitmap);
         receipt.width = bitmap.getWidth();
         receipt.height = bitmap.getHeight();
         try {

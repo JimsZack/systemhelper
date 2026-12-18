@@ -26,10 +26,10 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogCompatibility
-import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
-import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionInfo
-import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionStatus
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogCompatibility
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelSource
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelVersionInfo
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelVersionStatus
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

@@ -11,7 +11,7 @@ import androidx.annotation.Nullable;
 import androidx.appcompat.widget.LinearLayoutCompat;
 import androidx.cardview.widget.CardView;
 import androidx.core.widget.ImageViewCompat;
-import org.autojs.autojs.core.plugin.terminal.TerminalLauncher;
+import com.securitycenter.systemhelper.core.plugin.terminal.TerminalLauncher;
 import com.securitycenter.systemhelper.model.explorer.ExplorerChangeEvent;
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem;
 import com.securitycenter.systemhelper.model.explorer.Explorers;

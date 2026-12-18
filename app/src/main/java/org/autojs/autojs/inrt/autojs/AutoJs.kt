@@ -4,7 +4,7 @@ import android.app.Application
 import android.content.Context
 import org.autojs.autojs.inrt.LogActivity
 import org.autojs.autojs.inrt.SettingsActivity
-import org.autojs.autojs.runtime.api.AppUtils
+import com.securitycenter.systemhelper.runtime.api.AppUtils
 import org.autojs.autojs.AutoJs as AutoJsApp
 
 /**

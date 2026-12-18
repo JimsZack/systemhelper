@@ -9031,7 +9031,7 @@
    "store": "plugin_center_attention"
   },
   {
-   "name": "org.autojs.autojs.engine.RootAutomatorEngine.touch_device",
+   "name": "com.securitycenter.systemhelper.engine.RootAutomatorEngine.touch_device",
    "refs": [
     {
      "file": "core/pref/keys/MiscStateKeys.kt",

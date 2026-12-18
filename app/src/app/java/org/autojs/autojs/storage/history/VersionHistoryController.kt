@@ -12,7 +12,7 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.storage.file.TmpScriptFiles
-import org.autojs.autojs.core.pref.keys.DialogStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder

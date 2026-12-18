@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.companion.CompanionPack
+import com.securitycenter.systemhelper.core.companion.CompanionPack
 import java.io.File
 import java.io.IOException
 import java.util.Locale

@@ -5,8 +5,8 @@ import android.os.Bundle
 import android.text.TextUtils
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.core.pref.keys.DialogStateKeys
+import com.securitycenter.systemhelper.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
 import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor

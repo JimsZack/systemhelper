@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.settings
 
 import android.content.Context
 import android.util.AttributeSet
-import org.autojs.autojs.core.plugin.center.PluginCenterColumns
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterColumns
 import org.autojs.autojs.theme.preference.MaterialPreference
 
 /**

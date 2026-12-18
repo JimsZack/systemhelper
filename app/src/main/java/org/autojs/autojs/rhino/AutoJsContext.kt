@@ -1,8 +1,8 @@
 package org.autojs.autojs.rhino
 
-import org.autojs.autojs.core.debug.DebugHooks
-import org.autojs.autojs.engine.RhinoJavaScriptEngine
-import org.autojs.autojs.runtime.api.modules.ScriptMessages
+import com.securitycenter.systemhelper.core.debug.DebugHooks
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine
+import com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages
 import com.securitycenter.systemhelper.util.RhinoUtils.unregisterStandardObjects
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Context

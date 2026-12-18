@@ -11,8 +11,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.core.companion.CompanionPackProgress
-import org.autojs.autojs.core.companion.CompanionPackReader
+import com.securitycenter.systemhelper.core.companion.CompanionPackProgress
+import com.securitycenter.systemhelper.core.companion.CompanionPackReader
 import java.io.File
 import java.util.UUID
 

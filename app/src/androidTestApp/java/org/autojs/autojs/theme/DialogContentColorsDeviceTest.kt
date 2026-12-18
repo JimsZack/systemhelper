@@ -52,17 +52,17 @@ import com.google.android.material.textfield.TextInputEditText
 import com.google.android.material.textfield.TextInputLayout
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.apkbuilder.keystore.KeyStore
-import org.autojs.autojs.core.accessibility.AccessibilityTool
-import org.autojs.autojs.core.plugin.center.PluginCenterSettingsActivity
-import org.autojs.autojs.core.plugin.center.PluginInfoDialogManager
-import org.autojs.autojs.core.plugin.center.update.PluginUpdateAllDialog
-import org.autojs.autojs.core.ui.dialog.BlockedMaterialDialog
-import org.autojs.autojs.core.ui.dialog.JsDialogBuilder
-import org.autojs.autojs.engine.JavaScriptEngine
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityTool
+import com.securitycenter.systemhelper.core.plugin.center.PluginCenterSettingsActivity
+import com.securitycenter.systemhelper.core.plugin.center.PluginInfoDialogManager
+import com.securitycenter.systemhelper.core.plugin.center.update.PluginUpdateAllDialog
+import com.securitycenter.systemhelper.core.ui.dialog.BlockedMaterialDialog
+import com.securitycenter.systemhelper.core.ui.dialog.JsDialogBuilder
+import com.securitycenter.systemhelper.engine.JavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.runtime.ScriptRuntime
+import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import org.autojs.autojs.theme.widget.ThemeColorCheckBox
 import org.autojs.autojs.theme.widget.ThemeColorRadioButton
@@ -294,7 +294,7 @@ class DialogContentColorsDeviceTest {
                 "org.autojs.autojs.ui.settings.transfer.DeploymentConfirmStep\$ItemAdapter" to "actionColor",
             )) texts[name] = field(instance(owner, context), name) as Int
             icons["plugin details"] = colorOf(method(PluginInfoDialogManager, "buildDefaultDialogIconDrawable", context))
-            val wizard = Class.forName("org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardAdapter").getDeclaredField("Companion").apply { isAccessible = true }.get(null)!!
+            val wizard = Class.forName("com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardAdapter").getDeclaredField("Companion").apply { isAccessible = true }.get(null)!!
             icons["plugin wizard"] = colorOf(method(wizard, "buildFallbackIcon", context))
         }
         val updates = onMain { PluginUpdateAllDialog.show(context, emptyList()) { } }

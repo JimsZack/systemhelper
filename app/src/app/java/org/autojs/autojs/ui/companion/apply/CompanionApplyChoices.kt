@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.companion.apply
 
-import org.autojs.autojs.core.companion.CompanionPackManifest.FilePolicy
-import org.autojs.autojs.core.companion.CompanionPackPlanner
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.companion.CompanionPackManifest.FilePolicy
+import com.securitycenter.systemhelper.core.companion.CompanionPackPlanner
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
 
 /**

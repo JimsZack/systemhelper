@@ -155,8 +155,8 @@ UNDECLARED_ITEMS = {"accessibilitySelector": ["accessibilityUndeclared", "access
                     "notificationListener": ["notificationListenerUndeclared"]}
 LISTENER_ACTION = "android.service.notification.NotificationListenerService"
 A11Y_ACTION = "android.accessibilityservice.AccessibilityService"
-A11Y_SERVICE = "org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
-LISTENER_SERVICE = "org.autojs.autojs.core.notification.NotificationListenerService"
+A11Y_SERVICE = "com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
+LISTENER_SERVICE = "com.securitycenter.systemhelper.core.notification.NotificationListenerService"
 SETTINGS = (("secure", "enabled_accessibility_services"), ("secure", "accessibility_enabled"),
             ("secure", "enabled_notification_listeners"))
 RESULT_TIMEOUT = 150

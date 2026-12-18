@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Bundle
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.AppearanceKeys
+import com.securitycenter.systemhelper.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.theme.preference.MaterialListPreference
 import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.util.ViewUtils

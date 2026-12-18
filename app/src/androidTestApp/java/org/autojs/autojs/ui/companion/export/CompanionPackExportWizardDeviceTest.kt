@@ -14,7 +14,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.companion.CompanionPackReader
+import com.securitycenter.systemhelper.core.companion.CompanionPackReader
 import org.autojs.autojs.ui.ActivityRecreationSupport
 import org.autojs.autojs.ui.ActivityRecreationSupport.Path
 import org.autojs.autojs.ui.companion.export.CompanionPackExportState.Failure
@@ -282,7 +282,7 @@ class CompanionPackExportWizardDeviceTest {
             CompanionExportSources.installedPlugins(context), CompanionExportSources.hostApk(context), CompanionExportSources.permissionRows(context), false,
         )
         val plugins = CompanionPackExportState.initialPlugins(facts.plugins.plugins.map { it.packageName }, facts::embeddable)
-        val files = org.autojs.autojs.core.companion.CompanionFileSelection.resolve(CompanionExportSources.workingDirectory(), listOf(fixtureName))
+        val files = com.securitycenter.systemhelper.core.companion.CompanionFileSelection.resolve(CompanionExportSources.workingDirectory(), listOf(fixtureName))
         return CompanionPackExportWizard.initialState().copy(
             step = Step.WRITE,
             plugins = plugins,

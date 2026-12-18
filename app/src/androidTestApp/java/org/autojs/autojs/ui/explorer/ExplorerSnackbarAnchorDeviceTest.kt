@@ -24,9 +24,9 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.viewpager.widget.ViewPager
 import com.google.android.material.snackbar.Snackbar
-import org.autojs.autojs.core.pref.PrefKey
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.PrefKey
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.storage.history.HistoryPaths

@@ -2,10 +2,10 @@ package org.autojs.autojs.ui.edit.editor.ace
 
 import android.content.Context
 import androidx.annotation.StringRes
-import org.autojs.autojs.core.pref.keys.EditorKeyboardKeys
-import org.autojs.autojs.core.pref.keys.NamedStores
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.set
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeyboardKeys
+import com.securitycenter.systemhelper.core.pref.keys.NamedStores
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.set
 import org.autojs.autojs.ui.edit.editor.ace.font.AceFontIds
 import org.autojs.autojs.ui.edit.editor.ace.font.FontFeature
 import com.securitycenter.systemhelper.R

@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.SharedPreferences
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.Pref
+import com.securitycenter.systemhelper.core.pref.Pref
 import org.autojs.autojs.theme.preference.MaterialListPreference
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

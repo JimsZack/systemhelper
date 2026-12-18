@@ -42,7 +42,7 @@ $requiredRunnerContracts = @(
     '''com.securitycenter.systemhelper''',
     '''com.securitycenter.systemhelper.test''',
     '''io.github.supermonster003.autojs6.plugin.python.runtime''',
-    '''org.autojs.autojs.core.plugin.python.PythonRuntimeRealPluginReliablePipeDiagnosticTest''',
+    '''com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeRealPluginReliablePipeDiagnosticTest''',
     '''producerErrorRejectsBeforeCpythonThenExactRebindExecutesFiniteSource''',
     '''autojs.python.r2.reliablePipe.enabled''',
     '@(''-s'', $script:ExactSerial) + $AdbArguments',

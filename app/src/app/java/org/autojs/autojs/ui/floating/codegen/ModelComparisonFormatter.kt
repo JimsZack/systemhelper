@@ -3,11 +3,11 @@ package org.autojs.autojs.ui.floating.codegen
 import android.content.Context
 import androidx.annotation.StringRes
 import androidx.core.text.BidiFormatter
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogCompatibility
-import org.autojs.autojs.core.accessibility.codegen.store.ModelSource
-import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionStatus
-import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison
-import org.autojs.autojs.core.accessibility.codegen.store.VersionComparison.Field
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogCompatibility
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelSource
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelVersionStatus
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.VersionComparison
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.VersionComparison.Field
 import com.securitycenter.systemhelper.R
 import java.text.NumberFormat
 import java.time.Instant

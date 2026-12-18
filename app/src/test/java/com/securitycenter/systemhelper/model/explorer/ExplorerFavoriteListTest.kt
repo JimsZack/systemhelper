@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.model.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.SettingsJson
 import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList.AddResult
 import com.securitycenter.systemhelper.model.explorer.ExplorerFavoriteList.Entry
 import org.junit.Assert.assertEquals

@@ -119,12 +119,12 @@
 
 ```
 JNI_GLOBAL
-  org.autojs.autojs.core.plugin.speech.SpeechSessionCallbackBinder.gate
-  org.autojs.autojs.core.plugin.speech.SpeechEventGate.sink
-  org.autojs.autojs.runtime.api.augment.speech.SpeechSessionRunner.controller
-  org.autojs.autojs.runtime.api.augment.speech.SpeechSession$Controller.session
-  org.autojs.autojs.runtime.api.augment.speech.SpeechSession.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.plugin.speech.SpeechSessionCallbackBinder.gate
+  com.securitycenter.systemhelper.core.plugin.speech.SpeechEventGate.sink
+  com.securitycenter.systemhelper.runtime.api.augment.speech.SpeechSessionRunner.controller
+  com.securitycenter.systemhelper.runtime.api.augment.speech.SpeechSession$Controller.session
+  com.securitycenter.systemhelper.runtime.api.augment.speech.SpeechSession.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 ### S13 F: 22 exited runtimes in the dump, dump 20651 ms, analysis 9114 ms
@@ -133,12 +133,12 @@ JNI_GLOBAL
 
 ```
 JNI_GLOBAL
-  org.autojs.autojs.core.plugin.speech.SpeechSessionCallbackBinder.gate
-  org.autojs.autojs.core.plugin.speech.SpeechEventGate.sink
-  org.autojs.autojs.runtime.api.augment.speech.SpeechSessionRunner.controller
-  org.autojs.autojs.runtime.api.augment.speech.SpeechSession$Controller.session
-  org.autojs.autojs.runtime.api.augment.speech.SpeechSession.scriptRuntime
-  -> org.autojs.autojs.runtime.ScriptRuntime
+  com.securitycenter.systemhelper.core.plugin.speech.SpeechSessionCallbackBinder.gate
+  com.securitycenter.systemhelper.core.plugin.speech.SpeechEventGate.sink
+  com.securitycenter.systemhelper.runtime.api.augment.speech.SpeechSessionRunner.controller
+  com.securitycenter.systemhelper.runtime.api.augment.speech.SpeechSession$Controller.session
+  com.securitycenter.systemhelper.runtime.api.augment.speech.SpeechSession.scriptRuntime
+  -> com.securitycenter.systemhelper.runtime.ScriptRuntime
 ```
 
 

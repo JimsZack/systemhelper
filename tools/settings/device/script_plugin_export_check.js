@@ -43,7 +43,7 @@ try {
     var started = Date.now();
     var all = settings.categories();
     info('categories-millis', Date.now() - started);
-    var hostCount = Packages.org.autojs.autojs.core.pref.SettingCategory.ALL.size();
+    var hostCount = Packages.com.securitycenter.systemhelper.core.pref.SettingCategory.ALL.size();
     var hosts = all.slice(0, hostCount);
     var plugins = all.slice(hostCount);
     check('categories-host-first', hosts.every(function (c) { return c.kind !== 'plugin'; }) && plugins.every(function (c) { return c.kind === 'plugin'; }),

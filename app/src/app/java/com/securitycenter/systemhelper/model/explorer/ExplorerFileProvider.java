@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.model.explorer;
 
-import org.autojs.autojs.core.pref.keys.ExplorerKeys;
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys;
 import com.securitycenter.systemhelper.pio.PFile;
 
 import java.io.FileFilter;

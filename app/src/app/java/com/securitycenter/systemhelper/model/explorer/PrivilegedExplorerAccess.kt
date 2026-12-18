@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.model.explorer
 
 import android.os.DeadObjectException
-import org.autojs.autojs.runtime.api.WrappedShizuku
+import com.securitycenter.systemhelper.runtime.api.WrappedShizuku
 import org.json.JSONObject
 import java.util.concurrent.ExecutionException
 import java.util.concurrent.RejectedExecutionException

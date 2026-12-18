@@ -20,11 +20,11 @@ import androidx.lifecycle.setViewTreeLifecycleOwner
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
-import org.autojs.autojs.core.plugin.center.PluginTrustManager
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionRegistry
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.plugin.explorer.ForeignAnrDialog
-import org.autojs.autojs.core.plugin.explorer.archive.ArchiveExplorerPage
+import com.securitycenter.systemhelper.core.plugin.center.PluginTrustManager
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionRegistry
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ForeignAnrDialog
+import com.securitycenter.systemhelper.core.plugin.explorer.archive.ArchiveExplorerPage
 import com.securitycenter.systemhelper.model.explorer.Explorer
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider

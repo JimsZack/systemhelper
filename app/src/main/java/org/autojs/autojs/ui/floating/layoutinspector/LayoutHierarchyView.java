@@ -26,7 +26,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.core.accessibility.NodeInfo;
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo;
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView;
 import com.securitycenter.systemhelper.util.ColorUtils;
 import com.securitycenter.systemhelper.util.ViewUtils;

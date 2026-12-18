@@ -370,7 +370,7 @@ the original message in `systemMessage`; it is not an unavailable/retryable priv
 
 ## Host Client (P1.3)
 
-Package `org.autojs.autojs.core.plugin.installer` of the host app (2026-09-30):
+Package `com.securitycenter.systemhelper.core.plugin.installer` of the host app (2026-09-30):
 
 - `InstallerPluginHost`: the `AidlPluginHost<IInstallerPlugin>` wrapper (action
   `org.autojs.plugin.INSTALLER`, category `installer`, enabled by default, pre-bind validation of

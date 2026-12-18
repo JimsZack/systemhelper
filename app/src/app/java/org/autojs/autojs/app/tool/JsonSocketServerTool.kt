@@ -7,7 +7,7 @@ import androidx.annotation.VisibleForTesting
 import io.reactivex.Observable
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.pref.keys.ConnectionKeys
+import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import com.securitycenter.systemhelper.pluginclient.JsonSocketServer

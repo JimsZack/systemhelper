@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.floating.codegen
 
 import android.content.Context
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 
 /**

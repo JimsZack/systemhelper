@@ -309,25 +309,25 @@ def run_probe(args):
 # The host's device tests of the six modules (androidTestApp); the ones that need a plugin skip without it.
 # zh-CN: 六个模块在宿主里已有的设备测试 (androidTestApp); 需要插件的用例在没装插件时跳过.
 HOST_TESTS = [
-    "org.autojs.autojs.core.plugin.camera." + n for n in (
+    "com.securitycenter.systemhelper.core.plugin.camera." + n for n in (
         "CameraFrameCopyDeviceTest", "CameraFrameTransportInstrumentedTest", "CameraPluginSessionDeviceTest",
         "CameraRequestBundleDeviceTest")
-] + ["org.autojs.autojs.core.plugin.gallery.GalleryScriptApiTest"] + [
-    "org.autojs.autojs.core.plugin.installer." + n for n in (
+] + ["com.securitycenter.systemhelper.core.plugin.gallery.GalleryScriptApiTest"] + [
+    "com.securitycenter.systemhelper.core.plugin.installer." + n for n in (
         "InstallerHostEntryDeviceTest", "InstallerSessionHandleDeviceTest", "InstallerSourceDeviceTest")
-] + ["org.autojs.autojs.runtime.api.modules.installer.InstallerScriptSmokeDeviceTest"] + [
-    "org.autojs.autojs.runtime.api.modules.terminal." + n for n in (
+] + ["com.securitycenter.systemhelper.runtime.api.modules.installer.InstallerScriptSmokeDeviceTest"] + [
+    "com.securitycenter.systemhelper.runtime.api.modules.terminal." + n for n in (
         "TerminalReleaseMatrixDeviceTest", "TerminalSamplesDeviceTest", "TerminalSamplesMissingPluginDeviceTest",
         "TerminalScriptSmokeDeviceTest")
 ] + [
-    "org.autojs.autojs.core.plugin.yolo." + n for n in (
+    "com.securitycenter.systemhelper.core.plugin.yolo." + n for n in (
         "YoloProviderR5ConformanceAndroidTest", "YoloRealProviderR2AndroidTest", "YoloRealProviderR5DescriptorAndroidTest",
         "YoloRealProviderR5ResourceAndroidTest", "YoloRealProviderR6RecoveryAndroidTest")
-] + ["org.autojs.autojs.runtime.api.modules.yolo." + n for n in ("YoloRhinoR3AndroidTest", "YoloRhinoR4AndroidTest")] + [
-    "org.autojs.autojs.core.plugin.tool." + n for n in (
+] + ["com.securitycenter.systemhelper.runtime.api.modules.yolo." + n for n in ("YoloRhinoR3AndroidTest", "YoloRhinoR4AndroidTest")] + [
+    "com.securitycenter.systemhelper.core.plugin.tool." + n for n in (
         "PluginToolRegistryAndroidTest", "PluginToolsScriptApiTest", "ArchivePluginToolRoundTripTest",
         "ImageQuantPluginToolRoundTripTest", "OpenccPluginToolRoundTripTest", "YoloPluginToolRoundTripTest")
-] + ["org.autojs.autojs.engine.NodeBridgePluginToolsBridgeAndroidTest"]
+] + ["com.securitycenter.systemhelper.engine.NodeBridgePluginToolsBridgeAndroidTest"]
 
 # P6.26: the host's device tests of batch rename, 3-Stove Agent and the recordings (androidTestApp, androidTest); the alarm
 # and media studio ones run from their plugin repositories (3-Chime Alarm .python/device_smoke.py --contract, 3-Slate
@@ -335,20 +335,20 @@ HOST_TESTS = [
 # zh-CN: P6.26: 批量重命名, 3-Stove Agent 与录制在宿主里已有的设备测试 (androidTestApp, androidTest); 闹钟与媒体工作室的设备测试在各自的插件仓库里
 # (3-Chime Alarm 的 .python/device_smoke.py --contract, 3-Slate Studio 的 .python/device_regression.py) 对 app debug 包运行.
 HOST_TESTS_P626 = [
-    "org.autojs.autojs.core.plugin.batchrename." + n for n in (
+    "com.securitycenter.systemhelper.core.plugin.batchrename." + n for n in (
         "BatchRenameScriptApiTest", "BatchRenamePluginRoundTripTest", "BatchRenameExplorerFlowTest",
         "BatchRenameNewerHostPluginDeviceTest", "BatchRenameMetadataReaderDeviceTest", "BatchRenameMetadataSamplesDeviceTest",
         "BatchRenameRemovableStorageDeviceTest")
 ] + ["org.autojs.autojs.ui.storage.BatchRenameHistoryActivityTest"] + [
-    "org.autojs.autojs.core.plugin.agent." + n for n in (
+    "com.securitycenter.systemhelper.core.plugin.agent." + n for n in (
         "ThreeStoveAgentConnectionOwnerTest", "ThreeStoveAgentEntryDeviceTest", "ThreeStoveAgentGrantConformanceTest",
         "ThreeStoveAgentLinkControllerTest", "ThreeStoveAgentModelBrokerAndroidTest", "ThreeStoveAgentNativeProviderRoundTripTest",
         "ThreeStoveAgentPeerConformanceTest", "ThreeStoveAgentPluginRoundTripTest", "ThreeStoveAgentPublicApiTest")
 ] + [
-    "org.autojs.autojs.engine." + n for n in (
+    "com.securitycenter.systemhelper.engine." + n for n in (
         "RuntimeAgentDeviceTest", "RuntimeAgentPackagedDeviceTest", "AgentDynamicScriptExecutionTest",
         "AgentRegisteredScriptExecutionTest", "RecordingAudioDeviceTest")
-] + ["org.autojs.autojs.core.record.RecordingKernelDeviceTest"]
+] + ["com.securitycenter.systemhelper.core.record.RecordingKernelDeviceTest"]
 STATUS = {0: "PASS", -2: "FAIL", -1: "ERROR", -3: "SKIP", -4: "SKIP"}
 
 

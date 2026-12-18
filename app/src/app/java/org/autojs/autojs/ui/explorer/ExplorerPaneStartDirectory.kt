@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.core.pref.keys.ExplorerKeys.PaneStartDirectory
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys.PaneStartDirectory
 import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import java.io.File
 

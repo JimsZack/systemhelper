@@ -9,7 +9,7 @@ import android.webkit.WebViewClient
 import android.widget.FrameLayout
 import androidx.core.net.toUri
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.runtime.api.Mime
+import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.MarkdownHtml.markdownToHtml
 

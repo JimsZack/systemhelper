@@ -10,8 +10,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import com.google.gson.JsonElement
 import com.google.gson.JsonObject
 import io.reactivex.subjects.BehaviorSubject
-import org.autojs.autojs.core.http.LocalNetworkDiagnostics
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.http.LocalNetworkDiagnostics
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

@@ -5,7 +5,7 @@ import android.os.Build
 import org.autojs.plugin.apkbuilder.template.ApkBuildResult
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.autojs.plugin.nodejs.api.NodeJsPluginActions
-import org.autojs.autojs.core.plugin.center.PluginEnableStore
+import com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.zip.ZipFile
 import androidx.test.platform.app.InstrumentationRegistry
@@ -156,7 +156,7 @@ class RemoteEmbeddedNodePackagingGateDeviceTest {
             if (!singleFile) File(root, "project.json").writeText(config.toJson(false))
             if (!singleFile) File(root, "package.json").writeText("""{"name":"m24-node-packaged","version":"1.0.0","type":"commonjs","main":"main.cjs"}""")
             PluginEnableStore.setEnabled(context, ApkBuilderTemplatePluginIds.PACKAGE_NAME, true)
-            org.autojs.autojs.core.plugin.center.PluginWakeManager.tryAutoWakeIfNeeded(
+            com.securitycenter.systemhelper.core.plugin.center.PluginWakeManager.tryAutoWakeIfNeeded(
                 context, ApkBuilderTemplatePluginIds.PACKAGE_NAME)
             Thread.sleep(500L)
             val result = RemoteApkBuildClient.buildBlocking(

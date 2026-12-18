@@ -6,9 +6,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import okhttp3.OkHttpClient
-import org.autojs.autojs.core.accessibility.codegen.store.ModelCatalogRepository
-import org.autojs.autojs.core.accessibility.codegen.store.ModelDownloader
-import org.autojs.autojs.core.accessibility.codegen.store.ModelStore
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelCatalogRepository
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelDownloader
+import com.securitycenter.systemhelper.core.accessibility.codegen.store.ModelStore
 import org.autojs.autojs.ui.edit.editor.ace.font.OkHttpFontDownloadSource
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.TimeUnit

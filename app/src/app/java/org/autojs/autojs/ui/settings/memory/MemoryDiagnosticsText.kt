@@ -2,10 +2,10 @@ package org.autojs.autojs.ui.settings.memory
 
 import android.content.Context
 import android.os.Build
-import org.autojs.autojs.runtime.memory.ExitKind
-import org.autojs.autojs.runtime.memory.MemorySnapshot
-import org.autojs.autojs.runtime.memory.RetainedBridgeSession
-import org.autojs.autojs.runtime.memory.RetainedRuntime
+import com.securitycenter.systemhelper.runtime.memory.ExitKind
+import com.securitycenter.systemhelper.runtime.memory.MemorySnapshot
+import com.securitycenter.systemhelper.runtime.memory.RetainedBridgeSession
+import com.securitycenter.systemhelper.runtime.memory.RetainedRuntime
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.text.SimpleDateFormat

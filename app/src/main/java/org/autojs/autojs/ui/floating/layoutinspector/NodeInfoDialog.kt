@@ -3,8 +3,8 @@ package org.autojs.autojs.ui.floating.layoutinspector
 import android.content.Context
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.pref.keys.LayoutInspectorKeys
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.pref.keys.LayoutInspectorKeys
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.util.ViewUtils

@@ -1,9 +1,9 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.core.pref.SettingsJson
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.core.pref.store.SettingsStores
-import org.autojs.autojs.core.pref.store.set
+import com.securitycenter.systemhelper.core.pref.SettingsJson
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.store.SettingsStores
+import com.securitycenter.systemhelper.core.pref.store.set
 
 /**
  * A page of the file manager: [scrollPosition] is the first visible row, [scrollOffset] its top from the top of the list in

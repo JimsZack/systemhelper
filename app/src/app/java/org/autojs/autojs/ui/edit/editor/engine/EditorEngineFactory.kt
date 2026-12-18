@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.edit.editor.engine
 
 import android.content.Context
-import org.autojs.autojs.core.plugin.editor.EditorPluginLoadException
+import com.securitycenter.systemhelper.core.plugin.editor.EditorPluginLoadException
 import org.autojs.autojs.ui.edit.editor.CodeEditor
 
 object EditorEngineFactory {

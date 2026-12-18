@@ -1,12 +1,12 @@
 package org.autojs.autojs.ui.explorer
 
 import android.content.Context
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionEntryPoint
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionEntryPoint
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
-import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions
-import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveSessionConnection
+import com.securitycenter.systemhelper.core.plugin.explorer.archive.ExplorerArchiveOpenRequestOptions
+import com.securitycenter.systemhelper.core.plugin.explorer.archive.ExplorerArchiveSessionConnection
 
 internal interface ExplorerPluginActionProvider {
 

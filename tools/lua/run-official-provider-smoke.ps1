@@ -24,7 +24,7 @@ $hostPackage = "com.securitycenter.systemhelper"
 $testPackage = "com.securitycenter.systemhelper.test"
 $providerPackage = "io.github.supermonster003.autojs6.plugin.lua.runtime"
 $runner = "$testPackage/androidx.test.runner.AndroidJUnitRunner"
-$selector = "org.autojs.autojs.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions"
+$selector = "com.securitycenter.systemhelper.core.plugin.lua.LuaOfficialRuntimeSmokeTest#officialProviderExecutesAndReleasesSequentialSessions"
 $packages = @($hostPackage, $testPackage, $providerPackage)
 
 function Invoke-AdbBounded {

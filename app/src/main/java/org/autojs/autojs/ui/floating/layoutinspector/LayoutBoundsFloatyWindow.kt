@@ -7,8 +7,8 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
 import android.widget.FrameLayout
-import org.autojs.autojs.core.accessibility.Capture
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.Capture
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 import com.securitycenter.systemhelper.event.BackCompat
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.ui.floating.LayoutFloatyWindow

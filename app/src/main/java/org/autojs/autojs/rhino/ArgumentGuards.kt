@@ -1,7 +1,7 @@
 package org.autojs.autojs.rhino
 
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
+import com.securitycenter.systemhelper.runtime.exception.WrappedIllegalArgumentException
 import com.securitycenter.systemhelper.util.RhinoUtils
 
 open class ArgumentGuards {

@@ -20,7 +20,7 @@ var out = { sdk: android.os.Build.VERSION.SDK_INT };
 // whose get() reports it as the cause of an ExecutionException.
 var task = new java.util.concurrent.FutureTask(new java.util.concurrent.Callable({
     call: function () {
-        return org.autojs.autojs.core.automator.pick.NodeMethodRegistry.INSTANCE.getUiObject();
+        return com.securitycenter.systemhelper.core.automator.pick.NodeMethodRegistry.INSTANCE.getUiObject();
     },
 }));
 task.run();

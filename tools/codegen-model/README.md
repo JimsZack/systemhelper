@@ -116,7 +116,7 @@ Create the frozen split map before this export (the first manifest may have pend
 python tools/codegen-model/dataset/split.py --input tools/codegen-model/out/cg-ds-2026.10-1 --output tools/codegen-model/out/cg-ds-2026.10-1 --dataset-id cg-ds-2026.10-1 --provenance tools/codegen-model/out/cg-ds-2026.10-1/collection.json
 $env:CODEGEN_DATASET_DIR = (Resolve-Path 'tools/codegen-model/out/cg-ds-2026.10-1').Path
 $env:CODEGEN_GENERATOR_COMMIT = (git rev-parse HEAD).Trim()
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.dataset.CodeGenDatasetExportTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.dataset.CodeGenDatasetExportTask'
 Remove-Item Env:CODEGEN_DATASET_DIR, Env:CODEGEN_GENERATOR_COMMIT
 ```
 
@@ -195,7 +195,7 @@ $env:CODEGEN_REAL_DIAGNOSTICS_OUTPUT = 'D:\codegen-private\diagnostics\real-1'
 $env:CODEGEN_REAL_DIAGNOSTICS_PROBES = 'D:\codegen-private\probes\aurora-probes.json'
 $env:CODEGEN_CONSTRUCTION_R3_FIT_BEST = (Resolve-Path 'tools/codegen-model/out/construction-r3-fit-best-1').Path
 $env:CODEGEN_CONSTRUCTION_RANKER = (Resolve-Path 'tools/codegen-model/out/construction-merged-ranker-1').Path
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.RealGroupDiagnosticsTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.RealGroupDiagnosticsTask'
 ```
 
 The optional probe file maps a `groupId` to plans such as
@@ -325,7 +325,7 @@ $env:CODEGEN_PRIVATE_DIR = 'D:\codegen-private'
 $env:CODEGEN_QUEUE_DIR = 'D:\codegen-private\tasks'
 $env:CODEGEN_QUEUE_OUTPUT_DIR = 'D:\codegen-private\candidate-export-1'
 $env:CODEGEN_GENERATOR_COMMIT = (git rev-parse HEAD).Trim()
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.dataset.CodeGenQueueExportTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.dataset.CodeGenQueueExportTask'
 Remove-Item Env:CODEGEN_QUEUE_DIR, Env:CODEGEN_QUEUE_OUTPUT_DIR, Env:CODEGEN_GENERATOR_COMMIT
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/train/queue.py --candidates D:\codegen-private\candidate-export-1\candidates.jsonl --features D:\codegen-private\candidate-export-1\features.json --model tools/codegen-model/out/p3-first/model.cbm --output D:\codegen-private\queue-1
 ```
@@ -389,7 +389,7 @@ propagated. The generation-dialog selection and fallback path will be connected 
 ```powershell
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/package/export_parity.py --dataset tools/codegen-model/out/cg-ds-2026.10-1 --reference-model tools/codegen-model/out/p3-first/model.cbm --package tools/codegen-model/out/p4/local-candidate-v1.ajcgm --output tools/codegen-model/out/p4/full-parity
 $env:CODEGEN_PARITY_DIR = (Resolve-Path 'tools/codegen-model/out/p4/full-parity').Path
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.model.ModelParityTest'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelParityTest'
 Remove-Item Env:CODEGEN_PARITY_DIR
 ```
 
@@ -412,7 +412,7 @@ is skipped when `CODEGEN_PARITY_DIR` is absent.
 ```powershell
 $env:CODEGEN_BENCH = '1'
 $env:CODEGEN_BENCH_DIR = (Join-Path (Get-Location) 'build/codegen-benchmark/p4')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.model.ModelBenchmarkTest'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.model.ModelBenchmarkTest'
 Remove-Item Env:CODEGEN_BENCH, Env:CODEGEN_BENCH_DIR
 ```
 

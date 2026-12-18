@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.execution;
 
-import org.autojs.autojs.engine.ScriptEngine;
+import com.securitycenter.systemhelper.engine.ScriptEngine;
 import com.securitycenter.systemhelper.script.ScriptSource;
 import org.junit.Test;
 

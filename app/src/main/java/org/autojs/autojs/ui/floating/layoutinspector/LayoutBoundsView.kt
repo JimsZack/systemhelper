@@ -13,7 +13,7 @@ import android.util.AttributeSet
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
-import org.autojs.autojs.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView
 import com.securitycenter.systemhelper.util.ColorUtils

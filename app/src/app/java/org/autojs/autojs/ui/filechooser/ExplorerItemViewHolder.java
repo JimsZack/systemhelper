@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.filechooser;
 import android.content.Context;
 import android.view.View;
 import androidx.annotation.NonNull;
-import org.autojs.autojs.core.ui.widget.JsCheckBox;
+import com.securitycenter.systemhelper.core.ui.widget.JsCheckBox;
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem;
 import com.securitycenter.systemhelper.pio.PFile;
 import com.securitycenter.systemhelper.pio.PFiles;

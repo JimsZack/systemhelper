@@ -1,6 +1,6 @@
 package org.autojs.autojs.rhino;
 
-import org.autojs.autojs.engine.RhinoJavaScriptEngine;
+import com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine;
 import org.mozilla.javascript.ImporterTopLevel;
 
 import java.lang.ref.WeakReference;

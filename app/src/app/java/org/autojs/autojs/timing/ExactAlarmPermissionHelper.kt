@@ -9,7 +9,7 @@ import androidx.annotation.RequiresApi
 import androidx.core.net.toUri
 import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.core.pref.keys.DialogStateKeys
+import com.securitycenter.systemhelper.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.util.ViewUtils

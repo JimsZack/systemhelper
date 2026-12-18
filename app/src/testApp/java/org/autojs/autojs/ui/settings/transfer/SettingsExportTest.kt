@@ -1,16 +1,16 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.SettingCategory
-import org.autojs.autojs.core.pref.TypedValue
-import org.autojs.autojs.core.pref.archive.SettingsArchive
-import org.autojs.autojs.core.pref.archive.SettingsArchiveException
-import org.autojs.autojs.core.pref.archive.SettingsArchiveManifest
-import org.autojs.autojs.core.pref.archive.SettingsArchiveReader
-import org.autojs.autojs.core.pref.archive.SettingsArchiveWriter
-import org.autojs.autojs.core.pref.archive.SettingsDeviceKey
-import org.autojs.autojs.core.pref.archive.SettingsSnapshot
-import org.autojs.autojs.core.pref.data.ColorLibraryDataCodec
-import org.autojs.autojs.core.pref.data.ShortcutDataCodec
+import com.securitycenter.systemhelper.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.TypedValue
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchive
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveException
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveManifest
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveReader
+import com.securitycenter.systemhelper.core.pref.archive.SettingsArchiveWriter
+import com.securitycenter.systemhelper.core.pref.archive.SettingsDeviceKey
+import com.securitycenter.systemhelper.core.pref.archive.SettingsSnapshot
+import com.securitycenter.systemhelper.core.pref.data.ColorLibraryDataCodec
+import com.securitycenter.systemhelper.core.pref.data.ShortcutDataCodec
 import com.securitycenter.systemhelper.external.shortcut.ShortcutBackupState
 import org.autojs.autojs.theme.library.ColorLibraryJson
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure

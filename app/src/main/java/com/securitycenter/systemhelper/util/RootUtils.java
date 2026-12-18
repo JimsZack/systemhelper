@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.util;
 
 import androidx.annotation.NonNull;
 import com.stericson.RootShell.RootShell;
-import org.autojs.autojs.core.pref.keys.RunningKeys;
+import com.securitycenter.systemhelper.core.pref.keys.RunningKeys;
 import com.securitycenter.systemhelper.R;
 
 import java.io.File;

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.edit.editor.loading
 
-import org.autojs.autojs.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType
 
 object EditorTextLoadPolicy {

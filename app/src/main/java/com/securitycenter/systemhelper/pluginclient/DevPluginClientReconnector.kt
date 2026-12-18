@@ -9,7 +9,7 @@ import android.os.Looper
 import android.util.Log
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.subjects.BehaviorSubject
-import org.autojs.autojs.core.pref.keys.ConnectionKeys
+import com.securitycenter.systemhelper.core.pref.keys.ConnectionKeys
 import java.io.IOException
 
 /**

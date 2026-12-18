@@ -7,8 +7,8 @@ import android.net.Uri
 import android.os.Binder
 import android.os.Bundle
 import android.os.ParcelFileDescriptor
-import org.autojs.autojs.core.companion.unattended.CompanionUnattended
-import org.autojs.autojs.core.companion.unattended.CompanionUnattendedContract
+import com.securitycenter.systemhelper.core.companion.unattended.CompanionUnattended
+import com.securitycenter.systemhelper.core.companion.unattended.CompanionUnattendedContract
 import java.io.FileNotFoundException
 
 /**

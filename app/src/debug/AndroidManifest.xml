@@ -7,12 +7,12 @@
         <activity android:name="org.autojs.autojs.inrt.InrtSplashThemeProbeActivity"
             android:exported="false" android:theme="@style/AppTheme.Splash" />
         <activity
-            android:name="org.autojs.autojs.engine.RuntimeCaptureFixtureActivity"
+            android:name="com.securitycenter.systemhelper.engine.RuntimeCaptureFixtureActivity"
             android:exported="false"
             android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
             android:theme="@android:style/Theme.Material.Light.NoActionBar" />
         <activity
-            android:name="org.autojs.autojs.core.plugin.compose.ComposeInsetsProbeActivity"
+            android:name="com.securitycenter.systemhelper.core.plugin.compose.ComposeInsetsProbeActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Material.Light.NoActionBar" />
         <provider
@@ -45,11 +45,11 @@
             </intent-filter>
         </receiver>
         <activity
-            android:name="org.autojs.autojs.engine.NodeAccessibilitySmokeActivity"
+            android:name="com.securitycenter.systemhelper.engine.NodeAccessibilitySmokeActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Material.Light.NoActionBar" />
         <activity
-            android:name="org.autojs.autojs.engine.AgentActionSmokeActivity"
+            android:name="com.securitycenter.systemhelper.engine.AgentActionSmokeActivity"
             android:exported="false"
             android:theme="@android:style/Theme.Material.Light.NoActionBar" />
     </application>

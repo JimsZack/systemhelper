@@ -138,7 +138,7 @@ $env:CODEGEN_CONSTRUCTION_DATASET = (Resolve-Path 'tools/codegen-model/out/cg-ds
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-export')
 $env:CODEGEN_CONSTRUCTION_PER_FAMILY = '28'
 $env:CODEGEN_CONSTRUCTION_TEACHER_RUNS = '3'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionExperimentTask'
 ```
 
 Sampling is fixed by a seeded group-ID hash within each original screen family;
@@ -159,7 +159,7 @@ $env:CODEGEN_CONSTRUCTION_MODE = 'evaluate'
 $env:CODEGEN_CONSTRUCTION_EXPORT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-export')
 $env:CODEGEN_CONSTRUCTION_POLICY_DIR = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-fit-1')
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-evaluation')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionExperimentTask'
 Remove-Item Env:CODEGEN_CONSTRUCTION_MODE
 ```
 
@@ -185,9 +185,9 @@ Kotlin parity and the explicit coverage diagnostic can be run separately:
 
 ```powershell
 $env:CODEGEN_CONSTRUCTION_POLICY_DIR = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-fit-1')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionPolicyModelTest'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionPolicyModelTest'
 $env:CODEGEN_CONSTRUCTION_DIAGNOSTICS_DIR = $env:CODEGEN_CONSTRUCTION_POLICY_DIR
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionCoverageDiagnosticsTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionCoverageDiagnosticsTask'
 Remove-Item Env:CODEGEN_CONSTRUCTION_DIAGNOSTICS_DIR
 ```
 
@@ -221,11 +221,11 @@ $env:CODEGEN_CONSTRUCTION_EXPORT = [IO.Path]::GetFullPath('tools/codegen-model/o
 $env:CODEGEN_CONSTRUCTION_POLICY_DIR = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-fit-1')
 $env:CODEGEN_CONSTRUCTION_R2_PROTOCOL = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r2-protocol')
 $env:CODEGEN_CONSTRUCTION_R2_MODE = 'freeze'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionSecondExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionSecondExperimentTask'
 
 $env:CODEGEN_CONSTRUCTION_R2_MODE = 'develop'
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r2-development')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionSecondExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionSecondExperimentTask'
 
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/construction/select_frontier.py `
   --protocol-dir $env:CODEGEN_CONSTRUCTION_R2_PROTOCOL `
@@ -248,7 +248,7 @@ Only after the selection command succeeds, run:
 $env:CODEGEN_CONSTRUCTION_R2_DEVELOPMENT = $env:CODEGEN_CONSTRUCTION_OUTPUT
 $env:CODEGEN_CONSTRUCTION_R2_MODE = 'holdout'
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r2-holdout')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionSecondExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionSecondExperimentTask'
 Remove-Item Env:CODEGEN_CONSTRUCTION_R2_MODE
 ```
 
@@ -273,7 +273,7 @@ coverage losses without changing any frozen experiment or training input:
 ```powershell
 $env:CODEGEN_CONSTRUCTION_R2_DIAGNOSTICS = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r2-holdout')
 $env:CODEGEN_CONSTRUCTION_R2_DIAGNOSTICS_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r2-diagnostics')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionSecondDiagnosticsTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionSecondDiagnosticsTask'
 Remove-Item Env:CODEGEN_CONSTRUCTION_R2_DIAGNOSTICS
 Remove-Item Env:CODEGEN_CONSTRUCTION_R2_DIAGNOSTICS_OUTPUT
 ```
@@ -313,7 +313,7 @@ $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/o
 $env:CODEGEN_CONSTRUCTION_R3_SINGLE = '28'
 $env:CODEGEN_CONSTRUCTION_R3_COLLECTION = '28'
 $env:CODEGEN_CONSTRUCTION_TEACHER_RUNS = '4'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
 
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/construction/train.py `
   --dataset-dir $env:CODEGEN_CONSTRUCTION_OUTPUT --output-dir tools/codegen-model/out/construction-r3-fit-mean --label mean
@@ -337,11 +337,11 @@ $env:CODEGEN_CONSTRUCTION_EXPORT = [IO.Path]::GetFullPath('tools/codegen-model/o
 $env:CODEGEN_CONSTRUCTION_R2_PROTOCOL = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r2-protocol-2')
 $env:CODEGEN_CONSTRUCTION_R3_PROTOCOL = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r3-protocol')
 $env:CODEGEN_CONSTRUCTION_R3_MODE = 'freeze'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
 
 $env:CODEGEN_CONSTRUCTION_R3_MODE = 'develop'
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r3-development')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
 
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/construction/select_third.py `
   --protocol-dir $env:CODEGEN_CONSTRUCTION_R3_PROTOCOL --development-dir $env:CODEGEN_CONSTRUCTION_OUTPUT
@@ -349,7 +349,7 @@ $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/o
 $env:CODEGEN_CONSTRUCTION_R3_DEVELOPMENT = $env:CODEGEN_CONSTRUCTION_OUTPUT
 $env:CODEGEN_CONSTRUCTION_R3_MODE = 'holdout'
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r3-holdout')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionThirdExperimentTask'
 Remove-Item Env:CODEGEN_CONSTRUCTION_R3_MODE
 ```
 
@@ -399,7 +399,7 @@ $env:CODEGEN_CONSTRUCTION_DATASET = [IO.Path]::GetFullPath('tools/codegen-model/
 $env:CODEGEN_CONSTRUCTION_R3_FIT_BEST = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r3-fit-best-1')
 $env:CODEGEN_CONSTRUCTION_MERGED_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-merged')
 $env:CODEGEN_GENERATOR_COMMIT = (git rev-parse HEAD)
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionMergedExportTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionMergedExportTask'
 
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/train/train.py `
   --dataset $env:CODEGEN_CONSTRUCTION_MERGED_OUTPUT --output tools/codegen-model/out/construction-merged-fit
@@ -425,12 +425,12 @@ $env:CODEGEN_CONSTRUCTION_RANKER = [IO.Path]::GetFullPath('tools/codegen-model/o
 $env:CODEGEN_CONSTRUCTION_R3_PROTOCOL = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r3-protocol')
 $env:CODEGEN_CONSTRUCTION_R4_PROTOCOL = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r4-protocol')
 $env:CODEGEN_CONSTRUCTION_R4_MODE = 'freeze'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionFourthExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionFourthExperimentTask'
 
 $env:CODEGEN_CONSTRUCTION_R4_MODE = 'develop'
 $env:CODEGEN_CONSTRUCTION_R3_DEVELOPMENT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r3-development')
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r4-development')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionFourthExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionFourthExperimentTask'
 
 & tools/codegen-model/out/venv-py312/Scripts/python.exe tools/codegen-model/construction/select_fourth.py `
   --protocol-dir $env:CODEGEN_CONSTRUCTION_R4_PROTOCOL --development-dir $env:CODEGEN_CONSTRUCTION_OUTPUT
@@ -438,7 +438,7 @@ $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/o
 $env:CODEGEN_CONSTRUCTION_R4_DEVELOPMENT = $env:CODEGEN_CONSTRUCTION_OUTPUT
 $env:CODEGEN_CONSTRUCTION_R4_MODE = 'holdout'
 $env:CODEGEN_CONSTRUCTION_OUTPUT = [IO.Path]::GetFullPath('tools/codegen-model/out/construction-r4-holdout')
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionFourthExperimentTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionFourthExperimentTask'
 Remove-Item Env:CODEGEN_CONSTRUCTION_R4_MODE
 ```
 
@@ -468,7 +468,7 @@ $env:CODEGEN_CONSTRUCTION_OUTPUT = '<fresh directory>'
 # export only: real-train groups (D25) below a private directory; the output must then be private too
 $env:CODEGEN_PRIVATE_DIR = 'D:\codegen-private'
 $env:CODEGEN_CONSTRUCTION_R5_REAL = 'D:\codegen-private'
-.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'org.autojs.autojs.core.accessibility.codegen.construction.ConstructionFifthExportTask'
+.\gradlew.bat --offline :app:testAppDebugUnitTest --rerun --tests 'com.securitycenter.systemhelper.core.accessibility.codegen.construction.ConstructionFifthExportTask'
 ```
 
 `compare` runs the grammar 1 and grammar 2 heuristics on the same train/valid development groups

@@ -1,12 +1,12 @@
 package org.autojs.autojs.memory
 
-import org.autojs.autojs.core.debug.DebugAttachOptions
-import org.autojs.autojs.core.debug.DebugCore
-import org.autojs.autojs.core.debug.DebugEvent
-import org.autojs.autojs.core.debug.DebugFrontend
-import org.autojs.autojs.core.debug.DebugSession
-import org.autojs.autojs.core.debug.DebugStartRequest
-import org.autojs.autojs.core.debug.EvaluateContext
+import com.securitycenter.systemhelper.core.debug.DebugAttachOptions
+import com.securitycenter.systemhelper.core.debug.DebugCore
+import com.securitycenter.systemhelper.core.debug.DebugEvent
+import com.securitycenter.systemhelper.core.debug.DebugFrontend
+import com.securitycenter.systemhelper.core.debug.DebugSession
+import com.securitycenter.systemhelper.core.debug.DebugStartRequest
+import com.securitycenter.systemhelper.core.debug.EvaluateContext
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import java.util.concurrent.atomic.AtomicInteger
 import java.util.concurrent.atomic.AtomicReference

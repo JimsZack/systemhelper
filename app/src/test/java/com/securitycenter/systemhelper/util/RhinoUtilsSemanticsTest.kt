@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.util
 
-import org.autojs.autojs.core.automator.UiObjectCollection
+import com.securitycenter.systemhelper.core.automator.UiObjectCollection
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

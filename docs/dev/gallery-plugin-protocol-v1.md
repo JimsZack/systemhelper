@@ -8,8 +8,8 @@ picked image, the closed value sets, the error vocabulary and the ceilings liste
 `GalleryAidlOrderTest` guards the transaction order and the `oneway` marker, `GalleryContractTest`
 snapshots the literals. Transaction numbers are frozen in declaration order; a later contract
 version may only append methods and optional keys. The host client lives in
-`org.autojs.autojs.core.plugin.gallery`, the script object `gallery` in
-`org.autojs.autojs.runtime.api.augment.gallery`; the script API itself is documented in
+`com.securitycenter.systemhelper.core.plugin.gallery`, the script object `gallery` in
+`com.securitycenter.systemhelper.runtime.api.augment.gallery`; the script API itself is documented in
 AutoJs6-Documentation (`api/gallery.md`).
 
 ## Decision
@@ -241,7 +241,7 @@ Explorer Action service.
 
 ## Script Object
 
-The global `gallery` (`org.autojs.autojs.runtime.api.augment.gallery.Gallery`, one
+The global `gallery` (`com.securitycenter.systemhelper.runtime.api.augment.gallery.Gallery`, one
 `GalleryService` per script) maps the contract onto script calls; every method has an `Async`
 form that returns a Promise:
 

@@ -6,10 +6,10 @@ import android.util.Log
 import android.view.TouchDelegate
 import android.view.View
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionEntryPoint
-import org.autojs.autojs.core.plugin.explorer.ExplorerActionPolicy
-import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
-import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionEntryPoint
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionPolicy
+import com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface
+import com.securitycenter.systemhelper.core.plugin.explorer.ResolvedExplorerAction
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.ui.storage.BatchRenameHistoryActivity
 import com.securitycenter.systemhelper.R

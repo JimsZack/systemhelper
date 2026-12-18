@@ -2,8 +2,8 @@ package org.autojs.autojs.ui.settings
 
 import android.content.Context
 import androidx.annotation.StringRes
-import org.autojs.autojs.core.pref.SettingKey
-import org.autojs.autojs.core.pref.keys.HistoryKeys
+import com.securitycenter.systemhelper.core.pref.SettingKey
+import com.securitycenter.systemhelper.core.pref.keys.HistoryKeys
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.storage.history.RetentionLimitUnits
 import com.securitycenter.systemhelper.R

@@ -23,8 +23,8 @@ function time(label, fn) {
 }
 
 let u;
-let M = org.autojs.autojs.runtime.api.modules.ScriptMessages;
-let A = org.autojs.autojs.runtime.api.modules.ScriptArgs;
+let M = com.securitycenter.systemhelper.runtime.api.modules.ScriptMessages;
+let A = com.securitycenter.systemhelper.runtime.api.modules.ScriptArgs;
 let RS = org.mozilla.javascript.ScriptRuntime;
 
 time("empty-try", () => { try { u = undefined; } catch (e) { } });

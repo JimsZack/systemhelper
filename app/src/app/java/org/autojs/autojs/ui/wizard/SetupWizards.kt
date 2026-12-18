@@ -11,9 +11,9 @@ import com.google.android.material.snackbar.BaseTransientBottomBar
 import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardDialog
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.core.ui.widget.CustomSnackbar
+import com.securitycenter.systemhelper.core.plugin.center.wizard.PluginInstallWizardDialog
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.ui.widget.CustomSnackbar
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.companion.apply.CompanionPackApplyActivity

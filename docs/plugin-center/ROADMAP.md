@@ -104,7 +104,7 @@
 
 每条的验收都包含 (宿主没有 `ApplicationTextPunctuationTest`, 2026-11-15 由 P2 改写为下列可直接运行的检查):
 
-- 相关 JVM 单测通过: `:app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.plugin.center.*' --tests 'org.autojs.autojs.memory.StaticReferenceGuardTest'`; `:app:assembleAppDebug` 通过 (改了设备测试时加 `:app:assembleAppDebugAndroidTest`).
+- 相关 JVM 单测通过: `:app:testAppDebugUnitTest --tests 'com.securitycenter.systemhelper.core.plugin.center.*' --tests 'org.autojs.autojs.memory.StaticReferenceGuardTest'`; `:app:assembleAppDebug` 通过 (改了设备测试时加 `:app:assembleAppDebugAndroidTest`).
 - 新文案 11 个 values 目录齐全; 改了 changelog 时 10 种语言齐全, 先 `py -3.12 -I .python/check_translations.py --record-sync` 再 `py -3.12 .python/generate_markdown.py`, 之后 `py -3.12 -I .python/check_translations.py` 与 `py -3.12 .python/generate_markdown.py --check` 通过 (`generate_markdown.py` 不加 `-I`, 它要导入同目录的 `check_translations`).
 - ASCII 标点: `py -3.12 -I tools/plugin-center/ascii_punctuation_check.py --since <本条目开工时的 HEAD>` 通过 (按 COMMON_AGENTS.md 的盘点范围检查新增行: 11 个 values 目录, changelog 源文件, 本主题文档与证据, 插件中心源码与测试, `tools/plugin-center/`; `--all` 查整个文件, 也可以给出其他路径).
 - 设备证据写入 `docs/plugin-center/evidence/<条目>-<设备>-<构建号>-<日期>.md`, 数字回填附录 B.

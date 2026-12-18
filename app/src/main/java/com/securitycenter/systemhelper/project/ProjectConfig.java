@@ -234,9 +234,9 @@ public class ProjectConfig implements FuzzyDeserializer.OriginalJsonKeyAware {
     private Boolean mNotificationListenerService;
 
     /**
-     * Languages the packaged app keeps (P3.3, D5, D10), as {@link org.autojs.autojs.core.pref.Language#languageTag}s.
+     * Languages the packaged app keeps (P3.3, D5, D10), as {@link com.securitycenter.systemhelper.core.pref.Language#languageTag}s.
      * Null or empty keeps every language; the build page writes nothing when every language is selected.
-     * zh-CN: 打包应用保留的语言 (P3.3, D5, D10), 取 {@link org.autojs.autojs.core.pref.Language#languageTag}.
+     * zh-CN: 打包应用保留的语言 (P3.3, D5, D10), 取 {@link com.securitycenter.systemhelper.core.pref.Language#languageTag}.
      * null 或空数组为全部保留; 全选时打包页不写这个字段.
      */
     @Nullable

@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.script
 
-import org.autojs.autojs.runtime.exception.PackagedAppFeature
-import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
+import com.securitycenter.systemhelper.runtime.exception.PackagedAppFeature
+import com.securitycenter.systemhelper.runtime.exception.PackagedAppUnavailable
 import java.net.URLDecoder
 import java.nio.charset.StandardCharsets
 import java.util.Locale

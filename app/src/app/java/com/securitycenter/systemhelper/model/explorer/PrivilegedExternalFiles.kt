@@ -15,7 +15,7 @@ import android.system.Os
 import android.system.OsConstants
 import android.system.StructStat
 import androidx.annotation.RequiresApi
-import org.autojs.autojs.runtime.api.Mime
+import com.securitycenter.systemhelper.runtime.api.Mime
 import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject

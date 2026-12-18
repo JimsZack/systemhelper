@@ -8,16 +8,16 @@ import android.view.View
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.core.accessibility.codegen.CodeGenEngine
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Action
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Mode
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Scope
-import org.autojs.autojs.core.accessibility.codegen.CodeGenRequest.Style
-import org.autojs.autojs.core.accessibility.codegen.CodeGenResult
-import org.autojs.autojs.core.accessibility.inspector.InspectorNode
-import org.autojs.autojs.core.accessibility.inspector.InspectorNodes
+import com.securitycenter.systemhelper.core.accessibility.NodeInfo
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenEngine
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Action
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Mode
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Scope
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenRequest.Style
+import com.securitycenter.systemhelper.core.accessibility.codegen.CodeGenResult
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorNode
+import com.securitycenter.systemhelper.core.accessibility.inspector.InspectorNodes
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
@@ -53,7 +53,7 @@ class CodeGenExecutionDeviceTest {
         instrumentation.waitForIdleSync()
         await("Fixture visible") { automation.rootInActiveWindow?.findAccessibilityNodeInfosByText("Codegen click")?.isNotEmpty() == true }
         // A capture and the script's own accessibility connection must both be ready.
-        await("Host accessibility service bound") { org.autojs.autojs.core.accessibility.AccessibilityService.instance != null }
+        await("Host accessibility service bound") { com.securitycenter.systemhelper.core.accessibility.AccessibilityService.instance != null }
     }
 
     @After

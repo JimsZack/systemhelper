@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.floating.layoutinspector.search
 
-import org.autojs.autojs.core.accessibility.inspector.QueryHistory
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.accessibility.inspector.QueryHistory
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 
 /**
  * Persists the inspector [QueryHistory] in the app preferences (roadmap P2.2, D5). Loading is

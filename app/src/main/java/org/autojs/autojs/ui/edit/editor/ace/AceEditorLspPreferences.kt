@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.edit.editor.ace
 
-import org.autojs.autojs.core.pref.SettingKey
-import org.autojs.autojs.core.pref.keys.EditorKeys
-import org.autojs.autojs.core.pref.keys.MiscStateKeys
+import com.securitycenter.systemhelper.core.pref.SettingKey
+import com.securitycenter.systemhelper.core.pref.keys.EditorKeys
+import com.securitycenter.systemhelper.core.pref.keys.MiscStateKeys
 
 object AceEditorLspPreferences {
     const val KEY_ACE_LSP_ENABLED = "key_\$_ace_lsp_enabled"

@@ -3,8 +3,8 @@ package org.autojs.autojs.ui.floating.layoutinspector
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
-import org.autojs.autojs.core.accessibility.Capture
-import org.autojs.autojs.core.accessibility.LayoutSnapshotFiles
+import com.securitycenter.systemhelper.core.accessibility.Capture
+import com.securitycenter.systemhelper.core.accessibility.LayoutSnapshotFiles
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R

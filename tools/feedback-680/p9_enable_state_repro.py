@@ -58,7 +58,7 @@ files.write(out.getAbsolutePath(), text);
 
 OPEN_SCRIPT = """
 var ctx = org.autojs.autojs.app.GlobalAppContext.get();
-var open = new android.content.Intent(ctx, ctx.getClassLoader().loadClass('org.autojs.autojs.core.plugin.center.PluginCenterActivity'));
+var open = new android.content.Intent(ctx, ctx.getClassLoader().loadClass('com.securitycenter.systemhelper.core.plugin.center.PluginCenterActivity'));
 open.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK);
 ctx.startActivity(open);
 """
@@ -68,7 +68,7 @@ var ctx = org.autojs.autojs.app.GlobalAppContext.get();
 var out = new java.io.File(ctx.getFilesDir(), 'p9-probe/result.txt');
 var text;
 try {
-    var store = org.autojs.autojs.core.plugin.center.PluginEnableStore.INSTANCE;
+    var store = com.securitycenter.systemhelper.core.plugin.center.PluginEnableStore.INSTANCE;
     store.setEnabled(ctx, '%(package)s', true);
     text = 'SET ' + store.isEnabled(ctx, '%(package)s', false);
 } catch (e) {

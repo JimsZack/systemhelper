@@ -14,22 +14,22 @@
 
 [keep: script backends (research-04 C)]
 activity org.autojs.autojs.execution.ScriptExecuteActivity
-activity org.autojs.autojs.core.permission.PermissionRequestActivity
-activity org.autojs.autojs.core.activity.StartForResultActivity
+activity com.securitycenter.systemhelper.core.permission.PermissionRequestActivity
+activity com.securitycenter.systemhelper.core.activity.StartForResultActivity
 service org.autojs.autojs.ui.enhancedfloaty.FloatyService
 service org.autojs.autojs.external.foreground.AppForegroundService
-service org.autojs.autojs.core.media.ScriptMusicService
-service org.autojs.autojs.core.image.capture.ScreenCapturerForegroundService
-service org.autojs.autojs.engine.NodeAudioRecordingService
-service org.autojs.autojs.engine.NodeBridgeEngineDispatchService
-service org.autojs.autojs.engine.NodeBridgeRhinoExecutionService
-service org.autojs.autojs.engine.NodeBridgeUiDispatchService
-service org.autojs.autojs.engine.RuntimeWebMediaService
-activity org.autojs.autojs.engine.NodeBridgeUiActivity
-activity org.autojs.autojs.engine.NodeDialogActivity
-activity org.autojs.autojs.engine.RuntimeComposeActivity
-activity org.autojs.autojs.engine.RuntimeInteropActivity
-activity org.autojs.autojs.engine.RuntimeWebActionActivity
+service com.securitycenter.systemhelper.core.media.ScriptMusicService
+service com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService
+service com.securitycenter.systemhelper.engine.NodeAudioRecordingService
+service com.securitycenter.systemhelper.engine.NodeBridgeEngineDispatchService
+service com.securitycenter.systemhelper.engine.NodeBridgeRhinoExecutionService
+service com.securitycenter.systemhelper.engine.NodeBridgeUiDispatchService
+service com.securitycenter.systemhelper.engine.RuntimeWebMediaService
+activity com.securitycenter.systemhelper.engine.NodeBridgeUiActivity
+activity com.securitycenter.systemhelper.engine.NodeDialogActivity
+activity com.securitycenter.systemhelper.engine.RuntimeComposeActivity
+activity com.securitycenter.systemhelper.engine.RuntimeInteropActivity
+activity com.securitycenter.systemhelper.engine.RuntimeWebActionActivity
 provider org.autojs.autojs.manager.deviceid.DeviceIdProvider
 receiver org.autojs.autojs.timing.TaskReceiver actions=org.autojs.autojs.action.task
 receiver org.autojs.autojs.timing.TimedTaskAlarmReceiver
@@ -44,8 +44,8 @@ receiver org.autojs.autojs.inrt.InrtBootCompletedReceiver actions=android.intent
 receiver org.autojs.autojs.inrt.InrtPackageReplacedReceiver actions=android.intent.action.MY_PACKAGE_REPLACED
 
 [conditional: services the build page can leave out (D7, roadmap P1.5)]
-service org.autojs.autojs.core.accessibility.AccessibilityServiceUsher actions=android.accessibilityservice.AccessibilityService if=accessibility
-service org.autojs.autojs.core.notification.NotificationListenerService actions=android.service.notification.NotificationListenerService if=notification-listener
+service com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher actions=android.accessibilityservice.AccessibilityService if=accessibility
+service com.securitycenter.systemhelper.core.notification.NotificationListenerService actions=android.service.notification.NotificationListenerService if=notification-listener
 
 [keep: research-04 D kept after the review of roadmap P1.4 (evidence p1.4-component-review-20261118.md)]
 activity org.autojs.autojs.ui.error.CrashReportActivity

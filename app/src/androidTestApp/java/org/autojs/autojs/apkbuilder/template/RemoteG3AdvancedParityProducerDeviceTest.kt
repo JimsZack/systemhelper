@@ -16,7 +16,7 @@ import java.util.zip.ZipFile
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.apkbuilder.ApkBuilder
-import org.autojs.autojs.core.plugin.typescript.TypeScriptApkBuildCompiler
+import com.securitycenter.systemhelper.core.plugin.typescript.TypeScriptApkBuildCompiler
 import com.securitycenter.systemhelper.project.LaunchConfig
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.BuildConfig

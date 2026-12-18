@@ -1,9 +1,9 @@
 package org.autojs.autojs.ui.settings
 
-import org.autojs.autojs.core.plugin.center.PluginGitHubRepository
-import org.autojs.autojs.core.plugin.center.PluginIndexEntry
-import org.autojs.autojs.core.plugin.center.PluginIndexRelease
-import org.autojs.autojs.core.plugin.center.PluginIndexSource
+import com.securitycenter.systemhelper.core.plugin.center.PluginGitHubRepository
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexEntry
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexRelease
+import com.securitycenter.systemhelper.core.plugin.center.PluginIndexSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

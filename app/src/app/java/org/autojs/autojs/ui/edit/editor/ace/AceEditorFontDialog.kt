@@ -17,7 +17,7 @@ import androidx.core.graphics.drawable.DrawableCompat
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.plugin.editor.AceEditorPluginStateMonitor
+import com.securitycenter.systemhelper.core.plugin.editor.AceEditorPluginStateMonitor
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.theme.ThemeColorHelper
 import org.autojs.autojs.theme.ThemeColorManager

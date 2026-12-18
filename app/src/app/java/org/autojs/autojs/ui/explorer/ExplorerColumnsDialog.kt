@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.explorer
 
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.core.pref.keys.ExplorerKeys
+import com.securitycenter.systemhelper.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.ui.widget.ColumnsDialog
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
 import com.securitycenter.systemhelper.R

@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.settings.transfer
 
-import org.autojs.autojs.core.pref.SettingCategory
+import com.securitycenter.systemhelper.core.pref.SettingCategory
 
 /**
  * The selection rules of the category step (docs/settings/ROADMAP.md T10, D2 / D6, appendix C Q28). Selections are

@@ -4,8 +4,8 @@ import android.content.Intent
 import android.os.Looper
 import android.util.Log
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.core.accessibility.AccessibilityService
-import org.autojs.autojs.runtime.ScriptRuntime
+import com.securitycenter.systemhelper.core.accessibility.AccessibilityService
+import com.securitycenter.systemhelper.runtime.ScriptRuntime
 import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import java.lang.Thread.UncaughtExceptionHandler
 import java.lang.ref.WeakReference
