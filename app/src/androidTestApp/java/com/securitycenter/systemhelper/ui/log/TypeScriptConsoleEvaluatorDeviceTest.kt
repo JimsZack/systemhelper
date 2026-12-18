@@ -3,7 +3,7 @@ package com.securitycenter.systemhelper.ui.log
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
-import org.autojs.autojs.AutoJs
+import com.securitycenter.systemhelper.AutoJs
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
