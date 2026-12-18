@@ -12,7 +12,7 @@
 
 | 新增的东西 | 只有 AutoJs6 用 | 打包应用也用 |
 | --- | --- | --- |
-| 代码 | `src/app/java` (只在宿主 debug / release 构建用的放 `src/appDebug/java` / `src/appRelease/java`), 包名不变. 新建的宿主专用包写进 `tools/size/inrt-host-ui-cluster.txt` (界面进 `[host-ui]` 等分组, 逻辑进 `[host-logic]`) | `src/main/java`, 不得引用 app 风味的声明 (第 3 节) |
+| 代码 | `src/app/java` (只在宿主 debug / release 构建用的放 `src/appDebug/java` / `src/appRelease/java`), 包名为 `com.securitycenter.systemhelper`. 新建的宿主专用包写进 `tools/size/inrt-host-ui-cluster.txt` (界面进 `[host-ui]` 等分组, 逻辑进 `[host-logic]`) | `src/main/java`, 不得引用 app 风味的声明 (第 3 节) |
 | 测试 | `src/testApp`, `src/androidTestApp`, `src/testAppDebug`, `src/testAppRelease` | `src/test`, `src/androidTest`, 不得引用 app 风味源集或其测试中的声明 |
 | 资源 (layout, menu, xml, drawable, raw, color) | `src/app/res` (宿主 debug 专用的放 `src/appDebug/res`); 布局的 ViewBinding 用到宿主专用 View 时也放这里 | `src/main/res`: 被共用代码, 共用测试, 清单, assets 或示例用到的, 被留下的资源引用的, 以及脚本按名字取的图标集, 文档写明的资源, 依赖库的覆盖项 (保留清单 `tools/size/inrt-res-keep.txt`) |
 | 字符串 | `src/app/res/values*/` 下与 main 同名的文件, 11 个语言目录同步, 按 name 升序 | `src/main/res/values*`: 被共用代码或共用资源用到的, 按名字取的 (`getIdentifier`, 反射), 设置键 `key_*`, 文档站写明的名字 (保留清单 `tools/size/inrt-string-keep.txt`), 以及 `PackagedAppUnavailable` 的文案 |

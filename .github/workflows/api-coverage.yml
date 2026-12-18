@@ -3,8 +3,8 @@ name: Script API coverage
 on:
   pull_request:
     paths:
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/augment/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/modules/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/**'
       - 'build-logic/ksp-script-modules-*/**'
       - 'app/src/main/java/org/autojs/autojs/runtime/api/tts/**'
       - 'app/src/main/java/org/autojs/autojs/runtime/api/speech/**'
@@ -24,8 +24,8 @@ on:
   push:
     branches: [master]
     paths:
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/augment/**'
-      - 'app/src/main/java/org/autojs/autojs/runtime/api/modules/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment/**'
+      - 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/modules/**'
       - 'build-logic/ksp-script-modules-*/**'
       - 'app/src/main/java/org/autojs/autojs/runtime/api/tts/**'
       - 'app/src/main/java/org/autojs/autojs/runtime/api/speech/**'

@@ -87,11 +87,11 @@ jobs:
             --tests com.securitycenter.systemhelper.core.plugin.ai.* \
             --tests com.securitycenter.systemhelper.core.plugin.dex.* \
             --tests com.securitycenter.systemhelper.core.plugin.lua.* \
-            --tests org.autojs.autojs.engine.Lua* \
+            --tests com.securitycenter.systemhelper.engine.Lua* \
             --tests com.securitycenter.systemhelper.external.shortcut.ScriptShortcutLaunchDescriptorTest \
-            --tests org.autojs.autojs.script.Lua* \
+            --tests com.securitycenter.systemhelper.script.Lua* \
             --tests com.securitycenter.systemhelper.ui.edit.editor.service.EditorScriptRunPolicyTest \
-            --tests org.autojs.autojs.util.Lua* \
+            --tests com.securitycenter.systemhelper.util.Lua* \
             --no-daemon \
             --build-cache \
             --console=plain \
