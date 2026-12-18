@@ -20,7 +20,7 @@ try {
         sleep(50);
     }
     if (!request) throw new Error("Fixture action gate timed out");
-    let serviceApi = org.autojs.autojs.core.accessibility;
+    let serviceApi = com.securitycenter.systemhelper.core.accessibility;
     let accessibilityTool = new serviceApi.AccessibilityTool(context);
     for (let action of request.actions) {
         accessibilityTool.clearCache();

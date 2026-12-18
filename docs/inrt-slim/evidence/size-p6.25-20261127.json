@@ -951,12 +951,12 @@
       "referenced": 2113,
       "bytes": 275899
      },
-     "org.autojs.autojs.model": {
+     "com.securitycenter.systemhelper.model": {
       "defined": 1176,
       "referenced": 1207,
       "bytes": 143804
      },
-     "org.autojs.autojs.model.explorer": {
+     "com.securitycenter.systemhelper.model.explorer": {
       "defined": 883,
       "referenced": 903,
       "bytes": 121179

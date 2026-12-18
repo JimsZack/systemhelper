@@ -36,7 +36,7 @@ import uuid
 import zipfile
 
 PKG = 'com.securitycenter.systemhelper'
-RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
+RUN_INTENT = f'{PKG}/com.securitycenter.systemhelper.external.open.RunIntentActivity'
 SERVER_PORT = 7347
 HELPER_SCRIPT = 'files/probe-q240-helper.js'
 MARKER = 'AJ6Q240'

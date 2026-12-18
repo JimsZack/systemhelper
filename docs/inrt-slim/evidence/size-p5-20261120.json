@@ -1091,12 +1091,12 @@
       "referenced": 2195,
       "bytes": 281557
      },
-     "org.autojs.autojs.model": {
+     "com.securitycenter.systemhelper.model": {
       "defined": 1807,
       "referenced": 1854,
       "bytes": 219447
      },
-     "org.autojs.autojs.model.explorer": {
+     "com.securitycenter.systemhelper.model.explorer": {
       "defined": 1513,
       "referenced": 1548,
       "bytes": 195955

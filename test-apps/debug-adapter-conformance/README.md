@@ -52,7 +52,7 @@ Every status bundle also carries what the session observed:
 `app/src/androidTestApp/java/org/autojs/autojs/core/plugin/debug/DebugAdapterAndroidConformanceTest.kt` binds each component directly (the strict `DebugAdapterPluginHost` pins the production package and must keep the fixture invisible) and drives the real `DebugAdapterSessionController`, the `DebugHostBroker` and the debug core: a round trip launch -> breakpoint -> stopped -> variables -> continue -> exited, an fd-argument call, a data breakpoint round trip (`breakpoints.dataInfo`, `breakpoints.setData`, a stop with reason `data_breakpoint`), the wrong contract version and the plugin death with its rebind. It is opt-in:
 
 ```
-adb shell am instrument -w -r -e class org.autojs.autojs.core.plugin.debug.DebugAdapterAndroidConformanceTest \
+adb shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.debug.DebugAdapterAndroidConformanceTest \
     -e autojs.debugAdapter.conformance.enabled true \
     org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```

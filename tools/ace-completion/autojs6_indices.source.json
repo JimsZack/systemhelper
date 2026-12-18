@@ -10431,20 +10431,20 @@
         {
           "name": "execScript",
           "kind": "function",
-          "doc": "execScript(name: string, script: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;",
-          "signature": "execScript(name: string, script: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;"
+          "doc": "execScript(name: string, script: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;",
+          "signature": "execScript(name: string, script: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;"
         },
         {
           "name": "execScriptFile",
           "kind": "function",
-          "doc": "execScriptFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;",
-          "signature": "execScriptFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;"
+          "doc": "execScriptFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;",
+          "signature": "execScriptFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;"
         },
         {
           "name": "execAutoFile",
           "kind": "function",
-          "doc": "execAutoFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;",
-          "signature": "execAutoFile(path: string, config?: org.autojs.autojs.execution.ExecutionConfig): org.autojs.autojs.execution.ScriptExecution;"
+          "doc": "execAutoFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;",
+          "signature": "execAutoFile(path: string, config?: com.securitycenter.systemhelper.execution.ExecutionConfig): com.securitycenter.systemhelper.execution.ScriptExecution;"
         }
       ]
     },
@@ -10982,11 +10982,11 @@
         {
           "name": "open",
           "kind": "function",
-          "doc": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PReadableTextFile;",
-          "signature": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PReadableTextFile;",
+          "doc": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PReadableTextFile;",
+          "signature": "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PReadableTextFile;",
           "signatures": [
-            "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PReadableTextFile;",
-            "open(path: string, mode: 'w' | 'a', encoding?: StandardCharsets, bufferSize?: number): org.autojs.autojs.pio.PWritableTextFile;"
+            "open(path: string, mode?: 'r' | null, encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PReadableTextFile;",
+            "open(path: string, mode: 'w' | 'a', encoding?: StandardCharsets, bufferSize?: number): com.securitycenter.systemhelper.pio.PWritableTextFile;"
           ]
         },
         {

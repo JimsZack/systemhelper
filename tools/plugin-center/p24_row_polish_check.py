@@ -88,7 +88,7 @@ def run_tests(serial, classes):
     return failures
 
 
-LAUNCHER_ALIAS = 'org.autojs.autojs.launcher.AdaptiveIconAlias'
+LAUNCHER_ALIAS = 'com.securitycenter.systemhelper.launcher.AdaptiveIconAlias'
 PREFS_FILE = f'shared_prefs/{PKG}_preferences.xml'
 
 

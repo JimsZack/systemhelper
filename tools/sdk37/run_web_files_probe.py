@@ -158,7 +158,7 @@ def main():
         result["taskCleanup"] = close_host_tasks(device)
         checked(device.shell("am", "force-stop", HOST))
         launched = True
-        checked(device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        checked(device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                              "-f", "0x10008000", "--es", "script", script, timeout=45))
         deadline = time.monotonic() + 120
         while time.monotonic() < deadline:
@@ -199,7 +199,7 @@ def main():
             deadline = time.monotonic() + 15
             while time.monotonic() < deadline:
                 focused = next((line for line in checked(device.shell("dumpsys", "window")).splitlines() if "mCurrentFocus=" in line), "")
-                if "org.autojs.autojs.execution.ScriptExecuteActivity" in focused:
+                if "com.securitycenter.systemhelper.execution.ScriptExecuteActivity" in focused:
                     break
                 time.sleep(0.2)
             else:

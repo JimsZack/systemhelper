@@ -178,7 +178,7 @@ resources.arsc 5,403,760 字节 (不压缩存储, zip 内 5,403,760 字节), 全
 | androidx.recyclerview | 2,160 | 0.21 |
 | androidx.appcompat.widget | 2,472 | 0.21 |
 | androidx.recyclerview.widget | 2,154 | 0.21 |
-| org.autojs.autojs.model | 1,807 | 0.21 |
+| com.securitycenter.systemhelper.model | 1,807 | 0.21 |
 | androidx.room | 2,193 | 0.21 |
 | com.android | 1,633 | 0.20 |
 | com.android.apksig | 1,632 | 0.20 |

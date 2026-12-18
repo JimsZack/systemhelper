@@ -40,7 +40,7 @@ def main():
         return result.stdout
 
     print(adb('shell', shlex.join(['am', 'start', '-n',
-          'com.securitycenter.systemhelper/org.autojs.autojs.external.open.RunIntentActivity', '--es', 'script', script])), flush=True)
+          'com.securitycenter.systemhelper/com.securitycenter.systemhelper.external.open.RunIntentActivity', '--es', 'script', script])), flush=True)
     removed = False
     reinstalled = False
     result = None

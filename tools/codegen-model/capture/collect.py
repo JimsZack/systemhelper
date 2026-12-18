@@ -163,7 +163,7 @@ class CaptureWorker:
         self.adb.shell("mkdir", "-p", self.control)
         self.adb.push_json(self.control + "/config.json", {"format": 1, "runId": self.run_id, "fixturePackage": FIXTURE})
         self.adb.run("push", str(Path(__file__).with_name("capture.js")), self.control + "/capture.js")
-        result = self.adb.shell("am", "start", "-W", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        result = self.adb.shell("am", "start", "-W", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                                "-a", "android.intent.action.VIEW", "-d", "file://" + self.control + "/capture.js")
         if "Error:" in result:
             raise RuntimeError(result)

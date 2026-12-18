@@ -43,9 +43,9 @@ try {
         files.write(preview.getAbsolutePath(), config.html);
         receipt.previewPath = String(preview.getAbsolutePath());
         let uri = Packages.com.securitycenter.systemhelper.util.IntentUtils.getUriOfFile(
-            context, preview.getAbsolutePath(), Packages.org.autojs.autojs.external.fileprovider.AppFileProvider.AUTHORITY);
+            context, preview.getAbsolutePath(), Packages.com.securitycenter.systemhelper.external.fileprovider.AppFileProvider.AUTHORITY);
         let parentUri = Packages.com.securitycenter.systemhelper.util.IntentUtils.getUriOfFile(
-            context, folder.getAbsolutePath(), Packages.org.autojs.autojs.external.fileprovider.AppFileProvider.AUTHORITY);
+            context, folder.getAbsolutePath(), Packages.com.securitycenter.systemhelper.external.fileprovider.AppFileProvider.AUTHORITY);
         // HTML Previewer 1.1 uses the audited v2 Explorer Action contract, not ACTION_VIEW.
         let extras = Packages.org.autojs.plugin.explorer.api.ExplorerActionIntentExtras;
         let intent = new android.content.Intent(Packages.org.autojs.plugin.explorer.api.ExplorerActionPluginActions.EXECUTE);

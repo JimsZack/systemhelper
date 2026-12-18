@@ -36,7 +36,7 @@ from device_bench import clear_log, console_lines, pref_value_js  # noqa: E402
 HOST = HERE.parents[1]
 DEFAULT_CASES = HOST / "app" / "build" / "script-modules-device"
 DEVICE_DIR = "/sdcard/Download/aj6-augment-bench"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
 MARK = "AJ6EVAL"
 DEBUG_PRINT_KEY = "key_$_script_module_debug_print"

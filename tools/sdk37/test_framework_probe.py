@@ -68,7 +68,7 @@ class FrameworkEvidenceTest(unittest.TestCase):
             def shell(self, *args):
                 self.calls.append(args)
                 listing = """RootTask id=20 displayId=0 userId=0
-  taskId=20: com.securitycenter.systemhelper/org.autojs.autojs.execution.ScriptExecuteActivity topActivity=ComponentInfo{com.google.android.photopicker/MainActivity}
+  taskId=20: com.securitycenter.systemhelper/com.securitycenter.systemhelper.execution.ScriptExecuteActivity topActivity=ComponentInfo{com.google.android.photopicker/MainActivity}
 RootTask id=21 displayId=0 userId=0
   taskId=21: unrelated.app/MainActivity
 RootTask id=22 displayId=0 userId=10

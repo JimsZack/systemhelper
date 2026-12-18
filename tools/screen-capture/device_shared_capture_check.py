@@ -87,7 +87,7 @@ import sys
 import time
 
 HERE = pathlib.Path(__file__).resolve().parent
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 NODE_PLUGIN = "io.github.supermonster003.autojs6.plugin.nodejs"
 PRIVATE_DIR = "files/aj6-shared-capture"
 CONSENT_RE = re.compile(r"wm_create_activity.*?([\w.]+/[\w.$]*MediaProjectionPermissionActivity)")

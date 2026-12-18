@@ -35,7 +35,7 @@ import time
 
 PKG = 'com.securitycenter.systemhelper'
 PLUGIN_PKG = 'io.github.supermonster003.autojs6.plugin.three.probe.debugger'
-RUN_INTENT = f'{PKG}/org.autojs.autojs.external.open.RunIntentActivity'
+RUN_INTENT = f'{PKG}/com.securitycenter.systemhelper.external.open.RunIntentActivity'
 SERVER_PORT = 7347
 HELPER_SCRIPT = 'files/probe-p24-helper.js'
 MARKER = 'AJ6P24'

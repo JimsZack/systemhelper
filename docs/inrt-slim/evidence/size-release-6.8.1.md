@@ -345,7 +345,7 @@ resources.arsc 2,363,148 字节 (不压缩存储, zip 内 2,363,148 字节), 全
 | net | 1,048 | 0.09 |
 | net.lingala | 1,048 | 0.09 |
 | net.lingala.zip4j | 1,048 | 0.09 |
-| org.autojs.autojs.model | 712 | 0.09 |
+| com.securitycenter.systemhelper.model | 712 | 0.09 |
 | kotlinx.coroutines.channels | 900 | 0.09 |
 | android | 102 | 0.09 |
 | com.securitycenter.systemhelper.storage | 853 | 0.09 |

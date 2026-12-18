@@ -123,7 +123,7 @@ class RealCaptureWorker(CaptureWorker):
                            {"format": 1, "runId": self.run_id, "expectedPackage": self.app})
         self.adb.run("push", str(Path(__file__).with_name("real_capture.js")), self.bootstrap + "/capture.js")
         self.adb.run("push", str(Path(__file__).with_name("real_bootstrap.js")), self.bootstrap + "/bootstrap.js")
-        result = self.adb.shell("am", "start", "-W", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        result = self.adb.shell("am", "start", "-W", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                                 "-a", "android.intent.action.VIEW", "-d", "file://" + self.bootstrap + "/bootstrap.js")
         if "Error:" in result or "Exception" in result:
             raise RuntimeError("无法启动采集脚本: " + result)

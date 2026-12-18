@@ -116,7 +116,7 @@ let delay = __DELAY__;
 let state = { delay: delay };
 let save = () => files.write(out, JSON.stringify(state));
 let source = com.securitycenter.systemhelper.script.AutoJs4ScriptSource.forFile(new java.io.File(__TARGET__));
-let config = new org.autojs.autojs.execution.ExecutionConfig();
+let config = new com.securitycenter.systemhelper.execution.ExecutionConfig();
 config.setWorkingDirectory(source.getWorkingDirectory());
 let t0 = java.lang.System.nanoTime();
 let execution = com.securitycenter.systemhelper.AutoJs.getInstance().getScriptEngineService().execute(source, config);

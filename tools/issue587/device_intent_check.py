@@ -33,7 +33,7 @@ import tempfile
 import time
 
 PACKAGE = "com.securitycenter.systemhelper"
-RUN_ACTIVITY = PACKAGE + "/org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = PACKAGE + "/com.securitycenter.systemhelper.external.open.RunIntentActivity"
 REMOTE_DIR = "/sdcard/Download/issue587"
 RECEIPT_DIR = f"/sdcard/Android/data/{PACKAGE}/files"
 UIN = 123456

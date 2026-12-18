@@ -80,7 +80,7 @@ TOOLS = HERE.parent
 sys.path.insert(0, str(TOOLS / 'settings'))
 
 HOST = 'com.securitycenter.systemhelper'
-RUN_ACTIVITY = 'org.autojs.autojs.external.open.RunIntentActivity'
+RUN_ACTIVITY = 'com.securitycenter.systemhelper.external.open.RunIntentActivity'
 DEVICE_DIR = '/sdcard/Download/aj6-companion-p3c'
 PACK_NAME = 'p3c-sample.aj6pack'
 RESULT_DIR = 'files/companion-p3c'

@@ -22,7 +22,7 @@ gradlew :app:assembleAppDebug :app:assembleAppDebugAndroidTest :test-apps:three-
 adb -s SERIAL install -r PATH_TO_HOST_APK
 adb -s SERIAL install -r -t app/build/outputs/apk/androidTest/app/debug/app-app-debug-androidTest.apk
 adb -s SERIAL install -r -t test-apps/three-stove-agent-conformance/build/outputs/apk/debug/three-stove-agent-conformance-debug.apk
-adb -s SERIAL shell am instrument -w -r -e autojs.threeStoveAgent.grant.conformance.enabled true -e class org.autojs.autojs.core.plugin.agent.ThreeStoveAgentGrantConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s SERIAL shell am instrument -w -r -e autojs.threeStoveAgent.grant.conformance.enabled true -e class com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentGrantConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Use an isolated emulator. The log test displays a toast containing a randomly generated test marker. No screen taps, real model selection, network changes, orders or payments are required. Tests unbind the driver and destroy host brokers. The driver APK must be signed like the test host, as with the other repository conformance APKs.
@@ -32,7 +32,7 @@ The driver also exposes a minimal fake IThreeStoveAgentPlugin/IThreeStoveAgentLi
 `ThreeStoveAgentPeerConformanceTest` covers early startRun echo, malformed/oversized/version-mismatched link and run callbacks, run-ID/sequence/terminal fencing, retired generations, real transferred-descriptor closure and actual plugin-process death/rebinding without replay. Each controller binding owns a real unbind lease. Run with:
 
 ```text
-adb -s SERIAL shell am instrument -w -r -e autojs.threeStoveAgent.peer.conformance.enabled true -e class org.autojs.autojs.core.plugin.agent.ThreeStoveAgentPeerConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s SERIAL shell am instrument -w -r -e autojs.threeStoveAgent.peer.conformance.enabled true -e class com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentPeerConformanceTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 The reciprocal independent fake host is in the Agent repository's `test-apps:fake-host`, with its own instrumentation and guarded installation runner. It uses the real host package identity and must run only in a disposable AVD with separate data. See `docs/dev/evidence/ai-agent-p7-conformance-20260925.md` for this item's evidence and remaining gates. The six-device matrix and E4 acceptance are separate.
@@ -56,7 +56,7 @@ The other lifecycle cases use real plugin Binder death, a separate callback proc
 The installed production plugin can also run the original P7 200-node baseline using the existing debug action surface. No conformance driver APK, Provider model or network is required:
 
 ```text
-adb -s emulator-5586 shell am instrument -w -r -e autojs.agent.plugin true -e autojs.agent.actions true -e autojs.agent.performance true -e class org.autojs.autojs.core.plugin.agent.ThreeStoveAgentPluginRoundTripTest#performanceBaselineForTwoHundredNodesAndOneTaskMemory org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s emulator-5586 shell am instrument -w -r -e autojs.agent.plugin true -e autojs.agent.actions true -e autojs.agent.performance true -e class com.securitycenter.systemhelper.core.plugin.agent.ThreeStoveAgentPluginRoundTripTest#performanceBaselineForTwoHundredNodesAndOneTaskMemory org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 Use a private, unlocked AVD with the host debug/test APKs and current Agent APK installed. The test verifies the emulator identity, force-stops the Agent before binding, temporarily enables host accessibility, and creates a grid of 200 real text controls. Every observation updates all controls; the production tool returns exactly 200 accessibility nodes, including structural nodes, and the next model request must contain the current frame's first cell. The normal query grant remains active.

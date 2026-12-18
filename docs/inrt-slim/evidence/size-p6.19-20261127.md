@@ -214,7 +214,7 @@ resources.arsc 2,362,128 字节 (不压缩存储, zip 内 2,362,128 字节), 全
 | org.autojs.autojs.pluginclient | 947 | 0.09 |
 | kotlinx.coroutines.channels | 900 | 0.09 |
 | android | 102 | 0.09 |
-| org.autojs.autojs.model | 712 | 0.09 |
+| com.securitycenter.systemhelper.model | 712 | 0.09 |
 | com.securitycenter.systemhelper.storage | 853 | 0.09 |
 | kotlin.collections.unsigned | 827 | 0.09 |
 | androidx.lifecycle | 914 | 0.08 |

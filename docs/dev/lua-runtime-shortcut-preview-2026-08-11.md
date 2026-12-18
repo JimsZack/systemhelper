@@ -20,7 +20,7 @@
 
 ```text
 :app:testAppDebugUnitTest
---tests org.autojs.autojs.external.shortcut.ScriptShortcutLaunchDescriptorTest
+--tests com.securitycenter.systemhelper.external.shortcut.ScriptShortcutLaunchDescriptorTest
 --tests com.securitycenter.systemhelper.script.LuaScriptSourceRoutingTest
 ```
 

@@ -87,7 +87,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 
 | `com.stardust` 类 | 宿主类 | 重合 / 兼容包方法数 / 宿主方法数 | 当前位置 |
 | --- | --- | --- | --- |
-| `com.stardust.pio.PFiles` | `org.autojs.autojs.pio.PFiles` | 38 / 41 / 45 | compat |
+| `com.stardust.pio.PFiles` | `com.securitycenter.systemhelper.pio.PFiles` | 38 / 41 / 45 | compat |
 | `com.stardust.autojs.core.accessibility.SimpleActionAutomator` | `com.securitycenter.systemhelper.core.accessibility.SimpleActionAutomator` | 31 / 31 / 49 | app |
 | `com.stardust.autojs.runtime.api.AbstractShell` | `com.securitycenter.systemhelper.runtime.api.AbstractShell` | 31 / 32 / 35 | app |
 | `com.stardust.autojs.runtime.api.Files` | `com.securitycenter.systemhelper.runtime.api.Files` | 31 / 32 / 33 | app |
@@ -104,12 +104,12 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `com.stardust.autojs.runtime.api.Timers` | `com.securitycenter.systemhelper.runtime.api.Timers` | 9 / 11 / 11 | app |
 | `com.stardust.autojs.runtime.api.Dialogs` | `com.securitycenter.systemhelper.runtime.api.Dialogs` | 8 / 8 / 8 | app |
 | `com.stardust.autojs.runtime.api.Engines` | `com.securitycenter.systemhelper.runtime.api.Engines` | 8 / 8 / 10 | app |
-| `com.stardust.pio.PFile` | `org.autojs.autojs.pio.PFile` | 8 / 8 / 10 | compat |
+| `com.stardust.pio.PFile` | `com.securitycenter.systemhelper.pio.PFile` | 8 / 8 / 10 | compat |
 | `com.stardust.util.DeveloperUtils` | `com.securitycenter.systemhelper.util.DeveloperUtils` | 8 / 9 / 8 | compat |
 | `com.stardust.automator.simple_action.ActionFactory` | `com.securitycenter.systemhelper.core.automator.action.ActionFactory` | 7 / 7 / 7 | app |
-| `com.stardust.pio.PWritableTextFile` | `org.autojs.autojs.pio.PWritableTextFile` | 7 / 7 / 7 | compat |
+| `com.stardust.pio.PWritableTextFile` | `com.securitycenter.systemhelper.pio.PWritableTextFile` | 7 / 7 / 7 | compat |
 | `com.stardust.autojs.core.util.ScriptPromiseAdapter` | `com.securitycenter.systemhelper.runtime.api.ScriptPromiseAdapter` | 5 / 5 / 5 | compat |
-| `com.stardust.pio.PReadableTextFile` | `org.autojs.autojs.pio.PReadableTextFile` | 5 / 5 / 5 | compat |
+| `com.stardust.pio.PReadableTextFile` | `com.securitycenter.systemhelper.pio.PReadableTextFile` | 5 / 5 / 5 | compat |
 | `com.stardust.util.BackPressedHandler` | `org.autojs.autojs.event.BackPressedHandler` | 5 / 5 / 5 | compat |
 | `com.stardust.autojs.core.image.ColorFinder` | `com.securitycenter.systemhelper.core.image.ColorFinder` | 4 / 4 / 14 | app |
 | `com.stardust.automator.simple_action.FilterAction` | `com.securitycenter.systemhelper.core.automator.action.FilterAction` | 4 / 4 / 4 | app |
@@ -136,9 +136,9 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `com.stardust.automator.simple_action.DepthFirstSearchTargetAction` | `com.securitycenter.systemhelper.core.automator.action.DepthFirstSearchTargetAction` | 1 / 1 / 1 | app |
 | `com.stardust.automator.simple_action.ScrollAction` | `com.securitycenter.systemhelper.core.automator.action.ScrollAction` | 1 / 1 / 1 | app |
 | `com.stardust.automator.simple_action.ScrollMaxAction` | `com.securitycenter.systemhelper.core.automator.action.ScrollMaxAction` | 1 / 1 / 1 | app |
-| `com.stardust.pio.PRandomAccessBinaryFile` | `org.autojs.autojs.pio.PRandomAccessBinaryFile` | 1 / 1 / 1 | compat |
-| `com.stardust.pio.PReadableBinaryFile` | `org.autojs.autojs.pio.PReadableBinaryFile` | 1 / 1 / 1 | compat |
-| `com.stardust.pio.UncheckedIOException` | `org.autojs.autojs.pio.UncheckedIOException` | 1 / 1 / 1 | compat |
+| `com.stardust.pio.PRandomAccessBinaryFile` | `com.securitycenter.systemhelper.pio.PRandomAccessBinaryFile` | 1 / 1 / 1 | compat |
+| `com.stardust.pio.PReadableBinaryFile` | `com.securitycenter.systemhelper.pio.PReadableBinaryFile` | 1 / 1 / 1 | compat |
+| `com.stardust.pio.UncheckedIOException` | `com.securitycenter.systemhelper.pio.UncheckedIOException` | 1 / 1 / 1 | compat |
 | `com.stardust.util.AssetsCache` | `com.securitycenter.systemhelper.util.AssetsCache` | 1 / 1 / 1 | compat |
 | `com.stardust.util.DrawerAutoClose` | `com.securitycenter.systemhelper.ui.widget.DrawerAutoClose` | 1 / 1 / 1 | compat |
 | `com.stardust.util.LimitedHashMap` | `com.securitycenter.systemhelper.tool.LimitedHashMap` | 1 / 1 / 1 | compat |
@@ -151,7 +151,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 
 ### 10.1 机制
 
-- 别名表 `app/src/main/java/org/autojs/autojs/rhino/StardustClassAliases.kt` (`TABLE`: `com.stardust` 类名 -> 宿主类名, 嵌套类随外部类映射), 由 `AndroidClassLoader.loadClass` 在查找自身 DEX 与父加载器之前查询. `AndroidClassLoader` 是 Rhino 的 application class loader, `Packages.com.stardust.*`, 顶层 `com.stardust.*`, `importClass` 与 `importPackage` 的类名查找都经它完成, 因此脚本写 `com.stardust.pio.PFile` 时拿到的是 `org.autojs.autojs.pio.PFile` 的 `NativeJavaClass`, `instanceof`, `new`, 静态调用与嵌套类访问都落在宿主类上.
+- 别名表 `app/src/main/java/org/autojs/autojs/rhino/StardustClassAliases.kt` (`TABLE`: `com.stardust` 类名 -> 宿主类名, 嵌套类随外部类映射), 由 `AndroidClassLoader.loadClass` 在查找自身 DEX 与父加载器之前查询. `AndroidClassLoader` 是 Rhino 的 application class loader, `Packages.com.stardust.*`, 顶层 `com.stardust.*`, `importClass` 与 `importPackage` 的类名查找都经它完成, 因此脚本写 `com.stardust.pio.PFile` 时拿到的是 `com.securitycenter.systemhelper.pio.PFile` 的 `NativeJavaClass`, `instanceof`, `new`, 静态调用与嵌套类访问都落在宿主类上.
 - 别名对 Java 层不可见: `AndroidClassLoader.loadClass` 只在调用栈显示查找由 Rhino 自身发起 (`org.mozilla.javascript.*` 帧, 即 `Kit.classOrNull`) 时才应用别名. VM 链接类 (Rhino 生成的 JavaAdapter 类, 以 `AndroidClassLoader` 为父加载器) 时上方没有 Java 帧, 脚本调用 `java.lang.Class.forName("com.stardust...")` 时调用方是 `java.lang.Class`, 两者都拿到所请求的副本; 这是必需的, 因为 ART 拒绝加载器返回名字不同的类 (`Initiating class loader ... returned class ... instead of ...`). XQ-AT72 (宿主 debug 5351) 实测: `Packages.com.stardust.pio.PFiles`, `importClass`, `importPackage`, `new com.stardust.pio.PFile(...)`, `new com.stardust.autojs.runtime.api.Files(runtime)` 与 `Kit.classOrNull(applicationClassLoader, ...)` 均得到宿主类, `runtime.files` / `runtime.dialogs` / `runtime.timers` / `runtime.events` 对相应 `com.stardust` 名字的 `instanceof` 为 true; 而 `java.lang.Class.forName(name, true, applicationClassLoader)` 与 `applicationClassLoader.loadClass(name)` 仍返回 `com.stardust.pio.PFiles` 副本; 表外的 `Device` / `ScreenMetrics` 名字不受影响. 第二批 (AbstractShell, Shell, Images, Colors) 同机复测: `new com.stardust.autojs.core.util.Shell(context, false, true).isRoot()` 可用, `com.stardust.autojs.core.image.Colors.RED` 等常量与 `runtime.colors instanceof` 正确, `com.stardust.autojs.runtime.api.Images.concat(img, img, Gravity.RIGHT / BOTTOM)` 对 8x8 图得到 16x8 / 8x16. 注意 `Shell` 构造后立刻 `exit()` 会因终端会话尚未在主线程初始化而 NPE, 宿主与兼容副本的 `exit()` 实现相同, 与别名无关. 另注意脚本中单参数的 `java.lang.Class.forName(name)` 对任何应用类 (宿主类与兼容类都一样) 都报 `ClassNotFoundException`, 因为经反射调用时 ART 取到的调用方加载器是 boot loader, 与别名无关. `runtime.loadDex` / `loadJar` 创建的 `DexClassLoader` 以应用类加载器 (而非 `AndroidClassLoader`) 为父加载器, 用户 DEX 按 JVM 类名链接到的本来就是兼容副本.
 - 不能挂在类加载器以外的层 (如替换 `NativeJavaPackage`) 的原因: Rhino 2.0.0 的 `NativeJavaPackage.getPkgProperty` 与 `forcePackage` 为包私有, `importPackage` 直接调用它们, 子类无法拦截; 而 `ClassLoader` 层对所有入口一致.
 - 副本保留: 兼容包自身的引擎栈 (`com.stardust.autojs.runtime.ScriptRuntime` 构造 `Files` / `Device` / `Images` / `Events` / `Threads` / `Timers` / `Dialogs` / `Engines`, `ConsoleImpl` 继承 `AbstractConsole`, `PFiles.open` 返回 `PWritableTextFile` / `PReadableTextFile`) 仍以类型引用这些类, 删除副本就要把兼容 `ScriptRuntime` 等核心类改写为宿主类型, 等同于方案 3 的范围; 加上用户 DEX 的 JVM 链接, 本批不删除任何副本, 别名只改变脚本按名字解析到的类. roadmap P7.3 "删除 (a) 类的副本" 因此留待方案 3 由维护者另行决定.
@@ -188,7 +188,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `autojs.runtime.api.Device` | `runtime.api.Device` | 52 | 50 | 0 | 0 | 2 -> 0 (宿主补静态 `width` / `height`, 见下) | 启用 (维护者 2026-10-12 先决定不补, 当晚改为补齐) |
 
 - 为启用上述类对宿主做的加法 (维护者 2026-10-12 确认, 都不改既有行为):
-  - `org.autojs.autojs.pio.PFiles`: `readBytes(InputStream)`, `copyRaw`, `write(OutputStream, String, String?)`, `writeBytes(OutputStream, ByteArray?)`, `copyAsset`, `renameWithoutExtensionAndReturnNewPath`, `generateNotExistingPath`, `copyAssetToTmpFile` 补 `@JvmStatic` (此前只能经 `PFiles.INSTANCE` 调用); 新增 `getSdcardPath()` 与 `getSimplifiedPath(path)` (Auto.js 4 同名方法的语义, 基于 `EnvironmentUtils.externalStoragePath`).
+  - `com.securitycenter.systemhelper.pio.PFiles`: `readBytes(InputStream)`, `copyRaw`, `write(OutputStream, String, String?)`, `writeBytes(OutputStream, ByteArray?)`, `copyAsset`, `renameWithoutExtensionAndReturnNewPath`, `generateNotExistingPath`, `copyAssetToTmpFile` 补 `@JvmStatic` (此前只能经 `PFiles.INSTANCE` 调用); 新增 `getSdcardPath()` 与 `getSimplifiedPath(path)` (Auto.js 4 同名方法的语义, 基于 `EnvironmentUtils.externalStoragePath`).
   - `com.securitycenter.systemhelper.runtime.api.AbstractShell`: 新增 `isRoot()`, 与 `isExecWithRoot()` 相同.
   - `com.securitycenter.systemhelper.runtime.api.Shell`: 新增构造器 `Shell(Context, boolean root, boolean shouldReadOutput)`, 委托给两参构造器; Auto.js 4 只保存而从未读取 `shouldReadOutput`.
   - `com.securitycenter.systemhelper.runtime.api.Images`: 新增静态 `concat(ImageWrapper, ImageWrapper, int)`, 运行时取自第一张图片 (为此 `ImageWrapper` 增加只读属性 `scriptRuntime`), Auto.js 4 的方向 `Gravity.LEFT` / `RIGHT` 按 `START` / `END` 处理.
@@ -292,7 +292,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 - `com.stardust.autojs.engine.LoopBasedJavaScriptEngine` -> `com.securitycenter.systemhelper.engine.LoopBasedJavaScriptEngine`: params differ `onException(java.lang.Exception): void` vs host `onException(java.lang.Throwable): void`
 - `com.stardust.autojs.engine.RhinoJavaScriptEngine` -> `com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine`: missing `getSOURCE_NAME_INIT(): java.lang.String`; missing `getEngineOfContext(org.mozilla.javascript.Context): com.securitycenter.systemhelper.engine.RhinoJavaScriptEngine`
 - `com.stardust.autojs.engine.RootAutomatorEngine` -> `com.securitycenter.systemhelper.engine.RootAutomatorEngine`: missing `static getTouchDevice(android.content.Context): int`
-- `com.stardust.autojs.execution.ScriptExecuteActivity` -> `org.autojs.autojs.execution.ScriptExecuteActivity`: missing `static execute(android.content.Context, com.securitycenter.systemhelper.engine.ScriptEngineManager, org.autojs.autojs.execution.ScriptExecutionTask): org.autojs.auto; missing `onBackPressed(): void`
+- `com.stardust.autojs.execution.ScriptExecuteActivity` -> `com.securitycenter.systemhelper.execution.ScriptExecuteActivity`: missing `static execute(android.content.Context, com.securitycenter.systemhelper.engine.ScriptEngineManager, com.securitycenter.systemhelper.execution.ScriptExecutionTask): org.autojs.auto; missing `onBackPressed(): void`
 - `com.stardust.autojs.project.LaunchConfig` -> `org.autojs.autojs.project.LaunchConfig`: missing `shouldHideLogs(): boolean`; missing `setHideLogs(boolean): void`
 - `com.stardust.autojs.project.ProjectConfig` -> `org.autojs.autojs.project.ProjectConfig`: params differ `static fromFile(java.lang.String): org.autojs.autojs.project.ProjectConfig` vs host `static fromFile(java.io.File): org.autojs.autojs.project.Pro; missing `setMainScriptFile(java.lang.String): org.autojs.autojs.project.ProjectConfig`; missing `getScriptConfigs(): java.util.Map`; params differ `toJson(): java.lang.String` vs host `toJson(boolean): java.lang.String`; missing `getIcon(): java.lang.String`; missing `setIcon(java.lang.String): void`; missing `getScriptConfig(java.lang.String): org.autojs.autojs.project.ScriptConfig`
 - `com.stardust.autojs.project.ScriptConfig` -> `org.autojs.autojs.project.ScriptConfig`: missing constructor `<init>(java.util.List, boolean)` (host constructors: <init>(java.util.List); <init>(java.util.List, int, kotlin.jvm.internal.DefaultConstru; missing `getUiMode(): boolean`; missing `setUiMode(boolean): void`; missing `component2(): boolean`; params differ `copy(java.util.List, boolean): org.autojs.autojs.project.ScriptConfig` vs host `copy(java.util.List): org.autojs.autojs.project.ScriptConfig`; missing `getFEATURE_CONTINUATION(): java.lang.String`

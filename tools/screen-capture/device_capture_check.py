@@ -35,7 +35,7 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-capture-check"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 SAMPLE_RE = re.compile(r"^(\S+) frame=(\d+)x(\d+) display=(\d+)x(\d+)(?: before=(\d+)x(\d+))? ms=(\d+) letterbox=(\w+)$")
 
 

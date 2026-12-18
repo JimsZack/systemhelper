@@ -4,7 +4,7 @@ import hashlib
 
 
 ACTIVITIES = {
-    "script": "org.autojs.autojs.execution.ScriptExecuteActivity",
+    "script": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
     "main": "com.securitycenter.systemhelper.ui.main.MainActivity",
     "edit-native": "com.securitycenter.systemhelper.ui.edit.EditActivity",
     "edit-ace": "com.securitycenter.systemhelper.ui.edit.EditActivity",

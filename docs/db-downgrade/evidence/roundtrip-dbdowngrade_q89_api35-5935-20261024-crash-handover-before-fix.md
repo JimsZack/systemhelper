@@ -6,7 +6,7 @@
 
 ## 11:18:06 foreground org.autojs.autojs6 FAIL
 
-- 桌面入口启动 (org.autojs.autojs6/org.autojs.autojs.launcher.AdaptiveIconAlias), 首个 Activity 恢复后 3 s 主线程抛出 (注入), 观察 45 s
+- 桌面入口启动 (org.autojs.autojs6/com.securitycenter.systemhelper.launcher.AdaptiveIconAlias), 首个 Activity 恢复后 3 s 主线程抛出 (注入), 观察 45 s
 
 | 项 | 结果 | 数值 |
 | --- | --- | --- |

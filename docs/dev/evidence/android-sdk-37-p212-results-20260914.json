@@ -24,7 +24,7 @@
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -45,7 +45,7 @@
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -66,7 +66,7 @@
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=810)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=814)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -87,7 +87,7 @@
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -108,7 +108,7 @@
         "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\" (Raw: \"com.securitycenter.systemhelper.core.plugin.center.PluginVariantPriorityActivity\")",
         "          E: activity (line=804)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+        "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
         "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
         "          E: activity (line=808)",
         "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -1620,7 +1620,7 @@
       "stages": {
         "portrait": {
           "time": 1789343740061,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "180261961",
           "taskId": 824,
           "configuration": {
@@ -1659,7 +1659,7 @@
         },
         "requested-landscape": {
           "time": 1789343742469,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "180261961",
           "taskId": 824,
           "configuration": {
@@ -1698,7 +1698,7 @@
         },
         "landscape": {
           "time": 1789343745218,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "180261961",
           "taskId": 824,
           "configuration": {
@@ -1737,7 +1737,7 @@
         },
         "keyboard-hidden": {
           "time": 1789343746811,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "180261961",
           "taskId": 824,
           "configuration": {
@@ -1881,7 +1881,7 @@
           {
             "time": 1789343737228,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 1,
@@ -1901,7 +1901,7 @@
           {
             "time": 1789343737498,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 1,
@@ -1919,7 +1919,7 @@
           {
             "time": 1789343743488,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 2,
@@ -1947,7 +1947,7 @@
           {
             "time": 1789343760243,
             "event": "pause",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 2,
@@ -1965,7 +1965,7 @@
           {
             "time": 1789343761022,
             "event": "stop",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 2,
@@ -1983,7 +1983,7 @@
           {
             "time": 1789343761054,
             "event": "save",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 2,
@@ -2001,7 +2001,7 @@
           {
             "time": 1789343761336,
             "event": "destroy",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "180261961",
             "configuration": {
               "orientation": 2,
@@ -2021,7 +2021,7 @@
           {
             "time": 1789343769679,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "64458814",
             "configuration": {
               "orientation": 1,
@@ -2041,7 +2041,7 @@
           {
             "time": 1789343773805,
             "event": "destroy",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "64458814",
             "configuration": {
               "orientation": 1,
@@ -2370,7 +2370,7 @@
       "stages": {
         "portrait": {
           "time": 1789343333223,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "37350263",
           "taskId": 816,
           "configuration": {
@@ -2409,7 +2409,7 @@
         },
         "requested-landscape": {
           "time": 1789343335727,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "37350263",
           "taskId": 816,
           "configuration": {
@@ -2448,7 +2448,7 @@
         },
         "landscape": {
           "time": 1789343338842,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "37350263",
           "taskId": 816,
           "configuration": {
@@ -2487,7 +2487,7 @@
         },
         "keyboard-hidden": {
           "time": 1789343339948,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "37350263",
           "taskId": 816,
           "configuration": {
@@ -2607,7 +2607,7 @@
           {
             "time": 1789343329123,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "37350263",
             "configuration": {
               "orientation": 1,
@@ -2627,7 +2627,7 @@
           {
             "time": 1789343329428,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "37350263",
             "configuration": {
               "orientation": 1,
@@ -2645,7 +2645,7 @@
           {
             "time": 1789343334212,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "37350263",
             "configuration": {
               "orientation": 2,
@@ -2673,7 +2673,7 @@
           {
             "time": 1789343336400,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "37350263",
             "configuration": {
               "orientation": 1,
@@ -2701,7 +2701,7 @@
           {
             "time": 1789343337342,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "37350263",
             "configuration": {
               "orientation": 2,
@@ -2729,7 +2729,7 @@
         ],
         "current": {
           "time": 1789343340494,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "37350263",
           "taskId": 816,
           "configuration": {
@@ -2973,7 +2973,7 @@
       "stages": {
         "portrait": {
           "time": 1789343427592,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "215974785",
           "taskId": 820,
           "configuration": {
@@ -3012,7 +3012,7 @@
         },
         "requested-landscape": {
           "time": 1789343430034,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "215974785",
           "taskId": 820,
           "configuration": {
@@ -3051,7 +3051,7 @@
         },
         "landscape": {
           "time": 1789343432484,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "215974785",
           "taskId": 820,
           "configuration": {
@@ -3090,7 +3090,7 @@
         },
         "keyboard-hidden": {
           "time": 1789343433806,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "215974785",
           "taskId": 820,
           "configuration": {
@@ -3234,7 +3234,7 @@
           {
             "time": 1789343424417,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 1,
@@ -3254,7 +3254,7 @@
           {
             "time": 1789343424788,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 1,
@@ -3272,7 +3272,7 @@
           {
             "time": 1789343431007,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 2,
@@ -3300,7 +3300,7 @@
           {
             "time": 1789343434252,
             "event": "pause",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 2,
@@ -3318,7 +3318,7 @@
           {
             "time": 1789343435548,
             "event": "stop",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 2,
@@ -3336,7 +3336,7 @@
           {
             "time": 1789343435571,
             "event": "save",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 2,
@@ -3354,7 +3354,7 @@
           {
             "time": 1789343435583,
             "event": "destroy",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "215974785",
             "configuration": {
               "orientation": 2,
@@ -3374,7 +3374,7 @@
           {
             "time": 1789343435622,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "167756058",
             "configuration": {
               "orientation": 1,
@@ -3394,7 +3394,7 @@
           {
             "time": 1789343435726,
             "event": "destroy",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "167756058",
             "configuration": {
               "orientation": 1,
@@ -12159,7 +12159,7 @@
       "stages": {
         "portrait": {
           "time": 1789344484375,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "76985657",
           "taskId": 835,
           "configuration": {
@@ -12195,11 +12195,11 @@
             },
             "text": "// sdk37-unsaved-83ab58aa167d41c5a514a872b40fb744"
           },
-          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789344486921,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "76985657",
           "taskId": 835,
           "configuration": {
@@ -12235,11 +12235,11 @@
             },
             "text": "// sdk37-unsaved-83ab58aa167d41c5a514a872b40fb744"
           },
-          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789344490355,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "76985657",
           "taskId": 835,
           "configuration": {
@@ -12275,11 +12275,11 @@
             },
             "text": "// sdk37-unsaved-83ab58aa167d41c5a514a872b40fb744"
           },
-          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789344491422,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "76985657",
           "taskId": 835,
           "configuration": {
@@ -12315,7 +12315,7 @@
             },
             "text": "// sdk37-unsaved-83ab58aa167d41c5a514a872b40fb744"
           },
-          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{7bdbfd5 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -12400,7 +12400,7 @@
           {
             "time": 1789344481928,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "76985657",
             "configuration": {
               "orientation": 1,
@@ -12420,7 +12420,7 @@
           {
             "time": 1789344482096,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "76985657",
             "configuration": {
               "orientation": 1,
@@ -12438,7 +12438,7 @@
           {
             "time": 1789344485030,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "76985657",
             "configuration": {
               "orientation": 2,
@@ -12466,7 +12466,7 @@
           {
             "time": 1789344487596,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "76985657",
             "configuration": {
               "orientation": 1,
@@ -12494,7 +12494,7 @@
           {
             "time": 1789344488339,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "76985657",
             "configuration": {
               "orientation": 2,
@@ -12522,7 +12522,7 @@
         ],
         "current": {
           "time": 1789344491962,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "76985657",
           "taskId": 835,
           "configuration": {
@@ -12641,7 +12641,7 @@
       "stages": {
         "portrait": {
           "time": 1789344435731,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -12677,11 +12677,11 @@
             },
             "text": "// sdk37-unsaved-10a0983397e34511bf98243ff1098722"
           },
-          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789344437878,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -12717,11 +12717,11 @@
             },
             "text": "// sdk37-unsaved-10a0983397e34511bf98243ff1098722"
           },
-          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789344440298,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -12757,11 +12757,11 @@
             },
             "text": "// sdk37-unsaved-10a0983397e34511bf98243ff1098722"
           },
-          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789344441371,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -12797,11 +12797,11 @@
             },
             "text": "// sdk37-unsaved-10a0983397e34511bf98243ff1098722"
           },
-          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "split": {
           "time": 1789344444880,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -12837,11 +12837,11 @@
             },
             "text": "// sdk37-unsaved-10a0983397e34511bf98243ff1098722"
           },
-          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "restored": {
           "time": 1789344446272,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -12877,7 +12877,7 @@
             },
             "text": "// sdk37-unsaved-10a0983397e34511bf98243ff1098722"
           },
-          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{a77fdee u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -12986,7 +12986,7 @@
           {
             "time": 1789344433029,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 1,
@@ -13006,7 +13006,7 @@
           {
             "time": 1789344433205,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 1,
@@ -13024,7 +13024,7 @@
           {
             "time": 1789344438801,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 2,
@@ -13052,7 +13052,7 @@
           {
             "time": 1789344441844,
             "event": "pause",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 2,
@@ -13070,7 +13070,7 @@
           {
             "time": 1789344442461,
             "event": "stop",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 2,
@@ -13088,7 +13088,7 @@
           {
             "time": 1789344442469,
             "event": "save",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 2,
@@ -13106,7 +13106,7 @@
           {
             "time": 1789344442922,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 1,
@@ -13134,7 +13134,7 @@
           {
             "time": 1789344442955,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 1,
@@ -13152,7 +13152,7 @@
           {
             "time": 1789344445305,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "14588848",
             "configuration": {
               "orientation": 2,
@@ -13180,7 +13180,7 @@
         ],
         "current": {
           "time": 1789344446807,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "14588848",
           "taskId": 833,
           "configuration": {
@@ -13310,7 +13310,7 @@
       "stages": {
         "portrait": {
           "time": 1789344958770,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "57443696",
           "taskId": 869,
           "configuration": {
@@ -13346,11 +13346,11 @@
             },
             "text": "// sdk37-unsaved-c99468794051430f824d78a1477503b2"
           },
-          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789344961140,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "57443696",
           "taskId": 869,
           "configuration": {
@@ -13386,11 +13386,11 @@
             },
             "text": "// sdk37-unsaved-c99468794051430f824d78a1477503b2"
           },
-          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789344964543,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "57443696",
           "taskId": 869,
           "configuration": {
@@ -13426,11 +13426,11 @@
             },
             "text": "// sdk37-unsaved-c99468794051430f824d78a1477503b2"
           },
-          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789344966679,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "57443696",
           "taskId": 869,
           "configuration": {
@@ -13466,7 +13466,7 @@
             },
             "text": "// sdk37-unsaved-c99468794051430f824d78a1477503b2"
           },
-          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d167f5f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -13551,7 +13551,7 @@
           {
             "time": 1789344956389,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "57443696",
             "configuration": {
               "orientation": 1,
@@ -13571,7 +13571,7 @@
           {
             "time": 1789344956560,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "57443696",
             "configuration": {
               "orientation": 1,
@@ -13589,7 +13589,7 @@
           {
             "time": 1789344959540,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "57443696",
             "configuration": {
               "orientation": 2,
@@ -13617,7 +13617,7 @@
           {
             "time": 1789344961806,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "57443696",
             "configuration": {
               "orientation": 1,
@@ -13645,7 +13645,7 @@
           {
             "time": 1789344962593,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "57443696",
             "configuration": {
               "orientation": 2,
@@ -13673,7 +13673,7 @@
         ],
         "current": {
           "time": 1789344967221,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "57443696",
           "taskId": 869,
           "configuration": {
@@ -13792,7 +13792,7 @@
       "stages": {
         "portrait": {
           "time": 1789344981257,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -13828,11 +13828,11 @@
             },
             "text": "// sdk37-unsaved-06469d1d2b274d4eb9a2042f8fee0ae1"
           },
-          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789344983402,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -13868,11 +13868,11 @@
             },
             "text": "// sdk37-unsaved-06469d1d2b274d4eb9a2042f8fee0ae1"
           },
-          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789344986416,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -13908,11 +13908,11 @@
             },
             "text": "// sdk37-unsaved-06469d1d2b274d4eb9a2042f8fee0ae1"
           },
-          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789344988543,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -13948,11 +13948,11 @@
             },
             "text": "// sdk37-unsaved-06469d1d2b274d4eb9a2042f8fee0ae1"
           },
-          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "split": {
           "time": 1789344992191,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -13988,11 +13988,11 @@
             },
             "text": "// sdk37-unsaved-06469d1d2b274d4eb9a2042f8fee0ae1"
           },
-          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "restored": {
           "time": 1789344994874,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -14028,7 +14028,7 @@
             },
             "text": "// sdk37-unsaved-06469d1d2b274d4eb9a2042f8fee0ae1"
           },
-          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{126280f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -14137,7 +14137,7 @@
           {
             "time": 1789344978776,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 1,
@@ -14157,7 +14157,7 @@
           {
             "time": 1789344978940,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 1,
@@ -14175,7 +14175,7 @@
           {
             "time": 1789344984568,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 2,
@@ -14203,7 +14203,7 @@
           {
             "time": 1789344988959,
             "event": "pause",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 2,
@@ -14221,7 +14221,7 @@
           {
             "time": 1789344990111,
             "event": "stop",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 2,
@@ -14239,7 +14239,7 @@
           {
             "time": 1789344990151,
             "event": "save",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 2,
@@ -14257,7 +14257,7 @@
           {
             "time": 1789344990293,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 1,
@@ -14285,7 +14285,7 @@
           {
             "time": 1789344990326,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 1,
@@ -14303,7 +14303,7 @@
           {
             "time": 1789344992787,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "143792887",
             "configuration": {
               "orientation": 2,
@@ -14331,7 +14331,7 @@
         ],
         "current": {
           "time": 1789344995414,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "143792887",
           "taskId": 871,
           "configuration": {
@@ -16676,7 +16676,7 @@
       "stages": {
         "portrait": {
           "time": 1789345316373,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "259788479",
           "taskId": 895,
           "configuration": {
@@ -16712,11 +16712,11 @@
             },
             "text": "// sdk37-unsaved-9d0a0735c03c46d3a4236b2dcfd47c8a"
           },
-          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789345318715,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "259788479",
           "taskId": 895,
           "configuration": {
@@ -16752,11 +16752,11 @@
             },
             "text": "// sdk37-unsaved-9d0a0735c03c46d3a4236b2dcfd47c8a"
           },
-          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789345322130,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "259788479",
           "taskId": 895,
           "configuration": {
@@ -16792,11 +16792,11 @@
             },
             "text": "// sdk37-unsaved-9d0a0735c03c46d3a4236b2dcfd47c8a"
           },
-          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789345324333,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "259788479",
           "taskId": 895,
           "configuration": {
@@ -16832,7 +16832,7 @@
             },
             "text": "// sdk37-unsaved-9d0a0735c03c46d3a4236b2dcfd47c8a"
           },
-          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{91e004 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -16917,7 +16917,7 @@
           {
             "time": 1789345313689,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "259788479",
             "configuration": {
               "orientation": 1,
@@ -16937,7 +16937,7 @@
           {
             "time": 1789345313874,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "259788479",
             "configuration": {
               "orientation": 1,
@@ -16955,7 +16955,7 @@
           {
             "time": 1789345317107,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "259788479",
             "configuration": {
               "orientation": 2,
@@ -16983,7 +16983,7 @@
           {
             "time": 1789345319399,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "259788479",
             "configuration": {
               "orientation": 1,
@@ -17011,7 +17011,7 @@
           {
             "time": 1789345320215,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "259788479",
             "configuration": {
               "orientation": 2,
@@ -17039,7 +17039,7 @@
         ],
         "current": {
           "time": 1789345324883,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "259788479",
           "taskId": 895,
           "configuration": {
@@ -17158,7 +17158,7 @@
       "stages": {
         "portrait": {
           "time": 1789345341121,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {
@@ -17194,11 +17194,11 @@
             },
             "text": "// sdk37-unsaved-09250313f21d4a37bc8644cf33e63180"
           },
-          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789345343262,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {
@@ -17234,11 +17234,11 @@
             },
             "text": "// sdk37-unsaved-09250313f21d4a37bc8644cf33e63180"
           },
-          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789345345984,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {
@@ -17274,11 +17274,11 @@
             },
             "text": "// sdk37-unsaved-09250313f21d4a37bc8644cf33e63180"
           },
-          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789345348364,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {
@@ -17314,11 +17314,11 @@
             },
             "text": "// sdk37-unsaved-09250313f21d4a37bc8644cf33e63180"
           },
-          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "split": {
           "time": 1789345351662,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {
@@ -17354,11 +17354,11 @@
             },
             "text": "// sdk37-unsaved-09250313f21d4a37bc8644cf33e63180"
           },
-          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "restored": {
           "time": 1789345353904,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {
@@ -17394,7 +17394,7 @@
             },
             "text": "// sdk37-unsaved-09250313f21d4a37bc8644cf33e63180"
           },
-          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{82acf71 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -17503,7 +17503,7 @@
           {
             "time": 1789345338468,
             "event": "create",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 1,
@@ -17523,7 +17523,7 @@
           {
             "time": 1789345338659,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 1,
@@ -17541,7 +17541,7 @@
           {
             "time": 1789345344169,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 2,
@@ -17569,7 +17569,7 @@
           {
             "time": 1789345348656,
             "event": "pause",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 2,
@@ -17587,7 +17587,7 @@
           {
             "time": 1789345349456,
             "event": "stop",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 2,
@@ -17605,7 +17605,7 @@
           {
             "time": 1789345349467,
             "event": "save",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 2,
@@ -17623,7 +17623,7 @@
           {
             "time": 1789345349819,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 1,
@@ -17651,7 +17651,7 @@
           {
             "time": 1789345349854,
             "event": "resume",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 1,
@@ -17669,7 +17669,7 @@
           {
             "time": 1789345352278,
             "event": "configuration",
-            "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+            "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
             "instance": "208453647",
             "configuration": {
               "orientation": 2,
@@ -17697,7 +17697,7 @@
         ],
         "current": {
           "time": 1789345354443,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "208453647",
           "taskId": 897,
           "configuration": {

@@ -30,7 +30,7 @@ import time
 
 HOST = "com.securitycenter.systemhelper"
 STORE = "shared_prefs/plugin_center_enable_state.xml"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-q8-fresh-install"
 TMP_STORE = "/data/local/tmp/aj6-q8-enable-store.xml"
 OPEN_SCRIPT = """

@@ -34,7 +34,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[2]
 PROBE = Path(__file__).resolve().parent / "sqlite_ondowngrade_probe.js"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 TMP = "/data/local/tmp/aj6-db-downgrade-p3.js"
 APP_DIR = "files/aj6-db-downgrade-p3"
 

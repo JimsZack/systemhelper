@@ -720,7 +720,7 @@
               "ok": true,
               "value": {
                 "posted": true,
-                "channel": "org.autojs.autojs.external.foreground.AppForegroundService.foreground",
+                "channel": "com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground",
                 "flags": 131138
               }
             },
@@ -894,7 +894,7 @@
               "ok": true,
               "value": {
                 "posted": true,
-                "channel": "org.autojs.autojs.external.foreground.AppForegroundService.foreground",
+                "channel": "com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground",
                 "flags": 131138
               }
             },
@@ -1071,7 +1071,7 @@
               "ok": true,
               "value": {
                 "posted": true,
-                "channel": "org.autojs.autojs.external.foreground.AppForegroundService.foreground",
+                "channel": "com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground",
                 "flags": 131138
               }
             },
@@ -1246,7 +1246,7 @@
               "ok": true,
               "value": {
                 "posted": true,
-                "channel": "org.autojs.autojs.external.foreground.AppForegroundService.foreground",
+                "channel": "com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground",
                 "flags": 131138
               }
             },
@@ -1444,7 +1444,7 @@
             "ok": true,
             "value": {
               "posted": true,
-              "channel": "org.autojs.autojs.external.foreground.AppForegroundService.foreground",
+              "channel": "com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground",
               "flags": 131138
             }
           },
@@ -1500,7 +1500,7 @@
           {
             "name": "widgetMappings",
             "ok": false,
-            "error": "JavaException: java.lang.ClassNotFoundException: org.autojs.autojs.external.widget.ScriptWidgets\n\tat Tmp.js:59\n\tat Tmp.js:12 (probe)\n\tat Tmp.js:48\n"
+            "error": "JavaException: java.lang.ClassNotFoundException: com.securitycenter.systemhelper.external.widget.ScriptWidgets\n\tat Tmp.js:59\n\tat Tmp.js:12 (probe)\n\tat Tmp.js:48\n"
           },
           {
             "name": "widgetFirstClick",
@@ -1704,7 +1704,7 @@
             "ok": true,
             "value": {
               "posted": true,
-              "channel": "org.autojs.autojs.external.foreground.AppForegroundService.foreground",
+              "channel": "com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground",
               "flags": 131138
             }
           },
@@ -2040,13 +2040,13 @@
       {
         "header": "2026-09-13 20:45:53 data_app_anr (compressed text, 13123 bytes)\nSystemUptimeMs: 5683784\nProcess: org.autojs.autojs6\nPID: 27126\nUID: 10340\nFrozen: false\nTimestamp: 2026-09-13 20:45:45.521+0800\nFlags: 0x38f83e46\nPackage: org.autojs.autojs6 v5280 (6.8.0)\nForeground: No\nProcess-Runtime: 24396\nErrorId: 330a4ba0-bb52-47ec-b3ad-e9f8158f58d3\nBuild: google/sdk_gphone16k_x86_64/emu64xa16k:17/CE2A.260420.019/15611780:userdebug/dev-keys\nPageSize: 16384\nDefaultScreen-State: ON\nKeyguard-Locked: false\nLoading-Progress: 1.0\nDropped-Count: 0",
         "frames": [
-          "  at org.autojs.autojs.execution.ExecutionConfig.<clinit>(unavailable:0)",
-          "  at org.autojs.autojs.external.ScriptIntents.createIntentExecutionConfig(ScriptIntents.kt:283)",
-          "  at org.autojs.autojs.external.ScriptIntents.prepareLaunch(ScriptIntents.kt:110)",
-          "  at org.autojs.autojs.external.ScriptIntents.prepareLaunch$default(ScriptIntents.kt:56)",
-          "  at org.autojs.autojs.external.ScriptIntents.prepareLaunch(unavailable:7)",
-          "  at org.autojs.autojs.external.open.RunIntentActivity.handleIntent(RunIntentActivity.java:53)",
-          "  at org.autojs.autojs.external.open.RunIntentActivity.onCreate(RunIntentActivity.java:39)",
+          "  at com.securitycenter.systemhelper.execution.ExecutionConfig.<clinit>(unavailable:0)",
+          "  at com.securitycenter.systemhelper.external.ScriptIntents.createIntentExecutionConfig(ScriptIntents.kt:283)",
+          "  at com.securitycenter.systemhelper.external.ScriptIntents.prepareLaunch(ScriptIntents.kt:110)",
+          "  at com.securitycenter.systemhelper.external.ScriptIntents.prepareLaunch$default(ScriptIntents.kt:56)",
+          "  at com.securitycenter.systemhelper.external.ScriptIntents.prepareLaunch(unavailable:7)",
+          "  at com.securitycenter.systemhelper.external.open.RunIntentActivity.handleIntent(RunIntentActivity.java:53)",
+          "  at com.securitycenter.systemhelper.external.open.RunIntentActivity.onCreate(RunIntentActivity.java:39)",
           "  at android.app.Activity.performCreate(Activity.java:9340)",
           "  at android.app.Activity.performCreate(Activity.java:9318)",
           "  at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1543)",
@@ -2084,8 +2084,8 @@
       {
         "header": "2026-09-13 20:48:32 data_app_anr (compressed text, 12307 bytes)\nSystemUptimeMs: 5843110\nProcess: org.autojs.autojs6\nPID: 27898\nUID: 10340\nFrozen: false\nTimestamp: 2026-09-13 20:48:25.415+0800\nFlags: 0x38f83e46\nPackage: org.autojs.autojs6 v5280 (6.8.0)\nForeground: Yes\nProcess-Runtime: 24412\nErrorId: f230700a-9d3b-4de8-aa1f-559bc9c95370\nBuild: google/sdk_gphone16k_x86_64/emu64xa16k:17/CE2A.260420.019/15611780:userdebug/dev-keys\nPageSize: 16384\nDefaultScreen-State: ON\nKeyguard-Locked: false\nLoading-Progress: 1.0\nDropped-Count: 0",
         "frames": [
-          "  at org.autojs.autojs.external.open.RunIntentActivity.handleIntent(RunIntentActivity.java:64)",
-          "  at org.autojs.autojs.external.open.RunIntentActivity.onCreate(RunIntentActivity.java:39)",
+          "  at com.securitycenter.systemhelper.external.open.RunIntentActivity.handleIntent(RunIntentActivity.java:64)",
+          "  at com.securitycenter.systemhelper.external.open.RunIntentActivity.onCreate(RunIntentActivity.java:39)",
           "  at android.app.Activity.performCreate(Activity.java:9340)",
           "  at android.app.Activity.performCreate(Activity.java:9318)",
           "  at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1543)",

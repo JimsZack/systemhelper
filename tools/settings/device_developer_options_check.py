@@ -31,7 +31,7 @@ import uuid
 
 HERE = pathlib.Path(__file__).resolve().parent
 PACKAGE = "com.securitycenter.systemhelper"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-devopts-check"
 MARK = "AJ6DEVOPTS"
 SCREENSHOT_STEPS = ("settings", "developer", "dialog", "plugin-settings", "plugin-center")

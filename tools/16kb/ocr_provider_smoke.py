@@ -16,7 +16,7 @@ import time
 from pathlib import Path
 
 HOST = "com.securitycenter.systemhelper"
-RUNNER = f"{HOST}/org.autojs.autojs.external.open.RunIntentActivity"
+RUNNER = f"{HOST}/com.securitycenter.systemhelper.external.open.RunIntentActivity"
 FILES = f"/sdcard/Android/data/{HOST}/files"
 
 TEMPLATE = r'''"ui";

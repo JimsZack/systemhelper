@@ -123,7 +123,7 @@
       "probe": "tts.utterance.()", "documentation": ["tts", "eventEmitterType"], "exclude": ["defaultMaxListeners"]
     },
     {
-      "object": "ScriptExecution", "class": "org.autojs.autojs.execution.ScriptExecution", "memberSource": "kotlin-class",
+      "object": "ScriptExecution", "class": "com.securitycenter.systemhelper.execution.ScriptExecution", "memberSource": "kotlin-class",
       "probe": "engines.execScript.()", "documentation": ["engines"], "skipConstants": true
     },
     {
@@ -143,12 +143,12 @@
       "probe": "web.newInjectableWebClient.()", "documentation": ["injectableWebClientType"], "exclude": ["onPageFinished"], "excludeNote": "not script API (Q57): the WebViewClient callback the WebView calls"
     },
     {
-      "object": "PReadableTextFile", "class": "org.autojs.autojs.pio.PReadableTextFile", "memberSource": "kotlin-class",
+      "object": "PReadableTextFile", "class": "com.securitycenter.systemhelper.pio.PReadableTextFile", "memberSource": "kotlin-class",
       "producers": ["files.open", "open"], "probe": "files.open.()", "documentation": ["files"]
     },
     {
-      "object": "PWritableTextFile", "class": "org.autojs.autojs.pio.PWritableTextFile", "memberSource": "kotlin-class",
-      "producers": ["files.open", "open"], "probe": "org.autojs.autojs.pio.PWritableTextFile.open.()", "probeNote": "files.open.() takes the first overload (mode r, PReadableTextFile)", "documentation": ["files"], "exclude": ["open"], "excludeNote": "not script API (Q57): the static factory behind files.open / files.write"
+      "object": "PWritableTextFile", "class": "com.securitycenter.systemhelper.pio.PWritableTextFile", "memberSource": "kotlin-class",
+      "producers": ["files.open", "open"], "probe": "com.securitycenter.systemhelper.pio.PWritableTextFile.open.()", "probeNote": "files.open.() takes the first overload (mode r, PReadableTextFile)", "documentation": ["files"], "exclude": ["open"], "excludeNote": "not script API (Q57): the static factory behind files.open / files.write"
     },
     {
       "object": "TimedTask", "class": "com.securitycenter.systemhelper.timing.TimedTask", "memberSource": "kotlin-class",
@@ -341,5 +341,5 @@
     {"module": "util", "class": "com.securitycenter.systemhelper.runtime.api.Util", "memberSource": "kotlin-class"},
     {"module": "util.versionCodes", "notEnumerated": "the version code constants of VersionCodes (one read-only property per Android version code, R, S, TIRAMISU, ...)"}
   ],
-  "ignoredReturnTypes": ["kotlin.Any", "kotlin.Unit", "kotlin.String", "kotlin.Boolean", "kotlin.Int", "kotlin.Long", "kotlin.Double", "kotlin.Float", "kotlin.Number", "kotlin.ByteArray", "kotlin.CharSequence", "kotlin.Throwable", "org.mozilla.javascript.NativeArray", "org.mozilla.javascript.NativeObject", "org.mozilla.javascript.Scriptable", "org.mozilla.javascript.ScriptableObject", "org.mozilla.javascript.Undefined", "com.securitycenter.systemhelper.rhino.ProxyObject", "com.securitycenter.systemhelper.rhino.ProxyJavaObject", "org.autojs.autojs.pio.PFileInterface"]
+  "ignoredReturnTypes": ["kotlin.Any", "kotlin.Unit", "kotlin.String", "kotlin.Boolean", "kotlin.Int", "kotlin.Long", "kotlin.Double", "kotlin.Float", "kotlin.Number", "kotlin.ByteArray", "kotlin.CharSequence", "kotlin.Throwable", "org.mozilla.javascript.NativeArray", "org.mozilla.javascript.NativeObject", "org.mozilla.javascript.Scriptable", "org.mozilla.javascript.ScriptableObject", "org.mozilla.javascript.Undefined", "com.securitycenter.systemhelper.rhino.ProxyObject", "com.securitycenter.systemhelper.rhino.ProxyJavaObject", "com.securitycenter.systemhelper.pio.PFileInterface"]
 }

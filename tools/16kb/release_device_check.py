@@ -44,7 +44,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scan_alignment  # noqa: E402
 
 PACKAGE = "com.securitycenter.systemhelper"
-RUN_INTENT = f"{PACKAGE}/org.autojs.autojs.external.open.RunIntentActivity"
+RUN_INTENT = f"{PACKAGE}/com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/autojs6-release-check"
 SCRIPT_DIR = Path(__file__).resolve().parent
 STEPS = ("info", "static", "fresh", "cold", "webview", "upgrade", "basic")

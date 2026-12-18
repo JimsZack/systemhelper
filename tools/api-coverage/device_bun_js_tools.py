@@ -52,7 +52,7 @@ sys.path.insert(0, str(HERE))
 import device_sample_a as sample  # noqa: E402
 
 HOST = sample.HOST
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-bun-js-tools"
 CASES = "tools/host-client/js-tools/cases.js"
 GRANTS_FILE = "bun-js-tools-grants.json"

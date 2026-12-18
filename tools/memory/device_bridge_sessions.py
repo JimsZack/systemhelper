@@ -41,7 +41,7 @@ import device_diagnostics_page as page  # noqa: E402
 sys.path.remove(HERE)
 
 DEVICE_DIR = "/sdcard/Download/aj6-bridge-sessions"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
 PLUGIN_PREFIX = "io.github.supermonster003.autojs6.plugin."
 STEM = "aj6_bs_"

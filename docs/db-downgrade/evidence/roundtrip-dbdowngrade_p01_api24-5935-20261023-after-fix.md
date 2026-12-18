@@ -14,7 +14,7 @@
 
 ## 19:51:01 check org.autojs.autojs6 PASS
 
-- 启动方式: 桌面入口 (org.autojs.autojs6/org.autojs.autojs.launcher.AdaptiveIconAlias), 观察 30.0 s 后强停
+- 启动方式: 桌面入口 (org.autojs.autojs6/com.securitycenter.systemhelper.launcher.AdaptiveIconAlias), 观察 30.0 s 后强停
 
 | 项 | 结果 | 数值 |
 | --- | --- | --- |

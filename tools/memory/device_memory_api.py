@@ -27,7 +27,7 @@ import sys
 import time
 
 DEVICE_DIR = "/sdcard/Download/aj6-memory-api"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
 MARK = "AJ6MEMAPI"
 LEAK_PROPERTY = "aj6.memory.api.leak"

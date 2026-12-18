@@ -49,7 +49,7 @@ import sys
 import time
 
 DEVICE_DIR = "/sdcard/Download/aj6-alarms-check"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
 CHIME_PACKAGE = "io.github.supermonster003.autojs6.plugin.three.chime.alarm"
 MARK = "AJ6ALARMS"

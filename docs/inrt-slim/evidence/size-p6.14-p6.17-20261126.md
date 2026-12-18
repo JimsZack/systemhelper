@@ -193,7 +193,7 @@ resources.arsc 3,070,992 字节 (不压缩存储, zip 内 3,070,992 字节), 全
 | androidx.fragment.app | 1,438 | 0.14 |
 | kotlinx.coroutines.flow | 1,476 | 0.14 |
 | androidx.constraintlayout.motion | 1,030 | 0.14 |
-| org.autojs.autojs.model | 1,179 | 0.14 |
+| com.securitycenter.systemhelper.model | 1,179 | 0.14 |
 | androidx.constraintlayout.motion.widget | 910 | 0.13 |
 | org.autojs.plugin.r8compiler | 1,113 | 0.13 |
 | com.android.apksig.internal | 937 | 0.12 |

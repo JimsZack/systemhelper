@@ -23,11 +23,11 @@ threads.start(function () {
         return { path: String(path), names: files.listDir(directory.getAbsolutePath()), bytes: new File(path).length() };
     });
     probe("explorer", function () {
-        let p = Packages.org.autojs.autojs.model.explorer;
+        let p = Packages.com.securitycenter.systemhelper.model.explorer;
         let page = new p.ExplorerFileProvider().getExplorerPage(new p.ExplorerDirPage(directory.getAbsolutePath(), null)).blockingGet();
         let children = strings(page);
         requireProbe(children.length === 1, "Explorer did not list the fresh file");
-        requireProbe(Packages.org.autojs.autojs.model.script.PathChecker.check(path) === 0, "PathChecker rejected the file");
+        requireProbe(Packages.com.securitycenter.systemhelper.model.script.PathChecker.check(path) === 0, "PathChecker rejected the file");
         return { children: children.length, path: String(page.getPath()) };
     });
     probe("volumes", function () {

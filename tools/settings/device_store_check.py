@@ -43,7 +43,7 @@ import urllib.parse
 
 HERE = pathlib.Path(__file__).resolve().parent
 PACKAGE = "com.securitycenter.systemhelper"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 DEVICE_DIR = "/sdcard/Download/aj6-settings-check"
 MARK = "AJ6SET"
 RESULT_FILE = "aj6set-result.txt"

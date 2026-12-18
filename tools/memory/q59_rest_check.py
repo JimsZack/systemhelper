@@ -250,7 +250,7 @@ if (phase() === OPEN) fail("the 3-Stove Agent link is already attached");
 let Values = Packages.org.autojs.plugin.explorer.api.ExplorerActionValues;
 let EntryPoint = com.securitycenter.systemhelper.core.plugin.explorer.ExplorerActionEntryPoint;
 let surface = com.securitycenter.systemhelper.core.plugin.explorer.ExplorerSurface.MAIN_FILES;
-let item = new org.autojs.autojs.model.explorer.ExplorerFileItem(__ARCHIVE__, null);
+let item = new com.securitycenter.systemhelper.model.explorer.ExplorerFileItem(__ARCHIVE__, null);
 let entryPoint = null;
 let action = null;
 let entryPoints = [EntryPoint.DEFAULT_CLICK, EntryPoint.OVERFLOW_MENU];

@@ -98,7 +98,7 @@ function waitUntil(test, timeout) {
 // with error null after a success. zh-CN: 经引擎服务以执行监听器运行 [source], 最多等 15 秒: { error, detail }, 成功时 error 为 null.
 function launchSource(source) {
     var outcome = null;
-    var listener = new Packages.org.autojs.autojs.execution.ScriptExecutionListener({
+    var listener = new Packages.com.securitycenter.systemhelper.execution.ScriptExecutionListener({
         onStart: function (execution) {
         },
         onSuccess: function (execution, value) {
@@ -109,7 +109,7 @@ function launchSource(source) {
         },
     });
     Packages.com.securitycenter.systemhelper.engine.ScriptEngineService.getInstance()
-        .execute(source, listener, new Packages.org.autojs.autojs.execution.ExecutionConfig());
+        .execute(source, listener, new Packages.com.securitycenter.systemhelper.execution.ExecutionConfig());
     if (!waitUntil(function () {
         return outcome !== null;
     }, 15000)) {

@@ -80,7 +80,7 @@ function pluginsPhase() {
 function drawerState(id) {
     switch (id) {
         case 'post_notifications': return new permission.PostNotificationsPermission(app).has();
-        case 'notification_access': return new Packages.org.autojs.autojs.service.NotificationService(app).isRunning();
+        case 'notification_access': return new Packages.com.securitycenter.systemhelper.service.NotificationService(app).isRunning();
         case 'local_network': return new permission.LocalNetworkPermission(app).has();
         case 'all_files_access': return new permission.AllFilesAccessPermission(app).has();
         case 'usage_stats': return new permission.UsageStatsPermission(app).has();

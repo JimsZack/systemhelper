@@ -21,7 +21,7 @@ import time
 TAG = "AJ6ShellStream"
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-shell-stream"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 
 
 def adb(serial, *args, check=False):

@@ -972,7 +972,7 @@ current debug host and plugin APKs on an owned disposable AVD before running:
 ```powershell
 adb -s emulator-5564 push tools/sdk37/fixtures/fleet/node-host-cli.js /sdcard/sdk37-node-host-cli.js
 adb -s emulator-5564 shell am start -W `
-  -n com.securitycenter.systemhelper/org.autojs.autojs.external.open.RunIntentActivity `
+  -n com.securitycenter.systemhelper/com.securitycenter.systemhelper.external.open.RunIntentActivity `
   -d file:///sdcard/sdk37-node-host-cli.js
 adb -s emulator-5564 shell run-as com.securitycenter.systemhelper cat cache/sdk37-node-host-cli-result.json
 ```

@@ -209,7 +209,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | androidx.appcompat.widget | 2,472 | 0.21 |
 | androidx.recyclerview | 2,160 | 0.21 |
 | androidx.recyclerview.widget | 2,154 | 0.21 |
-| org.autojs.autojs.model | 1,808 | 0.21 |
+| com.securitycenter.systemhelper.model | 1,808 | 0.21 |
 | androidx.room | 2,193 | 0.21 |
 | com.android | 1,633 | 0.20 |
 | com.android.apksig | 1,632 | 0.20 |
@@ -269,7 +269,7 @@ resources.arsc 5,317,420 字节 (不压缩存储, zip 内 5,317,420 字节), 全
 | org.mozilla.javascript.interpreterv2 | 1,036 | 0.08 |
 | androidx.work.impl.model | 660 | 0.08 |
 | org.mozilla.javascript.tools | 721 | 0.08 |
-| org.autojs.autojs.external | 689 | 0.08 |
+| com.securitycenter.systemhelper.external | 689 | 0.08 |
 | java | 18 | 0.08 |
 | org.autojs.plugin.dexcompiler | 688 | 0.08 |
 | androidx.emoji2 | 1,000 | 0.07 |

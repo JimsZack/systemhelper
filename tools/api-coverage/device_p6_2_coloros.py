@@ -69,7 +69,7 @@ SHIZUKU = "moe.shizuku.privileged.api"
 A11Y = "com.securitycenter.systemhelper/com.securitycenter.systemhelper.core.accessibility.AccessibilityServiceUsher"
 LISTENER = "com.securitycenter.systemhelper/com.securitycenter.systemhelper.core.notification.NotificationListenerService"
 MUSIC_SERVICE = "com.securitycenter.systemhelper.core.media.ScriptMusicService"
-APP_SERVICE = "org.autojs.autojs.external.foreground.AppForegroundService"
+APP_SERVICE = "com.securitycenter.systemhelper.external.foreground.AppForegroundService"
 CAPTURE_SERVICE = "com.securitycenter.systemhelper.core.image.capture.ScreenCapturerForegroundService"
 WAKE_TEST = "com.securitycenter.systemhelper.core.plugin.PluginAutoWakeDeviceTest"
 FORMS = ["rhino", "node", "node-worker", "bun", "bun-worker"]
@@ -703,7 +703,7 @@ def phase_midrun(args):
 
 
 FGS_JS = """
-var service = new org.autojs.autojs.service.ForegroundService(context);
+var service = new com.securitycenter.systemhelper.service.ForegroundService(context);
 if (AJ6_ON) service.start(); else service.stop();
 sleep(1000);
 aj6Emit(AJ6_RUN, 0, {running: service.isRunning()});

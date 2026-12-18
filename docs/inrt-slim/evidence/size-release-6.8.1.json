@@ -911,12 +911,12 @@
       "referenced": 739,
       "bytes": 73420
      },
-     "org.autojs.autojs.model": {
+     "com.securitycenter.systemhelper.model": {
       "defined": 712,
       "referenced": 721,
       "bytes": 95935
      },
-     "org.autojs.autojs.model.explorer": {
+     "com.securitycenter.systemhelper.model.explorer": {
       "defined": 654,
       "referenced": 659,
       "bytes": 90272

@@ -14,7 +14,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider, com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker, com.securitycenter.systemhelper.engine.NodePluginJavaScriptEngine, org.autojs.autojs.external.open.RunIntentActivity, com.securitycenter.systemhelper.runtime.ScriptRuntime
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider, com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker, com.securitycenter.systemhelper.engine.NodePluginJavaScriptEngine, com.securitycenter.systemhelper.external.open.RunIntentActivity, com.securitycenter.systemhelper.runtime.ScriptRuntime
 max retained reported: 0
 watched node bridge objects: 12 (AndroidNodeBridgeCapabilityProvider, NodeJsHostCapabilityBroker)
 script output lines: 6 / 6 runs, errors 0
@@ -28,7 +28,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider, com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker, com.securitycenter.systemhelper.engine.NodePluginJavaScriptEngine, org.autojs.autojs.external.open.RunIntentActivity, com.securitycenter.systemhelper.runtime.ScriptRuntime
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.AndroidNodeBridgeCapabilityProvider, com.securitycenter.systemhelper.engine.NodeJsHostCapabilityBroker, com.securitycenter.systemhelper.engine.NodePluginJavaScriptEngine, com.securitycenter.systemhelper.external.open.RunIntentActivity, com.securitycenter.systemhelper.runtime.ScriptRuntime
 max retained reported: 0
 watched node bridge objects: 12 (AndroidNodeBridgeCapabilityProvider, NodeJsHostCapabilityBroker)
 script output lines: 6 / 6 runs, errors 0
@@ -42,7 +42,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 30 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BunHostCapabilityBroker, com.securitycenter.systemhelper.engine.BunPluginScriptEngine, com.securitycenter.systemhelper.engine.BunPluginScriptEngine$OutputCallback, org.autojs.autojs.external.open.RunIntentActivity
+watched 30 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BunHostCapabilityBroker, com.securitycenter.systemhelper.engine.BunPluginScriptEngine, com.securitycenter.systemhelper.engine.BunPluginScriptEngine$OutputCallback, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched bun bridge objects: 12 (BunHostCapabilityBroker, BunPluginScriptEngine$OutputCallback)
 script output lines: 6 / 6 runs, errors 0
@@ -56,7 +56,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 30 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BunHostCapabilityBroker, com.securitycenter.systemhelper.engine.BunPluginScriptEngine, com.securitycenter.systemhelper.engine.BunPluginScriptEngine$OutputCallback, org.autojs.autojs.external.open.RunIntentActivity
+watched 30 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BunHostCapabilityBroker, com.securitycenter.systemhelper.engine.BunPluginScriptEngine, com.securitycenter.systemhelper.engine.BunPluginScriptEngine$OutputCallback, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched bun bridge objects: 12 (BunHostCapabilityBroker, BunPluginScriptEngine$OutputCallback)
 script output lines: 0 / 6 runs, errors 6
@@ -73,7 +73,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 30 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BunHostCapabilityBroker, com.securitycenter.systemhelper.engine.BunPluginScriptEngine, com.securitycenter.systemhelper.engine.BunPluginScriptEngine$OutputCallback, org.autojs.autojs.external.open.RunIntentActivity
+watched 30 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BunHostCapabilityBroker, com.securitycenter.systemhelper.engine.BunPluginScriptEngine, com.securitycenter.systemhelper.engine.BunPluginScriptEngine$OutputCallback, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched bun bridge objects: 12 (BunHostCapabilityBroker, BunPluginScriptEngine$OutputCallback)
 script output lines: 6 / 6 runs, errors 0
@@ -87,7 +87,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 24 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine$OutputCallback, org.autojs.autojs.external.open.RunIntentActivity
+watched 24 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine$OutputCallback, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched quickjs bridge objects: 6 (QuickJsPluginScriptEngine$OutputCallback)
 script output lines: 6 / 6 runs, errors 0
@@ -101,7 +101,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 24 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine$OutputCallback, org.autojs.autojs.external.open.RunIntentActivity
+watched 24 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine, com.securitycenter.systemhelper.engine.QuickJsPluginScriptEngine$OutputCallback, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched quickjs bridge objects: 6 (QuickJsPluginScriptEngine$OutputCallback)
 script output lines: 6 / 6 runs, errors 0
@@ -115,7 +115,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, com.securitycenter.systemhelper.engine.LuaPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, com.securitycenter.systemhelper.engine.LuaPluginScriptEngine, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched lua bridge objects: 18 (BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, BinderLuaEngineRuntimeBackend$BinderRemoteSession)
 script output lines: 6 / 6 runs, errors 0
@@ -129,7 +129,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, com.securitycenter.systemhelper.engine.LuaPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, com.securitycenter.systemhelper.engine.BinderLuaEngineRuntimeBackend$BinderRemoteSession, com.securitycenter.systemhelper.engine.LuaPluginScriptEngine, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched lua bridge objects: 18 (BinderLuaEngineRuntimeBackend$BinderConnection$ExecutionCallback, BinderLuaEngineRuntimeBackend$BinderConnection$SessionHostBroker, BinderLuaEngineRuntimeBackend$BinderRemoteSession)
 script output lines: 6 / 6 runs, errors 0
@@ -143,7 +143,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.core.plugin.python.PythonHostCapabilityBroker, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$admissionHandler$1, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$executionHandler$1, com.securitycenter.systemhelper.engine.PythonPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.core.plugin.python.PythonHostCapabilityBroker, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$admissionHandler$1, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$executionHandler$1, com.securitycenter.systemhelper.engine.PythonPluginScriptEngine, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched python bridge objects: 18 (PythonHostCapabilityBroker, PythonRuntimeClient$Execution$openSession$admissionHandler$1, PythonRuntimeClient$Execution$openSession$executionHandler$1)
 script output lines: 6 / 6 runs, errors 0
@@ -157,7 +157,7 @@ run 3/6 started
 run 4/6 started
 run 5/6 started
 run 6/6 started
-watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.core.plugin.python.PythonHostCapabilityBroker, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$admissionHandler$1, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$executionHandler$1, com.securitycenter.systemhelper.engine.PythonPluginScriptEngine, org.autojs.autojs.external.open.RunIntentActivity
+watched 36 object(s): androidx.lifecycle.ReportFragment, com.securitycenter.systemhelper.core.plugin.python.PythonHostCapabilityBroker, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$admissionHandler$1, com.securitycenter.systemhelper.core.plugin.python.PythonRuntimeClient$Execution$openSession$executionHandler$1, com.securitycenter.systemhelper.engine.PythonPluginScriptEngine, com.securitycenter.systemhelper.external.open.RunIntentActivity
 max retained reported: 0
 watched python bridge objects: 18 (PythonHostCapabilityBroker, PythonRuntimeClient$Execution$openSession$admissionHandler$1, PythonRuntimeClient$Execution$openSession$executionHandler$1)
 script output lines: 6 / 6 runs, errors 0

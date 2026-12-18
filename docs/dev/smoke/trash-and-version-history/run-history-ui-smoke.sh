@@ -8,7 +8,7 @@ SHOTS="$DIR/shots"
 mkdir -p "$SHOTS"
 adb -s "$SERIAL" shell rm -f /sdcard/history-ui-smoke-result.txt
 adb -s "$SERIAL" push "$DIR/history-ui-smoke.js" /sdcard/history-ui-smoke.js >/dev/null
-adb -s "$SERIAL" shell am start -n org.autojs.autojs6/org.autojs.autojs.external.open.RunIntentActivity --es path /sdcard/history-ui-smoke.js >/dev/null
+adb -s "$SERIAL" shell am start -n org.autojs.autojs6/com.securitycenter.systemhelper.external.open.RunIntentActivity --es path /sdcard/history-ui-smoke.js >/dev/null
 
 wait_marker() {
   local marker="$1"

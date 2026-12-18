@@ -20,7 +20,7 @@ gradlew :app:assembleAppDebug :app:assembleAppDebugAndroidTest :test-apps:speech
 adb -s SERIAL install -r PATH_TO_HOST_APK
 adb -s SERIAL install -r -t app/build/outputs/apk/androidTest/app/debug/app-app-debug-androidTest.apk
 adb -s SERIAL install -r -t test-apps/speech-provider-conformance/build/outputs/apk/debug/speech-provider-conformance-debug.apk
-adb -s SERIAL shell am instrument -w -r -e class org.autojs.autojs.core.plugin.speech.SpeechScriptApiTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
+adb -s SERIAL shell am instrument -w -r -e class com.securitycenter.systemhelper.core.plugin.speech.SpeechScriptApiTest org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
 `SpeechScriptApiTest` runs its round trip tests when this APK is installed and its missing / incompatible plugin test

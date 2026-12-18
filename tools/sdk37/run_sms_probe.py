@@ -127,7 +127,7 @@ def main():
         result["taskCleanup"] = close_host_tasks(device)
         checked(device.shell("am", "force-stop", HOST))
         launched = True
-        result["launch"] = device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        result["launch"] = device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                                         "-f", "0x10008000", "--es", "script", script, timeout=45)
         checked(result["launch"])
         deadline = time.monotonic() + 120
@@ -142,7 +142,7 @@ def main():
             raise RuntimeError("SMS observer did not become ready")
         focus = checked(device.shell("dumpsys", "window"))
         result["focusedWindow"] = next((line.strip() for line in focus.splitlines() if "mCurrentFocus=" in line), "")
-        if "org.autojs.autojs.execution.ScriptExecuteActivity" not in result["focusedWindow"]:
+        if "com.securitycenter.systemhelper.execution.ScriptExecuteActivity" not in result["focusedWindow"]:
             raise RuntimeError("SMS script is not the focused activity: " + result["focusedWindow"])
         result["injections"] = {}
         for name, body in messages.items():

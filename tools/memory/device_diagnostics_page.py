@@ -28,7 +28,7 @@ import time
 
 HERE = pathlib.Path(__file__).resolve().parent
 DEVICE_DIR = "/sdcard/Download/aj6-memory-diag"
-RUN_ACTIVITY = "org.autojs.autojs.external.open.RunIntentActivity"
+RUN_ACTIVITY = "com.securitycenter.systemhelper.external.open.RunIntentActivity"
 PACKAGE = "com.securitycenter.systemhelper"
 DEVELOPER_OPTIONS = "com.securitycenter.systemhelper.ui.settings.DeveloperOptionsActivity"
 DIAGNOSTICS = "com.securitycenter.systemhelper.ui.settings.memory.MemoryDiagnosticsActivity"

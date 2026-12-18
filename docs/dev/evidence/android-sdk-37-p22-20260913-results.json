@@ -113,7 +113,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=PROC_STATE_TOP",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)",
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)",
         "targetSdkVersion=36",
         "mAllowWiu_noBinding=DENIED",
         "mAllowWiu_inBindService=PROC_STATE_TOP",
@@ -180,7 +180,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "3f5b604988840666dcb84a957e508451aeb6de28324fe94041cf8e2b12915631",
@@ -287,7 +287,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "c33203bdc0942187a5b96e8c1dcebe484a05c08b51d9b4f9dcd72cced1f9817d",
@@ -384,7 +384,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=PROC_STATE_TOP",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "aefec863fe69bace17ef9631913921f8e568a19fb826f5c6b33f0dd2bd5b9365",
@@ -441,7 +441,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "bc6adbd634ef99af0826cf4a9cd76f8589a893f0d27babe5851d138065290029",
@@ -493,7 +493,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "d8088a303e79ece0c24e4170fc695761b67e0c6eac34c5ca04d6bd0ec7e0bfd9",
@@ -595,7 +595,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=DENIED",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "a909624b4de7d7eaabaacf6fd53390ccca2a1553b7e39f03c828b5766e3da564",
@@ -658,7 +658,7 @@
         "mAllowWiu_inBindService=DENIED",
         "mAllowWiu_byBindings=DENIED",
         "getFgsAllowWiu_forCapabilities=PROC_STATE_TOP",
-        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=org.autojs.autojs.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
+        "isForeground=true foregroundId=191 types=0x40000000 foregroundNoti=Notification(channel=com.securitycenter.systemhelper.external.foreground.AppForegroundService.foreground shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|NO_CLEAR|FOREGROUND_SERVICE|SILENT color=0x00000000 vis=PRIVATE)"
       ],
       "rawFileSha256": {
         "result.json": "760377ca6102b3e36fb2fa6b1fb540a0f0322687657036341f802ccfd0e3382f",

@@ -1,7 +1,7 @@
 // Real framework widget registrations hosted in the disposable script Activity.
 ui.layout(<vertical bg="#164234"><text text="SDK 37 ScriptWidget" textColor="#ffffff" textSize="22sp" padding="16"/><frame id="container" w="*" h="180"/></vertical>);
 const widgetManager = android.appwidget.AppWidgetManager.getInstance(context);
-const component = new android.content.ComponentName(context, Packages.org.autojs.autojs.external.widget.ScriptWidget);
+const component = new android.content.ComponentName(context, Packages.com.securitycenter.systemhelper.external.widget.ScriptWidget);
 const host = new android.appwidget.AppWidgetHost(activity, parseInt(config.caseId.substring(0, 7), 16));
 const ids = [];
 for (let i = 0; i < 12; i++) ids.push(host.allocateAppWidgetId());
@@ -15,7 +15,7 @@ const first = new java.io.File(directory, "first-" + config.caseId + ".js");
 const second = new java.io.File(directory, "second-" + config.caseId + ".js");
 files.write(first.getAbsolutePath(), "files.write(" + JSON.stringify(String(marker)) + ", 'first');");
 files.write(second.getAbsolutePath(), "files.write(" + JSON.stringify(String(marker)) + ", 'second');");
-const provider = new Packages.org.autojs.autojs.external.widget.ScriptWidget();
+const provider = new Packages.com.securitycenter.systemhelper.external.widget.ScriptWidget();
 const javaIds = java.lang.reflect.Array.newInstance(java.lang.Integer.TYPE, pair.length);
 for (let i = 0; i < pair.length; i++) javaIds[i] = pair[i];
 let hostView;
@@ -35,7 +35,7 @@ threads.start(function () {
             });
             let retained = pair.map(id => ({ id: id, path: String(prefs.getString("path_" + id, null)), requestCode: prefs.getInt("rc_" + id, -1) }));
             receipt.widgetIds = retained;
-            let field = context.getClassLoader().loadClass("org.autojs.autojs.external.widget.ScriptWidgets").getDeclaredField("ID_PATTERN");
+            let field = context.getClassLoader().loadClass("com.securitycenter.systemhelper.external.widget.ScriptWidgets").getDeclaredField("ID_PATTERN");
             field.setAccessible(true);
             let pattern = field.get(null);
             receipt.widgetPattern = { source: String(pattern.pattern()), matches: pair.map(function (id) {

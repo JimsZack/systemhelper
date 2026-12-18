@@ -38,7 +38,7 @@ def main():
             # Instrumentation starts a fresh host process. Deadline/hostile tests may deliberately
             # fuse a Provider for that process; sharing it makes later healthy cases order-dependent.
             output = adb("shell", "am", "instrument", "-w", "-r", "-e", "class",
-                         f"org.autojs.autojs.core.plugin.agent.{name}#{method}",
+                         f"com.securitycenter.systemhelper.core.plugin.agent.{name}#{method}",
                          "-e", "autojs.agent.nativeProvider", "true",
                          "-e", "autojs.threeStoveAgent.model.conformance.enabled", "true",
                          "org.autojs.autojs6.test/androidx.test.runner.AndroidJUnitRunner", timeout=90)

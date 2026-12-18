@@ -259,7 +259,7 @@ def main():
         # Each case owns a new task and stops the disposable previewer before launching.
         checked(device.shell("am", "force-stop", HOST))
         checked(device.shell("am", "force-stop", HTML_PACKAGE))
-        launch = device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+        launch = device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                               "-f", "0x10008000", "--es", "script", script)
         write_json(args.output / "launch.json", launch)
         checked(launch)

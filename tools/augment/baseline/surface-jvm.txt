@@ -257,7 +257,7 @@ $zip	EW-	function name='zip' length=1
 @lookup.NotificationManager	in=false own=false	bare=undefined function [JavaClass android.app.NotificationManager]
 @lookup.NotificationUtils	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.util.NotificationUtils]
 @lookup.OkHttpClient	in=false own=false	bare=undefined function [JavaClass okhttp3.OkHttpClient]
-@lookup.PFile	in=false own=false	bare=undefined function [JavaClass org.autojs.autojs.pio.PFile]
+@lookup.PFile	in=false own=false	bare=undefined function [JavaClass com.securitycenter.systemhelper.pio.PFile]
 @lookup.PackageManager	in=false own=false	bare=undefined function [JavaClass android.content.pm.PackageManager]
 @lookup.Paint	in=false own=false	bare=undefined function [JavaClass android.graphics.Paint]
 @lookup.PendingIntent	in=false own=false	bare=undefined function [JavaClass android.app.PendingIntent]

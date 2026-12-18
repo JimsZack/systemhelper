@@ -579,7 +579,7 @@ function pngIcon(color) {
 }
 
 function shortcutRepository() {
-    return Packages.org.autojs.autojs.external.shortcut.ShortcutBackupRepository.Companion.get(context);
+    return Packages.com.securitycenter.systemhelper.external.shortcut.ShortcutBackupRepository.Companion.get(context);
 }
 
 // The test shortcuts of the shortcut backup: id -> status.
@@ -621,7 +621,7 @@ function dataPrepare() {
         check('data-prepare', false, 'test entries of an earlier check are still there; run data-delete first');
         return;
     }
-    var shortcut = Packages.org.autojs.autojs.external.shortcut;
+    var shortcut = Packages.com.securitycenter.systemhelper.external.shortcut;
     var Entry = shortcut.ShortcutBackupEntry;
     var SAVED = shortcut['ShortcutBackupEntry$Status'].SAVED;
     var specs = [['log', null], ['docs', pngIcon(0xFF3F51B5 | 0)], ['settings', pngIcon(0xFF009688 | 0)]];

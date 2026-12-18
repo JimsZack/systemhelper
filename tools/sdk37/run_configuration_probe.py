@@ -149,7 +149,7 @@ def main():
                 "editorRepeat": args.editor_repeat}))
         (args.output / "script.js").write_text(script, encoding="utf-8")
         result["scriptSha256"] = hashlib.sha256(script.encode()).hexdigest()
-        result["launch"] = device.shell("am", "start", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity", "-f", "0x10000000", "--es", "script", script, timeout=45)
+        result["launch"] = device.shell("am", "start", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity", "-f", "0x10000000", "--es", "script", script, timeout=45)
         checked(result["launch"])
         wait_for(lambda r: r.get("caseId") == case and r.get("ready") is True, "observer readiness", 120)
         command("launch")

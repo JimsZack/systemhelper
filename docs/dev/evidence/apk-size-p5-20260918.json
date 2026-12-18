@@ -1290,12 +1290,12 @@
             "referenced": 594,
             "bytes": 56118
           },
-          "org.autojs.autojs.model": {
+          "com.securitycenter.systemhelper.model": {
             "defined": 481,
             "referenced": 518,
             "bytes": 35962
           },
-          "org.autojs.autojs.model.explorer": {
+          "com.securitycenter.systemhelper.model.explorer": {
             "defined": 189,
             "referenced": 208,
             "bytes": 12905
@@ -1310,7 +1310,7 @@
             "referenced": 100,
             "bytes": 8584
           },
-          "org.autojs.autojs.external": {
+          "com.securitycenter.systemhelper.external": {
             "defined": 328,
             "referenced": 373,
             "bytes": 31799
@@ -1335,7 +1335,7 @@
             "referenced": 226,
             "bytes": 20969
           },
-          "org.autojs.autojs.execution": {
+          "com.securitycenter.systemhelper.execution": {
             "defined": 173,
             "referenced": 196,
             "bytes": 14275
@@ -1345,7 +1345,7 @@
             "referenced": 184,
             "bytes": 15415
           },
-          "org.autojs.autojs.pio": {
+          "com.securitycenter.systemhelper.pio": {
             "defined": 154,
             "referenced": 168,
             "bytes": 14383
@@ -5786,12 +5786,12 @@
             "referenced": 594,
             "bytes": 56118
           },
-          "org.autojs.autojs.model": {
+          "com.securitycenter.systemhelper.model": {
             "defined": 481,
             "referenced": 518,
             "bytes": 35962
           },
-          "org.autojs.autojs.model.explorer": {
+          "com.securitycenter.systemhelper.model.explorer": {
             "defined": 189,
             "referenced": 208,
             "bytes": 12905
@@ -5806,7 +5806,7 @@
             "referenced": 100,
             "bytes": 8584
           },
-          "org.autojs.autojs.external": {
+          "com.securitycenter.systemhelper.external": {
             "defined": 328,
             "referenced": 373,
             "bytes": 31799
@@ -5831,7 +5831,7 @@
             "referenced": 226,
             "bytes": 20969
           },
-          "org.autojs.autojs.execution": {
+          "com.securitycenter.systemhelper.execution": {
             "defined": 173,
             "referenced": 196,
             "bytes": 14275
@@ -5841,7 +5841,7 @@
             "referenced": 184,
             "bytes": 15415
           },
-          "org.autojs.autojs.pio": {
+          "com.securitycenter.systemhelper.pio": {
             "defined": 154,
             "referenced": 168,
             "bytes": 14383

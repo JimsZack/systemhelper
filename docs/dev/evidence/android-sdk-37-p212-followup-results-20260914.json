@@ -5508,7 +5508,7 @@
       "stages": {
         "portrait": {
           "time": 1789348941631,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "taskId": 905,
           "configuration": {
@@ -5544,11 +5544,11 @@
             },
             "text": "// sdk37-unsaved-80a224371eb541d0921f9b30a64b6359"
           },
-          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789348944277,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "taskId": 905,
           "configuration": {
@@ -5584,11 +5584,11 @@
             },
             "text": "// sdk37-unsaved-80a224371eb541d0921f9b30a64b6359"
           },
-          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789348948509,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "taskId": 905,
           "configuration": {
@@ -5624,11 +5624,11 @@
             },
             "text": "// sdk37-unsaved-80a224371eb541d0921f9b30a64b6359"
           },
-          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789348950645,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "taskId": 905,
           "configuration": {
@@ -5664,7 +5664,7 @@
             },
             "text": "// sdk37-unsaved-80a224371eb541d0921f9b30a64b6359"
           },
-          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{3a15491 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -5747,7 +5747,7 @@
         {
           "time": 1789348939387,
           "event": "create",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "configuration": {
             "orientation": 1,
@@ -5767,7 +5767,7 @@
         {
           "time": 1789348939548,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "configuration": {
             "orientation": 1,
@@ -5785,7 +5785,7 @@
         {
           "time": 1789348942339,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "configuration": {
             "orientation": 2,
@@ -5813,7 +5813,7 @@
         {
           "time": 1789348945245,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "configuration": {
             "orientation": 1,
@@ -5841,7 +5841,7 @@
         {
           "time": 1789348946295,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "183379986",
           "configuration": {
             "orientation": 2,
@@ -5959,7 +5959,7 @@
       "stages": {
         "portrait": {
           "time": 1789348964118,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "taskId": 907,
           "configuration": {
@@ -5995,11 +5995,11 @@
             },
             "text": "// sdk37-unsaved-90fe085e310143ef83d8e3d2c94d8fe5"
           },
-          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789348966242,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "taskId": 907,
           "configuration": {
@@ -6035,11 +6035,11 @@
             },
             "text": "// sdk37-unsaved-90fe085e310143ef83d8e3d2c94d8fe5"
           },
-          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789348969242,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "taskId": 907,
           "configuration": {
@@ -6075,11 +6075,11 @@
             },
             "text": "// sdk37-unsaved-90fe085e310143ef83d8e3d2c94d8fe5"
           },
-          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789348971616,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "taskId": 907,
           "configuration": {
@@ -6115,11 +6115,11 @@
             },
             "text": "// sdk37-unsaved-90fe085e310143ef83d8e3d2c94d8fe5"
           },
-          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "split": {
           "time": 1789348975425,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "taskId": 907,
           "configuration": {
@@ -6155,11 +6155,11 @@
             },
             "text": "// sdk37-unsaved-90fe085e310143ef83d8e3d2c94d8fe5"
           },
-          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "restored": {
           "time": 1789348977808,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "taskId": 907,
           "configuration": {
@@ -6195,7 +6195,7 @@
             },
             "text": "// sdk37-unsaved-90fe085e310143ef83d8e3d2c94d8fe5"
           },
-          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{ce8a32e u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -6300,7 +6300,7 @@
         {
           "time": 1789348961872,
           "event": "create",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 1,
@@ -6320,7 +6320,7 @@
         {
           "time": 1789348962046,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 1,
@@ -6338,7 +6338,7 @@
         {
           "time": 1789348967399,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 2,
@@ -6366,7 +6366,7 @@
         {
           "time": 1789348971918,
           "event": "pause",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 2,
@@ -6384,7 +6384,7 @@
         {
           "time": 1789348972677,
           "event": "stop",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 2,
@@ -6402,7 +6402,7 @@
         {
           "time": 1789348972690,
           "event": "save",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 2,
@@ -6422,7 +6422,7 @@
         {
           "time": 1789348973045,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 1,
@@ -6450,7 +6450,7 @@
         {
           "time": 1789348973100,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 1,
@@ -6468,7 +6468,7 @@
         {
           "time": 1789348975769,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "261478738",
           "configuration": {
             "orientation": 2,
@@ -16423,7 +16423,7 @@
       "stages": {
         "portrait": {
           "time": 1789348094470,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "taskId": 855,
           "configuration": {
@@ -16459,11 +16459,11 @@
             },
             "text": "// sdk37-unsaved-e7980cd8a3fe4ce89ae6956bb8aa9124"
           },
-          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789348096692,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "taskId": 855,
           "configuration": {
@@ -16499,11 +16499,11 @@
             },
             "text": "// sdk37-unsaved-e7980cd8a3fe4ce89ae6956bb8aa9124"
           },
-          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789348100063,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "taskId": 855,
           "configuration": {
@@ -16539,11 +16539,11 @@
             },
             "text": "// sdk37-unsaved-e7980cd8a3fe4ce89ae6956bb8aa9124"
           },
-          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789348102202,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "taskId": 855,
           "configuration": {
@@ -16579,7 +16579,7 @@
             },
             "text": "// sdk37-unsaved-e7980cd8a3fe4ce89ae6956bb8aa9124"
           },
-          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{d092394 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -16662,7 +16662,7 @@
         {
           "time": 1789348092053,
           "event": "create",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "configuration": {
             "orientation": 1,
@@ -16682,7 +16682,7 @@
         {
           "time": 1789348092238,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "configuration": {
             "orientation": 1,
@@ -16700,7 +16700,7 @@
         {
           "time": 1789348095107,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "configuration": {
             "orientation": 2,
@@ -16728,7 +16728,7 @@
         {
           "time": 1789348097612,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "configuration": {
             "orientation": 1,
@@ -16756,7 +16756,7 @@
         {
           "time": 1789348098321,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "66634128",
           "configuration": {
             "orientation": 2,
@@ -16874,7 +16874,7 @@
       "stages": {
         "portrait": {
           "time": 1789348116840,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "taskId": 857,
           "configuration": {
@@ -16910,11 +16910,11 @@
             },
             "text": "// sdk37-unsaved-1f317445d2274389ae9b5bc71750856c"
           },
-          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789348118981,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "taskId": 857,
           "configuration": {
@@ -16950,11 +16950,11 @@
             },
             "text": "// sdk37-unsaved-1f317445d2274389ae9b5bc71750856c"
           },
-          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789348121666,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "taskId": 857,
           "configuration": {
@@ -16990,11 +16990,11 @@
             },
             "text": "// sdk37-unsaved-1f317445d2274389ae9b5bc71750856c"
           },
-          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789348123774,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "taskId": 857,
           "configuration": {
@@ -17030,11 +17030,11 @@
             },
             "text": "// sdk37-unsaved-1f317445d2274389ae9b5bc71750856c"
           },
-          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "split": {
           "time": 1789348127588,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "taskId": 857,
           "configuration": {
@@ -17070,11 +17070,11 @@
             },
             "text": "// sdk37-unsaved-1f317445d2274389ae9b5bc71750856c"
           },
-          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "restored": {
           "time": 1789348129737,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "taskId": 857,
           "configuration": {
@@ -17110,7 +17110,7 @@
             },
             "text": "// sdk37-unsaved-1f317445d2274389ae9b5bc71750856c"
           },
-          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{2ea3148 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -17215,7 +17215,7 @@
         {
           "time": 1789348113959,
           "event": "create",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 1,
@@ -17235,7 +17235,7 @@
         {
           "time": 1789348114159,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 1,
@@ -17253,7 +17253,7 @@
         {
           "time": 1789348119998,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 2,
@@ -17281,7 +17281,7 @@
         {
           "time": 1789348124182,
           "event": "pause",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 2,
@@ -17299,7 +17299,7 @@
         {
           "time": 1789348124824,
           "event": "stop",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 2,
@@ -17317,7 +17317,7 @@
         {
           "time": 1789348124838,
           "event": "save",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 2,
@@ -17337,7 +17337,7 @@
         {
           "time": 1789348125292,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 1,
@@ -17365,7 +17365,7 @@
         {
           "time": 1789348125350,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 1,
@@ -17383,7 +17383,7 @@
         {
           "time": 1789348128049,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "101332885",
           "configuration": {
             "orientation": 2,
@@ -44908,7 +44908,7 @@
       "stages": {
         "portrait": {
           "time": 1789349420639,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "taskId": 949,
           "configuration": {
@@ -44944,11 +44944,11 @@
             },
             "text": "// sdk37-unsaved-5ef7ca2d8e8f4d82a3c45c0683c9ee45"
           },
-          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789349423289,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "taskId": 949,
           "configuration": {
@@ -44984,11 +44984,11 @@
             },
             "text": "// sdk37-unsaved-5ef7ca2d8e8f4d82a3c45c0683c9ee45"
           },
-          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789349427141,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "taskId": 949,
           "configuration": {
@@ -45024,11 +45024,11 @@
             },
             "text": "// sdk37-unsaved-5ef7ca2d8e8f4d82a3c45c0683c9ee45"
           },
-          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789349429061,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "taskId": 949,
           "configuration": {
@@ -45064,7 +45064,7 @@
             },
             "text": "// sdk37-unsaved-5ef7ca2d8e8f4d82a3c45c0683c9ee45"
           },
-          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{66b639f u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -45147,7 +45147,7 @@
         {
           "time": 1789349418046,
           "event": "create",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "configuration": {
             "orientation": 1,
@@ -45167,7 +45167,7 @@
         {
           "time": 1789349418203,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "configuration": {
             "orientation": 1,
@@ -45185,7 +45185,7 @@
         {
           "time": 1789349421284,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "configuration": {
             "orientation": 2,
@@ -45213,7 +45213,7 @@
         {
           "time": 1789349424254,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "configuration": {
             "orientation": 1,
@@ -45241,7 +45241,7 @@
         {
           "time": 1789349425180,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "204995485",
           "configuration": {
             "orientation": 2,
@@ -45359,7 +45359,7 @@
       "stages": {
         "portrait": {
           "time": 1789349442296,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "taskId": 951,
           "configuration": {
@@ -45395,11 +45395,11 @@
             },
             "text": "// sdk37-unsaved-ce56358b70404a7198c7bbc487bbd433"
           },
-          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "requested-landscape": {
           "time": 1789349444343,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "taskId": 951,
           "configuration": {
@@ -45435,11 +45435,11 @@
             },
             "text": "// sdk37-unsaved-ce56358b70404a7198c7bbc487bbd433"
           },
-          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "landscape": {
           "time": 1789349447121,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "taskId": 951,
           "configuration": {
@@ -45475,11 +45475,11 @@
             },
             "text": "// sdk37-unsaved-ce56358b70404a7198c7bbc487bbd433"
           },
-          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "keyboard-hidden": {
           "time": 1789349448992,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "taskId": 951,
           "configuration": {
@@ -45515,11 +45515,11 @@
             },
             "text": "// sdk37-unsaved-ce56358b70404a7198c7bbc487bbd433"
           },
-          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "split": {
           "time": 1789349453044,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "taskId": 951,
           "configuration": {
@@ -45555,11 +45555,11 @@
             },
             "text": "// sdk37-unsaved-ce56358b70404a7198c7bbc487bbd433"
           },
-          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         },
         "restored": {
           "time": 1789349455596,
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "taskId": 951,
           "configuration": {
@@ -45595,7 +45595,7 @@
             },
             "text": "// sdk37-unsaved-ce56358b70404a7198c7bbc487bbd433"
           },
-          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/org.autojs.autojs.execution.ScriptExecuteActivity}"
+          "focusedWindow": "mCurrentFocus=Window{c9f0403 u0 org.autojs.autojs6/com.securitycenter.systemhelper.execution.ScriptExecuteActivity}"
         }
       },
       "displayBefore": {
@@ -45700,7 +45700,7 @@
         {
           "time": 1789349440323,
           "event": "create",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 1,
@@ -45720,7 +45720,7 @@
         {
           "time": 1789349440499,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 1,
@@ -45738,7 +45738,7 @@
         {
           "time": 1789349445333,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 2,
@@ -45766,7 +45766,7 @@
         {
           "time": 1789349449527,
           "event": "pause",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 2,
@@ -45784,7 +45784,7 @@
         {
           "time": 1789349450497,
           "event": "stop",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 2,
@@ -45802,7 +45802,7 @@
         {
           "time": 1789349450504,
           "event": "save",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 2,
@@ -45822,7 +45822,7 @@
         {
           "time": 1789349450891,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 1,
@@ -45850,7 +45850,7 @@
         {
           "time": 1789349450906,
           "event": "resume",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 1,
@@ -45868,7 +45868,7 @@
         {
           "time": 1789349453548,
           "event": "configuration",
-          "activity": "org.autojs.autojs.execution.ScriptExecuteActivity",
+          "activity": "com.securitycenter.systemhelper.execution.ScriptExecuteActivity",
           "instance": "35895313",
           "configuration": {
             "orientation": 2,
@@ -45984,10 +45984,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46016,10 +46016,10 @@
         "targetSdkVersion:'29'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46048,10 +46048,10 @@
         "targetSdkVersion:'37'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=811)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46080,10 +46080,10 @@
         "targetSdkVersion:'37'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=811)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46112,10 +46112,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46144,10 +46144,10 @@
         "targetSdkVersion:'37'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=811)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46176,10 +46176,10 @@
         "targetSdkVersion:'37'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=811)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46208,10 +46208,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46240,10 +46240,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46272,10 +46272,10 @@
         "targetSdkVersion:'29'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46304,10 +46304,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46336,10 +46336,10 @@
         "targetSdkVersion:'29'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46368,10 +46368,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46400,10 +46400,10 @@
         "targetSdkVersion:'36'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46432,10 +46432,10 @@
         "targetSdkVersion:'29'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=805)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=809)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46464,10 +46464,10 @@
         "targetSdkVersion:'37'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=811)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",
@@ -46496,10 +46496,10 @@
         "targetSdkVersion:'37'"
       ],
       "manifestExcerpts": {
-        "org.autojs.autojs.execution.ScriptExecuteActivity": [
+        "com.securitycenter.systemhelper.execution.ScriptExecuteActivity": [
           "          E: activity (line=811)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a5",
-          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"org.autojs.autojs.execution.ScriptExecuteActivity\" (Raw: \"org.autojs.autojs.execution.ScriptExecuteActivity\")",
+          "            A: http://schemas.android.com/apk/res/android:name(0x01010003)=\"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\" (Raw: \"com.securitycenter.systemhelper.execution.ScriptExecuteActivity\")",
           "            A: http://schemas.android.com/apk/res/android:configChanges(0x0101001f)=0x00000da4",
           "          E: activity (line=815)",
           "            A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f1301a8",

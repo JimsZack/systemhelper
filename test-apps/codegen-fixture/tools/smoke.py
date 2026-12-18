@@ -64,7 +64,7 @@ def check_actions(adb: Adb, worker: CaptureWorker, output: Path, family: str, ac
     adb.shell("mkdir", "-p", control)
     adb.run("push", str(Path(__file__).with_name("smoke_actions.js")), control + "/smoke_actions.js")
     adb.push_json(control + "/config.json", {"format": 1, "runId": run_id})
-    result = adb.shell("am", "start", "-W", "-n", HOST + "/org.autojs.autojs.external.open.RunIntentActivity",
+    result = adb.shell("am", "start", "-W", "-n", HOST + "/com.securitycenter.systemhelper.external.open.RunIntentActivity",
                        "-a", "android.intent.action.VIEW", "-d", "file://" + control + "/smoke_actions.js")
     if "Error:" in result:
         raise RuntimeError(result)

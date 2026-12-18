@@ -81,7 +81,7 @@ def main():
         script = Path(__file__).with_name('smoke-exit-history.js').read_text(encoding='utf-8').replace('__SDK37_EXIT_HISTORY_CONFIG__', json.dumps({'caseId': case}))
         (args.output / (case + '.js')).write_text(script, encoding='utf-8')
         result['observers'].append({'caseId': case, 'scriptSha256': hashlib.sha256(script.encode()).hexdigest()})
-        checked(d.shell('am', 'start', '-n', HOST + '/org.autojs.autojs.external.open.RunIntentActivity', '--es', 'script', script, timeout=45))
+        checked(d.shell('am', 'start', '-n', HOST + '/com.securitycenter.systemhelper.external.open.RunIntentActivity', '--es', 'script', script, timeout=45))
         wait_for(lambda r: r.get('ready') is True, 'observer ready', 120)
 
     def capture(label):

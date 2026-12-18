@@ -5,7 +5,7 @@ threads.start(function () {
     const channel = "sdk37-" + config.caseId;
     const baseId = parseInt(config.caseId.substring(0, 7), 16);
     receipt.notificationIds = { standard: baseId, custom: baseId + 1, oversized: baseId + 2, foreground: 191 };
-    const serviceIntent = new android.content.Intent(context, Packages.org.autojs.autojs.external.foreground.AppForegroundService);
+    const serviceIntent = new android.content.Intent(context, Packages.com.securitycenter.systemhelper.external.foreground.AppForegroundService);
     function findActive(id) {
         let found = null;
         for (let n of manager.getActiveNotifications()) if (n.getId() === id) found = n.getNotification();
