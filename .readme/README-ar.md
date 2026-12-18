@@ -96,10 +96,10 @@ SystemHelper تطبيق Android مستقل للمساعدة في مهام الن
 
 ******
 
-لا يزال الدليل الحالي يشير إلى وثائق AutoJs6 الأصلية كمرجع للتوافق؛ وستُنشأ وثائق خاصة بـ SystemHelper تدريجيًا.
+توجد وثائق التطبيق في المستودع ضمن app/src/main/assets-app/doc/ وتُحدَّث مع كل إصدار؛ وللاطلاع على أصل وثائق AutoJs6 التاريخي، راجع docs/upstream/.
 
-* [وثائق التطبيق](https://supermonster003.github.io/AutoJs6-Documentation)
-* [استكشاف الأخطاء وإصلاحها](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [وثائق التطبيق](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [استكشاف الأخطاء وإصلاحها](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [تجميع وبناء المشروع](#project-compilation-and-build)
 
 ******

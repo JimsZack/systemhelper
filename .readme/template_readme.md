@@ -89,8 +89,8 @@
 
 {{ p_systemhelper_upstream_manual }}
 
-* [{{ li_manual_documentation }}](https://supermonster003.github.io/AutoJs6-Documentation)
-* [{{ li_manual_troubleshooting }}](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [{{ li_manual_documentation }}](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [{{ li_manual_troubleshooting }}](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [{{ h3_project_compilation_and_build }}](#project-compilation-and-build)
 
 ******

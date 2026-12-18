@@ -96,10 +96,10 @@ SystemHelper [릴리스 페이지](https://github.com/JimsZack/systemhelper/rele
 
 ******
 
-현재 매뉴얼은 호환성 참고용으로 업스트림 AutoJs6 문서를 계속 연결합니다. SystemHelper 전용 앱 문서는 단계적으로 마련할 예정입니다.
+앱 문서는 저장소의 app/src/main/assets-app/doc/ 디렉터리에 있으며 버전과 함께 업데이트됩니다. 업스트림 AutoJs6 문서의 연원은 docs/upstream/을 참고하세요.
 
-* [문서](https://supermonster003.github.io/AutoJs6-Documentation)
-* [문제 해결](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [문서](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [문제 해결](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [프로젝트 컴파일 및 빌드](#project-compilation-and-build)
 
 ******

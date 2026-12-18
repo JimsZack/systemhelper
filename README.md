@@ -96,10 +96,10 @@ SystemHelper 的 [发行页](https://github.com/JimsZack/systemhelper/releases) 
 
 ******
 
-当前手册仍指向上游 AutoJs6 文档，仅供兼容参考；SystemHelper 自己的应用文档将逐步建立。
+应用文档位于仓库内 app/src/main/assets-app/doc/ 目录并随版本持续更新；上游 AutoJs6 文档的历史渊源见 docs/upstream/。
 
-* [应用文档](https://supermonster003.github.io/AutoJs6-Documentation)
-* [疑难解答](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [应用文档](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [疑难解答](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [项目编译构建](#project-compilation-and-build)
 
 ******

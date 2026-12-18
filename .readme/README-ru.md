@@ -96,10 +96,10 @@ SystemHelper — независимо сопровождаемое Android-пр�
 
 ******
 
-Текущее руководство пока ссылается на документацию AutoJs6 для справки по совместимости; документация самого SystemHelper будет создаваться постепенно.
+Документация приложения находится в репозитории в каталоге app/src/main/assets-app/doc/ и обновляется с каждым выпуском; об исторических истоках документации AutoJs6 см. docs/upstream/.
 
-* [Документация приложения](https://supermonster003.github.io/AutoJs6-Documentation)
-* [Устранение неполадок](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [Документация приложения](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [Устранение неполадок](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [Компиляция и сборка проекта](#project-compilation-and-build)
 
 ******

@@ -96,10 +96,10 @@ If unsure, download the APK whose file name contains `universal`; all APKs share
 
 ******
 
-The current manual still links to the upstream AutoJs6 documentation for compatibility reference; SystemHelper-specific application documentation will be developed incrementally.
+The application documentation lives in the repository under app/src/main/assets-app/doc/ and is updated with each release; for the historical lineage of the upstream AutoJs6 documentation, see docs/upstream/.
 
-* [Application Documentation](https://supermonster003.github.io/AutoJs6-Documentation)
-* [Troubleshooting](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [Application Documentation](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [Troubleshooting](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [Project Compilation and Build](#project-compilation-and-build)
 
 ******

@@ -96,10 +96,10 @@ SystemHelper の[リリースページ](https://github.com/JimsZack/systemhelper
 
 ******
 
-現在のマニュアルは互換性の参考として引き続き上流の AutoJs6 ドキュメントを参照しています。SystemHelper 専用のアプリケーションドキュメントは段階的に整備します。
+アプリのドキュメントはリポジトリ内の app/src/main/assets-app/doc/ にあり、バージョンごとに更新されます。上流 AutoJs6 ドキュメントの由来は docs/upstream/ を参照してください。
 
-* [アプリケーションドキュメント](https://supermonster003.github.io/AutoJs6-Documentation)
-* [トラブルシューティング](https://supermonster003.github.io/AutoJs6-Documentation/#/qa)
+* [アプリケーションドキュメント](https://github.com/JimsZack/systemhelper/tree/master/app/src/main/assets-app/doc)
+* [トラブルシューティング](https://github.com/JimsZack/systemhelper/blob/master/app/src/main/assets-app/doc/CHANGELOG.md)
 * [プロジェクトのコンパイルとビルド](#project-compilation-and-build)
 
 ******
