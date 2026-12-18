@@ -138,8 +138,8 @@ for (const pattern of [/Grants\.OCR_CONTROL to NodeBridgeModules\.ocrMethods/, /
   /Grants\.ACCESSIBILITY_SERVICE in grants\) add\(NodeBridgePermissionManifest\.ACCESSIBILITY_SERVICE\)/,
   /Grants\.SCREEN_CAPTURE in grants\) add\(NodeBridgePermissionManifest\.SCREEN_CAPTURE\)/]) assert(pattern.test(bridge), `BunAutomationBridge ${pattern}`);
 const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
-const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
-const strings = read(resolve(root, 'app/src/main/res/values/strings_bun_automation_family.xml'));
+const preferences = read(resolve(root, 'app/src/app/res/xml/fragment_plugin_settings_preferences_official.xml'));
+const strings = read(resolve(root, 'app/src/app/res/values/strings_bun_automation_family.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];
 for (const grant of ['accessibility.service', 'events.touch', 'events.key.intercept', 'ocr.control', 'barcode.control', 'yolo.control']) {
   const key = grant.replace(/\./g, '_');

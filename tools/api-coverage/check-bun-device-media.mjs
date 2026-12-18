@@ -109,8 +109,8 @@ for (const pattern of [/Grants\.DEVICE_CONTROL to NodeBridgeModules\.deviceMetho
   /Grants\.MEDIA_CONTROL to NodeBridgeModules\.mediaPlaybackMethods/, /Grants\.MEDIA_LIBRARY to setOf\("scanFile"\)/,
   /Grants\.DEVICE_IDENTIFIERS in grants\) add\(NodeBridgePermissionManifest\.DEVICE_IDENTIFIERS\)/]) assert(pattern.test(bridge), `BunAutomationBridge ${pattern}`);
 const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
-const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
-const strings = read(resolve(root, 'app/src/main/res/values/strings_bun_device.xml')) + read(resolve(root, 'app/src/main/res/values/strings_bun_media.xml'));
+const preferences = read(resolve(root, 'app/src/app/res/xml/fragment_plugin_settings_preferences_official.xml'));
+const strings = read(resolve(root, 'app/src/app/res/values/strings_bun_device.xml')) + read(resolve(root, 'app/src/app/res/values/strings_bun_media.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];
 for (const grant of ['device.identifiers', 'media.control', 'media.library']) {
   const key = grant.replace(/\./g, '_');

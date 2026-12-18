@@ -553,7 +553,7 @@ tasks {
             }
 
             val channelPolicy = file(
-                "app/src/main/java/org/autojs/autojs/script/PythonRuntimeChannelPolicy.kt",
+                "app/src/main/java/com/securitycenter/systemhelper/script/PythonRuntimeChannelPolicy.kt",
             )
             val channelPolicyText = if (channelPolicy.isFile) channelPolicy.readText() else ""
             listOf(
@@ -565,7 +565,7 @@ tasks {
                 }
             }
             val previewFeature = file(
-                "app/src/main/java/org/autojs/autojs/script/PythonScriptSource.kt",
+                "app/src/main/java/com/securitycenter/systemhelper/script/PythonScriptSource.kt",
             )
             if (
                 !previewFeature.isFile ||
@@ -575,7 +575,7 @@ tasks {
             }
 
             val transport = file(
-                "app/src/main/java/org/autojs/autojs/core/plugin/python/PythonRuntimeOfficialTransport.kt",
+                "app/src/app/java/com/securitycenter/systemhelper/core/plugin/python/PythonRuntimeOfficialTransport.kt",
             )
             val transportText = if (transport.isFile) transport.readText() else ""
             listOf(
@@ -595,7 +595,7 @@ tasks {
             }
 
             val client = file(
-                "app/src/main/java/org/autojs/autojs/core/plugin/python/PythonRuntimeClient.kt",
+                "app/src/app/java/com/securitycenter/systemhelper/core/plugin/python/PythonRuntimeClient.kt",
             )
             val clientText = if (client.isFile) client.readText() else ""
             listOf(
@@ -731,7 +731,7 @@ tasks {
             }
 
             val androidTestHarnessSource = file(
-                "app/src/androidTest/java/org/autojs/autojs/core/plugin/python/" +
+                "app/src/androidTestApp/java/com/securitycenter/systemhelper/core/plugin/python/" +
                     "AndroidPythonRuntimeConformanceTransport.kt",
             )
             check(androidTestHarnessSource.isFile) {
@@ -750,7 +750,7 @@ tasks {
             }
 
             val androidTestSource = file(
-                "app/src/androidTest/java/org/autojs/autojs/core/plugin/python/" +
+                "app/src/androidTestApp/java/com/securitycenter/systemhelper/core/plugin/python/" +
                     "PythonRuntimeAndroidConformanceTest.kt",
             )
             check(androidTestSource.isFile) {
