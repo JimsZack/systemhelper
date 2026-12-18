@@ -21,7 +21,7 @@
 ```text
 :app:testAppDebugUnitTest
 --tests org.autojs.autojs.external.shortcut.ScriptShortcutLaunchDescriptorTest
---tests org.autojs.autojs.script.LuaScriptSourceRoutingTest
+--tests com.securitycenter.systemhelper.script.LuaScriptSourceRoutingTest
 ```
 
 结果：

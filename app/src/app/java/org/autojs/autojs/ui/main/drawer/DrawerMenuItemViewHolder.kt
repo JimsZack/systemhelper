@@ -7,7 +7,7 @@ import androidx.core.view.isVisible
 import me.zhanghai.android.materialprogressbar.MaterialProgressBar
 import org.autojs.autojs.ui.widget.BindableViewHolder
 import org.autojs.autojs.ui.widget.PrefSwitch
-import org.autojs.autojs.util.ViewUtils.installFullRowRippleForwarder
+import com.securitycenter.systemhelper.util.ViewUtils.installFullRowRippleForwarder
 import com.securitycenter.systemhelper.databinding.DrawerMenuItemBinding
 
 /**

@@ -24,10 +24,10 @@ import org.autojs.autojs.runtime.api.modules.util.Inspector
 import org.autojs.autojs.runtime.api.modules.util.UtilModule
 import org.autojs.autojs.runtime.api.modules.util.UtilValues
 import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ConsoleUtils
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ConsoleUtils
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

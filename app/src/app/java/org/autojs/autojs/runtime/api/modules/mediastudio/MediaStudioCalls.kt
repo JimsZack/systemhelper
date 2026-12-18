@@ -23,7 +23,7 @@ import org.autojs.autojs.runtime.api.modules.SettleOnceCall
 import org.autojs.autojs.runtime.api.modules.toJsPromise
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.mediastudio.api.MediaStudioContract
 import org.autojs.plugin.mediastudio.api.MediaStudioErrorCodes
 import org.autojs.plugin.mediastudio.api.MediaStudioProgressKeys

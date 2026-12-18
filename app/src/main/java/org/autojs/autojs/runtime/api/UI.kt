@@ -10,7 +10,7 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.rhino.ProxyObject
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.Scriptable
 import java.util.concurrent.ConcurrentHashMap
 

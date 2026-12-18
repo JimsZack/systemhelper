@@ -78,7 +78,7 @@ class RuntimeAndroidTasksDeviceTest {
         val service=org.autojs.autojs.AutoJs.instance.scriptEngineService
         val listener=object:com.securitycenter.systemhelper.execution.ScriptExecutionListener {
             private fun record(execution:com.securitycenter.systemhelper.execution.ScriptExecution,error:Throwable?) {
-                val source=execution.source as? org.autojs.autojs.script.JavaScriptFileSource?:return
+                val source=execution.source as? com.securitycenter.systemhelper.script.JavaScriptFileSource?:return
                 if(source.file.canonicalPath.startsWith(root.path+File.separator))completed.add(JSONObject().put("file",source.file.name).put("success",error==null).put("error",error?.toString()?:JSONObject.NULL))
             }
             override fun onStart(execution:com.securitycenter.systemhelper.execution.ScriptExecution) {}

@@ -33,8 +33,8 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.console.ConsoleView
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.AfterClass

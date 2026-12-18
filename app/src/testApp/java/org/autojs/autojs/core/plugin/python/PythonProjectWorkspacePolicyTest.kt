@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.python
 
-import org.autojs.autojs.script.PythonProjectSource
+import com.securitycenter.systemhelper.script.PythonProjectSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.fail

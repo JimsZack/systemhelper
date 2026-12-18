@@ -14,7 +14,7 @@ import java.util.zip.ZipFile
 import org.autojs.autojs.engine.encryption.AdvancedEncryptionStandard
 import org.autojs.autojs.core.plugin.typescript.TypeScriptApkBuildCompiler
 import com.securitycenter.systemhelper.project.ProjectConfig
-import org.autojs.autojs.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.autojs.plugin.apkbuilder.template.ApkBuildRequestExtraKeys
 import org.autojs.plugin.apkbuilder.template.TypeScriptBuildStagingCipher

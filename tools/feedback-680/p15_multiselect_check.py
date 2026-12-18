@@ -192,7 +192,7 @@ function readClip(ids, tail) {
     let clip = null;
     while (Date.now() < until) {
         clip = onMain(() => {
-            let value = org.autojs.autojs.util.ClipboardUtils.getClip(gc.getContext());
+            let value = com.securitycenter.systemhelper.util.ClipboardUtils.getClip(gc.getContext());
             return value == null ? null : String(value);
         }).value;
         if (clip != null && clip !== MARKER) break;
@@ -220,7 +220,7 @@ function handle(cmd) {
             for (let i = 0; i < cmd.count; i++) gc.println(android.util.Log.INFO, 'p15ms new#' + i + ' filler during multi-select');
             sleep(800);
             return { done: true };
-        case 'mark': return { error: onMain(() => org.autojs.autojs.util.ClipboardUtils.setClip(gc.getContext(), MARKER)).error };
+        case 'mark': return { error: onMain(() => com.securitycenter.systemhelper.util.ClipboardUtils.setClip(gc.getContext(), MARKER)).error };
         case 'read': return readClip(cmd.ids || null, !!cmd.tail);
         case 'quit': return { done: true };
     }

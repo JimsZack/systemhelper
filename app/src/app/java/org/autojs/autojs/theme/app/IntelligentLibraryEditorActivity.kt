@@ -52,8 +52,8 @@ import org.autojs.autojs.theme.library.ColorLibraryRepository
 import org.autojs.autojs.theme.library.LibraryNaming
 import org.autojs.autojs.theme.widget.ThemeColorCheckBox
 import org.autojs.autojs.theme.widget.ThemeColorRadioButton
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtActivityIntelligentLibraryEditorBinding
 import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding

@@ -15,10 +15,10 @@ import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.QueryEvent
 import org.autojs.autojs.ui.main.ViewPagerFragment
 import org.autojs.autojs.ui.main.ViewStatesManageable
-import org.autojs.autojs.util.DocsUtils.INDEX_URL_SUFFIX
-import org.autojs.autojs.util.DocsUtils.getUrl
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WebViewUtils
+import com.securitycenter.systemhelper.util.DocsUtils.INDEX_URL_SUFFIX
+import com.securitycenter.systemhelper.util.DocsUtils.getUrl
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WebViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FragmentOnlineDocsBinding
 import org.greenrobot.eventbus.EventBus

@@ -42,9 +42,9 @@ import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.util.LocaleUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.LocaleUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject

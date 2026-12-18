@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.explorer
 
 import org.autojs.autojs.core.plugin.explorer.ExplorerM3uPlaylistPolicy
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 
 internal enum class ExplorerPrimaryAction {
     DOCUMENT_PREVIEWER,

@@ -1,9 +1,9 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.NodeEntryDirective
-import org.autojs.autojs.script.NodeProjectLaunchKind
-import org.autojs.autojs.script.NodeProjectLaunchSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.NodeEntryDirective
+import com.securitycenter.systemhelper.script.NodeProjectLaunchKind
+import com.securitycenter.systemhelper.script.NodeProjectLaunchSource
 import org.json.JSONObject
 import java.io.File
 import java.nio.charset.StandardCharsets

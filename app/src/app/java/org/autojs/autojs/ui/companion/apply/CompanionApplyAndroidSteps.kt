@@ -56,7 +56,7 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardStep
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardDialog
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardStates
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException

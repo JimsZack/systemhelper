@@ -7,9 +7,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.RootUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.CountDownLatch
 

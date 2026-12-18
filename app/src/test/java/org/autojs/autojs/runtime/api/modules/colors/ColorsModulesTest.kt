@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.colors
 
 import org.autojs.autojs.runtime.api.modules.ScriptModuleExpectations
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialRhino
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

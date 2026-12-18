@@ -17,7 +17,7 @@ Verification before branch integration:
 Build command:
 
 ```powershell
-.\gradlew.bat :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'org.autojs.autojs.pio.PFilesTest' --tests 'org.autojs.autojs.script.JavaScriptSourceTest' --tests 'org.autojs.autojs.ui.main.task.*' --console=plain
+.\gradlew.bat :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'org.autojs.autojs.pio.PFilesTest' --tests 'com.securitycenter.systemhelper.script.JavaScriptSourceTest' --tests 'org.autojs.autojs.ui.main.task.*' --console=plain
 ```
 
 Device test classes: `org.autojs.autojs.pio.PathDisplayInstrumentationTest` and `org.autojs.autojs.engine.NodeMediaProjectInstrumentationTest`, with instrumentation argument `mediaProjectRoot=/storage/emulated/0/Scripts/TestQ`.

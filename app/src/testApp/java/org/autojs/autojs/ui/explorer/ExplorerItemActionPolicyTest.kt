@@ -7,7 +7,7 @@ import org.autojs.autojs.core.plugin.allocate
 import org.autojs.autojs.core.plugin.explorer.ExplorerActionDescriptor
 import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import org.autojs.plugin.explorer.api.ExplorerActionValues
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

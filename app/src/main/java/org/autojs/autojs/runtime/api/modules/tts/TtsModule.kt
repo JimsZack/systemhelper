@@ -18,7 +18,7 @@ import org.autojs.autojs.runtime.api.tts.TtsQueueMode
 import org.autojs.autojs.runtime.api.tts.TtsService
 import org.autojs.autojs.runtime.api.tts.normalizeTtsEngineName
 import org.autojs.autojs.runtime.api.tts.normalizeTtsLanguageTag
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

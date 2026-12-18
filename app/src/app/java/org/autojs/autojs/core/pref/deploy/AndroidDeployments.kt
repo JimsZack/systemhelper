@@ -26,8 +26,8 @@ import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFont
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager
 import org.autojs.autojs.ui.edit.editor.ace.font.FontDownloadEvent
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.WorkingDirectoryPathPolicy
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryPathPolicy
 import java.io.File
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException

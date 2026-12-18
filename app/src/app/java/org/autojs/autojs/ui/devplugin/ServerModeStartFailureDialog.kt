@@ -5,9 +5,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.pluginclient.ServerStartFailure
 import com.securitycenter.systemhelper.pluginclient.ServerStartFailure.Kind
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

@@ -10,7 +10,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.epub.EpubBookOperations
 import org.autojs.autojs.runtime.api.epub.EpubScriptArguments
 import org.autojs.autojs.runtime.api.epub.EpubService
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 
 /**
  * The global `epub` object (plugin roadmap P6.1 and P6.2, appendix A.1, A.2 and A.4): `open(path | options)` /

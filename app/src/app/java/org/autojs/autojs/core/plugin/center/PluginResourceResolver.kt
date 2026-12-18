@@ -4,7 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.content.res.Configuration
 import org.autojs.autojs.core.pref.Language
-import org.autojs.autojs.util.LocaleUtils
+import com.securitycenter.systemhelper.util.LocaleUtils
 import java.util.Locale
 
 /**

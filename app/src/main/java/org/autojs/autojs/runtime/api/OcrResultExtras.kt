@@ -2,8 +2,8 @@ package org.autojs.autojs.runtime.api
 
 import android.os.Bundle
 import android.util.Log
-import org.autojs.autojs.util.RhinoUtils.newNativeArray
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeArray
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.json.JSONArray
 import org.json.JSONObject
 import org.mozilla.javascript.NativeArray

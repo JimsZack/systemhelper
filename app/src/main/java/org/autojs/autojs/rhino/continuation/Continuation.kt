@@ -3,7 +3,7 @@ package org.autojs.autojs.rhino.continuation
 import org.autojs.autojs.core.looper.Timer
 import org.autojs.autojs.rhino.AutoJsContext
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.ContinuationPending

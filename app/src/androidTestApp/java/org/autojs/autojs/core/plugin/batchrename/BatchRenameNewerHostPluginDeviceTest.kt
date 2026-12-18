@@ -22,7 +22,7 @@ import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.runtime.api.modules.files.BatchRenameScriptCodes
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.autojs.autojs.ui.explorer.ExplorerBatchRenamePluginUi
 import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenu
 import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenuEntry

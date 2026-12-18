@@ -10,8 +10,8 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.console.ConsoleImpl
 import org.autojs.autojs.engine.LuaPluginScriptEngine
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.script.LuaFileSource
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaFileSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.lua.runtime.api.LuaPluginActions
 import org.autojs.plugin.lua.runtime.api.LuaRuntimeContract

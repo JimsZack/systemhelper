@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.center
 
 import android.os.Build
 import org.autojs.autojs.runtime.api.modules.sysprops.SystemProperties
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File

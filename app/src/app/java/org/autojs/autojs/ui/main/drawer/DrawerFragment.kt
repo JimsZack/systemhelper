@@ -86,14 +86,14 @@ import org.autojs.autojs.ui.settings.TrashAndVersionHistorySettingsActivity
 import org.autojs.autojs.ui.storage.TrashActivity
 import org.autojs.autojs.ui.storage.VersionHistoryActivity
 import org.autojs.autojs.ui.wizard.SetupWizards
-import org.autojs.autojs.util.ActivityLaunchOptions
-import org.autojs.autojs.util.IntentUtils.App.exit
-import org.autojs.autojs.util.IntentUtils.App.restart
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.NotificationUtils
-import org.autojs.autojs.util.RomUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.MODE
+import com.securitycenter.systemhelper.util.ActivityLaunchOptions
+import com.securitycenter.systemhelper.util.IntentUtils.App.exit
+import com.securitycenter.systemhelper.util.IntentUtils.App.restart
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.NotificationUtils
+import com.securitycenter.systemhelper.util.RomUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.MODE
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FragmentDrawerBinding
@@ -103,7 +103,7 @@ import org.autojs.plugin.screencolorpicker.api.ScreenColorPickerContract
 import rikka.shizuku.Shizuku
 import java.lang.ref.WeakReference
 import java.util.Locale
-import org.autojs.autojs.util.App as UtilApp
+import com.securitycenter.systemhelper.util.App as UtilApp
 
 /**
  * Created by Stardust on Jan 30, 2017.

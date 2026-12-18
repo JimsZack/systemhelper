@@ -33,14 +33,14 @@ import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.Category
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.DEFAULT_FILTER
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.DEFAULT_VERSION_NAME
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ProcessLogger
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ProcessLogger
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityDisplayReleaseHistoryBinding
 

@@ -19,15 +19,15 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.storage.file.FileObservable
 import org.autojs.autojs.theme.ThemeColorHelper
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.tool.SimpleObserver
+import com.securitycenter.systemhelper.tool.SimpleObserver
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DialogUtils.toggleContentViewByItems
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.toggleContentViewByItems
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 

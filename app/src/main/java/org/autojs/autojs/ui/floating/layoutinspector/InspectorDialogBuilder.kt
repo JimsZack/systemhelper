@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.floating.layoutinspector
 import android.content.Context
 import android.view.ContextThemeWrapper
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.util.ContextUtils.withHostConfiguration
+import com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration
 import com.securitycenter.systemhelper.R
 
 /** All inspector dialogs share the host configuration and a surface-aware theme. */

@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules
 
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.VarScope

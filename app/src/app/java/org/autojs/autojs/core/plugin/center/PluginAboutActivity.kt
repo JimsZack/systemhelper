@@ -19,11 +19,11 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.settings.PluginReleaseHistorySources
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityPluginAboutBinding
 import com.securitycenter.systemhelper.databinding.ItemPluginAboutDeveloperBinding

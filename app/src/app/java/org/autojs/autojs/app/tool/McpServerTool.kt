@@ -23,8 +23,8 @@ import org.autojs.autojs.core.plugin.mcp.*
 import org.autojs.autojs.core.pref.keys.CredentialKeys
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.main.drawer.SocketItemHelper
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.BuildConfig
 import java.util.concurrent.atomic.AtomicLong

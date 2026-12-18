@@ -25,7 +25,7 @@ import androidx.savedstate.setViewTreeSavedStateRegistryOwner
 import androidx.activity.setViewTreeOnBackPressedDispatcherOwner
 import org.autojs.autojs.core.plugin.compose.ComposeActivityInsets
 import org.autojs.autojs.runtime.api.modules.colors.Colors
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.compose.api.interop.AndroidViewClaimsV1
 import org.json.JSONArray

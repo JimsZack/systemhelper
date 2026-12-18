@@ -35,11 +35,11 @@ import org.autojs.autojs.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.api.AppUtils
 import org.autojs.autojs.runtime.api.ScriptToast
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonProjectSource
-import org.autojs.autojs.script.PythonScriptSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.util.ClipboardUtils
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonProjectSource
+import com.securitycenter.systemhelper.script.PythonScriptSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.IPythonHostCapabilityBroker
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract

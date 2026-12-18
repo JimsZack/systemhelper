@@ -7,7 +7,7 @@ import android.widget.EditText
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.console.ConsoleImpl
 import org.autojs.autojs.core.console.ConsoleView
-import org.autojs.autojs.tool.UiHandler
+import com.securitycenter.systemhelper.tool.UiHandler
 import org.autojs.autojs.ui.log.LogActivity
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*

@@ -17,8 +17,8 @@ import com.securitycenter.systemhelper.permission.WriteSystemSettingsPermission
 import com.securitycenter.systemhelper.permission.XiaomiBackgroundPopupPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import com.securitycenter.systemhelper.service.NotificationService
-import org.autojs.autojs.util.RomUtils
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RomUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku
 

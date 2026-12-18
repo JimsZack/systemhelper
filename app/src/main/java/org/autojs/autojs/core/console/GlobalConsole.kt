@@ -3,7 +3,7 @@ package org.autojs.autojs.core.console
 import android.util.Log
 import org.autojs.autojs.core.console.log.Level
 import org.autojs.autojs.core.console.log.Logger
-import org.autojs.autojs.tool.UiHandler
+import com.securitycenter.systemhelper.tool.UiHandler
 
 /**
  * The process-wide console every runtime console forwards to. Besides retaining the entries it

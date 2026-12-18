@@ -11,8 +11,8 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
 import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
 import org.autojs.autojs.rhino.extension.MapExtensions.toNativeObject
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 

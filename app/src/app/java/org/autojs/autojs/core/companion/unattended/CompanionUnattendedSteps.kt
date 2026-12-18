@@ -34,7 +34,7 @@ import org.autojs.autojs.ui.settings.transfer.SettingsPluginSelection
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardStates
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import java.io.File
 import java.util.concurrent.atomic.AtomicBoolean
 

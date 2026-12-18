@@ -9,7 +9,7 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
-import org.autojs.autojs.util.NetworkUtils
+import com.securitycenter.systemhelper.util.NetworkUtils
 import java.net.Inet4Address
 
 /**

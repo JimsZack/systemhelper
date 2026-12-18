@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.imagequant
 
 import org.autojs.autojs.core.plugin.center.PluginAuthorizedState
 import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract
 
 internal object ImageQuantPluginPolicy {

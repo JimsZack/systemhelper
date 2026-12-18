@@ -14,11 +14,11 @@ import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.ui.dialog.InfoDialog
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.SnackExceptionHolder
-import org.autojs.autojs.util.StringUtils
-import org.autojs.autojs.util.StringUtils.dropBom
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.SnackExceptionHolder
+import com.securitycenter.systemhelper.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils.dropBom
 import com.securitycenter.systemhelper.R
 
 object EditableFileInfoDialogManager {

@@ -18,9 +18,9 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.ui.edit.theme.EditorChromePalette
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

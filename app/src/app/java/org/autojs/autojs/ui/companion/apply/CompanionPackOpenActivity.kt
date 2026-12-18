@@ -11,8 +11,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.core.companion.CompanionPackException
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

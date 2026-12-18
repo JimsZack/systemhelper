@@ -2,9 +2,9 @@ package org.autojs.autojs.engine
 
 import android.os.Bundle
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.script.NodeProjectLaunchOptions
-import org.autojs.autojs.script.NodeProjectLaunchSource
-import org.autojs.autojs.script.NodeProjectScriptSourceFactory
+import com.securitycenter.systemhelper.script.NodeProjectLaunchOptions
+import com.securitycenter.systemhelper.script.NodeProjectLaunchSource
+import com.securitycenter.systemhelper.script.NodeProjectScriptSourceFactory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

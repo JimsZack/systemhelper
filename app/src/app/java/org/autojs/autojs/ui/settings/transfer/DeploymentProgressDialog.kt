@@ -11,8 +11,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.flow.MutableStateFlow
 import org.autojs.autojs.core.pref.DeploymentKind
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.DisplayUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DisplayUtils
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

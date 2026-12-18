@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.pio.PFiles;
 import org.autojs.autojs.theme.ThemeColorHelper;
 import org.autojs.autojs.ui.explorer.ExplorerViewHelper;
 import org.autojs.autojs.ui.widget.BindableViewHolder;
-import org.autojs.autojs.util.ColorUtils;
+import com.securitycenter.systemhelper.util.ColorUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.ExplorerFirstCharIconBinding;
 import com.securitycenter.systemhelper.databinding.FileChooseListFileBinding;

@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.images
 
 import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
-import org.autojs.autojs.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils
 import org.opencv.core.Point
 import org.opencv.core.Rect
 import kotlin.math.atan2

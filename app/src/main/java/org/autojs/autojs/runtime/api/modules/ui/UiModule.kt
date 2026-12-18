@@ -28,9 +28,9 @@ import org.autojs.autojs.runtime.api.modules.compose.ComposeNode
 import org.autojs.autojs.runtime.api.modules.compose.ComposeNodeNativeObject
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues
 import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.NativeObject

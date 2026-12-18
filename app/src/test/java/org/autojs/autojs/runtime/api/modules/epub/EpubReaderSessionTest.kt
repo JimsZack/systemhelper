@@ -7,7 +7,7 @@ import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.ScriptBridges
 import org.autojs.autojs.runtime.api.epub.EpubScriptArguments
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.epub.api.EpubContract
 import org.autojs.plugin.epub.api.EpubErrorCodes
 import org.junit.After

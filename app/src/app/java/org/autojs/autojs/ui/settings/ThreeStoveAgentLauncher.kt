@@ -4,7 +4,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 

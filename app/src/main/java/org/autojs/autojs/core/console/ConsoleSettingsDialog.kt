@@ -5,9 +5,9 @@ import android.text.InputType
 import android.view.LayoutInflater
 import androidx.core.view.isVisible
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogConsoleSettingsBinding
 import kotlin.math.roundToInt

@@ -5,10 +5,10 @@ import org.autojs.autojs.core.looper.TimerCallbackRejectedException
 import org.autojs.autojs.rhino.AutoJsContext
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.VarScope

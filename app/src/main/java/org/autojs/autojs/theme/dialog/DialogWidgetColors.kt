@@ -15,7 +15,7 @@ import com.afollestad.materialdialogs.internal.ActionColorContrast
 import com.afollestad.materialdialogs.internal.MDTintHelper
 import com.google.android.material.textfield.TextInputLayout
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 
 /**

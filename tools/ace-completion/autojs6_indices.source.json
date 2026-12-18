@@ -791,8 +791,8 @@
         {
           "name": "getAppByAlias",
           "kind": "function",
-          "doc": "getAppByAlias(alias: App.Alias | string): org.autojs.autojs.util.App | null;",
-          "signature": "getAppByAlias(alias: App.Alias | string): org.autojs.autojs.util.App | null;"
+          "doc": "getAppByAlias(alias: App.Alias | string): com.securitycenter.systemhelper.util.App | null;",
+          "signature": "getAppByAlias(alias: App.Alias | string): com.securitycenter.systemhelper.util.App | null;"
         },
         {
           "name": "getInstalledApps",
@@ -1078,8 +1078,8 @@
         {
           "name": "getRootMode",
           "kind": "function",
-          "doc": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;",
-          "signature": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;"
+          "doc": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;",
+          "signature": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;"
         },
         {
           "name": "isRootAvailable",
@@ -2067,8 +2067,8 @@
         {
           "name": "getRootMode",
           "kind": "function",
-          "doc": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;",
-          "signature": "getRootMode(): org.autojs.autojs.util.RootUtils.RootMode;"
+          "doc": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;",
+          "signature": "getRootMode(): com.securitycenter.systemhelper.util.RootUtils.RootMode;"
         },
         {
           "name": "isRootAvailable",
@@ -9781,8 +9781,8 @@
         {
           "name": "brands",
           "kind": "variable",
-          "doc": "brands: org.autojs.autojs.util.RomUtils.Brand;",
-          "signature": "brands: org.autojs.autojs.util.RomUtils.Brand;"
+          "doc": "brands: com.securitycenter.systemhelper.util.RomUtils.Brand;",
+          "signature": "brands: com.securitycenter.systemhelper.util.RomUtils.Brand;"
         },
         {
           "name": "manufacturers",
@@ -9793,8 +9793,8 @@
         {
           "name": "roms",
           "kind": "variable",
-          "doc": "roms: org.autojs.autojs.util.RomUtils;",
-          "signature": "roms: org.autojs.autojs.util.RomUtils;"
+          "doc": "roms: com.securitycenter.systemhelper.util.RomUtils;",
+          "signature": "roms: com.securitycenter.systemhelper.util.RomUtils;"
         },
         {
           "name": "ensureReadPhoneStatePermission",
@@ -10401,8 +10401,8 @@
         {
           "name": "getEngines",
           "kind": "function",
-          "doc": "getEngines(): java.util.Set<org.autojs.autojs.engine.ScriptEngine<org.autojs.autojs.script.ScriptSource>>;",
-          "signature": "getEngines(): java.util.Set<org.autojs.autojs.engine.ScriptEngine<org.autojs.autojs.script.ScriptSource>>;"
+          "doc": "getEngines(): java.util.Set<org.autojs.autojs.engine.ScriptEngine<com.securitycenter.systemhelper.script.ScriptSource>>;",
+          "signature": "getEngines(): java.util.Set<org.autojs.autojs.engine.ScriptEngine<com.securitycenter.systemhelper.script.ScriptSource>>;"
         },
         {
           "name": "myEngine",
@@ -10970,8 +10970,8 @@
         {
           "name": "listDir",
           "kind": "function",
-          "doc": "listDir(path: string, filter?: org.autojs.autojs.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];",
-          "signature": "listDir(path: string, filter?: org.autojs.autojs.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];"
+          "doc": "listDir(path: string, filter?: com.securitycenter.systemhelper.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];",
+          "signature": "listDir(path: string, filter?: com.securitycenter.systemhelper.tool.Func1<string, java.lang.Boolean> | ((name: string) => boolean)): string[];"
         },
         {
           "name": "move",
@@ -36015,8 +36015,8 @@
         {
           "name": "kill",
           "kind": "function",
-          "doc": "kill(app: org.autojs.autojs.util.App | string): boolean;",
-          "signature": "kill(app: org.autojs.autojs.util.App | string): boolean;"
+          "doc": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;",
+          "signature": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;"
         },
         {
           "name": "currentPackage",
@@ -36110,8 +36110,8 @@
         {
           "name": "kill",
           "kind": "function",
-          "doc": "kill(app: org.autojs.autojs.util.App | string): boolean;",
-          "signature": "kill(app: org.autojs.autojs.util.App | string): boolean;"
+          "doc": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;",
+          "signature": "kill(app: com.securitycenter.systemhelper.util.App | string): boolean;"
         },
         {
           "name": "currentPackage",

@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.center
 
 import android.content.Context
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 

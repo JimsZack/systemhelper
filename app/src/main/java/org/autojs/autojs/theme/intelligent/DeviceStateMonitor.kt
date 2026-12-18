@@ -14,7 +14,7 @@ import org.autojs.autojs.core.accessibility.registry.A11yServiceRegistry
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.ScriptEngineManager
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 
 /**
  * Reads and watches the device facts of the device state sources (roadmap P3.3). Only the facts the active library

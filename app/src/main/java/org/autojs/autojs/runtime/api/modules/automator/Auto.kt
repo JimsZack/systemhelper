@@ -32,10 +32,10 @@ import org.autojs.autojs.runtime.api.modules.flow.FlowExecutor
 import org.autojs.autojs.runtime.api.modules.flow.WaitKind
 import org.autojs.autojs.runtime.api.modules.util.Java
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.callFunction
-import org.autojs.autojs.util.RhinoUtils.newNativeArray
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeArray
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

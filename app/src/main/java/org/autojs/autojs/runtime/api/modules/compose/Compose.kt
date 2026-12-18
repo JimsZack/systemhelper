@@ -4,7 +4,7 @@ import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.core.plugin.compose.ComposeUiError
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ui.TypeScriptTsxFragment
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.*
 import org.autojs.plugin.compose.api.catalog.ComponentCatalog
 import org.autojs.plugin.compose.api.catalog.ComponentInvocation

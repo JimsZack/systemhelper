@@ -9,7 +9,7 @@ import org.mozilla.javascript.Context;
 import java.io.File;
 import java.util.concurrent.atomic.AtomicInteger;
 
-import static org.autojs.autojs.util.RhinoUtils.isBackgroundThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isBackgroundThread;
 
 public class InterruptibleAndroidContextFactory extends AndroidContextFactory {
 

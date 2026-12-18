@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.model.explorer.ExplorerRefreshNotifier
 import org.autojs.autojs.storage.history.HistoryRepository
 import org.autojs.autojs.storage.history.TrashRepository
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import java.io.File
 
 /**

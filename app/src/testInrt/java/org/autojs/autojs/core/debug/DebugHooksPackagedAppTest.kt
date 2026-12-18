@@ -7,8 +7,8 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.runtime.api.modules.RuntimeModulesFixture
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

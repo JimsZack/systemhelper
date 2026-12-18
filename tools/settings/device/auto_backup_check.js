@@ -309,7 +309,7 @@ function notify() {
     cancelNotification();
     BLOCKED.getParentFile().mkdirs();
     files.write(BLOCKED.getPath(), 'x');
-    Packages.org.autojs.autojs.util.WorkingDirectoryUtils.setAbsolutePath(new File(BLOCKED, 'Scripts').getPath());
+    Packages.com.securitycenter.systemhelper.util.WorkingDirectoryUtils.setAbsolutePath(new File(BLOCKED, 'Scripts').getPath());
     var target = String(directory().getPath());
     try {
         check('working directory moved under a file', target.indexOf(String(BLOCKED.getPath())) === 0, target);

@@ -21,8 +21,8 @@ import androidx.core.view.doOnPreDraw
 import androidx.core.view.isVisible
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCategory
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

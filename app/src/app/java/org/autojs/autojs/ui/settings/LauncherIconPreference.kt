@@ -10,16 +10,16 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.core.pref.keys.GeneralKeys
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import org.autojs.autojs.theme.preference.MaterialListPreference
 import org.autojs.autojs.ui.common.NotAskAgainDialog
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.LauncherIconComponents
-import org.autojs.autojs.util.LauncherIconComponents.ALIAS_ADAPTIVE
-import org.autojs.autojs.util.LauncherIconComponents.ALIAS_TRANSPARENT_BACKGROUND
-import org.autojs.autojs.util.ShortcutUtils
-import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.LauncherIconComponents
+import com.securitycenter.systemhelper.util.LauncherIconComponents.ALIAS_ADAPTIVE
+import com.securitycenter.systemhelper.util.LauncherIconComponents.ALIAS_TRANSPARENT_BACKGROUND
+import com.securitycenter.systemhelper.util.ShortcutUtils
+import com.securitycenter.systemhelper.util.StringUtils.key
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 class LauncherIconPreference : MaterialListPreference, SharedPreferences.OnSharedPreferenceChangeListener {

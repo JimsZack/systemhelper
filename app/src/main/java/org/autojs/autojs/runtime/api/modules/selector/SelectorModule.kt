@@ -20,9 +20,9 @@ import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.ScriptModuleInstallation
 import org.autojs.autojs.runtime.api.modules.util.UtilValues
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError

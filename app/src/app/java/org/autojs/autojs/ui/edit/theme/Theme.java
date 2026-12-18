@@ -8,7 +8,7 @@ import androidx.annotation.NonNull;
 import com.securitycenter.systemhelper.model.editor.EditorColors;
 import com.securitycenter.systemhelper.model.editor.EditorTheme;
 import com.securitycenter.systemhelper.model.editor.TokenColor;
-import org.autojs.autojs.util.ColorUtils;
+import com.securitycenter.systemhelper.util.ColorUtils;
 
 import java.io.IOException;
 import java.io.InputStreamReader;

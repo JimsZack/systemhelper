@@ -26,7 +26,7 @@ import org.autojs.autojs.core.plugin.center.PluginInProcessCatalog
 import org.autojs.autojs.core.plugin.center.PluginInstalledIconResolver
 import org.autojs.autojs.core.plugin.center.PluginNativeAlignmentPolicy
 import org.autojs.autojs.core.plugin.nativealign.NativePageSize
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.io.File

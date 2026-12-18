@@ -13,7 +13,7 @@ import android.widget.TextView
 import androidx.annotation.ColorInt
 import androidx.core.content.ContextCompat
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.DrawableUtils
+import com.securitycenter.systemhelper.util.DrawableUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ToolbarMenuItemBinding
 

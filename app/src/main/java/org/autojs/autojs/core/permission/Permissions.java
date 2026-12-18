@@ -2,7 +2,7 @@ package org.autojs.autojs.core.permission;
 
 import android.content.Context;
 import android.content.Intent;
-import org.autojs.autojs.util.IntentUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission;
 
 import java.util.ArrayList;

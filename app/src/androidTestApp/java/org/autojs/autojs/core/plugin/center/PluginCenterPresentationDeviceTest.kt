@@ -12,7 +12,7 @@ import android.widget.ImageView
 import androidx.core.graphics.drawable.toBitmap
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.pref.Pref
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

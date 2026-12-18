@@ -17,10 +17,10 @@ import org.autojs.autojs.runtime.api.ScreenMetrics
 import org.autojs.autojs.runtime.api.modules.util.MorseCode
 import org.autojs.autojs.runtime.exception.ShouldNeverHappenException
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.DeviceUtils
-import org.autojs.autojs.util.NetworkUtils
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.DeviceUtils
+import com.securitycenter.systemhelper.util.NetworkUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.ScriptableObject.PERMANENT

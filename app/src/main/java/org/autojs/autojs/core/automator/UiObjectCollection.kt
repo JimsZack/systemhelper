@@ -4,8 +4,8 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.AccessibilityActionCompat
 import org.autojs.autojs.core.accessibility.UiSelector
 import org.autojs.autojs.rhino.extension.IterableExtensions.toHashCode
-import org.autojs.autojs.tool.Consumer
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.tool.Consumer
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Scriptable
 
 /**

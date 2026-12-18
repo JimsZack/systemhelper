@@ -1,6 +1,6 @@
 package org.autojs.autojs.storage.history
 
-import org.autojs.autojs.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils
 import java.nio.charset.Charset
 import java.nio.charset.StandardCharsets
 

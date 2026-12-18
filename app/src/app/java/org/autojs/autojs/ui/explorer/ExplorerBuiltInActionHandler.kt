@@ -17,7 +17,7 @@ import org.autojs.autojs.ui.floating.controller.FloatingControllerManager
 import org.autojs.autojs.ui.project.BuildActivity
 import org.autojs.autojs.core.plugin.autojs4.AutoJs4Comparison
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
-import org.autojs.autojs.util.Observers
+import com.securitycenter.systemhelper.util.Observers
 import com.securitycenter.systemhelper.R
 import java.io.File
 

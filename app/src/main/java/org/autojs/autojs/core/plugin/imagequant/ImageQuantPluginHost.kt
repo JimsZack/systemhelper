@@ -19,7 +19,7 @@ import org.autojs.autojs.core.plugin.center.PluginCapabilityResolver
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.runtime.api.PngQuantBridge
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract

@@ -34,10 +34,10 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonProjectLaunchPolicy
-import org.autojs.autojs.script.PythonProjectSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonProjectLaunchPolicy
+import com.securitycenter.systemhelper.script.PythonProjectSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.ui.log.LogActivity
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R

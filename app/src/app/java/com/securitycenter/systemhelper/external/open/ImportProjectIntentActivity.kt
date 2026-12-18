@@ -9,7 +9,7 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException

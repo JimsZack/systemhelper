@@ -13,7 +13,7 @@ function bytesOf(text) {
 }
 
 var P = Packages.org.autojs.autojs.storage.history;
-var OperationController = Packages.org.autojs.autojs.util.DialogUtils.OperationController;
+var OperationController = Packages.com.securitycenter.systemhelper.util.DialogUtils.OperationController;
 var Intent = android.content.Intent;
 var JFile = java.io.File;
 

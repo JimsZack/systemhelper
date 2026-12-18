@@ -15,9 +15,9 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.ui.edit.EditorView
 import org.autojs.autojs.ui.explorer.ExplorerView
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludeContentViewFromHorizontalNavigationBar
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludeContentViewFromHorizontalNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityTaskerEditBinding
 import org.json.JSONException

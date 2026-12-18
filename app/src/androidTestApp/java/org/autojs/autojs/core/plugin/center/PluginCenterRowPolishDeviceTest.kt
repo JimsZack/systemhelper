@@ -466,7 +466,7 @@ class PluginCenterRowPolishDeviceTest {
                     assertFalse("$label: ${row.resources.getResourceEntryName(id)} left out", row.findViewById<View>(id).shownIn(row))
                 }
                 if (item.isUpdatable) {
-                    val theme = org.autojs.autojs.util.ColorUtils.adjustColorForContrast(
+                    val theme = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(
                         row.context.getColor(R.color.window_background), org.autojs.autojs.theme.ThemeColorManager.colorPrimary, 4.5,
                     )
                     assertEquals("$label: an update colors the title", theme, row.findViewById<TextView>(R.id.title).currentTextColor)

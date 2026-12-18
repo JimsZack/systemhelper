@@ -9,7 +9,7 @@ import org.autojs.autojs.inrt.autojs.AutoJs
 import org.autojs.autojs.inrt.launch.GlobalProjectLauncher
 import com.securitycenter.systemhelper.project.ProjectConfig
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityMainInrtBinding
 

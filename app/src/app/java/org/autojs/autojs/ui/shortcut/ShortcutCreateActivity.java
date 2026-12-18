@@ -28,10 +28,10 @@ import com.securitycenter.systemhelper.external.shortcut.ScriptShortcutIntentFac
 import com.securitycenter.systemhelper.model.script.ScriptFile;
 import org.autojs.autojs.theme.ThemeColorManager;
 import org.autojs.autojs.theme.dialog.DialogWidgetColors;
-import org.autojs.autojs.util.BitmapUtils;
-import org.autojs.autojs.util.ColorUtils;
-import org.autojs.autojs.util.ShortcutUtils;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.BitmapUtils;
+import com.securitycenter.systemhelper.util.ColorUtils;
+import com.securitycenter.systemhelper.util.ShortcutUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.ShortcutCreateDialogBinding;
 import java.util.UUID;

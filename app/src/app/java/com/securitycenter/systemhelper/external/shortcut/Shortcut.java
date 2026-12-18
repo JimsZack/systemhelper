@@ -5,7 +5,7 @@ import android.content.Intent;
 import android.graphics.Bitmap;
 import android.os.Bundle;
 
-import org.autojs.autojs.util.BitmapUtils;
+import com.securitycenter.systemhelper.util.BitmapUtils;
 import com.securitycenter.systemhelper.R;
 
 /**

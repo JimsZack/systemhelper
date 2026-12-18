@@ -649,7 +649,7 @@
   },
   "validation": {
     "jvm": {
-      "name": "org.autojs.autojs.tool.ProcessExitHistoryTest",
+      "name": "com.securitycenter.systemhelper.tool.ProcessExitHistoryTest",
       "tests": "12",
       "skipped": "0",
       "failures": "0",

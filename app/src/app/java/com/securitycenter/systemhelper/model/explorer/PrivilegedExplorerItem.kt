@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.model.explorer
 
 import com.securitycenter.systemhelper.model.script.ScriptFile
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 
 /** Items whose paths are accessible through an authorized reader, not through the app's File API. */
 interface PrivilegedExplorerItem : ExplorerItem {

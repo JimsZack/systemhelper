@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api.modules.xlsx
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.xlsx.XlsxSheetHandle
 import org.autojs.autojs.runtime.api.xlsx.XlsxValues
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.NativeObject
 

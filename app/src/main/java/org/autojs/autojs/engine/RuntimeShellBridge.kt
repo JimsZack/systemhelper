@@ -6,7 +6,7 @@ import org.autojs.autojs.core.plugin.concurrentSnapshot
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.runtime.api.shell.ProcessTree
 import org.autojs.autojs.runtime.api.shell.ShellLauncher
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.ByteArrayOutputStream

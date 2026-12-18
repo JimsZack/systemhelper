@@ -14,7 +14,7 @@ import org.autojs.autojs.runtime.api.ai.AiRequestInput
 import org.autojs.autojs.runtime.api.ai.AiService
 import org.autojs.autojs.runtime.api.modules.toJsPromise
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Undefined
 

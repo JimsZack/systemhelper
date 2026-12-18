@@ -7,7 +7,7 @@ import org.autojs.autojs.core.debug.DebugFrontend
 import org.autojs.autojs.core.debug.DebugTarget
 import org.autojs.autojs.core.debug.StopReason
 import com.securitycenter.systemhelper.execution.ExecutionConfig
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.autojs.autojs.ui.edit.debug.EditorDebugger
 import org.junit.After
 import org.junit.Assert.assertEquals

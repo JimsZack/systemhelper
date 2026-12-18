@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.execution
 
 import com.google.gson.JsonParser
 import org.autojs.autojs.engine.ScriptEngine
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

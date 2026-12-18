@@ -1,6 +1,6 @@
 package org.autojs.autojs.storage.history
 
-import org.autojs.autojs.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.EnvironmentUtils
 
 /**
  * Internal storage root and logical path helpers shared by trash and version history.

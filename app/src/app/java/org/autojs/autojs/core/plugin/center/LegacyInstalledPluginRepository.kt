@@ -11,7 +11,7 @@ import android.os.Build
 import androidx.core.content.pm.PackageInfoCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.util.StringUtils.truncateForSafeBinder
+import com.securitycenter.systemhelper.util.StringUtils.truncateForSafeBinder
 import com.securitycenter.systemhelper.R
 import java.io.File
 

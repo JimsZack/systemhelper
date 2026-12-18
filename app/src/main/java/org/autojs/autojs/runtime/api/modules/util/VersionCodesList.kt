@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.util
 
 import android.os.Build
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.ScriptableObject.PERMANENT
 import org.mozilla.javascript.ScriptableObject.READONLY

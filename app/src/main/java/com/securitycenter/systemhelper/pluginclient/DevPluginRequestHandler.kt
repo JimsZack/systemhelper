@@ -11,8 +11,8 @@ import com.google.gson.JsonElement
 import com.google.gson.JsonObject
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.io.File

@@ -28,8 +28,8 @@ import androidx.annotation.Nullable;
 
 import org.autojs.autojs.core.accessibility.NodeInfo;
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView;
-import org.autojs.autojs.util.ColorUtils;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ColorUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.util.ArrayList;

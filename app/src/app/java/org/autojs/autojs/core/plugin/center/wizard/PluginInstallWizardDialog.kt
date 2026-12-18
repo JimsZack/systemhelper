@@ -16,8 +16,8 @@ import org.autojs.autojs.ui.wizard.WizardProfile
 import org.autojs.autojs.ui.wizard.WizardProfileController
 import org.autojs.autojs.ui.wizard.WizardSelectionPolicy
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogWizardBinding
 import kotlin.math.roundToInt

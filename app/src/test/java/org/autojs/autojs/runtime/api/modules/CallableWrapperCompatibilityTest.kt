@@ -6,8 +6,8 @@ import org.autojs.autojs.runtime.api.modules.automator.RootAutomatorNativeObject
 import org.autojs.autojs.runtime.api.modules.http.RequestBuilderHelper
 import org.autojs.autojs.runtime.api.modules.http.ResponseBodyNativeObject
 import org.autojs.autojs.runtime.api.modules.zip.ZipNativeObject
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.junit.After
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame

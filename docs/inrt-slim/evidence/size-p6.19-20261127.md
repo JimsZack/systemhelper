@@ -169,7 +169,7 @@ resources.arsc 2,362,128 字节 (不压缩存储, zip 内 2,362,128 字节), 全
 | org.autojs.autojs.theme | 2,660 | 0.27 |
 | okhttp3 | 2,759 | 0.27 |
 | androidx.work | 2,736 | 0.26 |
-| org.autojs.autojs.util | 1,909 | 0.25 |
+| com.securitycenter.systemhelper.util | 1,909 | 0.25 |
 | org.jsoup | 2,609 | 0.23 |
 | j$.time | 1,891 | 0.22 |
 | androidx.recyclerview | 2,160 | 0.21 |
@@ -232,7 +232,7 @@ resources.arsc 2,362,128 字节 (不压缩存储, zip 内 2,362,128 字节), 全
 | kotlinx.serialization.internal | 1,017 | 0.07 |
 | androidx.constraintlayout.core.state | 605 | 0.07 |
 | com.google.gson.internal | 762 | 0.07 |
-| org.autojs.autojs.script | 686 | 0.07 |
+| com.securitycenter.systemhelper.script | 686 | 0.07 |
 | androidx.webkit | 939 | 0.07 |
 | j$.nio | 1,095 | 0.07 |
 | j$.time.chrono | 606 | 0.07 |

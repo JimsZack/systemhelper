@@ -10,9 +10,9 @@ import org.autojs.autojs.runtime.api.ai.AiAgentArguments
 import org.autojs.autojs.runtime.api.ai.AiAgentService
 import org.autojs.autojs.runtime.api.modules.AugmentMembers
 import org.autojs.autojs.runtime.api.modules.toJsPromise
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.ScriptableObject
 

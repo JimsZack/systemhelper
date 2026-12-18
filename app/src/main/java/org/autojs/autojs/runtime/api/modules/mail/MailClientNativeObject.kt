@@ -22,11 +22,11 @@ import org.autojs.autojs.runtime.api.mail.MailScriptArguments
 import org.autojs.autojs.runtime.api.mail.MailScriptOptions
 import org.autojs.autojs.runtime.api.mail.MailScriptValues
 import org.autojs.autojs.runtime.api.mail.MailService
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.autojs.plugin.mail.api.MailContract
 import org.autojs.plugin.mail.api.MailErrorCodes
 import org.mozilla.javascript.Callable

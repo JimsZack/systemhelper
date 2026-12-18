@@ -11,7 +11,7 @@ import androidx.core.widget.TextViewCompat
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorMutable
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 
 /**
  * The colors of the multi-select bar (the action mode) of the log page, after the theme color like the toolbar it covers

@@ -29,7 +29,7 @@ import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.runtime.api.AppUtils
 import org.autojs.autojs.ui.dialog.InfoDialog
 import org.autojs.autojs.ui.dialog.InfoDialogItems
-import org.autojs.autojs.util.DialogUtils.makeSettingsLaunchable
+import com.securitycenter.systemhelper.util.DialogUtils.makeSettingsLaunchable
 import org.autojs.autojs.core.plugin.installer.PackageInstallRouter
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.packagearchive.AndroidPackageArchive

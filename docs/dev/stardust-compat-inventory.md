@@ -97,7 +97,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `com.stardust.autojs.runtime.api.Events` | `org.autojs.autojs.runtime.api.Events` | 21 / 22 / 23 | app |
 | `com.stardust.automator.GlobalActionAutomator` | `org.autojs.autojs.core.automator.GlobalActionAutomator` | 18 / 18 / 27 | compat |
 | `com.stardust.autojs.core.util.Shell` | `org.autojs.autojs.runtime.api.Shell` | 14 / 14 / 14 | app |
-| `com.stardust.util.IntentExtras` | `org.autojs.autojs.tool.IntentExtras` | 11 / 11 / 11 | compat |
+| `com.stardust.util.IntentExtras` | `com.securitycenter.systemhelper.tool.IntentExtras` | 11 / 11 / 11 | compat |
 | `com.stardust.autojs.core.image.Colors` | `org.autojs.autojs.core.image.Colors` | 9 / 9 / 9 | compat |
 | `com.stardust.autojs.runtime.api.AbstractConsole` | `org.autojs.autojs.runtime.api.AbstractConsole` | 9 / 10 / 9 | compat |
 | `com.stardust.autojs.runtime.api.Threads` | `org.autojs.autojs.runtime.api.Threads` | 9 / 10 / 16 | app |
@@ -105,7 +105,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `com.stardust.autojs.runtime.api.Dialogs` | `org.autojs.autojs.runtime.api.Dialogs` | 8 / 8 / 8 | app |
 | `com.stardust.autojs.runtime.api.Engines` | `org.autojs.autojs.runtime.api.Engines` | 8 / 8 / 10 | app |
 | `com.stardust.pio.PFile` | `org.autojs.autojs.pio.PFile` | 8 / 8 / 10 | compat |
-| `com.stardust.util.DeveloperUtils` | `org.autojs.autojs.util.DeveloperUtils` | 8 / 9 / 8 | compat |
+| `com.stardust.util.DeveloperUtils` | `com.securitycenter.systemhelper.util.DeveloperUtils` | 8 / 9 / 8 | compat |
 | `com.stardust.automator.simple_action.ActionFactory` | `org.autojs.autojs.core.automator.action.ActionFactory` | 7 / 7 / 7 | app |
 | `com.stardust.pio.PWritableTextFile` | `org.autojs.autojs.pio.PWritableTextFile` | 7 / 7 / 7 | compat |
 | `com.stardust.autojs.core.util.ScriptPromiseAdapter` | `org.autojs.autojs.runtime.api.ScriptPromiseAdapter` | 5 / 5 / 5 | compat |
@@ -113,21 +113,21 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `com.stardust.util.BackPressedHandler` | `org.autojs.autojs.event.BackPressedHandler` | 5 / 5 / 5 | compat |
 | `com.stardust.autojs.core.image.ColorFinder` | `org.autojs.autojs.core.image.ColorFinder` | 4 / 4 / 14 | app |
 | `com.stardust.automator.simple_action.FilterAction` | `org.autojs.autojs.core.automator.action.FilterAction` | 4 / 4 / 4 | app |
-| `com.stardust.util.ArrayUtils` | `org.autojs.autojs.util.ArrayUtils` | 4 / 4 / 4 | compat |
-| `com.stardust.util.SimpleCache` | `org.autojs.autojs.tool.SimpleCache` | 4 / 4 / 4 | compat |
+| `com.stardust.util.ArrayUtils` | `com.securitycenter.systemhelper.util.ArrayUtils` | 4 / 4 / 4 | compat |
+| `com.stardust.util.SimpleCache` | `com.securitycenter.systemhelper.tool.SimpleCache` | 4 / 4 / 4 | compat |
 | `com.stardust.automator.filter.BooleanFilter` | `org.autojs.autojs.core.automator.filter.BooleanFilter` | 3 / 3 / 3 | app |
 | `com.stardust.automator.filter.Selector` | `org.autojs.autojs.core.automator.filter.Selector` | 3 / 3 / 4 | app |
 | `com.stardust.automator.simple_action.SearchTargetAction` | `org.autojs.autojs.core.automator.action.SearchTargetAction` | 3 / 3 / 3 | app |
-| `com.stardust.util.MapBuilder` | `org.autojs.autojs.tool.MapBuilder` | 3 / 3 / 3 | compat |
-| `com.stardust.util.StateObserver` | `org.autojs.autojs.tool.StateObserver` | 3 / 3 / 3 | compat |
+| `com.stardust.util.MapBuilder` | `com.securitycenter.systemhelper.tool.MapBuilder` | 3 / 3 / 3 | compat |
+| `com.stardust.util.StateObserver` | `com.securitycenter.systemhelper.tool.StateObserver` | 3 / 3 / 3 | compat |
 | `com.stardust.autojs.core.image.TemplateMatching` | `org.autojs.autojs.core.image.TemplateMatching` | 2 / 2 / 13 | app |
 | `com.stardust.autojs.runtime.api.Plugins` | `org.autojs.autojs.runtime.api.Plugins` | 2 / 2 / 10 | app |
 | `com.stardust.automator.filter.BoundsFilter` | `org.autojs.autojs.core.automator.filter.BoundsFilter` | 2 / 2 / 5 | app |
 | `com.stardust.automator.simple_action.SearchUpTargetAction` | `org.autojs.autojs.core.automator.action.SearchUpTargetAction` | 2 / 2 / 2 | app |
 | `com.stardust.util.AdvancedEncryptionStandard` | `org.autojs.autojs.engine.encryption.AdvancedEncryptionStandard` | 2 / 2 / 2 | compat |
 | `com.stardust.util.MD5` | `org.autojs.autojs.inrt.launch.MD5` | 2 / 2 / 2 | compat |
-| `com.stardust.util.Objects` | `org.autojs.autojs.util.Objects` | 2 / 2 / 2 | compat |
-| `com.stardust.util.SparseArrayEntries` | `org.autojs.autojs.tool.SparseArrayEntries` | 2 / 2 / 2 | compat |
+| `com.stardust.util.Objects` | `com.securitycenter.systemhelper.util.Objects` | 2 / 2 / 2 | compat |
+| `com.stardust.util.SparseArrayEntries` | `com.securitycenter.systemhelper.tool.SparseArrayEntries` | 2 / 2 / 2 | compat |
 | `com.stardust.autojs.core.accessibility.AccessibilityServiceUsher` | `org.autojs.autojs.core.accessibility.AccessibilityServiceUsher` | 1 / 1 / 2 | compat |
 | `com.stardust.automator.ActionArgument` | `org.autojs.autojs.core.automator.ActionArgument` | 1 / 1 / 1 | compat |
 | `com.stardust.automator.filter.Filter` | `org.autojs.autojs.core.automator.filter.Filter` | 1 / 1 / 1 | app |
@@ -139,10 +139,10 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 | `com.stardust.pio.PRandomAccessBinaryFile` | `org.autojs.autojs.pio.PRandomAccessBinaryFile` | 1 / 1 / 1 | compat |
 | `com.stardust.pio.PReadableBinaryFile` | `org.autojs.autojs.pio.PReadableBinaryFile` | 1 / 1 / 1 | compat |
 | `com.stardust.pio.UncheckedIOException` | `org.autojs.autojs.pio.UncheckedIOException` | 1 / 1 / 1 | compat |
-| `com.stardust.util.AssetsCache` | `org.autojs.autojs.util.AssetsCache` | 1 / 1 / 1 | compat |
+| `com.stardust.util.AssetsCache` | `com.securitycenter.systemhelper.util.AssetsCache` | 1 / 1 / 1 | compat |
 | `com.stardust.util.DrawerAutoClose` | `org.autojs.autojs.ui.widget.DrawerAutoClose` | 1 / 1 / 1 | compat |
-| `com.stardust.util.LimitedHashMap` | `org.autojs.autojs.tool.LimitedHashMap` | 1 / 1 / 1 | compat |
-| `com.stardust.util.NetworkUtils` | `org.autojs.autojs.util.NetworkUtils` | 1 / 1 / 10 | compat |
+| `com.stardust.util.LimitedHashMap` | `com.securitycenter.systemhelper.tool.LimitedHashMap` | 1 / 1 / 1 | compat |
+| `com.stardust.util.NetworkUtils` | `com.securitycenter.systemhelper.util.NetworkUtils` | 1 / 1 / 10 | compat |
 
 - 覆盖率低且核心的类 (不适合别名, 需保留兼容副本): `UiObject` (42/69, 宿主 107), `UiSelector` (9/41), `UiObjectCollection` (9/36), `ScriptRuntime` (25/39), `ConsoleImpl` (13/17 对 91), `ProjectConfig` (25/30 对 65), `DynamicLayoutInflater` (9/22) 等.
 - 建议: 若实施方案 2, 第一批只做 `runtime.api.*` (Files, Device, Images, Events, Threads, Timers, Dialogs, Engines, AbstractShell, AbstractConsole), `core.util.Shell`, `pio.PFiles` / `PFile` / `PWritableTextFile` / `PReadableTextFile` 与 `core.image.Colors` 这 ~18 个类, 每条别名附编译期签名对照测试 (参数与返回类型, 不只是方法名); `automator.*` 与 UI 膨胀相关类不做. (维护者 2026-10-12 确认按此实施, 结果见第 10 节.)
@@ -237,7 +237,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 
 ### 11.2 BEST_EFFORT 的已知缺口 (来自移除前的普查, 按脚本可见规则)
 
-- `com.stardust.app.DialogUtils` -> `org.autojs.autojs.util.DialogUtils`: missing `static isActivityContext(android.content.Context): boolean`
+- `com.stardust.app.DialogUtils` -> `com.securitycenter.systemhelper.util.DialogUtils`: missing `static isActivityContext(android.content.Context): boolean`
 - `com.stardust.app.FragmentPagerAdapterBuilder` -> `org.autojs.autojs.app.FragmentPagerAdapterBuilder`: missing `OnInstantiate(int, androidx.fragment.app.Fragment): void`
 - `com.stardust.app.GlobalAppContext` -> `org.autojs.autojs.app.GlobalAppContext`: missing `static getString(int): java.lang.String`; missing `static getString(int, java.lang.Object[]): java.lang.String`; missing `static getColor(int): int`; missing `static toast(java.lang.String): void`; missing `static toast(int): void`; missing `static toast(int, java.lang.Object[]): void`
 - `com.stardust.autojs.AutoJs` -> `org.autojs.autojs.AutoJs`: missing `ensureAccessibilityServiceEnabled(): void`; missing `getScriptEngineManager(): org.autojs.autojs.engine.ScriptEngineManager`; missing `getAccessibilityActionRecorder(): org.autojs.autojs.core.record.accessibility.AccessibilityActionRecorder`; missing `waitForAccessibilityServiceEnabled(): void`; nested class `com.stardust.autojs.AutoJs$AccessibilityBridgeImpl` has no host counterpart `org.autojs.autojs.AutoJs$AccessibilityBridgeImpl`; nested class `com.stardust.autojs.AutoJs$ScreenCaptureRequesterImpl` has no host counterpart `org.autojs.autojs.AutoJs$ScreenCaptureRequesterImpl`
@@ -306,7 +306,7 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 - `com.stardust.autojs.runtime.api.Media` -> `org.autojs.autojs.runtime.api.Media`: nested class `com.stardust.autojs.runtime.api.Media$MediaPlayerWrapper` has no host counterpart `org.autojs.autojs.runtime.api.Media$MediaPlayerWrapper`
 - `com.stardust.autojs.runtime.api.Sensors` -> `org.autojs.autojs.runtime.api.Sensors`: nested class `com.stardust.autojs.runtime.api.Sensors$SensorEventEmitter` has no host counterpart `org.autojs.autojs.runtime.api.Sensors$SensorEventEmitter`
 - `com.stardust.autojs.runtime.api.UI` -> `org.autojs.autojs.runtime.api.UI`: nested class `com.stardust.autojs.runtime.api.UI$Drawables` has no host counterpart `org.autojs.autojs.runtime.api.UI$Drawables`
-- `com.stardust.autojs.script.JsBeautifier` -> `org.autojs.autojs.script.JsBeautifier`: missing constructor `<init>(android.view.View, java.lang.String)` (host constructors: <init>(android.view.View))
+- `com.stardust.autojs.script.JsBeautifier` -> `com.securitycenter.systemhelper.script.JsBeautifier`: missing constructor `<init>(android.view.View, java.lang.String)` (host constructors: <init>(android.view.View))
 - `com.stardust.automator.GlobalActionAutomator` -> `org.autojs.autojs.core.automator.GlobalActionAutomator`: missing constructor `<init>(android.os.Handler, kotlin.jvm.functions.Function0)` (host constructors: <init>(android.content.Context, android.os.Handler, org.aut; params differ `gestureAsync(long, long, int[][]): void` vs host `gestureAsync(long, long, int[][], android.accessibilityservice.AccessibilityService$GestureResu; params differ `gesturesAsync(android.accessibilityservice.GestureDescription$StrokeDescription[]): void` vs host `gesturesAsync(android.accessibilityservice.Ges
 - `com.stardust.automator.UiObject` -> `org.autojs.autojs.core.automator.UiObject`: missing `isHierarchically(): boolean`; params differ `find(com.stardust.automator.UiGlobalSelector): org.autojs.autojs.core.automator.UiObjectCollection` vs host `find(org.autojs.autojs.core.accessib; params differ `findOne(com.stardust.automator.UiGlobalSelector): org.autojs.autojs.core.automator.UiObject` vs host `findOne(org.autojs.autojs.core.accessibilit; missing `findByText(java.lang.String): java.util.List`; missing `findByViewId(java.lang.String): java.util.List`; missing `getACTION_APPEND_TEXT(): int`; params differ `createRoot(android.view.accessibility.AccessibilityNodeInfo, org.autojs.autojs.core.accessibility.AccessibilityNodeInfoAllocator): org.autojs.aut
 - `com.stardust.automator.UiObjectCollection` -> `org.autojs.autojs.core.automator.UiObjectCollection`: missing `indexOf(org.autojs.autojs.core.automator.UiObject): int`; missing `lastIndexOf(org.autojs.autojs.core.automator.UiObject): int`; params differ `find(com.stardust.automator.UiGlobalSelector): org.autojs.autojs.core.automator.UiObjectCollection` vs host `find(org.autojs.autojs.core.accessib; params differ `findOne(com.stardust.automator.UiGlobalSelector): org.autojs.autojs.core.automator.UiObject` vs host `findOne(org.autojs.autojs.core.accessibilit
@@ -315,10 +315,10 @@ py E:/.cache/user-temp/claude/.../scratchpad/stardust_inventory.py   # 本次使
 - `com.stardust.automator.filter.Filter` -> `org.autojs.autojs.core.automator.filter.Filter`: params differ `filter(org.autojs.autojs.core.automator.UiObject): boolean` vs host `filter(org.autojs.autojs.core.automator.UiNode): boolean`
 - `com.stardust.automator.filter.IntFilter` -> `org.autojs.autojs.core.automator.filter.IntFilter`: missing field `static Companion: org.autojs.autojs.core.automator.filter.IntFilter$Companion`; missing constructor `<init>(org.autojs.autojs.core.automator.filter.IntFilter$IntProperty, int)` (host constructors: <init>(org.autojs.autojs.core.automator.fil; params differ `filter(org.autojs.autojs.core.automator.UiObject): boolean` vs host `filter(org.autojs.autojs.core.automator.UiNode): boolean; filter(org.autojs.; params differ `filter(org.autojs.autojs.core.automator.UiObject): boolean` vs host `filter(org.autojs.autojs.core.automator.UiNode): boolean; filter(org.autojs.; nested class `com.stardust.automator.filter.IntFilter$Companion` has no host counterpart `org.autojs.autojs.core.automator.filter.IntFilter$Companion`; nested class `com.stardust.automator.filter.IntFilter$IntProperty` has no host counterpart `org.autojs.autojs.core.automator.filter.IntFilter$IntProperty`
 - `com.stardust.automator.search.SearchAlgorithm` -> `org.autojs.autojs.core.automator.search.SearchAlgorithm`: params differ `search(org.autojs.autojs.core.automator.UiObject, org.autojs.autojs.core.automator.filter.Filter, int): java.util.ArrayList` vs host `search(N, o
-- `com.stardust.util.ClipboardUtil` -> `org.autojs.autojs.util.ClipboardUtils`: (simple name differs from the host class)
-- `com.stardust.util.IntentUtil` -> `org.autojs.autojs.util.IntentUtils`: (simple name differs from the host class)
-- `com.stardust.util.MimeTypes` -> `org.autojs.autojs.util.MimeTypesUtils`: (simple name differs from the host class)
-- `com.stardust.util.SdkVersionUtil` -> `org.autojs.autojs.util.SdkVersionUtils`: (simple name differs from the host class)
+- `com.stardust.util.ClipboardUtil` -> `com.securitycenter.systemhelper.util.ClipboardUtils`: (simple name differs from the host class)
+- `com.stardust.util.IntentUtil` -> `com.securitycenter.systemhelper.util.IntentUtils`: (simple name differs from the host class)
+- `com.stardust.util.MimeTypes` -> `com.securitycenter.systemhelper.util.MimeTypesUtils`: (simple name differs from the host class)
+- `com.stardust.util.SdkVersionUtil` -> `com.securitycenter.systemhelper.util.SdkVersionUtils`: (simple name differs from the host class)
 - `com.stardust.util.UnderuseExecutors` -> `org.autojs.autojs.concurrent.UnderUseExecutors`: (simple name differs from the host class)
 - `com.stardust.view.accessibility.AccessibilityNodeInfoAllocator` -> `org.autojs.autojs.core.accessibility.AccessibilityNodeInfoAllocator`: missing `getGlobal(): org.autojs.autojs.core.accessibility.AccessibilityNodeInfoAllocator`
 - `com.stardust.view.accessibility.AccessibilityNotificationObserver` -> `org.autojs.autojs.core.accessibility.AccessibilityNotificationObserver`: missing `getTexts(): java.util.List`

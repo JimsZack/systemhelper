@@ -6,8 +6,8 @@ import android.os.Looper
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallTarget
-import org.autojs.autojs.util.DialogUtils.applyProgressThemeColorTintLists
-import org.autojs.autojs.util.DialogUtils.setProgressNumberFormatByBytes
+import com.securitycenter.systemhelper.util.DialogUtils.applyProgressThemeColorTintLists
+import com.securitycenter.systemhelper.util.DialogUtils.setProgressNumberFormatByBytes
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicLong

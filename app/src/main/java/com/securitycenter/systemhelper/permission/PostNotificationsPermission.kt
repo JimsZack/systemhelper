@@ -10,9 +10,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.runtime.api.Permissions
 import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.NotificationUtils
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.NotificationUtils
 import com.securitycenter.systemhelper.R
 import java.util.WeakHashMap
 

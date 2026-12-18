@@ -10,7 +10,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptDispatchQueueOverflowExceptio
 import org.autojs.autojs.runtime.api.terminal.TerminalOutputReader
 import org.autojs.autojs.runtime.api.terminal.TerminalScriptArguments
 import org.autojs.autojs.runtime.api.terminal.TerminalService
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.autojs.plugin.terminal.api.TerminalContract
 import org.autojs.plugin.terminal.api.TerminalErrorCodes
 import org.mozilla.javascript.Callable

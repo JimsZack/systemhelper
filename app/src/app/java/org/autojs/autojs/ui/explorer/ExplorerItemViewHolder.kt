@@ -35,7 +35,7 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import com.securitycenter.systemhelper.model.explorer.WorkspaceFileProvider
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.script.AutoJs4ScriptSource
+import com.securitycenter.systemhelper.script.AutoJs4ScriptSource
 import com.securitycenter.systemhelper.pio.PFile
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.theme.ThemeColorManagerCompat
@@ -47,9 +47,9 @@ import org.autojs.autojs.ui.main.scripts.ImageInfoDialogManager
 import org.autojs.autojs.ui.main.scripts.MediaInfoDialogManager
 import org.autojs.autojs.ui.widget.BindableViewHolder
 import org.autojs.autojs.ui.widget.FirstCharView
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.FileUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ExplorerFileBinding
 import com.securitycenter.systemhelper.databinding.ExplorerFirstCharIconBinding

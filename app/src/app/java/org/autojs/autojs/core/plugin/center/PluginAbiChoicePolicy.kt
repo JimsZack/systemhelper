@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.center
 
-import org.autojs.autojs.util.AndroidUtils.Abi
+import com.securitycenter.systemhelper.util.AndroidUtils.Abi
 
 /**
  * Created by Claude (Opus 5.5) on Nov 26, 2026.
@@ -63,8 +63,8 @@ object PluginAbiChoicePolicy {
 
     /**
      * The ABIs the automatic pick tries in order: those of the SystemHelper process that the device supports, then the device
-     * list ([org.autojs.autojs.util.AndroidUtils.processPreferredAbiList]).
-     * zh-CN: 自动挑选依次尝试的 ABI: 设备支持的 SystemHelper 进程的 ABI, 然后是设备列表 ([org.autojs.autojs.util.AndroidUtils.processPreferredAbiList]).
+     * list ([com.securitycenter.systemhelper.util.AndroidUtils.processPreferredAbiList]).
+     * zh-CN: 自动挑选依次尝试的 ABI: 设备支持的 SystemHelper 进程的 ABI, 然后是设备列表 ([com.securitycenter.systemhelper.util.AndroidUtils.processPreferredAbiList]).
      */
     fun preferredAbis(processAbis: List<String>, deviceAbis: List<String>): List<String> =
         (processAbis.filter(deviceAbis::contains) + deviceAbis).distinct()

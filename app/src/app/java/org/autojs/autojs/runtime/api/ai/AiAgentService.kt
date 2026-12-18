@@ -11,8 +11,8 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
 import org.autojs.autojs.runtime.api.modules.ai.AgentRunNativeObject
 import org.autojs.autojs.runtime.api.modules.ai.AiAsyncDispatcher
-import org.autojs.autojs.util.WorkingDirectoryUtils
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
 import org.autojs.autojs.app.GlobalAppContext
 import java.io.Closeable
 import java.io.File

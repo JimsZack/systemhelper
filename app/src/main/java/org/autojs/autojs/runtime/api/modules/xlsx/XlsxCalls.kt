@@ -19,9 +19,9 @@ import org.autojs.autojs.runtime.api.xlsx.XlsxValues
 import org.autojs.autojs.runtime.api.xlsx.XlsxWork
 import org.autojs.autojs.runtime.api.xlsx.XlsxWorkbookHandle
 import org.autojs.autojs.runtime.api.xlsx.XlsxWriterHandle
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.Scriptable

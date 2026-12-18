@@ -13,7 +13,7 @@ import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.script.JvmFileSource
+import com.securitycenter.systemhelper.script.JvmFileSource
 import org.autojs.autojs.ui.log.LogActivity
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.jvmsource.api.JvmDexRuntimeProfile

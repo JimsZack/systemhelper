@@ -6,7 +6,7 @@ import android.widget.EdgeEffect
 import androidx.preference.PreferenceFragmentCompat
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 
 /**

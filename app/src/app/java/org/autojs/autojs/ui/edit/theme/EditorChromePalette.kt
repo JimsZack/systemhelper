@@ -17,7 +17,7 @@ import android.util.LayoutDirection
 import android.view.Menu
 import androidx.annotation.ColorInt
 import androidx.core.graphics.drawable.DrawableCompat
-import org.autojs.autojs.util.ViewUtils.applyColorFilterWith
+import com.securitycenter.systemhelper.util.ViewUtils.applyColorFilterWith
 import org.xmlpull.v1.XmlPullParser
 
 /**

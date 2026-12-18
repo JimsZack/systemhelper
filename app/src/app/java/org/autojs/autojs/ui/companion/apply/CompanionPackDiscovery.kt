@@ -16,10 +16,10 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardStates
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.Date

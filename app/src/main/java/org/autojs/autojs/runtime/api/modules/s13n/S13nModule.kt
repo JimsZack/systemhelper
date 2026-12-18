@@ -7,7 +7,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.colors.ColorNativeObject
 import org.autojs.autojs.runtime.api.modules.cvt.ByteUnits
 import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeDate

@@ -17,7 +17,7 @@ import kotlinx.coroutines.withTimeoutOrNull
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.edit.EditActivity
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.common.api.AutoJs6CreateScriptContract
 import java.io.Closeable

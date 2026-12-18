@@ -7,8 +7,8 @@ import org.autojs.autojs.core.console.log.LogConfigurator
 import org.autojs.autojs.core.console.log.LogManager
 import com.securitycenter.systemhelper.permission.DisplayOverOtherAppsPermission
 import org.autojs.autojs.runtime.api.modules.colors.Colors
-import org.autojs.autojs.util.ConsoleUtils
-import org.autojs.autojs.util.DisplayUtils
+import com.securitycenter.systemhelper.util.ConsoleUtils
+import com.securitycenter.systemhelper.util.DisplayUtils
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File

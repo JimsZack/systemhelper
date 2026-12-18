@@ -1,11 +1,11 @@
 package com.securitycenter.systemhelper.pio
 
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.script.NodeProjectJavaScriptFileSource
+import com.securitycenter.systemhelper.script.NodeProjectJavaScriptFileSource
 import org.autojs.autojs.timing.IntentTask
 import org.autojs.autojs.ui.main.task.Task
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Test

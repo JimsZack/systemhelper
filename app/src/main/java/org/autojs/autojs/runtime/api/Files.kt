@@ -8,8 +8,8 @@ import com.securitycenter.systemhelper.pio.PFiles.read
 import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.tool.Func1
-import org.autojs.autojs.util.EnvironmentUtils.externalStoragePath
+import com.securitycenter.systemhelper.tool.Func1
+import com.securitycenter.systemhelper.util.EnvironmentUtils.externalStoragePath
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.File.separator

@@ -22,8 +22,8 @@ import org.autojs.autojs.engine.compile.CompileSupport
 import org.autojs.autojs.engine.compile.NodeCompiledExecution
 import org.autojs.autojs.engine.compile.RhinoCompiledExecution
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import org.autojs.plugin.typescript.api.TypeScriptCompilerContract
 import java.io.File
 import java.io.IOException

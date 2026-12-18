@@ -12,7 +12,7 @@ import android.os.UserManager
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
-import org.autojs.autojs.util.App as PresetApp
+import com.securitycenter.systemhelper.util.App as PresetApp
 
 /**
  * Read-only package queries of the Node / Bun app module that follow the Rhino app module (api-coverage P3.1a):

@@ -8,7 +8,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.api.modules.toJsPromise
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.terminal.api.TerminalErrorCodes
 import org.mozilla.javascript.Scriptable
 import java.io.Closeable

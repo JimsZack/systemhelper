@@ -25,7 +25,7 @@ var SAMPLE = [
 ];
 
 var KEYS = [
-    { id: 'working_directory_history', res: R.string.key_working_directory_history, read: function () { return org.autojs.autojs.util.WorkingDirectoryUtils.INSTANCE.getHistory(); } },
+    { id: 'working_directory_history', res: R.string.key_working_directory_history, read: function () { return com.securitycenter.systemhelper.util.WorkingDirectoryUtils.INSTANCE.getHistory(); } },
     { id: 'pc_server_address_history', res: R.string.key_pc_server_address_history, read: function () { return org.autojs.autojs.pluginclient.JsonSocketClient.Companion.getServerAddressHistory(); } },
     { id: 'ignored_updates', res: R.string.key_ignored_updates, read: null },
 ];

@@ -7,8 +7,8 @@ import android.os.Build
 import android.os.IBinder
 import android.util.Log
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.tool.ForegroundServiceCreator
-import org.autojs.autojs.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
+import com.securitycenter.systemhelper.tool.ForegroundServiceCreator
+import com.securitycenter.systemhelper.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
 import com.securitycenter.systemhelper.R
 
 /**

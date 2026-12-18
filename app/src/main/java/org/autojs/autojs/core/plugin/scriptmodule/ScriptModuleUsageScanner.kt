@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.scriptmodule
 
-import org.autojs.autojs.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import java.io.File
 
 /**

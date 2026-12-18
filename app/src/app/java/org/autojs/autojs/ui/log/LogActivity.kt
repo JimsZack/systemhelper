@@ -23,9 +23,9 @@ import org.autojs.autojs.core.pref.keys.ConsoleKeys
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.edit.EditActivity
-import org.autojs.autojs.util.IntentUtils.startSafelyWithOptions
-import org.autojs.autojs.util.ViewUtils.showToast
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafelyWithOptions
+import com.securitycenter.systemhelper.util.ViewUtils.showToast
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityLogBinding
 import java.io.File

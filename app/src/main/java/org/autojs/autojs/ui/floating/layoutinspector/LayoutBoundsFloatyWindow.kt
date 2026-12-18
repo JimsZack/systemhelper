@@ -15,8 +15,8 @@ import org.autojs.autojs.ui.floating.LayoutFloatyWindow
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchBar
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchSession
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView
-import org.autojs.autojs.util.EventUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.EventUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

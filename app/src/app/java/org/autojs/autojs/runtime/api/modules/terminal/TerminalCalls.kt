@@ -5,10 +5,10 @@ import com.google.gson.JsonParser
 import com.google.gson.JsonPrimitive
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.autojs.plugin.terminal.api.TerminalErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeObject

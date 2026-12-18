@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.floating.codegen
 import android.content.Context
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.core.accessibility.NodeInfo
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 
 /**
  * "Generate code" of the layout inspection as the host offers it through [HostUi.Delegate.layoutCodeGeneration]

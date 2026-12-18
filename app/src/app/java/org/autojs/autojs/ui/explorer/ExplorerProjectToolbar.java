@@ -17,7 +17,7 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerItem;
 import com.securitycenter.systemhelper.model.explorer.Explorers;
 import com.securitycenter.systemhelper.pio.PFile;
 import com.securitycenter.systemhelper.project.ProjectConfig;
-import org.autojs.autojs.script.PythonProjectLaunchPolicy;
+import com.securitycenter.systemhelper.script.PythonProjectLaunchPolicy;
 import org.autojs.autojs.ui.project.BuildActivity;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.ExplorerProjectToolbarBinding;

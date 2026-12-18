@@ -30,7 +30,7 @@ try {
         receipt.viewClass = String(ui.web.getClass().getName());
         ui.web.loadUrl(config.url);
     } else if (config.route === "docs") {
-        if (!Packages.org.autojs.autojs.util.DocsUtils.isOfflineSourceSelected()) {
+        if (!Packages.com.securitycenter.systemhelper.util.DocsUtils.isOfflineSourceSelected()) {
             throw new Error("Select offline documentation before running this case");
         }
         let intent = new android.content.Intent(activity, Packages.org.autojs.autojs.ui.doc.DocumentationActivity);
@@ -42,9 +42,9 @@ try {
         let preview = new java.io.File(folder, "index.html");
         files.write(preview.getAbsolutePath(), config.html);
         receipt.previewPath = String(preview.getAbsolutePath());
-        let uri = Packages.org.autojs.autojs.util.IntentUtils.getUriOfFile(
+        let uri = Packages.com.securitycenter.systemhelper.util.IntentUtils.getUriOfFile(
             context, preview.getAbsolutePath(), Packages.org.autojs.autojs.external.fileprovider.AppFileProvider.AUTHORITY);
-        let parentUri = Packages.org.autojs.autojs.util.IntentUtils.getUriOfFile(
+        let parentUri = Packages.com.securitycenter.systemhelper.util.IntentUtils.getUriOfFile(
             context, folder.getAbsolutePath(), Packages.org.autojs.autojs.external.fileprovider.AppFileProvider.AUTHORITY);
         // HTML Previewer 1.1 uses the audited v2 Explorer Action contract, not ACTION_VIEW.
         let extras = Packages.org.autojs.plugin.explorer.api.ExplorerActionIntentExtras;

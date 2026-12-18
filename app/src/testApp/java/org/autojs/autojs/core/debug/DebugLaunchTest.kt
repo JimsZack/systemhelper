@@ -6,9 +6,9 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.core.plugin.typescript.TypeScriptPreparation
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

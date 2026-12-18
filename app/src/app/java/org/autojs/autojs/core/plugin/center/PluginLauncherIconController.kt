@@ -26,7 +26,7 @@ import kotlinx.coroutines.withContext
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
 import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import java.util.concurrent.FutureTask

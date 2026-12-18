@@ -5,7 +5,7 @@ import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import com.securitycenter.systemhelper.model.explorer.ExplorerRefreshNotifier
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File

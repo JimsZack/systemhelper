@@ -39,7 +39,7 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import org.autojs.autojs.theme.app.ColorSelectBaseActivity
 import org.autojs.autojs.theme.app.ColorSelectActivity
 import org.autojs.autojs.theme.dialog.DialogActionColors

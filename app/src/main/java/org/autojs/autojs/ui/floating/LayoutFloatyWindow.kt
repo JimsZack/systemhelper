@@ -29,9 +29,9 @@ import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchBar
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorSearchSession
 import org.autojs.autojs.ui.floating.layoutinspector.search.InspectorMatchView
 import org.autojs.autojs.ui.widget.BubblePopupMenu
-import org.autojs.autojs.util.ContextUtils.withHostConfiguration
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import kotlin.concurrent.thread
 import kotlin.reflect.KFunction0

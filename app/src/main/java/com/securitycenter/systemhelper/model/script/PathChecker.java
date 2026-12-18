@@ -9,7 +9,7 @@ import android.os.Build;
 import android.os.Environment;
 import android.text.TextUtils;
 
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.io.File;

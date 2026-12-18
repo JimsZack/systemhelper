@@ -5,7 +5,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.engine.encryption.AdvancedEncryptionStandard
 import org.autojs.autojs.engine.encryption.ScriptEncryption
-import org.autojs.autojs.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract
 import org.json.JSONArray
 import org.junit.After

@@ -12,7 +12,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptFunction
 import org.autojs.autojs.runtime.api.modules.ScriptGlobal
 import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues
-import org.autojs.autojs.util.StringUtils.looseMatches
+import com.securitycenter.systemhelper.util.StringUtils.looseMatches
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject

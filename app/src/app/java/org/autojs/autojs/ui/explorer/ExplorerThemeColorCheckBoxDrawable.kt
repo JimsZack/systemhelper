@@ -13,7 +13,7 @@ import android.util.TypedValue
 import androidx.core.content.res.ResourcesCompat
 import androidx.core.graphics.ColorUtils.setAlphaComponent
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 import org.xmlpull.v1.XmlPullParser
 import kotlin.math.roundToInt

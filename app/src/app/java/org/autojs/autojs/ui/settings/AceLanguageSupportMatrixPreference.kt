@@ -9,8 +9,8 @@ import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.LanguageSupp
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.LocalCompletionSupport
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.SemanticSupport
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorLspPreferences.SyntaxSupport
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 
 class AceLanguageSupportMatrixPreference : MaterialPreference {

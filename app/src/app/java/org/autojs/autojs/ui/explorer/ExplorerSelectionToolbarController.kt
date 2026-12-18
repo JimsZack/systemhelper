@@ -26,8 +26,8 @@ import androidx.core.widget.ImageViewCompat
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ExplorerSelectionActionBinding
 import com.securitycenter.systemhelper.databinding.ExplorerViewBinding

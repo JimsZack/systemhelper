@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.shell
 
-import org.autojs.autojs.util.ProcessUtils
+import com.securitycenter.systemhelper.util.ProcessUtils
 import java.io.File
 
 /**

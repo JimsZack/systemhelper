@@ -7,9 +7,9 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.autojs.autojs.engine.encryption.ScriptEncryption.decrypt
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.EncryptedScriptFileHeader
-import org.autojs.autojs.script.EncryptedScriptFileHeader.isValidFile
-import org.autojs.autojs.util.FileUtils.TYPE.JAVASCRIPT
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader.isValidFile
+import com.securitycenter.systemhelper.util.FileUtils.TYPE.JAVASCRIPT
 import org.mozilla.javascript.commonjs.module.provider.ModuleSource
 import java.io.*
 import java.io.File.separator

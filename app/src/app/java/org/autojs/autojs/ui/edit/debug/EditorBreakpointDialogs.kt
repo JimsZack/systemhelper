@@ -13,7 +13,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.debug.HitCondition
 import org.autojs.autojs.core.debug.LogMessageTemplate
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import com.securitycenter.systemhelper.R
 
 /**

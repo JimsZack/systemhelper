@@ -12,13 +12,13 @@ import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackageMessages;
 import org.autojs.autojs.core.ui.UiContentHost;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
-import org.autojs.autojs.script.JavaScriptSource;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.JavaScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.mozilla.javascript.ContinuationPending;
 
-import static org.autojs.autojs.util.RhinoUtils.isBackgroundThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isBackgroundThread;
 
 /**
  * Created by Stardust on Jul 28, 2017.

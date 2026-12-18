@@ -10,7 +10,7 @@ try {
     android.webkit.WebView.setWebContentsDebuggingEnabled(true);
     ui.layout(<vertical bg="#ffffff"><text text="SDK 37 WebView file access" padding="8"/><webview id="web" w="*" h="*"/></vertical>);
     activity.getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-    let contextUtils = Packages.org.autojs.autojs.util.ContextUtils;
+    let contextUtils = Packages.com.securitycenter.systemhelper.util.ContextUtils;
     let themed = new android.view.ContextThemeWrapper(activity, android.R.style.Theme_Material_Light);
     let parent = new android.widget.FrameLayout(themed);
     let child = ui.inflate(<text text="Parent theme context probe"/>, parent, false);

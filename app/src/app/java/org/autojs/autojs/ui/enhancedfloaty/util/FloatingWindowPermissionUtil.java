@@ -5,7 +5,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.provider.Settings;
 import com.securitycenter.systemhelper.annotation.ReservedForCompatibility;
-import org.autojs.autojs.util.IntentUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
 
 /**
  * Created by Stardust on Mar 10, 2017.

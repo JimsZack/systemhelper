@@ -36,10 +36,10 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardStep
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardDialog
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.LauncherIconComponents
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.LauncherIconComponents
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityCompanionPackApplyBinding
 import java.io.File

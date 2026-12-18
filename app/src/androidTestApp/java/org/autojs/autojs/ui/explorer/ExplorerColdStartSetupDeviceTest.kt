@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.ExplorerKeys.PaneStartDirectory
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.ui.widget.MultiColumnGroup
 import org.autojs.autojs.ui.widget.MultiColumnMode
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeTrue

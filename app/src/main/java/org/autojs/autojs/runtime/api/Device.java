@@ -24,9 +24,9 @@ import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.api.modules.sysprops.SystemProperties;
-import org.autojs.autojs.util.DeviceUtils;
-import org.autojs.autojs.util.RomUtils;
-import org.autojs.autojs.util.RomUtils.Brand;
+import com.securitycenter.systemhelper.util.DeviceUtils;
+import com.securitycenter.systemhelper.util.RomUtils;
+import com.securitycenter.systemhelper.util.RomUtils.Brand;
 import com.securitycenter.systemhelper.R;
 
 import java.net.NetworkInterface;

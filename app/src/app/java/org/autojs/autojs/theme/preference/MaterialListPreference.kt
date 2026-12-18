@@ -8,8 +8,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 
 open class MaterialListPreference : MaterialDialogPreference {

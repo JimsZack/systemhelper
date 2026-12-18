@@ -31,9 +31,9 @@ import org.autojs.autojs.core.plugin.center.download.PluginInstallCoordinator.Ro
 import org.autojs.autojs.core.plugin.installer.InstallerPluginHost
 import org.autojs.autojs.core.plugin.installer.PackageInstallRouter
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.installer.api.InstallerContract
 import java.lang.ref.WeakReference

@@ -28,7 +28,7 @@ import java.util.concurrent.FutureTask
 import org.autojs.autojs.engine.ScriptEngine
 import org.autojs.autojs.engine.ScriptEngineManager
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import org.autojs.autojs.theme.library.ColorSelectionStore
 
 /**

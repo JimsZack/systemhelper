@@ -13,7 +13,7 @@ import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.disposables.CompositeDisposable
 import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.pref.keys.HistoryKeys
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.autojs.core.pref.PrefRx
 import org.autojs.autojs.storage.history.HistoryCleanupUi
 import org.autojs.autojs.storage.history.HistoryDatabase
@@ -23,7 +23,7 @@ import org.autojs.autojs.storage.history.TrashPreviewController
 import org.autojs.autojs.storage.history.TrashRepository
 import org.autojs.autojs.storage.history.TrashRestoreController
 import org.autojs.autojs.ui.settings.TrashAndVersionHistorySettingsActivity
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityTrashBinding
 import java.io.File

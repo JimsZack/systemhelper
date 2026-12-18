@@ -13,10 +13,10 @@ import org.autojs.autojs.runtime.api.installer.InstallerScriptOptions
 import org.autojs.autojs.runtime.api.installer.InstallerScriptValues
 import org.autojs.autojs.runtime.api.installer.InstallerService
 import org.autojs.autojs.runtime.api.modules.ScriptDispatchQueueOverflowException
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.autojs.plugin.installer.api.InstallerErrorCodes
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.NativeObject

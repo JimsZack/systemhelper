@@ -13,11 +13,11 @@ import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
 import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
 import org.autojs.autojs.runtime.api.modules.colors.Colors
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.coerceIntNumber
-import org.autojs.autojs.util.RhinoUtils.coerceNumber
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.js_date_parseString
-import org.autojs.autojs.util.TimeUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceIntNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.js_date_parseString
+import com.securitycenter.systemhelper.util.TimeUtils
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeDate

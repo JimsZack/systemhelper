@@ -4,10 +4,10 @@ import android.content.Context
 import android.os.ParcelFileDescriptor
 import android.system.Os
 import android.system.OsConstants
-import org.autojs.autojs.util.OsConstantsCompat
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonProjectLaunchPolicy
-import org.autojs.autojs.script.PythonProjectSource
+import com.securitycenter.systemhelper.util.OsConstantsCompat
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonProjectLaunchPolicy
+import com.securitycenter.systemhelper.script.PythonProjectSource
 import org.autojs.plugin.python.runtime.api.PythonEntryMode
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContractException

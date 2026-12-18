@@ -11,7 +11,7 @@ import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Compan
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.COMMAND_SCRIPT_RUN
 import com.securitycenter.systemhelper.pluginclient.RemoteScriptLifecycle.Companion.NOT_STARTED
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame

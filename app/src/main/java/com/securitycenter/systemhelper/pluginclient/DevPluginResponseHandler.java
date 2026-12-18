@@ -20,12 +20,12 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerRefreshNotifier;
 import com.securitycenter.systemhelper.model.script.Scripts;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.project.ProjectLauncher;
-import org.autojs.autojs.script.ScriptSource;
-import org.autojs.autojs.script.StringScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
+import com.securitycenter.systemhelper.script.StringScriptSource;
 import org.autojs.autojs.ui.error.ErrorDialogActivity;
-import org.autojs.autojs.util.MD5Utils;
-import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs.util.WorkingDirectoryUtils;
+import com.securitycenter.systemhelper.util.MD5Utils;
+import com.securitycenter.systemhelper.util.ViewUtils;
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.io.ByteArrayInputStream;

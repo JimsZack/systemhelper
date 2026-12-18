@@ -22,9 +22,9 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityDisplayScrollableContentBinding
 

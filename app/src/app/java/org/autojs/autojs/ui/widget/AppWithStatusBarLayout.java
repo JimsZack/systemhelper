@@ -11,7 +11,7 @@ import android.view.Window;
 import androidx.annotation.Nullable;
 import com.google.android.material.appbar.AppBarLayout;
 import kotlin.Unit;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 
 /**
  * Created by Stardust on Aug 22, 2017.

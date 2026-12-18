@@ -87,7 +87,7 @@ var OLD_EXPRESSIONS = {
     'ThemeColorManager.defaultThemeColor.colorPrimary': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorPrimary(); },
     'ThemeColorManager.defaultThemeColor.colorPrimaryDark': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorPrimaryDark(); },
     'ThemeColorManager.defaultThemeColor.colorAccent': function () { return org.autojs.autojs.theme.ThemeColorManager.defaultThemeColor.getColorAccent(); },
-    'if (!isInrt) NetworkUtils.getGatewayAddress() else NetworkUtils.DEFAULT_IP_ADDRESS': function () { return org.autojs.autojs.util.NetworkUtils.INSTANCE.getGatewayAddress(); },
+    'if (!isInrt) NetworkUtils.getGatewayAddress() else NetworkUtils.DEFAULT_IP_ADDRESS': function () { return com.securitycenter.systemhelper.util.NetworkUtils.INSTANCE.getGatewayAddress(); },
     'AceEditorFont.IOSEVKA.preferenceValue': function () { return org.autojs.autojs.ui.edit.editor.ace.AceEditorFont.IOSEVKA.getPreferenceValue(); },
     'DEFAULT_FILE_TYPES': function () { return lspList('getDEFAULT_FILE_TYPES'); },
     'DEFAULT_DECLARATION_GROUPS': function () { return lspList('getDEFAULT_DECLARATION_GROUPS'); },
@@ -196,7 +196,7 @@ var CALLERS = {
     AppearanceKeys: function () {
         var A = Keys.AppearanceKeys;
         var Language = org.autojs.autojs.core.pref.Language;
-        var ViewUtils = org.autojs.autojs.util.ViewUtils.INSTANCE;
+        var ViewUtils = com.securitycenter.systemhelper.util.ViewUtils.INSTANCE;
         var ThemeColor = org.autojs.autojs.theme.ThemeColor;
         check('appearance-language', function () {
             touch(A.APP_LANGUAGE);
@@ -236,7 +236,7 @@ var CALLERS = {
     },
     GeneralKeys: function () {
         var G = Keys.GeneralKeys;
-        var DocsUtils = org.autojs.autojs.util.DocsUtils;
+        var DocsUtils = com.securitycenter.systemhelper.util.DocsUtils;
         check('general-restart-strategy', function () {
             touch(G.RESTART_STRATEGY);
             G.RESTART_STRATEGY.set(key('key_restart_strategy_scheduled'), true);
@@ -294,7 +294,7 @@ var CALLERS = {
         });
         check('explorer-working-directory', function () {
             var stored = sp.getString(E.WORKING_DIRECTORY.getName(), null);
-            var path = String(org.autojs.autojs.util.WorkingDirectoryUtils.getPath());
+            var path = String(com.securitycenter.systemhelper.util.WorkingDirectoryUtils.getPath());
             info('working directory stored ' + stored + ', path ' + path);
             return path.length > 0 && same(E.WORKING_DIRECTORY.get(), stored === null ? context.getString(res.getIdentifier('default_value_working_directory', 'string', pkg)) : stored) || 'path ' + path;
         });
@@ -471,7 +471,7 @@ var CALLERS = {
                 C.SERVER_MODE_RESTORE_ON_LAUNCH, C.SERVER_MODE_NOTIFY_CONNECTION_CHANGES, C.SERVER_MODE_LAN_DISCOVERY];
             var bad = keys.filter(function (k) { return !same(k.get(), sp.getBoolean(k.getName(), String(k.defaultOrNull()) === 'true')); }).map(function (k) { return String(k.getName()); });
             if (bad.length) return bad.join(' ');
-            var gateway = org.autojs.autojs.util.NetworkUtils.INSTANCE.getGatewayAddress();
+            var gateway = com.securitycenter.systemhelper.util.NetworkUtils.INSTANCE.getGatewayAddress();
             return expect(C.SERVER_ADDRESS.get(), sp.getString(C.SERVER_ADDRESS.getName(), gateway), 'server address');
         });
     },

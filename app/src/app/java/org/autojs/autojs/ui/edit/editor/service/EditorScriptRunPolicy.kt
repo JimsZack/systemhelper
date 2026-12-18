@@ -1,8 +1,8 @@
 package org.autojs.autojs.ui.edit.editor.service
 
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.JvmSourceKind
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JvmSourceKind
+import com.securitycenter.systemhelper.script.LuaScriptSource
 import com.securitycenter.systemhelper.BuildConfig
 
 /** Selects the temporary source suffix used to route an editor-buffer execution. */

@@ -3,7 +3,7 @@ package org.autojs.autojs.engine;
 import com.securitycenter.systemhelper.execution.ExecutionConfig;
 import com.securitycenter.systemhelper.execution.ScriptExecution;
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 import org.junit.Test;
 
 import java.util.Collections;

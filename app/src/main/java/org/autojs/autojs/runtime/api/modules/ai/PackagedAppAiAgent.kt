@@ -5,8 +5,8 @@ import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.AugmentMembers
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime

@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import org.autojs.autojs.ui.explorer.ExplorerPathMenuSections.FavoriteAction
 import org.autojs.autojs.ui.main.FloatingActionMenu
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 
 /**

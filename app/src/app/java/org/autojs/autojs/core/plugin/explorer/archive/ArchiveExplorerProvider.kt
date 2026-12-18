@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerProvider
 import com.securitycenter.systemhelper.model.script.ScriptFile
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 
 internal sealed class ArchiveExplorerItem(
     val entryId: String,

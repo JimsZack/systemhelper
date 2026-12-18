@@ -34,10 +34,10 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.automator.DumpArguments
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.DisplayUtils.toRoundIntX
-import org.autojs.autojs.util.DisplayUtils.toRoundIntY
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.DisplayUtils.toRoundIntX
+import com.securitycenter.systemhelper.util.DisplayUtils.toRoundIntY
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable
 import org.opencv.core.Point

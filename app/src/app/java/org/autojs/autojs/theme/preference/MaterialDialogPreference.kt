@@ -4,7 +4,7 @@ import android.content.Context
 import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
 import com.afollestad.materialdialogs.MaterialDialog.OptionMenuItemSpec
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R
 
 open class MaterialDialogPreference : MaterialPreference {

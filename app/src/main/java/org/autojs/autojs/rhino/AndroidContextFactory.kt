@@ -6,7 +6,7 @@ import org.autojs.autojs.core.debug.DebugHooks
 import org.autojs.autojs.core.pref.keys.ExtensibilityKeys
 import org.autojs.autojs.runtime.ScriptBridges
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils.isBackgroundThread
+import com.securitycenter.systemhelper.util.RhinoUtils.isBackgroundThread
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.VarScope

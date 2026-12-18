@@ -26,10 +26,10 @@ import com.securitycenter.systemhelper.permission.XiaomiBackgroundPopupPermissio
 import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow
-import org.autojs.autojs.util.App
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.start
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.App
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.start
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 import java.net.URI

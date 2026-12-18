@@ -26,9 +26,9 @@ import io.reactivex.Observable;
 import io.reactivex.android.schedulers.AndroidSchedulers;
 import org.autojs.autojs.app.OnActivityResultDelegate;
 import org.autojs.autojs.theme.widget.ThemeColorSwipeRefreshLayout;
-import org.autojs.autojs.tool.ImageSelector;
-import org.autojs.autojs.util.ContextUtils;
-import org.autojs.autojs.util.IntentUtils;
+import com.securitycenter.systemhelper.tool.ImageSelector;
+import com.securitycenter.systemhelper.util.ContextUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.util.Arrays;

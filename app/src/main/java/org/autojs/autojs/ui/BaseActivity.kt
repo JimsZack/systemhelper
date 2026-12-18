@@ -18,9 +18,9 @@ import org.autojs.autojs.core.accessibility.AccessibilityServiceAutoStart
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.theme.ThemeChangeNotifier
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.LocaleUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludeContentViewFromHorizontalNavigationBar
+import com.securitycenter.systemhelper.util.LocaleUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludeContentViewFromHorizontalNavigationBar
 import com.securitycenter.systemhelper.R
 
 /**

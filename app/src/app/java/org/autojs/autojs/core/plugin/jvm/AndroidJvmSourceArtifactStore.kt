@@ -5,7 +5,7 @@ import android.os.ParcelFileDescriptor
 import android.system.ErrnoException
 import android.system.Os
 import android.system.OsConstants
-import org.autojs.autojs.util.OsConstantsCompat
+import com.securitycenter.systemhelper.util.OsConstantsCompat
 import org.autojs.plugin.jvmsource.api.JvmSourcePayloadKind
 import java.io.File
 import java.io.FileInputStream
@@ -38,7 +38,7 @@ internal class AndroidJvmSourceArtifactStore(
     ): JvmSourceInputSnapshot {
         check(!closed.get()) { "JVM source artifact store is closed" }
         require(maximumBytes > 0L)
-        val sourceKind = requireNotNull(org.autojs.autojs.script.JvmSourceKind.fromFileName(file.name)) {
+        val sourceKind = requireNotNull(com.securitycenter.systemhelper.script.JvmSourceKind.fromFileName(file.name)) {
             "JVM source snapshot requires a recognized source extension"
         }
         JvmSourceR1Policy.requireSupportedFileName(sourceKind, file.name)

@@ -7,7 +7,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptFunction
 import org.autojs.autojs.runtime.api.modules.ScriptInvoke
 import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.util.UtilValues
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.autojs.plugin.pinyin4j.api.Pinyin4jRomanizationSystems
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeObject

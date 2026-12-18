@@ -5,9 +5,9 @@ import android.util.AttributeSet
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.StringUtils.key
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 
 class EditorPinchToZoomPreference : MaterialPreference {

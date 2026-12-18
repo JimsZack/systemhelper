@@ -1,7 +1,7 @@
 package com.securitycenter.systemhelper.execution;
 
 import org.autojs.autojs.engine.ScriptEngine;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 import org.junit.Test;
 
 public class ScriptExecutionGlobalListenerTest {

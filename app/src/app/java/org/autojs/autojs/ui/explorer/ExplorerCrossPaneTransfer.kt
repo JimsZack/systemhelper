@@ -7,8 +7,8 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import com.securitycenter.systemhelper.model.explorer.PrivilegedExplorerItem
 import org.autojs.autojs.ui.common.ScriptOperations
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 

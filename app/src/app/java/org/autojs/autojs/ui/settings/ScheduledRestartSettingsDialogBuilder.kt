@@ -9,7 +9,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.keys.GeneralKeys
 import org.autojs.autojs.theme.widget.ThemeColorRadioButton
 import org.autojs.autojs.theme.widget.ThemeColorSeekBar
-import org.autojs.autojs.util.StringUtils.key
+import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogScheduledRestartSettingsBinding
 import kotlin.properties.Delegates

@@ -68,9 +68,9 @@ import org.autojs.autojs.ui.floating.codegen.ModelTransferDialog
 import org.autojs.autojs.ui.floating.codegen.modelDialogBuilder
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
 import org.autojs.autojs.ui.settings.codegen.CodeGenModelsViewModel.RowStatus
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityCodegenModelsBinding

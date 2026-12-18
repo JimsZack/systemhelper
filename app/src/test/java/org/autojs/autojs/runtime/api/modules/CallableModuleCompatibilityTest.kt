@@ -13,7 +13,7 @@ import org.autojs.autojs.runtime.api.modules.console.Console
 import org.autojs.autojs.runtime.api.modules.global.Global
 import org.autojs.autojs.runtime.api.modules.selector.Selector
 import org.autojs.autojs.runtime.api.modules.threads.Threads
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -19,7 +19,7 @@ import org.autojs.autojs.leakcanary.LeakCanarySetup
 import org.autojs.autojs.rhino.AndroidContextFactory
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ContextFactory

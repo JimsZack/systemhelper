@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.util
 
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.runtime.api.Device
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.mozilla.javascript.Context
 import kotlin.math.roundToInt
 

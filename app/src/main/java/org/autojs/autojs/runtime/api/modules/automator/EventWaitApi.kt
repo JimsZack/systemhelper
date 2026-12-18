@@ -16,8 +16,8 @@ import org.autojs.autojs.runtime.api.modules.automator.EventWaitArguments.Filter
 import org.autojs.autojs.runtime.api.modules.flow.FlowExecutor
 import org.autojs.autojs.runtime.api.modules.flow.FlowJsErrors
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context

@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.python
 
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonProjectSource
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonProjectSource
 import org.autojs.plugin.python.runtime.api.PythonRuntimeValidation
 import org.autojs.plugin.python.runtime.api.PythonSha256
 import java.io.File

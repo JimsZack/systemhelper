@@ -5,7 +5,7 @@ import org.autojs.autojs.core.plugin.compose.ComposeUiError
 import org.autojs.autojs.core.plugin.compose.ScriptUiDispatcher
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.RhinoTestRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.ComposeUiContractException
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes
 import org.autojs.plugin.compose.api.ComposeUiProps

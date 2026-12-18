@@ -33,8 +33,8 @@ import org.autojs.autojs.core.automator.search.SearchAlgorithm
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.StringReadable
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils.isMainThread
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.RhinoUtils.isMainThread
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable
 import java.util.concurrent.ExecutionException

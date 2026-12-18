@@ -11,9 +11,9 @@ import org.autojs.autojs.runtime.api.ai.AiPluginRouteException
 import org.autojs.autojs.runtime.api.ai.AiPluginSessionTarget
 import org.autojs.autojs.runtime.api.ai.AiPluginStreamRuntime
 import org.autojs.autojs.runtime.api.modules.toJsPromise
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.mozilla.javascript.NativeObject
 import java.io.Closeable
 import java.util.concurrent.atomic.AtomicBoolean

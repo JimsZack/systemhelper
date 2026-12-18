@@ -6,7 +6,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.securitycenter.systemhelper.pio.PFiles
 import org.autojs.autojs.storage.history.TrashEntities
 import org.autojs.autojs.storage.history.TrashPreviewController
-import org.autojs.autojs.util.StringUtils.normalizeTrailingSlash
+import com.securitycenter.systemhelper.util.StringUtils.normalizeTrailingSlash
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ItemTrashBinding
 import java.io.File

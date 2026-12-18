@@ -90,7 +90,7 @@ try {
     info('explicit-entries', r.entries);
 
     // Defaults: the categories selected by default, written to <working directory>/backups/settings/.
-    var wd = String(Packages.org.autojs.autojs.util.WorkingDirectoryUtils.getPath());
+    var wd = String(Packages.com.securitycenter.systemhelper.util.WorkingDirectoryUtils.getPath());
     var backups = files.join(wd, 'backups');
     var directory = files.join(backups, 'settings');
     var created = [directory, backups].filter(function (d) { return !files.exists(d); });

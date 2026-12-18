@@ -14,7 +14,7 @@ import org.autojs.autojs.runtime.api.ScreenMetrics;
 import org.autojs.autojs.runtime.api.Shell;
 import org.autojs.autojs.runtime.api.WrappedShizuku;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
-import org.autojs.autojs.util.RootUtils;
+import com.securitycenter.systemhelper.util.RootUtils;
 
 import java.io.IOException;
 import java.util.Locale;

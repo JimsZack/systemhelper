@@ -10,9 +10,9 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.toRuntimePath
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.getRhinoStandardFunctionMethods
-import org.autojs.autojs.util.RhinoUtils.withRhinoContext
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.getRhinoStandardFunctionMethods
+import com.securitycenter.systemhelper.util.RhinoUtils.withRhinoContext
 import org.mozilla.javascript.BoundFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context

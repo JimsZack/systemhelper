@@ -11,7 +11,7 @@ import org.autojs.autojs.core.looper.Loopers;
 import org.autojs.autojs.runtime.ScriptBridges;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage;
-import org.autojs.autojs.tool.MapBuilder;
+import com.securitycenter.systemhelper.tool.MapBuilder;
 
 import java.lang.reflect.Field;
 import java.util.HashSet;

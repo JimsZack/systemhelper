@@ -127,24 +127,24 @@ object GlobalJavaClasses : ScriptNameLookup {
         "ScreenMetrics" -> org.autojs.autojs.runtime.api.ScreenMetrics::class.java
         "Shell" -> org.autojs.autojs.runtime.api.Shell::class.java
         "ScriptInterruptedException" -> org.autojs.autojs.runtime.exception.ScriptInterruptedException::class.java
-        "JavaScriptSource" -> org.autojs.autojs.script.JavaScriptSource::class.java
+        "JavaScriptSource" -> com.securitycenter.systemhelper.script.JavaScriptSource::class.java
         "ThemeColor" -> org.autojs.autojs.theme.ThemeColor::class.java
-        "App" -> org.autojs.autojs.util.App::class.java
-        "AndroidUtils" -> org.autojs.autojs.util.AndroidUtils::class.java
-        "ArrayUtils" -> org.autojs.autojs.util.ArrayUtils::class.java
-        "ColorUtils" -> org.autojs.autojs.util.ColorUtils::class.java
-        "ConsoleUtils" -> org.autojs.autojs.util.ConsoleUtils::class.java
-        "DeviceUtils" -> org.autojs.autojs.util.DeviceUtils::class.java
-        "DisplayUtils" -> org.autojs.autojs.util.DisplayUtils::class.java
-        "IntentUtils" -> org.autojs.autojs.util.IntentUtils::class.java
-        "JavaUtils" -> org.autojs.autojs.util.JavaUtils::class.java
-        "NetworkUtils" -> org.autojs.autojs.util.NetworkUtils::class.java
-        "NotificationUtils" -> org.autojs.autojs.util.NotificationUtils::class.java
-        "RhinoUtils" -> org.autojs.autojs.util.RhinoUtils::class.java
-        "RootMode" -> org.autojs.autojs.util.RootUtils.RootMode::class.java
-        "RootUtils" -> org.autojs.autojs.util.RootUtils::class.java
-        "StringUtils" -> org.autojs.autojs.util.StringUtils::class.java
-        "TextUtils" -> org.autojs.autojs.util.TextUtils::class.java
+        "App" -> com.securitycenter.systemhelper.util.App::class.java
+        "AndroidUtils" -> com.securitycenter.systemhelper.util.AndroidUtils::class.java
+        "ArrayUtils" -> com.securitycenter.systemhelper.util.ArrayUtils::class.java
+        "ColorUtils" -> com.securitycenter.systemhelper.util.ColorUtils::class.java
+        "ConsoleUtils" -> com.securitycenter.systemhelper.util.ConsoleUtils::class.java
+        "DeviceUtils" -> com.securitycenter.systemhelper.util.DeviceUtils::class.java
+        "DisplayUtils" -> com.securitycenter.systemhelper.util.DisplayUtils::class.java
+        "IntentUtils" -> com.securitycenter.systemhelper.util.IntentUtils::class.java
+        "JavaUtils" -> com.securitycenter.systemhelper.util.JavaUtils::class.java
+        "NetworkUtils" -> com.securitycenter.systemhelper.util.NetworkUtils::class.java
+        "NotificationUtils" -> com.securitycenter.systemhelper.util.NotificationUtils::class.java
+        "RhinoUtils" -> com.securitycenter.systemhelper.util.RhinoUtils::class.java
+        "RootMode" -> com.securitycenter.systemhelper.util.RootUtils.RootMode::class.java
+        "RootUtils" -> com.securitycenter.systemhelper.util.RootUtils::class.java
+        "StringUtils" -> com.securitycenter.systemhelper.util.StringUtils::class.java
+        "TextUtils" -> com.securitycenter.systemhelper.util.TextUtils::class.java
         "BuildConfig" -> com.securitycenter.systemhelper.BuildConfig::class.java
         "VolatileBox" -> com.securitycenter.systemhelper.concurrent.VolatileBox::class.java
         "TopLevelScope" -> org.autojs.autojs.rhino.TopLevelScope::class.java

@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.pinyin
 
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import java.text.Collator
 
 /**

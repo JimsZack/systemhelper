@@ -12,8 +12,8 @@ import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.PackagedAppFeature
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailableException
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import java.io.Closeable
 import java.io.File
 import java.net.URI

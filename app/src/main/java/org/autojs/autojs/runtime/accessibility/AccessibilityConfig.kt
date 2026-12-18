@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.accessibility
 
 import org.autojs.autojs.core.pref.keys.RunningKeys
-import org.autojs.autojs.util.DeveloperUtils
+import com.securitycenter.systemhelper.util.DeveloperUtils
 
 /**
  * Created by Stardust on Apr 29, 2017.

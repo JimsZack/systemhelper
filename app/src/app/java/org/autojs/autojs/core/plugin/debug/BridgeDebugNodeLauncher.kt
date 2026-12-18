@@ -15,9 +15,9 @@ import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.runtime.exception.ScriptCompilationException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.NodeProjectScriptSourceFactory
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.NodeProjectScriptSourceFactory
 import java.io.File
 import java.util.UUID
 import java.util.concurrent.ConcurrentHashMap

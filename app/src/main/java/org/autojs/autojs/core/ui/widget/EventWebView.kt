@@ -46,9 +46,9 @@ import com.securitycenter.systemhelper.event.EventResult
 import com.securitycenter.systemhelper.event.IEventEmitter
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.runtime.api.Resolvable
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
 import java.io.ByteArrayInputStream
 import java.nio.charset.StandardCharsets
 import java.util.*

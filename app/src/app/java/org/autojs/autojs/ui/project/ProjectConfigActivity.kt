@@ -41,11 +41,11 @@ import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.error.ErrorDialogActivity
 import org.autojs.autojs.ui.shortcut.AppsIconSelectActivity
 import org.autojs.autojs.ui.widget.SimpleTextWatcher
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityProjectConfigBinding
 import java.io.File

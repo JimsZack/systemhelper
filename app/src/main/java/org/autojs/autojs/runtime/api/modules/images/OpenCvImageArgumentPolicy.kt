@@ -5,8 +5,8 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNumber
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsString
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.coerceNumber
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.mozilla.javascript.NativeArray
 import org.opencv.imgproc.Imgproc
 import org.opencv.core.Size as OpenCvSize

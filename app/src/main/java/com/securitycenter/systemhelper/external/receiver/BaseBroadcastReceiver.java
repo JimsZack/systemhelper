@@ -11,7 +11,7 @@ import org.autojs.autojs.engine.RuntimeTasksBridge;
 import com.securitycenter.systemhelper.model.script.Scripts;
 import org.autojs.autojs.timing.IntentTask;
 import org.autojs.autojs.timing.TimedTaskManager;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 
 import io.reactivex.android.schedulers.AndroidSchedulers;
 import io.reactivex.schedulers.Schedulers;

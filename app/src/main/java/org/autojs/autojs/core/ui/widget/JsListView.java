@@ -14,7 +14,7 @@ import org.autojs.autojs.core.ui.nativeview.NativeView;
 import org.autojs.autojs.core.ui.nativeview.ViewPrototype;
 import com.securitycenter.systemhelper.groundwork.WrapContentLinearLayoutManager;
 import org.autojs.autojs.runtime.ScriptRuntime;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 

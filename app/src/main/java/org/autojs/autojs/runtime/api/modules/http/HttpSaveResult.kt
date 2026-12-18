@@ -4,7 +4,7 @@ import com.securitycenter.systemhelper.annotation.RhinoStandardFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.runtime.api.StringReadable
 import org.autojs.autojs.runtime.api.modules.cvt.core.Bytes
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.NativeObject

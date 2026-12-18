@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.images
 
 import org.autojs.autojs.core.image.Shootable
 import org.autojs.autojs.runtime.api.ImageFeatureMatching
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Undefined
 import org.opencv.core.Rect
 

@@ -7,7 +7,7 @@ import org.autojs.autojs.core.plugin.lua.LuaRuntimePluginHostFactory
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
 import org.autojs.plugin.lua.runtime.api.LuaExecutionError
 import org.autojs.plugin.lua.runtime.api.LuaOutputChunk
 import org.autojs.plugin.lua.runtime.api.LuaOutputStream

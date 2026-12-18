@@ -1,12 +1,12 @@
 package org.autojs.autojs.engine;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import org.autojs.autojs.script.ScriptSource;
-import org.autojs.autojs.tool.Supplier;
+import com.securitycenter.systemhelper.script.ScriptSource;
+import com.securitycenter.systemhelper.tool.Supplier;
 import com.securitycenter.systemhelper.R;
 
 import java.util.HashMap;

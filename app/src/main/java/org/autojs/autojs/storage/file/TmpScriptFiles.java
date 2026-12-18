@@ -7,7 +7,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.UUID;
 
-import static org.autojs.autojs.util.FileUtils.TYPE.JAVASCRIPT;
+import static com.securitycenter.systemhelper.util.FileUtils.TYPE.JAVASCRIPT;
 
 /**
  * Created by Stardust on Oct 21, 2017.

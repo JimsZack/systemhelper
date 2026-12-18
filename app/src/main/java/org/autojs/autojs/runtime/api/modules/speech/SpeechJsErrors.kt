@@ -5,7 +5,7 @@ import org.autojs.autojs.core.plugin.speech.SpeechErrorMapper
 import org.autojs.autojs.core.plugin.speech.SpeechPluginException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.speech.api.SpeechErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError

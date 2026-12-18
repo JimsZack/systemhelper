@@ -6,7 +6,7 @@ import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
 import android.os.Build
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 
 /**
  * Created by JetBrains AI Assistant (GPT-5.2-Codex (xhigh)) on Feb 13, 2026.

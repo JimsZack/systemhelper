@@ -195,7 +195,7 @@
       "probe": "autojs.themeColor", "documentation": ["autojs", "color"]
     },
     {
-      "object": "App", "class": "org.autojs.autojs.util.App", "memberSource": "kotlin-class",
+      "object": "App", "class": "com.securitycenter.systemhelper.util.App", "memberSource": "kotlin-class",
       "probe": "app.getAppByAlias.()", "documentation": ["appType", "app"]
     },
     {

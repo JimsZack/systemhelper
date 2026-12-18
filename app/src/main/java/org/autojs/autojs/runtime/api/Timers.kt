@@ -7,7 +7,7 @@ import org.autojs.autojs.core.looper.Timer.Companion.getTimerId
 import org.autojs.autojs.core.looper.TimerThread
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
-import org.autojs.autojs.util.RhinoUtils.isUiThread
+import com.securitycenter.systemhelper.util.RhinoUtils.isUiThread
 import org.mozilla.javascript.Callable
 import java.lang.ref.WeakReference
 import java.util.concurrent.ConcurrentHashMap

@@ -14,9 +14,9 @@ import org.autojs.autojs.core.plugin.docs.OfflineDocsPluginStateMonitor
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.GeneralKeys
 import org.autojs.autojs.ui.widget.EWebView
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.DocsUtils
-import org.autojs.autojs.util.StringUtils.key
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DocsUtils
+import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.offlinedocs.api.OfflineDocsPluginContract
 

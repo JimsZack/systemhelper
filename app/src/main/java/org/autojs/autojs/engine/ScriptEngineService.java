@@ -28,9 +28,9 @@ import org.autojs.autojs.runtime.memory.MemoryDiagnostics;
 import org.autojs.autojs.runtime.exception.ScriptCompilationException;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
 import org.autojs.autojs.runtime.exception.UserFacingScriptFailure;
-import org.autojs.autojs.script.JavaScriptSource;
-import org.autojs.autojs.script.ScriptSource;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.script.JavaScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.text.MessageFormat;
@@ -43,7 +43,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.BooleanSupplier;
 
-import static org.autojs.autojs.script.JavaScriptSource.EXECUTION_MODES;
+import static com.securitycenter.systemhelper.script.JavaScriptSource.EXECUTION_MODES;
 
 /**
  * Created by Stardust on Jan 23, 2017.

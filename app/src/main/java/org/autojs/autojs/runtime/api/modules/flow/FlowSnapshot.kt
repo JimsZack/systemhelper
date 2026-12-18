@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.flow
 
 import org.autojs.autojs.core.automator.flow.Stabilizer
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Scriptable

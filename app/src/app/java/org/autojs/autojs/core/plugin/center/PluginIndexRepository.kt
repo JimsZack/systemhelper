@@ -18,7 +18,7 @@ import org.autojs.autojs.core.pref.optObject
 import org.autojs.autojs.core.pref.optString
 import org.autojs.autojs.core.pref.putOrRemove
 import org.autojs.autojs.network.GitHubTokenStore
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds

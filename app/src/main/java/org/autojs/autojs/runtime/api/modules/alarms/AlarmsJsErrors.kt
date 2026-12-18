@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api.modules.alarms
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.alarm.api.AlarmErrorCodes
 import org.mozilla.javascript.Context

@@ -7,7 +7,7 @@ import android.os.Build
 import android.widget.EditText
 import androidx.core.graphics.ColorUtils as AndroidColors
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 
 /** Colors measured against the inspector surface, including both extremes behind translucent windows. */

@@ -7,11 +7,11 @@ import org.autojs.autojs.rhino.extension.MapExtensions.toNativeObject
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.global.IsNullish
 import org.autojs.autojs.runtime.api.modules.global.Species
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.js_typeof
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.js_typeof
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ConsString
 import org.mozilla.javascript.Context

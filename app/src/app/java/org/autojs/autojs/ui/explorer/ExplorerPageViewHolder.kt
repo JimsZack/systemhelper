@@ -39,8 +39,8 @@ import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.project.BuildActivity
 import org.autojs.autojs.ui.settings.ExplorerMenuCustomizationActivity
 import org.autojs.autojs.ui.widget.BindableViewHolder
-import org.autojs.autojs.util.Observers
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.Observers
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import com.securitycenter.systemhelper.databinding.ExplorerDirectoryBinding

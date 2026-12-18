@@ -128,7 +128,7 @@ function launchFile(name, text) {
     files.write(file.getAbsolutePath(), text);
     var source;
     try {
-        source = Packages.org.autojs.autojs.script.ScriptLaunchSourceFactory.createPathLaunch(file.getAbsolutePath()).getSource();
+        source = Packages.com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory.createPathLaunch(file.getAbsolutePath()).getSource();
     } catch (e) {
         var thrown = causeOf(e, type);
         return { sync: true, source: null, feature: thrown ? String(thrown.getFeature()) : 'none', detail: thrown ? thrown.getFeature() + ': ' + thrown.getMessage() : String(e) };
@@ -306,7 +306,7 @@ threads.start(function () {
         var ok = true;
         var details = cases.map(function (item) {
             var outcome = launchFile(item[0], item[1]);
-            var isJvm = outcome.source instanceof Packages.org.autojs.autojs.script.JvmFileSource;
+            var isJvm = outcome.source instanceof Packages.com.securitycenter.systemhelper.script.JvmFileSource;
             ok = ok && isJvm && outcome.feature === 'JVM_SOURCE';
             return item[0] + ' (' + (outcome.source ? outcome.source.getClass().getSimpleName() : 'no source') + '): ' + outcome.detail;
         });
@@ -373,7 +373,7 @@ threads.start(function () {
         var service = Packages.org.autojs.autojs.engine.ScriptEngineService.getInstance();
         var ok = true;
         var details = names.map(function (name, index) {
-            var outcome = launchSource(new Packages.org.autojs.autojs.script.StringScriptSource('inrt-slim-host-only-' + index,
+            var outcome = launchSource(new Packages.com.securitycenter.systemhelper.script.StringScriptSource('inrt-slim-host-only-' + index,
                 'new Packages.' + name + '();'));
             // The guidance is printed by the engine service's own failure listener, which may run after this one: read
             // the console for up to 3 s. LogEntry.content is a field. zh-CN: 说明由引擎服务自己的失败监听器打印, 它可能在

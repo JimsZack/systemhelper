@@ -21,7 +21,7 @@ import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.Wrapper
 import java.net.URI
-import org.autojs.autojs.util.App as PresetApp
+import com.securitycenter.systemhelper.util.App as PresetApp
 
 /**
  * The `app` module on the new script module layer (roadmap P3.4): the module object's prototype is the runtime's

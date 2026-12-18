@@ -50,11 +50,11 @@ import org.autojs.autojs.core.plugin.center.PluginCenterRowCompaction.Width
 import org.autojs.autojs.core.plugin.center.download.PluginDownloadFailure
 import org.autojs.autojs.core.plugin.center.download.PluginDownloadState
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.colorFilterWithDesaturateOrNull
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.colorFilterWithDesaturateOrNull
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.PluginCenterRecyclerViewItemBinding
 import kotlin.math.roundToInt

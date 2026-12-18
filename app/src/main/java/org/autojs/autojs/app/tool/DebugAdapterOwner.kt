@@ -34,7 +34,7 @@ import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
 import com.securitycenter.systemhelper.pluginclient.DebugTunnelFrame
 import com.securitycenter.systemhelper.pluginclient.DevDebugTunnels
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.debug.adapter.api.DebugAdapterCapabilityKeys
 import org.autojs.plugin.debug.adapter.api.DebugAdapterIds

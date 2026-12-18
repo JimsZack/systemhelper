@@ -433,7 +433,7 @@ class PluginCenterColumnsDeviceTest {
         // zh-CN: 标题在每种单元格中都表达状态 (T49); 较宽单元格的提示文字取同样的颜色.
         val title = row.findViewById<TextView>(R.id.title).currentTextColor
         val windowBackground = row.context.getColor(R.color.window_background)
-        fun adjusted(color: Int) = org.autojs.autojs.util.ColorUtils.adjustColorForContrast(windowBackground, color, 4.5)
+        fun adjusted(color: Int) = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(windowBackground, color, 4.5)
         val newInstall = adjusted(org.autojs.autojs.theme.ThemeColorManager.colorPrimary)
         val caution = PluginCenterTitleColors.caution(
             newInstall, (listOf(row.context.getColor(R.color.dialog_button_caution)) + PluginCenterTitleColors.CAUTION_ALTERNATIVES.toList()).map(::adjusted),

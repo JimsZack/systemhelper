@@ -2,7 +2,7 @@ package org.autojs.autojs.core.image
 
 import androidx.annotation.ColorInt
 import com.securitycenter.systemhelper.annotation.ScriptInterface
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 
 /**
  * Created by Stardust on Dec 31, 2017.

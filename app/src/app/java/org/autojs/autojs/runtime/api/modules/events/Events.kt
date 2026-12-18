@@ -11,11 +11,11 @@ import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.hasProp
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.callFunction
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
-import org.autojs.autojs.util.RhinoUtils.newNativeJavaMethod
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeJavaMethod
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.ScriptableObject

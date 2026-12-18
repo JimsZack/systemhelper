@@ -16,7 +16,7 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.toRuntimePath
 import com.securitycenter.systemhelper.pio.UncheckedIOException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.Images
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.opencv.android.Utils
 import org.opencv.core.CvType

@@ -5,7 +5,7 @@ import android.content.Intent
 import android.os.Bundle
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.external.ScriptIntents
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
 
 /** Thin Android adapter for the versioned, Android-free shortcut launch descriptor policy. */
 object ScriptShortcutIntentFactory {

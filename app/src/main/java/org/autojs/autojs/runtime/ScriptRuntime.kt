@@ -49,17 +49,17 @@ import org.autojs.autojs.runtime.exception.ScriptException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
-import org.autojs.autojs.tool.Supplier
-import org.autojs.autojs.tool.UiHandler
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.callFunction
-import org.autojs.autojs.util.RhinoUtils.isBackgroundThread
-import org.autojs.autojs.util.RhinoUtils.isMainThread
-import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs.util.SdkVersionUtils
-import org.autojs.autojs.util.StringUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.tool.Supplier
+import com.securitycenter.systemhelper.tool.UiHandler
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.isBackgroundThread
+import com.securitycenter.systemhelper.util.RhinoUtils.isMainThread
+import com.securitycenter.systemhelper.util.RootUtils
+import com.securitycenter.systemhelper.util.SdkVersionUtils
+import com.securitycenter.systemhelper.util.StringUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.ContextFactory
@@ -115,7 +115,7 @@ import org.autojs.autojs.runtime.api.modules.bootstrap.ScriptPolyfills
 import org.autojs.autojs.runtime.api.modules.bootstrap.require.AssetModuleSource
 import org.autojs.autojs.runtime.api.modules.bootstrap.require.ScriptModuleSources
 import org.autojs.autojs.runtime.api.modules.bootstrap.require.ScriptRequire
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 
 /**
  * Created by Stardust on Jan 27, 2017.

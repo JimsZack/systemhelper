@@ -12,7 +12,7 @@ import com.google.gson.JsonObject
 import io.reactivex.subjects.BehaviorSubject
 import org.autojs.autojs.core.http.LocalNetworkDiagnostics
 import org.autojs.autojs.core.pref.keys.MiscStateKeys
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.io.IOException

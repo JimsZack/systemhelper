@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 
 /**
  * Created by Claude (Opus 5.5) on Nov 26, 2026.

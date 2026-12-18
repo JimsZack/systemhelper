@@ -12,8 +12,8 @@ import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.withRhinoContext
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.withRhinoContext
 import org.mozilla.javascript.Context
 import android.content.Context as AndroidContext
 import okio.ByteString

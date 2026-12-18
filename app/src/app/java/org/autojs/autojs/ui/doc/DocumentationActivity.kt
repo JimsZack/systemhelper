@@ -5,10 +5,10 @@ import android.webkit.WebView
 import androidx.activity.OnBackPressedCallback
 import com.securitycenter.systemhelper.event.BackPressedHandler
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.DocsUtils.INDEX_URL_SUFFIX
-import org.autojs.autojs.util.DocsUtils.getUrl
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WebViewUtils
+import com.securitycenter.systemhelper.util.DocsUtils.INDEX_URL_SUFFIX
+import com.securitycenter.systemhelper.util.DocsUtils.getUrl
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WebViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityDocumentationBinding
 import org.intellij.lang.annotations.Language

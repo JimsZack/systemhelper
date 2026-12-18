@@ -12,7 +12,7 @@ import org.autojs.autojs.runtime.api.modules.bootstrap.BootstrapCalls
 import org.autojs.autojs.runtime.api.modules.util.UtilValues
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.Undefined

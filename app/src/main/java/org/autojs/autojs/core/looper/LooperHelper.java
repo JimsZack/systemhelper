@@ -6,7 +6,7 @@ import java.lang.ref.WeakReference;
 import java.util.Map;
 import java.util.WeakHashMap;
 
-import static org.autojs.autojs.util.RhinoUtils.isMainThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isMainThread;
 
 /**
  * Created by Stardust on Dec 27, 2017.

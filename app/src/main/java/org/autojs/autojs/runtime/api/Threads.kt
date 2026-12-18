@@ -8,8 +8,8 @@ import org.autojs.autojs.core.looper.MainThreadProxy
 import org.autojs.autojs.core.looper.Timer
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage
-import org.autojs.autojs.util.RhinoUtils.isUiThread
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.RhinoUtils.isUiThread
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 import java.util.Collections

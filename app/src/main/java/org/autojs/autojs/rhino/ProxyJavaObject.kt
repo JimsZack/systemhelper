@@ -3,7 +3,7 @@ package org.autojs.autojs.rhino
 import org.autojs.autojs.rhino.ProxyObject.Companion.PROXY_GETTER_KEY
 import org.autojs.autojs.rhino.ProxyObject.Companion.PROXY_OBJECT_KEY
 import org.autojs.autojs.rhino.ProxyObject.Companion.PROXY_SETTER_KEY
-import org.autojs.autojs.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.NativeJavaObject
 import org.mozilla.javascript.NativeObject

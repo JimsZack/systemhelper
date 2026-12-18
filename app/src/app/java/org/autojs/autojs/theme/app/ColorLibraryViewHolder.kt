@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.app.ColorEntities.ColorLibrary
 import org.autojs.autojs.theme.library.ColorLibraryIds
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtColorLibrariesRecyclerViewItemBinding
 

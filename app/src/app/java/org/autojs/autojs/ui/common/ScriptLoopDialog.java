@@ -6,10 +6,10 @@ import android.view.Window;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 import com.afollestad.materialdialogs.MaterialDialog;
-import org.autojs.autojs.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
 import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.model.script.Scripts;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.DialogScriptLoopBinding;
 

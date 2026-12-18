@@ -13,7 +13,7 @@ import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.common.api.AutoJs6HostSettingsContract
 

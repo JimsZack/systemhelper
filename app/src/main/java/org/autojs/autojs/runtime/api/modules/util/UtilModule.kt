@@ -15,9 +15,9 @@ import org.autojs.autojs.runtime.api.modules.util.UtilValues.quote
 import org.autojs.autojs.runtime.api.modules.util.UtilValues.rangeError
 import org.autojs.autojs.runtime.api.modules.util.UtilValues.typeError
 import org.autojs.autojs.runtime.api.modules.util.UtilValues.typeOf
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.ObsoletedRhinoFunctionException
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.ObsoletedRhinoFunctionException
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context

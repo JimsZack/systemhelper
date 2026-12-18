@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api.modules.ai
 import com.google.gson.JsonObject
 import org.autojs.autojs.runtime.api.ai.AiAgentCodedFailure
 import org.autojs.autojs.runtime.api.ai.AiAgentContractValues
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
 import org.mozilla.javascript.JavaScriptException
 import org.mozilla.javascript.RhinoException
 import java.util.concurrent.TimeoutException

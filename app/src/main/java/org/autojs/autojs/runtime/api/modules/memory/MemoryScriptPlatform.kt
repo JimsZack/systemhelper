@@ -8,7 +8,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.memory.MemoryDiagnostics
 import org.autojs.autojs.runtime.memory.MemoryDiagnosticsCore
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 

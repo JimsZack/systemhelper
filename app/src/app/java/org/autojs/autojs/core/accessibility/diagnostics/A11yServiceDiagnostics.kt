@@ -19,7 +19,7 @@ import org.autojs.autojs.core.accessibility.control.RestrictedSettings
 import org.autojs.autojs.core.accessibility.registry.A11yServiceRegistry.State
 import org.autojs.autojs.core.pref.keys.A11yKeys
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.util.SettingsUtils
+import com.securitycenter.systemhelper.util.SettingsUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.text.SimpleDateFormat

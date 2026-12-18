@@ -4,9 +4,9 @@ import android.util.Log
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.getCurrentTopCallScopeOrDefault
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.getCurrentTopCallScopeOrDefault
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.Wrapper

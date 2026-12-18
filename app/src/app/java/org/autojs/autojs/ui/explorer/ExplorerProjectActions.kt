@@ -7,8 +7,8 @@ import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.ui.project.ProjectConfigActivity
 import org.autojs.autojs.ui.python.PythonRuntimePluginUi
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 
 /**
  * Runs and edits a project folder, for the project toolbar inside the folder and for the run and edit buttons of its row

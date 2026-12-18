@@ -11,7 +11,7 @@ import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.*

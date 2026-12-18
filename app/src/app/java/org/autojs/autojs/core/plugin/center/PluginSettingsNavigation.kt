@@ -3,8 +3,8 @@ package org.autojs.autojs.core.plugin.center
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 

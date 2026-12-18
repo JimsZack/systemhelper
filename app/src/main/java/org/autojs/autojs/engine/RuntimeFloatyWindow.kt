@@ -10,7 +10,7 @@ import org.autojs.autojs.core.floaty.BaseResizableFloatyWindow
 import org.autojs.autojs.core.floaty.RawWindow
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService
 import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow
-import org.autojs.autojs.util.ViewUtils.setViewMeasure
+import com.securitycenter.systemhelper.util.ViewUtils.setViewMeasure
 
 /**
  * A floating window of the JS runtimes' `floaty.window` / `floaty.rawWindow` (api-coverage P3.3) around an execution-owned

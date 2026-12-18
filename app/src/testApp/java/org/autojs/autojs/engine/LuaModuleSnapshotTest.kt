@@ -1,6 +1,6 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs.script.LuaFileSource
+import com.securitycenter.systemhelper.script.LuaFileSource
 import org.autojs.autojs.testing.SymbolicLinkAssumptions.assumeCanonicalFileResolvesSymbolicLinks
 import org.autojs.plugin.lua.runtime.api.LuaContractException
 import org.junit.Assert.assertArrayEquals

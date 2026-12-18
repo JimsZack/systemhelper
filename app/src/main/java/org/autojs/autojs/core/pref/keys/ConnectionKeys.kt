@@ -6,7 +6,7 @@ import org.autojs.autojs.core.pref.SettingCategory.Companion.CONNECTION
 import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs.util.NetworkUtils
+import com.securitycenter.systemhelper.util.NetworkUtils
 import com.securitycenter.systemhelper.R
 
 /**

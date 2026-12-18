@@ -9,8 +9,8 @@ import org.autojs.autojs.runtime.api.modules.ScriptGetter
 import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.ScriptPrototype
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues
-import org.autojs.autojs.util.NetworkUtils
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.NetworkUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.ScriptableObject
 import org.mozilla.javascript.ScriptRuntime as RhinoScriptRuntime

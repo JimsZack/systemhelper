@@ -13,8 +13,8 @@ import androidx.viewbinding.ViewBinding
 import com.yqritc.recyclerviewflexibledivider.HorizontalDividerItemDecoration
 import org.autojs.autojs.core.accessibility.NodeInfo
 import org.autojs.autojs.rhino.extension.NumberExtensions.jsString
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.NodeInfoViewHeaderBinding
 import com.securitycenter.systemhelper.databinding.NodeInfoViewItemBinding

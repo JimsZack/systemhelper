@@ -16,7 +16,7 @@ import androidx.core.view.isVisible
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.theme.preference.MaterialDialogPreference
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 import kotlin.math.roundToInt

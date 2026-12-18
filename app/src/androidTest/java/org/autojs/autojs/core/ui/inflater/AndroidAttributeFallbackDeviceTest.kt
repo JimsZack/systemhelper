@@ -6,7 +6,7 @@ import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

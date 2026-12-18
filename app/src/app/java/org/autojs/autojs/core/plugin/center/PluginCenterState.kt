@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.center
 
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 
 enum class PluginMechanism(private val displayNameRes: Int) {

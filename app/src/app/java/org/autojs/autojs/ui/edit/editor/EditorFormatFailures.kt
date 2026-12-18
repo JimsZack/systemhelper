@@ -4,8 +4,8 @@ import android.content.Context
 import android.util.Log
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.AutoJs
-import org.autojs.autojs.script.JsBeautifier.FormatException
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.script.JsBeautifier.FormatException
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

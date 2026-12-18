@@ -253,7 +253,7 @@
         return VMRuntime.getMethod('getCurrentInstructionSet').invoke(null);
     }));
     add('plugin center ABI order', safe(function () {
-        var utils = org.autojs.autojs.util.AndroidUtils;
+        var utils = com.securitycenter.systemhelper.util.AndroidUtils;
         try {
             // 6.8.1+: process ABI first (feedback-680 P27, Q161).
             return utils.getProcessPreferredAbiList() + ' (process ABI first)';

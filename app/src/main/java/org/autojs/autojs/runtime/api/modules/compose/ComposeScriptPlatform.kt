@@ -53,8 +53,8 @@ internal class AndroidComposeScriptPlatform(private val runtime: ScriptRuntime) 
     private val ownerEngine = runtime.engines.myEngine()
     private val activityOwner = java.lang.ref.WeakReference(ownerEngine.getTag("activity") as? ScriptExecuteActivity)
     private val uiMode = activityOwner.get() != null ||
-        (((ownerEngine.source as? org.autojs.autojs.script.JavaScriptSource)?.executionMode ?: 0) and
-            org.autojs.autojs.script.JavaScriptSource.EXECUTION_MODE_UI != 0)
+        (((ownerEngine.source as? com.securitycenter.systemhelper.script.JavaScriptSource)?.executionMode ?: 0) and
+            com.securitycenter.systemhelper.script.JavaScriptSource.EXECUTION_MODE_UI != 0)
     private val host by lazy { ComposeUiPluginHost(GlobalAppContext.get()) }
     private var hostCreated = false
     private val delayed = Handler(Looper.getMainLooper())

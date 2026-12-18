@@ -11,11 +11,11 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
 import com.securitycenter.systemhelper.project.ProjectLauncher
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.debug.Debugger
 import java.io.File

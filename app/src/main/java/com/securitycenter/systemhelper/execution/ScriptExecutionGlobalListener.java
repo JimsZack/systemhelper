@@ -4,10 +4,10 @@ import org.autojs.autojs.AutoJs;
 import org.autojs.autojs.core.pref.Language;
 import org.autojs.autojs.engine.ScriptEngine;
 import org.autojs.autojs.runtime.api.Console;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 import com.securitycenter.systemhelper.R;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 /**
  * Created by Stardust on May 3, 2017.

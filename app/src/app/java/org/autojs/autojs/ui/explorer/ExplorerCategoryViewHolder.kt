@@ -16,7 +16,7 @@ import org.autojs.autojs.ui.viewmodel.ExplorerItemManager.Companion.SORT_TYPE_NA
 import org.autojs.autojs.ui.viewmodel.ExplorerItemManager.Companion.SORT_TYPE_SIZE
 import org.autojs.autojs.ui.viewmodel.ExplorerItemManager.Companion.SORT_TYPE_TYPE
 import org.autojs.autojs.ui.widget.BindableViewHolder
-import org.autojs.autojs.util.ViewUtils.setForceShowIconCompat
+import com.securitycenter.systemhelper.util.ViewUtils.setForceShowIconCompat
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ExplorerCategoryBinding
 

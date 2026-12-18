@@ -16,8 +16,8 @@ import org.autojs.autojs.core.plugin.dex.DexCompilerRuntimeHint
 import org.autojs.autojs.core.plugin.dex.DexCompilerRuntimePath
 import org.autojs.autojs.core.plugin.dex.DexCompilerServiceCandidate
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.dexcompiler.api.DexCompilerContract

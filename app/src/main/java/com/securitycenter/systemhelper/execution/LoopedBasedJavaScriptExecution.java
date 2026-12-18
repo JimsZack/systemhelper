@@ -5,8 +5,8 @@ import org.autojs.autojs.engine.LoopBasedJavaScriptEngine;
 import org.autojs.autojs.engine.LoopBasedJavaScriptEngine.ExecuteCallback;
 import org.autojs.autojs.engine.ScriptEngine;
 import org.autojs.autojs.engine.ScriptEngineManager;
-import org.autojs.autojs.script.JavaScriptSource;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.JavaScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 
 import java.util.concurrent.atomic.AtomicReference;
 

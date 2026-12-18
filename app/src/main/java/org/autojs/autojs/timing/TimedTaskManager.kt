@@ -12,7 +12,7 @@ import org.autojs.autojs.storage.database.ModelChange
 import org.autojs.autojs.storage.database.TimedTaskDatabase
 import org.autojs.autojs.timing.TimedTaskScheduler.cancel
 import org.autojs.autojs.timing.TimedTaskScheduler.scheduleTaskIfNeeded
-import org.autojs.autojs.util.Observers
+import com.securitycenter.systemhelper.util.Observers
 
 /**
  * Created by Stardust on Nov 27, 2017.

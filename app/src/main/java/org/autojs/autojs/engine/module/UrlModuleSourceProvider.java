@@ -20,7 +20,7 @@ import java.net.URLConnection;
 import java.util.Iterator;
 import java.util.List;
 
-import static org.autojs.autojs.util.FileUtils.TYPE.JAVASCRIPT;
+import static com.securitycenter.systemhelper.util.FileUtils.TYPE.JAVASCRIPT;
 
 /**
  * A URL-based script provider that can load modules against a set of base

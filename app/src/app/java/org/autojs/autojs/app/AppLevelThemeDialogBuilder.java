@@ -8,7 +8,7 @@ import com.afollestad.materialdialogs.MaterialDialog;
 
 import com.securitycenter.systemhelper.R;
 
-import static org.autojs.autojs.util.ContextUtils.withHostConfiguration;
+import static com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration;
 
 public class AppLevelThemeDialogBuilder extends MaterialDialog.Builder {
 

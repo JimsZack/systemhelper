@@ -22,8 +22,8 @@ import org.autojs.autojs.runtime.api.modules.flow.FlowCondition
 import org.autojs.autojs.runtime.api.modules.global.Global
 import org.autojs.autojs.runtime.exception.ScriptException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.App
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.App
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Undefined

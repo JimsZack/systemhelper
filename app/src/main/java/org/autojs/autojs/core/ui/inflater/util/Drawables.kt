@@ -17,8 +17,8 @@ import org.autojs.autojs.core.ui.inflater.ImageLoader.BitmapCallback
 import org.autojs.autojs.core.ui.inflater.ImageLoader.DrawableCallback
 import org.autojs.autojs.core.ui.inflater.AndroidResourceResolver
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ColorUtils.toInt
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils.toInt
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.net.URL

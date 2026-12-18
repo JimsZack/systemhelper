@@ -10,7 +10,7 @@ import com.afollestad.materialdialogs.Theme;
 import org.autojs.autojs.core.eventloop.EventEmitter;
 import org.autojs.autojs.core.looper.Loopers;
 import org.autojs.autojs.runtime.ScriptRuntime;
-import org.autojs.autojs.tool.UiHandler;
+import com.securitycenter.systemhelper.tool.UiHandler;
 import org.jetbrains.annotations.NotNull;
 import org.mozilla.javascript.Callable;
 

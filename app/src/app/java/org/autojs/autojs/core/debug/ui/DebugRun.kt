@@ -11,8 +11,8 @@ import org.autojs.autojs.core.debug.DebugProgram
 import org.autojs.autojs.core.debug.DebugWaitHandle
 import org.autojs.autojs.core.debug.DebugWaitListener
 import org.autojs.autojs.core.debug.DebugWaitState
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 

@@ -41,10 +41,10 @@ import org.autojs.autojs.theme.dialog.DialogActionColors
 import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
 import org.autojs.autojs.timing.TimedTaskManager
 import org.autojs.autojs.timing.TimedTaskScheduler
-import org.autojs.autojs.tool.CrashHandler
+import com.securitycenter.systemhelper.tool.CrashHandler
 import org.autojs.autojs.ui.error.CrashReportActivity
 import org.autojs.autojs.ui.edit.editor.engine.EditorEnginePreferences
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.greenrobot.eventbus.EventBus
@@ -157,7 +157,7 @@ class App : Application(), WorkManagerConfiguration.Provider {
                         org.autojs.autojs.app.tool.DebugAdapterOwner.install(this)
                         // Main thread watchdog with automatic restart (feedback-680 P14.2 / P14.3).
                         // zh-CN: 主线程看门狗与自动重启 (feedback-680 P14.2 / P14.3).
-                        org.autojs.autojs.tool.hang.MainThreadWatchdog.install(this)
+                        com.securitycenter.systemhelper.tool.hang.MainThreadWatchdog.install(this)
                     }
                 }
                 scheduleDeferredMaintenance()

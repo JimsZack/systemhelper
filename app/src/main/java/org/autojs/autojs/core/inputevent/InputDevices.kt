@@ -7,7 +7,7 @@ import android.view.InputDevice.SOURCE_TOUCHSCREEN
 import androidx.annotation.VisibleForTesting
 import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 
 /**
  * Created by Stardust on Aug 1, 2017.

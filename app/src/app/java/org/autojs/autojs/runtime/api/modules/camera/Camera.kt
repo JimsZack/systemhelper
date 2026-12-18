@@ -10,7 +10,7 @@ import org.autojs.autojs.core.plugin.camera.CameraSessionListener
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuide
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.camera.api.CameraErrorCodes
 import org.mozilla.javascript.Undefined
 

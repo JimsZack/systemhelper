@@ -8,7 +8,7 @@ import org.autojs.autojs.core.plugin.text.OpenccPluginHost
 import org.autojs.autojs.rhino.ArgumentGuards
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.autojs.plugin.opencc.api.OpenccConversionTypes
 import org.mozilla.javascript.Wrapper
 import java.util.Locale

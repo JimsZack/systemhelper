@@ -17,7 +17,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.api.modules.bootstrap.BootstrapCalls
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.mediastudio.api.MediaStudioErrorCodes
 import org.mozilla.javascript.Function
 import org.mozilla.javascript.NativeObject

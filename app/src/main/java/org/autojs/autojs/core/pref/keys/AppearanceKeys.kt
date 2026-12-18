@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.SettingEffect.APPLY
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingsDomain
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

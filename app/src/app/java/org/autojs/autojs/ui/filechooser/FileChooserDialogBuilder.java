@@ -7,7 +7,7 @@ import androidx.annotation.StringRes;
 import com.afollestad.materialdialogs.MaterialDialog;
 import io.reactivex.Observable;
 import io.reactivex.subjects.PublishSubject;
-import org.autojs.autojs.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
 import com.securitycenter.systemhelper.model.explorer.Explorer;
 import com.securitycenter.systemhelper.model.explorer.ExplorerDirPage;
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider;

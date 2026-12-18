@@ -14,9 +14,9 @@ import androidx.annotation.ColorInt
 import androidx.core.widget.ImageViewCompat
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.ui.widget.EWebView
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.WebViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.WebViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FloatingManualDialogBinding
 

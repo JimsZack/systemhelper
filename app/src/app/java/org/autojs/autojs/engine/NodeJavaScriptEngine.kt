@@ -2,9 +2,9 @@ package org.autojs.autojs.engine
 
 import android.content.Context
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.Scriptable
 import java.io.File

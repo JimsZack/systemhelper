@@ -3,10 +3,10 @@ package org.autojs.autojs.runtime.api.modules.proxy
 import android.graphics.Paint
 import android.os.Build
 import org.autojs.autojs.runtime.api.modules.colors.Colors
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.getDeclarationScope
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
-import org.autojs.autojs.util.RhinoUtils.withRhinoContext
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.getDeclarationScope
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.withRhinoContext
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.Undefined

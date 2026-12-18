@@ -14,8 +14,8 @@ import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityProjectConfigBinding
 import java.io.File

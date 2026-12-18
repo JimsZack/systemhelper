@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules
 
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
-import org.autojs.autojs.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
 
 internal fun ScriptPromiseAdapter.toJsPromise(scriptRuntime: ScriptRuntime): Any {
     return requireNotNull(

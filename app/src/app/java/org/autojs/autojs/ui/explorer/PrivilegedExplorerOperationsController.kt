@@ -31,11 +31,11 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedFileOperations
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import java.io.File

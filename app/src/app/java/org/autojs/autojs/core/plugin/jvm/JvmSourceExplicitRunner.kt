@@ -4,8 +4,8 @@ import org.autojs.autojs.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.script.JvmFileSource
-import org.autojs.autojs.script.JvmSourceKind
+import com.securitycenter.systemhelper.script.JvmFileSource
+import com.securitycenter.systemhelper.script.JvmSourceKind
 import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 

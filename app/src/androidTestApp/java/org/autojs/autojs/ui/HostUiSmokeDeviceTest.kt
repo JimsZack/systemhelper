@@ -53,7 +53,7 @@ import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
 import org.autojs.autojs.ui.settings.transfer.SettingsExporter
 import org.autojs.autojs.ui.settings.transfer.SettingsImporter
 import org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity
-import org.autojs.autojs.util.ConsoleUtils
+import com.securitycenter.systemhelper.util.ConsoleUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.Assert.assertTrue

@@ -6,9 +6,9 @@ import android.text.TextUtils
 import com.securitycenter.systemhelper.annotation.ReservedForCompatibility
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.runtime.api.modules.cvt.core.Bytes
-import org.autojs.autojs.tool.Func1
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.tool.Func1
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import com.securitycenter.systemhelper.R
 import java.io.Closeable
 import java.io.File

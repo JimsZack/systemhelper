@@ -11,8 +11,8 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionTask
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 
 /**
  * The registered execution of a ui-mode preview runtime (3-Block Compose roadmap P10.2, Q20 option b):

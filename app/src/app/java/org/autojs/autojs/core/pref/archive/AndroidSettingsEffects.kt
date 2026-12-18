@@ -16,9 +16,9 @@ import org.autojs.autojs.theme.ThemeColorCoordinator
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorSource
 import org.autojs.autojs.timing.TimedTaskScheduler
-import org.autojs.autojs.util.LauncherIconComponents
-import org.autojs.autojs.util.LocaleUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.LauncherIconComponents
+import com.securitycenter.systemhelper.util.LocaleUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 
 /**
  * The Android side of the effect table (docs/settings/ROADMAP.md T12): what each [Entry] does with the values the

@@ -24,7 +24,7 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerSurface
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.tool.SimpleObserver
+import com.securitycenter.systemhelper.tool.SimpleObserver
 import org.autojs.autojs.ui.common.ScriptOperations
 import org.autojs.autojs.ui.explorer.ExplorerFavoriteToggle
 import org.autojs.autojs.ui.explorer.ExplorerPanes
@@ -39,10 +39,10 @@ import org.autojs.autojs.ui.main.ViewPagerFragment
 import org.autojs.autojs.ui.main.ViewStatesManageable
 import org.autojs.autojs.ui.project.ProjectConfigActivity
 import org.autojs.autojs.ui.widget.ScrollAwareFABBehavior
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.SnackExceptionHolder
-import org.autojs.autojs.util.IntentUtils.ToastExceptionHolder
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.SnackExceptionHolder
+import com.securitycenter.systemhelper.util.IntentUtils.ToastExceptionHolder
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FragmentExplorerBinding
 import org.greenrobot.eventbus.EventBus

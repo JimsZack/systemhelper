@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.internal;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 import com.securitycenter.systemhelper.R;
 

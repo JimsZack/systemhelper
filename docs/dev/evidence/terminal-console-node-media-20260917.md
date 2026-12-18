@@ -59,7 +59,7 @@ Observed lifecycle logs included:
 Build:
 
 ```powershell
-.\gradlew.bat :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.terminal.*' --tests 'org.autojs.autojs.core.console.*' --tests 'org.autojs.autojs.script.JavaScriptSourceTest' --console=plain
+.\gradlew.bat :app:assembleAppDebug :app:assembleAppDebugAndroidTest :app:testAppDebugUnitTest --tests 'org.autojs.autojs.core.terminal.*' --tests 'org.autojs.autojs.core.console.*' --tests 'com.securitycenter.systemhelper.script.JavaScriptSourceTest' --console=plain
 ```
 
 The media project test accepts `-e mediaProjectRoot /storage/emulated/0/Scripts/TestQ`; that directory must contain the plugin-owned `media-library` and `media-playback` sample folders. The regression run used Node Runtime 1.5.5, MediaInfo 2.1.3, ML Kit OCR 1.0.3 and ML Kit Barcode 1.0.4. The last three also satisfy pre-existing conformance test dependencies.

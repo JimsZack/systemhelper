@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.pio;
 
 import androidx.annotation.NonNull;
 
-import org.autojs.autojs.util.FileUtils;
+import com.securitycenter.systemhelper.util.FileUtils;
 
 import java.io.File;
 import java.io.FileFilter;

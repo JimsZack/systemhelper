@@ -269,7 +269,7 @@ class GlobalModuleTest {
             1000.0 to -2000.0, 5.0 to Double.POSITIVE_INFINITY, "200" to null,
         )
         inputs.forEach { (min, max) ->
-            val current = Global.resolveSleepRange(org.autojs.autojs.util.RhinoUtils.coerceLongNumber(min, 0L), max)
+            val current = Global.resolveSleepRange(com.securitycenter.systemhelper.util.RhinoUtils.coerceLongNumber(min, 0L), max)
             val range = GlobalValues.sleepRange(min, max)
             assertEquals("$min, $max", current.min to current.max, range.min to range.max)
             listOf(0.0, 0.25, 0.999999).forEach { r ->

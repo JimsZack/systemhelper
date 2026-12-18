@@ -49,8 +49,8 @@ import org.autojs.autojs.ui.edit.editor.CodeEditor.CursorChangeCallback
 import org.autojs.autojs.ui.edit.editor.JavaScriptHighlighter.HighlightTokens
 import org.autojs.autojs.ui.edit.theme.Theme
 import org.autojs.autojs.ui.edit.theme.TokenMapping
-import org.autojs.autojs.util.StringUtils.indexOf
-import org.autojs.autojs.util.StringUtils.lastIndexOf
+import com.securitycenter.systemhelper.util.StringUtils.indexOf
+import com.securitycenter.systemhelper.util.StringUtils.lastIndexOf
 import org.mozilla.javascript.Token
 import java.util.concurrent.CopyOnWriteArrayList
 

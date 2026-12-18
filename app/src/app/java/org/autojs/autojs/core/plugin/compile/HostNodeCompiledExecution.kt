@@ -13,8 +13,8 @@ import org.autojs.autojs.engine.NodePluginScriptRequest
 import org.autojs.autojs.engine.NodePluginScriptResult
 import org.autojs.autojs.engine.NodeProjectRunner
 import org.autojs.autojs.engine.compile.NodeCompiledExecution
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.NodeProjectLaunchSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.NodeProjectLaunchSource
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract
 import java.io.File
 

@@ -10,11 +10,11 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
 import org.autojs.autojs.runtime.api.ai.AiAgentArguments
 import org.autojs.autojs.runtime.api.modules.toJsPromise
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.NativeObject
 import java.io.Closeable

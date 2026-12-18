@@ -11,7 +11,7 @@ import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-import static org.autojs.autojs.util.RhinoUtils.isUiThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isUiThread;
 
 @SuppressWarnings("unused")
 public class VMBridge_custom extends VMBridge_jdk18 {

@@ -6,7 +6,7 @@ import org.autojs.autojs.core.ui.ViewExtras;
 import org.autojs.autojs.core.ui.attribute.ViewAttributes;
 import org.autojs.autojs.rhino.NativeJavaObjectWithPrototype;
 import org.autojs.autojs.runtime.ScriptRuntime;
-import org.autojs.autojs.util.RhinoUtils;
+import com.securitycenter.systemhelper.util.RhinoUtils;
 import org.mozilla.javascript.Scriptable;
 
 public class NativeView extends NativeJavaObjectWithPrototype {

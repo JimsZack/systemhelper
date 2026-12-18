@@ -1,10 +1,10 @@
 package org.autojs.autojs.runtime.api.modules.storages
 
 import org.autojs.autojs.core.storage.LocalStorage
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Undefined
 

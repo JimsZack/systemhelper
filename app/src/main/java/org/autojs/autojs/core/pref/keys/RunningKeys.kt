@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.SettingDefault
 import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.SettingResources
 import org.autojs.autojs.core.pref.SettingsDomain
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import com.securitycenter.systemhelper.R
 
 /**

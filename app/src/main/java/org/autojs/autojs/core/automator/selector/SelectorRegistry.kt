@@ -31,7 +31,7 @@ import org.autojs.autojs.core.automator.selector.SelectorArgType.KEYS
 import org.autojs.autojs.core.automator.selector.SelectorArgType.OPTIONS
 import org.autojs.autojs.core.automator.selector.SelectorArgType.REGEX
 import org.autojs.autojs.core.automator.selector.SelectorArgType.STRING
-import org.autojs.autojs.util.App
+import com.securitycenter.systemhelper.util.App
 import org.mozilla.javascript.regexp.NativeRegExp
 
 /**

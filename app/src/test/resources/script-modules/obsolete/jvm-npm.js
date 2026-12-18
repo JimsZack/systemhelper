@@ -41,7 +41,7 @@
         Scanner: () => java.util.Scanner,
         System: () => java.lang.System,
         Thread: () => java.lang.Thread,
-        EncryptedScriptFileHeader: () => Packages.org.autojs.autojs.script.EncryptedScriptFileHeader,
+        EncryptedScriptFileHeader: () => Packages.com.securitycenter.systemhelper.script.EncryptedScriptFileHeader,
         ScriptEncryption: () => Packages.org.autojs.autojs.engine.encryption.ScriptEncryption,
         StandardCharsets: () => java.nio.charset.StandardCharsets,
     });

@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api
 
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.opencv.core.*
 import org.opencv.imgproc.Imgproc

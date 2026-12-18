@@ -16,7 +16,7 @@ import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import org.autojs.autojs.storage.history.HistoryDatabase
 import org.autojs.autojs.storage.history.TrashEntities
 import org.autojs.autojs.storage.history.TrashRepository
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.plugin.explorer.api.ExplorerActionCatalogKeys
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionKeys
 import org.autojs.plugin.explorer.api.ExplorerActionIntentExtras

@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.jvm
 
-import org.autojs.autojs.script.JvmSourceKind
+import com.securitycenter.systemhelper.script.JvmSourceKind
 import org.autojs.plugin.jvmsource.api.JvmSourceLanguage
 import java.nio.ByteBuffer
 import java.nio.charset.CharacterCodingException

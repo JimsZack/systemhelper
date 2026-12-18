@@ -19,7 +19,7 @@ import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardCatalog
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardStates
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 import java.security.MessageDigest

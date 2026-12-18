@@ -11,7 +11,7 @@ import org.autojs.autojs.runtime.api.AbstractShell
 import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.exception.ScriptException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.AutoFileSource
+import com.securitycenter.systemhelper.script.AutoFileSource
 import com.securitycenter.systemhelper.R
 import java.io.BufferedReader
 import java.io.DataOutputStream

@@ -13,7 +13,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityPluginVariantPriorityBinding
 import com.securitycenter.systemhelper.databinding.PluginVariantPriorityItemBinding

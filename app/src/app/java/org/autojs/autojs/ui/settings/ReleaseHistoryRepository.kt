@@ -12,7 +12,7 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
 import okhttp3.ResponseBody
-import org.autojs.autojs.util.ProcessLogger
+import com.securitycenter.systemhelper.util.ProcessLogger
 import java.io.File
 import com.securitycenter.systemhelper.R
 import java.util.EnumSet

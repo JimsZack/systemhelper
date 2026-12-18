@@ -26,9 +26,9 @@ import com.securitycenter.systemhelper.service.NotificationService
 import org.autojs.autojs.ui.wizard.WizardUi
 import org.autojs.autojs.ui.wizard.WizardUi.ReturnResult
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import rikka.shizuku.Shizuku
 

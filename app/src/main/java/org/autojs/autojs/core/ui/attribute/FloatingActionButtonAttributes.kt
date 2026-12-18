@@ -5,7 +5,7 @@ import com.google.android.material.floatingactionbutton.FloatingActionButton
 import org.autojs.autojs.core.ui.inflater.ResourceParser
 import org.autojs.autojs.core.ui.inflater.util.Dimensions
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
 
 /**
  * Modified by SuperMonster003 as of Jan 21, 2023.

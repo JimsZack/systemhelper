@@ -21,9 +21,9 @@ import org.autojs.autojs.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.UiPreviewContract

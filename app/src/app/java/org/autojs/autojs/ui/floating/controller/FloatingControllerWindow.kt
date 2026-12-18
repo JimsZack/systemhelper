@@ -23,8 +23,8 @@ import org.autojs.autojs.ui.enhancedfloaty.WindowBridge
 import org.autojs.autojs.ui.enhancedfloaty.gesture.DragGesture
 import org.autojs.autojs.ui.floating.FloatyWindowManger
 import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ContextUtils.withHostConfiguration
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FloatingControllerBinding
 import kotlin.math.roundToInt

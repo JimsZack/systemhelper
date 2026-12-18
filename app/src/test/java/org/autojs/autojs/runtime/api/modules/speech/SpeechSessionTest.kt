@@ -7,7 +7,7 @@ import org.autojs.autojs.core.plugin.speech.SpeechPluginException
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.ScriptBridges
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.speech.api.SpeechContract
 import org.autojs.plugin.speech.api.SpeechErrorCodes
 import org.autojs.plugin.speech.api.SpeechResultKeys

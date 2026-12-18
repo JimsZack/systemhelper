@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.pio.PFile;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.project.ProjectConfig;
-import org.autojs.autojs.util.WorkingDirectoryUtils;
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils;
 
 import java.io.File;
 import java.io.FileFilter;

@@ -5,7 +5,7 @@ import android.graphics.BitmapFactory
 import android.util.Base64
 import org.autojs.autojs.core.plugin.installer.InstallerErrorMapper
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.installer.api.InstallerContract
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

@@ -4,7 +4,7 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsBrief
 import org.autojs.autojs.rhino.continuation.Continuation
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.mozilla.javascript.Scriptable
 
 class Creator(scriptRuntime: ScriptRuntime, scope: Scriptable? = null) {

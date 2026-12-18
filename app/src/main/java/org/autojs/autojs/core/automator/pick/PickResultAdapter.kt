@@ -6,7 +6,7 @@ import org.autojs.autojs.core.automator.UiObjectCollection
 import org.autojs.autojs.core.automator.filter.BooleanFilter
 import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Undefined

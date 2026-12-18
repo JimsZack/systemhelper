@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.explorer
 
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.autojs.plugin.explorer.api.ExplorerActionValues
 import org.autojs.plugin.pdf.api.PdfIds

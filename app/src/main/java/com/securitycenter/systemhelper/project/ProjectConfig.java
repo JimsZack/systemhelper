@@ -21,7 +21,7 @@ import org.autojs.autojs.apkbuilder.keystore.KeyStore;
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
-import org.autojs.autojs.util.JsonUtils;
+import com.securitycenter.systemhelper.util.JsonUtils;
 
 import java.io.File;
 import java.io.FileNotFoundException;

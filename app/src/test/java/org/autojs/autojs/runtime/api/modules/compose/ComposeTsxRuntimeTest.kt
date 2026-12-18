@@ -5,7 +5,7 @@ import org.autojs.autojs.core.plugin.compose.ScriptUiDispatcher
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.RhinoTestRuntime
 import org.autojs.autojs.runtime.api.modules.ui.TypeScriptTsxRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes as Codes
 import org.autojs.plugin.compose.api.ComposeUiLimits
 import org.autojs.plugin.compose.api.catalog.ComponentCatalog

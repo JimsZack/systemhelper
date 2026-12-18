@@ -6,7 +6,7 @@ import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.runtime.api.modules.device.Device.Companion.KEY_POINTER_LOCATION
 import org.autojs.autojs.ui.main.drawer.ShowableItemHelper
-import org.autojs.autojs.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils
 
 /**
  * Created by SuperMonster003 on Jan 27, 2026.

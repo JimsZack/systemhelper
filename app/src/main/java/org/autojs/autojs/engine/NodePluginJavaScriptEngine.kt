@@ -8,10 +8,10 @@ import org.autojs.autojs.core.looper.LooperHelper
 import org.autojs.autojs.core.plugin.center.PluginStorageAccess
 import org.autojs.autojs.engine.compile.CompileSupport
 import org.autojs.autojs.engine.encryption.ScriptEncryption
-import org.autojs.autojs.script.EncryptedScriptFileHeader
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.NodeProjectLaunchSource
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.NodeProjectLaunchSource
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract
 import java.io.File
 import java.io.IOException

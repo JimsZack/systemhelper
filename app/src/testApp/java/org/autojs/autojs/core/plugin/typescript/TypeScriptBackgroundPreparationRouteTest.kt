@@ -1,12 +1,12 @@
 package org.autojs.autojs.core.plugin.typescript
 
 import java.io.File
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.script.SequenceScriptSource
-import org.autojs.autojs.script.TypeScriptFileSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.SequenceScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptFileSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -40,10 +40,10 @@ class TypeScriptBackgroundPreparationRouteTest {
         val file = temporaryFolder.newFile("entry.bun.ts").apply {
             writeText("export const answer: number = 42;\n")
         }
-        val fileSource = org.autojs.autojs.script.NodeProjectScriptSourceFactory.create(file)
+        val fileSource = com.securitycenter.systemhelper.script.NodeProjectScriptSourceFactory.create(file)
         val sequence = SequenceScriptSource(
             fileSource.name,
-            org.autojs.autojs.script.StringScriptSource("globalThis.beforeBun = true;\n"),
+            com.securitycenter.systemhelper.script.StringScriptSource("globalThis.beforeBun = true;\n"),
             fileSource,
         )
 
@@ -60,7 +60,7 @@ class TypeScriptBackgroundPreparationRouteTest {
     fun bunPreExecutePrefixCannotBeCompiledAwayBeforeOrdinaryTypeScriptRouting() {
         val sequence = SequenceScriptSource(
             "entry.ts",
-            org.autojs.autojs.script.StringScriptSource("\"bun\";"),
+            com.securitycenter.systemhelper.script.StringScriptSource("\"bun\";"),
             TypeScriptStringSource("entry.ts", "const answer: number = 42"),
         )
 

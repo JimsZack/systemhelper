@@ -41,7 +41,7 @@ function javaClassName(e) {
 }
 
 var P = Packages.org.autojs.autojs.storage.history;
-var OperationController = Packages.org.autojs.autojs.util.DialogUtils.OperationController;
+var OperationController = Packages.com.securitycenter.systemhelper.util.DialogUtils.OperationController;
 var Pref = Packages.org.autojs.autojs.core.pref.Pref;
 var R = Packages.org.autojs.autojs6.R;
 var JFile = java.io.File;

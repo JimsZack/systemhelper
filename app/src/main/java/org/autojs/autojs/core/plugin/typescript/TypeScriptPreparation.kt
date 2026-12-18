@@ -1,10 +1,10 @@
 package org.autojs.autojs.core.plugin.typescript
 
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.SequenceScriptSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.SequenceScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 
 /**
  * Tells which sources need TypeScript compilation before an engine runs them. It stays in the main source set: packaged

@@ -3,9 +3,9 @@ package com.securitycenter.systemhelper.external
 import android.content.Intent
 import android.net.Uri
 import androidx.test.platform.app.InstrumentationRegistry
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.SequenceScriptSource
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.SequenceScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertSame

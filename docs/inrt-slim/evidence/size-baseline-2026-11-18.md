@@ -182,7 +182,7 @@ resources.arsc 5,310,152 字节 (不压缩存储, zip 内 5,310,152 字节), 全
 | com.bumptech | 3,672 | 0.30 |
 | com.bumptech.glide | 3,672 | 0.30 |
 | org.autojs.autojs6 | 1,253 | 0.28 |
-| org.autojs.autojs.util | 2,257 | 0.27 |
+| com.securitycenter.systemhelper.util | 2,257 | 0.27 |
 | okhttp3 | 2,759 | 0.27 |
 | androidx.work | 2,736 | 0.26 |
 | org.jsoup | 2,607 | 0.23 |
@@ -262,7 +262,7 @@ resources.arsc 5,310,152 字节 (不压缩存储, zip 内 5,310,152 字节), 全
 | androidx.preference | 828 | 0.07 |
 | com.google.gson.internal | 762 | 0.07 |
 | androidx.constraintlayout.core.state | 605 | 0.07 |
-| org.autojs.autojs.script | 690 | 0.07 |
+| com.securitycenter.systemhelper.script | 690 | 0.07 |
 | androidx.webkit | 939 | 0.07 |
 | j$.time.chrono | 606 | 0.07 |
 | j$.time.format | 343 | 0.07 |

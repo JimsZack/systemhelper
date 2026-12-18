@@ -7,7 +7,7 @@ import android.text.TextUtils;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 
-import org.autojs.autojs.util.Observers;
+import com.securitycenter.systemhelper.util.Observers;
 
 import java.io.IOException;
 import java.io.InputStreamReader;

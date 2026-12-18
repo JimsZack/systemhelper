@@ -14,7 +14,7 @@ import org.autojs.autojs.core.ui.UiContentHost;
 import org.autojs.autojs.core.ui.dialog.BlockedMaterialDialog;
 import org.autojs.autojs.core.ui.dialog.JsDialogBuilder;
 import org.autojs.autojs.runtime.ScriptRuntime;
-import org.autojs.autojs.util.ArrayUtils;
+import com.securitycenter.systemhelper.util.ArrayUtils;
 import com.securitycenter.systemhelper.R;
 import org.mozilla.javascript.Callable;
 

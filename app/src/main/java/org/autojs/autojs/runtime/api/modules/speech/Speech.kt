@@ -313,7 +313,7 @@ class Speech internal constructor(
             bridges = scriptRuntime.bridges,
             keywords = request.keywords.map { it.keyword },
             scriptRuntime = scriptRuntime,
-            convertValue = { value -> org.autojs.autojs.util.RhinoUtils.toJsValue(scriptRuntime.topLevelScope, value) },
+            convertValue = { value -> com.securitycenter.systemhelper.util.RhinoUtils.toJsValue(scriptRuntime.topLevelScope, value) },
         )
         val convertError: (org.autojs.autojs.core.plugin.speech.SpeechError) -> Any? = { error -> SpeechJsErrors.newSpeechError(scriptRuntime, error) }
         val runner = SpeechWakeRunner(

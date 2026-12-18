@@ -112,7 +112,7 @@ STICKY_CLASS
   org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
   -> org.autojs.autojs.runtime.ScriptRuntime
 ```
 
@@ -178,7 +178,7 @@ STICKY_CLASS
   org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
   -> org.autojs.autojs.runtime.ScriptRuntime
 ```
 
@@ -223,7 +223,7 @@ STICKY_CLASS
   org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
   -> org.autojs.autojs.runtime.ScriptRuntime
 ```
 
@@ -516,7 +516,7 @@ STICKY_CLASS
   org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
   -> org.autojs.autojs.runtime.ScriptRuntime
 ```
 
@@ -561,7 +561,7 @@ STICKY_CLASS
   org.autojs.autojs.core.looper.LooperHelper.sLoopers (static)
   java.util.concurrent.ConcurrentHashMap[]
   org.autojs.autojs.runtime.api.Threads$Companion$TimerThread.target
-  org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
+  com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda18.f$0
   -> org.autojs.autojs.runtime.ScriptRuntime
 ```
 

@@ -120,10 +120,10 @@
     add('ro.dalvik.vm.native.bridge', safe(function () { return getprop('ro.dalvik.vm.native.bridge'); }));
     add('process ABIs', safe(function () {
         // 6.8.1+ (feedback-680 P31.2). zh-CN: 6.8.1+ (feedback-680 P31.2).
-        return org.autojs.autojs.util.AndroidUtils.getProcessAbiList();
+        return com.securitycenter.systemhelper.util.AndroidUtils.getProcessAbiList();
     }));
     add('plugin center ABI order', safe(function () {
-        return org.autojs.autojs.util.AndroidUtils.getProcessPreferredAbiList();
+        return com.securitycenter.systemhelper.util.AndroidUtils.getProcessPreferredAbiList();
     }));
 
     section('opencv');

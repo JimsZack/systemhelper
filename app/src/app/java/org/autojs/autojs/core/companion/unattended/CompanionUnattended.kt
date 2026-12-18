@@ -41,7 +41,7 @@ import org.autojs.autojs.ui.companion.export.CompanionExportSources
 import org.autojs.autojs.ui.settings.transfer.SettingsImporter
 import org.autojs.autojs.ui.settings.transfer.SettingsPasswords
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig
 import java.io.File
 import java.io.FileInputStream

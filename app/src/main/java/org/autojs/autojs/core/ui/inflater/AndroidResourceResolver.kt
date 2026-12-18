@@ -8,7 +8,7 @@ import android.graphics.drawable.Drawable
 import android.util.TypedValue
 import androidx.appcompat.content.res.AppCompatResources
 import org.autojs.autojs.core.ui.inflater.util.Res
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import java.io.File
 import java.util.LinkedHashMap
 

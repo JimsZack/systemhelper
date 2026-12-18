@@ -2,7 +2,7 @@ package com.securitycenter.systemhelper.event;
 
 import android.app.Activity;
 
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 
 import java.util.concurrent.CopyOnWriteArrayList;
 

@@ -5,7 +5,7 @@ import org.autojs.autojs.core.console.GlobalConsole
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 
 /**
  * The script engines that only SystemHelper has, as the code shared with packaged applications reaches them

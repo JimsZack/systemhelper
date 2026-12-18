@@ -24,7 +24,7 @@ import org.autojs.autojs.runtime.api.modules.shizuku.Shizuku
 import org.autojs.autojs.runtime.api.modules.toast.Toast
 import org.autojs.autojs.runtime.api.modules.util.UtilModule
 import org.autojs.autojs.runtime.exception.NotImplementedError
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.Callable

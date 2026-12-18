@@ -267,7 +267,7 @@ function keep() {
         plugin: plugin,
         pluginOriginal: plugin ? bool(keys.PluginCenterKeys.PLUGIN_ENABLED.key(plugin).get()) : null,
         languageB: String(stored(keys.AppearanceKeys.APP_LANGUAGE) || ''),
-        iconTransparent: Boolean(Packages.org.autojs.autojs.util.LauncherIconComponents.isTransparentBackground(context)),
+        iconTransparent: Boolean(Packages.com.securitycenter.systemhelper.util.LauncherIconComponents.isTransparentBackground(context)),
     };
     writeState(state);
     check('kept', true, original.getCategories().size() + ' categories, ' + keptBackups + ' internal backup files');
@@ -351,7 +351,7 @@ function verify() {
     }
     if (AJ6_ICON_EXPECT) {
         var icon = stored(keys.GeneralKeys.LAUNCHER_ICON);
-        var transparent = Packages.org.autojs.autojs.util.LauncherIconComponents.isTransparentBackground(context);
+        var transparent = Packages.com.securitycenter.systemhelper.util.LauncherIconComponents.isTransparentBackground(context);
         var wantTransparent = AJ6_ICON_EXPECT === str(Packages.com.securitycenter.systemhelper.R.string.key_launcher_icon_transparent_background);
         check('icon-stored', String(icon) === AJ6_ICON_EXPECT, String(icon));
         check('icon-component', transparent === wantTransparent, transparent ? 'transparent background alias enabled' : 'adaptive alias in use');
@@ -760,7 +760,7 @@ function restore() {
     // The state of the plugins of this device is not planned (TARGET_MISSING needs the installed packages): put it back.
     if (state.plugin) keys.PluginCenterKeys.PLUGIN_ENABLED.key(state.plugin).set(java.lang.Boolean.valueOf(state.pluginOriginal), true);
     // The launcher component of prepare, and a stored icon that matches it (older builds could store the other one).
-    var icons = Packages.org.autojs.autojs.util.LauncherIconComponents;
+    var icons = Packages.com.securitycenter.systemhelper.util.LauncherIconComponents;
     var transparent = state.iconTransparent === true;
     if (android.os.Build.VERSION.SDK_INT >= 26) {
         if (icons.isTransparentBackground(context) !== transparent) {

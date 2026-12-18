@@ -7,7 +7,7 @@ import androidx.appcompat.widget.AppCompatCheckBox
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorMutable
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 
 class ThemeColorMenuCheckBox : AppCompatCheckBox, ThemeColorMutable {

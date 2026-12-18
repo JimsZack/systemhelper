@@ -4,8 +4,8 @@ import org.autojs.autojs.core.plugin.lua.LuaRuntimeHostCapabilities
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.LuaFileSource
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaFileSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
 import org.autojs.plugin.lua.runtime.api.LuaCancellationReason
 import org.autojs.plugin.lua.runtime.api.LuaExecutionCancellation
 import org.autojs.plugin.lua.runtime.api.LuaExecutionError

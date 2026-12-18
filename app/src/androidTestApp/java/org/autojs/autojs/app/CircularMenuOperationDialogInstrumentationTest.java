@@ -6,7 +6,7 @@ import android.view.View;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.test.platform.app.InstrumentationRegistry;
 import com.afollestad.materialdialogs.MaterialDialog;
-import org.autojs.autojs.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
 import com.securitycenter.systemhelper.R;
 import org.junit.After;
 import org.junit.Test;

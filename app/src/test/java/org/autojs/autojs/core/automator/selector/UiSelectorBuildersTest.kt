@@ -2,7 +2,7 @@ package org.autojs.autojs.core.automator.selector
 
 import org.autojs.autojs.core.accessibility.UiSelector
 import org.autojs.autojs.core.automator.filter.BooleanFilter
-import org.autojs.autojs.util.App
+import com.securitycenter.systemhelper.util.App
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assert.fail

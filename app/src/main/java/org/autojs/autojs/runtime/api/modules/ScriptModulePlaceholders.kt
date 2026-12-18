@@ -4,7 +4,7 @@ import org.autojs.autojs.runtime.api.modules.alarms.AlarmsJsErrors
 import org.autojs.autojs.runtime.api.modules.mediastudio.MediaStudioJsErrors
 import org.autojs.autojs.runtime.exception.PackagedAppModuleUnavailableException
 import org.autojs.autojs.runtime.exception.PackagedAppUnavailable
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Function

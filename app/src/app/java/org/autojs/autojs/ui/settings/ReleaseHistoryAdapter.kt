@@ -15,7 +15,7 @@ import org.autojs.autojs.ui.settings.ReleaseHistoryAdapter.ReleaseHistoryViewHol
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.Category
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.DEFAULT_FILTER
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository.Companion.compareVersion
-import org.autojs.autojs.util.ProcessLogger
+import com.securitycenter.systemhelper.util.ProcessLogger
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ItemReleaseHistoryBinding
 

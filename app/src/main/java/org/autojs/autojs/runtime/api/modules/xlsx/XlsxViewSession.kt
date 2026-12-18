@@ -7,7 +7,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.api.xlsx.XlsxViewEvents
 import org.autojs.autojs.runtime.api.xlsx.XlsxViewHandle
 import org.autojs.autojs.runtime.api.xlsx.XlsxWork
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.xlsx.api.XlsxErrorCodes
 import org.mozilla.javascript.Callable
 import java.util.concurrent.atomic.AtomicReference

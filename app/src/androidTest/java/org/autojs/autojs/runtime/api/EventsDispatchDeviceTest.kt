@@ -18,7 +18,7 @@ import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.project.ScriptConfig
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.junit.Assert.*
 import org.junit.Test
 import java.lang.ref.WeakReference

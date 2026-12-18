@@ -20,8 +20,8 @@ import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.center.PluginLocalNetworkPermission
 import org.autojs.autojs.core.plugin.center.PluginWakeManager
 import org.autojs.autojs.ui.main.drawer.SocketItemHelper
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.debug.adapter.api.DebugAdapterActions

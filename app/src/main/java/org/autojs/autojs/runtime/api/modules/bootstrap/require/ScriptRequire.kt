@@ -10,8 +10,8 @@ import org.autojs.autojs.runtime.api.modules.bootstrap.BootstrapCalls.method
 import org.autojs.autojs.runtime.api.modules.bootstrap.BootstrapCalls.name
 import org.autojs.autojs.runtime.api.modules.bootstrap.BootstrapCalls.prop
 import org.autojs.autojs.runtime.api.modules.bootstrap.require.ScriptModuleResolver.Resolved
-import org.autojs.autojs.script.EncryptedScriptFileHeader
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.ACallFrame
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.BoundFunction

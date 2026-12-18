@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.accessibility
 
-import org.autojs.autojs.util.ObjectUtils
+import com.securitycenter.systemhelper.util.ObjectUtils
 
 /**
  * Created by SuperMonster003 on May 18, 2024.

@@ -3,8 +3,8 @@ package org.autojs.autojs.ui.edit.keyboard
 import android.content.Context
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.core.pref.keys.EditorKeyboardKeys
-import org.autojs.autojs.util.LocaleUtils
-import org.autojs.autojs.util.StringUtils
+import com.securitycenter.systemhelper.util.LocaleUtils
+import com.securitycenter.systemhelper.util.StringUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONArray
 import org.json.JSONObject

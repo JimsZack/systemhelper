@@ -16,10 +16,10 @@ import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import org.autojs.autojs.runtime.api.Mime
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.ToastExceptionHolder
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.ToastExceptionHolder
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicBoolean
 

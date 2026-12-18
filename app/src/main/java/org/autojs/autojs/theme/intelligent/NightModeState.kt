@@ -2,7 +2,7 @@ package org.autojs.autojs.theme.intelligent
 
 import android.os.Handler
 import android.os.Looper
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import java.util.concurrent.CopyOnWriteArrayList
 
 /**

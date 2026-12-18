@@ -37,7 +37,7 @@ class RuntimeInteropPackagedDeviceTest {
                 workingDirectory=root.path
                 explicit?.let { setArgument("bun.timeoutMillis",it) }
             })
-            try { engine.init();engine.execute(org.autojs.autojs.script.JavaScriptFileSource(source)) } finally { engine.destroy() }
+            try { engine.init();engine.execute(com.securitycenter.systemhelper.script.JavaScriptFileSource(source)) } finally { engine.destroy() }
         }
         try {
             try { run(null);fail("Project timeout ignored") } catch(error:BunRuntimeExecutionException) { assertTrue(error.message.orEmpty().contains("TIMEOUT")) }

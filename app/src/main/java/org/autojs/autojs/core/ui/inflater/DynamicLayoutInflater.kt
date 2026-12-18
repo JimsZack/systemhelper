@@ -34,7 +34,7 @@ import com.makeramen.roundedimageview.RoundedImageView
 import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.ui.UiContentHost
-import org.autojs.autojs.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
 import org.autojs.autojs.core.automator.filter.ClassNameFilter
 import org.autojs.autojs.core.ui.inflater.inflaters.BaseViewInflater
 import org.autojs.autojs.core.ui.inflater.inflaters.JsActionMenuViewInflater

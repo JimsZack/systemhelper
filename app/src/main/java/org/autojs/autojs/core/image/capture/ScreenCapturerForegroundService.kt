@@ -11,8 +11,8 @@ import android.os.IBinder
 import android.os.Looper
 import android.util.Log
 import androidx.core.app.NotificationCompat
-import org.autojs.autojs.tool.ForegroundServiceCreator
-import org.autojs.autojs.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
+import com.securitycenter.systemhelper.tool.ForegroundServiceCreator
+import com.securitycenter.systemhelper.util.ForegroundServiceUtils.FOREGROUND_SERVICE_TYPE_UNKNOWN
 import com.securitycenter.systemhelper.R
 import kotlin.concurrent.thread
 

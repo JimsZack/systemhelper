@@ -22,11 +22,11 @@ import org.autojs.autojs.runtime.api.pdf.PdfScriptArguments
 import org.autojs.autojs.runtime.api.pdf.PdfService
 import org.autojs.autojs.runtime.api.pdf.PdfTexts
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.pdf.api.PdfErrorCodes
 import org.mozilla.javascript.Context

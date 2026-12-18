@@ -115,7 +115,7 @@ AUTOJS4_SCRIPT = r'''let out = new java.io.File(context.getApplicationContext().
 let delay = __DELAY__;
 let state = { delay: delay };
 let save = () => files.write(out, JSON.stringify(state));
-let source = org.autojs.autojs.script.AutoJs4ScriptSource.forFile(new java.io.File(__TARGET__));
+let source = com.securitycenter.systemhelper.script.AutoJs4ScriptSource.forFile(new java.io.File(__TARGET__));
 let config = new org.autojs.autojs.execution.ExecutionConfig();
 config.setWorkingDirectory(source.getWorkingDirectory());
 let t0 = java.lang.System.nanoTime();

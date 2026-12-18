@@ -4,10 +4,10 @@ import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.automator.UiObjectCollection
 import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.project.ScriptConfig
-import org.autojs.autojs.util.RhinoUtils.callFunction
-import org.autojs.autojs.util.RhinoUtils.callFunctionAsCoroutine
-import org.autojs.autojs.util.RhinoUtils.getOrCreateStandardObjects
-import org.autojs.autojs.util.RhinoUtils.newNativeArray
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunctionAsCoroutine
+import com.securitycenter.systemhelper.util.RhinoUtils.getOrCreateStandardObjects
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeArray
 import org.mozilla.javascript.BoundFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context

@@ -6,7 +6,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptConstruct
 import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues.isNullish
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import org.mozilla.javascript.Scriptable
 
 /**

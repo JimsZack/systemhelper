@@ -30,7 +30,7 @@ import org.autojs.autojs.theme.library.PresetColorLibraries.COLOR_LIBRARY_ID_DEF
 import org.autojs.autojs.theme.library.PresetColorLibraries.COLOR_LIBRARY_ID_MATERIAL
 import org.autojs.autojs.theme.library.PresetColorLibraries.COLOR_LIBRARY_ID_PALETTE
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorLibraries
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtColorSettingRecyclerViewItemBinding
 

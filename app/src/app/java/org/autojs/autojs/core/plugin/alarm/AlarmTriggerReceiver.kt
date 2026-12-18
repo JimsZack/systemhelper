@@ -15,7 +15,7 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.external.ScriptIntents
 import com.securitycenter.systemhelper.model.script.Scripts
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import org.autojs.plugin.alarm.api.AlarmContract
 import org.autojs.plugin.alarm.api.AlarmEvent
 import org.autojs.plugin.alarm.api.AlarmEventKeys

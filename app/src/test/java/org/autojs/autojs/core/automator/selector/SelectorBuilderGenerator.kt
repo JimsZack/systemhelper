@@ -24,7 +24,7 @@ object SelectorBuilderGenerator {
         appendLine("import androidx.annotation.FloatRange")
         appendLine("import com.securitycenter.systemhelper.annotation.ScriptInterface")
         appendLine("import org.autojs.autojs.core.automator.filter.BooleanFilter")
-        appendLine("import org.autojs.autojs.util.App")
+        appendLine("import com.securitycenter.systemhelper.util.App")
         appendLine("import org.mozilla.javascript.regexp.NativeRegExp")
         appendLine()
         appendLine("/*")

@@ -9,7 +9,7 @@ import org.autojs.autojs.core.accessibility.AccessibilityNodeInfoHelper;
 import org.autojs.autojs.core.accessibility.NodeInfo;
 import org.autojs.autojs.core.automator.UiObject;
 import org.autojs.autojs.core.automator.action.FilterAction;
-import org.autojs.autojs.tool.SparseArrayEntries;
+import com.securitycenter.systemhelper.tool.SparseArrayEntries;
 import org.greenrobot.eventbus.EventBus;
 
 import java.util.List;

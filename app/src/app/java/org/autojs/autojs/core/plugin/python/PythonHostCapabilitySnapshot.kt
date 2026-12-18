@@ -18,13 +18,13 @@ internal object PythonHostCapabilitySnapshot {
     fun create(
         context: Context,
         requestId: PythonRequestId,
-        source: org.autojs.autojs.script.PythonFileSource,
+        source: com.securitycenter.systemhelper.script.PythonFileSource,
         entryPoint: String,
     ): ByteArray = encode(
         Document(
             executionId = requestId.toString(),
             entryPoint = entryPoint,
-            projectFilesAvailable = source is org.autojs.autojs.script.PythonProjectSource,
+            projectFilesAvailable = source is com.securitycenter.systemhelper.script.PythonProjectSource,
             app = AppSnapshot(
                 packageName = context.packageName,
                 versionName = BuildConfig.VERSION_NAME,

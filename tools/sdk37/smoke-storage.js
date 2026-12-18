@@ -70,7 +70,7 @@ threads.start(function () {
     });
     probe("trash", function () {
         let repo = new historyPackage.TrashRepository(context);
-        let controller = new Packages.org.autojs.autojs.util.DialogUtils.OperationController();
+        let controller = new Packages.com.securitycenter.systemhelper.util.DialogUtils.OperationController();
         let item = repo.moveToTrashWithProgress(path, null, null, controller);
         requireProbe(!files.exists(path) && repo.findTrashItem(item.getTrashId()) !== null, "Trash move did not persist");
         repo.restoreTrashItemToPath(item, new File(path), controller);

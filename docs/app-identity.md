@@ -24,7 +24,7 @@ store metadata, and compatibility decisions.
 | Documentation | `https://systemhelper.010124.xyz/docs/` | Online Docsify site; offline WebView origin is `https://offline-docs.systemhelper.local` |
 
 The Gradle root project is `SystemHelper`. The legacy `AUTOJS6` entry in
-`org.autojs.autojs.util.App` intentionally resolves to
+`com.securitycenter.systemhelper.util.App` intentionally resolves to
 `com.securitycenter.systemhelper`; it is a compatibility alias for scripts that
 still refer to the old host name, not a separate installed application.
 

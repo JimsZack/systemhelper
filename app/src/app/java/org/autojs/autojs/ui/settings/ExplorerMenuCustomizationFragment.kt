@@ -37,8 +37,8 @@ import org.autojs.autojs.ui.explorer.ExplorerMenuIds
 import org.autojs.autojs.ui.explorer.ExplorerMenuLayout
 import org.autojs.autojs.ui.explorer.ExplorerMenuTreeEditor
 import org.autojs.autojs.ui.explorer.ExplorerOptionsMenu
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

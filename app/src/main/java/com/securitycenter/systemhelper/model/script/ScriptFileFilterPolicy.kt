@@ -1,10 +1,10 @@
 package com.securitycenter.systemhelper.model.script
 
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.JvmSourceKind
-import org.autojs.autojs.script.LuaScriptSource
-import org.autojs.autojs.script.PythonScriptSource
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JvmSourceKind
+import com.securitycenter.systemhelper.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.PythonScriptSource
+import com.securitycenter.systemhelper.util.FileUtils
 import java.io.File
 
 /** Keeps script pickers aligned with the engines admitted by the current host build. */

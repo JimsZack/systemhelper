@@ -6,8 +6,8 @@ import androidx.annotation.Nullable;
 import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.pio.PFiles;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
-import org.autojs.autojs.script.JavaScriptSource;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.JavaScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 
 import java.io.File;
 import java.io.IOException;

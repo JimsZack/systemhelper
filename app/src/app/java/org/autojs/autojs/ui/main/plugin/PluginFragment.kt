@@ -33,7 +33,7 @@ import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.center.PluginInstallActions
 import org.autojs.autojs.core.plugin.center.PluginInstaller
 import org.autojs.autojs.core.plugin.center.wizard.PluginInstallWizardDialog
-import org.autojs.autojs.tool.SimpleObserver
+import com.securitycenter.systemhelper.tool.SimpleObserver
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.QueryEvent
 import org.autojs.autojs.ui.main.ViewPagerFragment

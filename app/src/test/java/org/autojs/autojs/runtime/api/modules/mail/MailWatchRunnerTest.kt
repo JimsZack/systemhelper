@@ -20,7 +20,7 @@ import org.autojs.autojs.core.plugin.mail.MailWatchBridge
 import org.autojs.autojs.core.plugin.mail.MailWatchHandle
 import org.autojs.autojs.runtime.ScriptBridges
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.mail.api.MailContract
 import org.autojs.plugin.mail.api.MailErrorCodes
 import org.junit.After

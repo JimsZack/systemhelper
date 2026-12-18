@@ -16,8 +16,8 @@ import org.autojs.autojs.runtime.api.modules.automator.Automator
 import org.autojs.autojs.runtime.api.modules.global.Global
 import org.autojs.autojs.runtime.exception.ScriptException
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EvaluatorException

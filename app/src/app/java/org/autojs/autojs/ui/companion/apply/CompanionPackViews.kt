@@ -20,7 +20,7 @@ import me.zhanghai.android.materialprogressbar.MaterialProgressBar
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.widget.ThemeColorSwitch
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 
 /**

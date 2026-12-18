@@ -25,7 +25,7 @@ import org.autojs.autojs.core.plugin.center.download.PluginPackageStore
 import org.autojs.autojs.core.plugin.center.download.PluginPackageStores
 import org.autojs.autojs.core.plugin.nativealign.NativePageSize
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 
 /**
  * The prefetch of update packages (plugin-center P6.2, D9, T13): a one-time task that the daily index sync enqueues while

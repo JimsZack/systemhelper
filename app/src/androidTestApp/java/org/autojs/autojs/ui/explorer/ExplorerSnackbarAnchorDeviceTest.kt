@@ -36,8 +36,8 @@ import org.autojs.autojs.ui.widget.MultiColumnGroup
 import org.autojs.autojs.ui.widget.MultiColumnMode
 import org.autojs.autojs.ui.widget.MultiColumnPanes
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.util.SnackbarUtils.coverNavigationBar
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.SnackbarUtils.coverNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertTrue

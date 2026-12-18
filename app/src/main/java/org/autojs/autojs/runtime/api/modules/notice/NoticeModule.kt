@@ -11,8 +11,8 @@ import org.autojs.autojs.runtime.api.modules.ScriptGetter
 import org.autojs.autojs.runtime.api.modules.ScriptInvoke
 import org.autojs.autojs.runtime.api.modules.ScriptModule
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues
-import org.autojs.autojs.util.NotificationUtils
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.NotificationUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Undefined
 import kotlin.reflect.KMutableProperty1

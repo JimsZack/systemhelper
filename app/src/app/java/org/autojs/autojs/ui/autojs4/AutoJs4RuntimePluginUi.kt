@@ -11,9 +11,9 @@ import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
-import org.autojs.autojs.script.AutoJs4ScriptSource
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.script.AutoJs4ScriptSource
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4PluginActions
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4RuntimeContract

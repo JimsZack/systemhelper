@@ -8,7 +8,7 @@ import org.autojs.autojs.core.plugin.agent.ThreeStoveAgentAttachRequestReceiver
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.floating.CircularMenuManager
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.databinding.ActivitySplashBinding
 
 /**

@@ -9,7 +9,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.gallery.GalleryScriptArguments
 import org.autojs.autojs.runtime.api.gallery.GalleryScriptValues
 import org.autojs.autojs.runtime.api.gallery.GalleryService
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 
 /**
  * The global `gallery` object (3-Maple Image roadmap M6, 10.1): the picker, viewer, editor and

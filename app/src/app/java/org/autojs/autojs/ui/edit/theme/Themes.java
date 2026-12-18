@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.EditorKeys;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
 import org.autojs.autojs.app.GlobalAppContext;
 import org.autojs.autojs.ui.edit.editor.engine.EditorEngineType;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.io.File;
@@ -249,7 +249,7 @@ public class Themes {
 
     public static boolean isSeparateLightDarkMode() {
         String mode = EditorKeys.EDITOR_THEME_MODE.storedKeyOrDefault();
-        return !org.autojs.autojs.util.StringUtils.key(R.string.key_editor_theme_mode_unified).equals(mode);
+        return !com.securitycenter.systemhelper.util.StringUtils.key(R.string.key_editor_theme_mode_unified).equals(mode);
     }
 
     private static String firstNonBlank(String... values) {

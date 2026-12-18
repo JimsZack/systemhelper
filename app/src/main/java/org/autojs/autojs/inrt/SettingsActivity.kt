@@ -13,7 +13,7 @@ import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import com.securitycenter.systemhelper.service.ForegroundServiceManifest
 import org.autojs.autojs.theme.preference.Syncable
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivitySettingsInrtBinding
 

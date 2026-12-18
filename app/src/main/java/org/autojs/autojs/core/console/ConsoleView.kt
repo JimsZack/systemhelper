@@ -44,10 +44,10 @@ import org.autojs.autojs.theme.ThemeColorHelper
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorMutable
 import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsEntry
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ConsoleViewBinding
 import java.lang.ref.WeakReference

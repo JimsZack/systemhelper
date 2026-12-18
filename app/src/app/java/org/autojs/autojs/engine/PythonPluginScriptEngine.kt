@@ -13,10 +13,10 @@ import org.autojs.autojs.core.plugin.python.PythonRuntimeHostException
 import org.autojs.autojs.core.plugin.python.PythonRuntimeResultPresenter
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonProjectSource
-import org.autojs.autojs.script.PythonRuntimeChannelPolicy
-import org.autojs.autojs.script.PythonScriptSource
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonProjectSource
+import com.securitycenter.systemhelper.script.PythonRuntimeChannelPolicy
+import com.securitycenter.systemhelper.script.PythonScriptSource
 import org.autojs.plugin.python.runtime.api.PythonExecutionMode
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.concurrent.atomic.AtomicReference

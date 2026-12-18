@@ -27,9 +27,9 @@ import org.autojs.autojs.theme.library.ColorSelectionStore.currentColorSelection
 import org.autojs.autojs.theme.library.ColorSelectionStore.fallBackToPaletteSelection
 import org.autojs.autojs.theme.library.ColorSelectionStore.getCurrentColorSummary
 import org.autojs.autojs.theme.library.ColorSelectionStore.savePrefsForSelectionNames
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtActivityUserColorLibraryBinding
 

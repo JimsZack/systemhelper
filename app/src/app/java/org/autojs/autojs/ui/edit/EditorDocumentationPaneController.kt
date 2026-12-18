@@ -12,9 +12,9 @@ import androidx.drawerlayout.widget.DrawerLayout
 import org.autojs.autojs.ui.doc.DocumentationPageController
 import org.autojs.autojs.ui.doc.OfflineDocsUnavailableView
 import org.autojs.autojs.ui.widget.EWebView
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DocsUtils
-import org.autojs.autojs.util.WebViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DocsUtils
+import com.securitycenter.systemhelper.util.WebViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

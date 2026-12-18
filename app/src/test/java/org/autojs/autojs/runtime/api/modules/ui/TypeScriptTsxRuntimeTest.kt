@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.ui
 
 import com.securitycenter.systemhelper.R
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

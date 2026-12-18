@@ -1290,7 +1290,7 @@
             "referenced": 139,
             "bytes": 14275
           },
-          "org.autojs.autojs.util": {
+          "com.securitycenter.systemhelper.util": {
             "defined": 2062,
             "referenced": 2075,
             "bytes": 272891
@@ -1355,7 +1355,7 @@
             "referenced": 559,
             "bytes": 48620
           },
-          "org.autojs.autojs.script": {
+          "com.securitycenter.systemhelper.script": {
             "defined": 666,
             "referenced": 729,
             "bytes": 70736
@@ -1430,7 +1430,7 @@
             "referenced": 196,
             "bytes": 14251
           },
-          "org.autojs.autojs.tool": {
+          "com.securitycenter.systemhelper.tool": {
             "defined": 175,
             "referenced": 184,
             "bytes": 15344
@@ -6846,7 +6846,7 @@
             "referenced": 139,
             "bytes": 14275
           },
-          "org.autojs.autojs.util": {
+          "com.securitycenter.systemhelper.util": {
             "defined": 2062,
             "referenced": 2075,
             "bytes": 272891
@@ -6911,7 +6911,7 @@
             "referenced": 559,
             "bytes": 48620
           },
-          "org.autojs.autojs.script": {
+          "com.securitycenter.systemhelper.script": {
             "defined": 666,
             "referenced": 729,
             "bytes": 70736
@@ -6986,7 +6986,7 @@
             "referenced": 196,
             "bytes": 14251
           },
-          "org.autojs.autojs.tool": {
+          "com.securitycenter.systemhelper.tool": {
             "defined": 175,
             "referenced": 184,
             "bytes": 15344

@@ -3,7 +3,7 @@ package org.autojs.autojs.engine;
 import androidx.annotation.CallSuper;
 import com.securitycenter.systemhelper.execution.ScriptExecution;
 import com.securitycenter.systemhelper.execution.ScriptExecutionGlobalListener;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 
 import java.lang.reflect.Field;
 import java.util.Map;

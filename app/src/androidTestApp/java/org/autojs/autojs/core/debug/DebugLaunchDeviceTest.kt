@@ -5,7 +5,7 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.engine.ScriptEngineService
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.autojs.autojs.timing.TimedTask
 import org.autojs.autojs.timing.TimedTaskScheduler
 import org.joda.time.LocalDateTime

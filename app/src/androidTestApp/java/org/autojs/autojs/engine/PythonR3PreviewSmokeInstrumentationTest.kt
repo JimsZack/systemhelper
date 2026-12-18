@@ -12,8 +12,8 @@ import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonScriptSource
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonScriptSource
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.PythonExecutionResult
 import org.autojs.plugin.python.runtime.api.PythonExecutionSessionPolicy

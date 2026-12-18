@@ -9,7 +9,7 @@ import org.autojs.autojs.core.plugin.center.PluginCenterActivity
 import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.doc.DocumentationActivity
 import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.util.ShortcutUtils
+import com.securitycenter.systemhelper.util.ShortcutUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.SelectLauncherShortcutBinding
 

@@ -5,7 +5,7 @@ import android.widget.TextView
 import androidx.core.view.isVisible
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.ThemeColorHelper
-import org.autojs.autojs.util.TimeUtils
+import com.securitycenter.systemhelper.util.TimeUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtColorHistoryRecyclerViewItemBinding
 

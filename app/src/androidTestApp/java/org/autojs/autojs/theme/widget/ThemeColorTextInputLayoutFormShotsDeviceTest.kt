@@ -17,9 +17,9 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.common.ScriptLoopDialog
 import org.autojs.autojs.ui.keystore.NewKeyStoreDialog
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogNewKeyStoreBinding
 import com.securitycenter.systemhelper.databinding.DialogSettingsPasswordBinding

@@ -20,8 +20,8 @@ import org.autojs.autojs.core.plugin.javapackage.PluginJavaPackages
 import org.autojs.autojs.engine.compile.CompileSupport
 import com.securitycenter.systemhelper.pio.PFiles.deleteFilesOfDir
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.MD5Utils.md5
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.MD5Utils.md5
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.GeneratedClassLoader
 import java.io.ByteArrayInputStream

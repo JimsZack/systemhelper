@@ -13,7 +13,7 @@ import java.util.Map;
 import java.util.TooManyListenersException;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 public class EventEmitter {
 

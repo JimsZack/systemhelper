@@ -5,7 +5,7 @@ import android.os.Looper
 import android.util.AtomicFile
 import android.util.Log
 import org.autojs.autojs.storage.history.TrashRepository
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionValues
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import org.json.JSONArray

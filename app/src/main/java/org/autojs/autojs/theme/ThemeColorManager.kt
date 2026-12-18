@@ -7,8 +7,8 @@ import android.view.View
 import org.autojs.autojs.AbstractAutoJs.Companion.isInrt
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
 import org.autojs.autojs.theme.color.ThemeColorDerivation
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import java.lang.ref.WeakReference
 
 /**

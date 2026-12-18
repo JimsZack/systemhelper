@@ -14,7 +14,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import org.autojs.autojs.util.DialogUtils.makeTextCopyable
+import com.securitycenter.systemhelper.util.DialogUtils.makeTextCopyable
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.InfoDialogItemBinding
 import kotlin.math.roundToInt

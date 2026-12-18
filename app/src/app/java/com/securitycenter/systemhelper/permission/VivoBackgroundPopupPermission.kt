@@ -6,9 +6,9 @@ import android.content.Intent
 import android.provider.Settings
 import androidx.core.net.toUri
 import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
-import org.autojs.autojs.util.IntentUtils.start
-import org.autojs.autojs.util.RomUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.IntentUtils.start
+import com.securitycenter.systemhelper.util.RomUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

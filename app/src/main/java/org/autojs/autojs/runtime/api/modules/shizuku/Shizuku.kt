@@ -11,7 +11,7 @@ import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.runtime.api.modules.app.App
 import org.autojs.autojs.runtime.api.modules.shell.Shell
 import org.autojs.autojs.runtime.api.modules.shell.ShellProcess
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import java.util.function.Supplier
 
 @Suppress("unused", "UNUSED_PARAMETER")

@@ -39,7 +39,7 @@ import com.afollestad.materialdialogs.internal.MDButton;
 import com.google.android.material.snackbar.Snackbar;
 import org.autojs.autojs.core.eventloop.EventEmitter;
 import org.autojs.autojs.core.looper.Loopers;
-import org.autojs.autojs.tool.UiHandler;
+import com.securitycenter.systemhelper.tool.UiHandler;
 import com.securitycenter.systemhelper.R;
 import org.mozilla.javascript.Callable;
 
@@ -47,7 +47,7 @@ import java.text.NumberFormat;
 import java.util.ArrayList;
 import java.util.List;
 
-import static org.autojs.autojs.util.RhinoUtils.isUiThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isUiThread;
 
 /**
  * Created by Stardust on Apr 17, 2018.

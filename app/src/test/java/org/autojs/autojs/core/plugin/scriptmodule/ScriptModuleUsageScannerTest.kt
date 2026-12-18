@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.scriptmodule
 
 import org.autojs.autojs.core.plugin.scriptmodule.ScriptModuleUsageScanner.Usage
-import org.autojs.autojs.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

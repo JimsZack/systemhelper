@@ -2,9 +2,9 @@ package org.autojs.autojs.runtime.api
 
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils.callFunction
-import org.autojs.autojs.util.RhinoUtils.coerceLongNumber
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceLongNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.mozilla.javascript.BaseFunction
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.Context

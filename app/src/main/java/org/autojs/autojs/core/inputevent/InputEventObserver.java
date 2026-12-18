@@ -10,7 +10,7 @@ import com.securitycenter.systemhelper.R;
 import org.autojs.autojs.core.record.inputevent.EventFormatException;
 import org.autojs.autojs.runtime.api.Shell;
 import org.autojs.autojs.runtime.api.WrappedShizuku;
-import org.autojs.autojs.util.RootUtils;
+import com.securitycenter.systemhelper.util.RootUtils;
 
 import java.io.BufferedReader;
 import java.io.Closeable;

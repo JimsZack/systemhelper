@@ -13,7 +13,7 @@ import org.autojs.autojs.core.automator.AccessibilityEventWrapper
 import org.autojs.autojs.core.broadcast.BroadcastEmitter
 import org.autojs.autojs.core.inputevent.InputEventObserver
 import org.autojs.autojs.core.inputevent.TouchObserver
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.json.JSONArray
 import org.json.JSONObject
 import org.mozilla.javascript.Scriptable

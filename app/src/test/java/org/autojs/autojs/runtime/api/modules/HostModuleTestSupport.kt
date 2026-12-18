@@ -6,7 +6,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.ScriptRuntimeHostServices
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialRhino
 import org.autojs.autojs.runtime.api.modules.differential.SurfaceDiff
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import org.junit.Assert.assertTrue
 import java.io.Closeable
 import java.io.File

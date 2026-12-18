@@ -5,7 +5,7 @@ import org.autojs.autojs.core.plugin.xlsx.XlsxErrorMapper
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.autojs.runtime.api.xlsx.xlsxErrorOf
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.xlsx.api.XlsxErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError

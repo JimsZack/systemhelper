@@ -23,10 +23,10 @@ import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.keystore.NewKeyStoreDialog.NewKeyStoreConfigs
 import org.autojs.autojs.ui.viewmodel.KeyStoreViewModel
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils.excludeFloatingActionButtonFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityManageKeyStoreBinding
 import org.autojs.plugin.apkbuilder.template.ApkKeyStoreRequest

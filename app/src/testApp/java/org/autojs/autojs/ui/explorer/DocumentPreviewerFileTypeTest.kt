@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.explorer
 
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.pdf.api.PdfIds
 import org.junit.Assert.assertEquals

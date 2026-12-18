@@ -17,7 +17,7 @@ import org.autojs.autojs.app.AppLevelThemeDialogBuilder;
 import org.autojs.autojs.app.CircularMenuOperationDialogBuilder;
 import org.autojs.autojs.core.pref.keys.MiscStateKeys;
 import org.autojs.autojs.core.pref.keys.RecordKeys;
-import org.autojs.autojs.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
 import org.autojs.autojs.app.tool.PointerLocationTool;
 import org.autojs.autojs.core.accessibility.AccessibilityTool;
 import org.autojs.autojs.core.accessibility.Capture;
@@ -35,17 +35,17 @@ import com.securitycenter.systemhelper.model.explorer.Explorers;
 import com.securitycenter.systemhelper.model.script.Scripts;
 import org.autojs.autojs.runtime.api.WrappedShizuku;
 import org.autojs.autojs.runtime.api.modules.shell.Shell;
-import org.autojs.autojs.tool.Func1;
+import com.securitycenter.systemhelper.tool.Func1;
 import org.autojs.autojs.ui.enhancedfloaty.FloatyService;
 import org.autojs.autojs.ui.enhancedfloaty.FloatyWindow;
 import org.autojs.autojs.ui.explorer.ExplorerView;
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutBoundsFloatyWindow;
 import org.autojs.autojs.ui.floating.layoutinspector.LayoutHierarchyFloatyWindow;
 import org.autojs.autojs.ui.main.MainActivity;
-import org.autojs.autojs.util.ClipboardUtils;
-import org.autojs.autojs.util.RootUtils;
-import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs.util.WorkingDirectoryUtils;
+import com.securitycenter.systemhelper.util.ClipboardUtils;
+import com.securitycenter.systemhelper.util.RootUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.CircularActionMenuBinding;
 import org.greenrobot.eventbus.EventBus;
@@ -59,7 +59,7 @@ import java.util.Objects;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.FutureTask;
 
-import static org.autojs.autojs.util.ContextUtils.withHostConfiguration;
+import static com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration;
 
 /**
  * Created by Stardust on Oct 18, 2017.

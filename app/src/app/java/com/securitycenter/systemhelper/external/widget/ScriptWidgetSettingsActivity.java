@@ -13,8 +13,8 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerFileProvider;
 import com.securitycenter.systemhelper.model.script.Scripts;
 import org.autojs.autojs.ui.BaseActivity;
 import org.autojs.autojs.ui.explorer.ExplorerView;
-import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs.util.WorkingDirectoryUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.ActivityScriptWidgetSettingsBinding;
 

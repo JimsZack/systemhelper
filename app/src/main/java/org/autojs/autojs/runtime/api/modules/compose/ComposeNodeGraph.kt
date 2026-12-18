@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.compose
 
 import org.autojs.plugin.compose.api.*
 import org.autojs.autojs.runtime.api.modules.ui.TypeScriptTsxFragment
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.ComposeUiComponents as C
 import org.autojs.plugin.compose.api.ComposeUiEventFields as F
 import org.autojs.plugin.compose.api.ComposeUiEvents as E

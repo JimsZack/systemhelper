@@ -25,11 +25,11 @@ import com.securitycenter.systemhelper.permission.ShizukuPermission
 import com.securitycenter.systemhelper.permission.WriteSecureSettingsPermission
 import org.autojs.autojs.runtime.api.WrappedShizuku
 import org.autojs.autojs.ui.main.drawer.IPermissionItem.Companion.ACTION
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.TimeUnit
 import java.lang.ref.WeakReference

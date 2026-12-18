@@ -24,7 +24,7 @@ import org.autojs.autojs.core.accessibility.NodeInfo
 import org.autojs.autojs.core.accessibility.inspector.InspectorQuery
 import org.autojs.autojs.core.accessibility.inspector.InspectorQueryError
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.LayoutInspectorHistoryItemBinding
 import com.securitycenter.systemhelper.databinding.LayoutInspectorSearchBarBinding

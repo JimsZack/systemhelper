@@ -14,9 +14,9 @@ import org.autojs.autojs.runtime.api.modules.sysprops.SystemProperties
 import org.autojs.autojs.runtime.memory.MemoryDiagnostics
 import org.autojs.autojs.runtime.memory.MemoryDiagnosticsCore
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.NotificationUtils
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.NotificationUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import org.autojs.autojs.core.pref.keys.DeveloperKeys
 import org.json.JSONArray
 import org.json.JSONObject

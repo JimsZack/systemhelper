@@ -1,7 +1,7 @@
 package org.autojs.autojs.engine;
 
 import org.autojs.autojs.runtime.api.Console;
-import org.autojs.autojs.tool.UiHandler;
+import com.securitycenter.systemhelper.tool.UiHandler;
 
 /**
  * Created by Stardust on Apr 2, 2017.

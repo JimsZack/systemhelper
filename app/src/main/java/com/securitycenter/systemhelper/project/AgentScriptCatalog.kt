@@ -1,7 +1,7 @@
 package org.autojs.autojs.project
 
 import com.google.gson.JsonObject
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract
 import java.io.File
 import java.io.FileInputStream

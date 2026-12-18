@@ -19,7 +19,7 @@ import kotlinx.coroutines.runBlocking
 import org.autojs.autojs.core.plugin.center.PluginCenterItem
 import org.autojs.autojs.core.plugin.center.PluginInfoDialogManager
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.util.ProcessLogger
+import com.securitycenter.systemhelper.util.ProcessLogger
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

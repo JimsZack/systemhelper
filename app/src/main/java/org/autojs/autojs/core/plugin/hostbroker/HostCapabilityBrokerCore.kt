@@ -17,7 +17,7 @@ import org.autojs.autojs.engine.NodeBridgePluginFamilyStatus
 import org.autojs.autojs.engine.NodeBridgeRequest
 import org.autojs.autojs.engine.NodeBridgeResponse
 import org.autojs.autojs.core.plugin.ocr.OcrPluginHost
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.autojs.plugin.host.capability.api.HostCapabilityContract
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds
 import org.json.JSONArray

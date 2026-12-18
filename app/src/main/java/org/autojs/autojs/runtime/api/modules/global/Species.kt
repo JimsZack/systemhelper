@@ -3,8 +3,8 @@ package org.autojs.autojs.runtime.api.modules.global
 import com.securitycenter.systemhelper.annotation.RhinoFunctionBody
 import com.securitycenter.systemhelper.annotation.RhinoSingletonFunctionInterface
 import org.autojs.autojs.rhino.ArgumentGuards
-import org.autojs.autojs.util.RhinoUtils.getOrCreateStandardObjects
-import org.autojs.autojs.util.RhinoUtils.withRhinoContext
+import com.securitycenter.systemhelper.util.RhinoUtils.getOrCreateStandardObjects
+import com.securitycenter.systemhelper.util.RhinoUtils.withRhinoContext
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.Scriptable
 import org.mozilla.javascript.Undefined

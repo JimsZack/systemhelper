@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.main.task
 
-import org.autojs.autojs.script.AutoFileSource
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.AutoFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import org.autojs.autojs.timing.IntentTask
 import org.junit.Assert.assertEquals
 import org.junit.Rule

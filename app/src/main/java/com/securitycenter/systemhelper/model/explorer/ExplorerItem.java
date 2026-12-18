@@ -6,12 +6,12 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import com.securitycenter.systemhelper.external.fileprovider.AppFileProvider;
 import com.securitycenter.systemhelper.model.script.ScriptFile;
-import org.autojs.autojs.script.PythonScriptSource;
+import com.securitycenter.systemhelper.script.PythonScriptSource;
 import org.autojs.autojs.runtime.api.Mime;
-import org.autojs.autojs.util.FileUtils;
-import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs.util.IntentUtils.SnackExceptionHolder;
-import org.autojs.autojs.util.IntentUtils.ToastExceptionHolder;
+import com.securitycenter.systemhelper.util.FileUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
+import com.securitycenter.systemhelper.util.IntentUtils.SnackExceptionHolder;
+import com.securitycenter.systemhelper.util.IntentUtils.ToastExceptionHolder;
 import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.NotNull;
 

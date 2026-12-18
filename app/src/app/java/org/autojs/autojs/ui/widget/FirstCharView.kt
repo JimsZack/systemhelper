@@ -12,7 +12,7 @@ import androidx.appcompat.widget.AppCompatTextView
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorManagerCompat
 import org.autojs.autojs.theme.widget.withWidgetFallbackStyle
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

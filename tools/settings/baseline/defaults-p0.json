@@ -1309,7 +1309,7 @@
   ],
   "key_editor_theme_mode": [
    {
-    "expr": "org.autojs.autojs.util.StringUtils.key(R.string.default_key_editor_theme_mode)",
+    "expr": "com.securitycenter.systemhelper.util.StringUtils.key(R.string.default_key_editor_theme_mode)",
     "form": "R.string",
     "value": "separate_light_dark",
     "ref": "default_key_editor_theme_mode",

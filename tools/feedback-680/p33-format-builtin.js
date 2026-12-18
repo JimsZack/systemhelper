@@ -1,7 +1,7 @@
 "ui";
 
 // feedback-680 P33.1 / P33.2 device driver: formats every sample in <dir>/list.txt with the built-in editor's
-// formatter (org.autojs.autojs.script.JsBeautifier, the class CodeEditor.beautifyCode uses) and appends one line per
+// formatter (com.securitycenter.systemhelper.script.JsBeautifier, the class CodeEditor.beautifyCode uses) and appends one line per
 // sample to <dir>/builtin-result.txt. Started by tools/feedback-680/p33_device_format.py with RunIntentActivity -e path.
 // Works on release builds: the samples, the list and the results live on shared storage (all-files access is granted by
 // the runner with appops). zh-CN: 用内置编辑器的格式化器 (JsBeautifier) 逐个格式化样本, 每个样本一行结果.
@@ -79,7 +79,7 @@ if (!files.exists(RESULT)) {
 }
 append('[run] ' + new Date().toISOString() + ' samples ' + names.length);
 
-var beautifier = new org.autojs.autojs.script.JsBeautifier(ui.root);
+var beautifier = new com.securitycenter.systemhelper.script.JsBeautifier(ui.root);
 var watchdog = null;
 
 function finish() {
@@ -139,7 +139,7 @@ function runAt(index) {
         settle('timeout', null, 'no callback within ' + TIMEOUT_MS + ' ms');
     }, TIMEOUT_MS);
 
-    beautifier.beautify(code, new org.autojs.autojs.script.JsBeautifier.Callback({
+    beautifier.beautify(code, new com.securitycenter.systemhelper.script.JsBeautifier.Callback({
         onSuccess: function (result) {
             settle('ok', result, '');
         },

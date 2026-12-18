@@ -3,7 +3,7 @@ package org.autojs.autojs.core.image;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import org.autojs.autojs.core.opencv.OpenCVHelper;
-import org.autojs.autojs.util.MathUtils;
+import com.securitycenter.systemhelper.util.MathUtils;
 import org.opencv.core.Core;
 import org.opencv.core.CvType;
 import org.opencv.core.Mat;

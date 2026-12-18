@@ -25,9 +25,9 @@ import io.reactivex.schedulers.Schedulers
 import org.autojs.autojs.core.pref.keys.RunningKeys
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
 import org.autojs.autojs.theme.widget.ThemeColorScrollView
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.OperationDialogItemBinding
 import org.json.JSONArray

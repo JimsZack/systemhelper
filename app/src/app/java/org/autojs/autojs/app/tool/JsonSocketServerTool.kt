@@ -13,8 +13,8 @@ import com.securitycenter.systemhelper.pluginclient.DevPluginService
 import com.securitycenter.systemhelper.pluginclient.JsonSocketServer
 import com.securitycenter.systemhelper.pluginclient.ServerStartFailure
 import org.autojs.autojs.ui.devplugin.ServerModeStartFailureDialog
-import org.autojs.autojs.util.Observers
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.Observers
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.lang.ref.WeakReference
 

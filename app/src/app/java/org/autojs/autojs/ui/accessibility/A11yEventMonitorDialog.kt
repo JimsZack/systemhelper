@@ -15,9 +15,9 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.accessibility.A11yEventRecord
 import org.autojs.autojs.core.accessibility.AccessibilityService
 import org.autojs.autojs.core.accessibility.diagnostics.A11yServiceInfoFormat
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.A11yEventMonitorItemBinding
 import com.securitycenter.systemhelper.databinding.DialogA11yEventMonitorBinding

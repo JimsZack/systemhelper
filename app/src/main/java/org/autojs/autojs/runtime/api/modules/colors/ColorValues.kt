@@ -72,7 +72,7 @@ internal object ColorValues {
     fun argb(alpha: Int, red: Int, green: Int, blue: Int) = (alpha shl 24) or (red shl 16) or (green shl 8) or blue
     fun rgb(red: Int, green: Int, blue: Int) = OPAQUE or (red shl 16) or (green shl 8) or blue
 
-    // Hex codes and names (org.autojs.autojs.util.ColorUtils, android.graphics.Color.parseColor).
+    // Hex codes and names (com.securitycenter.systemhelper.util.ColorUtils, android.graphics.Color.parseColor).
 
     enum class Alpha { AUTO, KEEP, NONE }
 

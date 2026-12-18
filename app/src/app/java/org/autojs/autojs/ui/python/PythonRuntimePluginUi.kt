@@ -6,7 +6,7 @@ import org.autojs.autojs.core.plugin.center.PluginCenterActivity
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.python.PythonRuntimeOfficialTransport
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.python.runtime.api.PythonRuntimeContract
 import java.util.concurrent.atomic.AtomicBoolean

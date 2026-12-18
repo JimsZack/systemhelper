@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import java.lang.reflect.Modifier
 import java.util.Locale
 

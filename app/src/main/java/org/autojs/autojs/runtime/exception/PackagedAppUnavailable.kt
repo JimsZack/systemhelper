@@ -2,10 +2,10 @@ package org.autojs.autojs.runtime.exception
 
 import androidx.annotation.StringRes
 import org.autojs.autojs.app.GlobalAppContext
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.JvmFileSource
-import org.autojs.autojs.script.LuaScriptSource
-import org.autojs.autojs.script.PythonScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JvmFileSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.PythonScriptSource
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import java.util.Locale

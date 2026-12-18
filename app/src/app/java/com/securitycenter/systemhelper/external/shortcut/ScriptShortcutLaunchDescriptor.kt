@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.external.shortcut
 
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
 
 /** Language identity persisted by newly-created Lua script shortcuts. */
 internal data class ScriptShortcutLaunchDescriptor(

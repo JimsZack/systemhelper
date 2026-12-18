@@ -28,7 +28,7 @@ import org.autojs.autojs.ui.edit.debug.EditorRunLines;
 import org.autojs.autojs.ui.edit.editor.engine.EditorBreakpoint;
 import org.autojs.autojs.ui.edit.editor.engine.EditorCursorChangeListener;
 import org.autojs.autojs.ui.edit.editor.engine.ScriptEditorEngine;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.FragmentDebugToolbarBinding;
 import org.jetbrains.annotations.NotNull;

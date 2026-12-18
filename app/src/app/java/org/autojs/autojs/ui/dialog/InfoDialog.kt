@@ -8,8 +8,8 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
-import org.autojs.autojs.util.DialogUtils.makeTextCopyable
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.makeTextCopyable
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 
 /** Shared presentation and lifetime of a single information dialog. Create a new instance for each show. */
 @MainThread

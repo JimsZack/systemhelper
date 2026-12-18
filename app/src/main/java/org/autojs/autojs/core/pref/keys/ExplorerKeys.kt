@@ -16,8 +16,8 @@ import org.autojs.autojs.runtime.api.modules.files.BatchRenameJournalLimits
 import org.autojs.autojs.ui.explorer.ExplorerMenuCustomization
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
 import org.autojs.autojs.ui.widget.MultiColumnStore
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.WorkingDirectoryPathPolicy
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryPathPolicy
 import com.securitycenter.systemhelper.R
 
 /**

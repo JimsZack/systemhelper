@@ -12,7 +12,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
 import androidx.core.text.BidiFormatter
-import org.autojs.autojs.util.NotificationUtils
+import com.securitycenter.systemhelper.util.NotificationUtils
 import com.securitycenter.systemhelper.R
 
 /**

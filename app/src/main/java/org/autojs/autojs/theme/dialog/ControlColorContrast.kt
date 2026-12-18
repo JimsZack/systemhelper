@@ -7,11 +7,11 @@ import kotlin.math.roundToInt
 /**
  * Keeps the controls of a dialog (check boxes, choices, inputs, progress bars) visible on its background
  * (docs/multi-column/ROADMAP.md P13, T100, Q36): the hue and the saturation of the color stay, its lightness changes until
- * the contrast is reached. The colors are those of [org.autojs.autojs.util.ColorUtils.adjustColorForContrast], which
+ * the contrast is reached. The colors are those of [com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast], which
  * colors the controls of the pages; this is plain arithmetic without the Android framework, so that it runs in unit tests.
  *
  * zh-CN: 使对话框的控件 (复选框, 单选, 输入框, 进度条) 在其背景上看得清 (docs/multi-column/ROADMAP.md P13, T100, Q36): 颜色的色相与饱和度
- * 不变, 只改亮度, 直到达到对比度. 得到的颜色与给页面控件着色的 [org.autojs.autojs.util.ColorUtils.adjustColorForContrast] 相同;
+ * 不变, 只改亮度, 直到达到对比度. 得到的颜色与给页面控件着色的 [com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast] 相同;
  * 这里是不依赖 Android 框架的纯计算, 单元测试可以直接运行.
  */
 object ControlColorContrast {

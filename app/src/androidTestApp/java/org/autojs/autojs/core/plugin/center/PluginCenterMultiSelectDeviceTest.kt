@@ -44,7 +44,7 @@ import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.pager.ScrollControllableViewPager
 import org.autojs.autojs.ui.widget.ColumnGridLayoutManager
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.After
 import org.junit.Assert.assertEquals

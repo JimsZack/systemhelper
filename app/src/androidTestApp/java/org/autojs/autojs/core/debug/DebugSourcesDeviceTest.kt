@@ -12,7 +12,7 @@ import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.TypeScriptFileSource
+import com.securitycenter.systemhelper.script.TypeScriptFileSource
 import org.autojs.plugin.typescript.api.TypeScriptCompilerContract
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

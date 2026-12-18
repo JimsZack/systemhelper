@@ -5,10 +5,10 @@ import org.autojs.autojs.rhino.ArgumentGuards
 import com.securitycenter.systemhelper.annotation.RhinoRuntimeFunctionInterface
 import com.securitycenter.systemhelper.execution.AgentScriptExecutionState
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.ScriptableObject
-import org.autojs.autojs.util.RhinoUtils.js_json_parse
-import org.autojs.autojs.util.RhinoUtils.js_json_stringify
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_parse
+import com.securitycenter.systemhelper.util.RhinoUtils.js_json_stringify
 
 /**
  * Script task controls and the registered-script result channel share the existing ai object.

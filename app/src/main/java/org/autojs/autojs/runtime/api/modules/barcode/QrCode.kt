@@ -13,8 +13,8 @@ import org.autojs.autojs.runtime.api.modules.barcode.Barcode.Companion.detectInt
 import org.autojs.autojs.runtime.api.modules.barcode.Barcode.Companion.recognizeTextInternal
 import org.autojs.autojs.runtime.api.modules.barcode.Barcode.Companion.recognizeTextsInternal
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.NativeObject
 import org.autojs.plugin.mlkit.barcode.api.BarcodeFormats
 import org.autojs.autojs.runtime.api.modules.images.Images as AugmentableImages

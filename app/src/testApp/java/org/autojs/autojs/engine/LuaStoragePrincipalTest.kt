@@ -1,7 +1,7 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs.script.LuaFileSource
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaFileSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNull

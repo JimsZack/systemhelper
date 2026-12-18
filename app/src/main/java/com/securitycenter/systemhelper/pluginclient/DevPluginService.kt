@@ -17,9 +17,9 @@ import com.securitycenter.systemhelper.permission.LocalNetworkPermission
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.pluginclient.JsonSocket.HANDSHAKE_TIMEOUT
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.NetworkUtils
-import org.autojs.autojs.util.ThreadUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.NetworkUtils
+import com.securitycenter.systemhelper.util.ThreadUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import java.io.File
 import java.io.IOException
 import java.net.ServerSocket

@@ -6,7 +6,7 @@ import org.autojs.autojs.theme.preference.MaterialPreference
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontDialog
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontManager
 import org.autojs.autojs.ui.edit.editor.ace.AceEditorFontPreferences
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 
 class AceEditorFontPreference : MaterialPreference {
 

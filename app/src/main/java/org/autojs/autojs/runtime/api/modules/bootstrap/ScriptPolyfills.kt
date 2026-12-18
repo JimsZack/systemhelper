@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.bootstrap
 
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.LazyDataSlot
 import org.mozilla.javascript.NativeObject

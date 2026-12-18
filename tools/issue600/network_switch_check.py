@@ -194,7 +194,7 @@ try { published = String(svc.getClass().getMethod('getListeningAddress').invoke(
 let discovery = svc.getDiscovery();
 console.log('%MARKER% state listening=' + svc.isServerSocketConnected() + ' lan=' + lanKey.get()
     + ' registered=' + discovery.isRegistered() + ' confirmed=' + (discovery.getRegisteredName() != null)
-    + ' computed=' + org.autojs.autojs.util.NetworkUtils.getIpAddress() + ' published=' + published + ' panel=' + panel
+    + ' computed=' + com.securitycenter.systemhelper.util.NetworkUtils.getIpAddress() + ' published=' + published + ' panel=' + panel
     + ' drawer=' + drawer + ' model=' + model);
 """
 STATE_LINE = re.compile(MARKER + r' state listening=(\w+) lan=(\w+) registered=(\w+) confirmed=(\w+) computed=(\S+) '

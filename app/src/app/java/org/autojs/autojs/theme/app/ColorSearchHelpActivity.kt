@@ -4,8 +4,8 @@ import android.annotation.SuppressLint
 import android.os.Bundle
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.widget.CommonMarkdownView
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WebViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WebViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityColorSearchHelpBinding
 

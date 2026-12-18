@@ -5,7 +5,7 @@ import android.os.SystemClock
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.AutoJs
 import org.autojs.autojs.runtime.memory.MemoryDiagnostics
-import org.autojs.autojs.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonFileSource
 import org.autojs.plugin.python.runtime.api.IPythonHostCapabilityBroker
 import org.junit.Assert.assertTrue
 import org.junit.Assert.fail

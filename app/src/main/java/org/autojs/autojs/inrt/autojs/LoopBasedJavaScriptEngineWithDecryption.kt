@@ -4,11 +4,11 @@ import android.content.Context
 import org.autojs.autojs.engine.LoopBasedJavaScriptEngine
 import org.autojs.autojs.engine.encryption.ScriptEncryption
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.script.EncryptedScriptFileHeader
-import org.autojs.autojs.script.EncryptedScriptFileHeader.BLOCK_SIZE
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader.BLOCK_SIZE
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 
 class LoopBasedJavaScriptEngineWithDecryption(context: Context) : LoopBasedJavaScriptEngine(context) {
 

@@ -33,10 +33,10 @@ import org.autojs.autojs.theme.library.ColorSelectionStore.getCurrentColorSummar
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorItems
 import org.autojs.autojs.theme.usage.FavoriteSort
 import org.autojs.autojs.theme.usage.Recommendation
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtActivityUserColorLibraryBinding
 import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding

@@ -12,7 +12,7 @@ Usage:
   --samples DIR       small samples (default tools/feedback-680/p33-samples, made by p33_format_samples.py).
   --large DIR         large samples made by p33_format_samples.py --large-out DIR (optional).
   --only LIST         run only these sample file names (comma separated).
-  --engine            builtin (default): org.autojs.autojs.script.JsBeautifier, the class the built-in editor uses.
+  --engine            builtin (default): com.securitycenter.systemhelper.script.JsBeautifier, the class the built-in editor uses.
                       ace: ace.js, mode-javascript.js and ext-beautify.js taken from --ace-repo at --ace-ref (the
                       released tag of AutoJs6-Plugin-Ace-Editor), the same call as the plugin's bridge.
   --timeout SEC       overall time limit (default 3600).

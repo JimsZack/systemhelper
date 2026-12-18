@@ -30,10 +30,10 @@ import org.autojs.autojs.core.console.ConsoleImpl
 import org.autojs.autojs.core.console.ConsoleTimeSettings
 import org.autojs.autojs.core.pref.keys.EditorKeys
 import org.autojs.autojs.runtime.api.Mime
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ContextUtils.getColorsForMode
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ContextUtils.getColorsForMode
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.BottomSheetLogBinding
 import java.io.File

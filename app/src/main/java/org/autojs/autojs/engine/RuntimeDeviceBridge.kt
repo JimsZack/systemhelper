@@ -5,9 +5,9 @@ import androidx.core.net.toUri
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.autojs.app.tool.PointerLocationTool
 import org.autojs.autojs.runtime.api.Device
-import org.autojs.autojs.util.DeviceUtils
-import org.autojs.autojs.util.NetworkUtils
-import org.autojs.autojs.util.RomUtils
+import com.securitycenter.systemhelper.util.DeviceUtils
+import com.securitycenter.systemhelper.util.NetworkUtils
+import com.securitycenter.systemhelper.util.RomUtils
 import org.json.JSONArray
 
 /**

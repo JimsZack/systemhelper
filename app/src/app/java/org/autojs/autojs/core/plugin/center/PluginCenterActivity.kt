@@ -18,13 +18,13 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
 import org.autojs.autojs.ui.BaseActivity
 import org.autojs.autojs.ui.widget.SearchViewItem
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils.onceGlobalLayout
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils.onceGlobalLayout
 import org.autojs.autojs.core.plugin.guide.UpgradeGuideDocs
 import org.autojs.autojs.HostUi
-import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.setTitlesTextColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setTitlesTextColorByThemeColorLuminance
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityPluginCenterBinding
 

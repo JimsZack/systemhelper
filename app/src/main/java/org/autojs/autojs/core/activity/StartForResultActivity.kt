@@ -5,8 +5,8 @@ import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
-import org.autojs.autojs.tool.IntentExtras
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.tool.IntentExtras
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 
 /**
  * Created by SuperMonster003 on Dec 14, 2023.

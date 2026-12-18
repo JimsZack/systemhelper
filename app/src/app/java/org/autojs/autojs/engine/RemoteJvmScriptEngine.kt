@@ -13,7 +13,7 @@ import org.autojs.autojs.core.plugin.jvm.RemoteJvmSourceException
 import org.autojs.autojs.core.plugin.jvm.RemoteJvmSourceHost
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.api.Console
-import org.autojs.autojs.script.JvmFileSource
+import com.securitycenter.systemhelper.script.JvmFileSource
 import org.autojs.plugin.jvmsource.api.JvmDiagnosticSeverity
 import org.autojs.plugin.jvmsource.api.JvmSourceDiagnostic
 import org.autojs.plugin.jvmsource.api.JvmSourceObservation

@@ -20,10 +20,10 @@ import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Failure
 import org.autojs.autojs.ui.settings.transfer.SettingsWizardState.Step
 import org.autojs.autojs.ui.shortcut.ShortcutBackupActivity
 import org.autojs.autojs.ui.wizard.WizardUi.showAndAwait
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.LauncherIconComponents
-import org.autojs.autojs.util.NotificationUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.LauncherIconComponents
+import com.securitycenter.systemhelper.util.NotificationUtils
 import com.securitycenter.systemhelper.R
 
 /**

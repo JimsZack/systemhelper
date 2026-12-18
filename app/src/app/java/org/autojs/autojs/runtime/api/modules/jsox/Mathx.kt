@@ -9,8 +9,8 @@ import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.autojs.runtime.exception.ShouldNeverHappenException
-import org.autojs.autojs.util.RhinoUtils.coerceNumber
-import org.autojs.autojs.util.RhinoUtils.flatten
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.flatten
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 import org.opencv.core.Point

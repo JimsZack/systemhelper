@@ -4,7 +4,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import org.autojs.autojs.theme.ThemeColorHelper
-import org.autojs.autojs.util.TimeUtils
+import com.securitycenter.systemhelper.util.TimeUtils
 import com.securitycenter.systemhelper.databinding.MtColorLibraryRecyclerViewItemBinding
 
 class PaletteHistoryItemViewHolder(itemViewBinding: MtColorLibraryRecyclerViewItemBinding) : RecyclerView.ViewHolder(itemViewBinding.root) {

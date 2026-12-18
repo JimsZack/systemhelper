@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api
 import android.graphics.Rect
 import org.autojs.autojs.runtime.api.modules.ocr.OcrLineMerger
 import org.autojs.autojs.runtime.api.modules.ocr.toOcrBox
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.NativeObject
 
 // @Reference to com.baidu.paddle.lite.ocr.OcrResult by SuperMonster003 on Mar 18, 2023.

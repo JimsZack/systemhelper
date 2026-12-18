@@ -26,8 +26,8 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.MaterialDialog
 import com.afollestad.materialdialogs.internal.ActionColorContrast
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue

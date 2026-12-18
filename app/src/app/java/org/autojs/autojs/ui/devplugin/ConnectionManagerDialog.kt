@@ -17,10 +17,10 @@ import org.autojs.autojs.core.pref.SettingKey
 import org.autojs.autojs.core.pref.StateKey
 import org.autojs.autojs.ui.common.ManagerSettingsSection
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.A11yServiceManagerEntryItemBinding
 import com.securitycenter.systemhelper.databinding.A11yServiceManagerSwitchItemBinding

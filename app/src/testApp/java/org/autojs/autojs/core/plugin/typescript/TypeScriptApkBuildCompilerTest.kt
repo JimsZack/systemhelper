@@ -2,7 +2,7 @@ package org.autojs.autojs.core.plugin.typescript
 
 import java.nio.charset.StandardCharsets
 import com.google.gson.JsonParser
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import org.autojs.plugin.typescript.api.TypeScriptCompilerContract
 import org.autojs.plugin.typescript.api.TypeScriptR2Contract
 import org.junit.Assert.assertEquals

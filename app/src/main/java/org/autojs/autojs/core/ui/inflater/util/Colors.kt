@@ -2,7 +2,7 @@ package org.autojs.autojs.core.ui.inflater.util
 
 import android.content.Context
 import android.view.View
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 
 /**
  * Created by Stardust on Nov 3, 2017.

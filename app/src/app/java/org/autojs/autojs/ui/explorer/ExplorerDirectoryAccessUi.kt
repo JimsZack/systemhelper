@@ -40,11 +40,11 @@ import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.explorer.DirectoryAccessOptionState.Kind
 import org.autojs.autojs.ui.explorer.DirectoryAccessOptionState.Label
 import org.autojs.autojs.ui.explorer.DirectoryAccessOptionState.ShizukuState
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.RootUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 import java.util.concurrent.TimeUnit

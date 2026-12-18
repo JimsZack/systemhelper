@@ -8,7 +8,7 @@ import org.autojs.autojs.engine.ScriptEngineManager;
 import org.autojs.autojs.engine.compile.CompileSupport;
 import com.securitycenter.systemhelper.lang.ThreadCompat;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 
 /**
  * Created by Stardust on May 1, 2017.

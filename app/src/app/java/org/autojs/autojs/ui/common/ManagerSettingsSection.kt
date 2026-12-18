@@ -8,7 +8,7 @@ import android.widget.LinearLayout
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.pref.StateKey
 import org.autojs.autojs.theme.widget.ThemeColorScrollView
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R
 
 /** A settings section shares its actual controls with the standalone dialog. */

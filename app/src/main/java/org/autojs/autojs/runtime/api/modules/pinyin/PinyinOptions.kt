@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.pinyin
 
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.AnyExtensions.jsUnwrapped
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 
 internal object PinyinOptions {
 

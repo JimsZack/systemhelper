@@ -5,7 +5,7 @@ import org.autojs.autojs.core.plugin.epub.EpubErrorMapper
 import org.autojs.autojs.core.plugin.epub.EpubPluginException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.epub.api.EpubErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError

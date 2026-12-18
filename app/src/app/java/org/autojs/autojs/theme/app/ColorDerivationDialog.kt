@@ -14,8 +14,8 @@ import org.autojs.autojs.theme.color.ColorMetrics
 import org.autojs.autojs.theme.color.ColorVisionSimulation
 import org.autojs.autojs.theme.color.ColorVisionSimulation.Deficiency
 import org.autojs.autojs.theme.color.ThemeColorDerivation
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 

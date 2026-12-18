@@ -4,7 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.util.AttributeSet
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 
 /**
  * The entry of the developer options in the "Developer" category of the settings page. The long press on the app icon

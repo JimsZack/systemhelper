@@ -63,7 +63,7 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import org.autojs.autojs.theme.widget.ThemeColorCheckBox
 import org.autojs.autojs.theme.widget.ThemeColorRadioButton
 import org.autojs.autojs.theme.widget.ThemeColorSeekBar
@@ -76,9 +76,9 @@ import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
 import org.autojs.autojs.ui.keystore.NewKeyStoreDialog
 import org.autojs.autojs.ui.keystore.VerifyKeyStoreDialog
 import org.autojs.autojs.ui.wizard.WizardUi
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DialogUtils.applyProgressThemeColorTintLists
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DialogUtils.applyProgressThemeColorTintLists
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.json.JSONObject
 import org.junit.After

@@ -25,10 +25,10 @@ import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager.Ba
 import com.securitycenter.systemhelper.model.explorer.PrivilegedBackupManager.RetentionPolicy
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import org.autojs.autojs.ui.edit.EditActivity
-import org.autojs.autojs.util.DialogUtils.makeTextCopyable
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs.util.IntentUtils
+import com.securitycenter.systemhelper.util.DialogUtils.makeTextCopyable
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.FileUtils
+import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.text.DateFormat

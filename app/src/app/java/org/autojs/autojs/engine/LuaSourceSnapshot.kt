@@ -1,8 +1,8 @@
 package org.autojs.autojs.engine
 
 import android.os.ParcelFileDescriptor
-import org.autojs.autojs.script.LuaFileSource
-import org.autojs.autojs.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaFileSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
 import org.autojs.plugin.lua.runtime.api.LuaContractException
 import org.autojs.plugin.lua.runtime.api.LuaContractViolation
 import org.autojs.plugin.lua.runtime.api.LuaRuntimeContract

@@ -6,7 +6,7 @@ import org.autojs.autojs.core.plugin.camera.CameraErrorMapper
 import org.autojs.autojs.core.plugin.camera.CameraPluginException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.camera.api.CameraContract
 import org.autojs.plugin.camera.api.CameraErrorCodes

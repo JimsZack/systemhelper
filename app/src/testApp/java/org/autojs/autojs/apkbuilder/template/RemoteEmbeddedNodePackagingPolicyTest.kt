@@ -1,7 +1,7 @@
 package org.autojs.autojs.apkbuilder.template
 
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test

@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.files
 
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError
 import org.mozilla.javascript.EvaluatorException

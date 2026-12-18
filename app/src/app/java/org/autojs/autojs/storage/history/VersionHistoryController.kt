@@ -17,9 +17,9 @@ import org.autojs.autojs.ui.common.NotAskAgainDialog
 import org.autojs.autojs.ui.edit.EditActivity
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
 import org.autojs.autojs.ui.storage.RevisionListActivity
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.io.IOException

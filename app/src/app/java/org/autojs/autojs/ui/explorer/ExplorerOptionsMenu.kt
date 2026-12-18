@@ -13,7 +13,7 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerHostEngineActionPolicy
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
-import org.autojs.autojs.util.ColorUtils
+import com.securitycenter.systemhelper.util.ColorUtils
 import com.securitycenter.systemhelper.R
 
 /**

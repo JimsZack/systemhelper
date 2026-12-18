@@ -10,7 +10,7 @@ import android.system.OsConstants
 import android.system.StructStat
 import org.autojs.autojs.core.plugin.concurrentSnapshot
 import org.autojs.autojs.engine.encryption.ScriptEncryption
-import org.autojs.autojs.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import org.autojs.plugin.nodejs.api.INodeJsModuleSourceProvider
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract
 import java.io.ByteArrayOutputStream

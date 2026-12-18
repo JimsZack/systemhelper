@@ -1,7 +1,7 @@
 package org.autojs.autojs.engine
 
-import org.autojs.autojs.script.NodeProjectLaunchKind
-import org.autojs.autojs.script.NodeProjectLaunchSource
+import com.securitycenter.systemhelper.script.NodeProjectLaunchKind
+import com.securitycenter.systemhelper.script.NodeProjectLaunchSource
 import java.io.File
 
 object NodeProjectLaunchDiagnostics {

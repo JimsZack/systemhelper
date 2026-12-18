@@ -47,12 +47,12 @@ import com.securitycenter.systemhelper.external.shortcut.ScriptShortcutIntentFac
 import org.autojs.autojs.runtime.api.Engines
 import org.autojs.autojs.runtime.exception.ScriptCompilationDiagnosticSeverity
 import org.autojs.autojs.runtime.exception.ScriptCompilationException
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.NodeProjectLaunchSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.script.SequenceScriptSource
-import org.autojs.autojs.script.TypeScriptFileSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.NodeProjectLaunchSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.SequenceScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptFileSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 import org.autojs.autojs.timing.IntentTask
 import org.autojs.autojs.timing.TimedTask
 import org.autojs.autojs.ui.log.StackFrameTargetResolver
@@ -2946,7 +2946,7 @@ class TypeScriptCompilerPluginClientDeviceTest {
     }
 
     private fun executeAndAwait(
-        source: org.autojs.autojs.script.ScriptSource,
+        source: com.securitycenter.systemhelper.script.ScriptSource,
         workingDirectory: String,
     ): ExecutionTerminal {
         val completed = CountDownLatch(1)

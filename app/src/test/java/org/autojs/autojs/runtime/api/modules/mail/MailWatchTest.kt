@@ -4,7 +4,7 @@ import org.autojs.autojs.core.plugin.mail.MailError
 import org.autojs.autojs.runtime.ScriptBridges
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.api.modules.ScriptDispatchQueueOverflowException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.mail.api.MailErrorCodes
 import org.junit.After
 import org.junit.Assert.assertEquals

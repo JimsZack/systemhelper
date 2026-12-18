@@ -14,8 +14,8 @@ import android.widget.LinearLayout;
 import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
-import org.autojs.autojs.util.ColorUtils;
-import org.autojs.autojs.util.DisplayUtils;
+import com.securitycenter.systemhelper.util.ColorUtils;
+import com.securitycenter.systemhelper.util.DisplayUtils;
 import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.NotNull;
 

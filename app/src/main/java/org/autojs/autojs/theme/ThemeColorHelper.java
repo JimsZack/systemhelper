@@ -36,8 +36,8 @@ import com.google.android.material.textfield.TextInputLayout;
 import org.autojs.autojs.theme.dialog.ControlColorContrast;
 import org.autojs.autojs.theme.dialog.DialogWidgetColors;
 import org.autojs.autojs.theme.internal.ScrollingViewEdgeGlowColorHelper;
-import org.autojs.autojs.util.ColorUtils;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ColorUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 /**

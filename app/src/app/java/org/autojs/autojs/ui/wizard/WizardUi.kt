@@ -20,10 +20,10 @@ import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withTimeoutOrNull
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.SnackbarUtils.coverNavigationBar
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.SnackbarUtils.coverNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import kotlin.coroutines.resume
 

@@ -20,11 +20,11 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import com.securitycenter.systemhelper.model.explorer.ExplorerFileItem
-import org.autojs.autojs.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
 import org.autojs.autojs.ui.log.LogActivity
 import org.autojs.autojs.ui.main.MainActivity
 import org.autojs.autojs.ui.main.ResumedMainActivity
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

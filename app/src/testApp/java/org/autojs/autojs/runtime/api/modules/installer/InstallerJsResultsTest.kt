@@ -1,7 +1,7 @@
 package org.autojs.autojs.runtime.api.modules.installer
 
 import org.autojs.autojs.rhino.TopLevelScope
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.installer.api.InstallerContract
 import org.junit.After
 import org.junit.Assert.*

@@ -8,9 +8,9 @@ import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerProjectPage
 import com.securitycenter.systemhelper.model.explorer.ExplorerSamplePage
 import com.securitycenter.systemhelper.pio.PFiles.getNameWithoutExtension
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.FileUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.util.*
 

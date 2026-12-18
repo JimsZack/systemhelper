@@ -18,9 +18,9 @@ import org.autojs.autojs.core.debug.DebugThreadState
 import org.autojs.autojs.core.debug.EvaluateContext
 import org.autojs.autojs.core.debug.StopReason
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 

@@ -15,16 +15,16 @@ import androidx.viewbinding.ViewBinding
 import com.afollestad.materialdialogs.MaterialDialog
 import io.reactivex.android.schedulers.AndroidSchedulers
 import io.reactivex.schedulers.Schedulers
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.autojs.theme.widget.ThemeColorSwipeRefreshLayout
 import org.autojs.autojs.theme.widget.ThemeColorToolbar
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.onceGlobalLayout
-import org.autojs.autojs.util.ViewUtils.setColorsByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
-import org.autojs.autojs.util.ViewUtils.setTitlesTextColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.onceGlobalLayout
+import com.securitycenter.systemhelper.util.ViewUtils.setColorsByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setNavigationIconColorByThemeColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils.setTitlesTextColorByThemeColorLuminance
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 

@@ -6,10 +6,10 @@ import org.autojs.autojs.AutoJs
 import org.autojs.autojs.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.ui.main.task.Task
 import org.autojs.autojs.ui.log.LogActivity
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeNotNull

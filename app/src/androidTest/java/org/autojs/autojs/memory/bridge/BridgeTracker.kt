@@ -14,7 +14,7 @@ import org.autojs.autojs.memory.scenarios.GateNativeProbe
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.memory.BridgeExecutionObserver
 import org.autojs.autojs.runtime.memory.StaticRegistries
-import org.autojs.autojs.script.ScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
 import org.json.JSONArray
 import org.json.JSONObject
 import java.lang.ref.WeakReference

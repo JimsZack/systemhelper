@@ -42,14 +42,14 @@ import org.autojs.autojs.ui.dialog.InfoDialog
 import org.autojs.autojs.ui.dialog.InfoDialogItems
 import org.autojs.autojs.ui.settings.PluginReleaseHistorySources
 import org.autojs.autojs.ui.settings.ReleaseHistoryRepository
-import org.autojs.autojs.util.DialogUtils.makeSettingsLaunchable
-import org.autojs.autojs.util.DialogUtils.makeTextCopyable
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DisplayUtils
-import org.autojs.autojs.util.TimeUtils
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.colorFilterWithDesaturateOrNull
-import org.autojs.autojs.util.ViewUtils.toCircular
+import com.securitycenter.systemhelper.util.DialogUtils.makeSettingsLaunchable
+import com.securitycenter.systemhelper.util.DialogUtils.makeTextCopyable
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DisplayUtils
+import com.securitycenter.systemhelper.util.TimeUtils
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.colorFilterWithDesaturateOrNull
+import com.securitycenter.systemhelper.util.ViewUtils.toCircular
 import com.securitycenter.systemhelper.R
 
 object PluginInfoDialogManager {

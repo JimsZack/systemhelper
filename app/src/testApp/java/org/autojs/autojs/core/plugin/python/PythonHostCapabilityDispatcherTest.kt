@@ -1557,7 +1557,7 @@ class PythonHostCapabilityDispatcherTest {
         )
         val ENGINE_LAUNCH = PythonHostEngineLaunch(
             id = 18,
-            engineName = "org.autojs.autojs.script.JavaScriptSource.Engine",
+            engineName = "com.securitycenter.systemhelper.script.JavaScriptSource.Engine",
             sourceName = "child",
             path = "child.js",
         )

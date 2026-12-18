@@ -50,16 +50,16 @@ import org.autojs.autojs.ui.explorer.ExplorerRenameDialogMenu;
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder;
 import org.autojs.autojs.ui.shortcut.ShortcutCreateActivity;
 import org.autojs.autojs.ui.timing.TimedTaskSettingActivity;
-import org.autojs.autojs.util.DialogUtils;
-import org.autojs.autojs.util.DialogUtils.OperationAbortedException;
-import org.autojs.autojs.util.DialogUtils.OperationController;
-import org.autojs.autojs.util.DialogUtils.ProgressDialogSession;
-import org.autojs.autojs.util.EnvironmentUtils;
-import org.autojs.autojs.util.FileUtils;
-import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs.util.ShortcutUtils;
-import org.autojs.autojs.util.ViewUtils;
-import org.autojs.autojs.util.WorkingDirectoryUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils.OperationAbortedException;
+import com.securitycenter.systemhelper.util.DialogUtils.OperationController;
+import com.securitycenter.systemhelper.util.DialogUtils.ProgressDialogSession;
+import com.securitycenter.systemhelper.util.EnvironmentUtils;
+import com.securitycenter.systemhelper.util.FileUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
+import com.securitycenter.systemhelper.util.ShortcutUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.io.File;
@@ -79,10 +79,10 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 import static com.securitycenter.systemhelper.model.explorer.ExplorerFileItem.isInSampleDir;
-import static org.autojs.autojs.util.DialogUtils.fixCheckBoxGravity;
-import static org.autojs.autojs.util.FileUtils.TYPE.JAVASCRIPT;
-import static org.autojs.autojs.util.RhinoUtils.isMainThread;
-import static org.autojs.autojs.util.ThreadUtils.runOnMain;
+import static com.securitycenter.systemhelper.util.DialogUtils.fixCheckBoxGravity;
+import static com.securitycenter.systemhelper.util.FileUtils.TYPE.JAVASCRIPT;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isMainThread;
+import static com.securitycenter.systemhelper.util.ThreadUtils.runOnMain;
 
 /**
  * Created by Stardust on Jul 31, 2017.

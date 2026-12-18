@@ -92,7 +92,7 @@ import org.autojs.autojs.runtime.api.modules.ocr.OcrLineMerger
 import org.autojs.autojs.runtime.api.modules.ocr.OcrOptionReader
 import org.autojs.autojs.runtime.api.modules.ocr.toOcrBox
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope
-import org.autojs.autojs.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.paddle.ocr.api.OcrResult as PluginOcrResult
@@ -2934,7 +2934,7 @@ class AndroidNodeBridgeCapabilityProvider(
             "downsample"->{
                 val width=imageOperations.integer(opt.opt("width"),"width");val height=imageOperations.integer(opt.opt("height"),"height")
                 require(width>0&&height>0){"Downsample dimensions must be positive."}
-                val scaled=org.autojs.autojs.util.BitmapUtils.downsample(bitmap,width,height,opt.optBoolean("withAlpha",true))
+                val scaled=com.securitycenter.systemhelper.util.BitmapUtils.downsample(bitmap,width,height,opt.optBoolean("withAlpha",true))
                 val owned=if(scaled===bitmap)checkNotNull(bitmap.copy(Bitmap.Config.ARGB_8888,false))else scaled
                 registerImage(owned,method).toJson().toString()
             }

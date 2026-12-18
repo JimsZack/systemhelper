@@ -52,9 +52,9 @@ F/DEBUG   (18022):       #24 pc 000000000205930c  /memfd:jit-cache (deleted) (or
 F/DEBUG   (18022):       #25 pc 0000000002060124  /memfd:jit-cache (deleted) (org.autojs.autojs.runtime.api.augment.Augmentable.installFunctions$lambda$0$0+260)
 F/DEBUG   (18022):       #26 pc 000000000202a5fc  /memfd:jit-cache (deleted) (org.autojs.autojs.runtime.api.augment.Augmentable.$r8$lambda$g1onjWNo8_1E0A24q2cl8whc-0M+108)
 F/DEBUG   (18022):       #27 pc 00000000020b4ef4  /memfd:jit-cache (deleted) (org.autojs.autojs.runtime.api.augment.Augmentable$$ExternalSyntheticLambda1.invoke+212)
-F/DEBUG   (18022):       #28 pc 0000000002002c58  /memfd:jit-cache (deleted) (org.autojs.autojs.util.RhinoUtils.callable$lambda$0+168)
+F/DEBUG   (18022):       #28 pc 0000000002002c58  /memfd:jit-cache (deleted) (com.securitycenter.systemhelper.util.RhinoUtils.callable$lambda$0+168)
 F/DEBUG   (18022):       #29 pc 0000000000209188  /apex/com.android.art/lib64/libart.so (nterp_helper+152)
-F/DEBUG   (18022):       #30 pc 00000000000b61d0  [anon:dalvik-classes25.dex extracted in memory from <host base.apk>!classes25.dex] (org.autojs.autojs.util.RhinoUtils$$ExternalSyntheticLambda33.call+4)
+F/DEBUG   (18022):       #30 pc 00000000000b61d0  [anon:dalvik-classes25.dex extracted in memory from <host base.apk>!classes25.dex] (com.securitycenter.systemhelper.util.RhinoUtils$$ExternalSyntheticLambda33.call+4)
 F/DEBUG   (18022):       #31 pc 00000000020ddc90  /memfd:jit-cache (deleted) (org.mozilla.javascript.LambdaFunction.call+240)
 F/DEBUG   (18022):       #32 pc 000000000020a7c8  /apex/com.android.art/lib64/libart.so (nterp_helper+5848)
 F/DEBUG   (18022):       #33 pc 00000000002990f2  [anon:dalvik-classes37.dex extracted in memory from <host base.apk>!classes37.dex] (

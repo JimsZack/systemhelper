@@ -7,7 +7,7 @@ import org.autojs.autojs.core.automator.filter.NormalizeOptions
 import org.autojs.autojs.core.automator.filter.Preference
 import org.autojs.autojs.core.automator.pick.PickMessages
 import org.autojs.autojs.rhino.JsArgumentCoercion
-import org.autojs.autojs.util.App
+import com.securitycenter.systemhelper.util.App
 import org.mozilla.javascript.regexp.NativeRegExp
 
 /**

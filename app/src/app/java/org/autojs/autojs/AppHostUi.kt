@@ -20,8 +20,8 @@ import org.autojs.autojs.ui.main.scripts.ApkInfoDialogManager
 import org.autojs.autojs.ui.settings.DisplayReleaseHistoryActivity
 import org.autojs.autojs.ui.settings.memory.MemoryDiagnosticsActivity
 import org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity
-import org.autojs.autojs.util.DocsUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.DocsUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import java.io.File
 
 /**

@@ -10,9 +10,9 @@ import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.WrappedBarcode
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.coerceIntNumber
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceIntNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 import org.autojs.plugin.mlkit.barcode.api.BarcodeFormats

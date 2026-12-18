@@ -1,6 +1,6 @@
 package org.autojs.autojs.core.plugin.explorer
 
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

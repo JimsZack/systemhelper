@@ -33,12 +33,12 @@ import org.autojs.autojs.runtime.api.AppUtils
 import org.autojs.autojs.runtime.api.ScreenMetrics
 import org.autojs.autojs.runtime.api.Shell
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.script.AutoFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.tool.UiHandler
+import com.securitycenter.systemhelper.script.AutoFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.tool.UiHandler
 import org.autojs.autojs.ui.accessibility.A11yRestrictedSettingsGuide
-import org.autojs.autojs.util.StringUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.StringUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ContextFactory

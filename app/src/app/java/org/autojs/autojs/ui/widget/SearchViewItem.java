@@ -6,7 +6,7 @@ import android.content.Context;
 import android.view.MenuItem;
 import androidx.appcompat.widget.SearchView;
 import androidx.core.view.MenuItemCompat;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 /**

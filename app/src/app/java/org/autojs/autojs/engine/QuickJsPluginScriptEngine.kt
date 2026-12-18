@@ -16,9 +16,9 @@ import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
 import org.autojs.autojs.engine.encryption.ScriptEncryption
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.EncryptedScriptFileHeader
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import org.autojs.plugin.quickjs.runtime.api.IQuickJsRuntimeCallback
 import org.autojs.plugin.quickjs.runtime.api.QuickJsRuntimeContract
 import java.io.ByteArrayOutputStream

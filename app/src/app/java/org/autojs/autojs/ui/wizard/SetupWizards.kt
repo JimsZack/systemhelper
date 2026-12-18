@@ -24,10 +24,10 @@ import org.autojs.autojs.ui.wizard.permission.PermissionWizardDialog
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardEntry
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardRunner
 import org.autojs.autojs.ui.wizard.permission.PermissionWizardStates
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.SnackbarUtils.coverNavigationBar
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.SnackbarUtils.coverNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

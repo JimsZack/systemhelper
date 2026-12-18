@@ -26,8 +26,8 @@ import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.util.ActivityLaunchOptions
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.util.ActivityLaunchOptions
 import org.json.JSONObject
 import org.json.JSONArray
 import java.io.File

@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.center
 
 import android.content.Context
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 
 /**
  * Created by JetBrains AI Assistant (GPT-5.3-Codex (xhigh)) on Mar 28, 2026.

@@ -35,9 +35,9 @@ import com.securitycenter.systemhelper.pio.PFiles
 import com.securitycenter.systemhelper.project.ProjectConfig
 import com.securitycenter.systemhelper.project.RuntimeRequiredPermissions
 import org.autojs.autojs.rhino.ClassFileDexer
-import org.autojs.autojs.script.EncryptedScriptFileHeader
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptFileEncoding
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptFileEncoding
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuildProgress

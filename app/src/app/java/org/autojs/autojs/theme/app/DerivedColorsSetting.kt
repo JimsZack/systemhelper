@@ -6,7 +6,7 @@ import org.autojs.autojs.theme.ThemeColorCoordinator
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorSource
 import org.autojs.autojs.theme.intelligent.IntelligentColorEngine
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
 import com.securitycenter.systemhelper.R
 
 /**

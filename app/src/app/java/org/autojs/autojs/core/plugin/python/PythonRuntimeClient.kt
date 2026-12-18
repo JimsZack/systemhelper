@@ -9,8 +9,8 @@ import android.util.Log
 import org.autojs.autojs.core.console.GlobalConsole
 import org.autojs.autojs.core.plugin.center.PluginStateChangeRegistry
 import org.autojs.autojs.core.plugin.scope.BridgeExecutionScope
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonRuntimeChannelPolicy
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonRuntimeChannelPolicy
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.python.runtime.api.IPythonExecutionCallback
 import org.autojs.plugin.python.runtime.api.IPythonExecutionSession

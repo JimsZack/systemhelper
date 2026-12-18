@@ -4,11 +4,11 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import com.afollestad.materialdialogs.MaterialDialog;
-import org.autojs.autojs.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
 import org.autojs.autojs.ui.BaseActivity;
-import org.autojs.autojs.util.ClipboardUtils;
-import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ClipboardUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.util.Objects;

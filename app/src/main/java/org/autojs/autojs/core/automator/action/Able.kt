@@ -2,7 +2,7 @@ package org.autojs.autojs.core.automator.action
 
 import android.view.accessibility.AccessibilityNodeInfo
 import org.autojs.autojs.core.automator.UiObject
-import org.autojs.autojs.tool.SparseArrayEntries
+import com.securitycenter.systemhelper.tool.SparseArrayEntries
 
 /**
  * Created by Stardust on Jan 27, 2017.

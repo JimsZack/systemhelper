@@ -21,7 +21,7 @@ import org.autojs.autojs.core.activity.StartForResultActivity;
 import org.autojs.autojs.core.pref.keys.RunningKeys;
 import com.securitycenter.systemhelper.service.ForegroundServiceManifest;
 import com.securitycenter.systemhelper.service.ForegroundServicePermissionGuard;
-import org.autojs.autojs.util.ForegroundServiceUtils;
+import com.securitycenter.systemhelper.util.ForegroundServiceUtils;
 
 import java.lang.ref.WeakReference;
 import java.util.Collections;

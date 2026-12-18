@@ -14,10 +14,10 @@ import org.autojs.autojs.storage.history.VersionHistoryController
 import org.autojs.autojs.storage.history.VersionHistoryEditorBridge
 import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingCodec
 import org.autojs.autojs.ui.edit.editor.engine.ScriptEditorEngine
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.StringUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.StringUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.nio.charset.Charset
 

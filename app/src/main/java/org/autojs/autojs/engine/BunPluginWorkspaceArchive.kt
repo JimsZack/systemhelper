@@ -2,10 +2,10 @@ package org.autojs.autojs.engine
 
 import android.system.Os
 import android.system.OsConstants
-import org.autojs.autojs.util.OsConstantsCompat
+import com.securitycenter.systemhelper.util.OsConstantsCompat
 import android.system.StructStat
 import org.autojs.plugin.bun.runtime.api.BunRuntimeContract
-import org.autojs.autojs.script.EncryptedScriptFileHeader
+import com.securitycenter.systemhelper.script.EncryptedScriptFileHeader
 import org.autojs.autojs.engine.encryption.ScriptEncryption
 import java.io.ByteArrayOutputStream
 import java.io.BufferedOutputStream

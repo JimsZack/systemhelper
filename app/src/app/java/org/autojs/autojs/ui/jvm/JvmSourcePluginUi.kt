@@ -5,8 +5,8 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.core.plugin.jvm.AndroidJvmSourceTransport
 import org.autojs.autojs.core.plugin.jvm.JvmSourceProviderLanguagePolicy
-import org.autojs.autojs.script.JvmSourceKind
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.script.JvmSourceKind
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.jvmsource.api.JvmSourceContract
 import org.autojs.plugin.jvmsource.api.JvmSourceLanguage

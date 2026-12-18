@@ -30,7 +30,7 @@ import org.autojs.autojs.core.plugin.explorer.ExplorerActionFailureReason.TOO_MA
 import org.autojs.autojs.core.plugin.explorer.ResolvedExplorerAction
 import org.autojs.autojs.core.plugin.explorer.archive.ExplorerArchiveOpenRemoteFailure
 import org.autojs.autojs.core.plugin.explorer.explorerActionFailureReason
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol
 import java.util.Locale

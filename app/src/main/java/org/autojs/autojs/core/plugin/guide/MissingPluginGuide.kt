@@ -24,9 +24,9 @@ import org.autojs.autojs.core.plugin.guide.MissingPluginGuideLedger.Offer
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuideLedger.Plugin
 import org.autojs.autojs.core.plugin.guide.MissingPluginGuideLedger.Run
 import org.autojs.autojs.runtime.api.shell.ShellPipes
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.NotificationUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.NotificationUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.JavaScriptException

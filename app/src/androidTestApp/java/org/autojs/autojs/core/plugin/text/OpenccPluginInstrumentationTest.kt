@@ -8,7 +8,7 @@ import org.autojs.autojs.core.plugin.center.PluginResourceResolver
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.autojs.plugin.opencc.api.OpenccConversionTypes
 import org.autojs.plugin.opencc.api.OpenccPluginCapabilityKeys
 import org.autojs.plugin.opencc.api.OpenccPluginContract

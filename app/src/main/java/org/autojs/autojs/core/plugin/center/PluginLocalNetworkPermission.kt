@@ -11,9 +11,9 @@ import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import com.afollestad.materialdialogs.MaterialDialog
-import org.autojs.autojs.util.ContextUtils.findActivity
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.IntentUtils
+import com.securitycenter.systemhelper.util.ContextUtils.findActivity
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.IntentUtils
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicLong
 

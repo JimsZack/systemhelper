@@ -38,8 +38,8 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ui.UI
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.util.RhinoUtils.withRhinoContext
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.util.RhinoUtils.withRhinoContext
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.UiPreviewContract

@@ -14,8 +14,8 @@ import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.Shell
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.json.JSONArray
 import org.json.JSONObject
 import org.json.JSONTokener

@@ -32,7 +32,7 @@ import org.autojs.autojs.ui.settings.AboutActivity
 import org.autojs.autojs.ui.settings.transfer.SettingsTransferActivity
 import org.autojs.autojs.ui.storage.VersionHistoryActivity
 import org.autojs.autojs.ui.timing.TimedTaskSettingActivity
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import org.greenrobot.eventbus.Subscribe
 import org.json.JSONObject

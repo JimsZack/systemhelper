@@ -5,7 +5,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import org.autojs.autojs.core.pref.Language;
 import org.autojs.autojs.core.pref.keys.ApkBuildKeys;
-import org.autojs.autojs.util.StringUtils;
+import com.securitycenter.systemhelper.util.StringUtils;
 import com.securitycenter.systemhelper.R;
 import org.json.JSONArray;
 import org.json.JSONException;

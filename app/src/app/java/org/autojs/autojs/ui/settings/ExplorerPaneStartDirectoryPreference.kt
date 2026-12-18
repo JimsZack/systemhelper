@@ -26,9 +26,9 @@ import org.autojs.autojs.ui.explorer.ExplorerDialogWidth
 import org.autojs.autojs.ui.explorer.ExplorerPaneStartDirectory
 import org.autojs.autojs.ui.filechooser.FileChooserDialogBuilder
 import org.autojs.autojs.ui.widget.ColumnsDialog
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.EnvironmentUtils
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.EnvironmentUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

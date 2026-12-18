@@ -1,6 +1,6 @@
 package org.autojs.autojs.ui.main.task;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 import android.content.Context;
 

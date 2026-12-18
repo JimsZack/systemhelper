@@ -44,9 +44,9 @@ import com.securitycenter.systemhelper.execution.ScriptExecution.AbstractScriptE
 import org.autojs.autojs.inrt.autojs.LoopBasedJavaScriptEngineWithDecryption
 import com.securitycenter.systemhelper.lang.ThreadCompat
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ContinuationPending
 import java.io.Closeable

@@ -5,10 +5,10 @@ import android.os.Bundle
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
 import org.autojs.autojs.runtime.api.modules.ocr.Ocr.Companion.OcrMode
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.coerceFloatNumber
-import org.autojs.autojs.util.RhinoUtils.coerceIntNumber
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceFloatNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceIntNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.autojs.plugin.paddle.ocr.api.OcrOptions
 import org.autojs.plugin.paddle.ocr.api.PaddleOcrOptionExtraKeys
 import org.mozilla.javascript.NativeObject

@@ -7,7 +7,7 @@ import androidx.preference.Preference.SummaryProvider
 import org.autojs.autojs.core.pref.Pref
 import org.autojs.autojs.core.pref.keys.UpdatesKeys
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.util.UpdateUtils
+import com.securitycenter.systemhelper.util.UpdateUtils
 import com.securitycenter.systemhelper.R
 
 /**

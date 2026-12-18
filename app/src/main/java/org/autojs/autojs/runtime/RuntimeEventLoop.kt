@@ -5,7 +5,7 @@ import org.autojs.autojs.core.looper.TimerCallbackRejectedException
 import org.autojs.autojs.rhino.AutoJsContext
 import org.autojs.autojs.rhino.ScriptEventLoop
 import org.autojs.autojs.runtime.api.modules.ScriptMessages
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import com.securitycenter.systemhelper.R
 
 /**

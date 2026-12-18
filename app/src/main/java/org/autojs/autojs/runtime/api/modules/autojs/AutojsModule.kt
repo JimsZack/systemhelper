@@ -21,11 +21,11 @@ import org.autojs.autojs.runtime.api.modules.global.GlobalValues
 import org.autojs.autojs.runtime.api.modules.global.GlobalValues.isNullish
 import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.util.FileUtils
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs.util.RootUtils.RootMode
+import com.securitycenter.systemhelper.util.FileUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils.RootMode
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.BaseFunction

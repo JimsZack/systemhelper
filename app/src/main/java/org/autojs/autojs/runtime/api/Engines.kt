@@ -9,12 +9,12 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import org.autojs.autojs.rhino.extension.IterableExtensions.toNativeArray
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.script.AutoFileSource
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.script.AutoFileSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
 import org.mozilla.javascript.NativeArray
 
 /**

@@ -22,8 +22,8 @@ import org.autojs.autojs.ui.edit.theme.Theme
 import org.autojs.autojs.ui.edit.theme.Themes
 import org.autojs.autojs.theme.widget.ThemeColorToolbar
 import org.autojs.autojs.ui.widget.ToolbarMenuItem
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 
 class EditorThemeFontService(
     private val context: Context,

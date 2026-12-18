@@ -1,7 +1,7 @@
 package org.autojs.autojs.ui.error
 
 import android.content.Context
-import org.autojs.autojs.tool.hang.HangReportStore
+import com.securitycenter.systemhelper.tool.hang.HangReportStore
 import com.securitycenter.systemhelper.R
 import java.text.SimpleDateFormat
 import java.util.Date

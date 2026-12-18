@@ -14,8 +14,8 @@ import androidx.annotation.Nullable;
 
 import org.autojs.autojs.ui.BaseActivity;
 import org.autojs.autojs.ui.edit.EditorView;
-import org.autojs.autojs.util.Observers;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.Observers;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.databinding.ActivityTaskerScriptEditBinding;
 
 import io.reactivex.android.schedulers.AndroidSchedulers;

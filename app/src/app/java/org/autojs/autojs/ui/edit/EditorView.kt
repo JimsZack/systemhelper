@@ -85,8 +85,8 @@ import com.securitycenter.systemhelper.model.script.Scripts.openByOtherApps
 import com.securitycenter.systemhelper.model.script.Scripts.runWithBroadcastSenderInteractive
 import com.securitycenter.systemhelper.pio.PFiles
 import com.securitycenter.systemhelper.pio.PFiles.getNameWithoutExtension
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.tool.Callback
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.tool.Callback
 import org.autojs.autojs.ui.doc.ManualDialog
 import org.autojs.autojs.ui.edit.completion.CodeCompletionBar
 import org.autojs.autojs.ui.edit.completion.CodeCompletionBar.OnHintClickListener
@@ -180,24 +180,24 @@ import org.autojs.autojs.ui.settings.EditorSettingActionRegistry
 import org.autojs.autojs.ui.settings.AceEditorPluginUi
 import org.autojs.autojs.ui.widget.EWebView
 import org.autojs.autojs.ui.widget.SimpleTextWatcher
-import org.autojs.autojs.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
 import org.autojs.autojs.core.plugin.compose.ThreeBlockComposeDesigner
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.DocsUtils.INDEX_URL_SUFFIX
-import org.autojs.autojs.util.DocsUtils.getUrl
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.ToastExceptionHolder
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.Observers
-import org.autojs.autojs.util.ScriptOriginResolver
-import org.autojs.autojs.util.StringUtils
-import org.autojs.autojs.util.StringUtils.key
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.showSnack
-import org.autojs.autojs.util.ViewUtils.showToast
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DocsUtils.INDEX_URL_SUFFIX
+import com.securitycenter.systemhelper.util.DocsUtils.getUrl
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.ToastExceptionHolder
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.Observers
+import com.securitycenter.systemhelper.util.ScriptOriginResolver
+import com.securitycenter.systemhelper.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils.key
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.showSnack
+import com.securitycenter.systemhelper.util.ViewUtils.showToast
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.R.string.text_unknown
 import com.securitycenter.systemhelper.databinding.DialogAceEditorFontFilterBinding
@@ -958,7 +958,7 @@ class EditorView : LinearLayout, OnHintClickListener, ClickCallback, ToolbarFrag
         invalidateHost = { invalidate() },
         onPaletteChanged = { background, foreground ->
             // The debug panel is light or dark like the editor (P8.5, E4, T288). zh-CN: 调试面板的亮暗跟随编辑器 (P8.5, E4, T288).
-            debugPanel.setDark(org.autojs.autojs.util.ColorUtils.isLuminanceDark(background))
+            debugPanel.setDark(com.securitycenter.systemhelper.util.ColorUtils.isLuminanceDark(background))
             mEditorUiPaletteChangedListener?.invoke(
                 EditorChromePalette.Colors(background, foreground),
             )
@@ -7617,7 +7617,7 @@ class EditorView : LinearLayout, OnHintClickListener, ClickCallback, ToolbarFrag
 
     private fun enterDebugging() {
         themeFontService.currentEditorChromeColors()?.let {
-            debugPanel.setDark(org.autojs.autojs.util.ColorUtils.isLuminanceDark(it.background))
+            debugPanel.setDark(com.securitycenter.systemhelper.util.ColorUtils.isLuminanceDark(it.background))
         }
         activity.supportFragmentManager.beginTransaction()
             .replace(R.id.toolbar_menu, DebugToolbarFragment())

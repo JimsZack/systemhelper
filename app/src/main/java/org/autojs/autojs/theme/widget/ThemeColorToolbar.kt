@@ -8,9 +8,9 @@ import org.autojs.autojs.theme.ThemeColor
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorMutable
 import org.autojs.autojs.ui.widget.AdaptiveTitleToolbar
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.applyColorFilterWith
-import org.autojs.autojs.util.ViewUtils.onceGlobalLayout
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.applyColorFilterWith
+import com.securitycenter.systemhelper.util.ViewUtils.onceGlobalLayout
 
 /**
  * Created by Stardust on Mar 5, 2017.

@@ -10,10 +10,10 @@ import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.ScriptableObjectExtensions.inquire
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils.coerceIntNumber
-import org.autojs.autojs.util.RhinoUtils.coerceLongNumber
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceIntNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceLongNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.autojs.plugin.yolo.api.YoloContract
 import org.autojs.plugin.yolo.api.YoloContractException
 import org.autojs.plugin.yolo.api.YoloContractViolation

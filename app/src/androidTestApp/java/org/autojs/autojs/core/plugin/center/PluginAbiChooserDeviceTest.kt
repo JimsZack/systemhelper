@@ -9,7 +9,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.afollestad.materialdialogs.DialogAction
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.ui.main.MainActivity
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import com.securitycenter.systemhelper.R
 import kotlinx.coroutines.runBlocking
 import org.autojs.plugin.imagequant.api.ImageQuantPluginContract

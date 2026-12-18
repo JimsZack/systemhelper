@@ -18,8 +18,8 @@ import org.autojs.autojs.engine.RhinoJavaScriptEngine
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
-import org.autojs.autojs.script.TypeScriptFileSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.TypeScriptFileSource
 import org.autojs.plugin.compose.api.ComposeUiIds
 import org.json.JSONObject
 import org.junit.After

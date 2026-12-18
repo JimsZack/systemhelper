@@ -42,8 +42,8 @@ import org.autojs.autojs.memory.scenarios.GateScenarios
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.memory.StaticRegistries
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.After

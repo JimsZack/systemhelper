@@ -15,11 +15,11 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.afollestad.materialdialogs.MaterialDialog
 import kotlinx.coroutines.launch
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.DialogUtils.applyProgressThemeColorTintLists
-import org.autojs.autojs.util.DialogUtils.setProgressNumberFormatByBytes
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.DialogUtils.applyProgressThemeColorTintLists
+import com.securitycenter.systemhelper.util.DialogUtils.setProgressNumberFormatByBytes
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.downloadkit.DownloadFailure
 import org.autojs.plugin.downloadkit.DownloadFailureKind

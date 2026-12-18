@@ -4,7 +4,7 @@ import android.util.Log;
 import kotlin.text.Regex;
 import kotlin.text.RegexOption;
 import com.securitycenter.systemhelper.pio.UncheckedIOException;
-import org.autojs.autojs.util.ProcessUtils;
+import com.securitycenter.systemhelper.util.ProcessUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.io.BufferedReader;
@@ -13,7 +13,7 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 /**
  * Created by Stardust on Jan 20, 2017.

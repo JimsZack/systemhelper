@@ -11,8 +11,8 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import com.securitycenter.systemhelper.permission.PostNotificationsPermission
 import com.securitycenter.systemhelper.permission.LocalNetworkPermission
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.RomUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.RomUtils
 import java.util.WeakHashMap
 
 class Permissions(private val context: Context) {

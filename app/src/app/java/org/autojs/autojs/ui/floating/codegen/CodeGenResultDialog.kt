@@ -21,10 +21,10 @@ import org.autojs.autojs.core.accessibility.codegen.plan.LocatePlan
 import org.autojs.autojs.core.accessibility.inspector.InspectorNode
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorDialogBuilder
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ThreadUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ThreadUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

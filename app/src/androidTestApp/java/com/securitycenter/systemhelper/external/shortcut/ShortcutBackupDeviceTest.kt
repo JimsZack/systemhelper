@@ -15,7 +15,7 @@ import androidx.core.graphics.drawable.IconCompat
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.center.PluginCenterActivity
 import org.autojs.autojs.ui.shortcut.ShortcutBackupActivity
-import org.autojs.autojs.util.ShortcutUtils
+import com.securitycenter.systemhelper.util.ShortcutUtils
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue

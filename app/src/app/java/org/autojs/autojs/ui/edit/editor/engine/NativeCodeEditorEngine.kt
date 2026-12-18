@@ -11,7 +11,7 @@ import org.autojs.autojs.ui.edit.editor.LayoutHelper
 import org.autojs.autojs.ui.edit.editor.TextViewUndoRedo
 import org.autojs.autojs.ui.edit.theme.Theme
 import org.autojs.autojs.ui.widget.SimpleTextWatcher
-import org.autojs.autojs.util.DisplayUtils.pxToSp
+import com.securitycenter.systemhelper.util.DisplayUtils.pxToSp
 import java.util.IdentityHashMap
 
 class NativeCodeEditorEngine(

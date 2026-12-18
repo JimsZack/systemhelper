@@ -4,16 +4,16 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import com.securitycenter.systemhelper.execution.ExecutionConfig;
 import org.autojs.autojs.runtime.ScriptRuntime;
-import org.autojs.autojs.script.JavaScriptFileSource;
-import org.autojs.autojs.script.JavaScriptSource;
-import org.autojs.autojs.script.ScriptSource;
-import org.autojs.autojs.tool.CrashHandlerTestFunction;
+import com.securitycenter.systemhelper.script.JavaScriptFileSource;
+import com.securitycenter.systemhelper.script.JavaScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
+import com.securitycenter.systemhelper.tool.CrashHandlerTestFunction;
 import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.NotNull;
 
 import java.io.File;
 
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 /**
  * Created by Stardust on Aug 3, 2017.

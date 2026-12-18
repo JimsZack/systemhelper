@@ -8,8 +8,8 @@ import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.core.pref.Language
 import org.autojs.autojs.theme.preference.MaterialListPreference
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.LocaleUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.LocaleUtils
 
 class AppLanguagePreference : MaterialListPreference {
 

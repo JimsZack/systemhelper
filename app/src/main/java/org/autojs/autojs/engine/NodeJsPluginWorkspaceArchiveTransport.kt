@@ -6,7 +6,7 @@ import android.os.ParcelFileDescriptor
 import android.system.ErrnoException
 import android.system.Os
 import android.system.OsConstants
-import org.autojs.autojs.util.OsConstantsCompat
+import com.securitycenter.systemhelper.util.OsConstantsCompat
 import org.autojs.plugin.nodejs.api.NodeJsRuntimeContract
 import org.json.JSONArray
 import org.json.JSONObject

@@ -30,8 +30,8 @@ import org.autojs.autojs.core.plugin.center.PluginInfoServiceHost
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.pref.keys.A11yKeys
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.util.RootUtils
-import org.autojs.autojs.util.SettingsUtils
+import com.securitycenter.systemhelper.util.RootUtils
+import com.securitycenter.systemhelper.util.SettingsUtils
 import org.autojs.plugin.common.api.PluginActions
 import org.autojs.plugin.common.api.PluginInfo
 import org.autojs.plugin.common.api.AutoJs6AccessibilityCompanionContract as Contract

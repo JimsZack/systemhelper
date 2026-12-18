@@ -6,7 +6,7 @@ import android.view.MenuItem
 import android.view.View
 import org.autojs.autojs.theme.library.ColorSelectionStore.customColorPosition
 import org.autojs.autojs.theme.library.ColorSelectionStore.isLegacyLayout
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtActivityColorSelectBinding
 

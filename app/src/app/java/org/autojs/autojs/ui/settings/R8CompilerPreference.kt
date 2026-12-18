@@ -12,8 +12,8 @@ import org.autojs.autojs.core.plugin.r8.R8CompilerSelectionOptions
 import org.autojs.autojs.core.plugin.r8.R8CompilerSelectionPolicy
 import org.autojs.autojs.core.plugin.r8.R8CompilerServiceCandidate
 import org.autojs.autojs.theme.preference.MaterialPreference
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.r8compiler.api.R8CompilerContract
 

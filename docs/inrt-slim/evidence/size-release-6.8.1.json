@@ -881,7 +881,7 @@
       "referenced": 321,
       "bytes": 34984
      },
-     "org.autojs.autojs.util": {
+     "com.securitycenter.systemhelper.util": {
       "defined": 1923,
       "referenced": 1934,
       "bytes": 259641
@@ -906,7 +906,7 @@
       "referenced": 761,
       "bytes": 87041
      },
-     "org.autojs.autojs.script": {
+     "com.securitycenter.systemhelper.script": {
       "defined": 686,
       "referenced": 739,
       "bytes": 73420
@@ -936,7 +936,7 @@
       "referenced": 558,
       "bytes": 65274
      },
-     "org.autojs.autojs.tool": {
+     "com.securitycenter.systemhelper.tool": {
       "defined": 406,
       "referenced": 415,
       "bytes": 40674

@@ -5,10 +5,10 @@ import android.os.Handler
 import android.os.Looper
 import ezy.assist.compat.SettingsCompat
 import org.autojs.autojs.ui.main.drawer.PermissionItemHelper
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.RhinoUtils.isMainThread
-import org.autojs.autojs.util.ThreadUtils
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.isMainThread
+import com.securitycenter.systemhelper.util.ThreadUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

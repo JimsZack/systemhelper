@@ -1,13 +1,13 @@
 package com.securitycenter.systemhelper.external
 
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.JvmFileSource
-import org.autojs.autojs.script.LuaScriptSource
-import org.autojs.autojs.script.PythonLaunchBoundaryError
-import org.autojs.autojs.script.PythonLaunchBoundaryException
-import org.autojs.autojs.script.PythonProjectLaunchError
-import org.autojs.autojs.script.PythonProjectLaunchException
-import org.autojs.autojs.script.PythonScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JvmFileSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.PythonLaunchBoundaryError
+import com.securitycenter.systemhelper.script.PythonLaunchBoundaryException
+import com.securitycenter.systemhelper.script.PythonProjectLaunchError
+import com.securitycenter.systemhelper.script.PythonProjectLaunchException
+import com.securitycenter.systemhelper.script.PythonScriptSource
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue

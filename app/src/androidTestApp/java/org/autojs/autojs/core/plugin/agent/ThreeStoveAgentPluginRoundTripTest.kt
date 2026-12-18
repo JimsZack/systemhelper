@@ -191,7 +191,7 @@ class ThreeStoveAgentPluginRoundTripTest {
     }
 
     @Test fun registeredScriptsAreRankedQueriedCachedRefreshedAndScopedThroughTheRealHost() = withPlugin { api ->
-        val oldWork = org.autojs.autojs.util.WorkingDirectoryUtils.path
+        val oldWork = com.securitycenter.systemhelper.util.WorkingDirectoryUtils.path
         val root = java.io.File(Environment.getExternalStorageDirectory(), "AgentP31Catalog-${System.nanoTime()}")
         val work = java.io.File(root, "work"); val extra = java.io.File(root, "extra")
         assertTrue(work.mkdirs()); assertTrue(extra.mkdirs())
@@ -199,7 +199,7 @@ class ThreeStoveAgentPluginRoundTripTest {
         fun script(id: String, description: String) = java.io.File(extra, "$id.js").writeText(
             "/**\n * @agent\n * @description $description\n * @risk readonly\n */\nthrow new Error('SCRIPT_SOURCE_MUST_NOT_APPEAR');")
         try {
-            org.autojs.autojs.util.WorkingDirectoryUtils.path = work.path
+            com.securitycenter.systemhelper.util.WorkingDirectoryUtils.path = work.path
             repeat(29) { script("entry-${it.toString().padStart(2, '0')}", if (it == 28) "uniquearchive" else "unrelated utility") }
             script("coffee", "星巴克拿铁咖啡")
             val catalogCalls = AtomicInteger()
@@ -272,7 +272,7 @@ class ThreeStoveAgentPluginRoundTripTest {
                 assertEquals(C.ERROR_INVALID_REQUEST, link.startRun(bundle(C.KEY_RUN_REQUEST_JSON, JSONObject().put("goal", "denied")
                     .put("options", JSONObject().put("scriptRoots", JSONArray().put(root.path)))), null).getString(C.KEY_ERROR_CODE))
             } finally { detach(link); core.destroy(null) }
-        } finally { org.autojs.autojs.util.WorkingDirectoryUtils.path = oldWork; root.deleteRecursively() }
+        } finally { com.securitycenter.systemhelper.util.WorkingDirectoryUtils.path = oldWork; root.deleteRecursively() }
     }
 
     private fun observation(request: JSONObject): JSONObject {
@@ -284,10 +284,10 @@ class ThreeStoveAgentPluginRoundTripTest {
     }
 
     private fun withExecutionRoot(action: (java.io.File) -> Unit) {
-        val oldWork = org.autojs.autojs.util.WorkingDirectoryUtils.path
+        val oldWork = com.securitycenter.systemhelper.util.WorkingDirectoryUtils.path
         val root = java.io.File(Environment.getExternalStorageDirectory(), "AgentP33-${System.nanoTime()}").apply { check(mkdirs()) }
-        try { org.autojs.autojs.util.WorkingDirectoryUtils.path = root.path; action(root) }
-        finally { org.autojs.autojs.util.WorkingDirectoryUtils.path = oldWork; root.deleteRecursively() }
+        try { com.securitycenter.systemhelper.util.WorkingDirectoryUtils.path = root.path; action(root) }
+        finally { com.securitycenter.systemhelper.util.WorkingDirectoryUtils.path = oldWork; root.deleteRecursively() }
     }
 
     @Test fun singleFileScriptAsksConfirmsAndReportsResultThroughTheRealHost() = registeredExecutionRoundTrip(false)

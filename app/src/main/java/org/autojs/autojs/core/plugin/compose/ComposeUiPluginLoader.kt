@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Build
 import android.os.Process
 import dalvik.system.PathClassLoader
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 import org.autojs.plugin.compose.api.ComposeUiCapabilityKeys
 import org.autojs.plugin.compose.api.ComposeUiContract
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes

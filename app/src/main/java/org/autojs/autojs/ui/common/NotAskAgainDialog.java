@@ -7,7 +7,7 @@ import androidx.annotation.Nullable;
 import com.afollestad.materialdialogs.MaterialDialog;
 import org.autojs.autojs.core.pref.StateKey;
 import org.autojs.autojs.core.pref.keys.DialogStateKeys;
-import org.autojs.autojs.util.MD5Utils;
+import com.securitycenter.systemhelper.util.MD5Utils;
 import com.securitycenter.systemhelper.R;
 
 /**

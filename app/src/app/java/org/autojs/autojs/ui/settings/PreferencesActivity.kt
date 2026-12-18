@@ -8,7 +8,7 @@ import org.autojs.autojs.app.GlobalAppContext
 import org.autojs.autojs.runtime.api.Permissions
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityPreferencesBinding
 

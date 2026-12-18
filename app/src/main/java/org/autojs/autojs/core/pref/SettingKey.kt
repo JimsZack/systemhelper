@@ -7,7 +7,7 @@ import org.autojs.autojs.core.pref.store.get
 import org.autojs.autojs.core.pref.store.getOrNull
 import org.autojs.autojs.core.pref.store.put
 import org.autojs.autojs.core.pref.store.storedOrNull
-import org.autojs.autojs.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils
 
 /**
  * Resolves the `keyRes` of a key declaration to its key name (docs/settings/ROADMAP.md T1): `StringUtils.key` in the

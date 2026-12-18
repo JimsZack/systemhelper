@@ -24,7 +24,7 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import org.autojs.autojs.runtime.api.Mime;
 import org.autojs.autojs.ui.BaseActivity;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 import com.securitycenter.systemhelper.databinding.ActivityAppsIconSelectBinding;
 

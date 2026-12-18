@@ -76,11 +76,11 @@ import org.autojs.autojs.ui.widget.MultiColumnMode
 import org.autojs.autojs.ui.widget.MultiColumnPanes
 import org.autojs.autojs.ui.widget.MultiColumnPinch
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
-import org.autojs.autojs.util.AndroidUtils
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FragmentPluginCenterBinding

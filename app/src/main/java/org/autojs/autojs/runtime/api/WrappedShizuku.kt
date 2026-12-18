@@ -23,9 +23,9 @@ import org.autojs.autojs.core.shizuku.IUserService
 import org.autojs.autojs.core.shizuku.UserService
 import com.securitycenter.systemhelper.permission.ShizukuAccessRequest
 import org.autojs.autojs.runtime.api.shell.ShizukuShellProcess
-import org.autojs.autojs.util.App.SHIZUKU
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.App.SHIZUKU
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import org.lsposed.hiddenapibypass.HiddenApiBypass

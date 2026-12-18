@@ -4,7 +4,7 @@ import org.autojs.autojs.core.plugin.center.PluginAbiUtils
 import org.autojs.autojs.core.plugin.center.PluginCenterItem
 import org.autojs.autojs.core.plugin.center.PluginInProcessCatalog
 import org.autojs.autojs.core.plugin.center.PluginNativeAlignmentPolicy
-import org.autojs.autojs.util.AndroidUtils
+import com.securitycenter.systemhelper.util.AndroidUtils
 
 /**
  * The plugins that "Update all" offers (plugin-center T15, D8, D15): a pure function of the Plugin Center list items and

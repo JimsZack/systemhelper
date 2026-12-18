@@ -15,9 +15,9 @@ import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalRecord
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameJournalStore
 import org.autojs.autojs.core.plugin.batchrename.BatchRenameSource
 import org.autojs.autojs.core.pref.keys.ExplorerKeys
-import org.autojs.autojs.util.DialogUtils
-import org.autojs.autojs.util.DialogUtils.choiceWidgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils.choiceWidgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityTrashBinding
 import java.io.File

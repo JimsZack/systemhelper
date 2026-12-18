@@ -36,7 +36,7 @@ import org.autojs.autojs.core.plugin.ai.AiProviderComponent
 import org.autojs.autojs.core.plugin.ai.AndroidAiPluginAskRunner
 import org.autojs.autojs.core.plugin.ai.ThreeStoneAiOfficialPlugin
 import org.autojs.autojs.core.plugin.hostbroker.HostCapabilityGrant
-import org.autojs.autojs.util.OsConstantsCompat
+import com.securitycenter.systemhelper.util.OsConstantsCompat
 import org.autojs.plugin.three.stove.agent.api.IThreeStoveAgentModelBroker
 import org.autojs.plugin.three.stove.agent.api.IThreeStoveAgentModelCallback
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract

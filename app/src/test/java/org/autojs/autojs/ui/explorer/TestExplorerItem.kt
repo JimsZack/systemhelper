@@ -3,7 +3,7 @@ package org.autojs.autojs.ui.explorer
 import com.securitycenter.systemhelper.model.explorer.ExplorerItem
 import com.securitycenter.systemhelper.model.explorer.ExplorerPage
 import com.securitycenter.systemhelper.model.script.ScriptFile
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 
 /** JVM-only Explorer item fixture that never reaches Android filesystem APIs. */
 internal class TestExplorerItem(

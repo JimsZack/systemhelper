@@ -15,7 +15,7 @@ import org.autojs.autojs.core.plugin.AidlPluginHost
 import org.autojs.autojs.core.plugin.autojs4.AutoJs4RuntimePluginClient
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.AutoJs4ScriptSource
+import com.securitycenter.systemhelper.script.AutoJs4ScriptSource
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.autojs4.runtime.api.AutoJs4RuntimeContract
 import org.autojs.plugin.autojs4.runtime.api.IAutoJs4RuntimeCallback

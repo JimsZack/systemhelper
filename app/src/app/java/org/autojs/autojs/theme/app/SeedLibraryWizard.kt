@@ -23,7 +23,7 @@ import org.autojs.autojs.theme.library.ColorLibraryRepository
 import org.autojs.autojs.theme.library.LibraryNaming
 import com.securitycenter.systemhelper.R
 import java.util.Locale
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 
 /**
  * "Generate from a seed color" (roadmap P4.5): seed, scheme, state source, preview with a name, then the library is

@@ -25,8 +25,8 @@ import org.autojs.autojs.core.plugin.center.download.PluginDownloadState
 import org.autojs.autojs.core.plugin.center.download.PluginDownloads
 import org.autojs.autojs.core.plugin.center.download.PluginPackageKey
 import org.autojs.autojs.theme.dialog.DialogWidgetColors
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.DialogPluginUpdateAllBinding
 import com.securitycenter.systemhelper.databinding.PluginUpdateAllGroupBinding

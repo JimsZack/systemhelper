@@ -10,7 +10,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.accessibility.AccessibilityConfig
 import org.autojs.autojs.runtime.api.modules.RuntimeModulesFixture
 import org.autojs.autojs.runtime.api.modules.differential.DifferentialRhino
-import org.autojs.autojs.tool.UiHandler
+import com.securitycenter.systemhelper.tool.UiHandler
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before

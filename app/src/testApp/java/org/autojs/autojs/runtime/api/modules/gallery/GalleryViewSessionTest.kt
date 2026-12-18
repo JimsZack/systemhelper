@@ -7,7 +7,7 @@ import org.autojs.autojs.core.plugin.gallery.GalleryPluginException
 import org.autojs.autojs.rhino.TopLevelScope
 import org.autojs.autojs.runtime.ScriptBridges
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.gallery.api.GalleryContract
 import org.autojs.plugin.gallery.api.GalleryErrorCodes
 import org.junit.After

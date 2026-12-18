@@ -7,17 +7,17 @@ import android.text.TextUtils;
 import androidx.annotation.Nullable;
 import com.securitycenter.systemhelper.external.ScriptIntents;
 import com.securitycenter.systemhelper.pio.PFiles;
-import org.autojs.autojs.script.ScriptLaunchSourceFactory;
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory;
 import org.autojs.autojs.ui.BaseActivity;
 import org.autojs.autojs.ui.common.ScriptOperations;
-import org.autojs.autojs.util.IntentUtils;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.io.FileNotFoundException;
 import java.io.InputStream;
 
-import static org.autojs.autojs.util.FileUtils.TYPE.JAVASCRIPT;
+import static com.securitycenter.systemhelper.util.FileUtils.TYPE.JAVASCRIPT;
 
 /**
  * Created by Stardust on Feb 2, 2017.

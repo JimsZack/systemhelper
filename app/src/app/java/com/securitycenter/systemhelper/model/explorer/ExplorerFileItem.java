@@ -3,8 +3,8 @@ package com.securitycenter.systemhelper.model.explorer;
 import androidx.annotation.NonNull;
 import com.securitycenter.systemhelper.model.script.ScriptFile;
 import com.securitycenter.systemhelper.pio.PFile;
-import org.autojs.autojs.util.FileUtils;
-import org.autojs.autojs.util.Objects;
+import com.securitycenter.systemhelper.util.FileUtils;
+import com.securitycenter.systemhelper.util.Objects;
 
 import java.io.File;
 

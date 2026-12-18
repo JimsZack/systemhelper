@@ -7,7 +7,7 @@ import org.autojs.autojs.core.plugin.mail.MailPluginException
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.mail.MailScriptValues
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.mail.api.MailErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.EcmaError

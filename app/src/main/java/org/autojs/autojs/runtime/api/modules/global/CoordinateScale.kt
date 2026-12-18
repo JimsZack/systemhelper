@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api.modules.global
 
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.runtime.api.Scale
-import org.autojs.autojs.util.RhinoUtils.coerceNumber
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceNumber
 import kotlin.math.abs
 import kotlin.math.floor
 

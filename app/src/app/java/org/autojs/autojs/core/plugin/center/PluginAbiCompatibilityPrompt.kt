@@ -4,8 +4,8 @@ import android.content.Context
 import org.autojs.autojs.core.pref.StateKey
 import org.autojs.autojs.core.pref.keys.DialogStateKeys
 import org.autojs.autojs.ui.common.NotAskAgainDialog
-import org.autojs.autojs.util.AndroidUtils
-import org.autojs.autojs.util.DialogUtils.buildAndShowAdaptiveOrNull
+import com.securitycenter.systemhelper.util.AndroidUtils
+import com.securitycenter.systemhelper.util.DialogUtils.buildAndShowAdaptiveOrNull
 import com.securitycenter.systemhelper.R
 
 /**

@@ -9,12 +9,12 @@ import org.autojs.autojs.core.console.ConsoleImpl
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.ScriptExecutionListener
-import org.autojs.autojs.script.AutoJs4ScriptSource
-import org.autojs.autojs.script.ScriptLaunchSourceFactory
+import com.securitycenter.systemhelper.script.AutoJs4ScriptSource
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory
 import org.autojs.autojs.ui.autojs4.AutoJs4ComparisonActivity
 import org.autojs.autojs.ui.autojs4.AutoJs4RuntimePluginUi
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.io.File
 import java.util.concurrent.CountDownLatch

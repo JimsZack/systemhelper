@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.plugin.jvm
 
-import org.autojs.autojs.script.JvmFileSource
-import org.autojs.autojs.script.JvmSourceKind
+import com.securitycenter.systemhelper.script.JvmFileSource
+import com.securitycenter.systemhelper.script.JvmSourceKind
 import org.autojs.plugin.jvmsource.api.JvmHostCall
 import org.autojs.plugin.jvmsource.api.JvmCancellationReason
 import org.autojs.plugin.jvmsource.api.JvmDiagnosticSeverity

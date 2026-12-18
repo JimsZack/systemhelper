@@ -5,8 +5,8 @@ import org.autojs.autojs.AutoJs
 import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Assume.assumeFalse
@@ -67,7 +67,7 @@ class RhinoStandardObjectsDeviceTest {
         // Creates the standard objects inside the script's Context, on its thread.
         // zh-CN: 在脚本的 Context 中, 于其线程上创建标准对象.
         const val FIRST = """
-            var scope = Packages.org.autojs.autojs.util.RhinoUtils.getStandardObjects();
+            var scope = Packages.com.securitycenter.systemhelper.util.RhinoUtils.getStandardObjects();
             if (!scope) throw new Error('memory Q11: no standard objects');
             util.inspect({ q11: [1, 2, 3] });
         """

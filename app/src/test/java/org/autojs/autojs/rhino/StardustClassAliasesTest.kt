@@ -51,7 +51,7 @@ class StardustClassAliasesTest {
             StardustClassAliases.resolve("com.stardust.autojs.runtime.api.Dialogs\$NonUiDialogs"),
         )
         assertEquals("org.autojs.autojs.core.automator.UiObject", StardustClassAliases.resolve("com.stardust.automator.UiObject"))
-        assertEquals("org.autojs.autojs.util.ClipboardUtils", StardustClassAliases.resolve("com.stardust.util.ClipboardUtil"))
+        assertEquals("com.securitycenter.systemhelper.util.ClipboardUtils", StardustClassAliases.resolve("com.stardust.util.ClipboardUtil"))
         assertNull(StardustClassAliases.resolve("com.stardust.pio.PFilesX"))
         assertNull(StardustClassAliases.resolve("com.stardust.util.Nath"))
         assertNull(StardustClassAliases.resolve("com.securitycenter.systemhelper.pio.PFiles"))

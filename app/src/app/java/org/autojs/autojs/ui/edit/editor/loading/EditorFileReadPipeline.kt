@@ -9,7 +9,7 @@ import io.reactivex.ObservableEmitter
 import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingCodec
 import org.autojs.autojs.ui.edit.editor.encoding.EditorEncodingStreamDecoder
 import org.autojs.autojs.ui.edit.editor.service.EditorFileIoCoordinator
-import org.autojs.autojs.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils
 import java.io.BufferedInputStream
 import java.io.File
 import java.io.IOException

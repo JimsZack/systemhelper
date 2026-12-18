@@ -5,8 +5,8 @@ import android.text.InputType
 import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.storage.history.HistoryCleanupScheduler
 import org.autojs.autojs.storage.history.RetentionLimitUnits
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 /**

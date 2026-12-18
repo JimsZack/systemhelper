@@ -49,8 +49,8 @@ import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
 import org.autojs.autojs.runtime.exception.WrappedRuntimeException;
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope;
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage;
-import org.autojs.autojs.script.ScriptSource;
-import org.autojs.autojs.util.BitmapUtils;
+import com.securitycenter.systemhelper.script.ScriptSource;
+import com.securitycenter.systemhelper.util.BitmapUtils;
 import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
@@ -79,8 +79,8 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
-import static org.autojs.autojs.util.RhinoUtils.isMainThread;
-import static org.autojs.autojs.util.StringUtils.str;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isMainThread;
+import static com.securitycenter.systemhelper.util.StringUtils.str;
 
 /**
  * Quick Reference – Image Size / Quality Helpers<br>

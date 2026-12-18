@@ -44,11 +44,11 @@ import org.autojs.autojs.memory.scenarios.GateNativeProbe
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
 import org.autojs.autojs.runtime.memory.BridgeExecutionObserver
 import org.autojs.autojs.runtime.memory.StaticRegistries
-import org.autojs.autojs.script.JavaScriptFileSource
-import org.autojs.autojs.script.LuaFileSource
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.PythonRuntimeChannelPolicy
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptFileSource
+import com.securitycenter.systemhelper.script.LuaFileSource
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.PythonRuntimeChannelPolicy
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.After

@@ -8,7 +8,7 @@ import org.autojs.autojs.core.pref.keys.ConsoleKeys
 import org.autojs.autojs.core.pref.keys.EditorKeys
 import org.autojs.autojs.core.ui.widget.JsConsoleView
 import org.autojs.autojs.core.ui.widget.JsGlobalConsoleView
-import org.autojs.autojs.tool.UiHandler
+import com.securitycenter.systemhelper.tool.UiHandler
 import org.autojs.autojs.ui.log.LogPageConsoleSettings
 import com.securitycenter.systemhelper.R
 import org.junit.Assert.*

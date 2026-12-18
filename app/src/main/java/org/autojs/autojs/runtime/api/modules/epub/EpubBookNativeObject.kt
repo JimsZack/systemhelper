@@ -7,8 +7,8 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.epub.EpubBookOperations
 import org.autojs.autojs.runtime.api.epub.EpubScriptArguments
 import org.autojs.autojs.runtime.api.epub.EpubService
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.autojs.plugin.epub.api.EpubErrorCodes
 import org.mozilla.javascript.NativeObject
 import java.io.Closeable

@@ -3,7 +3,7 @@ package org.autojs.autojs.core.ui.inflater.util
 import android.annotation.SuppressLint
 import android.view.Gravity
 import org.autojs.autojs.core.pref.Language
-import org.autojs.autojs.util.StringUtils.str
+import com.securitycenter.systemhelper.util.StringUtils.str
 import com.securitycenter.systemhelper.R
 
 /**

@@ -138,7 +138,7 @@ STATS = r"""'use strict';
     let dir = String(context.getFilesDir().getAbsolutePath()) + '/%PREFIX%';
     let result;
     try {
-        result = 'stats ' + android.os.Process.myPid() + ' ' + org.autojs.autojs.tool.hang.MainThreadWatchdog.INSTANCE.statsLine();
+        result = 'stats ' + android.os.Process.myPid() + ' ' + com.securitycenter.systemhelper.tool.hang.MainThreadWatchdog.INSTANCE.statsLine();
     } catch (e) {
         result = 'stats unsupported';
     }

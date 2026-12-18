@@ -6,13 +6,13 @@ import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.model.script.ScriptFile
 import com.securitycenter.systemhelper.model.script.Scripts
 import com.securitycenter.systemhelper.pio.PFiles
-import org.autojs.autojs.script.JavaScriptSource
-import org.autojs.autojs.script.LuaScriptSource
-import org.autojs.autojs.script.LuaStringSource
-import org.autojs.autojs.script.ScriptSource
-import org.autojs.autojs.script.StringScriptSource
-import org.autojs.autojs.script.TypeScriptStringSource
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.LuaScriptSource
+import com.securitycenter.systemhelper.script.LuaStringSource
+import com.securitycenter.systemhelper.script.ScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
+import com.securitycenter.systemhelper.script.TypeScriptStringSource
+import com.securitycenter.systemhelper.util.ViewUtils
 import java.io.File
 
 /**

@@ -1,7 +1,7 @@
 package org.autojs.autojs.core.automator.filter
 
 import org.autojs.autojs.core.automator.UiNode
-import org.autojs.autojs.util.App
+import com.securitycenter.systemhelper.util.App
 
 /**
  * Created by SuperMonster003 on Nov 19, 2022.

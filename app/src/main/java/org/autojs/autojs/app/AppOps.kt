@@ -5,7 +5,7 @@ import android.app.AppOpsManager
 import android.content.Context
 import android.content.pm.PackageManager
 import android.os.Build
-import org.autojs.autojs.util.JavaUtils
+import com.securitycenter.systemhelper.util.JavaUtils
 
 object AppOps {
 

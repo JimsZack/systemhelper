@@ -5,7 +5,7 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import org.autojs.autojs.storage.history.HistoryEntities
-import org.autojs.autojs.util.FileUtils
+import com.securitycenter.systemhelper.util.FileUtils
 import com.securitycenter.systemhelper.databinding.ItemVersionHistoryFileBinding
 
 /**

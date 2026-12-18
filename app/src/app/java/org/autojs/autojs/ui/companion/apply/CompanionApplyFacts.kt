@@ -21,7 +21,7 @@ import org.autojs.autojs.core.plugin.center.PluginTrustManager
 import org.autojs.autojs.core.plugin.installer.InstallerPluginHost
 import com.securitycenter.systemhelper.permission.AllFilesAccessPermission
 import org.autojs.autojs.ui.companion.export.CompanionExportSources
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import com.securitycenter.systemhelper.BuildConfig
 import org.autojs.plugin.installer.api.InstallerContract
 import java.io.File

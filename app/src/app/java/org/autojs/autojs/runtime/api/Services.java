@@ -2,7 +2,7 @@ package org.autojs.autojs.runtime.api;
 
 import android.content.Context;
 
-import org.autojs.autojs.util.RomUtils;
+import com.securitycenter.systemhelper.util.RomUtils;
 
 public class Services {
 

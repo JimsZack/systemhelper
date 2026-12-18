@@ -3,7 +3,7 @@ package org.autojs.autojs.core.accessibility
 import androidx.annotation.Keep
 import androidx.annotation.WorkerThread
 import com.google.gson.GsonBuilder
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date

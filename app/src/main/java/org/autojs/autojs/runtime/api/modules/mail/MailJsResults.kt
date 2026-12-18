@@ -1,8 +1,8 @@
 package org.autojs.autojs.runtime.api.modules.mail
 
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
 import org.autojs.plugin.mail.api.MailErrorCodes
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

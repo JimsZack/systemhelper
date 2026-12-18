@@ -22,7 +22,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.autojs.autojs.core.plugin.center.PluginEnableStore
 import org.autojs.autojs.core.pref.keys.PluginCenterKeys
-import org.autojs.autojs.util.LocaleUtils
+import com.securitycenter.systemhelper.util.LocaleUtils
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.apkbuilder.template.ApkBuilderTemplatePluginIds
 import org.json.JSONArray

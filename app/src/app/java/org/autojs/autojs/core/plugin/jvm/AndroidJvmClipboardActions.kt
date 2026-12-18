@@ -4,7 +4,7 @@ import android.content.Context
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
-import org.autojs.autojs.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
 import java.util.concurrent.Callable
 import java.util.concurrent.ExecutionException
 import java.util.concurrent.FutureTask

@@ -22,7 +22,7 @@ import org.autojs.autojs.core.ui.preview.UiPreviewLayoutFailure
 import org.autojs.autojs.core.ui.preview.UiPreviewSession
 import org.autojs.autojs.core.ui.preview.UiPreviewSessionParams
 import org.autojs.autojs.core.ui.preview.UiPreviewSourceReader
-import org.autojs.autojs.script.JavaScriptSource
+import com.securitycenter.systemhelper.script.JavaScriptSource
 import com.securitycenter.systemhelper.R
 import org.autojs.plugin.ui.preview.IUiPreviewCallback
 import org.autojs.plugin.ui.preview.UiPreviewContract

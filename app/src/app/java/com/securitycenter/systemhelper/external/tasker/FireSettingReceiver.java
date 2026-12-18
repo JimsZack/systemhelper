@@ -6,7 +6,7 @@ import androidx.annotation.NonNull;
 import com.twofortyfouram.locale.sdk.client.receiver.AbstractPluginSettingReceiver;
 import com.securitycenter.systemhelper.external.ScriptIntents;
 import com.securitycenter.systemhelper.external.open.RunIntentActivity;
-import org.autojs.autojs.util.IntentUtils;
+import com.securitycenter.systemhelper.util.IntentUtils;
 import org.json.JSONObject;
 
 /**

@@ -7,10 +7,10 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.runtime.api.modules.util.VersionCodesInfo.briefOfCurrentVersionInt
-import org.autojs.autojs.tool.ProcessExitHistory
-import org.autojs.autojs.tool.ProcessExitHistory.Category
+import com.securitycenter.systemhelper.tool.ProcessExitHistory
+import com.securitycenter.systemhelper.tool.ProcessExitHistory.Category
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityProcessExitHistoryBinding

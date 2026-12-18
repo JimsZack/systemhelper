@@ -11,7 +11,7 @@ import org.autojs.autojs.storage.history.HistoryEntities
 import org.autojs.autojs.storage.history.HistoryRepository
 import org.autojs.autojs.storage.history.HistoryTextCodec
 import org.autojs.autojs.storage.history.LineDiff
-import org.autojs.autojs.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityDiffBinding
 import java.io.File

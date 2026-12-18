@@ -1,13 +1,13 @@
 package com.securitycenter.systemhelper.model.script;
 
 import com.securitycenter.systemhelper.pio.PFile;
-import org.autojs.autojs.script.JavaScriptSource;
-import org.autojs.autojs.script.ScriptLaunchSourceFactory;
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.JavaScriptSource;
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory;
+import com.securitycenter.systemhelper.script.ScriptSource;
 
 import java.io.File;
 
-import static org.autojs.autojs.util.FileUtils.TYPE.AUTO;
+import static com.securitycenter.systemhelper.util.FileUtils.TYPE.AUTO;
 
 /**
  * Created by Stardust on Jan 23, 2017.

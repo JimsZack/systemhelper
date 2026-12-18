@@ -9,8 +9,8 @@ import org.autojs.autojs.rhino.ArgumentGuards.Companion.component1
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component2
 import org.autojs.autojs.rhino.ArgumentGuards.Companion.component3
 import org.autojs.autojs.runtime.ScriptRuntime
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.StringUtils.toFile
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.StringUtils.toFile
 import org.mozilla.javascript.NativeObject
 import java.io.File
 import java.time.LocalDateTime.now

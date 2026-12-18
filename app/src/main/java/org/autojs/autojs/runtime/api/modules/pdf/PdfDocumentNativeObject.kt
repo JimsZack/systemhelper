@@ -8,8 +8,8 @@ import org.autojs.autojs.runtime.api.pdf.PdfDocumentHandle
 import org.autojs.autojs.runtime.api.pdf.PdfMethods
 import org.autojs.autojs.runtime.api.pdf.PdfScriptArguments
 import org.autojs.autojs.runtime.api.pdf.PdfService
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
 import org.autojs.plugin.pdf.api.PdfErrorCodes
 import org.mozilla.javascript.NativeObject
 import java.io.Closeable

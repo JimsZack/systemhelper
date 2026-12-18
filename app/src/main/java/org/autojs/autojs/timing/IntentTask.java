@@ -3,8 +3,8 @@ package org.autojs.autojs.timing;
 import android.content.IntentFilter;
 
 import org.autojs.autojs.storage.database.BaseModel;
-import org.autojs.autojs.script.PersistedScriptLaunchContext;
-import org.autojs.autojs.script.ScriptLaunchSourceFactory;
+import com.securitycenter.systemhelper.script.PersistedScriptLaunchContext;
+import com.securitycenter.systemhelper.script.ScriptLaunchSourceFactory;
 
 public class IntentTask extends BaseModel {
 

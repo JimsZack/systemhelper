@@ -2,7 +2,7 @@ package org.autojs.autojs.rhino.extension
 
 import org.autojs.autojs.rhino.extension.AnyExtensions.isJsNullish
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.util.StringUtils
+import com.securitycenter.systemhelper.util.StringUtils
 import com.securitycenter.systemhelper.R
 import org.mozilla.javascript.ScriptableObject
 

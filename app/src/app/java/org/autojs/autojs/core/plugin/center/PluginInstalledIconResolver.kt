@@ -12,7 +12,7 @@ import android.graphics.drawable.DrawableWrapper
 import android.util.DisplayMetrics
 import android.util.TypedValue
 import androidx.core.graphics.drawable.toBitmap
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 
 object PluginInstalledIconResolver {

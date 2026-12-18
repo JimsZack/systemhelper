@@ -13,7 +13,7 @@ import com.securitycenter.systemhelper.model.script.Scripts
 import org.autojs.autojs.runtime.api.mail.MailScriptValues
 import org.autojs.autojs.timing.IntentTask
 import org.autojs.autojs.timing.TimedTaskManager
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import org.autojs.plugin.mail.api.MailActions
 import org.autojs.plugin.mail.api.MailContract
 

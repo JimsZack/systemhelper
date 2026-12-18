@@ -5,7 +5,7 @@ import com.afollestad.materialdialogs.MaterialDialog
 import org.autojs.autojs.core.plugin.center.PluginCenterActivity
 import org.autojs.autojs.core.plugin.center.PluginIndexSource
 import org.autojs.autojs.core.plugin.explorer.ExplorerM3uPlaylistPolicy
-import org.autojs.autojs.util.DialogUtils.widgetThemeColor
+import com.securitycenter.systemhelper.util.DialogUtils.widgetThemeColor
 import com.securitycenter.systemhelper.R
 import java.util.concurrent.atomic.AtomicBoolean
 

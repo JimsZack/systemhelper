@@ -1,6 +1,6 @@
 package org.autojs.autojs.runtime.api.modules.compose
 
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.ComposeUiErrorCodes
 import org.autojs.plugin.compose.api.ComposeUiLimits
 import org.autojs.plugin.compose.api.catalog.ComponentCatalog

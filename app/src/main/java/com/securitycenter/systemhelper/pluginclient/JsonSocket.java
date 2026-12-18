@@ -23,7 +23,7 @@ import io.reactivex.subjects.PublishSubject;
 import io.reactivex.subjects.Subject;
 import okio.ByteString;
 import org.autojs.autojs.runtime.api.Device;
-import org.autojs.autojs.tool.MapBuilder;
+import com.securitycenter.systemhelper.tool.MapBuilder;
 import com.securitycenter.systemhelper.BuildConfig;
 import com.securitycenter.systemhelper.R;
 import org.mozilla.javascript.NativeObject;

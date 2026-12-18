@@ -1,12 +1,12 @@
 package org.autojs.autojs.rhino
 
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.defineProp
-import org.autojs.autojs.util.RhinoUtils.NOT_CONSTRUCTABLE
-import org.autojs.autojs.util.RhinoUtils.callFunction
-import org.autojs.autojs.util.RhinoUtils.getDeclarationScope
-import org.autojs.autojs.util.RhinoUtils.initNativeObjectPrototype
-import org.autojs.autojs.util.RhinoUtils.newBaseFunction
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.NOT_CONSTRUCTABLE
+import com.securitycenter.systemhelper.util.RhinoUtils.callFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.getDeclarationScope
+import com.securitycenter.systemhelper.util.RhinoUtils.initNativeObjectPrototype
+import com.securitycenter.systemhelper.util.RhinoUtils.newBaseFunction
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.Callable
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Scriptable

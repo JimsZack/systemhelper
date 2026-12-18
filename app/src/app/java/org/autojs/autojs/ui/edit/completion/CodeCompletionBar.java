@@ -24,7 +24,7 @@ import androidx.core.graphics.drawable.DrawableCompat;
 import androidx.recyclerview.widget.RecyclerView;
 import com.securitycenter.systemhelper.groundwork.WrapContentLinearLayoutManager;
 import com.securitycenter.systemhelper.model.autocomplete.CodeCompletions;
-import org.autojs.autojs.util.DisplayUtils;
+import com.securitycenter.systemhelper.util.DisplayUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.util.ArrayList;

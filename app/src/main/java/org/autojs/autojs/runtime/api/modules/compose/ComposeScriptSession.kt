@@ -3,7 +3,7 @@ package org.autojs.autojs.runtime.api.modules.compose
 import org.autojs.autojs.core.plugin.compose.ComposeSession
 import org.autojs.autojs.core.plugin.compose.ComposeUiError
 import org.autojs.autojs.core.plugin.compose.ScriptUiDispatcher
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.compose.api.*
 import org.autojs.plugin.compose.api.model.*
 import org.autojs.plugin.compose.api.interop.AndroidViewBindingV1

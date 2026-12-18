@@ -32,8 +32,8 @@ import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope.Stage;
 import org.autojs.autojs.runtime.resource.RuntimeResourceScope;
 import org.autojs.autojs.runtime.exception.ScriptException;
-import org.autojs.autojs.tool.MapBuilder;
-import org.autojs.autojs.util.IntentUtils;
+import com.securitycenter.systemhelper.tool.MapBuilder;
+import com.securitycenter.systemhelper.util.IntentUtils;
 import com.securitycenter.systemhelper.R;
 import org.mozilla.javascript.Callable;
 

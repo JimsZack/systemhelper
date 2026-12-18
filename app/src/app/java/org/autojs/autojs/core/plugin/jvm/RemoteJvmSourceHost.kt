@@ -2,9 +2,9 @@ package org.autojs.autojs.core.plugin.jvm
 
 import android.content.Context
 import org.autojs.autojs.core.plugin.concurrentSnapshot
-import org.autojs.autojs.script.JvmFileSource
-import org.autojs.autojs.script.JvmSourceKind
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.script.JvmFileSource
+import com.securitycenter.systemhelper.script.JvmSourceKind
+import com.securitycenter.systemhelper.util.ViewUtils
 import org.autojs.plugin.jvmsource.api.JvmIsolationCapability
 import org.autojs.plugin.jvmsource.api.JvmJsonArguments
 import org.autojs.plugin.jvmsource.api.JvmProviderInfo

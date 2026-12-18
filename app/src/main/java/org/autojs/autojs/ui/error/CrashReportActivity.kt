@@ -7,9 +7,9 @@ import androidx.activity.OnBackPressedCallback
 import org.autojs.autojs.HostUi
 import org.autojs.autojs.runtime.api.modules.util.VersionCodesInfo.briefOfCurrentVersionInt
 import org.autojs.autojs.ui.BaseActivity
-import org.autojs.autojs.util.ClipboardUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ClipboardUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.ActivityErrorReportBinding

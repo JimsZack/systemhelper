@@ -196,7 +196,7 @@ class PluginCenterUpdateEntriesDeviceTest {
                 assertTrue(narrow.menu().performIdentifierAction(R.id.action_plugin_center_item_enable, 0))
                 assertEquals(listOf("toggle:false ${item.packageName}", "toggle:true ${item.packageName}"), listener.calls)
                 // A narrow row colors the title of an update in the theme color (T104). zh-CN: 窄行有更新时标题取主题色 (T104).
-                val updateTitle = org.autojs.autojs.util.ColorUtils.adjustColorForContrast(
+                val updateTitle = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(
                     narrow.itemView.context.getColor(R.color.window_background), org.autojs.autojs.theme.ThemeColorManager.colorPrimary, 4.5,
                 )
                 assertEquals("On again", updateTitle, narrow.view<TextView>(R.id.title).currentTextColor)
@@ -288,7 +288,7 @@ class PluginCenterUpdateEntriesDeviceTest {
                 val checks = compoundButtons(list)
                 assertEquals("One check box in the menu: Enabled", 1, checks.size)
                 assertTrue(checks.single().isChecked)
-                val themed = org.autojs.autojs.util.ColorUtils.adjustColorForContrast(
+                val themed = com.securitycenter.systemhelper.util.ColorUtils.adjustColorForContrast(
                     narrow.itemView.context.getColor(R.color.window_background), org.autojs.autojs.theme.ThemeColorManager.colorPrimary, 2.3,
                 )
                 val tint = androidx.core.widget.CompoundButtonCompat.getButtonTintList(checks.single())

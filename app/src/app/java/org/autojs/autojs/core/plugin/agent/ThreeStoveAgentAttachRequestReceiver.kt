@@ -9,7 +9,7 @@ import android.os.Bundle
 import android.os.Environment
 import android.util.Log
 import org.autojs.autojs.core.plugin.center.PluginTrustManager
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentActions
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentContract
 import org.autojs.plugin.three.stove.agent.api.ThreeStoveAgentIds

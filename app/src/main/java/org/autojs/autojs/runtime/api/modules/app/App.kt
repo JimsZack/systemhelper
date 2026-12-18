@@ -41,19 +41,19 @@ import org.autojs.autojs.runtime.api.modules.shell.Shell
 import org.autojs.autojs.runtime.exception.ShouldNeverHappenException
 import org.autojs.autojs.runtime.exception.WrappedIllegalArgumentException
 import org.autojs.autojs.timing.TimedTaskManager
-import org.autojs.autojs.util.IntentUtils
-import org.autojs.autojs.util.IntentUtils.startSafely
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.UNDEFINED
-import org.autojs.autojs.util.RhinoUtils.coerceBoolean
-import org.autojs.autojs.util.RhinoUtils.coerceString
-import org.autojs.autojs.util.RhinoUtils.getCurrentTopCallScopeOrFallback
-import org.autojs.autojs.util.RhinoUtils.getDeclarationScope
-import org.autojs.autojs.util.RhinoUtils.js_object_assign
-import org.autojs.autojs.util.RhinoUtils.newNativeArray
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
-import org.autojs.autojs.util.RhinoUtils.undefined
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.IntentUtils
+import com.securitycenter.systemhelper.util.IntentUtils.startSafely
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.UNDEFINED
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceBoolean
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils.getCurrentTopCallScopeOrFallback
+import com.securitycenter.systemhelper.util.RhinoUtils.getDeclarationScope
+import com.securitycenter.systemhelper.util.RhinoUtils.js_object_assign
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeArray
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.undefined
+import com.securitycenter.systemhelper.util.RootUtils
 import com.securitycenter.systemhelper.BuildConfig
 import org.mozilla.javascript.ConsString
 import org.mozilla.javascript.Context
@@ -62,7 +62,7 @@ import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Undefined
 import org.mozilla.javascript.VarScope
 import java.net.URI
-import org.autojs.autojs.util.App as PresetApp
+import com.securitycenter.systemhelper.util.App as PresetApp
 
 @Suppress("unused", "UNUSED_PARAMETER")
 class App(scriptRuntime: ScriptRuntime) : ArgumentGuards() {

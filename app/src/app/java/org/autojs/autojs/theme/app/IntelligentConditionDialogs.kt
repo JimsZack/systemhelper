@@ -24,7 +24,7 @@ import org.autojs.autojs.theme.intelligent.IntelligentGroup
 import org.autojs.autojs.theme.intelligent.StateSource
 import org.autojs.autojs.theme.intelligent.calendar.HolidayCalendar
 import org.autojs.autojs.theme.intelligent.calendar.TimeZoneLocations
-import org.autojs.autojs.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils
 import com.securitycenter.systemhelper.R
 import java.time.ZoneId
 

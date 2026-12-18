@@ -13,7 +13,7 @@ import org.autojs.autojs.core.automator.diagnostics.A11yStats
 import org.autojs.autojs.core.automator.search.FastPath
 import com.securitycenter.systemhelper.permission.UsageStatsPermission
 import org.autojs.autojs.runtime.accessibility.AccessibilityConfig
-import org.autojs.autojs.tool.UiHandler
+import com.securitycenter.systemhelper.tool.UiHandler
 import com.securitycenter.systemhelper.R
 
 /**

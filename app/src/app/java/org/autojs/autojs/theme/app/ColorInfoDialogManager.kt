@@ -9,8 +9,8 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.autojs.autojs.runtime.api.modules.colors.Colors
 import org.autojs.autojs.ui.dialog.InfoDialog
-import org.autojs.autojs.util.ColorUtils
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ColorUtils
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R
 
 object ColorInfoDialogManager {

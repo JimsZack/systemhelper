@@ -22,10 +22,10 @@ import org.autojs.autojs.ui.enhancedfloaty.ResizableExpandableFloaty.AbstractRes
 import org.autojs.autojs.ui.enhancedfloaty.ResizableExpandableFloatyWindow
 import org.autojs.autojs.ui.enhancedfloaty.WindowBridge
 import org.autojs.autojs.ui.enhancedfloaty.gesture.DragGesture
-import org.autojs.autojs.util.ContextUtils.withHostConfiguration
-import org.autojs.autojs.util.DialogUtils.showAdaptive
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.setViewMeasure
+import com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.setViewMeasure
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.FloatingConsoleExpandBinding
 import com.securitycenter.systemhelper.databinding.FloatingWindowCollapseBinding

@@ -8,7 +8,7 @@ import org.autojs.autojs.ui.widget.MultiColumnMode
 import org.autojs.autojs.ui.widget.MultiColumnPanes
 import org.autojs.autojs.ui.widget.MultiColumnPinch
 import org.autojs.autojs.ui.widget.MultiColumnPolicy
-import org.autojs.autojs.util.WorkingDirectoryUtils
+import com.securitycenter.systemhelper.util.WorkingDirectoryUtils
 
 /**
  * The panes of the main file page (docs/multi-column/ROADMAP.md P5.1, T11): one [ExplorerView] per pane of [container],

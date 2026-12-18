@@ -14,11 +14,11 @@ import com.securitycenter.systemhelper.concurrent.VolatileDispose;
 import org.autojs.autojs.runtime.ScriptBridges;
 import org.autojs.autojs.runtime.ScriptRuntime;
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException;
-import org.autojs.autojs.tool.UiHandler;
-import org.autojs.autojs.util.ArrayUtils;
+import com.securitycenter.systemhelper.tool.UiHandler;
+import com.securitycenter.systemhelper.util.ArrayUtils;
 import org.mozilla.javascript.Callable;
 
-import static org.autojs.autojs.util.RhinoUtils.isUiThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isUiThread;
 
 /**
  * Created by Stardust on May 8, 2017.

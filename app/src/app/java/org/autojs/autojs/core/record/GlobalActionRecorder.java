@@ -4,20 +4,20 @@ import android.content.Context;
 import android.view.ContextThemeWrapper;
 import com.afollestad.materialdialogs.MaterialDialog;
 import org.autojs.autojs.core.pref.keys.RecordKeys;
-import org.autojs.autojs.util.DialogUtils;
+import com.securitycenter.systemhelper.util.DialogUtils;
 import org.autojs.autojs.app.GlobalAppContext;
 import org.autojs.autojs.core.record.inputevent.InputEventRecorder;
 import org.autojs.autojs.core.record.inputevent.InputEventToAutoFileRecorder;
 import org.autojs.autojs.core.record.inputevent.InputEventToRootAutomatorRecorder;
 import org.autojs.autojs.core.record.inputevent.TouchRecorder;
 import org.autojs.autojs.ui.common.ScriptOperations;
-import org.autojs.autojs.util.ClipboardUtils;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ClipboardUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 
 import java.util.concurrent.CopyOnWriteArrayList;
 
-import static org.autojs.autojs.util.RhinoUtils.isMainThread;
+import static com.securitycenter.systemhelper.util.RhinoUtils.isMainThread;
 
 /**
  * Created by Stardust on Aug 6, 2017.

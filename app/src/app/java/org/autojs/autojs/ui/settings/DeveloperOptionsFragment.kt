@@ -8,7 +8,7 @@ import androidx.preference.PreferenceFragmentCompat
 import org.autojs.autojs.leakcanary.LeakCanarySetup
 import org.autojs.autojs.ui.error.HangReportActivity
 import org.autojs.autojs.ui.error.ProcessExitHistoryActivity
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
 import com.securitycenter.systemhelper.BuildConfig
 import com.securitycenter.systemhelper.R
 

@@ -13,8 +13,8 @@ import org.autojs.autojs.core.plugin.python.PythonRuntimeExecutionResult
 import org.autojs.autojs.engine.PythonPluginScriptEngine
 import org.autojs.autojs.engine.QuickJsPluginScriptEngine
 import org.autojs.autojs.engine.ScriptEngineService
-import org.autojs.autojs.script.PythonFileSource
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.PythonFileSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.junit.Assert.*
 import org.junit.Test
 import java.io.File

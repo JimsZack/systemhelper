@@ -33,7 +33,7 @@ import com.securitycenter.systemhelper.model.explorer.Explorers
 import org.autojs.autojs.runtime.api.Mime
 import org.autojs.autojs.storage.history.TrashMoveRecoveryRequiredException
 import org.autojs.autojs.storage.history.TrashRepository
-import org.autojs.autojs.util.DialogUtils
+import com.securitycenter.systemhelper.util.DialogUtils
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionKeys
 import org.autojs.plugin.explorer.api.ExplorerActionHostSessionValues
 import org.autojs.plugin.explorer.api.ExplorerActionProtocol

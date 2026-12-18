@@ -7,7 +7,7 @@ import com.securitycenter.systemhelper.annotation.ScriptInterface
 import org.autojs.autojs.core.crypto.Crypto.input
 import org.autojs.autojs.rhino.extension.NativeArrayExtensions.jsBytesToByteArray
 import org.autojs.autojs.rhino.extension.ScriptableExtensions.prop
-import org.autojs.autojs.util.RhinoUtils.newNativeObject
+import com.securitycenter.systemhelper.util.RhinoUtils.newNativeObject
 import org.mozilla.javascript.NativeArray
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.Undefined

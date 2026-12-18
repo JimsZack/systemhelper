@@ -1,7 +1,7 @@
 package org.autojs.autojs.engine
 
 import org.autojs.autojs.core.plugin.lua.LuaRuntimeHostCapabilities
-import org.autojs.autojs.script.LuaFileSource
+import com.securitycenter.systemhelper.script.LuaFileSource
 import org.autojs.plugin.lua.runtime.api.LuaHostCallRequest
 import org.autojs.plugin.lua.runtime.api.LuaHostErrorCode
 import org.autojs.plugin.lua.runtime.api.LuaRequestId

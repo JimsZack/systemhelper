@@ -170,7 +170,7 @@ resources.arsc 2,563,892 字节 (不压缩存储, zip 内 2,563,892 字节), 全
 | com.bumptech.glide | 3,672 | 0.30 |
 | okhttp3 | 2,759 | 0.27 |
 | androidx.work | 2,736 | 0.26 |
-| org.autojs.autojs.util | 2,103 | 0.26 |
+| com.securitycenter.systemhelper.util | 2,103 | 0.26 |
 | org.jsoup | 2,609 | 0.23 |
 | j$.time | 1,891 | 0.22 |
 | androidx.recyclerview | 2,160 | 0.21 |
@@ -235,7 +235,7 @@ resources.arsc 2,563,892 字节 (不压缩存储, zip 内 2,563,892 字节), 全
 | androidx.webkit | 939 | 0.07 |
 | j$.nio | 1,095 | 0.07 |
 | j$.time.chrono | 606 | 0.07 |
-| org.autojs.autojs.script | 667 | 0.07 |
+| com.securitycenter.systemhelper.script | 667 | 0.07 |
 | androidx.emoji2.text | 888 | 0.07 |
 | j$.time.format | 333 | 0.07 |
 | j$.nio.file | 1,032 | 0.07 |

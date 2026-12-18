@@ -31,15 +31,15 @@ import org.autojs.autojs.theme.library.ColorSelectionStore.isLegacyLayout
 import org.autojs.autojs.theme.library.ColorSelectionStore.savePrefsForSelectionNames
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorItems
 import org.autojs.autojs.theme.library.PresetColorLibraries.presetColorLibraries
-import org.autojs.autojs.util.ViewUtils.setOnSubtitleViewClickListener
-import org.autojs.autojs.util.ViewUtils.setOnTitleViewClickListener
+import com.securitycenter.systemhelper.util.ViewUtils.setOnSubtitleViewClickListener
+import com.securitycenter.systemhelper.util.ViewUtils.setOnTitleViewClickListener
 import org.autojs.autojs.theme.ThemeChangeNotifier
 import org.autojs.autojs.theme.ThemeColorCoordinator
 import org.autojs.autojs.theme.ThemeColorManager
 import org.autojs.autojs.theme.ThemeColorSource
-import org.autojs.autojs.util.ViewUtils
-import org.autojs.autojs.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
-import org.autojs.autojs.util.ViewUtils.setMenuIconsColorByColorLuminance
+import com.securitycenter.systemhelper.util.ViewUtils
+import com.securitycenter.systemhelper.util.ViewUtils.excludePaddingClippableViewFromBottomNavigationBar
+import com.securitycenter.systemhelper.util.ViewUtils.setMenuIconsColorByColorLuminance
 import com.securitycenter.systemhelper.R
 import com.securitycenter.systemhelper.databinding.MtActivityColorLibrariesBinding
 

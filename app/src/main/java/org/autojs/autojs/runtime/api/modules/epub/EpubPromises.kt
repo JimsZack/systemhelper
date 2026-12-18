@@ -5,7 +5,7 @@ import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.ScriptPromiseAdapter
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.api.modules.toJsPromise
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.Scriptable
 
 /** The `xAsync` results and the reader events of the EPUB API reach the script thread through the shared dispatcher. zh-CN: EPUB API 的 `xAsync` 结果与阅读器事件经共享分发器回到脚本线程. */

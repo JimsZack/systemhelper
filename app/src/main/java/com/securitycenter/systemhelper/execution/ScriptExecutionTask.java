@@ -1,6 +1,6 @@
 package com.securitycenter.systemhelper.execution;
 
-import org.autojs.autojs.script.ScriptSource;
+import com.securitycenter.systemhelper.script.ScriptSource;
 
 import java.io.Serializable;
 

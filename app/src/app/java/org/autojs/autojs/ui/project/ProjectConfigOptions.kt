@@ -2,7 +2,7 @@ package org.autojs.autojs.ui.project
 
 import androidx.core.util.Pair
 import org.autojs.autojs.apkbuilder.ApkBuildLibrary
-import org.autojs.autojs.util.AndroidUtils.Abi
+import com.securitycenter.systemhelper.util.AndroidUtils.Abi
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 import java.util.TreeMap

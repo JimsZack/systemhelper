@@ -12,7 +12,7 @@ import org.autojs.autojs.runtime.api.modules.ScriptPrototype
 import org.autojs.autojs.runtime.api.modules.shell.ShellArgs
 import org.autojs.autojs.runtime.api.modules.shell.ShellArgs.ABSENT
 import org.autojs.autojs.runtime.api.modules.shell.ShellProcess
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.mozilla.javascript.NativeObject
 import org.mozilla.javascript.ScriptableObject
 

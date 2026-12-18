@@ -9,7 +9,7 @@ import com.afollestad.materialdialogs.StackingBehavior
 import org.autojs.autojs.core.accessibility.codegen.store.ModelVersionInfo
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorDialogBuilder
 import org.autojs.autojs.ui.floating.layoutinspector.InspectorTheme
-import org.autojs.autojs.util.DialogUtils.showAdaptive
+import com.securitycenter.systemhelper.util.DialogUtils.showAdaptive
 import com.securitycenter.systemhelper.R
 import kotlin.math.roundToInt
 

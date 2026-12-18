@@ -15,7 +15,7 @@ import com.securitycenter.systemhelper.execution.ExecutionConfig
 import com.securitycenter.systemhelper.execution.ScriptExecution
 import com.securitycenter.systemhelper.execution.SimpleScriptExecutionListener
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.script.StringScriptSource
+import com.securitycenter.systemhelper.script.StringScriptSource
 import org.autojs.autojs.ui.settings.AboutActivity
 import org.autojs.plugin.epub.api.EpubCapabilityKeys
 import org.autojs.plugin.epub.api.EpubContract

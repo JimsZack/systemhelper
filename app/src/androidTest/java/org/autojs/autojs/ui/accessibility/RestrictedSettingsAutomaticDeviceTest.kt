@@ -11,7 +11,7 @@ import org.autojs.autojs.core.accessibility.control.RestrictedSettings
 import org.autojs.autojs.core.accessibility.control.RestrictedSettingsChannels
 import org.autojs.autojs.core.accessibility.control.RestrictedSettingsEcmProbe
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import org.junit.Assert.*
 import org.junit.Assume.assumeTrue
 import org.junit.Test

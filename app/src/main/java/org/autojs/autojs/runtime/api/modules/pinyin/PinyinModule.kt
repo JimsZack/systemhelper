@@ -15,8 +15,8 @@ import org.autojs.autojs.runtime.api.modules.ScriptModuleInstallation
 import org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions.PinyinMode
 import org.autojs.autojs.runtime.api.modules.pinyin.PinyinOptions.PinyinStyle
 import org.autojs.autojs.runtime.api.modules.util.UtilValues
-import org.autojs.autojs.util.RhinoUtils
-import org.autojs.autojs.util.RhinoUtils.coerceString
+import com.securitycenter.systemhelper.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils.coerceString
 import org.autojs.plugin.pinyin.api.PinyinCustomDictionaryContract
 import org.mozilla.javascript.Context
 import org.mozilla.javascript.NativeArray

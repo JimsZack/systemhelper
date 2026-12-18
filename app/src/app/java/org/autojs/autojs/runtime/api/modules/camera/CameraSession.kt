@@ -26,7 +26,7 @@ import org.autojs.autojs.core.plugin.camera.CameraSessionListener
 import org.autojs.autojs.runtime.ScriptRuntime
 import org.autojs.autojs.runtime.api.modules.ScriptAsyncDispatcher
 import org.autojs.autojs.runtime.exception.ScriptInterruptedException
-import org.autojs.autojs.util.RhinoUtils
+import com.securitycenter.systemhelper.util.RhinoUtils
 import org.autojs.plugin.camera.api.CameraContract
 import org.autojs.plugin.camera.api.CameraErrorCodes
 import org.mozilla.javascript.Callable

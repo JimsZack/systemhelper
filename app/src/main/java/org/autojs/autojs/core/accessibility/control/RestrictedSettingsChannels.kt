@@ -13,7 +13,7 @@ import org.autojs.autojs.core.accessibility.control.RestrictedSettings.Probe
 import org.autojs.autojs.core.accessibility.control.RestrictedSettings.UnlockResult
 import org.autojs.autojs.runtime.api.ProcessShell
 import org.autojs.autojs.runtime.api.WrappedShizuku
-import org.autojs.autojs.util.RootUtils
+import com.securitycenter.systemhelper.util.RootUtils
 import rikka.shizuku.ShizukuBinderWrapper
 import rikka.shizuku.SystemServiceHelper
 import moe.shizuku.server.IShizukuService

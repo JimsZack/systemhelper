@@ -3,8 +3,8 @@ package org.autojs.autojs.core.pref
 import android.content.Context
 import com.securitycenter.systemhelper.annotation.KeyRes
 import org.autojs.autojs.core.pref.keys.AppearanceKeys
-import org.autojs.autojs.util.LocaleUtils
-import org.autojs.autojs.util.StringUtils.key
+import com.securitycenter.systemhelper.util.LocaleUtils
+import com.securitycenter.systemhelper.util.StringUtils.key
 import com.securitycenter.systemhelper.R
 import java.util.Locale
 

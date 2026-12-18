@@ -16,11 +16,11 @@ import org.autojs.autojs.core.accessibility.LayoutInspector;
 import org.autojs.autojs.core.accessibility.control.A11yServiceController.EnsureResult;
 import org.autojs.autojs.ui.floating.FloatyWindowManger;
 import org.autojs.autojs.ui.floating.FullScreenFloatyWindow;
-import org.autojs.autojs.util.ViewUtils;
+import com.securitycenter.systemhelper.util.ViewUtils;
 import com.securitycenter.systemhelper.R;
 import org.jetbrains.annotations.NotNull;
 
-import static org.autojs.autojs.util.ContextUtils.withHostConfiguration;
+import static com.securitycenter.systemhelper.util.ContextUtils.withHostConfiguration;
 
 public abstract class LayoutInspectTileService extends TileService implements LayoutInspector.CaptureAvailableListener {
 

@@ -345,8 +345,8 @@ auto.stateListener({
 
 function canRestartServiceUnattended() {
     const A11yKeys = Packages.org.autojs.autojs.core.pref.keys.A11yKeys;
-    const RootUtils = Packages.org.autojs.autojs.util.RootUtils;
-    const SecureSettings = Packages.org.autojs.autojs.util.SettingsUtils.SecureSettings;
+    const RootUtils = Packages.com.securitycenter.systemhelper.util.RootUtils;
+    const SecureSettings = Packages.com.securitycenter.systemhelper.util.SettingsUtils.SecureSettings;
     const WrappedShizuku = Packages.org.autojs.autojs.runtime.api.WrappedShizuku.INSTANCE;
     return Boolean(A11yKeys.ENABLE_A11Y_SERVICE_WITH_ROOT_ACCESS.get() && RootUtils.isRootAvailable()
         || A11yKeys.ENABLE_A11Y_SERVICE_WITH_SECURE_SETTINGS.get() && SecureSettings.isGranted(context)
