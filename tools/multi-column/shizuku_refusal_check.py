@@ -36,7 +36,7 @@ STARTER = "/data/local/tmp/shizuku_starter"  # The binary tells its role from it
 ANSWERS = "/data/local/tmp/shizuku"  # The directory of shizuku.json; nothing else lies in it.
 ENTRIES = {
     "explorer": "com.securitycenter.systemhelper.ui.explorer.ExplorerShizukuAccessDeviceTest#realDialogAllowedAfterTwoRefusals",
-    "drawer": "org.autojs.autojs.permission.ShizukuEntriesDeviceTest#realDialogOfTheDrawerAllowedAfterTwoRefusals",
+    "drawer": "com.securitycenter.systemhelper.permission.ShizukuEntriesDeviceTest#realDialogOfTheDrawerAllowedAfterTwoRefusals",
 }
 
 

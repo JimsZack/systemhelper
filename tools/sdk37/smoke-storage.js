@@ -140,7 +140,7 @@ threads.start(function () {
         return { readContacts: allowed, directories: outcome };
     });
     probe("permissionEntry", function () {
-        let permission = new Packages.org.autojs.autojs.permission.AllFilesAccessPermission(context);
+        let permission = new Packages.com.securitycenter.systemhelper.permission.AllFilesAccessPermission(context);
         requireProbe(permission.has() === Environment.isExternalStorageManager(), "Host permission status differs from platform");
         let intent = new android.content.Intent(android.provider.Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
         intent.setData(android.net.Uri.fromParts("package", context.getPackageName(), null));

@@ -5,7 +5,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {execFileSync} from 'node:child_process';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),workspace=resolve(root,'..');
 const node=resolve(workspace,'AutoJs6-Plugin-NodeJs-Runtime'),bun=resolve(workspace,'AutoJs6-Plugin-Bun-Runtime');
-const native=readFileSync(resolve(root,'app/src/main/java/org/autojs/autojs/engine/RuntimeJavaInterop.kt'),'utf8');
+const native=readFileSync(resolve(root,'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeJavaInterop.kt'),'utf8');
 const routes=[...native.match(/val methods\s*=\s*setOf\(([^)]*)\)/)[1].matchAll(/"([^"]+)"/g)].map(x=>x[1]).sort();
 const {HOST_API_METHODS}=await import(pathToFileURL(resolve(bun,'app/src/main/assets/autojs6/host-client.mjs')).href);
 assert.deepEqual([...HOST_API_METHODS['java.interop']].sort(),routes);

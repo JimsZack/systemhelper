@@ -7,8 +7,8 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),bu
 execFileSync(process.execPath,[path.join(bun,'tools/host-client/sync-database.mjs'),'--check','--node-root',node],{stdio:'inherit'});
 const sdk=await import(pathToFileURL(path.join(bun,'app/src/main/assets/autojs6/host-client.mjs')));
 const names=text=>[...text.matchAll(/"(\w+)"/g)].map(m=>m[1]).sort();
-const bridge=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/BunAutomationBridge.kt'),'utf8');
-const provider=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/NodeBridgeProtocol.kt'),'utf8');
+const bridge=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/BunAutomationBridge.kt'),'utf8');
+const provider=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgeProtocol.kt'),'utf8');
 const expected=[...sdk.HOST_API_METHODS['database.control']].sort();assert.equal(expected.length,7);
 assert.deepEqual(names(bridge.match(/Grants.DATABASE_CONTROL to setOf\(([^)]*)\)/)[1]),expected);
 assert.deepEqual(names(provider.match(/val databaseMethods = setOf\(([^)]*)\)/)[1]),expected);

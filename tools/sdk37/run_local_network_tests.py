@@ -64,7 +64,7 @@ def main():
     if not re.search(r"(?:pkgFlags|flags)=\[[^\]]*DEBUGGABLE", package):
         raise RuntimeError("Install the matching debuggable target and instrumentation APKs first")
     methods = TRANSPORTS if args.suite == "transports" else UI_SUITES[args.suite]
-    classes = ",".join("org.autojs.autojs.permission.LocalNetworkPermissionDeviceTest#" + method for method in methods)
+    classes = ",".join("com.securitycenter.systemhelper.permission.LocalNetworkPermissionDeviceTest#" + method for method in methods)
     command = ["shell", "am", "instrument", "-w", "-r", "-e", "class", classes,
                "-e", "sdk37.lanAllowed", str(args.expect == "granted").lower(),
                "-e", "sdk37.lanHost", str(args.host),

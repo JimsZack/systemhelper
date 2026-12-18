@@ -5,9 +5,9 @@ import {fileURLToPath} from 'node:url';
 
 const host=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),root=path.dirname(host);
 const read=file=>fs.readFileSync(file,'utf8').replace(/\r\n?/g,'\n');
-const native=read(path.join(host,'app/src/main/java/org/autojs/autojs/engine/RuntimeViewAttributes.kt'));
-const widgets=read(path.join(host,'app/src/main/java/org/autojs/autojs/engine/RuntimeViewWidgets.kt'));
-const components=read(path.join(host,'app/src/main/java/org/autojs/autojs/engine/RuntimeViewComponents.kt'));
+const native=read(path.join(host,'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeViewAttributes.kt'));
+const widgets=read(path.join(host,'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeViewWidgets.kt'));
+const components=read(path.join(host,'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeViewComponents.kt'));
 const source=read(path.join(root,'AutoJs6-Plugin-NodeJs-Runtime/tools/nodejs/api/portable-ui-compose.js'));
 const nodeTypes=read(path.join(root,'AutoJs6-Plugin-NodeJs-Runtime/docs/nodejs/types/autojs6-node/ui.d.ts'));
 const bunTypes=read(path.join(root,'AutoJs6-Plugin-Bun-Runtime/app/src/main/assets/autojs6/host-client.d.mts'));

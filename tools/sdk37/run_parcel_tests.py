@@ -14,7 +14,7 @@ from physical_device import Device, package_name, parse_instrumentation, snapsho
 
 
 HOST = "com.securitycenter.systemhelper"
-PREFIX = "org.autojs.autojs."
+PREFIX = "com.securitycenter.systemhelper."
 CONTROL_CLASS = PREFIX + "compat.ParcelCompatibilityDeviceTest"
 PLUGIN_CLASS = PREFIX + "compat.ParcelPluginRoundTripDeviceTest"
 CONTROLS = [CONTROL_CLASS + "#" + name for name in (

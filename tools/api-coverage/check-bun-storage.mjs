@@ -7,7 +7,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const bun=path.resolve(root,'../AutoJs6-Plugin-Bun-Runtime'),node=path.resolve(root,'../AutoJs6-Plugin-NodeJs-Runtime');
 execFileSync(process.execPath,[path.join(bun,'tools/host-client/sync-storage.mjs'),'--check','--node-root',node],{stdio:'inherit'});
 const {HOST_API_METHODS}=await import(pathToFileURL(path.join(bun,'app/src/main/assets/autojs6/host-client.mjs')));
-const source=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/BunFilesBridge.kt'),'utf8');
+const source=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/BunFilesBridge.kt'),'utf8');
 const names=text=>[...text.matchAll(/"(\w+)"/g)].map(m=>m[1]).sort();
 assert.deepEqual(names(source.match(/val methods = setOf\(([^)]*)\)/)[1]),[...HOST_API_METHODS['files.control']].sort());
 const nodeFiles=fs.readFileSync(path.join(node,'docs/nodejs/types/autojs6-node/files.d.ts'),'utf8');
@@ -20,8 +20,8 @@ const coreFiles=['join','getName','getExtension','getNameWithoutExtension','getH
 // files.batchRename has its own interfaces ahead of FilesModule and its own bridge (check-runtime-plugin-family.mjs).
 const publicFiles=[...nodeFiles.slice(nodeFiles.indexOf('export interface FilesModule')).matchAll(/^\s+(\w+)\([^\n]+\): (?!never;)/gm)].map(m=>m[1]).filter(name=>!prototypeFiles.includes(name)).sort();
 assert.deepEqual(publicFiles,[...HOST_API_METHODS['files.control'].filter(name=>!prototypeFiles.includes(name)),...coreFiles].sort());
-const automation=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/BunAutomationBridge.kt'),'utf8');
+const automation=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/BunAutomationBridge.kt'),'utf8');
 assert.deepEqual(names(automation.match(/Grants.STORAGE_CONTROL to setOf\(([^)]*)\)/)[1]),[...HOST_API_METHODS['storage.control']].sort());
-const provider=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/NodeBridgeProtocol.kt'),'utf8');
+const provider=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgeProtocol.kt'),'utf8');
 assert.deepEqual(names(provider.match(/val storageMethods = setOf\(([^)]*)\)/)[1]),[...HOST_API_METHODS['storage.control']].sort());
 console.log(`Bun file/storage coverage: ${publicFiles.length} public file functions, ${prototypeFiles.length} Rhino files prototype members and 6 shared native storage routes`);

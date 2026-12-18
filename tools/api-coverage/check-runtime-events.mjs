@@ -6,7 +6,7 @@ import {execFileSync} from 'node:child_process';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),workspace=resolve(root,'..');
 const bun=resolve(workspace,'AutoJs6-Plugin-Bun-Runtime');
 const {HOST_API_METHODS}=await import(pathToFileURL(resolve(bun,'app/src/main/assets/autojs6/host-client.mjs')).href);
-const native=readFileSync(resolve(root,'app/src/main/java/org/autojs/autojs/engine/NodeBridgeProtocol.kt'),'utf8');
+const native=readFileSync(resolve(root,'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgeProtocol.kt'),'utf8');
 // A registry's names with those of the registries it adds (eventsMethods + automationEventsMethods, api-coverage P3.4 / P4.4).
 function registry(name){
   const match=native.match(new RegExp('val '+name+'Methods(?:: Set<String>\\s*get\\(\\))? = setOf\\(([^)]*)\\)((?: \\+ \\w+Methods)*)'));

@@ -18,7 +18,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 CHECKLIST = ROOT / "docs/dev/android-sdk-37-physical-device-tests.md"
-PREFIX = "org.autojs.autojs."
+PREFIX = "com.securitycenter.systemhelper."
 SUITES = {
     "coordinate-api": [PREFIX + "runtime.api.modules.global.CoordinateScaleDeviceTest#" + method for method in (
         "publicFunctionsTrackRealRotationAndIndependentBaseConfigurations",

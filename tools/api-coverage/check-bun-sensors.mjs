@@ -7,8 +7,8 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),bu
 execFileSync(process.execPath,[path.join(bun,'tools/host-client/sync-sensors.mjs'),'--check','--node-root',node],{stdio:'inherit'});
 const sdk=await import(pathToFileURL(path.join(bun,'app/src/main/assets/autojs6/host-client.mjs')));
 const names=text=>[...text.matchAll(/"(\w+)"/g)].map(m=>m[1]).sort();
-const bridge=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/BunAutomationBridge.kt'),'utf8');
-const provider=fs.readFileSync(path.join(root,'app/src/main/java/org/autojs/autojs/engine/NodeBridgeProtocol.kt'),'utf8');
+const bridge=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/BunAutomationBridge.kt'),'utf8');
+const provider=fs.readFileSync(path.join(root,'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgeProtocol.kt'),'utf8');
 const expected=[...sdk.HOST_API_METHODS['sensors.control']].sort();assert.equal(expected.length,5);
 assert.deepEqual(names(bridge.match(/Grants.SENSORS_CONTROL to setOf\(([^)]*)\)/)[1]),expected);
 assert.deepEqual(names(provider.match(/val sensorsMethods = setOf\(([^)]*)\)/)[1]),expected);

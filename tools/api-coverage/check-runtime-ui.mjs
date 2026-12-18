@@ -157,7 +157,7 @@ for (const name of ['floaty', 'web', 'terminal', 'toast']) {
 for (const name of ['floaty', 'web', 'terminal']) assert(source.includes(`"autojs6:${name}": function() { return __autojs6_ui_family().${name}; }`), `factory autojs6:${name}`);
 
 // Host routes and capabilities (Q167 (a)) in the host, the plugin and the catalog.
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const quoted = text => [...text.matchAll(/"(\w+)"/g)].map(match => match[1]);
 // The argument list of the call after `head` (setOf(...), linkedMapOf(...)), up to its balanced closing parenthesis.
 const block = (text, head) => {

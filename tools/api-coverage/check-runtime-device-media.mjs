@@ -81,7 +81,7 @@ for (const [module, list] of Object.entries(names)) for (const name of list) che
 assert(names.device.size >= 80 && names.sensors.size >= 21 && names.media.size >= 9, 'Host member counts');
 
 // device.manufacturers / brands / roms: the checks of the host's Device.Manufacturers, RomUtils.Brand and RomUtils.
-const host = path => read(resolve(root, 'app/src/main/java/org/autojs/autojs', path));
+const host = path => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper', path));
 const deviceJava = host('runtime/api/Device.java'), romUtils = host('util/RomUtils.kt');
 const manufacturers = deviceJava.slice(deviceJava.indexOf('public class Manufacturers'));
 const brandStart = romUtils.indexOf('object Brand');
@@ -111,7 +111,7 @@ assert.deepEqual({...sensors.delay}, {normal: 3, ui: 2, game: 1, fastest: 0});
 const sensorTable = host('runtime/api/Sensors.java');
 const rhinoNames = [...sensorTable.matchAll(/\.put\("(\w+)", Sensor\.TYPE_\w+\)/g)].map(match => match[1].toLowerCase());
 assert.equal(rhinoNames.length, 12, 'Rhino sensor table');
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const protocol = engine('NodeBridgeProtocol.kt');
 for (const name of rhinoNames) {
   assert(protocol.includes(`"${name}" to Sensor.TYPE_`), `Host sensor name ${name}`);

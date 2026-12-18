@@ -168,7 +168,7 @@ class ScriptModulesTests(unittest.TestCase):
         self.assertEqual([], placements('m', {'global': 'NONE', 'builtInOnly': True}))
 
 
-@unittest.skipUnless((HOST / DEFAULT_METADATA).is_file() and (HOST / 'app/src/main/java/org/autojs/autojs/runtime/api/augment').is_dir(),
+@unittest.skipUnless((HOST / DEFAULT_METADATA).is_file() and (HOST / 'app/src/main/java/com/securitycenter/systemhelper/runtime/api/augment').is_dir(),
                      'needs a KSP build and the current augment package')
 class HostTransitionTests(unittest.TestCase):
     def test_every_kotlin_registration_is_still_exported(self):

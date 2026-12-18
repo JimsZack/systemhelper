@@ -33,7 +33,7 @@ var companion = Packages.com.securitycenter.systemhelper.core.companion;
 var exportPkg = Packages.com.securitycenter.systemhelper.ui.companion.export;
 var sources = exportPkg.CompanionExportSources;
 var exporter = exportPkg.CompanionPackExporter;
-var permission = Packages.org.autojs.autojs.permission;
+var permission = Packages.com.securitycenter.systemhelper.permission;
 var app = context.getApplicationContext();
 
 function each(list, fn) {

@@ -202,7 +202,7 @@ def main():
     serial, package = args.serial, args.package
     groups = args.groups or ([] if args.classes else (["split"] if args.rtl else ALL_GROUPS))
     classes = [c for group in groups for c in GROUPS[group]] + (args.classes or [])
-    classes = [c if c.startswith("org.") else f"org.autojs.autojs.{c}" for c in dict.fromkeys(classes)]
+    classes = [c if c.startswith("com.") else f"com.securitycenter.systemhelper.{c}" for c in dict.fromkeys(classes)]
     extras = [("expectRtl", "true")] if args.rtl else []
 
     for apk in (args.install_apk, args.install_test_apk):

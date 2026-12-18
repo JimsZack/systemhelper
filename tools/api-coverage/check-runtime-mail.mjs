@@ -30,7 +30,7 @@ for(const [object,nested] of [['providers',['list','get','resolve']],['accounts'
 assert.equal(names.length,52);
 assert(mail.MailError('test','AUTH_FAILED') instanceof mail.MailError);
 assert(source.includes('for(const id of mailClients)closeMail(id)'));
-const host=read(resolve(root,'app/src/main/java/org/autojs/autojs/engine/RuntimeMailBridge.kt'));
+const host=read(resolve(root,'app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeMailBridge.kt'));
 for(const shared of ['MailPluginHost.newClient','MailScriptArguments','MailDownloads.download','MailWatchRunner'])
   assert(host.includes(shared),'Portable mail stopped sharing '+shared);
 const plugin=resolve(workspace,'AutoJs6-Plugin-Three-Stamp-Mail');
@@ -44,7 +44,7 @@ assert(read(resolve(directory,'ThreeStampMailPackagedService.kt')).includes('all
 const binder=read(resolve(directory,'binder/MailPluginBinder.kt'));
 assert.equal(binder.split('requireStoredAccounts()').length-1,5);
 assert(read(resolve(directory,'binder/PackagedCallerGuard.kt')).includes('enforceHost() != ownerUid'));
-const preparer=read(resolve(root,'app/src/main/java/org/autojs/autojs/apkbuilder/template/RemoteApkBuildRequestPreparer.kt'));
+const preparer=read(resolve(root,'app/src/app/java/com/securitycenter/systemhelper/apkbuilder/template/RemoteApkBuildRequestPreparer.kt'));
 assert.equal(preparer.split('MailActions.PACKAGED_PERMISSION').length-1,2);
 console.log(JSON.stringify({mailRootMethods:names.length,nestedMethods:5,totalMethodNames:57,
   nodeBunWorker:true,sharedPlugin:true,packagedInlineCredentialsOnly:true}));

@@ -38,7 +38,7 @@ for (const name of ['gallery', 'batch_rename']) {
   assert(source.includes(`invoke("${name}","close",[id],{permissions:["${name}"]})`), `Worker close of ${name}`);
 }
 assert(source.includes('gallery:Object.keys(__autojs6_limited_gallery())'), 'Worker gallery table');
-const manifest = read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine/NodeBridgePermissionManifest.kt'));
+const manifest = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine/NodeBridgePermissionManifest.kt'));
 const plugin = read(resolve(node, 'app/src/main/java/io/github/supermonster003/autojs6/plugin/nodejs/NodeBridgePermissionManifest.java'));
 const catalog = JSON.parse(read(resolve(node, 'app/src/main/assets/nodejs/node-capability-catalog.json')));
 for (const [constant, name] of [['THEME', 'theme'], ['GALLERY', 'gallery'], ['BATCH_RENAME', 'batch_rename']]) {
@@ -48,7 +48,7 @@ for (const [constant, name] of [['THEME', 'theme'], ['GALLERY', 'gallery'], ['BA
   assert(catalog.bridge.permissionCapabilities.some(item => item.id === name), `Catalog capability ${name}`);
   assert(catalog.bridge.operations.every(item => item.module !== name || item.requiredCapabilities.join() === name), `Catalog operations of ${name}`);
 }
-const grants = read(resolve(root, 'app/src/main/java/org/autojs/autojs/core/plugin/bun/BunHostCapabilityGrants.kt'));
+const grants = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 const hostClient = read(resolve(bun, 'app/src/main/assets/autojs6/host-client.mjs'));
 const dispatcher = read(resolve(bun, 'app/src/main/java/io/github/supermonster003/autojs6/plugin/bun/runtime/BunHostBridgeDispatcher.kt'));
 for (const grant of ['theme.control', 'gallery.control', 'batchrename.control']) {

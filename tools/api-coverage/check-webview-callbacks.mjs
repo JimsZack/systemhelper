@@ -5,7 +5,7 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),host=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),root=path.dirname(host);
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
-const native=read('AutoJs6/app/src/main/java/org/autojs/autojs/engine/RuntimeWebCallbacks.kt');
+const native=read('AutoJs6/app/src/main/java/com/securitycenter/systemhelper/engine/RuntimeWebCallbacks.kt');
 const source=read('AutoJs6-Plugin-NodeJs-Runtime/tools/nodejs/api/portable-ui-compose.js');
 const nodeTypes=read('AutoJs6-Plugin-NodeJs-Runtime/docs/nodejs/types/autojs6-node/ui.d.ts');
 const bunTypes=read('AutoJs6-Plugin-Bun-Runtime/app/src/main/assets/autojs6/host-client.d.mts');

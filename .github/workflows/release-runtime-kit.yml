@@ -31,6 +31,7 @@ permissions:
 jobs:
   build-runtime-kit:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     env:
       # AutoJs6 Releases carry only the host APKs, because users kept downloading the kits by mistake.
       # Not an AutoJs6-Plugin-* repository: the official plugin index treats every Release there as a plugin version.

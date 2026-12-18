@@ -119,7 +119,7 @@ for (const [name, target] of [['keys', '__autojs6_keys()'], ['ocr', '__autojs6_l
 }
 
 // Host routes and capabilities (Q178 (a)) in the host, the plugin and the catalog.
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const bridge = engine('RuntimeAutomationBridge.kt'), manifest = engine('NodeBridgePermissionManifest.kt'), protocol = engine('NodeBridgeProtocol.kt');
 const routes = Object.fromEntries([...bridge.match(/val methodsByModule: Map<String, Set<String>> = mapOf\(([\s\S]*?)\n {8}\)/)[1]
   .matchAll(/(AUTOMATOR|AUTO|YOLO) to setOf\(([^)]*)\)/g)].map(match => [match[1].toLowerCase(), [...match[2].matchAll(/"(\w+)"/g)].map(item => item[1])]));

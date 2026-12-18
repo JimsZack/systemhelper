@@ -131,7 +131,7 @@ for (const name of ['newWebSocket', 'newInjectableWebView', 'newInjectableWebCli
 assert.deepEqual(hostCalls, [], 'Reading the family must not call the host');
 
 // Host routes: the client's window method lists equal the broker's; the facade's terminal methods are host terminal routes.
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const broker = engine('BunHostCapabilityBroker.kt'), bridge = engine('BunAutomationBridge.kt');
 const strings = body => [...body.matchAll(/["'](\w+)["']/g)].map(match => match[1]).sort();
 const list = (text, pattern) => { const body = text.match(pattern)?.[1]; assert(body, `${pattern}`); return strings(body); };
@@ -146,7 +146,7 @@ for (const pattern of [/Grants\.TERMINAL_CONTROL to NodeBridgeModules\.terminalM
   /Grants\.FLOATY_RAW in grants\)/, /Grants\.FLOATY_TOUCH in grants\)/]) assert(pattern.test(bridge), `BunAutomationBridge ${pattern}`);
 for (const pattern of [/BunHostCapabilityGrants\.FLOATY_CONTROL ->/, /if \(method in FLOATY_PERMISSION_METHODS\) awaitImageCall\(NodeBridgeModules\.UI_OVERLAY/, /NodeBridgeModules\.uiMethods - FLOATY_WINDOW_METHODS/,
   /NodeBridgeModules\.uiMethods - ACTIVITY_WINDOW_METHODS/]) assert(pattern.test(broker), `BunHostCapabilityBroker ${pattern}`);
-const grantsFile = read(resolve(root, 'app/src/main/java/org/autojs/autojs/core/plugin/bun/BunHostCapabilityGrants.kt'));
+const grantsFile = read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/core/plugin/bun/BunHostCapabilityGrants.kt'));
 const preferences = read(resolve(root, 'app/src/main/res/xml/fragment_plugin_settings_preferences_official.xml'));
 const resources = read(resolve(root, 'app/src/main/res/values/strings_bun_ui_family.xml'));
 const hostCapability = declarations.match(/export type HostCapability = ([^;]*);/)[1];

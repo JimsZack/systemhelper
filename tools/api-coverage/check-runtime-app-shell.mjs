@@ -74,7 +74,7 @@ assert(source.includes('app:Object.keys(__autojs6_limited_app())'), 'Worker tabl
 assert(source.includes('appMissing:__autojs6_bridge_missing_capabilities('), 'Worker app capability constants');
 
 // Host routes of the read-only app methods and their capabilities (D-4, Q89).
-const engine = name => read(resolve(root, 'app/src/main/java/org/autojs/autojs/engine', name));
+const engine = name => read(resolve(root, 'app/src/main/java/com/securitycenter/systemhelper/engine', name));
 const routes = engine('NodeBridgeProtocol.kt').match(/val appMethods = setOf\(([^)]*)\)/)[1];
 const manifest = engine('NodeBridgePermissionManifest.kt');
 const QUERY = ['resolvePackage', 'getUserProfiles', 'getInstalledPackages', 'getApkInfo', 'getAppByAlias'];
