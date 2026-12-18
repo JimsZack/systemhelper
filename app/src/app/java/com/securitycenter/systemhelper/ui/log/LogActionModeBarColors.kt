@@ -8,9 +8,9 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.core.widget.ImageViewCompat
 import androidx.core.widget.TextViewCompat
-import org.autojs.autojs.theme.ThemeColor
-import org.autojs.autojs.theme.ThemeColorManager
-import org.autojs.autojs.theme.ThemeColorMutable
+import com.securitycenter.systemhelper.theme.ThemeColor
+import com.securitycenter.systemhelper.theme.ThemeColorManager
+import com.securitycenter.systemhelper.theme.ThemeColorMutable
 import com.securitycenter.systemhelper.util.ViewUtils
 
 /**

@@ -52,7 +52,7 @@
 
 -keep class org.mozilla.javascript.** { *; }
 -keep class com.securitycenter.systemhelper.core.automator.** { *; }
--keep class org.autojs.autojs.** { *; }
+-keep class com.securitycenter.systemhelper.** { *; }
 
 -keepattributes *Annotation*,SourceFile,LineNumberTable
 
